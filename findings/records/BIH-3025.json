@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3025",
+  "title": "Number of judges of the cantonal and municipal courts in Srednjobosanski kanton: set by a law of the canton (Constitution of the canton čl. 65 st. 3) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV BiH čl. 17 tač. 25)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 65 st. 3",
+      "quote": "Broj sudija se utvrđuje zakonom Kantona, prema potrebama."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 25",
+      "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+    }
+  ],
+  "explanation": "Who decides how many judges the courts of the canton have. The canton's Constitution leaves it to a law of the canton; the state law gives it to the Council, whose courts include the cantonal and municipal courts of the Federation (čl. 18 tač. f). The neighbour of BIH-2371 (Supreme Court of the Federation). Čl. 93 of the state law ends provisions of laws in the Federation that do not agree with it; it names laws, not constitutions. Doubts: a number the Council sets could repeat the law's, so the texts exclude each other only if the decision is reserved to one: a question of competence, with no proof predicate; and st. 3 may speak of the cantonal court only, being in the chapter on the judicial power of the canton, though st. 1 names the municipal courts too. No law of the canton on the number of judges is in the corpus. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "found_in": "MH-2083",
+  "found_at": "2026-12-25"
+}

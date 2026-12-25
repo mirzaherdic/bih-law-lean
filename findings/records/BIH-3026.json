@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3026",
+  "title": "International agreements of Srednjobosanski kanton without the consent of the FBiH Parliament: allowed where that Parliament's own law waives it (Constitution of the canton čl. 54 st. 1 tač. d) vs its prior consent is always needed, and only that of the Parliamentary Assembly of BiH can be waived (FBiH Constitution čl. V.2 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 54 st. 1 tač. d",
+      "quote": "osim ako su Skupština Kantona, Parlament Federacije Bosne i Hercegovine, odnosno Parlamentarna skupština Bosne i Hercegovine svojim zakonom predvidjeli da za tu vrstu međunarodnih sporazuma nije potrebna takva saglasnost"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.2 st. 3",
+      "quote": "Svaki kanton može zaključivati međunarodne sporazume uz prethodnu saglasnost Parlamenta Federacije i Parlamentarne skupštine Bosne i Hercegovine, osim sporazuma one vrste za koje po zakonu Parlamentarne skupštine Bosne i Hercegovine njena saglasnost nije potrebna."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 18 tač. n",
+      "quote": "zaključivanje međunarodnih sporazuma uz prethodnu saglasnost Parlamenta Federacije BiH i Parlamentarne skupštine BiH, osim sporazuma one vrste za koje po zakonu Parlamentarne skupštine BiH njezina saglasnost nije potrebna"
+    }
+  ],
+  "explanation": "Addressee: the premier who signs an agreement with a foreign state. Witness: an agreement of a kind for which a law of the Federation's Parliament says its consent is not needed; the Parliamentary Assembly of BiH and the canton's Assembly have approved it. Čl. 54 st. 1 tač. d lets it take effect without the federal consent; čl. V.2 st. 3 asks that consent for every agreement and lets only the State's be waived, by a law of the State. Čl. 18 tač. n of the canton's own Constitution says the same as the federal one. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) no such law of the Federation was found in the corpus, so the case has not arisen; (2) a law by which the Parliament itself waives its consent for a kind of agreement may be seen as consent given in advance, which would honour both; (3) inside the canton's Constitution čl. 54 could be read with čl. 18 tač. n so that only the State's waiver counts, but its words name three bodies, each with 'svojim zakonom'. The same clause taken as letting one body waive another's consent would collide more widely; 'svojim zakonom' is read as each its own. Related, inside Kanton Sarajevo's Constitution: BIH-3009. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "found_in": "MH-2083",
+  "found_at": "2026-12-25"
+}

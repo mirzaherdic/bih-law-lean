@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3021",
+  "title": "Which candidates of a list get its seats in the Assembly of Srednjobosanski kanton: those at the top of the party's list (Constitution of the canton čl. 29 st. 2) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 29 st. 2",
+      "quote": "Zastupnici u Skupštini Kantona bit će birani s vrha liste te stranke prema broju dobivenih glasova. Zamjene za zastupnike vrše se od osoba koje slijede na ostatku liste."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.5 st. 4",
+      "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.6 st. 1",
+      "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.5 st. 4",
+      "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+    }
+  ],
+  "explanation": "The twin of BIH-1565 (Zapadnohercegovački kanton) and BIH-1826 (Hercegovačko-neretvanski kanton), both certified; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (second sentence of st. 2, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes, which fix how many are taken from the top, or the candidates' own votes; on the second the texts still differ on the seats left, which the law gives by the order of the list. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13, and the units of the entities must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b), which names the norm to apply. Čl. 28 st. 1 ('u skladu s Ustavom i zakonom') speaks of the election by the voters and is not read as making čl. 29 give way. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "found_in": "MH-2083",
+  "found_at": "2026-12-25"
+}

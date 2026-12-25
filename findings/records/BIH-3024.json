@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3024",
+  "title": "Founding of the municipal courts in Srednjobosanski kanton: by a law of the canton (Constitution of the canton čl. 84 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 6)",
+  "kind": "competence",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 84 st. 1",
+      "quote": "Općinski sudovi osnivaju se zakonom Kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 4",
+      "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 22 st. 6",
+      "quote": "Općinski sudovi u Srednjobosanskom kantonu su:"
+    }
+  ],
+  "explanation": "Which legislature founds a municipal court, say one in Vitez, where the federal law now has only a department of the court in Travnik. Čl. 84 st. 1 leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (Travnik, Bugojno, Kiseljak, Jajce). The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', without saying whose. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions. The financing of the courts by the canton (čl. 84 st. 2) agrees with čl. 68 of that law. Each legislature can pass its law, so the texts exclude each other only if the subject is reserved to one: a question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "found_in": "MH-2083",
+  "found_at": "2026-12-25"
+}

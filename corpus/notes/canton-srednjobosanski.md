@@ -342,8 +342,8 @@ Act: `canton-srednjobosanski/ustav-srednjobosanskog-kantona`
 - **Deleted**: čl. 40, 42 to 48 (president of the canton), 55 and 61. Čl. 57, 94 and 95 still name the president.
 - **Norms** (MH-2082): 284, every paragraph and item. A provision an amendment wrote names it in its conditions, read from the amendments in the Assembly's file; the transitional provisions (čl. 92 to 95) carry 'transitional'. Čl. 89a: 'st. N' is the printed number; the two unnumbered paragraphs (the city's responsibilities, the 15 to 30 councillors) are cited `čl. 89a`, the place named in `action`.
 - **Letters of čl. 19 and 41** moved after deletions in 2003: an act older than 8/03 that cites čl. 41 by letter means the old letters (laws: f, now c; budget: g, now d).
-- **Leads read at extraction, not searched** (MH-2083):
-  - čl. 57 covers the ministers against criminal prosecution too, and still names offices that were abolished; čl. 36 does so for members of the Assembly, as čl. V.7 (8) of the FBiH Constitution.
-  - čl. 52 st. 6 asks two thirds for a vote of no confidence, FBiH čl. V.8a names no majority. Čl. 51 st. 1 asks two thirds to confirm the Government: FBiH čl. V.8 (3) asks a majority, (4) two thirds where two constituent peoples each exceed 30% at the last census, so the pair depends on the census.
-  - čl. 82 counts by the last census, čl. 96 has calculations use that of 1991 until Annex 7 is implemented.
-  - čl. 54 st. 1 d), e) and čl. 18 n) name the Parliament of the Federation and the Parliamentary Assembly for international agreements, čl. 41 e) only the 'Skupština Federacije'.
+- **Searched whole in MH-2083**: BIH-3019 to BIH-3026; the pairs dropped are in `documentation/leads/mh-2083-sbk-constitution.md`. Before reporting a pair, know that:
+  - čl. 38 st. 1 keeps the open clause ('i druga pitanja') that Amendment CXVI (79/22) took out of the federal list of vital interests.
+  - čl. 57 bars the prosecution of ministers with no approval that could lift it; čl. 36 (deputies) follows FBiH čl. V.7 st. 8.
+  - čl. 51 st. 1 (two thirds to confirm the Government) agrees with FBiH čl. V.8 st. 4 or departs from st. 3 by the last census, whose figures are not in the corpus; čl. 52 st. 6 meets silence in FBiH čl. V.8a.
+  - čl. 67 and 88 repeat FBiH čl. V.11 and VI.7: their pairs with the state law are recorded on the federal text (BIH-2364, 2366, 2370).

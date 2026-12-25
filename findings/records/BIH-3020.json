@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3020",
+  "title": "Two deputy chairs, without the chair, claim a vital interest in the Assembly of Srednjobosanski kanton: the claim must come from the chair and the deputies (Constitution of the canton čl. 38 st. 2) vs from any two of the chair and the deputies (FBiH Constitution čl. V.7a tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 38 st. 2",
+      "quote": "Ako predsjedavajući Skupštine Kantona i zamjenik predsjedavajućeg Skupštine Kantona, odnosno zamjenici predsjedavajućeg Skupštine Kantona tvrde da prijedlog zakona, drugog propisa ili akta spada u listu vitalnih nacionalnih interesa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7a tač. 2",
+      "quote": "Ako više od jednog predsjedavajućeg ili zamjenika predsjedavajućeg zakonodavnog organa kantona tvrde da neki zakon spada u listu vitalnih interesa"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "article": "čl. 37",
+      "quote": "Odluke u Skupštini Kantona donose se natpolovičnom većinom ukupnog broja zastupnika, ukoliko nije drugačije utvrđeno ovim ustavom ili Poslovnikom Skupštine."
+    }
+  ],
+  "explanation": "Addressee: the Assembly. Witness: both deputy chairs claim that a law is on the list, the chair does not, and no club declares it by two thirds; the law has a majority of all deputies but not of one club. Two of the three leaders claim it, so čl. V.7a tač. 2 asks a majority in every club and the law is not adopted; čl. 38 st. 2 is met only when the chair is among those who claim, so čl. 37 applies and the law is adopted. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Main doubt, which decides the pair: 'odnosno zamjenici' may stand as a second case of its own ('or the deputies'), and then the two texts agree; it is read here as the plural of 'zamjenik' beside the chair, because čl. 32 st. 4 lets the canton have one deputy or two. Second doubt: čl. 38 st. 4 covers 'jedan od zamjenika' and says nothing of two without the chair; whether its procedure then applies is open, but the witness has no two thirds in any club, so the outcome is the same. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "found_in": "MH-2083",
+  "found_at": "2026-12-25"
+}

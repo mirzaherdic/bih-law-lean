@@ -1,0 +1,190 @@
+{
+ "issue": "MH-2083",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in the Constitution, within itself, against the FBiH Constitution and laws, the state election law and law on the High Judicial and Prosecutorial Council, and the canton's laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+   "fingerprint": "997b9722278b4c197ad6295f1cc324573583f64c9123ade78a29c8353837649e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "Every article read and compared within the act, with the FBiH Constitution (Amendments CX to CXXX included) and with the provisions of the FBiH and state laws the leads file names. Of the canton's laws the internal affairs and organisation laws were read whole, the others only where a keyword search met a subject of the Constitution.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "findings": [
+     "BIH-3019",
+     "BIH-3020",
+     "BIH-3021",
+     "BIH-3022",
+     "BIH-3023",
+     "BIH-3024",
+     "BIH-3025",
+     "BIH-3026"
+    ],
+    "related": [
+     "BIH-1565",
+     "BIH-1826",
+     "BIH-2287",
+     "BIH-0029",
+     "BIH-2371",
+     "BIH-2994",
+     "BIH-2995"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "The categories (office, body, level of government) each name one competent body or outcome; no two provisions of the act sort the same cases by several features.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "The numbers (30 deputies, 15 to 30 councillors, two thirds, 80 %, days) are single conditions or outcomes; no two provisions of the act sort the same cases by an amount. The pairs across acts were compared by hand, see semantic.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 57 still names the president, but as one of several offices, and covers the ministers; čl. 93 to 95 are transitional rules that are spent.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "Every time limit read with what starts it (čl. 31, 38 st. 3, 39, 92 to 95, 97). The date in čl. 97 st. 1, past when it was adopted, is BIH-2996 (MH-2074).",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "definitions.py: no definition, 7 aliases, no circle, no pair of one term in one scope.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "Offices and procedures read against their outcomes: a people without a deputy (čl. 32 st. 4), a Government not confirmed (čl. 51 st. 3), no confidence (čl. 52 st. 6), a deadlock over a vital interest (čl. 39): each has an outcome. No rule for a premier who is prevented or resigns alone (čl. 49 to 54); the FBiH Constitution has none either and no text asks for one, so it is left to the rules of procedure.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "The norms of every candidate are in force together today. The only change of the federal partner after 2014 that matters is Amendment CXVI (79/22), used in BIH-3019; the canton's paragraphs cited were last written in 2003 or stand since 1997.",
+    "replaces": [
+     "MH-2074"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 4",
+     "čl. 49",
+     "čl. 68",
+     "čl. 82",
+     "čl. 89a",
+     "čl. 89b"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2083-sbk-constitution.md"
+    ],
+    "note": "The shares follow the census of 1991, whose numbers are not in the corpus. Read by hand: čl. 82 and 89b only ask that two offices go to different peoples, and čl. 89a's 15 to 30 seats in equal numbers can be met by any two to thirty municipalities. No tool searched them.",
+    "replaces": [
+     "MH-2074"
+    ]
+   }
+  ]
+ }
+}
