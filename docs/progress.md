@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1623 · BIH-2257, 2259, 2263, 2264 proved once, BIH-2256 (pollution by waste with a death) rejected (FBiH Krivični zakon: drunk driver with damage, false certificate by an official veterinarian, business books, building sites); cross-check filed
 - 2026-12-25 · MH-1642 · FBiH Zakon o advokaturi (1/25) searched within itself and against the Krivični zakon, the criminal and administrative procedure, misdemeanour, companies, labour and tax laws: 13 candidates (BIH-2749 to 2761), schedules fbih-zadv-73 and fbih-zadv-114; certify batches MH-1978 to 1980; civil procedure and notary laws not in the corpus (MH-1981, MH-1982)
 - 2026-12-25 · MH-1640 · FBiH laws on the environment, air, water, waste and noise searched within themselves, against each other, the Krivični zakon čl. 303–317, the laws on misdemeanours and inspections and the cantonal public order laws; 18 candidates BIH-2731 to 2748; certify MH-1973 to 1976; documentation/leads/mh-1640-environment-search.md
 - 2026-12-25 · MH-1622 · FBiH Krivični zakon, judges, computer systems and hate speech: BIH-2254 proved once; BIH-2253, 2255 rejected (lex specialis), BIH-2262, 2265 rejected (two offences, each with its own band)

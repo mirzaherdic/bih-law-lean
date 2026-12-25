@@ -39,6 +39,13 @@ twice, the conditions cross, and one band allows what the other forbids. Otherwi
 - **BIH-2254** proved (MH-1622): one offence described twice, crossing conditions.
 - **BIH-2253, 2255** rejected (MH-1622), as BIH-2261. Against a judge čl. 358 st. 3 lies within čl. 359a st. 1, and čl. 396 within čl. 393 st. 3; čl. 359a st. 2 and čl. 393 st. 4 only grade those offences.
 - **BIH-2262, 2265** rejected (MH-1622): two offences. The persons in the data and the holder of the protected system; the relations of the peoples and the endangered public order.
+- **Batch 3 (MH-1623)**, by the test of MH-1611 (`docs/method/conflicts.md`, "Two penalty bands for one act"):
+  - **BIH-2256** rejected, on the reading of BIH-2261: čl. 305 st. 1 and 2 lie within čl. 303 st. 1 and 2, and st. 4 and 5 only grade 'krivično djelo iz st. 1. i 2.', so čl. 305 displaces the article whatever
+    the result. The death is čl. 168 beside it. The other four are proved once.
+  - **BIH-2257**: the damage is only in čl. 332, the drunkenness only in čl. 333; the intentional forms clash too.
+  - **BIH-2259**: only for a doctor or veterinarian in the service of an authority. Whether one in a public health institution is an official stays open.
+  - **BIH-2263**: business books are always within čl. 389; not everyone who must keep them is a responsible person. The clash is about entries, not about certifying by signature.
+  - **BIH-2264**: not every building rule is a protective measure at work, so building is not the special case. The witness breaks a rule that is both.
 
 ## Leads of MH-1304 that were dropped
 
