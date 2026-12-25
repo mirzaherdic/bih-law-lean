@@ -3,7 +3,7 @@
   "title": "Check of every registered residence within five years of the entry into force 'ovog zakona' (state Zakon o prebivalištu i boravištu čl. 8a st. 1, written by 58/15): read in the act, the five years ended in January 2007, before the duty existed",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -30,11 +30,16 @@
     "situation": "the competent authority after 58/15 entered into force in 2015, with registered residences not yet checked",
     "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the five years ended in January 2007, eight years before 58/15 created the duty"
   },
-  "explanation": "The BIH-0534 shape: an amending law writes an article into the act with a period counted from the entry into force of 'ovog zakona'. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 38). čl. 8a in this wording was written by 58/15 čl. 3 (published 21 July 2015). Doubt: the legislature evidently meant five years from the entry into force of 58/15, as meta.json reads it; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): 58/15 read again on sluzbenilist.ba (preamble, čl. 2, 3, 10): adopted 15 July 2015, published 21 July 2015, in force 29 July 2015; it has no period of its own. The act entered into force on 27 January 2002, so the five years ended on 27 January 2007. Complying means that the conditions of čl. 8 st. 2 to 4 are checked for the citizen by the end of the period and not before 58/15 was adopted. Only residences registered before 29 July 2015 are taken; later ones are checked at registration. Control: counted from 58/15 (to 29 July 2020) the duty can be met (amendingLaw_meetable).",
+  "explanation": "The BIH-0534 shape: an amending law writes an article into the act with a period counted from the entry into force of 'ovog zakona'. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 38). čl. 8a in this wording was written by 58/15 čl. 3 (published 21 July 2015). Doubt: the legislature evidently meant five years from the entry into force of 58/15, as meta.json reads it; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): 58/15 read again on sluzbenilist.ba (preamble, čl. 2, 3, 10): adopted 15 July 2015, published 21 July 2015, in force 29 July 2015; it has no period of its own. The act entered into force on 27 January 2002, so the five years ended on 27 January 2007. Complying means that the conditions of čl. 8 st. 2 to 4 are checked for the citizen by the end of the period and not before 58/15 was adopted. Only residences registered before 29 July 2015 are taken; later ones are checked at registration. Control: counted from 58/15 (to 29 July 2020) the duty can be met (amendingLaw_meetable). Cross-check (MH-1524, BihLaw.Findings.Bih1714CrossCheck) proves the same impossible duty on the same reading, from its own reading of 58/15 (čl. 2, 3 and 10, sluzbenilist.ba) and 56/08: the five years end on 27 January 2007 and čl. 8a st. 1 governs from 29 July 2015. Same addressee, same compliance (the conditions of čl. 8 st. 2 to 4 checked for the citizen within the period; a check already made counts) and same witness (a competent authority on 29 July 2015 with a registered citizen not yet checked), so each witness falls under the other's applies. Differences, none of which changes the result: (1) the first module takes only residences registered before 29 July 2015, as later ones are checked at registration; the cross-check takes every registered residence, as the paragraph has no such limit ('za svakog državljanina s evidentiranim prebivalištem'). The witness is within both. (2) The earliest day of a check is the adoption of 58/15 (15 July 2015) there and its entry into force (29 July 2015) in the cross-check; the period had ended before both. (3) The cross-check notes that chapter IV (displaced persons and returnees) has no rule on this check. Both show the duty meetable counted from 58/15 (to 29 July 2020): the defect is the text as written. Certified on that reading, as BIH-0534.",
   "found_in": "MH-967",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1714",
-    "theorem": "BihLaw.Findings.Bih1714.defect"
+    "theorem": "BihLaw.Findings.Bih1714.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1714CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1714CrossCheck.defect",
+      "issue": "MH-1524"
+    }
   }
 }

@@ -3,7 +3,7 @@
   "title": "Regulation on the price of the identity card within 90 days of the entry into force 'ovog zakona' (state Zakon o ličnoj karti čl. 40 st. 4, inserted by 18/12; likewise st. 3): read in the act, the 90 days ended in April 2002, before the duty existed",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -39,11 +39,16 @@
     "situation": "the Council of Ministers after 18/12 entered into force in 2012, with no regulation yet on the price of the identity card",
     "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of 32/01 in January 2002; the 90 days ended in April 2002, ten years before 18/12 created the duty"
   },
-  "explanation": "The BIH-0534 shape. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 42). st. 4 was inserted by 18/12 čl. 12; st. 3 by 56/08 čl. 11, and 18/12 gave it a new addressee and tač. e, with the same words on time. The residence law has the same provision (čl. 32 st. 3, BIH-1715). Doubt: the legislature evidently meant 90 days from the entry into force of the amending laws; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): 18/12 (the Agency's copy: preamble, čl. 12, 13) was adopted on 29 February 2012, published on 6 March 2012 and in force on 14 March 2012. The 90 days read in the act ended on 27 April 2002. defect is on st. 4; defect_each proves the same for st. 3 (tač. a to d from 56/08, tač. e from 18/12). The Agency's proposal is a step of procedure and is left out, which only helps compliance. Control: counted from the amending law (st. 4: to 12 June 2012) the duty can be met (amendingLaw_meetable).",
+  "explanation": "The BIH-0534 shape. The act is 32/01, published on 28 December 2001 and in force 30 days later (čl. 42). st. 4 was inserted by 18/12 čl. 12; st. 3 by 56/08 čl. 11, and 18/12 gave it a new addressee and tač. e, with the same words on time. The residence law has the same provision (čl. 32 st. 3, BIH-1715). Doubt: the legislature evidently meant 90 days from the entry into force of the amending laws; the finding rests on the literal reading, on which BIH-0534 was certified. Text: the corpus text. Found in MH-967 (documentation/leads/mh-967-aliens-border-residence.md). Certify session (MH-1263): 18/12 (the Agency's copy: preamble, čl. 12, 13) was adopted on 29 February 2012, published on 6 March 2012 and in force on 14 March 2012. The 90 days read in the act ended on 27 April 2002. defect is on st. 4; defect_each proves the same for st. 3 (tač. a to d from 56/08, tač. e from 18/12). The Agency's proposal is a step of procedure and is left out, which only helps compliance. Control: counted from the amending law (st. 4: to 12 June 2012) the duty can be met (amendingLaw_meetable). Cross-check (MH-1524, BihLaw.Findings.Bih1716CrossCheck) proves the same impossible duty on the same reading, from its own reading of 18/12 (čl. 12, 13) and 56/08 (čl. 11, 13), the Agency's copies: the 90 days end on 27 April 2002 and st. 4 is law from 14 March 2012. Same addressee and same witness (the Council of Ministers on 14 March 2012 without a regulation on the price), so each witness falls under the other's applies. Differences, none of which changes the result: (1) the cross-check's compliance also asks for the Agency's proposal; the first leaves it out as a step of procedure, which only helps compliance. (2) The earliest day of adoption is the adoption of 18/12 (29 February 2012) there and its entry into force in the cross-check; the period had ended before both. (3) For st. 3 the first proves tač. a to d and tač. e apart; the cross-check proves the paragraph as 56/08 inserted it (agency_defect). Both show st. 4 meetable counted from 18/12 (to 12 June 2012): the defect is the text as written. Certified on that reading, as BIH-0534.",
   "found_in": "MH-967",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1716",
-    "theorem": "BihLaw.Findings.Bih1716.defect"
+    "theorem": "BihLaw.Findings.Bih1716.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1716CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1716CrossCheck.defect",
+      "issue": "MH-1524"
+    }
   }
 }
