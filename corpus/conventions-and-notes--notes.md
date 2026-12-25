@@ -97,6 +97,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Laws on the execution of the federal budget for 2025 and 2026 (MH-1843) | `notes/fbih--finance.md` |
 | Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554) | `notes/fbih--finance.md` |
 | Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (MH-1542) | `notes/fbih--finance.md` |
+| Zakon o deviznom poslovanju (MH-1869) | `notes/fbih--finance.md` |
 | Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih--health.md` |
 | Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih--health.md` |
 | Pharmacy rulebooks (MH-873) | `notes/fbih--health.md` |

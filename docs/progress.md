@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1869 · FBiH law on foreign exchange (47/10, 35/26): 298 norms of all 74 articles, every paragraph and item read; candidate search filed (MH-1873)
 - 2026-12-25 · MH-1862 · ŽZH police pay base found: the gazette's archive is open to guests for issues older than 365 days; decisions on the base 9/23, 20/24, 11/25 and the police pay decree 7/08 ingested (30 norms); gross base times coefficient, net, keeps the 90% cap for every rank from 2024 to May 2026: no candidate. Kanton 10 (490 KM) not reachable; the act lists of Službene novine KS name no agreement on the police base. Follow-ups MH-1871, MH-1872
 - 2026-12-25 · MH-1859 · State pay law of the institutions (50/08 to 41/26) ingested: 68 articles, 317 norms; severance of a surplus civil servant settled by its čl. 47 (no conflict); 7 candidates (BIH-2514 to 2520)
 - 2026-12-25 · MH-1870 · Implementing acts of the FBiH law on foreign exchange ingested: Uredba 91/26, two Pravilnici 56/10, Pravilnik and Odluka 92/26 (104 articles and points); BIH-1732 unchanged; extraction, search and the Banking Agency's exchange-office decision filed (MH-1875 to MH-1877)

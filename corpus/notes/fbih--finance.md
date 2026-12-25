@@ -339,3 +339,19 @@ Acts: `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprino
   own and the cantonal institutes' databases from it (čl. 5 st. 1). Every person entered gets a certificate with their data on personal request
   (čl. 19 st. 1); entry in the system replaces registration with the institutes (čl. 10 st. 5). The law names no lists for others; čl. 8
   limits the use of the data.
+
+## Zakon o deviznom poslovanju (MH-1869)
+
+Act: `fbih/zakon-o-deviznom-poslovanju` (47/10 with 35/26; text: `corpus/sources/fbih--business.md`, MH-1856)
+
+- **Citing.** Where an article numbers no paragraph, or numbers all, `st. P` is the P-th. Where 35/26 put paragraphs printed "(N)" among
+  unnumbered ones (čl. 4, 7, 8, 10, 15, 17, 21, 25, 38, 39, 45, 51, 58, 59, 63), the unnumbered ones have no `st.` form: their norms sit
+  on the article, with the condition "reference: the paragraph is printed without a number and cited by position as st. P" (coverage units
+  `čl. 7 ¶1` …). Their items keep `tač.` (`čl. 4 tač. g` is čl. 4 st. 2 tač. g; `čl. 63 tač. d` is st. 1 tač. d).
+- Čl. 2 prints its terms "1." to "22.": norms on `čl. 2`, the term named in `action`. Čl. 61 st. 1 tač. aa) to hh) are norms on the paragraph.
+- **Addressees** besides MH-119's: `resident (rezident)`, `non-resident (nerezident)`, their legal person, natural person and entrepreneur forms,
+  `bank (receiving the payment order; banka primalac)`, `exchange office (mjenjač)`, `customs authority (carinski organ)`, `foreign exchange department of
+  the Financial Police (Devizni odjel Finansijske policije)`, `carrier of cash (nosilac)`, `Securities Commission (…)`, `provider of services related to virtual currencies`.
+- **Penal provisions** (čl. 58 to 64): one norm per conduct with the first-named persons' range; the responsible person's, entrepreneur's and natural
+  person's ranges are norms on their own paragraphs.
+- **Amounts left to the Government** (čl. 43, 44, 45, 53): in the Uredba 91/26, not ingested (MH-1870).
