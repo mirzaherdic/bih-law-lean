@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1619 · FBiH training programme for foster carers 2026 searched within itself and against the law 19/17: 6 candidates (BIH-2725 to 2730: additional training once a year, one basic training for two kinds of care, PRIDE, final grade, notice, number of modules); the other leads of MH-1573 dropped with reasons; no programme for 2027 posted; certification filed
 - 2026-12-25 · MH-1620 · Cross-check: BIH-1802, 1803, 1804, 1805 certified (convicted persons barred without a limit of time in cantonal laws vs the FBiH Krivični zakon)
 - 2026-12-25 · MH-1610 · FBiH bylaws on federal institutions of social protection (95/22, 96/23, 50/24) searched within themselves, against 64/22 and the appointments law: 16 candidates (BIH-2709 to 2724), 4 of them gaps; certify batches MH-1959, MH-1960
 - 2026-12-25 · MH-1608 · FBiH law on the rights of veterans (33/04 to 6/26), its 41/04 rulebooks and the medical assessment rules searched; 18 candidates (BIH-2691 to 2708: 15 conflicts, 3 gaps), 5 of them blocked by missing texts; schedule fbih-zpb-22; certify issues MH-1952, MH-1953, ingest MH-1954

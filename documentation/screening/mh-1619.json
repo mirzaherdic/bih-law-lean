@@ -1,0 +1,203 @@
+{
+ "issue": "MH-1619",
+ "kind": "sweep",
+ "title": "FBiH programme of training of foster carers for 2026, within itself and against the foster care law 19/17",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu",
+   "fingerprint": "2f62073799f0c6cfc5f8b77460af7cc8d6a1f6e7628603b52d40e792083bed34",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "3579fb6e91e51963d999ab96a91a4d9400c7d56194d3d585fe073dd9ba28e3cb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "points 12.3, 13.1, 16.2, 27.2 against 19/17 čl. 36 st. 7, čl. 48 st. 4, čl. 50 st. 1, 2 and 5",
+     "points 13.1 and 20.4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Frequency of additional training, one basic training for two kinds of care, PRIDE, and five modules against three.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "findings": [
+     "BIH-2725",
+     "BIH-2726",
+     "BIH-2727",
+     "BIH-2730"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "programme points 1-29",
+     "against 19/17 čl. 1-61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Programme read whole, within itself and against the law, which was read whole too. Beyond the four candidates every lead of MH-1573 was dropped with its reason in the leads file. The law within itself is MH-1567.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "points 12.3, 20.1, 20.2, 27.1, 27.2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Who attends or holds which training: point 12.3 leaves a choice, so no single value is fixed, and the comparison with the law needs two acts, where a schedule takes one. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "points 14.3, 14.4, 16.1, 16.2, 18, 22.5, 23.3-23.5, 24.1, 24.2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Limits on the conduct itself (times a year, days, trainees), a share of attendance, and a computed grade; bound outcomes of a schedule are amounts in KM, and 16.2 meets a limit in another act. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "programme points 1-29"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Point 23.5 can never apply with the grade reckoned as point 23.4 says and a group of six; weak, a noun is missing in 23.4. No other rule joins conditions that exclude each other.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "findings": [
+     "BIH-2728"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "programme points 1-29"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Point 22.5 where the impediment arises less than three days ahead. Read and dropped: the additional training on adults that is not offered in 2026 (12.3, 13.1), the 30 days with pauses (14.3, 14.4), proof of PRIDE (27.3).",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "findings": [
+     "BIH-2729"
+    ],
+    "related": [
+     "BIH-1599"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "programme points 1-29"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "definitions.py lists three passages of the programme (points 3, 13.1 b and c): a heading and two sentences on the content of modules, not definitions. Read: only short names. The circles and the pair it lists are in the law and were settled in MH-1567.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu corpus/fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "programme points 1-29"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "Read against points 5, 10 and 11. No additional fields for carers of persons with a disability (law čl. 50 st. 4) and no carry-over in point 28 of trainings begun: things left undone or left to the next programme, not cases of an express domain without an outcome.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "point 28",
+     "19/17 čl. 58 st. 4, čl. 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "The programme applies from 25. 2. 2026 to 28. 2. 2027 and the law all that time, so both sides of each candidate govern together. No programme for 2027 was posted on 2026-12-25; that for 2025 has the same words except for the list of modules.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1619-fbih-foster-training-programme-search.md"
+    ],
+    "note": "No shares or quotas of one whole.",
+    "acts": [
+     "fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu"
+    ]
+   }
+  ]
+ }
+}

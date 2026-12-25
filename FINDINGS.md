@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **993** · Rejected: **591**
+Certified: **883** (cross-checked: **883**) · Candidates: **999** · Rejected: **591**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26032,6 +26032,32 @@ Who: persons who need placement for a few months, for example while a carer reco
 - **Federation of BiH**, Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine, čl. 6 st. 2 (Službene novine Federacije BiH 64/22) [source](https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259)
   > Usluga socijalnog zbrinjavanja iz stava (1) ovoga člana pruža se kao:
 
+### BIH-2725 · Additional training of foster carers held once a year: enough under the FBiH training programme for 2026 (point 16.2) vs at least twice a year (Zakon o hraniteljstvu čl. 48 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: the Federal Ministry, which organises the training (law čl. 48 st. 5, programme point 3). In a year in which it holds the additional training once, it has done what the programme asks and broken the law, whose floor is two. The programme cites the very paragraph it departs from. The law is of higher rank; that names the norm to apply but does not settle the pair. Doubts for the certify session: (1) 'u skladu sa potrebama' in the law may be read as loosening the number itself, so that one training is enough where no more is needed; against it, 'dva ili više' then says nothing, and the words fit the choice between two and more; (2) the law may count trainings over all groups and the programme per group or canton; neither text says so; (3) point 16.2 may be read as a duty to hold at least one, which holding two also meets: the collision is in the permission to stop at one. Basic training has the same floor in both (once a year: čl. 48 st. 3, point 16.1). Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 16 st. 2 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > U skladu sa stavom (4) člana 48. Zakona o hraniteljstvu, Dodatne se edukacije realizuju jednom ili više puta godišnje u skladu s iskazanim potrebama i formiranim edukativnim grupama.
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 48 st. 4 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Dodatne edukacije hranitelja obavljat će se dva ili više puta godišnje u skladu sa potrebama.
+
+### BIH-2726 · Applicant for foster care of both children and adults: only one basic training and one additional one (FBiH training programme for 2026, point 12.3) vs all fields of both trainings before the decision (Zakon o hraniteljstvu čl. 50 st. 1 and 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: a person, not a kinship carer, who applies to care for children and for adults. The law asks for the training for children (st. 1, eleven fields) and that for adults (st. 2, ten fields) before the decision. The programme gives each group its own basic training (points 12.1, 12.2) and lets this applicant attend 'samo jednu' of them, with one additional training on the other group. In 2026 the additional training consists of the modules of point 13.1, all on children (behaviour, discipline, crises, contact with the family, the carer's strain). Whoever chose the basic training for children learns nothing on the ageing or the integration of adults (st. 2 h, i); whoever chose that for adults finds no module on the rights or the emotional intelligence of children (st. 1 f, g). So nobody can follow point 12.3 and complete both lists. Doubts for the certify session: (1) point 11.2 has the content of additional training set 'posebno' also for these applicants and point 20.2 allows educators for other fields, so an additional training covering the missing fields could be held; then both can be met, and the collision depends on point 13.1 being the whole offer of 2026; (2) 'samo jednu' may state what is enough, not forbid a second basic training; the pair would then be a permission against a duty; (3) the law leaves the way of training to the programme (čl. 48 st. 1) and names fields, not trainings; (4) a family as a rule looks after one group only (čl. 20 st. 1), so the case is an exception. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words in point 12.3, and its additional modules (dated there 'tokom 2024. godine') are also on children; that for 2027 was not posted on 2026-12-25.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 12 st. 3 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > dužan je, po vlastitom izboru, pohađati samo jednu od osnovnih edukacija utvrđenih alinejama a) i b) tačke 10. ovoga Programa edukacija, kao i jednu od dodatnih edukacija
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 13 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Dodatne edukacije će se tokom 2026. godine provoditi kroz sljedeća tri modula:
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 50 st. 1 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Osposobljavanje i edukacija za obavljanje hraniteljstva koje mora završiti hranitelj za djecu, izuzev srodničkog hranitelja, prije izdavanja rješenja o ispunjavanju uvjeta za obavljanje hraniteljstva obuhvata sljedeća područja:
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 50 st. 2 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Osposobljavanje i edukacija za obavljanje hraniteljstva koje mora završiti hranitelj za odrasla lica, izuzev srodničkog hranitelja, prije izdavanja rješenja o ispunjavanju uvjeta za obavljanje hraniteljstva obuhvata sljedeća područja:
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31225,6 +31251,64 @@ Who: selected candidates and the bodies that appoint them. The law bars a person
   > Kao dokument kojim dokazuje posjedovanje zdravstvene sposobnosti, u skladu s odredbama člana 48. stav (1) tačka a), člana 56. stav (1) tačka a) ili člana 63. stav (1) tačka a) Zakona, kandidat dostavlja uvjerenje ili potvrdu nadležne zdravstvene institucije.
 - **Federation of BiH**, Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine, čl. 48 tač. a (Službene novine Federacije BiH 64/22) [source](https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259)
   > koje ne posjeduje poslovnu i zdravstvenu sposobnost;
+
+### BIH-2727 · Foster carer trained by the IN Service PRIDE model: no duty to attend additional training (FBiH training programme for 2026, point 27.2) vs prescribed training at least once every year (Zakon o hraniteljstvu čl. 36 st. 7, 50 st. 5)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a carer with a contract who completed the IN Service PRIDE training in an earlier year. The programme, the act that prescribes the training (law čl. 48 st. 1 and 2), frees that carer from its additional training, whenever PRIDE was completed. The law asks every carer to take part in the prescribed training at least once every year and has no exception for earlier training. A carer who attends nothing in 2026 does what the programme allows and breaks the law. Doubts for the certify session: (1) 'po ovom Programu edukacija' may lift only the programme's own duty (point 12.3, 24.1) and leave that of the law untouched, which could be met by a basic training or a repeated PRIDE training; an absence of one duty is then no permission against another; čl. 37 i) also gives carers training held by the centre or other providers, though čl. 50 st. 5 asks for the 'propisane' ones; (2) the programme's target group is applicants (point 5) and point 27 may speak of them alone, not of carers with a contract; but additional training is for 'hranitelji' in law čl. 48 st. 4; (3) čl. 50 st. 5 adds 'u skladu sa procjenom stručnog tima', which may bear on whether, not only on which, training is needed. Point 27.1 (basic training) is not part of this: it accepts PRIDE in place of a training done once. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 27 st. 2 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Polaznici koji su edukaciju u oblasti hraniteljstva uspješno završili po IN Service PRIDE modelu edukacije nemaju obvezu pohađanja Dodatnih edukacija po ovom Programu edukacija.
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 50 st. 5 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Hranitelj mora najmanje jedanput godišnje učestvovati u propisanim edukacijama, a u skladu sa procjenom stručnog tima nadležnog centra.
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 36 st. 7 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Hranitelj kao i njegov bračni, odnosno vanbračni partner najmanje jedanput godišnje, a na prijedlog centra po potrebi i češće učestvuje u edukacijama.
+
+### BIH-2728 · Educator loses the status with a final grade below three (FBiH training programme for 2026, point 23.5): the grade is the sum of all trainees' grades divided by the five criteria only, so with six trainees it is never below six (points 18, 23.3, 23.4)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: educators and the Ministry that keeps their list. Each trainee gives a grade of 1 to 5 on each of five criteria (points 23.2, 23.3), and all trainees must fill in the evaluation (point 24.3). The final grade is the sum of all single grades divided by the number of criteria, not also by the number of trainees. A group has at least six (point 18): the lowest result is 6 × 5 × 1 / 5 = 6, the highest 80. A grade below three does not occur, so the sanction never applies, though it is plainly meant for a scale of 1 to 5. Doubts for the certify session, serious ones: (1) 'zbir aritmetičkih svih pojedinačnih ocjena' has lost a noun; read as 'aritmetičkih sredina' (the mean per criterion), the result lies between 1 and 5 and the rule works. The scan was read again: the word is missing there too. If this repair is taken, reject the finding; (2) if only one or two trainees fill in the questionnaire, or stay to the end, the literal sum can be below three (2 × 5 / 5 = 2), so the rule is dead only with point 18 read as the size of the group that grades and point 24.3 as kept; (3) the grade could be reckoned for each trainee apart, but 'svih' and 'konačna' speak of one. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.
+
+- Condition no situation meets: konačnom ocjenom nižom od tri
+- in: Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 23 st. 5
+- Why: With at least six trainees (point 18), each giving at least 1 on each of five criteria (points 23.2, 23.3), the sum of all grades is at least 30 and the final grade of point 23.4 (sum divided by five) at least 6, never below three.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 23 st. 5 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Edukator koji jednom bude ocijenjen konačnom ocjenom nižom od tri gubi status edukatora i skida se s Liste certifikovanih edukatora.
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 23 st. 4 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Konačna ocjena predstavlja zbir aritmetičkih svih pojedinačnih ocjena podijeljen s brojem kriterija.
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 23 st. 3 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > svaki pojedini polaznik ocijeni edukatora ocjenom od 1 do 5 prema svakom od kriterija iz tačke 23. 2. ovoga Programa edukacija
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 18 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > koje se sastoje od minimalno 6 (slovima: šest) i maksimalno 16 (slovima: šesnaest) polaznika
+
+### BIH-2729 · Educator prevented on short notice, for example by illness the day before: must notify the Ministry at least three days before the training (FBiH training programme for 2026, point 22.5)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: an educator chosen to hold a training. The duty covers every justified impediment and sets one time limit, three days before the training, with no word on impediments that arise later, the commonest kind (illness, accident, a death in the family). Point 22.6 makes absence without prior or timely notice a ground for losing the status, with no exception either. Doubts for the certify session: (1) the duty may be read as reaching only impediments known three days ahead, but the text excepts none; (2) under 'prethodne ili blagovremene' a notice given on the eve is a prior one, so the sanction can be avoided even where the time limit of point 22.5 cannot be kept; this softens the effect, not the duty; (3) 'održavanje edukacije' may mean the whole training of up to 30 days or each module; the case exists on both readings. Same shape as BIH-1599 (craftsman's notice of resumption). Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.
+
+- Duty: Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 22 st. 5
+- Situation in its scope: A training is held on Friday. The educator falls ill on Thursday and had no earlier reason to expect it; the illness justifies the absence.
+- Why it cannot be met: Notice was due on Tuesday at the latest. On Tuesday there was no impediment to notify, and from Thursday on every notice is late.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 22 st. 5 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > U slučaju opravdane spriječenosti, edukator je dužan o tome obavijestiti Federalno ministarstvo najkasnije tri dana prije održavanja edukacije.
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 22 st. 6 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Izostanak odabranog edukatora s edukacije bez prethodne ili blagovremene najave predstavlja osnov za gubitak statusa edukatora i skidanje s Liste certifikovanih edukatora.
+
+### BIH-2730 · Additional training for 2026: five modules listed (FBiH training programme for 2026, point 13.1) vs the pair of educators carries out three (point 20.4)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the pair of educators engaged for a group, the Ministry that approves their plan and pays by the teaching unit (points 4.4, 22.3), and the trainees, whose 70 % attendance (point 24.1) is counted on three or on five modules. Point 13.1 has the additional training held through the modules it lists, a) to e), five of them; point 20.4 has the pair carry out three. A pair that holds all five exceeds point 20.4; one that holds three leaves out two of point 13.1, and nothing says which. Doubts for the certify session: (1) point 13.1 itself says 'tri' above a list of five, so the number was most likely left over when modules were added; read as a slip in both places, five modules are due and nothing collides; (2) 'tri modula' in point 20.4 may be a least number, met by holding five; (3) the list may be a stock from which three are chosen. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words in point 20.4, but its point 13.1 lists three modules, so there the numbers agree; that for 2027 was not posted on 2026-12-25.
+
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 13 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Dodatne edukacije će se tokom 2026. godine provoditi kroz sljedeća tri modula: … e) Modul 5: Sadržaj modula usmjeren je na prepoznavanje i razumijevanje emocionalnih zahtjeva koje hraniteljstvo nosi
+- **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 20 st. 4 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
+  > Po jednoj se edukatorskoj grupi angažuju dva edukatora koji zajednički, odnosno u paru realizuju svih 10 modula osnovnih edukacija, odnosno tri modula dodatnih edukacija utvrđenih ovim Programom edukacija.
 
 ## Rejected candidates
 

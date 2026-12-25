@@ -12,15 +12,15 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 154 | 250 | 0 | 0 | 0 | 320 | 443 |
-| finite_case | 9 | 25 | 196 | 163 | 10 | 45 | 294 | 21 | 393 |
-| threshold_grid | 20 | 25 | 213 | 155 | 45 | 114 | 185 | 6 | 413 |
-| dead_rule | 15 | 25 | 86 | 280 | 0 | 0 | 11 | 346 | 406 |
-| impossible_duty | 15 | 25 | 86 | 287 | 0 | 0 | 11 | 339 | 413 |
-| definition_defect | 13 | 0 | 103 | 84 | 0 | 0 | 70 | 493 | 200 |
-| gap | 15 | 25 | 86 | 358 | 0 | 0 | 11 | 268 | 484 |
-| temporal_scope | 14 | 25 | 83 | 398 | 0 | 0 | 35 | 208 | 520 |
-| joint_compliance | 8 | 25 | 214 | 121 | 0 | 34 | 360 | 1 | 368 |
+| semantic | 14 | 25 | 153 | 250 | 0 | 0 | 0 | 321 | 442 |
+| finite_case | 9 | 25 | 195 | 164 | 10 | 45 | 294 | 21 | 393 |
+| threshold_grid | 20 | 25 | 212 | 156 | 45 | 114 | 185 | 6 | 413 |
+| dead_rule | 15 | 25 | 85 | 280 | 0 | 0 | 11 | 347 | 405 |
+| impossible_duty | 15 | 25 | 85 | 287 | 0 | 0 | 11 | 340 | 412 |
+| definition_defect | 13 | 0 | 102 | 84 | 0 | 0 | 70 | 494 | 199 |
+| gap | 15 | 25 | 85 | 358 | 0 | 0 | 11 | 269 | 483 |
+| temporal_scope | 14 | 25 | 82 | 398 | 0 | 0 | 35 | 209 | 519 |
+| joint_compliance | 8 | 25 | 213 | 121 | 0 | 34 | 361 | 1 | 367 |
 | amendment_regression | 3 | 0 | 266 | 2 | 0 | 115 | 345 | 32 | 271 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | health | 17 | 8 | 66 | 167 | 4 | 23 | 88 | 167 | 258 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 9 | 24 | 61 | 76 | 0 | 7 | 16 | 37 | 170 |
-| other | 49 | 40 | 804 | 665 | 14 | 135 | 725 | 1118 | 1558 |
+| other | 49 | 40 | 795 | 667 | 14 | 135 | 726 | 1124 | 1551 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 96 | 140 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | canton-unsko-sanski | 0 | 0 | 29 | 155 | 1 | 9 | 48 | 28 | 184 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 91 | 2 | 26 | 98 | 135 | 159 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 5 | 11 | 35 | 85 | 74 |
-| fbih | 49 | 88 | 407 | 506 | 11 | 79 | 343 | 537 | 1050 |
+| fbih | 49 | 88 | 398 | 508 | 11 | 79 | 344 | 543 | 1043 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 391 | 440 | 1 | 63 | 350 | 538 | 858 |
 
@@ -385,6 +385,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `fbih/sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2024` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `fbih/uputstvo-o-postupku-za-priznavanje-statusa-civilne-zrtve-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -851,6 +852,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-1608.json (MH-1608)`
 - `documentation/screening/mh-1610.json (MH-1610)`
+- `documentation/screening/mh-1619.json (MH-1619)`
 - `documentation/screening/mh-162.json (MH-162)`
 - `documentation/screening/mh-164.json (MH-164)`
 - `documentation/screening/mh-167.json (MH-167)`
@@ -1019,4 +1021,4 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2063.
+Findings named by `searched` entries (new or related): 2069.

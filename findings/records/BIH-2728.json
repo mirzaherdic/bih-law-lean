@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2728",
+  "title": "Educator loses the status with a final grade below three (FBiH training programme for 2026, point 23.5): the grade is the sum of all trainees' grades divided by the five criteria only, so with six trainees it is never below six (points 18, 23.3, 23.4)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 23 st. 5",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "Edukator koji jednom bude ocijenjen konačnom ocjenom nižom od tri gubi status edukatora i skida se s Liste certifikovanih edukatora."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 23 st. 4",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "Konačna ocjena predstavlja zbir aritmetičkih svih pojedinačnih ocjena podijeljen s brojem kriterija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 23 st. 3",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "svaki pojedini polaznik ocijeni edukatora ocjenom od 1 do 5 prema svakom od kriterija iz tačke 23. 2. ovoga Programa edukacija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 18",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "koje se sastoje od minimalno 6 (slovima: šest) i maksimalno 16 (slovima: šesnaest) polaznika"
+    }
+  ],
+  "explanation": "Who: educators and the Ministry that keeps their list. Each trainee gives a grade of 1 to 5 on each of five criteria (points 23.2, 23.3), and all trainees must fill in the evaluation (point 24.3). The final grade is the sum of all single grades divided by the number of criteria, not also by the number of trainees. A group has at least six (point 18): the lowest result is 6 × 5 × 1 / 5 = 6, the highest 80. A grade below three does not occur, so the sanction never applies, though it is plainly meant for a scale of 1 to 5. Doubts for the certify session, serious ones: (1) 'zbir aritmetičkih svih pojedinačnih ocjena' has lost a noun; read as 'aritmetičkih sredina' (the mean per criterion), the result lies between 1 and 5 and the rule works. The scan was read again: the word is missing there too. If this repair is taken, reject the finding; (2) if only one or two trainees fill in the questionnaire, or stay to the end, the literal sum can be below three (2 × 5 / 5 = 2), so the rule is dead only with point 18 read as the size of the group that grades and point 24.3 as kept; (3) the grade could be reckoned for each trainee apart, but 'svih' and 'konačna' speak of one. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.",
+  "found_in": "MH-1619",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "konačnom ocjenom nižom od tri",
+    "why_unsatisfiable": "With at least six trainees (point 18), each giving at least 1 on each of five criteria (points 23.2, 23.3), the sum of all grades is at least 30 and the final grade of point 23.4 (sum divided by five) at least 6, never below three."
+  }
+}

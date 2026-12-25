@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2729",
+  "title": "Educator prevented on short notice, for example by illness the day before: must notify the Ministry at least three days before the training (FBiH training programme for 2026, point 22.5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 22 st. 5",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "U slučaju opravdane spriječenosti, edukator je dužan o tome obavijestiti Federalno ministarstvo najkasnije tri dana prije održavanja edukacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu",
+      "gazette": "not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026",
+      "article": "čl. 22 st. 6",
+      "url": "https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b",
+      "quote": "Izostanak odabranog edukatora s edukacije bez prethodne ili blagovremene najave predstavlja osnov za gubitak statusa edukatora i skidanje s Liste certifikovanih edukatora."
+    }
+  ],
+  "explanation": "Who: an educator chosen to hold a training. The duty covers every justified impediment and sets one time limit, three days before the training, with no word on impediments that arise later, the commonest kind (illness, accident, a death in the family). Point 22.6 makes absence without prior or timely notice a ground for losing the status, with no exception either. Doubts for the certify session: (1) the duty may be read as reaching only impediments known three days ahead, but the text excepts none; (2) under 'prethodne ili blagovremene' a notice given on the eve is a prior one, so the sanction can be avoided even where the time limit of point 22.5 cannot be kept; this softens the effect, not the duty; (3) 'održavanje edukacije' may mean the whole training of up to 30 days or each module; the case exists on both readings. Same shape as BIH-1599 (craftsman's notice of resumption). Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.",
+  "found_in": "MH-1619",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A training is held on Friday. The educator falls ill on Thursday and had no earlier reason to expect it; the illness justifies the absence.",
+    "why_impossible": "Notice was due on Tuesday at the latest. On Tuesday there was no impediment to notify, and from Thursday on every notice is late."
+  }
+}
