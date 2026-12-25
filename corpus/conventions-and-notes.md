@@ -22,6 +22,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Communications laws (MH-1659, the state Zakon o komunikacijama 31/03 to 98/12) | `conventions/communications.md` |
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |
+| Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) | `conventions/contracts.md` |
+| Legal effects (MH-2010) | `conventions/contracts.md` |
+| Default rules (MH-2010) | `conventions/contracts.md` |
+| Value keys of obligations laws (MH-2010) | `conventions/contracts.md` |
 | Criminal codes (MH-1292, the FBiH Krivični zakon) | `conventions/criminal-law.md` |
 | Offences of the special part (MH-1302, čl. 149–224) | `conventions/criminal-law.md` |
 | Property and economic offences (MH-1303, čl. 225–302) | `conventions/criminal-law.md` |

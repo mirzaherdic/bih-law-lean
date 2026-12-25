@@ -1,0 +1,20 @@
+# Norm conventions: contracts and obligations
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
+from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
+
+- Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) uses these addressees, each with the act's own (ekavian) term in parentheses:
+  contracts: `contracting party (ugovorna strana)`, `offeror (ponudilac)`, `offeree (ponuđeni)`, `negotiating party`, `creditor`, `debtor`, `person of limited
+  legal capacity (…)`, `agent (zastupnik)` / `principal (zastupani)` (any representation), `proxy (punomoćnik)` / `grantor of the power of attorney (vlastodavac)`,
+  `stipulator (ugovarač koristi za trećeg)` / `third-party beneficiary (treći)`; damage: `tortfeasor (štetnik)`, `person liable (odgovorno lice)` (who answers, also without
+  having caused the damage), `injured party (oštećenik)`, `holder of the thing (imalac stvari)`, `parents (roditelji)`, `person obliged to supervise`; other sources of
+  obligations: `acquirer without a ground (sticalac)`, `agent without mandate (poslovođa bez naloga)`, `person whose business it is (onaj čiji je posao)`,
+  `promisor of the reward (obećavalac)`; securities: `issuer (izdavalac hartije od vrednosti)`, `holder of the security (imalac hartije od vrednosti)`, `endorser (indosant)`,
+  `assignor (cedent)`; everywhere `court`, `any person`, `interested person (zainteresovano lice)`.
+- Legal effects (MH-2010): what makes a contract concluded, void, voidable, without effect or terminated by law is a `definition` with the contract, offer, term or security as
+  addressee; 'odgovara za štetu' is an `obligation` of the person liable, 'ne odgovara' a `definition`; 'može', 'ima pravo' a `permission`; 'ne može', 'nema pravo da
+  zahteva' a `prohibition`, as is a right a person cannot rely on; 'samo ako' stays a `permission` with the limit in `conditions`. 'Sud može' is a `competence`, 'sud će' an `obligation` of the court.
+- Default rules (MH-2010): most of these rules yield to the contract or to a special law. The words that say so ('ako nije što drugo ugovoreno', 'ako posebnim zakonom nije drukčije
+  određeno') are always a condition ('unless …'); compare a special law with such a norm only after reading it. A rule without these words has no such condition.
+- Value keys of obligations laws (MH-2010), besides `deadline_*` with `deadline_from`: `age_years_min` / `age_years_below` (an age completed / not yet completed), `deadline_working_days`,
+  `multiple` (the earnest money returned twofold), `interval_months`, `count_witnesses`. The end of a right after a period is a `definition` with the period as `deadline_*`.

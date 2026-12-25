@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2010 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 16 to 261 (contracts, damage, securities): 496 norms on 212 articles, no unread unit there; conventions in corpus/conventions/contracts.md; čl. 262 to 453 filed as a follow-up
 - 2026-12-25 · MH-1680 · Weapons laws of Srednjobosanski kanton (12/14 to 10/22), Hercegovačko-neretvanski kanton (5/17, 5/20) and Kanton 10 (7/26) searched within themselves and against the FBiH criminal, misdemeanour and procedure laws; 22 candidates (BIH-2935 to 2956), every weapons lead of MH-1649, MH-1675 and MH-1677 decided; certify batches filed
 - 2026-12-25 · MH-1673 · Weapons laws of Kanton Sarajevo (18/26) and Bosansko-podrinjski kanton searched within themselves, against their public order laws and against FBiH law: 21 candidates (BIH-2914 to 2934: penalty bands beside KZ čl. 371, hand-in without prosecution, a long hunting rifle in the prohibited class, double fines, rules without a case); 5 certify batches (MH-2043 to MH-2047).
 - 2026-12-25 · MH-1674 · Public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton searched within themselves and against the FBiH misdemeanour law and Krivični zakon: 6 candidates (BIH-2908 to 2913; fines of parents, mandatory ban on catering, fight with brass knuckles, drunk quarrel); none against the Krivični zakon; the item letters of the BPK law are a slip, no finding; certify issue MH-2041
