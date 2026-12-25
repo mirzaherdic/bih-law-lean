@@ -140,3 +140,19 @@ Acts: `canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske`
   limit of 49/06 čl. 18 (čl. 26a: temporary financing by the council's decision); no majority named in čl. 18 st. (2) b) for the budget and the report (čl. 19: majority of all councillors), but
   čl. 25 st. (1) names it for the budget; no prior consent of the unit to delegated tasks (čl. 16 st. 2); the organs of the local community and their election left to statutes (čl. 35, 38 to 43).
 - **Candidate search** done in MH-1380: `documentation/leads/mh-1380-local-self-government.md` says what became of each lead.
+
+## Zakon o oružju i streljivu (MH-1665)
+
+Acts: `canton-posavski/zakon-o-oruzju-i-streljivu`
+
+600 norms for all 78 articles (4/18 with 11/22 and 8/25), every paragraph and list item linked; there is no review record. Conventions: `corpus/conventions/weapons.md`.
+
+- **Citing.** Čl. 7 tač. a item 9) has two norms (short and long firearms), so the norm numbers after `.9` run one ahead of the printed items; čl. 5 tač. a the same after items 2) and 22). Items da), ra), rb) of čl. 62
+  st. (1) and ea), ya) to yd), aa) of čl. 63 st. (1) are norms on the paragraph.
+- **Silent text.** Where the text names no actor, the norm gives the one that follows from the context and mostly says so in `conditions`: the measures of čl. 60 to 63 (`court`), čl. 17 st. (1), 18 st. (1) and (2) (the
+  commission), 27 st. (3) and (4), 43 st. (4), 44 st. (5), 64 st. (9), 65 st. (8) (the police station), 53a st. (4) and (5) (the Ministry). Do not rest a finding on such an addressee.
+- **References and wording that miss, said in the norms.** Čl. 14 st. (2) cites čl. 17 st. (5) for the rulebook of st. (6). Čl. 26 st. (5) cites čl. 7 st. (4), gone since 11/22. Čl. 62 st. (1) m) cites čl. 35 st. (1) for the
+  certificate of st. (2). Čl. 32 st. (3) has no main clause. Čl. 63 st. (1) q) punishes who 'je prijavi' (reports) the loss; read as 'ne prijavi'.
+- **Amendments** are named in `conditions` where they matter to the reading (ranges, time limits, new bans), not on every amended provision; the full list is in `meta.json` `notes`.
+- **Open**: from which law's entry into force the year of čl. 64 st. (1) and čl. 66 runs, and with it čl. 65 st. (7).
+- **Leads** for MH-1668: `documentation/leads/mh-1648-weapons-public-order-zp-zzh.md`, "Noticed while extracting the ŽP weapons norms".

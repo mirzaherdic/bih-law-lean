@@ -55,6 +55,26 @@ Weapons law 5/17 as amended; not checked as conflicts.
 - **Čl. 74 st. (2) e)**: records of 'snajperi', a word the act does not define; čl. 35 speaks of optical sights.
 - **Čl. 12 st. (1) c)**: misdemeanours with violence count for five years, those of this Law with a protective measure without a limit of time.
 
+## Noticed while extracting the ŽP weapons norms (MH-1665)
+
+Within the act, **not checked as conflicts**; for MH-1668. Norm ids: `canton-posavski/zakon-o-oruzju-i-streljivu#…`.
+
+- **One conduct, three ranges.** Acquiring, holding or carrying category B without a document is banned by čl. 6 st. (5) and čl. 8 st. (3). Čl. 60 st. (1) a) fines it 1.500 to 5.000 KM, čl. 61 st. (1) a) (since 11/22 all of
+  čl. 6) 800 to 2.000 KM, čl. 62 st. (1) c) (holding or carrying without the document) 400 to 1.000 KM. The last can be read as 'not having it on you' (čl. 21 st. 3).
+- **Category A cheaper than category B.** Category A is fined only through čl. 61 st. (1) a) (800 to 2.000 KM), less than category B by čl. 60. Counter-reading: category A is left to KZ čl. 371.
+- **Who hears the appeal against a refusal.** Čl. 13 st. (4): the Ministry; čl. 18 st. (6) (11/22): a second-instance commission appointed by the minister. Both concern decisions of the commission of čl. 18 st. (4).
+- **Under 18 and category C.** Čl. 26 st. (2) bans carrying; st. (5) orders the person 'iz stavka (2)' to have the certificate when carrying. St. (8) excepts children over 9 from čl. 8 st. (5) only, not from čl. 26 st. (2).
+- **Dispute only for trophy weapons.** Čl. 42 st. (6) allows a dispute against the final decision 'iz stavka (3)'; st. (4) allows the appeal only for st. (1) and (2).
+- **Punishing the wrong addressee.** Čl. 63 st. (1) yd) fines craftsmen and legal persons for čl. 53d, whose marking duty 8/25 gave to Uprava policije; ya) for čl. 53a st. (5), a duty of the authority. Čl. 61 st. (1) h) and
+  63 st. (1) h) fine breaches of čl. 26 st. (8), which only permits.
+- **Measures that skip items.** Čl. 62 st. (2) and (3) name neither rb); čl. 63 st. (3) and (4) name neither b), q), z), ea) nor yc).
+- **Surrendered to be registered, or to be destroyed.** Čl. 45 st. (4) and (5) send a weapon handed in under čl. 64 to destruction; čl. 64 st. (3) to (5) and (7) let it be registered or kept as a trophy. Čl. 65 st. (8) destroys
+  category A, st. (7) allows its deactivation.
+- **Origin.** Čl. 22 st. (1) a) bars a licence without proof of origin; čl. 64 st. (5) waives the proof (exception for legalisation).
+- **Condition checked in the wrong record.** Čl. 12 st. (8) has čl. 11 st. (2) d) (criminal investigation) checked in the misdemeanour records.
+- **Inheritance.** Čl. 27 st. (2): six months from the final inheritance decision; st. (4): two years from the handover of the weapon.
+- **Approval before or after registration.** Čl. 46 st. (1) and 47 st. (1): before entry in the register; čl. 53a st. (1): after it. Čl. 46 st. (4): a commission decides; čl. 47 st. (6): 'rješenje ministra'.
+
 ## Public order
 
 - **Public place on the internet.** ŽP čl. 4 st. 1 (18/21) makes social networks and forums a public place, so insults there are misdemeanours (čl. 8 st. 1, st. 2 a), st. 5 i)): compare freedom of expression and the FBiH law

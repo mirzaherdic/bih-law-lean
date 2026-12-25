@@ -21,6 +21,16 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     `persons_max`, `absence_years_over`, `period_days_max`, `period_years_max`, `period_months`, `rounds_max`, `barrel_length_cm_max` / `_over`, `total_length_cm_max` / `_over`, `calibre_mm` / `_max` / `_over`,
     `energy_j_min` / `_under`, `speed_m_s_min` / `_under`, `draw_force_n_over` / `_under`, `draw_weight_lb_over` / `_under`.
 
+- ŽP weapons law (MH-1665, the Zakon o oružju i streljivu of Županija Posavska 4/18, 11/22, 8/25; Croatian) uses these addressees: `competent police station (nadležna policijska stanica)`, `competent authority
+  (nadležni organ)` where the text says so (čl. 10 st. 1 makes it the police station), `commission for approvals (Povjerenstvo iz čl. 18 st. 4)`, `Police Administration (Uprava policije)`, `chief of the Police
+  Administration (načelnik policijske Uprave)`, `Ministry`, `minister (ministar unutarnjih poslova)`, `holder of a weapon (posjednik oružja)`, `weapon owner (vlasnik oružja)`, `applicant`, `legal person or craftsman`,
+  `authorised arms dealer (pravna osoba iz čl. 46)`, `shooting organisation`, `association managing a hunting ground (…)`, `court (sud)`, `any person`, `this Law`.
+  - Terms and modalities as for the ZDK law. 'Mogu se baviti … koji dobiju odobrenje' (čl. 46, 47, 53a, 55) is a `prohibition` to act without the approval.
+  - Numbered sub-items under a letter (čl. 5, 7, 8 st. 1 a) are norms on `tač. a`, `.2`, …; the action opens with the term defined or with `category A item 1):`.
+  - A misdemeanour article has a norm on the paragraph with its range, one per item, and one per conduct where an item joins several with their own reference. Items with two letters ('da)', 'ya)', 'aa)') are further
+    norms on the paragraph, the item named in `action`. A blanket item ('Tko postupi protivno odredbama članka 6.') is one norm with the article in `refs`.
+  - Value keys beside those above: `document_age_months_max`, `powder_g_max`, `age_under`, `voltage_v_over` / `_under`, `draw_force_n_min` / `_under`, `draw_weight_lb_min` / `_under`, `magazine_over`, `ban_months`, `made_before_year`.
+
 - USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) uses these addressees: `competent police department (nadležna policijska uprava)`, which decides on
   approvals and seizure, and `competent police station (nadležna policijska stanica)`, which issues weapon documents and certificates (keep the two apart); `Police Administration (Uprava policije)`,
   `minister (ministar unutrašnjih poslova USK)`, `police commissioner (policijski komesar)`, `commission for the assessment of conditions (…)`, `Commission for Supervision (Komisija za nadzor)`,

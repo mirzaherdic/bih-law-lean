@@ -191,6 +191,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Plant protection products laws (MH-1661, the state law 49/04) | `conventions/veterinary.md` |
 | The state Zakon o veterinarstvu u BiH 34/02 (MH-1663) | `conventions/veterinary.md` |
 | Cantonal weapons laws (MH-1644, the ZDK Zakon o nabavljanju, držanju i nošenju oružja i municije 9/13, 1/14, 13/18) | `conventions/weapons.md` |
+| ŽP weapons law (MH-1665, the Zakon o oružju i streljivu of Županija Posavska 4/18, 11/22, 8/25; Croatian) | `conventions/weapons.md` |
 | USK weapons law (MH-1643, the Zakon o oružju i municiji Unsko-sanskog kantona 15/21, 16/22) | `conventions/weapons.md` |
 | TK weapons law (MH-1645, the Zakon o oružju i municiji of Tuzlanski kanton 3/25, 10/26; Croatian with Cyrillic insertions) | `conventions/weapons.md` |
 | BPK weapons law (MH-1671, the Zakon o nabavljanju, držanju i nošenju oružja i municije of Bosansko-podrinjski kanton 10/17 to 16/23, Cyrillic) | `conventions/weapons.md` |
