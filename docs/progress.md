@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2032 · Norms of the five laws on public gatherings and public events of Kanton Sarajevo, BPK, HNK and Posavski kanton extracted: 750 norms (220, 193, 95, 145, 97), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-2036.
 - 2026-12-25 · MH-2063 · Norms of the Kanton Sarajevo Constitution (300) and law on the Government (80); no unread unit. Čl. 21a st. 1 of the Constitution cites čl. 17 st. 4 for the clubs, which are in st. 5
 - 2026-12-25 · MH-2059 · Covenant on Civil and Political Rights and European Convention with Protocols 1, 4, 7, 12, 16 ingested, with the ended Kanton 10 public order law 4/07. Its successor's čl. 47 keeps the old, heavier fines against the milder-law rule: candidate BIH-2989; the rule reaches misdemeanours under the Convention's case law. Follow-ups MH-2071 (norms), MH-2072 (certify)
 - 2026-12-25 · MH-2026 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 262 to 453 (effects and end of obligations, limitation, kinds of obligations, assignment): 427 norms on 183 articles, 923 in the act, no unread unit in the general part; conventions and notes; filed the norms of the laws on bills, cheques and the securities market and two candidate searches

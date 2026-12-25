@@ -345,4 +345,4 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: scans that the Ministr
 |---|---|---|
 | Zakon o javnom okupljanju | 4/00 (24. 7. 2000, item 54), 13/08 (item 462) | **Ingested**, amendment applied |
 
-This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the Ministry's list names these two acts only; the gazette is not free online and was not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).
+This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the Ministry's list names these two acts only; the gazette is not free online and was not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 95, MH-2032; conventions: `corpus/conventions/misdemeanours.md`.

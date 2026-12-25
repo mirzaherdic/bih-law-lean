@@ -179,6 +179,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Public order laws of Srednjobosanski kanton, Kanton 10 and Hercegovačko-neretvanski kanton (MH-1678) | `conventions/misdemeanours.md` |
 | Cantonal laws on public gatherings and public events (MH-1998 …) | `conventions/misdemeanours.md` |
 | Laws on public gatherings and public events of Kanton 10, Srednjobosanski and Zapadnohercegovački kanton (MH-2031: each a Zakon o mirnom okupljanju and a Zakon o javnim priredbama) | `conventions/misdemeanours.md` |
+| Laws on public gatherings and public events of Kanton Sarajevo, Bosansko-podrinjski, Hercegovačko-neretvanski and Posavski kanton (MH-2032) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |

@@ -259,4 +259,4 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: whole issue 13/24 in th
 | Zakon o javnom okupljanju | 2/16 | Not ingested: ended by the two laws of 13/24 (čl. 35 and čl. 23) |
 | Rulebook on the costs of additional security measures (Zakon o javnim priredbama čl. 17 st. 3) | 17/24 | Not ingested |
 
-Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 14/24 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).
+Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 14/24 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 145 (assembly) and 97 (events), MH-2032; conventions: `corpus/conventions/misdemeanours.md`.

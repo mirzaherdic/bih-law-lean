@@ -261,4 +261,4 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: `https://mup.ks.gov.ba
 | Zakon o javnom okupljanju | 32/09 (23. 11. 2009), 11/11 | **Ingested**, amendment applied |
 | Zakon o javnom okupljanju | 17/01 | Not ingested: ended by 32/09 čl. 40 |
 
-It covers peaceful assembly, public events and other gatherings in one law. Amendment check (2026-12-25): the act lists of Službene novine KS for 1996 to 2026 on sluzbenilist.ba name only these three acts; the lists that show no act, and so prove nothing, are named in the act's `meta.json`. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).
+It covers peaceful assembly, public events and other gatherings in one law. Amendment check (2026-12-25): the act lists of Službene novine KS for 1996 to 2026 on sluzbenilist.ba name only these three acts; the lists that show no act, and so prove nothing, are named in the act's `meta.json`. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 220, MH-2032; conventions: `corpus/conventions/misdemeanours.md`.
