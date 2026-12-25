@@ -3,7 +3,7 @@
   "title": "Creditworthiness of an enterprise with a Z-score from 2,4 to under 2,7: 'Granična' with the base rate +10% vs 'Loša' with +20% (guarantee rulebook Prilog 2, Član 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the body that sets the risk premium and an enterprise that asks for a guarantee. Witness: a public enterprise with Z = 2,5. The row 'Granična' covers 2,4 to under 2,7 and gives the base rate +10%; the row 'Loša' covers 1,8 to under 2,7 and gives +20%. Both hold for the same score and the premium differs. The other limits of the table meet without overlap, so the upper end of 'Loša' was probably meant to be 2,4. Doubt for the certify session: 'Granična' lies wholly inside 'Loša', so the narrower row may be taken as the special rule; against it, the classes of one table are meant to exclude each other, not to be a rule and its exception. The matrix that follows has no row for 'Granična' (a separate candidate of MH-1090). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2006",
+    "theorem": "BihLaw.Findings.Bih2006.settled"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-1440): BihLaw.Findings.Bih2006.settled (Settled granicna losa) and not_genuine. The rows overlap from 2,4 to under 2,7 (collide), but every score of 'Granična' (2,4 ≤ Z < 2,7) is a score of 'Loša' (1,8 ≤ Z < 2,7) and not the reverse, in one table of one act with no clause on priority, so 'Granična' prevails. The result is the one the table points to: 'Loša' is left with 1,8 to under 2,4 (losa_left_with), the classes meet like the other rows, and otherwise 'Granična' would never be used. The upper end 2,7 of 'Loša' is a drafting slip. The missing matrix row for 'Granična' is BIH-2007 and is not touched."
 }

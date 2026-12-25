@@ -23,14 +23,27 @@
       "article": "čl. 89 st. 5",
       "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
       "quote": "Novčanom kaznom u iznosu od 5.000 KM do 10.000 KM kaznit će se za prekršaj vanbudžetski korisnik, javno preduzeće, banka, mikrokreditno društvo i privredno društvo u čije ime se zadužila Federacija, kanton, grad i općina ako ne postupi u skladu sa članom 31. st. (2), (3) i (4) Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 31 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Obavijest iz stava (2) ovog člana mora sadržavati obrazloženje eventualnog kašnjenja i rok izmirenja tih obaveza."
     }
   ],
-  "explanation": "Who: a debtor for whom the Federation borrowed. The duty to notify starts when it is certain that the debtor cannot pay in full on the due date; the last day for it is 30 days before that date. If an enterprise's account is blocked 10 days before the due date, the inability becomes certain then and the last day has passed. Čl. 89 st. 5 fines the enterprise for not acting under čl. 31 st. 2. Doubts: (1) the duty may be read as arising only where the certainty exists 30 days ahead, and then nothing is owed in the witness case; (2) misdemeanour liability needs fault, which the debtor would lack. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "explanation": "Proved in MH-1440 (BihLaw.Findings.Bih1999.defect, ImpossibleDuty) on the words as written: the duty holds whenever it is certain before the due date that the debtor cannot pay in full. The notice is due at the latest 30 days before the due date (st. 2) and must explain the delay (st. 3), so it cannot precede the event that causes it. Witness: an enterprise's account is blocked ten days before the instalment is due. impossibleAt proves the failure for every cause that arises in the last 30 days. A debtor who could foresee the delay earlier can give notice of its possibility in time and is not a witness (foreseeable_met). The finding depends on the reading: if the duty holds only where the inability is certain while the 30 days can still be kept, it can always be met (certainInTime_meetable). That is the more sensible rule, but st. 2 does not write the condition, and it would leave a debtor whose inability comes late with no duty to notify (the choice made in BIH-0143). Earlier note: Who: a debtor for whom the Federation borrowed. The duty to notify starts when it is certain that the debtor cannot pay in full on the due date; the last day for it is 30 days before that date. If an enterprise's account is blocked 10 days before the due date, the inability becomes certain then and the last day has passed. Čl. 89 st. 5 fines the enterprise for not acting under čl. 31 st. 2. Doubts: (1) the duty may be read as arising only where the certainty exists 30 days ahead, and then nothing is owed in the witness case; (2) misdemeanour liability needs fault, which the debtor would lack. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
   "found_at": "2026-12-24",
   "defect": {
     "duty_norm": 1,
-    "situation": "A public enterprise's inability to pay an instalment becomes certain only 10 days before the due date.",
-    "why_impossible": "the notice was due at the latest 30 days before the due date, 20 days before the inability that triggers the duty became certain; no notice sent after that can meet it"
+    "situation": "A public enterprise's account is blocked 10 days before an instalment is due, and its inability to pay arises and becomes certain only then.",
+    "why_impossible": "the notice was due at the latest 30 days before the due date, 20 days before the event that causes the delay it must explain (čl. 31 st. 3); no notice sent after that event can meet the time limit"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1999",
+    "theorem": "BihLaw.Findings.Bih1999.defect"
   }
 }

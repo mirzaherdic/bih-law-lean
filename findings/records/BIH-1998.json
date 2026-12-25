@@ -3,7 +3,7 @@
   "title": "Decision on a city's borrowing when no budget is adopted by 31 March: the mayor is authorised to take it (FBiH Zakon o dugu čl. 12 st. 4) vs the council takes the borrowing decision also under čl. 12 st. 4 (čl. 19 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the mayor and the council of a city or municipality without a budget after 31 March. Witness: the mayor takes the decision to borrow for debt falling due this year; the council has decided nothing. Čl. 12 st. 4 authorises the mayor to take the borrowing decision ('donositi odluke o zaduženju'). Čl. 19 st. 2 says the special borrowing decision under the same čl. 12 st. 4 is taken by the council, and čl. 19 st. 4 leaves the mayor its execution. For the Federation and the cantons both articles name the government, so only the city level differs. The cantonal laws on local self-government that give the council the decision on borrowing are the same question and are not recorded again. Doubts: (1) čl. 19 st. 1 calls the provisions of čl. 12 a general authorisation, so the mayor's decision may be read as the general one and the council's as the special one; but čl. 12 st. 4 authorises the borrowing itself, for the case where the council does not act; (2) čl. 12 st. 4 may be the special rule for the time after 31 March, though čl. 19 st. 2 names it expressly. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1998",
+    "theorem": "BihLaw.Findings.Bih1998.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1440): BihLaw.Findings.Bih1998.not_genuine (and usable). The law orders the two acts itself. Čl. 19 st. 1 calls what is adopted under čl. 12 st. 1, 2 and 4 'opća ovlaštenja za zaduživanje … do propisanog iznosa', carried out 'u skladu sa ovim Zakonom'; čl. 19 st. 2 then has the council take the special decision on the single borrowing 'u skladu sa' them, and st. 4 has the mayor execute it. After 31 March the mayor's decision under čl. 12 st. 4 stands where the budget or the decision on temporary financing stands otherwise, and the council's special decision follows it. The same reading of čl. 19 decided BIH-1585. Only if čl. 12 st. 4 let the mayor borrow without the council would the provisions collide (clash_if_mayor_alone); the words 'zaduživanjem osiguravati sredstva' and the purpose of the rule speak for that, but čl. 19 names st. 4 twice, once as a general authorisation and once as a case for the council's special decision."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1440 · Certify (MH-1090 batch 1): BIH-1997 (council or mayor consents to a city user's borrowing), BIH-1999 (notice 30 days ahead of a later inability), BIH-2005 (premium at exactly 10 or 15 years) proved; BIH-1998, 2006 rejected; cross-check MH-1777, the rest in MH-1776
 - 2026-12-25 · MH-1439 · BIH-1993, 1995, 1996 proved (FBiH law on safety at work: report on an occupational disease, fines for natural persons; await the cross-check); BIH-1994 rejected with a theorem (čl. 33 st. 5 and rulebook 34/21 čl. 5 st. 1 take employers with increased-risk jobs out of the permission)
 - 2026-12-25 · MH-1424 · State law on personal data protection (12/25, 122 articles) ingested, 91 norms on the provisions compared (the rest: MH-106); FBiH law on registers and its rulebooks searched against it: 7 candidates (BIH-2342 to 2348)
 - 2026-12-25 · MH-1436 · Cross-check: BIH-1575 certified (interview condition of čl. 5 added to the first module); BIH-1578 certified, conditional on the open term 'drugu službu ili posao'
