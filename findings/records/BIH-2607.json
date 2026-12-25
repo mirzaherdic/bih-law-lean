@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2607",
+  "title": "Overtime worked at night, on a Sunday or on a state holiday in the institutions of BiH: only the overtime allowance of 25% (Council of Ministers' decision on overtime čl. 6 st. 1) vs 30% for night work and 35% for Sundays and state holidays (state Zakon o plaćama i naknadama u institucijama BiH čl. 36 st. 1 tač. c, d)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Odluka o načinu i postupku ostvarivanja prava na naknadu za prekovremeni rad, rad u neradne dane, noćni rad i rad u dane državnih praznika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/09",
+      "article": "čl. 6 st. 1",
+      "url": "https://web.archive.org/web/20200905062706id_/http://www.mft.gov.ba/bos/images/stories/odluke/Odluka%20o%20naknadama%20za%20prekovremeni%20rad-bos.pdf",
+      "quote": "isključuje se pravo zaposlenom na naknade za noćni rad, rad u neradne dane, rad nedjeljom i rad u dane državnih praznika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "article": "čl. 36 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "quote": "c) noćni rad 30%\nd) rad nedjeljom i rad u dane državnih praznika 35%"
+    }
+  ],
+  "explanation": "Found in MH-1891. Addressee: the institution. Witness: an employee is called in on a Sunday for six hours beyond the full working time. By the decision only the overtime allowance is due (25%, as a rule as time off); the law gives an employee who works on a Sunday the basic pay increased by 35%. The two amounts cannot both be what is owed. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Dates: čl. 36 reads as in 2008. Doubts: (1) the law does not say whether the percentages are added together when several grounds meet; on any reading, though, work on a Sunday is a case of item d), and the decision removes that item, even in favour of the lowest percentage; (2) čl. 36 st. 3 leaves the calculation to the bylaw, which its author may have taken to include a rule on overlap. In shift work the decision itself gives the highest single percentage (čl. 6 st. 2). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project; the decision (4/09) is read from the ministry's scan of the adopted text, the gazette text is not free.",
+  "found_in": "MH-1891",
+  "found_at": "2026-12-25"
+}

@@ -144,6 +144,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | State pay law (MH-1859, the Zakon o plaćama i naknadama u institucijama BiH 50/08 to 41/26; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Bylaws on pay in the institutions of BiH (MH-1879, eight decisions of the Council of Ministers) | `conventions/internal-affairs--civil-service.md` |
+| Allowance bylaws in the institutions of BiH (MH-1891, nine decisions of the Council of Ministers) | `conventions/internal-affairs--civil-service.md` |
 | Collective agreement for employees in the institutions of BiH (MH-1892, 14/25) | `conventions/internal-affairs--civil-service.md` |
 | Bylaws on allowances and rewards in the institutions of BiH (MH-1890, twelve decisions) | `conventions/internal-affairs--civil-service.md` |
 | State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |

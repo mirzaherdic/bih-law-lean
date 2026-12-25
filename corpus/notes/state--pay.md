@@ -26,7 +26,7 @@ Acts: `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekobr
 - **Severance** (surplus 66/09, retirement 58/09): the net salaries without rewards and without the allowance for another post; the law's net salary includes the reward (BIH-2539, 2540).
 - **Sick pay** (58/09): up to 30 days the basic net salary of the month before; the report is due by the start of the payroll. **Ended on 1. 10. 2025 by 6/26** (next section).
 - **Text**: the three decisions of 2009 are the ministry's copies of the adopted text, that of 19/09 the ministry's unofficial consolidation. None could be compared with the gazette, whose texts of 2009 need a subscription.
-- **Searched**: `documentation/leads/mh-1879-state-pay-bylaws.md`. The bylaws ingested later are in the next section.
+- **Searched**: `documentation/leads/mh-1879-state-pay-bylaws.md`. The bylaws ingested later are in the next two sections.
 
 ## Bylaws of the Council of Ministers on allowances and rewards in the institutions of BiH (MH-1890)
 
@@ -40,6 +40,20 @@ Acts: `state/odluka-o-visini-novcane-naknade-zaposlenim-u-institucijama-bosne-i-
 - **Consolidated by the project** (edits in `scripts/corpus/amendments/`): holiday allowance, travel, accommodation, rewards. The ministry's unofficial text of the first agrees word for word.
 - **Rewards** (31/10): the five criteria of čl. 2 are printed '(1)' to '(5)' after a lead-in and are cited as st. 1 to 5.
 - **Searched**: `documentation/leads/mh-1890-state-allowance-bylaws.md`.
+
+## Allowances: transport, jubilee, support, training, overtime, leave pay, extended status (MH-1891)
+
+Acts: `state/odluka-o-visini-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prijevoz-na-posao-i-prijevoz-s-posla-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-novcanu-naknadu-na-osnovu-jubilarnih-nagrada-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-smrti-zaposlenog-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-teske-povrede-na-radu-zaposlenog-teske-bolesti-i-invalidnosti-zaposlenog-ili-clana-njegove-uze-porodice-i-smrti-clana-uze-porodice-zaposlenog`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-obrazovanje-i-strucno-usavrsavanje-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekovremeni-rad-rad-u-neradne-dane-nocni-rad-i-rad-u-dane-drzavnih-praznika-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-godisnji-odmor-i-placeno-odsustvo-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine`, `state/odluka-o-stavljanju-van-snage-odluke-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine`
+
+- **Transport** (72/17, 61/22, 41/26): at most 460 KM a month; daily amounts 'do 80 kilometara', weekly amounts at '80 i više' (BIH-2605). The amounts are in two tables printed as images, not in `articles.jsonl`: 1,49 KM for 1 km,
+  30,79 KM for 80 km, the daily and the weekly amount alike. 41/26 left out Table 2; the correction 54/26 gives it. Službeni glasnik BiH 41/26 also holds a law amending the pay law: do not mix them up.
+- **Overtime** (4/09): time off first, money as an exception; overtime excludes the other allowances; no allowance for officials and heads of institutions (BIH-2606, BIH-2607, BIH-2608). A 'non-working day' is a religious holiday, not a Saturday
+  (čl. 3). It cites čl. 30 st. 4 of the labour law, which is st. 3 in the consolidated text.
+- **Support** (death 38/09, illness 67/09): six and three average net salaries. The illness decision narrows the law: once in the service, once for a family member, common household or costs (BIH-2609, BIH-2610).
+- **Jubilee** (58/09, 65/10): one average net salary after ten years, half after each further five; service counts from 1. 1. 1997.
+- **Extended status** (58/09, 31/10, 6/12): repealed by 37/17 from the day 16/16 entered into force. It does nothing today; no other bylaw exists (BIH-2519).
+- **Text**: the decisions of 2009 are the ministry's copies of the adopted text; the overtime decision is a scan, read by eye. None could be compared with the gazette.
+- **Searched**: `documentation/leads/mh-1891-state-allowance-bylaws.md`.
 
 ## Collective agreement for employees in the institutions of BiH (MH-1892)
 

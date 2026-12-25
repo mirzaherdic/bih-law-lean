@@ -3995,6 +3995,21 @@
   "found_in": "MH-1884"
  },
  {
+  "id": "LINT-00268",
+  "category": "repeated_word",
+  "act": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekovremeni-rad-rad-u-neradne-dane-nocni-rad-i-rad-u-dane-drzavnih-praznika-u-institucijama-bosne-i-hercegovine",
+  "article": "preambula",
+  "quote": "sjednici sjednici",
+  "target": "'sjednici' twice",
+  "word": "sjednici",
+  "paragraph": 1,
+  "offset": 476,
+  "evidence": "'sjednici sjednici' in preambula, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaONacinuIPostupkuOstvarivanjaPravaNaNaknad1046c070.lint_00268",
+  "found_in": "MH-1891"
+ },
+ {
   "id": "LINT-00269",
   "category": "repeated_word",
   "act": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-zaposlenih-u-institucijama-bosne-i-hercegovine-na-naknadu-za-sluzbeno-putovanje",

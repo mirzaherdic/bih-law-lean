@@ -256,6 +256,9 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
 - Bylaws on pay in the institutions of BiH (MH-1879, eight decisions of the Council of Ministers): the terms of the state pay law. The amount of the base and the days it
   applies are `definition` norms of `salary base (osnovica)`. Further value keys: `amount_km` with `year`, `applies_from`, `applies_from_month_after` (the event), `budget_deadline_month_day`,
   `average_net_salaries_max` with `period_years`, `service_years_max`, `deadline_event`.
+- Allowance bylaws in the institutions of BiH (MH-1891, nine decisions of the Council of Ministers): the terms of the state pay law; the family's right is a norm of `member of the immediate family (član uže porodice)`.
+  A condition of a right written as a list is a `definition` of `right to the support`. Further value keys: `distance_km_max` / `_min`, `weekly_allowances_per_month_max`, `time_off_hours_per_hour`, `night_from_hour` / `night_to_hour`,
+  `service_years_step`, `reference_date`, `times_max`, `document_age_months_max`, `disability_percent_min`.
 - Collective agreement for employees in the institutions of BiH (MH-1892, 14/25): `employee of the institutions (zaposleni)`, `employer (poslodavac)`, `representative trade union (Sindikat)`,
   `parties to the agreement (ugovorne strane)`, `holder of union office (nosilac sindikalne funkcije)`, `union representative (…)`, `joint commission (zajednička Komisija)`; a right is a `permission` of the
   employee, scope and validity are `definition` norms of `this Agreement`. Further value keys: `free_hours_per_hour`, `increase_percent`, `percent_min_of_base`, `hours_per_month_max`, `validity_years`.

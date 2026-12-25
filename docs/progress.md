@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1891 · Nine decisions of the Council of Ministers on allowances in the institutions of BiH ingested (transport 72/17, jubilee 58/09, support 38/09 and 67/09, training 77/09, overtime 4/09, leave pay 58/09, extended status 58/09 and its repeal 37/17; 135 norms) and compared with the state pay and labour laws: 7 candidates (BIH-2605 to 2611); the extended status decision does nothing today (BIH-2519 completed). Follow-up MH-1911 (certify)
 - 2026-12-25 · MH-1581 · Cross-checked the bans of one to three years (ŽZH: two) on running adult education programmes in five cantonal laws against the six months of the FBiH Zakon o prekršajima čl. 32 st. 4: BIH-1765, 1766, 1771, 1772, 1773 certified; the note in the ŽZH module on institutions as legal persons corrected (čl. 24 st. 2 allows an 'obrt').
 - 2026-12-25 · MH-1579 · FBiH 38/23, 87/26 and 90/25 on the federal institutions of social protection searched again and not found; places searched and a lead for 38/23 (drin.ba) recorded in corpus/sources/fbih--social-protection.md
 - 2026-12-25 · MH-1918 · Amendment 7/25 to the FBiH rulebook on damage to the organism of civilian victims of war (27/24) searched again and not found on a free official site; the search is recorded (corpus/sources/fbih--social-protection.md), the act and its norms are unchanged, BIH-2594 and BIH-2631 reread: both already say that 7/25 must be read first

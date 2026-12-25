@@ -1,0 +1,280 @@
+{
+ "issue": "MH-1891",
+ "kind": "sweep",
+ "title": "Ingest the Council of Ministers' bylaws on transport, jubilee awards, support, training, overtime, leave pay and extended status in the institutions of BiH and compare them with the state pay law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-smrti-zaposlenog-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "a7d27988b526214c9b6c7d93f407213c38a066ebf7f0ec35dc107c0dfa474103",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-teske-povrede-na-radu-zaposlenog-teske-bolesti-i-invalidnosti-zaposlenog-ili-clana-njegove-uze-porodice-i-smrti-clana-uze-porodice-zaposlenog",
+   "fingerprint": "04f359509febe20a4571aa322d5b8984c1aa8f871c6dfcc7b8fbff9f2d773ac0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-godisnji-odmor-i-placeno-odsustvo-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "262c7d677a329b61456320aa76190b06d0ec4ab94fe991a8e911de3de908abe0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-obrazovanje-i-strucno-usavrsavanje-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "62946b7bf21631f80e16f334bdf3eef89af7c211c81c7f782d1c37507021733f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekovremeni-rad-rad-u-neradne-dane-nocni-rad-i-rad-u-dane-drzavnih-praznika-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "f8855d30ce726b07388f38c2f15a5896041ca0be72b695d94a60f4041edfc0e7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "418990250d0ab848078e90e3d4ee17d91f576a3005d73a8ea1e847930ce6e31b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-novcanu-naknadu-na-osnovu-jubilarnih-nagrada-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "7f157725a297aef786de653ba249082e7e80bc52a53a6f16bae0d820f2395be8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-stavljanju-van-snage-odluke-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "ad6fa0b78bce05e88faf4e0e6127ad93c80758513d30543c5f0e7ae6ebb1fe1e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-visini-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prijevoz-na-posao-i-prijevoz-s-posla-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "b10a5478c18fd5da1a837ce51aa95d93b151eda1f849f94d72140aa4635793f3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Transport decision (72/17, 61/22, 41/26) čl. 1–12",
+     "Jubilee decision (58/09, 65/10) čl. 1–6",
+     "Death support decision (38/09) čl. 1–10",
+     "Illness support decision (67/09) čl. 1–11",
+     "Training decision (77/09) čl. 1–8",
+     "Overtime decision (4/09) čl. 1–9",
+     "Leave pay decision (58/09) čl. 1–6",
+     "Extended status decision (58/09, 31/10, 6/12) čl. 1–6",
+     "Repeal decision (37/17) čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "The nine decisions read whole, within themselves and with the provisions of the pay law, the labour law of the institutions and the civil service law they carry out. Dropped pairs with their reasons are in the leads file.",
+    "findings": [
+     "BIH-2605",
+     "BIH-2606",
+     "BIH-2607",
+     "BIH-2608",
+     "BIH-2609",
+     "BIH-2610",
+     "BIH-2611"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Overtime decision čl. 2–6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "Four allowances with one percentage each and two rules on overlap; no table of combined cases."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Transport decision čl. 3 st. 1 tač. a, b"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "80 kilometres is a limit from both sides, but the discovery grid does not count kilometres. Read by hand; the overlap at exactly 80 km is a candidate of the semantic search."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Jubilee decision čl. 3",
+     "Illness support decision čl. 3 st. 2, čl. 6 tač. b, c, čl. 9 st. 2",
+     "Death support decision čl. 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "One limit each, with one side (ten and five years, 60%, six months, five days): nothing to compare it with."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Transport decision (72/17, 61/22, 41/26) čl. 1–12",
+     "Jubilee decision (58/09, 65/10) čl. 1–6",
+     "Death support decision (38/09) čl. 1–10",
+     "Illness support decision (67/09) čl. 1–11",
+     "Training decision (77/09) čl. 1–8",
+     "Overtime decision (4/09) čl. 1–9",
+     "Leave pay decision (58/09) čl. 1–6",
+     "Extended status decision (58/09, 31/10, 6/12) čl. 1–6",
+     "Repeal decision (37/17) čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "Every condition and reference read. The extended status decision is repealed, not a dead rule in force; the gap it leaves in the law is BIH-2519.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Transport decision (72/17, 61/22, 41/26) čl. 1–12",
+     "Jubilee decision (58/09, 65/10) čl. 1–6",
+     "Death support decision (38/09) čl. 1–10",
+     "Illness support decision (67/09) čl. 1–11",
+     "Training decision (77/09) čl. 1–8",
+     "Overtime decision (4/09) čl. 1–9",
+     "Leave pay decision (58/09) čl. 1–6",
+     "Extended status decision (58/09, 31/10, 6/12) čl. 1–6",
+     "Repeal decision (37/17) čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "Every duty with a time limit read: payment within five days of the request (death, illness), the forms within ten days of the adoption (transport). The confirmations of other institutions that the illness decision asks for within the five days are tight, not impossible.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Transport decision (72/17, 61/22, 41/26) čl. 1–12",
+     "Jubilee decision (58/09, 65/10) čl. 1–6",
+     "Death support decision (38/09) čl. 1–10",
+     "Illness support decision (67/09) čl. 1–11",
+     "Training decision (77/09) čl. 1–8",
+     "Overtime decision (4/09) čl. 1–9",
+     "Leave pay decision (58/09) čl. 1–6",
+     "Extended status decision (58/09, 31/10, 6/12) čl. 1–6",
+     "Repeal decision (37/17) čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "The transport decision defines six terms, none by itself; the family and the household are defined by closed lists; the pay law's circles are those recorded in MH-1859.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-smrti-zaposlenog-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-teske-povrede-na-radu-zaposlenog-teske-bolesti-i-invalidnosti-zaposlenog-ili-clana-njegove-uze-porodice-i-smrti-clana-uze-porodice-zaposlenog corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-godisnji-odmor-i-placeno-odsustvo-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-obrazovanje-i-strucno-usavrsavanje-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prekovremeni-rad-rad-u-neradne-dane-nocni-rad-i-rad-u-dane-drzavnih-praznika-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-novcanu-naknadu-na-osnovu-jubilarnih-nagrada-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-stavljanju-van-snage-odluke-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-visini-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prijevoz-na-posao-i-prijevoz-s-posla-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Transport decision (72/17, 61/22, 41/26) čl. 1–12",
+     "Jubilee decision (58/09, 65/10) čl. 1–6",
+     "Death support decision (38/09) čl. 1–10",
+     "Illness support decision (67/09) čl. 1–11",
+     "Training decision (77/09) čl. 1–8",
+     "Overtime decision (4/09) čl. 1–9",
+     "Leave pay decision (58/09) čl. 1–6",
+     "Extended status decision (58/09, 31/10, 6/12) čl. 1–6",
+     "Repeal decision (37/17) čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "Read against what the law leaves to each decision (čl. 31, 36 st. 3, 41 st. 2, 42 st. 3, 43 st. 2, 44, 45 st. 2). The question of BIH-2519 was completed: its bylaw is repealed and not replaced.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Overtime decision čl. 2, 6, 7",
+     "Illness support decision čl. 6, 8",
+     "Transport decision čl. 3, 12",
+     "Repeal decision čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "The provisions of the law used (čl. 36, 42) read the same in 50/08 as now; each amendment of the transport and jubilee decisions is dated; the repeal works back to the entry into force of 16/16. No conflict comes from the dates."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Transport decision čl. 6 st. 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1891-state-allowance-bylaws.md"
+    ],
+    "note": "No body whose composition two rules set together."
+   }
+  ]
+ }
+}

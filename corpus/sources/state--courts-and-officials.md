@@ -108,7 +108,7 @@ Eight decisions of the Council of Ministers in `corpus/state/`, built by `script
 
 - **Finding aid**: the ministry's page 'Podzakonski akti' (mft.gov.ba, snapshots of 2021 to 2026 in the Wayback Machine) lists the bylaws under the pay law with their issues and gives most texts.
 - **Not free**: the texts of 19/09, 58/09 and 66/09 on sluzbenilist.ba ask for a subscriber's login; not used.
-- **Not ingested here** (texts found or listed on the ministry's page): transport, jubilee awards, death and illness support, training, overtime (MH-1891), leave pay, the base for embassies.
+- **Not ingested here** (texts found or listed on the ministry's page): the base for embassies.
 
 ## Bylaws on allowances and rewards in the institutions (MH-1890)
 
@@ -121,6 +121,20 @@ Twelve decisions of the Council of Ministers in `corpus/state/`, built by `scrip
 
 - **Replaced**: 47/25 ended the meal decision of 42/12 (28/19, 60/22); 6/26 ended the sick pay decision of 58/09 from 1. 10. 2025.
 - **Not ingested**: the per diem amounts (32/07 with 6/12, 42/12, 52/24; the ministry's page has an unofficial text to 42/12, with a table of 149 countries); the holiday allowance of 2023 and before (24/23: 450,00 KM), spent.
+
+## Allowance bylaws under the state pay law (MH-1891)
+
+Nine decisions of the Council of Ministers in `corpus/state/`, built by `scripts/corpus/state_benefit_bylaws.py` (`--offline` once the files are fetched). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Transport 72/17, 61/22, 41/26; repeal 37/17; jubilee amendment 65/10 | act pages of sluzbenilist.ba, free | The text; the amendments are in `scripts/corpus/amendments/` |
+| Jubilee, leave pay (58/09), extended status (58/09, 31/10, 6/12), death (38/09), illness (67/09), training (77/09) | mft.gov.ba, PDF copies, Wayback Machine | The text |
+| Overtime (4/09) | mft.gov.ba, scan, Wayback Machine | Transcribed by eye in `scripts/corpus/transcribed/`, tied to the hash of the scan |
+
+- **Not free**: the texts of 2009 on sluzbenilist.ba ask for a subscriber's login; not used.
+- **Not extracted**: the two tables of transport amounts (images on the act pages of 41/26 and 54/26).
+- **Seen in the act lists, not ingested**: use of annual leave 65/19, 12/20, 16/20; pay during a work stoppage 53/12.
 
 ## Collective agreement for the institutions of BiH (MH-1892)
 
