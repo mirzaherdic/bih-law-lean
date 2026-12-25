@@ -42,6 +42,11 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   organisation (…)`. The list of a law's bodies is a `definition` with `count`. Items '1)' inside a lettered item (čl. 25) are norms on
   the letter, '(item N))' in the action. čl. 4 and 12 carry 'as replaced by 11/19 …'.
 
+- Kanton Sarajevo law on the ministries and other administrative bodies (MH-2052, 40/22; Bosnian) follows the block of MH-1371: one `competence` norm per
+  area, also where the areas are separated by commas, the body by name as addressee. Lists a), b) have `tač.` ids and a norm for the lead-in; an item with several tasks has
+  `.2`, `.3`. A body within a ministry ('u sastavu') and a legal person are `definition` norms on that body. An inspection of čl. 20 st. (2) that is made up of others names
+  them in the action, with `count`. The residual clause of čl. 7 is a norm of its own. Value key: `canton_capital_share_percent_over` (čl. 24 d)).
+
 - Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08
   with 4/09, 20/13, 10/17, 26/24; Croatian) use `attorney's office (pravobraniteljstvo)`, `cantonal attorney's office (Županijsko
   pravobraniteljstvo)`, `city or municipal attorney's office (…)`, `attorney (pravobranitelj)`, `deputy attorney (zamjenik
