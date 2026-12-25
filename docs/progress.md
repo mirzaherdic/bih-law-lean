@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1434 · Cross-check: BIH-1569 (census of 1991 or the last one) and BIH-1570 (federal appointments law shut out) in Zapadnohercegovački kanton certified; BIH-1574 (attorneys teaching) stays a candidate: the conflict falls if čl. 36 bans only what the rulebook names
 - 2026-12-25 · MH-1427 · State rulebooks on evidence for naturalisation, citizenship records (7/14), persons of special benefit (67/09) and the Uputstvo on the central record (27/00) searched; 12 candidates (BIH-2349 to 2360)
 - 2026-12-25 · MH-1433 · BIH-1568 (Ustav ŽZH čl. 79a vs Ustav BiH čl. III st. 3 tač. b) proved once, with the reach of the protective measures an open term and controls for the narrow reading
 - 2026-12-25 · MH-1432 · BIH-1563 to BIH-1567 (constitution of Zapadnohercegovački kanton against the FBiH Constitution, the criminal procedure law and the state election law) cross-checked and certified; replacements of deputies (čl. 21 st. 5 vs čl. 13.6 st. 1) proved too
