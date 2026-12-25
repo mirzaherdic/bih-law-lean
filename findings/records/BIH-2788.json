@@ -1,0 +1,54 @@
+{
+  "title": "Ammunition for an air weapon of category D in Zeničko-dobojski kanton: may be acquired on a certificate of report (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 11a st. 2), which the law does not provide for such weapons",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 11a st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Municija za oružje iz kategorije C i vazdušno oružje iz kategorije D može se nabavljati na osnovu potvrde o prijavi."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 6b st. 1 tač. d",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Dozvoljeno oružje za koje nije potrebno odobrenje niti prijava nadležnoj policijskoj stanici:"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 16 st. 5",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Za prijavljeno oružje iz stava (1) ovog člana nadležna policijska stanica izdaje potvrdu o prijavi oružja koja o tome vodi odgovarajuću evidenciju."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 16 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Fizička i pravna lica mogu bez odobrenja nabavljati i držati oružje kategorije C, električne paralizatore i sprejeve za omamljivanje iz kategorije D."
+    }
+  ],
+  "explanation": "Who: the owner of a weak air rifle who buys pellets, and the dealer. Čl. 11a st. 2 lets the ammunition be acquired on a certificate of report. The police issue that certificate for reported weapons of čl. 16 st. 1: category C, stun guns and sprays. Air weapons of category D are not among them, and čl. 6b st. 1 tač. d says they need no report. So the half of st. 2 on category D air weapons has no case, and read as the only way to buy pellets it would close the way it means to open. The claim is limited to that half; for category C the rule works. Doubts: a station might issue a certificate to an owner who reports of their own accord, though no provision gives a basis for it; an air weapon that is in both categories (the finding of the same issue on čl. 6a) would have a certificate as category C: read 'iz kategorije D' as the weapons not in C. Čl. 6 st. 2 says that ammunition for air weapons is not a weapon.",
+  "found_in": "MH-1650",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "vazdušno oružje iz kategorije D može se nabavljati na osnovu potvrde o prijavi",
+    "why_unsatisfiable": "the certificate of report is issued only for the weapons of čl. 16 st. 1 (category C, stun guns, sprays); category D air weapons are not among them and need no report (čl. 6b st. 1 tač. d)"
+  },
+  "id": "BIH-2788"
+}

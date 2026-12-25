@@ -1,0 +1,226 @@
+{
+ "issue": "MH-1650",
+ "kind": "sweep",
+ "title": "Find candidates: weapons laws of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton, within themselves and against the FBiH Krivični zakon, criminal procedure, misdemeanour and administrative procedure laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona",
+   "fingerprint": "4ef8fa3ef2f3deeb79e1a5ddecd6b8f9e521c9714b63816d7f687922cae74286",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+   "fingerprint": "b0ee85eef5c62d0d7f4cc22e81fa7e0c2706a45e96419d4a990089b0fcaf0d13",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-oruzju-i-municiji",
+   "fingerprint": "f6b83f5f609e5ff69b0a67ab7160b18ca111836330a86fd54f058f0d0de8b9b1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "Every article of the three acts read, with definitions and transitional articles; each act compared within itself, with the offences with weapons in its canton's public order law, and with the federal articles listed in the leads file. The public order laws within themselves are MH-1651. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2776",
+     "BIH-2777",
+     "BIH-2778",
+     "BIH-2779",
+     "BIH-2780",
+     "BIH-2781",
+     "BIH-2782",
+     "BIH-2783",
+     "BIH-2784",
+     "BIH-2785",
+     "BIH-2786",
+     "BIH-2787",
+     "BIH-2789",
+     "BIH-2790"
+    ],
+    "related": [
+     "BIH-1779",
+     "BIH-1773",
+     "BIH-0096"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 6",
+     "ZDK čl. 6a, 6b",
+     "TK čl. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "The categories of weapons (USK čl. 6, ZDK čl. 6a, TK čl. 7) sort by many technical features and residual items ('osim onog navedenog'), and no schedule was written for them. Not searched with the tool; read by hand under semantic, which gave the TK item listed in two categories and the ZDK air weapon."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. 7–93",
+     "ZDK čl. 7–65",
+     "TK čl. 8–91"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "The other categories (natural or legal person, kind of document, body) are each sorted by one provision; the points of the penal articles name different breaches, and the repeated ones were compared by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. 6",
+     "ZDK čl. 6a, 6b",
+     "TK čl. 5, 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "Joules, metres per second, newtons, volts, millimetres and rounds of a magazine are not units run.py takes. Read by hand: ZDK air weapons overlap (semantic); a TK stun gun of exactly 10.000 volts is in no class (leads file)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. 7–93",
+     "ZDK čl. 7–65",
+     "TK čl. 8–91"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "Ages, time limits and fine ranges: each number is the single condition of one rule, or the outcome (a fine range), not a threshold by which two rules sort the same case."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "Every condition and in-text reference read. References to provisions that do not exist are lint and are named in the notes on the acts.",
+    "findings": [
+     "BIH-2788"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "Every duty with a time limit or a document read with what makes it possible: each can be met. The transitional periods run from the entry into force of the act that wrote them.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "definitions.py: 70 (USK), 40 (ZDK) and 68 (TK) definitions, no pair of one term in one scope. The circles all pass through 'oružje': genus and species, or the ordinary word used inside a definition (the USK classes no_meaning? are a negated mention of ammunition, a sight or a firearm that is no longer usable, not a definition by its own negation). Read by hand: harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona",
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-oruzju-i-municiji"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "The express domains (USK čl. 1, ZDK čl. 1, TK čl. 1) read against the provisions, with the FBiH Zakon o upravnom postupku as subsidiary law. Missing sanctions and the 10.000 volt case are silence, not a case of an express domain without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "One version of each act is in corpus/, the amending laws applied. Pairs that depend on an amendment (TK čl. 74 and 76, 10/26; ZDK čl. 11a, 13/18) govern together after it. The hand-in rules have no end date; the registration periods (USK čl. 81 st. 3, TK čl. 81 st. 3) are over and are no part of a finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK weapons čl. 1–93 (all)",
+     "ZDK weapons čl. 1–65 (all)",
+     "TK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1650-weapons-three-cantons.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Air weapon of 4,5 mm with a muzzle energy of 10,5 J or more but a projectile slower than 200 m/s in Zeničko-dobojski kanton: category D, free of approval and report (čl. 6a category D item 1, čl. 6b st. 1 tač. d) vs category C, not to be held or carried without a certificate of report (čl. 6a category C item 5, čl. 6b st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 6b st. 1 tač. d",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Dozvoljeno oružje za koje nije potrebno odobrenje niti prijava nadležnoj policijskoj stanici: … vazdušno oružje čija je kinetička energija manja od 10,5J ili je brzina projektila manja od 200m/s i kalibra 4.5 mm i manjeg"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 6a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "vazdušno oružje čija je kinetička energija 10,5J ili veća ili je brzina projektila 200m/s ili veća i kalibra većeg od 4,5mm"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 6b st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Zabranjeno je držanje ili nošenje oružja kategorije C, električnih paralizatora i sprejeva za omamljivanje iz kategorije D bez odgovarajuće potvrde o prijavi oružja."
+    }
+  ],
+  "explanation": "Who: an adult who owns an air rifle, and the police. The two classes are written with 'ili' on both sides, so they overlap instead of dividing the field. Witness: a 4,5 mm air rifle that shoots a heavy pellet of 0,85 g at 190 m/s, about 15 J. Its energy is 10,5 J or more, so it is category C, which may not be held without a certificate and must be reported within eight days (čl. 16 st. 2). Its projectile is slower than 200 m/s and its calibre is 4,5 mm, so it is category D, for which čl. 6b st. 1 tač. d needs neither approval nor report. The reading rests on how 'ili' and 'i' group: 'energy, or (speed and calibre)' in both items. On the other grouping, '(energy or speed) and calibre', the calibre divides the two classes and nothing overlaps, but a powerful 4,5 mm rifle (20 J, 250 m/s) then falls in neither; prove it as a control. Neither class is narrower than the other. The USK law puts all air weapons in category C; the TK law writes the calibre of category C with 'ili' (čl. 7 tač. c item 5).",
+  "found_in": "MH-1650",
+  "found_at": "2026-12-25",
+  "id": "BIH-2787"
+}

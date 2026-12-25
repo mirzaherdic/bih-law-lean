@@ -1,0 +1,58 @@
+{
+  "title": "Acquiring or selling a larger quantity of category B firearms in Unsko-sanski kanton: prison up to three years (Zakon o oružju i municiji čl. 73 st. 1 tač. a and b) vs one to ten years (FBiH Krivični zakon čl. 371 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/21, 16/22",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=542",
+      "quote": "Kaznom zatvora do tri godine kaznit će se za krivično djelo:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/21, 16/22",
+      "article": "čl. 73 st. 1 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=542",
+      "quote": "ko bez važeće isprave o oružju nabavi, posjeduje, drži ili nosi vatreno oružje, bitne dijelove ili municiju za oružje kategorije B"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 15/21, 16/22",
+      "article": "čl. 73 st. 1 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=542",
+      "quote": "ko proda vatreno oružje ili posreduje u trgovini oružjem, bitnim dijelovima ili municijom kategorije B fizičkom ili pravnom licu koje nema odobrenje za nabavljanje i posjedovanje tog oružja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko učini krivično djelo iz stava 1. ovog člana u odnosu na veću količinu vatrenog oružja, municije ili eksplozivnih materija, kaznit će se kaznom zatvora od jedne do deset godina."
+    }
+  ],
+  "explanation": "Who: the criminal court and a person who buys forty pistols without a document. The cantonal provision makes no difference by quantity, so its ceiling of three years covers the case; KZ čl. 371 st. 2 sets one to ten years for a larger quantity. Witness: a sentence of five years, allowed by the KZ and above the cantonal ceiling (or six months, allowed by the canton and below the KZ minimum). Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation (KZ čl. 50 and 51) is left out by a witness without mitigating circumstances. Doubts: the larger quantity may be a harm the cantonal description leaves out, which would make two offences; 'veća količina' is an open term for the court, so the proof needs it as a hypothesis or a witness no court could doubt. The rule that a special offence displaces the whole article with its graver paragraphs (BIH-2244, BIH-2261) was decided within one act and does not order a cantonal and a federal law. For an ordinary quantity the two bands are the same and nothing collides. The same question arises for ZDK čl. 52 and 53 and TK čl. 73 (named in the findings on those laws).",
+  "found_in": "MH-1650",
+  "found_at": "2026-12-25",
+  "id": "BIH-2781"
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Owner in Tuzlanski kanton who does not ask in time for the replacement of a weapon document issued under earlier rules: fine of 1.000–1.500 KM (Zakon o oružju i municiji čl. 74 st. 1 tač. u) vs 200–500 KM (čl. 76 st. 1 item п, from 10/26)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 74 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Novčanom kaznom od 1.000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 74 st. 1 tač. u",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "ne podnese zahtjev za zamjenu isprava o oružju do isteka roka naznačenog u ispravi (članak 83.)"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 76 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Novčanom kaznom od 200,00 KM do 500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 76 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon-oruzje-mun/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20oruzju%20i%20municiji%20TK%20Sluzbene%20novine%2010%2026.pdf",
+      "quote": "прије датума истека важности исправе о оружју не поднесе захтјев за замјену исправе о оружју (члан 83. став (7))."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 83 st. 2",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Vlasnik oružja, za koje su izdate isprave o oružju iz stavka (1) ovog članka, dužan je prije isteka roka važenja isprava o oružju podnijeti zahtjev za izdavanje oružnog lista."
+    }
+  ],
+  "explanation": "Who: the police or the misdemeanour court and a natural person whose old weapon licence expires without a request for a new one. Both points punish the breach of one duty, čl. 83 st. 2, by the same omission, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act') and both ranges bound the one fine. They have no amount in common. Tač. u also brings obligatory confiscation (čl. 74 st. 2); item п does not (čl. 76 st. 2 leaves it out). Neither point is narrower: both speak of the document's expiry date and cite čl. 83 (tač. u the whole article, item п st. 7, the misdemeanour order for the same omission). Item п was put in čl. 76 by 10/26 and tač. u was left; within one consolidated act the later amendment is no lex posterior. Doubts: that 10/26 meant item п to replace tač. u; čl. 25 st. 1 now gives new documents permanent validity, so both points concern only documents of earlier rules. If there were two misdemeanours nothing would collide (control). A mitigated fine (Zakon o prekršajima čl. 19) can go below 1.000 KM: take a witness without mitigating circumstances.",
+  "found_in": "MH-1650",
+  "found_at": "2026-12-25",
+  "id": "BIH-2784"
+}

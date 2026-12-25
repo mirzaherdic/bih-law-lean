@@ -1,0 +1,49 @@
+{
+  "title": "Acquiring a category B firearm without a document in Tuzlanski kanton: prison of at least three months (Zakon o oružju i municiji čl. 73 st. 1 tač. c) vs prison up to three years with the general minimum of 30 days (FBiH Krivični zakon čl. 371 st. 1, čl. 43 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 73 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Kaznom zatvora od tri mjeseca do tri godine kaznit će se za kazneno djelo:"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 73 st. 1 tač. c",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "ko bez važeće isprave o oružju nabavi, posjeduje, drži ili nosi vatreno oružje, bitne dijelove ili municiju za oružje kategorije B"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 43 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
+    }
+  ],
+  "explanation": "Who: the criminal court and a person who buys a pistol without the approval of čl. 10. That is 'neovlašćeno … nabavi vatreno oružje' under the KZ and 'bez važeće isprave o oružju nabavi' under the cantonal law. Witness: a sentence of two months. The KZ allows it, the cantonal law allows nothing below three months. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation (KZ čl. 50 and 51) is left out by a witness without mitigating circumstances. The same holds for selling to a buyer without an approval (čl. 73 st. 1 tač. f). Only acquiring, selling and altering overlap: the KZ does not punish merely holding a weapon that citizens may acquire. For a larger quantity the KZ goes further apart: one to ten years (čl. 371 st. 2) against the canton's three years at most.",
+  "found_in": "MH-1650",
+  "found_at": "2026-12-25",
+  "id": "BIH-2779"
+}
