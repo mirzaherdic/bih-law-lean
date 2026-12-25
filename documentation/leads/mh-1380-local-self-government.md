@@ -39,6 +39,18 @@ governs nothing since then, so its pair with 49/06 is settled by an express clau
 
 None in the ŽP law: it repeats 49/06 nearly word for word.
 
+## Outcome of batch 1 (MH-1407)
+
+| Id | Outcome | Decided by |
+|---|---|---|
+| BIH-1958, 1959 | proved | 49/06 čl. 19 leaves nothing to cantonal law; the cantonal list of members is complete (11/17 struck the experts from it) |
+| BIH-1966 | proved, for a unit outside the association | 'čine' says of whom the body consists |
+| BIH-1960 | rejected | the FBiH budget law čl. 35 st. 4, 38 has the cantonal rule's words and, by its čl. 105, prevails over 49/06 čl. 18 st. 2 where they differ |
+| BIH-1961 | rejected | the ŽZH budget law (čl. 35 st. 2, 38, 102) is later than čl. 26a and prevails over it, with the federal rule |
+| BIH-1962, 1963 | proved, since 7/25 | 'Vlada' applied 'shodno' is the mayor. Until 7/25 čl. 35 st. 2 said 'Parlament', in a municipality the council, and the laws agreed; čl. 35a and 35b made the mayor of Mostar an exception to that |
+
+BIH-1974 (ZDK) and BIH-2276 (Kanton 10) are the same question as BIH-1962 and 1963: look first for a cantonal budget law with a clause like the ŽZH čl. 102.
+
 ## The leads of the issue and of the extractions
 
 | Lead | Disposition | Reason |

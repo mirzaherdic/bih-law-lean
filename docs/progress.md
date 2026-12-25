@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1407 · Municipal budgets in the cantonal laws on local self-government: BIH-1958, 1959, 1966 (arbitration body) and BIH-1962, 1963 (who decides on temporary financing, since 7/25) proved; BIH-1960, 1961 rejected with theorems (budget laws čl. 105 and čl. 102 prevail)
 - 2026-12-25 · MH-1411 · Cross-check of BIH-1532 and BIH-1533 (Kanton 10 labour law against the FBiH law on representativeness): both certified, conditional on the open term of K10 čl. 1, which the blind modules had decided and now leave open
 - 2026-12-25 · MH-1410 · Cross-check of BIH-1520, BIH-1526, BIH-1527 (sick pay under the pay laws of Bosansko-podrinjski kanton and Županija Posavska vs the FBiH health insurance law): all certified.
 - 2026-12-25 · MH-1409 · Cross-check of BIH-1528, 1529, 1530, 1531 (Kanton 10 labour law vs FBiH law on representativeness): all four certified, conditional on the open term of K10 čl. 1 (whether the federal special law is a 'drugi zakon'); the blind modules lacked that term and were corrected after the comparison

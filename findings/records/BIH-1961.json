@@ -3,7 +3,7 @@
   "title": "Decision on a municipality's temporary financing in Zapadnohercegovački kanton: taken by the municipal council (ŽZH Zakon o lokalnoj samoupravi čl. 26a) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38; ŽZH Zakon o proračunima čl. 35 st. 2 with čl. 38)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). The cantonal rule is the second, unnumbered paragraph of čl. 26a. Witness: on 15 December the budget of a municipality for the next year is not adopted and the decision on temporary financing is due. The law on local self-government has the council take it, the mayor only if the council has not by 31 December; the two budget laws have the executive take it. The reading this rests on: applied 'shodno' to a municipality, 'Vlada' is the mayor, the executive organ (49/06 čl. 14), as 'Parlament' is the council; čl. 2 item 38 of the federal law pairs the minister of finance with the mayor in the same way. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Within the canton the budget law (30/20) is later and the law on local self-government narrower, so those two point opposite ways. Doubt: 'shodno' may leave the organ to the law on local self-government; then there is no conflict.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1961",
+    "theorem": "BihLaw.Findings.Bih1961.not_genuine"
+  },
+  "rejected_reason": "The canton's own later law has already put čl. 26a aside, proved in Lean (MH-1407): BihLaw.Findings.Bih1961.not_genuine. The cantonal budget law (30/20, čl. 35 st. 2 as amended by 12/25) has the same rule as the federal one, applies it to municipalities (čl. 38), and says in čl. 102 that it is applied where another law is contrary to it. It is later than čl. 26a (18/11) and of the same order and rank, so within the canton the pair is settled (settled_within_canton) and the rule applied there is the federal one (applied_rule_agrees). 'Shodno' is read as in BIH-1962 and 1963, whose cantons have no such law in the corpus: 'Vlada' is the mayor. If it left the organ open, nothing would collide either (no_collision_if_organ_left_open). Without čl. 102 the conflict would stand (conflict_without_102)."
 }
