@@ -20,3 +20,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   list of definitions printed with dashes gives one norm per term.
 - Penal provisions (MH-1629): one `prohibition` per item with the fine of the lead-in; the provision in brackets after the offence goes into `refs` as
   printed, also where it seems to name the wrong one (say so in the leads, not in the norm).
+- Water laws (MH-1631, the FBiH Zakon o vodama 70/06) use the addressees above and: `water agency` (agencija za vode, also printed "agencija za vodno
+  područje"), `body competent for issuing water acts` (the agency, the cantonal ministry or the municipal body of čl. 139), `Federal Ministry` and `Federal
+  Minister` (here of agriculture, water management and forestry), `federal minister competent for the environment`, `cantonal ministry competent for waters`,
+  `owner or user of a water facility`, `owner or user of land`, `federal water inspector`, `advisory council of the water area`, `body preparing the water
+  management plan`. The three water acts are `preliminary water consent` (prethodna vodna saglasnost), `water consent` (vodna saglasnost) and `water permit`
+  (vodna dozvola). "Allowed only if" is a `prohibition` with the condition in `action`.
+- Water laws, value keys (MH-1631): distances an activity must keep `distance_m_min` (with the reference point in `action`; several distances in one item get
+  names of their own, `well_distance_outer_toe_m_min`), limits of competence `abstraction_l_per_s_min_exclusive` / `abstraction_l_per_s_max`,
+  `inhabitants_min_exclusive` / `inhabitants_max`, `power_mw_min_exclusive` / `power_mw_max`, shares of a charge `…_share_percent`, `rate_percent`,
+  `inactivity_years` (non-use that ends a right), `deadline_year` (a calendar year), `deadline_years_before`, `meetings_per_year_min`, `member_count`, `term_years`.
+- Lists printed "1." have no `tač.` form: one norm per item on the paragraph, in the printed order (`.2` is item 2 only where the lead-in has no norm of its own).
