@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1417 · Cross-check of BIH-1507, 1508, 1509, 1510 and 1512 (Zapadnohercegovački kanton Zakon o inspekcijama against the FBiH Zakon o inspekcijama and Zakon o prekršajima): all five certified, BIH-1509 on the open term 'osnovana sumnja'. The blind modules were built before the first ones were opened but, by a slip, committed after, unchanged.
 - 2026-12-25 · MH-1418 · Cross-check of BIH-1536 and BIH-1537: both proved again independently and certified
 - 2026-12-25 · MH-1735 · Rules of procedure of the Constitutional Court of FBiH (40/10, 18/16) ingested, 198 norms; candidates BIH-2306 to 2313; 26/23, 37/24, 98/25 not found (MH-1750); certify batch MH-1749
 - 2026-12-25 · MH-1414 · State law on citizenship of BiH (22/16) and guarantee rulebook (7/14) searched within themselves and against the FBiH citizenship law and rulebook: 23 candidates (BIH-2317 to 2339); the doubts of BIH-1936 and 1942 settled (MH-1401, MH-1402)

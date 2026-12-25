@@ -3,7 +3,7 @@
   "title": "Reports and plans of city and municipal inspections in Zapadnohercegovački kanton: the 'legal person' that does not submit them shall be fined 2,000–15,000 KM (Zakon o inspekcijama čl. 177 st. 4) vs a city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
     }
   ],
-  "explanation": "Found in MH-1036; formalized and proved in MH-1063 (BihLaw.Findings.Bih1512.conflict); awaits the cross-check. Addressee: the court or authority that decides on the misdemeanour. The duties of čl. 173 and 173a bind only city and municipal inspection bodies, and čl. 2 tač. i defines the inspection body as the unit of local self-government itself, which is a legal person (FBiH Zakon o principima lokalne samouprave čl. 6; the canton's Zakon o lokalnoj samoupravi čl. 4). Witness: a municipality with its own inspectors sends no monthly report. The cantonal law says the legal person shall be fined; the only legal person bound is the municipality, which the federal law says cannot be liable. The federal law covers misdemeanours laid down by cantonal laws (čl. 12 st. 1, čl. 15 st. 1). The fine of the responsible person (čl. 177 st. 5) is not affected. Doubts: (1) a city or municipal inspection body that is a legal person of its own would not be exempt (no_collision_separate_body), but the definition of čl. 2 knows none; (2) the defect may also be described as a rule that can never lawfully apply. Priority: Zakon o prekršajima čl. 113 st. 2 says that law applies where other laws in the Federation contradict it; across legal orders this shows the cantonal provision to be unlawful and does not settle the pair (docs/method/conflicts.md). It does not turn on whether part VII of the federal law on inspections binds cantonal inspectors. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke (4/09 with 12/25 applied by the project, no official consolidation); corpus/fbih/zakon-o-prekrsajima.",
+  "explanation": "Found in MH-1036; formalized and proved in MH-1063 (BihLaw.Findings.Bih1512.conflict). Addressee: the court or authority that decides on the misdemeanour. The duties of čl. 173 and 173a bind only city and municipal inspection bodies, and čl. 2 tač. i defines the inspection body as the unit of local self-government itself, which is a legal person (FBiH Zakon o principima lokalne samouprave čl. 6; the canton's Zakon o lokalnoj samoupravi čl. 4). Witness: a municipality with its own inspectors sends no monthly report. The cantonal law says the legal person shall be fined; the only legal person bound is the municipality, which the federal law says cannot be liable. The federal law covers misdemeanours laid down by cantonal laws (čl. 12 st. 1, čl. 15 st. 1). The fine of the responsible person (čl. 177 st. 5) is not affected. Doubts: (1) a city or municipal inspection body that is a legal person of its own would not be exempt (no_collision_separate_body), but the definition of čl. 2 knows none; (2) the defect may also be described as a rule that can never lawfully apply. Priority: Zakon o prekršajima čl. 113 st. 2 says that law applies where other laws in the Federation contradict it; across legal orders this shows the cantonal provision to be unlawful and does not settle the pair (docs/method/conflicts.md). It does not turn on whether part VII of the federal law on inspections binds cantonal inspectors. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke (4/09 with 12/25 applied by the project, no official consolidation); corpus/fbih/zakon-o-prekrsajima. Cross-check (MH-1417, BihLaw.Findings.Bih1512CrossCheck.conflict, GenuineConflict), written and built from the claim and the articles before the first module and this explanation were opened; by a slip it was committed only after they had been opened, unchanged since that build (noted in the commit message). It proves the same conflict on the same witness situation. Same reading, reached independently: the only legal person bound by čl. 173 is the city or municipality (čl. 2 tač. i; legal personality under čl. 4 of the canton's law on local self-government), and a fine presupposes liability. Differences, none removing the clash: the second formalizes only the regular reports of item a, the first also items b and c; the second adds as conditions that the inspections carry out cantonal laws and that the omission is culpable and not time-barred, and records Zakon o prekršajima čl. 113 st. 2 as an overriding clause, which orders norms only within one legal order; the first adds the control for a separate legal person. The second proves that the cantonal rule collides wherever it governs (always_collides).",
   "found_in": "MH-1036",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1512",
-    "theorem": "BihLaw.Findings.Bih1512.conflict"
+    "theorem": "BihLaw.Findings.Bih1512.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1512CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1512CrossCheck.conflict",
+      "issue": "MH-1417"
+    }
   }
 }
