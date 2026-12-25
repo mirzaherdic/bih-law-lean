@@ -2251,9 +2251,11 @@ import BihLaw.Findings.Bih1842
 import BihLaw.Findings.Bih1843
 import BihLaw.Findings.Bih1845
 import BihLaw.Findings.Bih1846
+import BihLaw.Findings.Bih1846CrossCheck
 import BihLaw.Findings.Bih1847
 import BihLaw.Findings.Bih1848
 import BihLaw.Findings.Bih1849
+import BihLaw.Findings.Bih1849CrossCheck
 import BihLaw.Findings.Bih1850
 import BihLaw.Findings.Bih1851
 import BihLaw.Findings.Bih1852
