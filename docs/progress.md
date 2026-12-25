@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1699 · BIH-2272 to 2276 proved once (Kanton 10 law on local self-government: who elects, dismisses and stands in for the mayor, councillors' term, temporary financing); cross-check filed, BIH-2277 left to its own issue
 - 2026-12-25 · MH-1698 · Cross-check of BIH-1831 (firearm against a fleeing vessel, FBiH police officials law): both modules prove the conflict on one reading of čl. 28 st. 2 and lex specialis on the other; stays a candidate (rule of MH-1483)
 - 2026-12-25 · MH-1688 · Disciplinary dismissal of employees while an appeal against the head's decision is pending, vs the FBiH Zakon o namještenicima čl. 71 st. 4: BIH-2269 (USK) proved, and the same pair recorded and proved in Posavina, Kanton 10 and ŽZH (BIH-3016 to 3018). Each cantonal law gives an appeal against that decision apart from the one against the penalty.
 - 2026-12-25 · MH-1695 · Cross-check of BIH-1809, 1810, 1811 (Ustav HNK čl. 24, 49 vs Ustav FBiH čl. V.5, V.8, the election law and the Zakon o Vladi HNK): second formalizations made blind prove all three; certified
