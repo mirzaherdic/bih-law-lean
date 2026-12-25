@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2388",
+  "title": "Temporary connection of a building without a building permit, other than a household or a consumer up to 50 kW: may be made (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs needs a use permit, by the same procedure as a permanent connection (čl. 78 st. 3, čl. 77 st. 2 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Privremeno priključenje iz stava (2) ovog člana se vrši po istoj proceduri koja se provodi za postupak trajnog priključenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 77 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Ispravnosti instalacija korisnika distributivnog sistema iz stava (1) ovog člana potvrđuje se dostavljanjem:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 77 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "odobrenja za upotrebu za ostale objekte"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 71 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "ako je građevina izgrađena bez odobrenja za građenje"
+    }
+  ],
+  "explanation": "Situation: a workshop of 80 kW built without a building permit, in an ongoing legalisation procedure (čl. 78 st. 2 tač. b); the owner has the municipality's certificate. Čl. 78 st. 2 allows the distribution system operator to connect it temporarily. St. 3 sends that connection through the same procedure as a permanent one, and in that procedure čl. 77 st. 2 tač. b asks for the use permit of every building that is not a household or other consumption up to 50 kW (repeated in the Opšti uslovi čl. 42 st. 1 tač. c and čl. 44 st. 3). A building without a building permit cannot have a use permit: the planning laws refuse it (FBiH planning law čl. 71 st. 1 tač. 1 for buildings within federal competence; the cantonal laws likewise, e.g. ZDK čl. 139 st. 1 tač. a). So the permission of st. 2, which is not limited to households, is withheld by st. 3 for these buildings. Priority: one act and one enactment; čl. 78 st. 2 is special as to buildings without a permit, but st. 3 of the same article expressly brings the general procedure in. Doubts: (1) 'procedura' may mean only the steps (application, consent, contract), not the proof of čl. 77 st. 2; then nothing collides; (2) st. 2 may be read as putting the certificate in the place of the use permit. A certifier should decide on these two readings first. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

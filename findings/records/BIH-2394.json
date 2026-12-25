@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2394",
+  "title": "Temporary connection of an inhabited dwelling built without a building permit to the electricity distribution network in Bosansko-podrinjski kanton: may be made because it is inhabited (BPK Zakon o prostornom uređenju i građenju čl. 118a st. 2 tač. b) vs not allowed outside the two federal cases (FBiH Zakon o električnoj energiji čl. 78 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 118a st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "Izuzetno od stava (1) ovog člana, Operator distributivnog sistema može izvršiti privremeno priključenje bespravno izgrađenih objekata na distributivnu mrežu, uz pisanu saglasnost organa uprave nadležnog za izdavanje građevinske dozvole, u slijedećim slučajevima:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 118a st. 2 tač. b",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "ako je izgrađeni stambeni objekat useljen ili"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje nije dozvoljeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako je izgrađeni objekat u postupku legalizacije"
+    }
+  ],
+  "explanation": "Situation: a family lives in a house in Goražde built without a building permit; the area has a planning document and no legalisation procedure is under way; the competent body gave its written consent. The canton's law allows the distribution system operator to connect the house temporarily, because the dwelling is inhabited (tač. b, one of three alternative cases joined by 'ili'). The federal law forbids connecting a building without a permit (čl. 78 st. 1) and excepts only two cases, the area without planning documents and the building in legalisation; an inhabited dwelling is not one of them. The Opšti uslovi čl. 44 repeat the federal rule. Priority: two legal orders, no clause by which either yields; the federal law is later (2023; čl. 118a comes from 16/13) and may prevail, which names the norm to apply but does not settle the conflict (docs/method/conflicts.md). Doubts: (1) the operator can keep both by refusing; the conflict is between a permission and a prohibition; (2) the owner may start legalisation until 31. 12. 2027 (čl. 188), after which the federal tač. b applies; the finding is about the time before. The cases of tač. a and c agree with the federal law. Related: BIH-0770. Texts: corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju, corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

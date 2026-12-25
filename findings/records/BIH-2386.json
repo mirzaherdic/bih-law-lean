@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2386",
+  "title": "Cut-off for a customer who has not concluded the reserve supply contract: the reserve supplier may demand it eight days after reserve supply began (FBiH Opšti uslovi čl. 6 st. 2 tač. a) vs only when eight days from receipt of the contract have passed (Zakon o električnoj energiji čl. 107 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 6 st. 2 tač. a",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "zahtjevati obustavu isporuke električne energije ukoliko krajnji kupac ne zaključi ugovor o rezervnom snabdijevanju u roku od osam dana od dana početka rezervnog snabdijevanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 107 st. 5",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Ukoliko krajnji kupac ne zaključi ugovor iz stava (4) ovog člana u roku od 8 dana od dana prijema ugovora operator sistema vrši obustavu isporuke električne energije na zahtjev rezervnog snabdjevača, a krajnji kupac je dužan da plati preuzetu električnu energiju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 107 st. 4",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Krajnji kupac koji koristi pravo na rezervno snabdijevanje i rezervni snabdjevač zaključuju ugovor o rezervnom snabdijevanju najkasnije u roku od 8 dana od dana početka rezervnog snabdijevanja."
+    }
+  ],
+  "explanation": "Situation: a company's supplier goes bankrupt; reserve supply starts on day 0; the reserve supplier's contract reaches the customer on day 6; on day 10 it is not signed. OU čl. 6 st. 2 tač. a gives the reserve supplier the right to demand the cut-off, since eight days from the start of reserve supply have passed. Under E čl. 107 st. 5 the cut-off on the supplier's demand presupposes that the customer has not concluded the contract within eight days from its receipt, a period that runs to day 14; until then the law does not allow it. Priority: the Opšti uslovi are a bylaw under E čl. 112, so lex superior names the law, which does not remove the collision. Doubts: (1) E čl. 107 st. 4 itself sets eight days from the start of reserve supply for concluding the contract; the bylaw repeats that period, but st. 5 ties the consequence to receipt, and the bylaw attaches the consequence to the other period; (2) the law's condition is read as exhaustive (no cut-off before it is met); čl. 85 st. 1 tač. k lets the Opšti uslovi name further cases of cut-off, which a reader may invoke, though čl. 107 st. 5 regulates this very case; (3) if the contract arrives on the day reserve supply begins, the periods coincide. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

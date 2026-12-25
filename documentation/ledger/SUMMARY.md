@@ -12,15 +12,15 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 13 | 30 | 166 | 216 | 0 | 0 | 0 | 255 | 425 |
-| finite_case | 8 | 30 | 203 | 139 | 5 | 34 | 236 | 25 | 380 |
-| threshold_grid | 9 | 30 | 221 | 116 | 42 | 86 | 167 | 9 | 376 |
-| dead_rule | 13 | 30 | 93 | 259 | 0 | 0 | 11 | 274 | 395 |
-| impossible_duty | 13 | 30 | 93 | 264 | 0 | 0 | 11 | 269 | 400 |
-| definition_defect | 12 | 0 | 118 | 52 | 0 | 0 | 63 | 435 | 182 |
-| gap | 13 | 30 | 91 | 336 | 0 | 0 | 11 | 199 | 470 |
-| temporal_scope | 12 | 30 | 93 | 331 | 0 | 0 | 37 | 177 | 466 |
-| joint_compliance | 8 | 30 | 220 | 129 | 0 | 38 | 254 | 1 | 387 |
+| semantic | 13 | 30 | 163 | 216 | 0 | 0 | 0 | 258 | 422 |
+| finite_case | 8 | 30 | 200 | 141 | 5 | 34 | 237 | 25 | 379 |
+| threshold_grid | 9 | 30 | 218 | 118 | 42 | 86 | 168 | 9 | 375 |
+| dead_rule | 13 | 30 | 90 | 259 | 0 | 0 | 11 | 277 | 392 |
+| impossible_duty | 13 | 30 | 90 | 264 | 0 | 0 | 11 | 272 | 397 |
+| definition_defect | 12 | 0 | 115 | 52 | 0 | 0 | 63 | 438 | 179 |
+| gap | 13 | 30 | 88 | 336 | 0 | 0 | 11 | 202 | 467 |
+| temporal_scope | 12 | 30 | 90 | 334 | 0 | 0 | 37 | 177 | 466 |
+| joint_compliance | 8 | 30 | 217 | 129 | 0 | 38 | 257 | 1 | 384 |
 | amendment_regression | 3 | 0 | 235 | 2 | 0 | 113 | 295 | 32 | 240 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 894 | 510 | 14 | 104 | 551 | 785 | 1466 |
+| other | 22 | 40 | 867 | 517 | 14 | 104 | 556 | 800 | 1446 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 18 | 0 | 85 | 133 | 0 | 21 | 50 | 53 | 236 |
@@ -53,12 +53,12 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 | canton-hercegovacko-neretvanski | 0 | 0 | 28 | 33 | 0 | 13 | 50 | 46 | 61 |
 | canton-posavski | 0 | 0 | 32 | 22 | 2 | 5 | 49 | 110 | 54 |
 | canton-sarajevo | 0 | 32 | 34 | 62 | 5 | 13 | 44 | 70 | 128 |
-| canton-srednjobosanski | 0 | 0 | 48 | 32 | 3 | 6 | 37 | 54 | 80 |
+| canton-srednjobosanski | 0 | 0 | 39 | 33 | 3 | 6 | 40 | 59 | 72 |
 | canton-tuzlanski | 0 | 0 | 37 | 30 | 7 | 12 | 42 | 112 | 67 |
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 11 | 26 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
-| fbih | 34 | 88 | 525 | 439 | 12 | 75 | 290 | 397 | 1086 |
+| fbih | 34 | 88 | 507 | 445 | 12 | 75 | 292 | 407 | 1074 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 29 | 40 | 331 | 374 | 0 | 38 | 243 | 375 | 774 |
 
@@ -174,6 +174,7 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 | `canton-sarajevo/zakon-o-visokom-obrazovanju` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
 | `canton-srednjobosanski/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | partial | partial | pending |
@@ -291,6 +292,7 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 | `fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava` | partial | pending | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/odluka-o-velikim-izlozenostima` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
+| `fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/porodicni-zakon-federacije-bosne-i-hercegovine` | searched | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/pravila-o-procjeni-rizika` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -359,6 +361,7 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 | `fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine` | searched | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | unsupported | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
+| `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-federalnim-upravnim-pristojbama-i-tarifi-federalnih-upravnih-pristojbi` | searched | not_applicable | partial | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -719,6 +722,7 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 - `documentation/screening/mh-1445.json (MH-1445)`
 - `documentation/screening/mh-1446.json (MH-1446)`
 - `documentation/screening/mh-1451.json (MH-1451)`
+- `documentation/screening/mh-1457.json (MH-1457)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -876,4 +880,4 @@ Acts: 680 (650 with extracted norms). Techniques: 10. Pairs: 6800.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1727.
+Findings named by `searched` entries (new or related): 1739.

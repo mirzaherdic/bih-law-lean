@@ -1,0 +1,273 @@
+{
+ "issue": "MH-1457",
+ "kind": "sweep",
+ "title": "FBiH electricity law (60/23) with its Opšti uslovi (59/24, 43/25) and Srednjobosanski kanton communal services law (13/13), each within itself and against the laws that meet it",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+   "fingerprint": "251898423cb93ef761ebbc9417bcee0655a29e538cf20447c7e42e9893493d7a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima",
+   "fingerprint": "e666af1ce55c2c3d18f22f9c821e4946ed9ceb28e4bcf634c4370c3b3242c395",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+   "fingerprint": "c1ab61a23af9241fdee5bef27fe9edebe95372e711fc9a3db214132024375112",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Read whole, within themselves, the bylaw against the law, and against the FBiH and cantonal laws named in the leads file (those read only in the articles that meet them or by search).",
+    "findings": [
+     "BIH-2384",
+     "BIH-2385",
+     "BIH-2386",
+     "BIH-2387",
+     "BIH-2388",
+     "BIH-2389",
+     "BIH-2390",
+     "BIH-2391",
+     "BIH-2392",
+     "BIH-2393",
+     "BIH-2394"
+    ],
+    "related": [
+     "BIH-0770"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Read whole, within itself and against the FBiH laws named in the leads file.",
+    "findings": [
+     "BIH-2395"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "E čl. 154, 77 st. 2, 71 st. 6, 42 st. 2–3",
+     "OU čl. 42, 71, 74"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Competence, permits and proofs by kind of object and by MW, kV or kW: units no tool of the project takes. Not searched by tool; read by hand, the collisions found are under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "S čl. 3, 13, 53–55"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Lists of activities and offences without rules that give different outcomes for the same category."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "E čl. 42, 77, 154",
+     "OU čl. 42, Annex čl. 2–5"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Thresholds in MW, MWt, kV and kW, and computed consumption: outside the units of the discovery tool. Read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "S čl. 1–61"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Fine ranges and single periods only; no rule changes with a threshold."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)",
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Every condition read. BIH-2387 and BIH-2388 note a notice and a proof that cannot exist in some cases; the rules keep other cases to govern, so neither is filed as dead.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)",
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)",
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "definitions.py: 66 definitions, three circles, each harmless on reading (goods, service and delivery described through one another; the Commission by its full name; public supply defined in čl. 6 and described in čl. 106). S has no definition article; 'korisnik' is undefined, see the leads file.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom corpus/canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)",
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "No case inside an express domain left without a rule. OU čl. 74 st. 1 leaves out item k of čl. 71 st. 1 after 43/25: noted in the finding on čl. 74, since the cut-off itself stays regulated by čl. 71 and 72.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "E čl. 167–174",
+     "OU čl. 83–86 and 43/25",
+     "S čl. 58–61"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "Transitional provisions read. The effect of 43/25 on the references of OU čl. 74 is a finding under semantic; FERK's further decision of 22. 12. 2026 is not in corpus/ (MH-1799)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "E čl. 1–174 (all)",
+     "OU čl. 1–86 and Annex (all)",
+     "S čl. 1–61 (all)"
+    ],
+    "acts": [
+     "fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+     "fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom",
+     "canton-srednjobosanski/zakon-o-komunalnim-djelatnostima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1457-electricity-communal.md"
+    ],
+    "note": "No several duties on parts of one whole or on one limited period.",
+    "whole_act": true
+   }
+  ]
+ }
+}

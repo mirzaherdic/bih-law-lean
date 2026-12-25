@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2387",
+  "title": "Cut-off of a customer without a supply or network contract: without prior warning at any time (FBiH Opšti uslovi čl. 71 st. 2 with st. 1 tač. e) vs only between 8:00 and 15:00 on the date stated in the notice (čl. 74 st. 1), after 43/25 moved the items of čl. 71",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 71 st. 2",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "U slučajevima iz stava (1) tačke od a) do e) ovog člana, ODS može izvršiti obustavu isporuke električne energije bez prethodnog upozorenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "Obustavljanje isporuke električne energije - isključenja zbog razloga propisanih u članu 71. stav (1) od tačke e) do tačke j) može se izvršiti samo između 8:00 i 15:00 sati na datum naveden u obavještenju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 71 st. 1 tač. e",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "ako korisnik sistema nema zaključen ugovor o korištenju distributivne mreže, odnosno ugovor o snabdijevanju električnom energijom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 71 st. 3",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "U slučajevima iz stava (1) tačke od f) do k) ovog člana, ODS je dužan da prethodno u pisanoj formi sa dokazom o urednoj dostavi istog, upozori krajnjeg kupca na nedostatke odnosno nepravilnosti zbog kojih mu se može obustaviti isporuka električne energije i odredi rok ne duži od osam dana za otklanjanje tih nedostataka ili nepravilnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 72 st. 1",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "U slučaju da krajnji kupac električne energije ne postupi u skladu sa upozorenjem iz člana 71. stav (3) ovih Opštih uslova ODS krajnjem kupcu najmanje osam dana prije obustave šalje obavještenje o isključenju u pisanoj formi sa dokazom o urednoj dostavi obavještenja koje pored ostalog sadrži:"
+    }
+  ],
+  "explanation": "Situation: a customer takes electricity with no supply contract; the distribution system operator cuts the supply at once, at 17:00. Čl. 71 st. 2 allows the cut-off 'bez prethodnog upozorenja' in the case of st. 1 tač. e; čl. 74 st. 1 allows a cut-off for the reasons of tač. e to j only between 8:00 and 15:00 on the date stated in the notice, and that notice (čl. 72 st. 1) follows only a warning under čl. 71 st. 3, which covers tač. f to k. Cause: 43/25 čl. 5 inserted a new item and moved the others by one, changing the references in čl. 71 st. 2 and 3 but not in čl. 74 st. 1; as a second effect the cut-off for the last item (k, use contrary to the consent) is left without the limits of čl. 74. Priority: one act; st. 2 is the later wording, but čl. 74 kept its force and is the special rule on time, čl. 71 st. 2 the special rule on warning, so neither posterior nor specialis clearly decides. Doubts: (1) an evident drafting slip: a reader who corrects the reference to 'f) do k)' finds no conflict; (2) 'bez upozorenja' may be read as silent on the hour, but then čl. 74 still ties the cut-off to a notice that does not exist in this case. FERK adopted a correcting decision on 22. 12. 2026 (broj 06-02-1-1164-14/26, its čl. 12, 'od tačke f) do tačke k)'), not yet published in the gazette lists read on 24. 12. 2026 and not applied in corpus/ (meta.json; follow-up MH-1799): once it is in force the finding is historical. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

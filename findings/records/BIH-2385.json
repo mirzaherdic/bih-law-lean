@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2385",
+  "title": "Producer without a licence connected to the distribution network: the operator may disconnect it, after a warning and a time limit (FBiH Opšti uslovi čl. 71 st. 8–9) vs must refuse access or disconnect it (Zakon o električnoj energiji čl. 63 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 71 st. 8",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "ODS može isključiti sa mreže proizvođača koji ne posjeduje dozvolu za obavljanje elektroenergetske djelatnosti u skladu sa Zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 63 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Operator distributivnog sistema dužan je odbiti pristup, odnosno isključiti sa mreže proizvođača koji ne posjeduje dozvolu za obavljanje elektroenergetske djelatnosti u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 71 st. 9",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "U slučajevima stavova (6), (7) i (8) ovog člana ODS je dužan da prethodno u pisanoj formi upozori proizvođača na nedostatke odnosno nepravilnosti zbog kojih mu se može obustaviti preuzimanje električne energije i odrediti rok za otklanjanje nedostataka ili nepravilnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+      "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+      "article": "čl. 72 st. 2",
+      "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+      "quote": "U slučaju da proizvođač električne energije ne postupi u skladu sa upozorenjem iz člana 71. stav (9) ovih Opštih uslova, ODS najmanje osam dana prije obustavljanja preuzimanja električne energije šalje proizvođaču obavještenje o istom u pisanoj formi sa dokazom o urednoj dostavi, u formi iz stava (1) ovog člana."
+    }
+  ],
+  "explanation": "Situation: a producer connected to the distribution network whose licence has ended and who needs one. E čl. 63 st. 3 leaves the distribution system operator no choice ('dužan je odbiti pristup, odnosno isključiti'); OU čl. 71 st. 8 says the operator 'može isključiti' that producer, so it may also leave the plant connected, and st. 9 with čl. 72 st. 2 keep it connected through a warning, a time limit and a notice of at least eight days. The operator that leaves the producer connected uses the bylaw's permission and breaks the law's duty. That 'može' is a choice here is supported by its neighbours: st. 6 and 7 of the same article say 'vrši isključenje', 'vrši obustavu'. Priority: the Opšti uslovi are a bylaw made under E čl. 112, so lex superior names the law as the norm to apply; it does not make the two compatible. Doubts: (1) 'može' may only state a competence; (2) E sets no time for the disconnection, so the warning of st. 9 taken alone may be a way to carry out the duty; the finding rests on st. 8. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

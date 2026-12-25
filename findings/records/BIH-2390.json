@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2390",
+  "title": "Temporary connection of a building without a building permit to the electricity network in Zeničko-dobojski kanton: may be made where the area has no planning documents or legalisation is under way (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs no connection may be given (ZDK Zakon o prostornom uređenju i građenju čl. 144 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "article": "čl. 144 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "quote": "Za građevinu koja se gradi ili je izgrađena bez odobrenja za građenje ne smije se dati priključak na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako je izgrađeni objekat u postupku legalizacije"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "article": "čl. 185 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "quote": "Novčanom kaznom u iznosu od 3.000 do 15.000 KM kazniće se za prekršaj pravno lice ako dozvoli priključenje bespravno izgrađene građevine na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu, (član 144. stav (2))."
+    }
+  ],
+  "explanation": "Situation: a house in Zeničko-dobojski kanton, built without a building permit in an area without planning documents; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily; the canton's law forbids any connection of a building without a permit to the electricity network, without an exception, and fines the legal person that allows it. The operator that uses the federal permission commits the cantonal offence. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

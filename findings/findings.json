@@ -125205,5 +125205,683 @@
     "explanation": "Found in MH-1451 (documentation/leads/mh-1451-works-at-re-election.md), a follow-up of MH-1123. Same shape as BIH-0737 (Bosansko-podrinjski kanton Goražde čl. 75 st. 4, the same sentence in Cyrillic); the Tuzlanski kanton (TK) provision was not compared in MH-167. Addressee: the senate electing academic staff (TK čl. 63 st. 1 tač. g, čl. 77 st. 9; framework čl. 16 st. 2). Framework čl. 32: in an election to the same or a higher title only published works, books, results, projects and mentoring 'u vremenu od posljednjeg izbora' are taken into account. TK čl. 74 st. 4: in the re-election procedure the conditions fulfilled earlier for the same title are also ('i') taken into account. Both use 'uzimaju se u obzir', so two duties: one to leave the works from before the last election out, the other to count them. Witness: a docent at a university in Tuzlanski kanton elected in 2021 on three papers published in 2018–2020, none since; at the re-election in 2026 TK čl. 74 st. 4 has the senate count the three earlier papers, so the paper condition of TK čl. 80 st. 1 tač. c is met; under framework čl. 32 only papers since 2021 count, there are none, and the three papers of framework čl. 28 are missing. Control: a docent with three papers since the last election meets the paper condition under both. Limits of the TK norm: only re-election (not a higher title) and only 'naučno-nastavno zvanje'; the act uses 'umjetničko-nastavno' separately (čl. 77 st. 1), so art-teaching titles are left out. Exceptions: theological institutions are outside both acts (framework čl. 65 st. 1, TK čl. 160 st. 1); elections begun before the TK law of 7/16 are finished under the earlier rules (TK čl. 154). Binding force: different legal orders, so neither specialis nor posterior orders the norms, and neither act defers to the other (the TK act does not name the framework law). The framework law binds by its own terms (čl. 63 st. 1); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0662 to BIH-0665. Doubts: (1) a reading that removes the collision: 'ranije ispunjeni uslovi' means only conditions other than works (the doctorate, teaching ability), which framework čl. 32 does not limit. Against it: TK čl. 80 st. 3 itself calls the works, books, projects and mentoring of st. 2 'uslovi', čl. 80 st. 1 lists the papers among the 'minimalni uslovi', and the other conditions are under no time limit, so on the narrow reading st. 4 would add nothing. For it: it keeps čl. 74 st. 4 clear of čl. 80 st. 3. A certify session that takes the narrow reading rejects. (2) Within the TK act čl. 80 st. 3 repeats framework čl. 32 for the items of čl. 80 st. 2, also for election 'u isto' title; čl. 74 st. 4 is read here as the special rule for re-election and no intra-act pair is claimed. If instead čl. 80 st. 3 is held to limit čl. 74 st. 4, the result is that of doubt (1). čl. 151 st. 1 tač. b fines an election contrary to čl. 80, not one contrary to čl. 74. Text: the 2021 consolidated text (21/21) with the later amendments applied in the corpus (meta.json); none of them changed čl. 74; 14/25 changed čl. 80 st. 1, 2, 4 and 6, not st. 3.",
     "found_in": "MH-1451",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2384",
+    "title": "Fine on an electricity undertaking that does not meet the technical and operating conditions (čl. 35 st. 1 tač. d): 20.000–60.000 KM (FBiH Zakon o električnoj energiji čl. 162 st. 1 tač. d) vs 5.000–20.000 KM (čl. 163 st. 1 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 162 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Novčanom kaznom od 20.000 KM do 60.000 KM kaznit će se za prekršaj elektroenergetski subjekt kao pravno lice ako:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 162 st. 1 tač. d",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ne zadovoljava tehničke i pogonske uslove definisane tehničkim propisima i standardima, uključujući vođenje pogonske i tehničke dokumentacije (član 35. stav (1) tačka d))"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 163 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Novčanom kaznom od 5.000 KM do 20.000 KM kaznit će se za prekršaj elektroenergetski subjekt kao pravno lice ako:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 163 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ne zadovoljava tehničke i pogonske uslove definisane tehničkim propisima i standardima, uključujući vođenje pogonske i tehničke dokumentacije (član 35. stav (1) tačka d))"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 162 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Za prekršaj iz stava (1) ovog člana kaznit će se i odgovorno lice u pravnom licu novčanom kaznom od 3.000 KM do 9.000 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 163 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Za prekršaj iz stava (1) ovog člana kaznit će se i odgovorno lice u pravnom licu novčanom kaznom od 2.000 KM do 6.000 KM."
+      }
+    ],
+    "explanation": "Situation: a company that produces electricity does not keep the operating and technical documentation of its plant (čl. 35 st. 1 tač. d). Čl. 162 st. 1 tač. d and čl. 163 st. 1 tač. b describe the offence in the same words, cite the same provision and name the same offender (elektroenergetski subjekt kao pravno lice), but the first fines 20.000–60.000 KM and the second 5.000–20.000 KM; for the responsible person 3.000–9.000 KM against 2.000–6.000 KM. A fine of 40.000 KM is allowed by the first and outside the second. Priority: one act, one enactment, identical conditions, so neither lex superior, posterior nor specialis decides. A range is read as in BIH-0096 and BIH-1210: permission to fine within it, duty to stay within it. Doubts: (1) read as two duties only, the legal person's ranges meet at exactly 20.000 KM and the responsible person's at 3.000–6.000 KM; (2) the court may apply the milder range in favour of the accused, a rule of adjudication and not of either article. čl. 163 st. 3 also fines craftsmen and natural persons, whom čl. 162 does not reach; for them nothing collides. Neither item is among those čl. 166 st. 1 gives to the Regulatory Commission, so both are pursued by the same bodies (čl. 166 st. 2). Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2385",
+    "title": "Producer without a licence connected to the distribution network: the operator may disconnect it, after a warning and a time limit (FBiH Opšti uslovi čl. 71 st. 8–9) vs must refuse access or disconnect it (Zakon o električnoj energiji čl. 63 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 71 st. 8",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "ODS može isključiti sa mreže proizvođača koji ne posjeduje dozvolu za obavljanje elektroenergetske djelatnosti u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 63 st. 3",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Operator distributivnog sistema dužan je odbiti pristup, odnosno isključiti sa mreže proizvođača koji ne posjeduje dozvolu za obavljanje elektroenergetske djelatnosti u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 71 st. 9",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "U slučajevima stavova (6), (7) i (8) ovog člana ODS je dužan da prethodno u pisanoj formi upozori proizvođača na nedostatke odnosno nepravilnosti zbog kojih mu se može obustaviti preuzimanje električne energije i odrediti rok za otklanjanje nedostataka ili nepravilnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 72 st. 2",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "U slučaju da proizvođač električne energije ne postupi u skladu sa upozorenjem iz člana 71. stav (9) ovih Opštih uslova, ODS najmanje osam dana prije obustavljanja preuzimanja električne energije šalje proizvođaču obavještenje o istom u pisanoj formi sa dokazom o urednoj dostavi, u formi iz stava (1) ovog člana."
+      }
+    ],
+    "explanation": "Situation: a producer connected to the distribution network whose licence has ended and who needs one. E čl. 63 st. 3 leaves the distribution system operator no choice ('dužan je odbiti pristup, odnosno isključiti'); OU čl. 71 st. 8 says the operator 'može isključiti' that producer, so it may also leave the plant connected, and st. 9 with čl. 72 st. 2 keep it connected through a warning, a time limit and a notice of at least eight days. The operator that leaves the producer connected uses the bylaw's permission and breaks the law's duty. That 'može' is a choice here is supported by its neighbours: st. 6 and 7 of the same article say 'vrši isključenje', 'vrši obustavu'. Priority: the Opšti uslovi are a bylaw made under E čl. 112, so lex superior names the law as the norm to apply; it does not make the two compatible. Doubts: (1) 'može' may only state a competence; (2) E sets no time for the disconnection, so the warning of st. 9 taken alone may be a way to carry out the duty; the finding rests on st. 8. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2386",
+    "title": "Cut-off for a customer who has not concluded the reserve supply contract: the reserve supplier may demand it eight days after reserve supply began (FBiH Opšti uslovi čl. 6 st. 2 tač. a) vs only when eight days from receipt of the contract have passed (Zakon o električnoj energiji čl. 107 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 6 st. 2 tač. a",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "zahtjevati obustavu isporuke električne energije ukoliko krajnji kupac ne zaključi ugovor o rezervnom snabdijevanju u roku od osam dana od dana početka rezervnog snabdijevanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 107 st. 5",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Ukoliko krajnji kupac ne zaključi ugovor iz stava (4) ovog člana u roku od 8 dana od dana prijema ugovora operator sistema vrši obustavu isporuke električne energije na zahtjev rezervnog snabdjevača, a krajnji kupac je dužan da plati preuzetu električnu energiju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 107 st. 4",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Krajnji kupac koji koristi pravo na rezervno snabdijevanje i rezervni snabdjevač zaključuju ugovor o rezervnom snabdijevanju najkasnije u roku od 8 dana od dana početka rezervnog snabdijevanja."
+      }
+    ],
+    "explanation": "Situation: a company's supplier goes bankrupt; reserve supply starts on day 0; the reserve supplier's contract reaches the customer on day 6; on day 10 it is not signed. OU čl. 6 st. 2 tač. a gives the reserve supplier the right to demand the cut-off, since eight days from the start of reserve supply have passed. Under E čl. 107 st. 5 the cut-off on the supplier's demand presupposes that the customer has not concluded the contract within eight days from its receipt, a period that runs to day 14; until then the law does not allow it. Priority: the Opšti uslovi are a bylaw under E čl. 112, so lex superior names the law, which does not remove the collision. Doubts: (1) E čl. 107 st. 4 itself sets eight days from the start of reserve supply for concluding the contract; the bylaw repeats that period, but st. 5 ties the consequence to receipt, and the bylaw attaches the consequence to the other period; (2) the law's condition is read as exhaustive (no cut-off before it is met); čl. 85 st. 1 tač. k lets the Opšti uslovi name further cases of cut-off, which a reader may invoke, though čl. 107 st. 5 regulates this very case; (3) if the contract arrives on the day reserve supply begins, the periods coincide. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2387",
+    "title": "Cut-off of a customer without a supply or network contract: without prior warning at any time (FBiH Opšti uslovi čl. 71 st. 2 with st. 1 tač. e) vs only between 8:00 and 15:00 on the date stated in the notice (čl. 74 st. 1), after 43/25 moved the items of čl. 71",
+    "kind": "permission_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 71 st. 2",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "U slučajevima iz stava (1) tačke od a) do e) ovog člana, ODS može izvršiti obustavu isporuke električne energije bez prethodnog upozorenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 74 st. 1",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "Obustavljanje isporuke električne energije - isključenja zbog razloga propisanih u članu 71. stav (1) od tačke e) do tačke j) može se izvršiti samo između 8:00 i 15:00 sati na datum naveden u obavještenju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 71 st. 1 tač. e",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "ako korisnik sistema nema zaključen ugovor o korištenju distributivne mreže, odnosno ugovor o snabdijevanju električnom energijom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 71 st. 3",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "U slučajevima iz stava (1) tačke od f) do k) ovog člana, ODS je dužan da prethodno u pisanoj formi sa dokazom o urednoj dostavi istog, upozori krajnjeg kupca na nedostatke odnosno nepravilnosti zbog kojih mu se može obustaviti isporuka električne energije i odredi rok ne duži od osam dana za otklanjanje tih nedostataka ili nepravilnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "čl. 72 st. 1",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "U slučaju da krajnji kupac električne energije ne postupi u skladu sa upozorenjem iz člana 71. stav (3) ovih Opštih uslova ODS krajnjem kupcu najmanje osam dana prije obustave šalje obavještenje o isključenju u pisanoj formi sa dokazom o urednoj dostavi obavještenja koje pored ostalog sadrži:"
+      }
+    ],
+    "explanation": "Situation: a customer takes electricity with no supply contract; the distribution system operator cuts the supply at once, at 17:00. Čl. 71 st. 2 allows the cut-off 'bez prethodnog upozorenja' in the case of st. 1 tač. e; čl. 74 st. 1 allows a cut-off for the reasons of tač. e to j only between 8:00 and 15:00 on the date stated in the notice, and that notice (čl. 72 st. 1) follows only a warning under čl. 71 st. 3, which covers tač. f to k. Cause: 43/25 čl. 5 inserted a new item and moved the others by one, changing the references in čl. 71 st. 2 and 3 but not in čl. 74 st. 1; as a second effect the cut-off for the last item (k, use contrary to the consent) is left without the limits of čl. 74. Priority: one act; st. 2 is the later wording, but čl. 74 kept its force and is the special rule on time, čl. 71 st. 2 the special rule on warning, so neither posterior nor specialis clearly decides. Doubts: (1) an evident drafting slip: a reader who corrects the reference to 'f) do k)' finds no conflict; (2) 'bez upozorenja' may be read as silent on the hour, but then čl. 74 still ties the cut-off to a notice that does not exist in this case. FERK adopted a correcting decision on 22. 12. 2026 (broj 06-02-1-1164-14/26, its čl. 12, 'od tačke f) do tačke k)'), not yet published in the gazette lists read on 24. 12. 2026 and not applied in corpus/ (meta.json; follow-up MH-1799): once it is in force the finding is historical. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2388",
+    "title": "Temporary connection of a building without a building permit, other than a household or a consumer up to 50 kW: may be made (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs needs a use permit, by the same procedure as a permanent connection (čl. 78 st. 3, čl. 77 st. 2 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 3",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Privremeno priključenje iz stava (2) ovog člana se vrši po istoj proceduri koja se provodi za postupak trajnog priključenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 77 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Ispravnosti instalacija korisnika distributivnog sistema iz stava (1) ovog člana potvrđuje se dostavljanjem:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 77 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "odobrenja za upotrebu za ostale objekte"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 71 st. 1 tač. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "ako je građevina izgrađena bez odobrenja za građenje"
+      }
+    ],
+    "explanation": "Situation: a workshop of 80 kW built without a building permit, in an ongoing legalisation procedure (čl. 78 st. 2 tač. b); the owner has the municipality's certificate. Čl. 78 st. 2 allows the distribution system operator to connect it temporarily. St. 3 sends that connection through the same procedure as a permanent one, and in that procedure čl. 77 st. 2 tač. b asks for the use permit of every building that is not a household or other consumption up to 50 kW (repeated in the Opšti uslovi čl. 42 st. 1 tač. c and čl. 44 st. 3). A building without a building permit cannot have a use permit: the planning laws refuse it (FBiH planning law čl. 71 st. 1 tač. 1 for buildings within federal competence; the cantonal laws likewise, e.g. ZDK čl. 139 st. 1 tač. a). So the permission of st. 2, which is not limited to households, is withheld by st. 3 for these buildings. Priority: one act and one enactment; čl. 78 st. 2 is special as to buildings without a permit, but st. 3 of the same article expressly brings the general procedure in. Doubts: (1) 'procedura' may mean only the steps (application, consent, contract), not the proof of čl. 77 st. 2; then nothing collides; (2) st. 2 may be read as putting the certificate in the place of the use permit. A certifier should decide on these two readings first. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2389",
+    "title": "Start of the charging period when the beginning of unauthorised electricity consumption is unknown: any of five documents, e.g. on moving in or replacing a device (FBiH Opšti uslovi, Prilog čl. 6 st. 1) vs the day of the last inspection that found the connection or meter in order (Zakon o električnoj energiji čl. 91 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "Prilog",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "Obračunski period za utvrđivanje neovlaštene potrošnje električne energije određuje se na osnovu jednog od sljedećih dokumenata:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Opšti uslovi za isporuku i snabdijevanje električnom energijom",
+        "gazette": "Službene novine Federacije BiH 59/24, 43/25",
+        "article": "Prilog",
+        "url": "https://www.ferk.ba/_ba/images/stories/2024/63_opsti_uslovi_za_isporuku_i_snabdijevanje_elektricnom_energijom_59_24_bs.pdf",
+        "quote": "o useljenju ili iseljenju iz predmetnog objekta ili prostora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 91 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Ukoliko se ne može utvrditi početak neovlaštene potrošnje za obračun, odnosno vrijeme preduzimanja neovlaštene radnje, smatra se da je početak neovlaštene potrošnje dan posljednjeg pregleda dijela priključka ili mjernog mjesta na kojem je preduzeta neovlaštena radnja, a kojom je konstatovana ispravnost na priključku ili mjernom mjestu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 91 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Period neovlaštene potrošnje obuhvata period od dana preduzimanja neovlaštenih radnji do dana otkrivanja neovlaštene potrošnje."
+      }
+    ],
+    "explanation": "Situation: unauthorised consumption is found today; when it began cannot be established; the last inspection that found the meter in order was ten months ago, and the present occupant moved in four months ago. E čl. 91 st. 2 (repeated in OU čl. 64 st. 2) fixes the start at the day of the last inspection: ten months. The methodology in the Annex of the Opšti uslovi, čl. 6 st. 1, lets the operator determine the charging period from any one of five documents ('na osnovu jednog od sljedećih dokumenata'), among them, beside the last inspection (tač. a), the replacement of a device, the notice for the metering point, a cut-off and the moving in or out (tač. b to e): four months. Priority: the Annex is part of a bylaw made under E čl. 112, so lex superior names the law, which does not make the rules compatible; čl. 64 and the Annex are of one enactment. Doubts: (1) the documents of tač. b to e may serve to establish the actual start (čl. 91 st. 1), and st. 2 applies only where it cannot be established; then the Annex adds means of proof and nothing collides, but a date of moving in does not show when an unauthorised act was done; (2) the documents of tač. b and d may record an inspection too, so the clear cases are tač. c and e. The cap of one year is the same in both (čl. 91 st. 4, Annex čl. 6 st. 2). Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2390",
+    "title": "Temporary connection of a building without a building permit to the electricity network in Zeničko-dobojski kanton: may be made where the area has no planning documents or legalisation is under way (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs no connection may be given (ZDK Zakon o prostornom uređenju i građenju čl. 144 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 144 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Za građevinu koja se gradi ili je izgrađena bez odobrenja za građenje ne smije se dati priključak na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako je izgrađeni objekat u postupku legalizacije"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 185 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Novčanom kaznom u iznosu od 3.000 do 15.000 KM kazniće se za prekršaj pravno lice ako dozvoli priključenje bespravno izgrađene građevine na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu, (član 144. stav (2))."
+      }
+    ],
+    "explanation": "Situation: a house in Zeničko-dobojski kanton, built without a building permit in an area without planning documents; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily; the canton's law forbids any connection of a building without a permit to the electricity network, without an exception, and fines the legal person that allows it. The operator that uses the federal permission commits the cantonal offence. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2391",
+    "title": "Temporary connection of a building without a building permit to the electricity network in Županija Posavska: may be made where the area has no planning documents or legalisation is under way (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs no connection may be given (Zakon o prostornom uređenju i građenju Županije Posavske čl. 120 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 120 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Za građevinu koja se gradi ili je izgrađena bez odobrenja za građenje ne smije se dati priključak na električnu mežu, javni vodovod, kanalizaciju ili drugu komunalnu infrastrukturu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako je izgrađeni objekat u postupku legalizacije"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 191 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Novčanom kaznom u iznosu od 5.000 do 15.000 KM kaznit će se za prekršaj poduzeće ili druga pravna osoba ako dozvoli priključenje bespravno izgrađene građevine, na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu, te ako samovoljno takvu građevinu priključi na instalacije komunalne i druge infrastrukture ( članak 120. stavak 2)."
+      }
+    ],
+    "explanation": "Situation: a house in Županija Posavska, built without a building permit, whose owner is in the subsequent procedure for a permit (čl. 199 st. 1), or which stands in an area without planning documents; the owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily; the canton's law forbids any connection of a building without a permit to the electricity network, without an exception, and fines the legal person that allows it. Whether the procedure of čl. 199 is 'postupak legalizacije' in the federal sense does not matter for the first case (no planning documents). Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2392",
+    "title": "Temporary connection of a building without a building permit to the electricity network in Tuzlanski kanton: may be made where the area has no planning documents (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs no connection may be given (TK Zakon o prostornom uređenju i građenju čl. 139 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 139 st. 2",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Za građevinu koja se gradi ili je izgrađena bez odobrenja za građenje ne smije se dati priključak na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 177 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Novčanom kaznom u iznosu od 5.000 do 15.000 KM kaznit će se za prekršaj pravna osoba ako dozvoli priključenje bespravno izgrađene građevine na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu (članak 139. stavak 2.)."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina",
+        "gazette": "Službene novine Tuzlanskog kantona 3/26 – prečišćeni tekst",
+        "article": "čl. 6 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf",
+        "quote": "Za bespravno izgrađenu građevinu ne smije se dati priključak na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina",
+        "gazette": "Službene novine Tuzlanskog kantona 3/26 – prečišćeni tekst",
+        "article": "čl. 6 st. 2",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf",
+        "quote": "Iznimno, vlasniku izgrađene građevine, koji je u roku iz članka 5. stavak (1) ovog zakona, podnio zahtjev za legalizaciju, dozvolit će se privremeno priključenje na električnu mrežu"
+      }
+    ],
+    "explanation": "Situation: a house in Tuzlanski kanton, built without a building permit in an area without planning documents, for which no request for legalisation was filed; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily (tač. a); the canton's planning law forbids any connection of a building without a permit to the electricity network and fines the legal person that allows it, and the canton's law on legalisation repeats the ban (čl. 6 st. 1) and excepts only the owner who asked for legalisation in time (st. 2). So the federal case tač. b is largely covered by the cantonal exception and only tač. a is claimed here. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2393",
+    "title": "Temporary connection of a building without a building permit to the electricity network in Unsko-sanski kanton: may be made where the area has no planning documents (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs it may not be connected unless legalisation is under way (USK Zakon o prostornom uređenju i građenju čl. 125 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 125 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Građevine izgrađene bez odobrenja za građenje ne mogu se priključiti na uređaje i instalacije komunalne i druge infrastrukture (vodovod, kanalizacija, elektrovod, toplovod, telekomunikacijski vodovi, javni put i dr.)."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 164 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Odgovorna osoba u pravnoj osobi koja odobri priključenje bespravno izgrađene građevine (građevine izgrađene bez odobrenja za građenje) na javnu mrežu vodovoda, kanalizacije ili elektromrežu kaznit će se kaznom zatvora u trajanju od tri mjeseca do jedne godine ili novčanom kaznom do 3.000,00 KM."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 125 st. 3",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Izuzetno, objekti (stambeni i vikend objekti) izgrađeni bez odobrenja za građenje mogu se privremeno priključiti na komunalne instalacije i drugu infrastrukturu"
+      }
+    ],
+    "explanation": "Situation: a house in Unsko-sanski kanton, built without a building permit in an area without planning documents, not in a legalisation procedure; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily (tač. a); the canton's law forbids it: its only exception (čl. 125 st. 3) asks both that legalisation is under way and that the building is a finished dwelling or holiday house. The responsible person who approves the connection commits the criminal offence of čl. 164 st. 2. The same holds for a business building in legalisation, which the federal tač. b covers and the cantonal exception does not. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2394",
+    "title": "Temporary connection of an inhabited dwelling built without a building permit to the electricity distribution network in Bosansko-podrinjski kanton: may be made because it is inhabited (BPK Zakon o prostornom uređenju i građenju čl. 118a st. 2 tač. b) vs not allowed outside the two federal cases (FBiH Zakon o električnoj energiji čl. 78 st. 1–2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 118a st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "Izuzetno od stava (1) ovog člana, Operator distributivnog sistema može izvršiti privremeno priključenje bespravno izgrađenih objekata na distributivnu mrežu, uz pisanu saglasnost organa uprave nadležnog za izdavanje građevinske dozvole, u slijedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 118a st. 2 tač. b",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "ako je izgrađeni stambeni objekat useljen ili"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "Priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje nije dozvoljeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 60/23",
+        "article": "čl. 78 st. 2 tač. b",
+        "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+        "quote": "ako je izgrađeni objekat u postupku legalizacije"
+      }
+    ],
+    "explanation": "Situation: a family lives in a house in Goražde built without a building permit; the area has a planning document and no legalisation procedure is under way; the competent body gave its written consent. The canton's law allows the distribution system operator to connect the house temporarily, because the dwelling is inhabited (tač. b, one of three alternative cases joined by 'ili'). The federal law forbids connecting a building without a permit (čl. 78 st. 1) and excepts only two cases, the area without planning documents and the building in legalisation; an inhabited dwelling is not one of them. The Opšti uslovi čl. 44 repeat the federal rule. Priority: two legal orders, no clause by which either yields; the federal law is later (2023; čl. 118a comes from 16/13) and may prevail, which names the norm to apply but does not settle the conflict (docs/method/conflicts.md). Doubts: (1) the operator can keep both by refusing; the conflict is between a permission and a prohibition; (2) the owner may start legalisation until 31. 12. 2027 (čl. 188), after which the federal tač. b applies; the finding is about the time before. The cases of tač. a and c agree with the federal law. Related: BIH-0770. Texts: corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju, corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2395",
+    "title": "Municipal communal inspector who has ordered measures and finds an offence for which the minimum fine is enough: must file a request with the court (SBK Zakon o komunalnim djelatnostima čl. 57 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o komunalnim djelatnostima",
+        "gazette": "Službene novine Srednjobosanskog kantona 13/13",
+        "article": "čl. 57 st. 1",
+        "url": "https://web.archive.org/web/20191015170851id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_komunalnim_djelatnostima_SBK_SN_13_2013.pdf",
+        "quote": "Inspektor koji je donio rješenje u smislu stava (4) člana 51. ovoga zakona dužan je nadležnom sudu podnijeti zahtjev za pokretanje prekršajnoga postupka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 53 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 54 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 54 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o komunalnim djelatnostima",
+        "gazette": "Službene novine Srednjobosanskog kantona 13/13",
+        "article": "čl. 51 st. 4",
+        "url": "https://web.archive.org/web/20191015170851id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_komunalnim_djelatnostima_SBK_SN_13_2013.pdf",
+        "quote": "Inspektor rješenjem naređuje izvršenje određenih mjera i određuje rok za njihovo izvršenje u skladu sa ovim zakonom i odredbama Zakona o upravnom postupku."
+      }
+    ],
+    "explanation": "Situation: a municipal communal inspector in Srednjobosanski kanton sees during an inspection that a public utility did not give notice of a planned interruption (offence of čl. 53 st. 1 tač. a), orders measures by a ruling (čl. 51 st. 4) and decides that the minimum fine is enough. The conditions of the FBiH law for a misdemeanour order are met (direct observation, čl. 54 st. 1 tač. 1; minimum fine, st. 2), so the order is to be issued and the request to the court may not be filed (čl. 53 st. 2, 'samo'). The canton's law obliges the same inspector to file the request with the court, and leaves no room for an order. Priority: two legal orders and no yielding clause; the federal law governs misdemeanour procedure (čl. 1) and is later (63/14 against 13/13), which names the norm to apply but does not settle the conflict (docs/method/conflicts.md). Doubts: (1) čl. 57 st. 1 may only mean that the inspector must start misdemeanour proceedings, in the form the procedural law gives; its words name the request and the court; (2) the condition 'kada ovlašteni organ odluči izreći minimalnu novčanu kaznu' depends on the inspector, who may keep both laws by not choosing the minimum; the finding is about the case where the minimum was chosen; (3) čl. 57 st. 1 attaches the duty to every ruling under čl. 51 st. 4, also where no offence was committed; read as limited to offences. By contrast the electricity law lets the inspector issue the order (FBiH Zakon o električnoj energiji čl. 153 st. 1 tač. h). Texts: corpus/canton-srednjobosanski/zakon-o-komunalnim-djelatnostima, corpus/fbih/zakon-o-prekrsajima.",
+    "found_in": "MH-1457",
+    "found_at": "2026-12-25"
   }
 ]

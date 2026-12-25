@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2391",
+  "title": "Temporary connection of a building without a building permit to the electricity network in Županija Posavska: may be made where the area has no planning documents or legalisation is under way (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs no connection may be given (Zakon o prostornom uređenju i građenju Županije Posavske čl. 120 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "article": "čl. 120 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+      "quote": "Za građevinu koja se gradi ili je izgrađena bez odobrenja za građenje ne smije se dati priključak na električnu mežu, javni vodovod, kanalizaciju ili drugu komunalnu infrastrukturu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako je izgrađeni objekat u postupku legalizacije"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "article": "čl. 191 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+      "quote": "Novčanom kaznom u iznosu od 5.000 do 15.000 KM kaznit će se za prekršaj poduzeće ili druga pravna osoba ako dozvoli priključenje bespravno izgrađene građevine, na električnu mrežu, javni vodovod, kanalizaciju i drugu komunalnu infrastrukturu, te ako samovoljno takvu građevinu priključi na instalacije komunalne i druge infrastrukture ( članak 120. stavak 2)."
+    }
+  ],
+  "explanation": "Situation: a house in Županija Posavska, built without a building permit, whose owner is in the subsequent procedure for a permit (čl. 199 st. 1), or which stands in an area without planning documents; the owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily; the canton's law forbids any connection of a building without a permit to the electricity network, without an exception, and fines the legal person that allows it. Whether the procedure of čl. 199 is 'postupak legalizacije' in the federal sense does not matter for the first case (no planning documents). Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

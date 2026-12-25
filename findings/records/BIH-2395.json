@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2395",
+  "title": "Municipal communal inspector who has ordered measures and finds an offence for which the minimum fine is enough: must file a request with the court (SBK Zakon o komunalnim djelatnostima čl. 57 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o komunalnim djelatnostima",
+      "gazette": "Službene novine Srednjobosanskog kantona 13/13",
+      "article": "čl. 57 st. 1",
+      "url": "https://web.archive.org/web/20191015170851id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_komunalnim_djelatnostima_SBK_SN_13_2013.pdf",
+      "quote": "Inspektor koji je donio rješenje u smislu stava (4) člana 51. ovoga zakona dužan je nadležnom sudu podnijeti zahtjev za pokretanje prekršajnoga postupka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 53 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o komunalnim djelatnostima",
+      "gazette": "Službene novine Srednjobosanskog kantona 13/13",
+      "article": "čl. 51 st. 4",
+      "url": "https://web.archive.org/web/20191015170851id_/http://sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_komunalnim_djelatnostima_SBK_SN_13_2013.pdf",
+      "quote": "Inspektor rješenjem naređuje izvršenje određenih mjera i određuje rok za njihovo izvršenje u skladu sa ovim zakonom i odredbama Zakona o upravnom postupku."
+    }
+  ],
+  "explanation": "Situation: a municipal communal inspector in Srednjobosanski kanton sees during an inspection that a public utility did not give notice of a planned interruption (offence of čl. 53 st. 1 tač. a), orders measures by a ruling (čl. 51 st. 4) and decides that the minimum fine is enough. The conditions of the FBiH law for a misdemeanour order are met (direct observation, čl. 54 st. 1 tač. 1; minimum fine, st. 2), so the order is to be issued and the request to the court may not be filed (čl. 53 st. 2, 'samo'). The canton's law obliges the same inspector to file the request with the court, and leaves no room for an order. Priority: two legal orders and no yielding clause; the federal law governs misdemeanour procedure (čl. 1) and is later (63/14 against 13/13), which names the norm to apply but does not settle the conflict (docs/method/conflicts.md). Doubts: (1) čl. 57 st. 1 may only mean that the inspector must start misdemeanour proceedings, in the form the procedural law gives; its words name the request and the court; (2) the condition 'kada ovlašteni organ odluči izreći minimalnu novčanu kaznu' depends on the inspector, who may keep both laws by not choosing the minimum; the finding is about the case where the minimum was chosen; (3) čl. 57 st. 1 attaches the duty to every ruling under čl. 51 st. 4, also where no offence was committed; read as limited to offences. By contrast the electricity law lets the inspector issue the order (FBiH Zakon o električnoj energiji čl. 153 st. 1 tač. h). Texts: corpus/canton-srednjobosanski/zakon-o-komunalnim-djelatnostima, corpus/fbih/zakon-o-prekrsajima.",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}

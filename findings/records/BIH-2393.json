@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2393",
+  "title": "Temporary connection of a building without a building permit to the electricity network in Unsko-sanski kanton: may be made where the area has no planning documents (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs it may not be connected unless legalisation is under way (USK Zakon o prostornom uređenju i građenju čl. 125 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "Izuzetno od stava (1) ovog člana, operator distributivnog sistema može izvršiti privremeno priključenje na distributivnu mrežu objekata izgrađenih bez odobrenja za građenje uz uvjerenje izdato od strane organa uprave nadležnog za izdavanje odobrenja za građenje o činjenicama o kojima organ vodi službenu evidenciju ili nakon provedenog postupka, u sljedećim slučajevima:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 125 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Građevine izgrađene bez odobrenja za građenje ne mogu se priključiti na uređaje i instalacije komunalne i druge infrastrukture (vodovod, kanalizacija, elektrovod, toplovod, telekomunikacijski vodovi, javni put i dr.)."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 164 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Odgovorna osoba u pravnoj osobi koja odobri priključenje bespravno izgrađene građevine (građevine izgrađene bez odobrenja za građenje) na javnu mrežu vodovoda, kanalizacije ili elektromrežu kaznit će se kaznom zatvora u trajanju od tri mjeseca do jedne godine ili novčanom kaznom do 3.000,00 KM."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 125 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Izuzetno, objekti (stambeni i vikend objekti) izgrađeni bez odobrenja za građenje mogu se privremeno priključiti na komunalne instalacije i drugu infrastrukturu"
+    }
+  ],
+  "explanation": "Situation: a house in Unsko-sanski kanton, built without a building permit in an area without planning documents, not in a legalisation procedure; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily (tač. a); the canton's law forbids it: its only exception (čl. 125 st. 3) asks both that legalisation is under way and that the building is a finished dwelling or holiday house. The responsible person who approves the connection commits the criminal offence of čl. 164 st. 2. The same holds for a business building in legalisation, which the federal tač. b covers and the cantonal exception does not. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+  "found_in": "MH-1457",
+  "found_at": "2026-12-25"
+}
