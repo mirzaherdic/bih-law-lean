@@ -1720,6 +1720,7 @@ import BihLaw.Findings.Bih1472
 import BihLaw.Findings.Bih1473
 import BihLaw.Findings.Bih1480
 import BihLaw.Findings.Bih1481
+import BihLaw.Findings.Bih1481CrossCheck
 import BihLaw.Findings.Bih1482
 import BihLaw.Findings.Bih1483
 import BihLaw.Findings.Bih1484

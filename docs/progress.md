@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1363 · Cross-check: BIH-1481 certified (managing civil servant of the SBK Ministry of Internal Affairs elected to a legislature or council: dormant employment vs resignation); the second module agrees on conditions and priority clauses
 - 2026-12-25 · MH-1362 · Cross-check: BIH-1491 (half pay for a civil servant of Tuzlanski kanton suspended during sick leave vs the federal 80 % floor) and BIH-1492 (salary base between crossed limits) certified; no candidate returned or rejected
 - 2026-12-25 · MH-1686 · Kanton 10 laws on police officials and on internal affairs: the amendments of 10/26 (in force 26. 8. 2026) transcribed from the court's scans and applied (22 + 1 edits, new čl. 119a); new candidate BIH-2270 (certify: MH-1694); of the canton's 20 laws in the corpus only these two lacked an amendment on the court's list
 - 2026-12-25 · MH-1353 · Cross-check certifies BIH-1451, BIH-1452 (who founds municipal administrative organisations, and the 50,000 threshold, FBiH vs Zapadnohercegovački kanton); 'stvarna potreba' taken out of the scopes of Bih1451 and made an open term in Bih1452; judgment U-12/22 read
