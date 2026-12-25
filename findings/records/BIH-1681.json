@@ -3,7 +3,7 @@
   "title": "Damaging road equipment: fine of 400–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 1, čl. 3 st. 2) vs fine of 100–300 KM (čl. 235 st. 1 tač. 22, čl. 132 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Novčanom kaznom u iznosu od 100,00 KM do 300,00 KM kaznit će se za prekršaj: … lice koje ukloni ili ošteti saobraćajnu signalizaciju ili opremu puta, ili izmijeni značenje saobraćajne signalizacije (član 132. stav (2));"
     }
   ],
-  "explanation": "A pedestrian walking along the road breaks a guard rail, which is equipment of the road. čl. 234a st. 1 tač. 1 ('oštećuje … opremu na putu') gives 400–1.000 KM, čl. 235 st. 1 tač. 22 ('ošteti … opremu puta') 100–300 KM; no amount satisfies both. (A blow by a moving vehicle is a traffic accident, with ranges of its own in čl. 234a st. 3 and 235 st. 3.) The conditions cross: čl. 234a covers the whole road and obstruction, for participants in traffic; čl. 235 covers equipment and signs, also their removal and changed meaning, for everyone. Doubts: (1) the prohibitions stand in two articles, čl. 3 st. 2 and čl. 132 st. 2. For damage to equipment they forbid the same act on the same thing, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) If čl. 234a tač. 1 were divided into a rule for each object, its rule for equipment, which binds participants only, would be narrower by the person and would prevail (settled_if_divided). This is not taken: 'puteve, objekte i opremu na putu' names the road with its parts, and by the object čl. 235 is the special rule, so the two criteria point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247.",
+  "explanation": "A pedestrian walking along the road breaks a guard rail, which is equipment of the road. čl. 234a st. 1 tač. 1 ('oštećuje … opremu na putu') gives 400–1.000 KM, čl. 235 st. 1 tač. 22 ('ošteti … opremu puta') 100–300 KM; no amount satisfies both. (A blow by a moving vehicle is a traffic accident, with ranges of its own in čl. 234a st. 3 and 235 st. 3.) The conditions cross: čl. 234a covers the whole road and obstruction, for participants in traffic; čl. 235 covers equipment and signs, also their removal and changed meaning, for everyone. Doubts: (1) the prohibitions stand in two articles, čl. 3 st. 2 and čl. 132 st. 2. For damage to equipment they forbid the same act on the same thing, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) If čl. 234a tač. 1 were divided into a rule for each object, its rule for equipment, which binds participants only, would be narrower by the person and would prevail (settled_if_divided). This is not taken: 'puteve, objekte i opremu na putu' names the road with its parts, and by the object čl. 235 is the special rule, so the two criteria point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247. Cross-check (MH-1506): a second formalization written without this module (BihLaw.Findings.Bih1681CrossCheck) proves the same conflict on the same example, a pedestrian who breaks a guard rail on purpose. Same reading of čl. 3 st. 2 and čl. 132 st. 2 as one prohibition stated twice, same persons (participants in traffic; anyone acting without authority), same things and acts, the same exclusion of accidents. Differences, none of which changes the result: (1) čl. 235 st. 5 (400–1.000 KM where one of the two scripts of an inscription is covered) was only mentioned in this module; it is now written as an exception of čl. 235 in both, and does not touch the witness; (2) the cross-check leaves obstruction of traffic, a different act, out of čl. 234a, and limits the case to natural persons not in independent business (legal persons and such persons: čl. 234 st. 1 tač. 12, st. 2); (3) the lower range is its permission and the higher its duty, here the reverse. On doubt (2), the cross-check compares the equipment alone too: as the articles are written the conditions still cross, because only čl. 132 st. 2 says 'neovlašteno' (conflict_equipment_alone there). Čl. 234a prevails only if the objects are divided and 'neovlašteno' is also read into čl. 3 st. 2, as settled_if_divided does; both sessions prove that and neither takes it, since the list names one road with its parts (docs/method/conflicts.md, MH-1247). Certified on that reading.",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1681",
-    "theorem": "BihLaw.Findings.Bih1681.conflict"
+    "theorem": "BihLaw.Findings.Bih1681.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1681CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1681CrossCheck.conflict",
+      "issue": "MH-1506"
+    }
   }
 }

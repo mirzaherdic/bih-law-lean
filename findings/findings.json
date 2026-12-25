@@ -90128,7 +90128,7 @@
     "title": "Driving a motor vehicle under the influence of a psychoactive medicine marked as not to be used before driving: fine of 100–300 KM and a ban of one to four months (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 235 st. 1 tač. 25, st. 2) vs fine of 2.000–3.000 KM and a ban of six months as reckless driving (čl. 42a st. 2 tač. 4, 234b st. 1–2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -90168,12 +90168,17 @@
         "quote": "Za prekršaj iz stava (1) ovog člana vozaču će se uz novčanu kaznu izreći zaštitna mjera zabrane upravljanja motornim vozilom u trajanju od šest mjeseci i dva kaznena boda."
       }
     ],
-    "explanation": "A driver of a car is stopped, without an accident, under the influence of a strong sedative whose package says that it may not be used before and while driving. čl. 235 st. 1 tač. 25 names marked medicines and fines this with 100–300 KM (ban of one to four months, st. 2). The sedative is a psychoactive substance (čl. 220 st. 1 speaks of 'psihoaktivnih lijekova na kojima je označeno …'), so čl. 42a st. 2 tač. 4 counts the driving as reckless and čl. 234b st. 1 fines it with 2.000–3.000 KM (ban of six months). The ranges do not meet. Both punish the breach of čl. 173; čl. 42a only says which driving counts as reckless, so there is one misdemeanour and one fine. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Neither point is narrower: čl. 235 reaches the driver of any vehicle, also a cyclist; čl. 42a reaches psychoactive substances that are neither narcotics nor marked medicines. The candidate was about narcotics. MH-1247 narrowed it: for narcotics taken alone čl. 234b (motor vehicles only) is strictly narrower and prevails, as for alcohol in BIH-1679 (settled_narcotics_alone). For marked psychoactive medicines the conditions cross even when each list is divided (conflict_medicines_alone). Doubts: (1) čl. 234b st. 1 also speaks of extreme negligence that seriously endangers others. čl. 42a st. 2 deems the driving reckless but does not name that degree of fault; it is kept as an open term, and the conflict holds where the officer or court finds it met. On the reading that čl. 42a settles it, no hypothesis is needed (conflict_if_deemed). (2) čl. 42a may be meant for illegal substances only; its words, 'drugih psihoaktivnih supstanci', do not say so. 35/26 amended čl. 234b and 235 in one law and kept both. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247.",
+    "explanation": "A driver of a car is stopped, without an accident, under the influence of a strong sedative whose package says that it may not be used before and while driving. čl. 235 st. 1 tač. 25 names marked medicines and fines this with 100–300 KM (ban of one to four months, st. 2). The sedative is a psychoactive substance (čl. 220 st. 1 speaks of 'psihoaktivnih lijekova na kojima je označeno …'), so čl. 42a st. 2 tač. 4 counts the driving as reckless and čl. 234b st. 1 fines it with 2.000–3.000 KM (ban of six months). The ranges do not meet. Both punish the breach of čl. 173; čl. 42a only says which driving counts as reckless, so there is one misdemeanour and one fine. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Neither point is narrower: čl. 235 reaches the driver of any vehicle, also a cyclist; čl. 42a reaches psychoactive substances that are neither narcotics nor marked medicines. The candidate was about narcotics. MH-1247 narrowed it: for narcotics taken alone čl. 234b (motor vehicles only) is strictly narrower and prevails, as for alcohol in BIH-1679 (settled_narcotics_alone). For marked psychoactive medicines the conditions cross even when each list is divided (conflict_medicines_alone). Doubts: (1) čl. 234b st. 1 also speaks of extreme negligence that seriously endangers others. čl. 42a st. 2 deems the driving reckless but does not name that degree of fault; it is kept as an open term, and the conflict holds where the officer or court finds it met. On the reading that čl. 42a settles it, no hypothesis is needed (conflict_if_deemed). (2) čl. 42a may be meant for illegal substances only; its words, 'drugih psihoaktivnih supstanci', do not say so. 35/26 amended čl. 234b and 235 in one law and kept both. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247. Cross-check (MH-1506): a second formalization written without this module (BihLaw.Findings.Bih1680CrossCheck) proves the same conflict, for the same case: a car driver under a psychoactive marked medicine, no accident, one misdemeanour (breach of čl. 173). Same conditions, same comparison of the medicine with the other psychoactive substances, same crossing cases (vehicle; unmarked psychoactive substance; the cross-check also uses a marked medicine that is not psychoactive), and the same result for narcotics (settled for čl. 234b). Differences, none of which removes the conflict: (1) extreme negligence: the cross-check reads čl. 42a st. 2 with čl. 234b as deeming the listed driving reckless, so that no further element is asked, as conflict_if_deemed here; this module keeps the words as an open term. Both prove the conflict on the other reading too, where the element is met (conflict_if_further_element there), so the more cautious form with the open term is kept as the finding's statement; (2) the cross-check compares the whole sanction (fine, ban, points), this module the fine alone: the bans, one to four months against six, do not meet either; (3) the cross-check has the lower range as the permission and the higher as the duty, in a case without mitigating circumstances; this module the reverse, which mitigation does not reach. No sanction meets both. Doubt (2) has no support in the words of čl. 42a. Certified, on the open term named.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1680",
-      "theorem": "BihLaw.Findings.Bih1680.conflict"
+      "theorem": "BihLaw.Findings.Bih1680.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1680CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1680CrossCheck.conflict",
+        "issue": "MH-1506"
+      }
     },
     "open_terms": [
       {
@@ -90189,7 +90194,7 @@
     "title": "Damaging road equipment: fine of 400–1.000 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 1, čl. 3 st. 2) vs fine of 100–300 KM (čl. 235 st. 1 tač. 22, čl. 132 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -90211,12 +90216,17 @@
         "quote": "Novčanom kaznom u iznosu od 100,00 KM do 300,00 KM kaznit će se za prekršaj: … lice koje ukloni ili ošteti saobraćajnu signalizaciju ili opremu puta, ili izmijeni značenje saobraćajne signalizacije (član 132. stav (2));"
       }
     ],
-    "explanation": "A pedestrian walking along the road breaks a guard rail, which is equipment of the road. čl. 234a st. 1 tač. 1 ('oštećuje … opremu na putu') gives 400–1.000 KM, čl. 235 st. 1 tač. 22 ('ošteti … opremu puta') 100–300 KM; no amount satisfies both. (A blow by a moving vehicle is a traffic accident, with ranges of its own in čl. 234a st. 3 and 235 st. 3.) The conditions cross: čl. 234a covers the whole road and obstruction, for participants in traffic; čl. 235 covers equipment and signs, also their removal and changed meaning, for everyone. Doubts: (1) the prohibitions stand in two articles, čl. 3 st. 2 and čl. 132 st. 2. For damage to equipment they forbid the same act on the same thing, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) If čl. 234a tač. 1 were divided into a rule for each object, its rule for equipment, which binds participants only, would be narrower by the person and would prevail (settled_if_divided). This is not taken: 'puteve, objekte i opremu na putu' names the road with its parts, and by the object čl. 235 is the special rule, so the two criteria point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247.",
+    "explanation": "A pedestrian walking along the road breaks a guard rail, which is equipment of the road. čl. 234a st. 1 tač. 1 ('oštećuje … opremu na putu') gives 400–1.000 KM, čl. 235 st. 1 tač. 22 ('ošteti … opremu puta') 100–300 KM; no amount satisfies both. (A blow by a moving vehicle is a traffic accident, with ranges of its own in čl. 234a st. 3 and 235 st. 3.) The conditions cross: čl. 234a covers the whole road and obstruction, for participants in traffic; čl. 235 covers equipment and signs, also their removal and changed meaning, for everyone. Doubts: (1) the prohibitions stand in two articles, čl. 3 st. 2 and čl. 132 st. 2. For damage to equipment they forbid the same act on the same thing, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) If čl. 234a tač. 1 were divided into a rule for each object, its rule for equipment, which binds participants only, would be narrower by the person and would prevail (settled_if_divided). This is not taken: 'puteve, objekte i opremu na putu' names the road with its parts, and by the object čl. 235 is the special rule, so the two criteria point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247. Cross-check (MH-1506): a second formalization written without this module (BihLaw.Findings.Bih1681CrossCheck) proves the same conflict on the same example, a pedestrian who breaks a guard rail on purpose. Same reading of čl. 3 st. 2 and čl. 132 st. 2 as one prohibition stated twice, same persons (participants in traffic; anyone acting without authority), same things and acts, the same exclusion of accidents. Differences, none of which changes the result: (1) čl. 235 st. 5 (400–1.000 KM where one of the two scripts of an inscription is covered) was only mentioned in this module; it is now written as an exception of čl. 235 in both, and does not touch the witness; (2) the cross-check leaves obstruction of traffic, a different act, out of čl. 234a, and limits the case to natural persons not in independent business (legal persons and such persons: čl. 234 st. 1 tač. 12, st. 2); (3) the lower range is its permission and the higher its duty, here the reverse. On doubt (2), the cross-check compares the equipment alone too: as the articles are written the conditions still cross, because only čl. 132 st. 2 says 'neovlašteno' (conflict_equipment_alone there). Čl. 234a prevails only if the objects are divided and 'neovlašteno' is also read into čl. 3 st. 2, as settled_if_divided does; both sessions prove that and neither takes it, since the list names one road with its parts (docs/method/conflicts.md, MH-1247). Certified on that reading.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1681",
-      "theorem": "BihLaw.Findings.Bih1681.conflict"
+      "theorem": "BihLaw.Findings.Bih1681.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1681CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1681CrossCheck.conflict",
+        "issue": "MH-1506"
+      }
     }
   },
   {
@@ -90269,7 +90279,7 @@
     "title": "Mobile phone used while riding a moped or motorcycle: fine of 200–400 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 235a st. 1 tač. 1, čl. 33) vs fine of 40 KM (čl. 238 st. 1 tač. 22, čl. 100 tač. 8)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -90300,12 +90310,17 @@
         "quote": "upotrebljavati mobilni telefon."
       }
     ],
-    "explanation": "A motorcyclist rides on a public road holding and using a mobile phone, and causes no accident. čl. 33 st. 1 forbids it to every driver and čl. 235a st. 1 tač. 1 fines it with 200–400 KM; čl. 100 tač. 8 forbids it to the rider and čl. 238 st. 1 tač. 22 fines it with 40 KM. No fine meets both. The conditions cross: čl. 100 also forbids a hands-free call and applies on uncategorised roads, čl. 33 does not depend on the kind of vehicle. So čl. 238 is not the narrower rule, although it is written for riders, and within one act the later amendment does not prevail. Doubts: (1) the prohibitions stand in two articles; for a rider who holds a phone they forbid the same act of the same person, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) a court may still prefer čl. 238 st. 1 tač. 22 as the rule made for riders, or čl. 235a as the later policy on phones; the two arguments point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247.",
+    "explanation": "A motorcyclist rides on a public road holding and using a mobile phone, and causes no accident. čl. 33 st. 1 forbids it to every driver and čl. 235a st. 1 tač. 1 fines it with 200–400 KM; čl. 100 tač. 8 forbids it to the rider and čl. 238 st. 1 tač. 22 fines it with 40 KM. No fine meets both. The conditions cross: čl. 100 also forbids a hands-free call and applies on uncategorised roads, čl. 33 does not depend on the kind of vehicle. So čl. 238 is not the narrower rule, although it is written for riders, and within one act the later amendment does not prevail. Doubts: (1) the prohibitions stand in two articles; for a rider who holds a phone they forbid the same act of the same person, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) a court may still prefer čl. 238 st. 1 tač. 22 as the rule made for riders, or čl. 235a as the later policy on phones; the two arguments point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247. Cross-check (MH-1506): a second formalization written without this module (BihLaw.Findings.Bih1683CrossCheck) proves the same conflict, for a moped rider with a phone in the hand on a public road (here a motorcyclist). Same conditions on both sides: čl. 33 any vehicle, public road, in motion (also the stops of st. 2), no hands-free equipment; čl. 100 tač. 8 the four two-wheelers, any use of the phone, any road; no accident; the phone alone compared; one prohibition stated twice. Differences, none of which changes the result: (1) the lower amount is the cross-check's permission and the higher range its duty, in a case without mitigating circumstances, here the reverse; (2) the cross-check also proves that the conflict stays if 'upotrebljavati' in čl. 100 is read as use without hands-free equipment only, because čl. 100 still reaches roads that are not public (conflict_if_hand_held_only); čl. 238 would prevail as the special rule only if čl. 100 were confined to every condition of čl. 33 (settled_if_all_limits_of_33), for which its text has no words. Certified.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1683",
-      "theorem": "BihLaw.Findings.Bih1683.conflict"
+      "theorem": "BihLaw.Findings.Bih1683.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1683CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1683CrossCheck.conflict",
+        "issue": "MH-1506"
+      }
     }
   },
   {

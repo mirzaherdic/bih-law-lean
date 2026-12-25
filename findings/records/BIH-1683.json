@@ -3,7 +3,7 @@
   "title": "Mobile phone used while riding a moped or motorcycle: fine of 200–400 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 235a st. 1 tač. 1, čl. 33) vs fine of 40 KM (čl. 238 st. 1 tač. 22, čl. 100 tač. 8)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "upotrebljavati mobilni telefon."
     }
   ],
-  "explanation": "A motorcyclist rides on a public road holding and using a mobile phone, and causes no accident. čl. 33 st. 1 forbids it to every driver and čl. 235a st. 1 tač. 1 fines it with 200–400 KM; čl. 100 tač. 8 forbids it to the rider and čl. 238 st. 1 tač. 22 fines it with 40 KM. No fine meets both. The conditions cross: čl. 100 also forbids a hands-free call and applies on uncategorised roads, čl. 33 does not depend on the kind of vehicle. So čl. 238 is not the narrower rule, although it is written for riders, and within one act the later amendment does not prevail. Doubts: (1) the prohibitions stand in two articles; for a rider who holds a phone they forbid the same act of the same person, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) a court may still prefer čl. 238 st. 1 tač. 22 as the rule made for riders, or čl. 235a as the later policy on phones; the two arguments point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247.",
+  "explanation": "A motorcyclist rides on a public road holding and using a mobile phone, and causes no accident. čl. 33 st. 1 forbids it to every driver and čl. 235a st. 1 tač. 1 fines it with 200–400 KM; čl. 100 tač. 8 forbids it to the rider and čl. 238 st. 1 tač. 22 fines it with 40 KM. No fine meets both. The conditions cross: čl. 100 also forbids a hands-free call and applies on uncategorised roads, čl. 33 does not depend on the kind of vehicle. So čl. 238 is not the narrower rule, although it is written for riders, and within one act the later amendment does not prevail. Doubts: (1) the prohibitions stand in two articles; for a rider who holds a phone they forbid the same act of the same person, so they are read as one prohibition stated twice and one misdemeanour. If the two were held to be two misdemeanours, state Zakon o prekršajima čl. 21 (as FBiH čl. 24) would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). (2) a court may still prefer čl. 238 st. 1 tač. 22 as the rule made for riders, or čl. 235a as the later policy on phones; the two arguments point to different fines. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1247. Cross-check (MH-1506): a second formalization written without this module (BihLaw.Findings.Bih1683CrossCheck) proves the same conflict, for a moped rider with a phone in the hand on a public road (here a motorcyclist). Same conditions on both sides: čl. 33 any vehicle, public road, in motion (also the stops of st. 2), no hands-free equipment; čl. 100 tač. 8 the four two-wheelers, any use of the phone, any road; no accident; the phone alone compared; one prohibition stated twice. Differences, none of which changes the result: (1) the lower amount is the cross-check's permission and the higher range its duty, in a case without mitigating circumstances, here the reverse; (2) the cross-check also proves that the conflict stays if 'upotrebljavati' in čl. 100 is read as use without hands-free equipment only, because čl. 100 still reaches roads that are not public (conflict_if_hand_held_only); čl. 238 would prevail as the special rule only if čl. 100 were confined to every condition of čl. 33 (settled_if_all_limits_of_33), for which its text has no words. Certified.",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1683",
-    "theorem": "BihLaw.Findings.Bih1683.conflict"
+    "theorem": "BihLaw.Findings.Bih1683.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1683CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1683CrossCheck.conflict",
+      "issue": "MH-1506"
+    }
   }
 }

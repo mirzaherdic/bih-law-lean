@@ -26,7 +26,7 @@ Modelling choices.
 * The ranges of st. 1 are for offences that caused no accident (each penal article has its own range for those that did), so both scopes
   exclude an accident.
 * A blow by a moving vehicle that damages equipment is a traffic accident (čl. 9 tač. 56), so the witness is a pedestrian. The higher fine of
-  čl. 235 st. 5 is for painting over an inscription only.
+  čl. 235 st. 5, for covering one of the two scripts of an inscription, is an exception to the range of st. 1 (added in the cross-check, MH-1506).
 -/
 
 namespace BihLaw.Findings.Bih1681
@@ -55,6 +55,8 @@ structure Case where
   act : Act
   /-- Acts without authority ('neovlašteno', čl. 132 st. 2). -/
   unauthorised : Bool
+  /-- One of the two scripts of an inscription is painted over or covered (čl. 235 st. 5). -/
+  scriptCovered : Bool
   /-- The offence caused a traffic accident. -/
   accident : Bool
   deriving DecidableEq, Repr
@@ -72,24 +74,37 @@ def road : Norm Case Nat :=
       (s.act = .obstructsTraffic ∨ s.act = .damages .carriageway ∨ s.act = .damages .structure ∨ s.act = .damages .equipment)
     deontic := .permission fun _ c => 400 ≤ c ∧ c ≤ 1000 }
 
+/-- Čl. 235 st. 5: for tač. 22 'kojim je prefarban ili na drugi način prekriven natpis na jednom od dva prisutna pisma' the fine is 400 to
+1.000 KM, not that of st. 1. -/
+def scriptException : Exception Case :=
+  { source := src "čl. 235 st. 5", holds := fun s => s.scriptCovered = true }
+
 /-- Čl. 235 st. 1 tač. 22: 'Novčanom kaznom u iznosu od 100,00 KM do 300,00 KM kaznit će se za prekršaj: … lice koje ukloni ili ošteti saobraćajnu
 signalizaciju ili opremu puta, ili izmijeni značenje saobraćajne signalizacije (član 132. stav (2));'. Conditions encoded: anyone who without
-authority removes or damages signs or equipment or changes the meaning of signs, no accident. Compliant: 100 to 300 KM. -/
+authority removes or damages signs or equipment or changes the meaning of signs, no accident; exception: st. 5. Compliant: 100 to 300 KM. -/
 def equipment : Norm Case Nat :=
   { source := src "čl. 235 st. 1 tač. 22"
     scope := fun s => s.unauthorised = true ∧ s.accident = false ∧
       (s.act = .damages .equipment ∨ s.act = .damages .sign ∨ s.act = .removes .equipment ∨ s.act = .removes .sign ∨
         s.act = .changesMeaning)
+    exceptions := [scriptException]
     deontic := .duty fun _ c => 100 ≤ c ∧ c ≤ 300 }
 
 /-- A pedestrian breaks a guard rail. -/
-def witness : Case := { participant := true, act := .damages .equipment, unauthorised := true, accident := false }
+def witness : Case := { participant := true, act := .damages .equipment, unauthorised := true, scriptCovered := false, accident := false }
 
 /-- A pedestrian breaks up the carriageway: čl. 234a only. -/
 def carriageway : Case := { witness with act := .damages .carriageway }
 
 /-- A person removes a sign: čl. 235 only. -/
 def signRemoved : Case := { witness with act := .removes .sign }
+
+theorem equipment_applies : equipment.applies witness := by
+  refine ⟨⟨rfl, rfl, Or.inl rfl⟩, ?_⟩
+  intro e he h
+  cases he with
+  | head => exact Bool.noConfusion h
+  | tail _ h' => cases h'
 
 /-- The witness in words: a pedestrian walking along the road breaks a guard rail on purpose. As a participant in traffic who damages equipment
 on the road the offender falls under čl. 234a st. 1 tač. 1 (400 to 1.000 KM), and as a person who damages the equipment of the road under čl. 235
@@ -98,7 +113,7 @@ clause on priority, and each point has cases the other lacks. -/
 theorem conflict : GenuineConflict road equipment :=
   ⟨witness,
     ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inr (Or.inr (Or.inr rfl))⟩,
-      Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl rfl⟩,
+      equipment_applies,
       500, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
     unsettled_within_act_of_incomparable rfl
       (not_moreSpecific_of (t := carriageway) ⟨rfl, rfl, Or.inr (Or.inl rfl)⟩ (fun h => absurd h.2.2 (by decide)))
@@ -141,6 +156,7 @@ def higherIfTwo : Norm Case Fixing :=
 def lowerIfTwo : Norm Case Fixing :=
   { source := equipment.source
     scope := equipment.scope
+    exceptions := equipment.exceptions
     deontic := .duty fun _ f => f.underHigher = false → 100 ≤ f.amount ∧ f.amount ≤ 300 }
 
 /-- On the reading not taken nothing collides. -/
