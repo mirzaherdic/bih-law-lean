@@ -2192,9 +2192,13 @@ import BihLaw.Findings.Bih1800CrossCheck
 import BihLaw.Findings.Bih1801
 import BihLaw.Findings.Bih1801CrossCheck
 import BihLaw.Findings.Bih1802
+import BihLaw.Findings.Bih1802CrossCheck
 import BihLaw.Findings.Bih1803
+import BihLaw.Findings.Bih1803CrossCheck
 import BihLaw.Findings.Bih1804
+import BihLaw.Findings.Bih1804CrossCheck
 import BihLaw.Findings.Bih1805
+import BihLaw.Findings.Bih1805CrossCheck
 import BihLaw.Findings.Bih1806
 import BihLaw.Findings.Bih1808
 import BihLaw.Findings.Bih1809
