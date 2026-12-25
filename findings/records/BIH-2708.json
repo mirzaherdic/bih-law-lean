@@ -1,0 +1,60 @@
+{
+  "id": "BIH-2708",
+  "title": "War invalid whose total damage lies between two groups (for example 65 %): a war invalid from 20 % (FBiH Zakon o pravima branilaca čl. 3), but čl. 10 and 12 have groups and amounts only for exactly 20, 30 … 100 %",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 3 st. 1",
+      "quote": "pa je zbog toga nastupilo oštećenje njegovog organizma najmanje za 20%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 10",
+      "quote": "V grupa - invalidi sa 70% invaliditeta; VI grupa - invalidi sa 60% invaliditeta;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Lična invalidnina ratnog vojnog invalida utvrđuje se u mjesečnom iznosu, prema grupi vojnog invaliditeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o utvrđivanju procenta vojnog invaliditeta",
+      "gazette": "Službene novine Federacije BiH 41/04 (17/13, 34/18 not included)",
+      "url": "https://web.archive.org/web/20220106210037id_/https://fmbi.gov.ba/wp-content/uploads/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf",
+      "article": "čl. 4 st. 1",
+      "quote": "pa se taj procenat povećava za 10% do 30%, s obzirom na uticaj ostalih oštećenja na cijeli organizam"
+    }
+  ],
+  "defect": {
+    "domain": "the rights of every war invalid with damage of the organism of at least 20 %",
+    "domain_norm": 1,
+    "situation": "An invalid with one damage of 50 % and others that raise the total by 15 to 65 %: the group and the amount of the personal benefit.",
+    "searched": [
+      "the veterans' law 33/04 to 6/26, whole (čl. 3, 9 to 16, 46, 49)",
+      "the military rulebook 41/04 čl. 1 to 19, with a word search of its List for rounding (17/13 and 34/18 not found)",
+      "the rulebook 63/21 čl. 18 and the Lista invaliditeta čl. 1 to 12"
+    ],
+    "not_discretion": "The commission finds the percentage, but no provision lets it or the body choose the group: čl. 9 st. 1 and čl. 10 tie the group to the percentage and čl. 12 the amount to the group."
+  },
+  "explanation": "The twin of BIH-2598 (civilian victims of war). Čl. 3 opens the status from 20 %, čl. 10 has ten groups, each for one exact percentage, and čl. 12 an amount per group. The single damages of the lists come in tens, but the total for several damages is the greatest one raised by 10 to 30 % for the others (military rulebook čl. 4) or by up to 20 (Lista invaliditeta 63/21 čl. 6), with no rule that it ends in a multiple of ten: 50 % raised by 15 is 65 %. Doubts: (1) in practice totals may always be set in tens; (2) the group may be read as reaching up to the next one, the natural reading, which the text does not state. Low: a drafting slip with a ready reading. The amendments 17/13 and 34/18 of the military rulebook were not found and may hold a rule on rounding. Candidate only: a gap has no proof predicate. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
+  "found_in": "MH-1608",
+  "found_at": "2026-12-25"
+}

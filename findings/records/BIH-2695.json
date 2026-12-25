@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2695",
+  "title": "Both parents of an unmarried killed veteran who each have other income: a family benefit of 50 % of the base (FBiH Zakon o pravima branilaca čl. 22 st. 2) vs 15 % (čl. 22 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 22 st. 2",
+      "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja neženjenog poginulog branioca, porodična invalidnina iznosi 50% od osnovice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 22 st. 4",
+      "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja koji imaju druge mjesečne prihode, porodična invalidnina iznosi 15% od osnovice."
+    }
+  ],
+  "explanation": "Who: the municipal body that fixes the benefit of a father and mother with pensions whose unmarried son was killed. Čl. 22 st. 2 gives 50 % of the base for the parents of an unmarried veteran and asks nothing about income. St. 4 gives 15 % to both parents 'koji imaju druge mjesečne prihode' and, unlike st. 3 and 5, does not say that the veteran was married. Found by the search of the schedule fbih-zpb-22 (BihLaw.Discovery.FbihZpb22.genuine_c22_2_c22_4). Priority: one act; the conditions cross (st. 2 covers parents without income, st. 4 parents of a married veteran), so no rule settles it. Doubt, and it is strong: st. 4 follows st. 3, on one parent of a married veteran with income, and may go on from it, as st. 6 goes on from st. 5 by an express reference; st. 4 has no such reference. On that reading there is no conflict. The certify session should prove both readings. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
+  "found_in": "MH-1608",
+  "found_at": "2026-12-25"
+}

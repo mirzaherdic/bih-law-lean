@@ -292676,5 +292676,296 @@
         }
       ]
     }
+  },
+  "fbih-zpb-22": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [],
+              "čl. 22 st. 2",
+              "čl. 22 st. 4"
+            ],
+            [
+              [],
+              "čl. 22 st. 4",
+              "čl. 22 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c22_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_4": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_6": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c22_2 c22_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_2 c22_6": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_4 c22_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_4 c22_6": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22_6 c22_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c22_6 c22_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "points": [
+            []
+          ]
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

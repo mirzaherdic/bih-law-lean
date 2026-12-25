@@ -94,7 +94,7 @@ Act: `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica`
 - **Deleted**: čl. 7, 8a, 19a (`repealed` in `meta.json`). The rights of demobilised veterans are in the law 54/19 (next section).
 - **Earlier wording.** Čl. 14 paid 100, 70 and 50 % of the base before 15. 4. 2022; čl. 20 st. 1 item 2 asked for incapacity before 15 or 25 before 60/24. A finding on earlier years needs the older text: replay the edit list up to the act wanted.
 - **6/26** was read in the Parliament's adopted text, not on the gazette page.
-- **Leads, not findings**: `documentation/leads/mh-1589-veterans-law.md`.
+- **Leads**: `documentation/leads/mh-1589-veterans-law.md`, settled in `documentation/leads/mh-1608-veterans-law.md`.
 
 ## Demobilised veterans 54/19 to 59/26, and the control of legality 82/09 to 103/21 (MH-1609)
 

@@ -12288,6 +12288,66 @@
       }
     },
     {
+      "schedule": "fbih-zpb-22",
+      "pair": [
+        "čl. 22 st. 2",
+        "čl. 22 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "ozenjen": false,
+          "prihodi": "oba"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpb22",
+        "theorem": "BihLaw.Discovery.FbihZpb22.genuine_c22_2_c22_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2695",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pravima branilaca čl. 22 st. 2, 4, 6: čl. 22 st. 2 and čl. 22 st. 4 both apply at  (ozenjen = false, prihodi = oba)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pravima branilaca i članova njihovih porodica",
+            "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+            "article": "čl. 22 st. 2",
+            "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+            "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja neženjenog poginulog branioca, porodična invalidnina iznosi 50% od osnovice."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pravima branilaca i članova njihovih porodica",
+            "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+            "article": "čl. 22 st. 4",
+            "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+            "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja koji imaju druge mjesečne prihode, porodična invalidnina iznosi 15% od osnovice."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpb-22: at  (ozenjen = false, prihodi = oba) both čl. 22 st. 2 and čl. 22 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 22 st. 4 is read on its own words: it names no married veteran, unlike st. 3 and 5. Read as going on from st. 3 (parents of a married veteran only), it does not meet st. 2. 'Pod uslovima iz stava (5)' takes over both conditions of st. 5: a married veteran and no other income of either parent. The value 'jedan' is one parent of the two with other income while both use the benefit; the words are those of st. 3 on that parent. Not modelled: čl. 22 st. 7 (an express exception ('izuzetno') that sends to st. 1 or 2; its cases are left out of the situation).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zpd-36-4",
       "pair": [
         "čl. 36 st. 3",

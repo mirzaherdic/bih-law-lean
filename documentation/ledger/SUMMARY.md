@@ -12,15 +12,15 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 159 | 250 | 0 | 0 | 0 | 315 | 448 |
-| finite_case | 9 | 25 | 200 | 159 | 10 | 45 | 294 | 21 | 393 |
-| threshold_grid | 20 | 25 | 218 | 153 | 45 | 113 | 183 | 6 | 416 |
-| dead_rule | 15 | 25 | 91 | 280 | 0 | 0 | 11 | 341 | 411 |
-| impossible_duty | 15 | 25 | 91 | 287 | 0 | 0 | 11 | 334 | 418 |
-| definition_defect | 13 | 0 | 108 | 84 | 0 | 0 | 70 | 488 | 205 |
-| gap | 15 | 25 | 91 | 358 | 0 | 0 | 11 | 263 | 489 |
-| temporal_scope | 14 | 25 | 88 | 395 | 0 | 0 | 35 | 206 | 522 |
-| joint_compliance | 8 | 25 | 217 | 118 | 0 | 34 | 360 | 1 | 368 |
+| semantic | 14 | 25 | 157 | 250 | 0 | 0 | 0 | 317 | 446 |
+| finite_case | 9 | 25 | 198 | 161 | 10 | 45 | 294 | 21 | 393 |
+| threshold_grid | 20 | 25 | 216 | 155 | 45 | 113 | 183 | 6 | 416 |
+| dead_rule | 15 | 25 | 89 | 280 | 0 | 0 | 11 | 343 | 409 |
+| impossible_duty | 15 | 25 | 89 | 287 | 0 | 0 | 11 | 336 | 416 |
+| definition_defect | 13 | 0 | 106 | 84 | 0 | 0 | 70 | 490 | 203 |
+| gap | 15 | 25 | 89 | 358 | 0 | 0 | 11 | 265 | 487 |
+| temporal_scope | 14 | 25 | 86 | 395 | 0 | 0 | 35 | 208 | 520 |
+| joint_compliance | 8 | 25 | 215 | 120 | 0 | 34 | 360 | 1 | 368 |
 | amendment_regression | 3 | 0 | 266 | 2 | 0 | 115 | 345 | 32 | 271 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | health | 17 | 8 | 66 | 167 | 4 | 23 | 88 | 167 | 258 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 9 | 24 | 61 | 76 | 0 | 7 | 16 | 37 | 170 |
-| other | 49 | 40 | 846 | 653 | 14 | 134 | 723 | 1091 | 1588 |
+| other | 49 | 40 | 828 | 659 | 14 | 134 | 723 | 1103 | 1576 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 96 | 140 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | canton-unsko-sanski | 0 | 0 | 29 | 155 | 1 | 9 | 48 | 28 | 184 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 91 | 2 | 26 | 98 | 135 | 159 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 5 | 11 | 35 | 85 | 74 |
-| fbih | 49 | 88 | 449 | 494 | 11 | 78 | 341 | 510 | 1080 |
+| fbih | 49 | 88 | 431 | 500 | 11 | 78 | 341 | 522 | 1068 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 391 | 440 | 1 | 63 | 350 | 538 | 858 |
 
@@ -367,6 +367,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/pravilnik-o-radu-komisije-za-davanje-strucnog-misljenja-radi-utvrdjivanja-statusa-posebne-kategorije-civilnih-zrtava-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | searched | partial | unsupported |
 | `fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika` | partial | partial | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
@@ -438,6 +439,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica` | searched | partial | partial | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-prekrsajima` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-premjeru-i-katastru-nekretnina` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-premjeru-i-katastru-zemljista` | stale | not_applicable | not_applicable | stale | stale | stale | stale | stale | not_applicable | pending |
@@ -844,6 +846,7 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-1592.json (MH-1592)`
 - `documentation/screening/mh-1594.json (MH-1594)`
 - `documentation/screening/mh-160.json (MH-160)`
+- `documentation/screening/mh-1608.json (MH-1608)`
 - `documentation/screening/mh-162.json (MH-162)`
 - `documentation/screening/mh-164.json (MH-164)`
 - `documentation/screening/mh-167.json (MH-167)`
@@ -1012,4 +1015,4 @@ Acts: 763 (738 with extracted norms). Techniques: 10. Pairs: 7630.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2029.
+Findings named by `searched` entries (new or related): 2047.

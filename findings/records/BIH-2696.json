@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2696",
+  "title": "Parents of a married killed veteran who both use the family benefit, only one of them with other income: a right (FBiH Zakon o pravima branilaca čl. 20 st. 1 item 3), but čl. 22 has an amount only where both have income or neither has",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 20 st. 1 tač. 3",
+      "quote": "roditelji i usvojioci imaju pravo na porodičnu invalidninu iako su lica iz tačke 1. i 2. stava 1. ovog člana ostvarila to pravo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 22 st. 4",
+      "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja koji imaju druge mjesečne prihode, porodična invalidnina iznosi 15% od osnovice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 22 st. 6",
+      "quote": "Ukoliko porodičnu invalidninu koriste oba roditelja pod uslovima iz stava (5) ovog člana, porodična invalidnina iznosi 50% od osnovice."
+    }
+  ],
+  "defect": {
+    "domain": "the family benefit of the parents of killed veterans, a right čl. 20 gives without regard to income",
+    "domain_norm": 1,
+    "situation": "Both parents of a married veteran with children use the benefit; the father has a pension, the mother has no income.",
+    "searched": [
+      "the veterans' law 33/04 to 6/26, whole (čl. 12, 17, 20 to 25, 32 to 34, 37, 57, 59)",
+      "the rulebooks of 41/04 (none on family benefits)",
+      "the ZUP, which holds no rule on amounts"
+    ],
+    "not_discretion": "The amounts are fixed shares of the base; no provision lets the body choose one. Čl. 59 sends to other regulations, none of which sets this benefit."
+  },
+  "explanation": "Čl. 22 sorts the parents of a married veteran by income: one parent with income 10 % (st. 3), both with income 15 % (st. 4), one without 43 % (st. 5), both without 50 % (st. 6, 'pod uslovima iz stava (5)'). Where the father has a pension and the mother no income, and both use the benefit, no paragraph fits: 15 % and 50 % are far apart. Found by the gap search of the schedule fbih-zpb-22. Doubt: the body may treat each parent alone (10 % and 43 %), but st. 3 and 5 are for one parent who uses the benefit, and čl. 24 supposes one benefit shared in equal parts. Candidate only: a gap has no proof predicate. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text; čl. 22 st. 5 and 6 as 29/22 čl. 11 replaced them. Record: documentation/leads/mh-1608-veterans-law.md.",
+  "found_in": "MH-1608",
+  "found_at": "2026-12-25"
+}

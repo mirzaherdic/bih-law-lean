@@ -1,0 +1,211 @@
+{
+ "issue": "MH-1608",
+ "kind": "sweep",
+ "title": "FBiH law on the rights of veterans (33/04 to 6/26) with the 41/04 rulebook on its medical commissions, within themselves, against the other 41/04 rulebooks, the rulebook 63/21, the law 60/23, the ZUP and the state law on discrimination",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "a45f79d189f577ec6f83db362bd38d979a756134fbb98fceea47906b772c3744",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "5e9f8ee911f4b7d88109d4401b0f7fb0d8fb30cdb4bddb500beaadafc2541736",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–70 (as amended to 6/26)",
+     "commissions rulebook 41/04, whole (without 29/11, 63/15, 22/16, 44/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Both acts read whole, against each other, the three other 41/04 rulebooks and 63/21 with its Lista (whole acts recorded in mh-1587.json), 60/23, the ZUP, the pension, civil service and state discrimination laws in the articles the leads file names. Every lead of MH-1589, MH-1587 and MH-1654 settled there. Missing: 17/13, 34/18, 15/13, 29/11, 63/15, 22/16, 44/18, 62/23, 21/24 and the law on the Institute 70/07.",
+    "findings": [
+     "BIH-2691",
+     "BIH-2692",
+     "BIH-2693",
+     "BIH-2694",
+     "BIH-2698",
+     "BIH-2699",
+     "BIH-2700",
+     "BIH-2701",
+     "BIH-2702",
+     "BIH-2703",
+     "BIH-2704",
+     "BIH-2705",
+     "BIH-2706",
+     "BIH-2707"
+    ],
+    "related": [
+     "BIH-2315",
+     "BIH-2589",
+     "BIH-2642"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 22 st. 2, 4, 6"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpb-22.json",
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "run.py --search on the schedule fbih-zpb-22 (married or not, which parents have income): one genuine collision, st. 2 with st. 4, and one gap.",
+    "findings": [
+     "BIH-2695",
+     "BIH-2696"
+    ],
+    "acts": [
+     "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 13, 15, 17, 20, 21, 21a, 30, 31a, 47",
+     "commissions rulebook čl. 2, 24, 25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Family members, degrees of care and commissions sorted by status, kind of damage and history of the household: open terms (wholly unable, teško oštećenje) and different outcomes, no small set of features. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 3, 4, 9, 11, 20, 21, 21a, 21c, 35, 37, 49, 66",
+     "commissions rulebook čl. 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "triage.py: 7 eligible groups in the law, none in the rulebook. Dates sort statuses; čl. 11 caps a computed percentage; the ages stand in 'kada navrši', which run.py does not read as an endpoint; čl. 21 is a share of the base, čl. 21a a share of the invalid's own benefit; čl. 35 and 49 count from different days. Not searched by the tool; limits compared by hand, the hits are listed under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–70 (as amended to 6/26)",
+     "commissions rulebook 41/04, whole (without 29/11, 63/15, 22/16, 44/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Every condition read. Čl. 32 st. 3 and 35 st. 2 cite a paragraph moved by 90/17 (mechanical). Čl. 9 st. 5 on psychosomatic damage keeps cases with papers from the 90 days, so it is not dead beside čl. 45.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–70 (as amended to 6/26)",
+     "commissions rulebook 41/04, whole (without 29/11, 63/15, 22/16, 44/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Every duty read with its time and papers. The revision within three months has a rule for silence (čl. 41 st. 4). Waiting four years for a right that lapses in three is a permission of the invalid, recorded as a conflict.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–70 (as amended to 6/26)",
+     "commissions rulebook 41/04, whole (without 29/11, 63/15, 22/16, 44/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "definitions.py on the law, the military and the commissions rulebooks: 5 definitions, no circle, no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica corpus/fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta corpus/fbih/pravilnik-o-radu-ljekarskih-komisija-u-postupku-za-ostvarivanje-prava-po-zakonu-o-pravima-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–70 (as amended to 6/26)",
+     "commissions rulebook 41/04, whole (without 29/11, 63/15, 22/16, 44/18)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpb-22.json",
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Read against the express domains (law čl. 1, 3, 17, 20; rulebook čl. 1). One gap also by the search of fbih-zpb-22 (assignment married, one parent with income).",
+    "findings": [
+     "BIH-2696",
+     "BIH-2697",
+     "BIH-2708"
+    ],
+    "related": [
+     "BIH-2598"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 12, 21a, 32, 35, 45, 57, 62–70 and the own dates of 70/07, 90/17, 29/22, 60/24, 6/26",
+     "commissions rulebook, final articles",
+     "Lista invaliditeta čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Every pair governs together at a date after 29/22 (family benefits) or 60/24 (the child). The Lista čl. 1 keeps the 41/04 rulebooks for holders of older rights, noted in the records. The law is one act: its amendments give no order by date.",
+    "findings": [
+     "BIH-2692",
+     "BIH-2693",
+     "BIH-2694",
+     "BIH-2698"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 47 st. 1–4, 9",
+     "commissions rulebook čl. 2, 24, 25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1608-veterans-law.md"
+    ],
+    "note": "Composition of the commissions (number, specialists, both peoples represented): two or three members can meet all of them. Not searched by the tool, read by hand; triage.py names čl. 47 as the only group. No shares of one whole."
+   }
+  ]
+ }
+}

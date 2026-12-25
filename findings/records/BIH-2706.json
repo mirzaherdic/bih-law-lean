@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2706",
+  "title": "Person who is both a war invalid and a civilian victim of war and qualifies for the care allowance under both laws: may choose either (FBiH Zakon o pravima branilaca čl. 33 st. 2) vs cannot use the civilian victims' allowance if the veterans' one is open to them (FBiH Zakon o zaštiti civilnih žrtava rata 60/23 čl. 6 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "mogu po sopstvenom izboru koristiti pravo na taj dodatak samo prema ovom Zakonu ili prema drugom propisu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "article": "čl. 6 st. 1",
+      "quote": "Pravo utvrđeno ovim zakonom ne može ostvarivati osoba koja isto pravo koristi ili može koristiti po osnovu drugih propisa."
+    }
+  ],
+  "explanation": "Who: a person wounded as a civilian by a shell in 1992 and again as a soldier in 1994, with damage of groups I to IV on both grounds and unable to meet basic needs alone. The veterans' law lets them choose the care allowance under that law or under another regulation, 'po istom ili drugom osnovu'. 60/23 bars whoever can have the same right elsewhere. The twin of BIH-2589 (13/25): decide the two together. The exceptions of 60/23 čl. 6 st. 2 do not reach the case: item a) is the monthly benefit of survivors of sexual violence, item b) damage from leftover explosives. Priority: same order and rank; 60/23 is later and general for every other regulation, čl. 33 is earlier and about disabled veterans only: earlier special against later general rule. Doubts: (1) if not having the right elsewhere is one of the conditions of 60/23, the veteran never 'ispunjava uvjete' of the other regulation and nothing collides: prove both readings; (2) the effect is small, since the veterans' allowance is higher (100 to 200 % of the full base, against 50 to 100 % of 70 % of it). Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
+  "found_in": "MH-1608",
+  "found_at": "2026-12-25"
+}

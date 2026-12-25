@@ -14565,6 +14565,114 @@
       ]
     },
     {
+      "id": "fbih-zpb-22",
+      "title": "FBiH Zakon o pravima branilaca čl. 22 st. 2, 4, 6: the family benefit of both parents of a killed veteran, by whether the veteran was married and which parents have other income",
+      "module": "BihLaw.Discovery.FbihZpb22",
+      "rules": 3,
+      "features": [
+        {
+          "field": "ozenjen",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 22 st. 5"
+        },
+        {
+          "field": "prihodi",
+          "kind": "enum",
+          "values": [
+            "oba",
+            "jedan",
+            "nijedan"
+          ],
+          "article": "čl. 22 st. 4"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 22 st. 7",
+          "status": "unsupported",
+          "why": "an express exception ('izuzetno') that sends to st. 1 or 2; its cases are left out of the situation"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 4,
+              "features": {
+                "ozenjen": true,
+                "prihodi": "jedan"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 22 st. 2",
+                "čl. 22 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "ozenjen": false,
+                  "prihodi": "oba"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "ozenjen": false,
+                  "prihodi": "jedan"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "ozenjen": true,
+                  "prihodi": "oba"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2695",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-2695",
+          "role": "found by this search (MH-1608)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "fbih-zpd-23",
       "title": "FBiH Zakon o porezu na dohodak čl. 23 st. 1–2 with čl. 5 tač. 10 and čl. 6 tač. 14: whether a winning from a prize game or a game of chance is taxed, by its value and whether it is a quiz prize for knowledge or a winning of a company's advertising prize game in its own products",
       "module": "BihLaw.Discovery.FbihZpd23",
