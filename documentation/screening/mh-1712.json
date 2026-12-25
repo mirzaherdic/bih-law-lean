@@ -1,0 +1,207 @@
+{
+ "issue": "MH-1712",
+ "kind": "sweep",
+ "title": "FBiH law on courts, staff provisions, against the civil service law, the employees law and the Zakon o radu",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "149f0f848e671be7dc3736d121b9f7da653c02f80885e483db08bad7dbec409e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52",
+     "civil service law čl. 1–77",
+     "employees law čl. 1–81",
+     "Zakon o radu čl. 1, 4, 20–22, 32–34"
+    ],
+    "note": "The staff provisions compared with the two service laws and the articles of the Zakon o radu they lead to. The lead (probation of three months, čl. 49, against six, civil service law čl. 32) and the rating of staff (čl. 51) are settled: civil service law čl. 74 and employees law čl. 73 reach the courts only 'ako posebnim zakonom nije drugačije određeno'. Volunteers (čl. 46 st. 3 against Zakon o radu čl. 34): one of the two gives way on either reading. The service laws were read for this comparison, not within themselves.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "replaces": [
+     "MH-1384"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52",
+     "the cantonal laws on civil servants and employees"
+    ],
+    "note": "Since 4/12 the federal civil service law reaches cantonal bodies only through cantonal law, so the staff of cantonal and municipal courts needs its own comparison.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "issue": "MH-2104",
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52",
+     "civil service law čl. 32, 33",
+     "employees law čl. 28, 34, 35"
+    ],
+    "note": "Who rates whom, by kind of staff, is sorted across three acts; a schedule takes one act. Read by hand: settled by the clauses for courts.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "courts law čl. 45, 49, 51",
+     "civil service law čl. 32, 33, 37",
+     "employees law čl. 28, 34, 37",
+     "Zakon o radu čl. 21, 32, 34"
+    ],
+    "note": "Lengths of probation and traineeship and the interval of rating stand in different acts; a schedule takes one act. Read by hand: settled by the clauses or compatible.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52"
+    ],
+    "note": "Read: no condition contradicts itself.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52"
+    ],
+    "note": "Read: probation at every admission and a yearly rating can be met by every court.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 42 st. 2 and the definitions of the four acts"
+    ],
+    "note": "No term defined twice; the one circle ('službena tajna', courts law čl. 55) was read in MH-1384 and is harmless. 'Službenici suda' is defined once.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-radu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52"
+    ],
+    "note": "Read: in a court without a secretary čl. 34 says who does the secretary's work, so also the rating of čl. 51 st. 2; čl. 48 sends every other question of status to the rules on officials.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "courts law čl. 81",
+     "civil service law čl. 74, 74a, 77",
+     "employees law čl. 73, 81",
+     "Zakon o radu čl. 1"
+    ],
+    "note": "All govern together today. The employees law (16. 8. 2005) and the Zakon o radu (2016) are later than the courts law (12. 7. 2005) but defer to other laws in their own words, so the order in time does not decide. 4/12 took the cantons out of čl. 74.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "courts law čl. 32–34, 37, 42–52"
+    ],
+    "note": "No quotas or shares on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-1712-court-staff.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

@@ -13,8 +13,8 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 18 | 25 | 139 | 259 | 0 | 0 | 0 | 365 | 441 |
-| finite_case | 13 | 25 | 188 | 188 | 10 | 56 | 304 | 22 | 414 |
-| threshold_grid | 24 | 25 | 203 | 183 | 42 | 125 | 198 | 6 | 435 |
+| finite_case | 13 | 25 | 188 | 188 | 10 | 57 | 303 | 22 | 414 |
+| threshold_grid | 24 | 25 | 203 | 183 | 42 | 126 | 197 | 6 | 435 |
 | dead_rule | 19 | 25 | 73 | 286 | 0 | 0 | 11 | 392 | 403 |
 | impossible_duty | 19 | 25 | 73 | 295 | 0 | 0 | 11 | 383 | 412 |
 | definition_defect | 17 | 0 | 90 | 83 | 0 | 0 | 81 | 535 | 190 |
@@ -36,7 +36,7 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 76 | 40 | 701 | 778 | 13 | 151 | 802 | 1329 | 1595 |
+| other | 76 | 40 | 701 | 778 | 13 | 153 | 800 | 1329 | 1595 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 | canton-unsko-sanski | 0 | 0 | 29 | 158 | 1 | 11 | 52 | 39 | 187 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 93 | 2 | 28 | 102 | 147 | 161 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 40 | 5 | 13 | 39 | 96 | 77 |
-| fbih | 58 | 88 | 324 | 550 | 11 | 80 | 363 | 636 | 1020 |
+| fbih | 58 | 88 | 324 | 550 | 11 | 82 | 361 | 636 | 1020 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 44 | 0 | 397 | 463 | 1 | 65 | 374 | 566 | 904 |
 
@@ -462,7 +462,7 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 | `fbih/zakon-o-maticnim-knjigama` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
-| `fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine` | stale | not_applicable | not_applicable | stale | stale | partial | stale | stale | not_applicable | pending |
+| `fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine` | stale | unsupported | unsupported | stale | stale | partial | stale | stale | not_applicable | pending |
 | `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
@@ -936,6 +936,7 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 - `documentation/screening/mh-1690.json (MH-1690)`
 - `documentation/screening/mh-1706.json (MH-1706)`
 - `documentation/screening/mh-171.json (MH-171)`
+- `documentation/screening/mh-1712.json (MH-1712)`
 - `documentation/screening/mh-1719.json (MH-1719)`
 - `documentation/screening/mh-1723.json (MH-1723)`
 - `documentation/screening/mh-173.json (MH-173)`
@@ -1107,4 +1108,4 @@ Acts: 806 (781 with extracted norms). Techniques: 10. Pairs: 8060.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2359.
+Findings named by `searched` entries (new or related): 2357.

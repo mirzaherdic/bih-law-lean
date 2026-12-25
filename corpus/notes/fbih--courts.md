@@ -23,6 +23,8 @@ Act: `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine`
 - **Searched in MH-1384** (`documentation/leads/mh-1384-courts-law.md`): BIH-2284 (rejected: the later clause of Zakon o prekršajima čl. 113 st. 2 counts, not čl. 80 st. 2; MH-1711), 2285; the leads below are decided there. Čl. 24 against the laws that give the register of institutions to another court: cantonal laws on institutions čl. 66 st. 2 (BIH-1866, 1867) and the decree on institutions
   čl. 47 st. 1 ('viši sud'). Čl. 37 st. 2 cites the criteria of čl. 41 (evaluation of judges) where čl. 42 has those on staff. Čl. 76 st. 1 cites čl. 27 tač. 4 g), since 22/06 tač. 5 g). Čl. 28 tač. 1 d) (all administrative
   disputes) beside Zakon o udruženjima i fondacijama čl. 32. Čl. 27 tač. 1 (all proceedings against minors), čl. 9 and 79 (lay judges) beside the criminal procedure laws.
+- **Staff (čl. 32–34, 37, 42–52), searched in MH-1712** (`documentation/leads/mh-1712-court-staff.md`): no candidate. The federal civil service law (čl. 74) and employees law (čl. 73) reach the courts only 'ako posebnim zakonom
+  nije drugačije određeno', so čl. 49 (probation of three months) and čl. 51 (who rates) go before their rules. The cantonal service laws: MH-2104.
 
 ## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
 
