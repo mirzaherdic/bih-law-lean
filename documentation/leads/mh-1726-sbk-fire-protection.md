@@ -4,10 +4,10 @@ Where the Srednjobosanski kanton law on fire protection and firefighting departs
 by provision and reading each difference. These are leads for a candidate search, not findings: none was tested, and the scope and exceptions of
 the two laws were not weighed.
 
-**Condition for all of them.** The corpus has the cantonal law as sent to the vote; only čl. 1, 112 and 114 are the published wording
-(`corpus/notes/canton-srednjobosanski.md`). A finding on another article waits for the pages of 15/12.
+**Read again in MH-1731 on the published text** (15/12, found then; the leads were first taken from the text sent to the vote). Every lead below stands on
+the published wording unless it says otherwise.
 
-## Leads on the published wording
+## Pay (judgment U-54/23)
 
 1. **Passive duty, 10%.** SBK čl. 112 st. (1) fixes 10% for each hour. FBiH čl. 112 st. (3), since 77/25 (in force 16. 10. 2025), leaves the amount to the regulation on
    pay of the canton, municipality and city 'u ovisnosti od materijalnih mogućnosti'. Question: may a cantonal law fix it for the municipalities?
@@ -16,11 +16,11 @@ the two laws were not weighed.
 3. **Judgment U-54/23** (6/24): čl. 112 and 114 of the cantonal law violated the right to local self-government of Općina Travnik. Leads 1 and 2 must say what
    is left of the two articles for that municipality and for the others.
 
-## Leads on the copy's wording (read 15/12 first)
+## Other leads
 
 4. **Who tests the built-in system.** SBK čl. 48 st. (2) keeps the installer only from the *first* test after installation; FBiH čl. 47 st. 2 keeps it from
    testing at all. A later test by the installer is allowed by one law and forbidden by the other.
-5. **Who issues the firefighter's card.** SBK čl. 73 st. (3): the Kantonalna uprava; FBiH čl. 73 st. 3: the commander of the unit.
+5. **Dropped: who issues the firefighter's card.** The published čl. 73 st. (3) has the commander of the unit, as FBiH čl. 73 st. 3.
 6. **Help of other entities, states and the Armed Forces.** SBK čl. 102 has the Kantonalna uprava ask through the Federal Administration; FBiH čl. 102 has the
    Federal Administration ask. The cantonal text says 'na način propisan članom 102. Federalnog zakona', so probably compatible.
 7. **Fire watch over stored liquids.** SBK čl. 47 st. (1) a): explosives to 5 kg, liquids to 2,000 litres, gases to 5 m³; FBiH čl. 46 st. 1 tač. 1:
@@ -41,7 +41,13 @@ the two laws were not weighed.
 14. **Protected areas.** SBK čl. 148 st. (1) g) (ministry of the interior) and čl. 153 st. (1) (inspectors of heritage) both inspect fire protection measures there. The federal law has the same
     pair (čl. 151 st. 2 tač. 7, čl. 157 st. 1), so the question belongs to its candidate search (MH-1727) too.
 15. **Internal references.** SBK čl. 158 g) fines ordering measures 'bez rješenja' by čl. 99; čl. 88 st. (2) cites 'člana 29. zakona'; čl. 23 st. (2) and čl. 46
-    cite čl. 21 st. (4), which only refers on. Mechanical, and only if 15/12 prints the same.
+    cite čl. 21 st. (4), which only refers on. Mechanical; 15/12 prints čl. 88 st. (2) 'člana 29. ovoga zakona', which is right, and the others as here.
+16. **Testing of the built-in systems** (published text only). SBK čl. 49 sets no least number of tests; FBiH čl. 48 asks for at least two a year. Both can be met, so
+    a gap at most.
+17. **Certificate of the inspection** (published text only). SBK čl. 37 st. (2) asks the investor for a certificate of the ministry's inspection beside the main design, with
+    nothing on its conditions or procedure; FBiH čl. 36 knows only the expert opinion. Read with lead 11.
+18. **Commander of a voluntary unit** (published text only). SBK čl. 78 st. (3) 'uz saglasnost' of the professional unit's commander, FBiH čl. 78 st. 3 'u sporazumu':
+    probably the same rule.
 
 ## Checked and dropped
 

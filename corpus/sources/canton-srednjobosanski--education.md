@@ -118,7 +118,7 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit l
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01 (24. 8. 2001, item 150, pp. 483–504; Assembly 23. 8. 2001, Broj: 01-38-456/01), Zakon o izmjenama i dopunama 17/04 (30. 12. 2004, item 346, pp. 1219–1224; Broj: 01-02-635/04) | **Ingested** (Bosnian edition, 17/04 applied): 132 articles, 457 norms |
-| Zakon o izmjeni Zakona o srednjoj školi | 15/12 | **Not found on any official site, not applied**; most probably rewrote čl. 64 |
+| Zakon o izmjeni Zakona o srednjoj školi | 15/12 (7. 12. 2012, item 469, pp. 1361–1362) | **Found in MH-1731** (the whole issue: `canton-srednjobosanski.md`, "law on fire protection"), **not applied yet**; rewrites čl. 64 |
 | Odluka Visokog predstavnika (7. 7. 2004) enacting the Zakon o izmjenama i dopunama | 11/04 | Read on ohr.int (`/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli/`; the page ending `-2` is Zapadnohercegovački kanton's), not ingested: 17/04 čl. 21 confirms it; used to check the 17/04 transcription |
 
 - **Files:** `Zakon-o-srednjoj-skoli.pdf` (SHA-256 `9afd87da…b37b2`, 22 pages, all of pp. 483–504) and
@@ -150,9 +150,8 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit l
     Gornji Vakuf's site shows no law; no working site of the other schools was found by guessing addresses.
   - *Not completed:* the Wayback Machine was partly offline; its list of the Ministry's URLs was cut at 400 entries, and that of the Government's
     URLs with 'zakon' did not answer. Seven web searches gave only the commercial database (not opened) and the law office's page.
-  - **To request:** Službene novine Srednjobosanskog kantona 15/12 (November 2012 or later), the Zakon o izmjeni Zakona o srednjoj školi with its
-    Ukaz, from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik, the Ministry, or a library; one request can
-    also ask for 11/01 pp. 466 and 482 (MH-851).
+  - **To request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik, the Ministry or a library: only 11/01 pp. 466
+    and 482 (MH-851). 15/12 with the Ukaz was found in MH-1731.
 - **Unofficial texts seen, not used as text:** the law office's (Bosnian), compared word by word with the 11/01 transcription as a
   check of the reading; `asubih.ba` (Croatian, 'sa unesenim izmjenama': 11/01 with 17/04 only).
 - A draft Zakon o strukovnom obrazovanju i obuci (7. 11. 2025, public debate) is on the Ministry's site (`/2026/04/Nacrt-zakona-o-strukovnom-…docx`):

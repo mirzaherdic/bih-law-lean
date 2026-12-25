@@ -222,8 +222,7 @@ Lead of MH-863. Srednjobosanski kanton's law was not found on 2026-12-22 (MH-935
 - **Also cited in** the Ministry of Justice's page and acts of 2/14, 8/18, 9/19 and 2/26; most acts cite the federal law as '29/03 … 8/06', 2/14 adds 4/12.
 - **Not checked:** the issues 8/11 to the end of 2012 (the Government's gazette list starts in 2013) for an amending act. The Wayback Machine's lists of
   the municipal sites read before the law was found (Travnik, Vitez, Kiseljak, Kreševo, Dobretići; Fojnica in part) show no file of it; several other hosts did not answer.
-- **Still to request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik or a library: 11/01 pp. 466 and 482 (MH-851)
-  and 15/12 (MH-854).
+- **Still to request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik or a library: 11/01 pp. 466 and 482 (MH-851). 15/12 (MH-854) was found in MH-1731.
 
 ## Srednjobosanski kanton: local self-government law (MH-1360)
 
@@ -247,7 +246,7 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
 - **11/19**: the whole issue, `/media/documents/sluzbene/2019/Sluzbene%20novine%20SBK%20br.11.pdf` (`964c9bb3…53cd`), Bosnian text on the first
   two pages; the masthead stands inside čl. 2 and is left out.
 - **17/12**: the Government's gazette list starts in 2013; the archived URLs of its site read for MH-195 and MH-854 name no such file; one web
-  search found none. To request with 15/12 (MH-854) from the Government's gazette office.
+  search found none. To request from the Government's gazette office. (15/12 whole: MH-1731, below.)
 - **Amendment check**: the text of the 225 issue files of 2013 to 13/26 (MH-199) and of 14/26, searched for the title in both editions: 11/19 only.
   Later acts cite '15/12, 17/12 i 11/19'. Amending laws planned in the work programmes to 4/26 were not adopted: look in each maintenance round.
 
@@ -282,19 +281,23 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`sw`, `so`). Replaces what
 
 The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**
 
-## SBK: law on fire protection and firefighting (MH-1726)
+## SBK: law on fire protection and firefighting (MH-1726, MH-1731); the issue 15/12
 
 Recipe: `scripts/corpus/sbk_fire_protection.py`; norms: `sbk_fire_protection_norms.py` and `.txt`. Searched 2026-12-25.
 
 | Act | Gazette | Source | Status |
 |---|---|---|---|
-| Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona | 15/12 (date and item not known) | https://kucz.ks.gov.ba/sites/kucz.ks.gov.ba/files/2025-03/zakon_o_zastiti_od_pozara_i_vatrogastvu_srednjobosanskog_kantona.pdf (Kanton Sarajevo's civil protection administration; text layer; session number and date blank) | **Ingested**, as the text before the vote |
-| Čl. 1, 112, 114 of the same law, as published | quoted in judgment U-54/23 of 4. 4. 2024, 6/24 (29. 5. 2024, item 771, pp. 2771–2775, Bosnian) | https://www.sbk-ksb.gov.ba/media/documents/Binder_6.pdf | **Used** for these three articles |
+| Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona | 15/12 (7. 12. 2012, items 470 and 471, pp. 1362–1429) | the whole issue, `https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf`, Wayback Machine capture 20260110142920 (120 pages, text layer; SHA-256 `f6b5e22b…4286f7`) | **Ingested** (MH-1731), Bosnian edition |
+| The same law, text sent to the vote | none | https://kucz.ks.gov.ba/sites/kucz.ks.gov.ba/files/2025-03/zakon_o_zastiti_od_pozara_i_vatrogastvu_srednjobosanskog_kantona.pdf (session number and date blank) | Used in MH-1726, replaced |
+| Čl. 1, 112, 114 as quoted in judgment U-54/23 of 4. 4. 2024 | 6/24 (29. 5. 2024, item 771, pp. 2771–2775, Bosnian) | https://www.sbk-ksb.gov.ba/media/documents/Binder_6.pdf | Agrees with 15/12 in rules and numbers, not in every word |
 
-- The number 15/12 is confirmed by acts of 8/19, 4/24, 6/24, 2/26, 6/26 and 10/26 that cite the law. The Government posts issues from 2013 only; the
-  issue 15/12 is known here through the Ministry's extract of another law (administration law, item 473).
-- Looked for a gazette copy: two web searches (only the copy above); `kucz.sbk-ksb.gov.ba`, the canton's own civil protection administration, which
-  posts the federal law, refused connections and answered 503 on 2026-12-25; the Wayback Machine was offline that day. Both are to be tried again in MH-1731.
-- No amending law: the texts of the 225 issues of 2013 to 13/26 were searched for the title. A correction in 17/12 touches another law of 15/12; whether it
-  touches this one is not known.
+- **The file is the whole issue 15/12**, not only the law, although its name says so. It also holds the Zakon o izmjeni Zakona o srednjoj školi (items 468
+  and 469, pp. 1361–1362, Broj: 01-02-529/12; čl. 1 rewrites čl. 64), which MH-766 and MH-854 looked for, and the Zakon o organizovanju i djelokrugu (item
+  473), ingested in MH-1365 from an extract. Both are left to a follow-up issue.
+- **How it was found**: the archived list of `kucz.sbk-ksb.gov.ba` (CDX, `matchType=domain`) and the page 'Propisi u oblasti zaštite od požara i vatrogastva' link it. The
+  live site still answered 503; the Wayback Machine works in spells, so repeat a failed request.
+- **Layout**: Bosnian in the left column, Croatian in the right; first-line indent of 22.7 pt; no word is divided at a line end.
+- **17/12**: not found. The canton's gazette folder of 2012 answers 404, one more web search gave nothing, the archived list of the kucz site has no other issue of
+  2012; that of `sbk-ksb.gov.ba` could not be read again (timeout, then offline). A copy at `fts.ba` (`Zakon-o-zaštiti-od-požara-SBK.pdf`) answers with a script page; not needed.
+- No amending law: the texts of the 225 issues of 2013 to 13/26 were searched for the title. The acts that cite the law cite 15/12 alone.
 - The public debate of November 2017 on the Government's site was on the federal law's amendment, not on this law.

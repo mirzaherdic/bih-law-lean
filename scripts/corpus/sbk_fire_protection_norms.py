@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes norms.jsonl and coverage.jsonl of the SBK law on fire protection and firefighting (sbk_fire_protection.py; MH-1726).
+"""Writes norms.jsonl and coverage.jsonl of the SBK law on fire protection and firefighting (sbk_fire_protection.py; MH-1726, MH-1731).
 
   python3 scripts/corpus/sbk_fire_protection_norms.py
 
@@ -31,7 +31,7 @@ WHO = {
     "C": "canton", "CAS": "cantonal assembly (Skupština Kantona)", "CG": "cantonal government (Vlada Kantona)",
     "CM": "cantonal ministries (kantonalna ministarstva)",
     "MUP": "cantonal ministry of the interior (Ministarstvo unutrašnjih poslova)",
-    "MPU": "cantonal ministry of spatial planning (Ministarstvo prostornog uređenja, obnove i povratka)",
+    "MPU": "cantonal ministry of spatial planning (Ministarstvo prostornog uređenja, građenja, zaštite okoliša, povratka i stambenih poslova)",
     "CA": "cantonal administration for civil protection (Kantonalna uprava za civilnu zaštitu)",
     "MC": "municipality (općina)", "MY": "municipal mayor (općinski načelnik)", "MCC": "municipal council (općinsko vijeće)",
     "MS": "municipal civil protection service (služba civilne zaštite)",
@@ -59,10 +59,13 @@ WHO = {
 FINES = {"čl. 155 st. 1": (5000, 15000), "čl. 155 st. 2": (1000, 2500), "čl. 156 st. 1": (3000, 10000),
          "čl. 156 st. 2": (600, 1500), "čl. 157": (1000, 2500), "čl. 158": (100, 800)}
 SEP = r"(?:, i |, |,| i | do )"
-CITED = re.compile(rf"(?:\bstava? \((?P<before>\d+)\) )?\b(?:čl\.|član\w*|člank\w*) (?P<arts>\d+\.?(?:{SEP}\d+\.?)*)"
-                   rf"(?:,? ?(?:st\.|stav\w*) ?(?P<sts>\(?\d+\)?\.?(?:{SEP}\(?\d+\)?\.?)*))?"
+# the issue cites 'stava (1) člana 31.', 'stavova (2) i (3) člana 99.', 'tačke a) stava (1) člana 64.'; paragraphs after the article are read too
+CITED = re.compile(rf"(?:\b(?:tač\.|tačk\w*) (?P<tb>[a-z]\)(?:{SEP}[a-z]\))*) )?(?:\bstav\w* (?:od )?(?P<before>\(\d+\.?\)(?:{SEP}\(\d+\.?\))*) )?"
+                   rf"\b(?:čl\.|član\w*|člank\w*) (?:od )?(?P<arts>\d+\.?(?:{SEP}\d+\.?)*)"
+                   rf"(?:,? ?(?:st\.|stav\w*) ?(?P<sts>\(?\d+\)?\.?(?:{SEP}\(?\d+\)?\.?)*)(?![).]* ?član))?"
                    r"(?:,? ?(?:tač\.|tačk\w*) (?P<tacs>[a-z]\)(?:(?:, i |, | i )[a-z]\))*))?")
-FOREIGN = re.compile(r"^[ ,]*(?:tačk\w* \d+\) )?(?:i drugim odredbama )?(?:Zakona? o|Ustava|Federaln)")
+FOREIGN = re.compile(r"^[ ,]*(?:tačk\w* \d+\) )?(?:i drugim odredbama |i druge odredbe )?(?:(?:kantonalnog )?Zakona? o|Ustava|[Ff]ederaln)")
+
 
 def who(text: str) -> str:
     return "; ".join(re.sub(r"^([A-Z]+)(?= |$)", lambda m: WHO.get(m.group(1), m.group(1)), p.strip()) for p in text.split(";"))
@@ -73,16 +76,16 @@ def refs_of(text: str, article: str) -> list[str]:
     for m in CITED.finditer(text):
         if FOREIGN.match(text[m.end():]):
             continue
-        articles, sts, tacs = ([] if not g else re.findall(r"\d+|[a-z](?=\))", g) for g in m.group("arts", "sts", "tacs"))
-        if m["before"] and not sts:
-            sts = [m["before"]]
+        articles, sts, tacs, before, tb = ([] if not g else re.findall(r"\d+|[a-z](?=\))", g)
+                                           for g in m.group("arts", "sts", "tacs", "before", "tb"))
+        sts, tacs = sts or before, tacs or tb
         if len(articles) > 1 or not sts:
             out += [f"čl. {n}" for n in articles]
         elif len(sts) > 1 or not tacs:
             out += [f"čl. {articles[0]} st. {s}" for s in sts]
         else:
             out += [f"čl. {articles[0]} st. {sts[0]} tač. {t}" for t in tacs]
-    for m in re.finditer(r"\b(?:st\.|stav\w*) ?((?:\(?\d+\)?\.?(?:, | i | do )?)+) ?(?:tačk\w* [a-z]\) )?ov(?:og|im) član", text):
+    for m in re.finditer(r"\b(?:st\.|stav\w*) ?(?:od )?((?:\(?\d+\)?\.?(?:, | i | do )?)+) ?(?:tačk\w* [a-z]\) )?ov(?:oga?|im) član", text):
         out += [f"{article} st. {s}" for s in re.findall(r"\d+", m.group(1))]
     return list(dict.fromkeys(out))
 

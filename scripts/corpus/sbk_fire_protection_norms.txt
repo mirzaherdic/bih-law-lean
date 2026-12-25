@@ -1,4 +1,5 @@
-# Norms of the SBK law on fire protection and firefighting (15/12), written by hand after reading each article (MH-1726).
+# Norms of the SBK law on fire protection and firefighting (15/12), written by hand after reading each article (MH-1726);
+# checked against the published issue in MH-1731.
 # Format, addressee codes: scripts/corpus/sbk_fire_protection_norms.py. The wording follows that of the FBiH law's norms (MH-1716)
 # where the two laws say the same.
 # čl. 1 (Predmet zakona)
@@ -31,7 +32,7 @@
 # čl. 11 (Popularisanje vatrogasne djelatnosti)
 11 | o | fire units, fire associations and unions and civil protection bodies | hold the Months of Fire Protection every year in May and October, under a programme they adopt
 # čl. 12 (Nadležnost Skupštine)
-12.a | c | CAS | settle the aims, direction and strategy of the development of fire protection and firefighting as part of the canton's Programme for the development of protection and rescue |  |  |  | Zakon o nadležnostima kantonalnih organa Srednjobosanskog kantona u oblasti zaštite i spašavanja ljudi i materijalnih dobara od prirodnih i drugih nesreća (2/06)
+12.a | c | CAS | settle the aims, direction and strategy of the development of fire protection and firefighting as part of the canton's Programme for the development of protection and rescue |  |  |  | Zakon o nadležnostima kantonalnih organa Srednjobosanskog kantona u oblasti zaštite i spašavanja ljudi i materijalnih dobara od prirodnih i drugih nesreća (2/06, 2/12)
 12.b | c | CAS | adopt the canton's fire protection plan
 # čl. 13 (Nadležnost Vlade)
 13.a | c | CG | adopt the fire risk assessment within the canton's assessment of the risk of natural and other disasters
@@ -91,12 +92,12 @@
 18.3 | d | programme for the development of fire protection and firefighting (Program razvoja) | cover policy, strategy and action plans with vision, principles, aims and areas of development of importance for the canton
 18.4 | o | CG | adopt a yearly plan of activities to realise the tasks laid down for fire protection and firefighting, by priorities | on the basis of the programme of st. 1; on the proposal of the cantonal administration for civil protection
 # čl. 19 (Organizacija i provođenje zaštite od požara)
-*19.1 | o | OWN | organise and carry out fire protection in all residential and other buildings and in all spaces that count as buildings under the planning law and the decree on technical properties: buildings joined to the ground, traffic, water, energy, telecommunication and communal structures, production and business buildings, stores, objects on water, squares, public areas, sports grounds, cemeteries, dumps, markets, shelters | according to the fire risk assessment they may be exposed to the outbreak and spread of fire |  | Zaštita od požara se organizira i provodi u svim... | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine; Uredba o tehničkim svojstvima koje građevine moraju zadovoljavati
+*19.1 | o | OWN | organise and carry out fire protection in all residential and other buildings and in all spaces that count as buildings under the planning law and the decree on technical properties: buildings joined to the ground, traffic, water, energy, telecommunication and communal structures, production and business buildings, stores, objects on water, squares, public areas, sports grounds, cemeteries, dumps, markets, shelters | according to the fire risk assessment they may be exposed to the outbreak and spread of fire |  | Zaštita od požara...širenja požara. | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine; Uredba o tehničkim svojstvima koje građevine moraju zadovoljavati
 19.2 | o | OWN | organise and carry out fire protection also for forests, forest and farm land and other natural resources | the text names no actor (passive); st. 3 names the owners and users
 19.3 | o | legal person, natural person, state authority or other institution that owns or uses a building, space, forest or land (vlasnik ili korisnik građevina i prostora) | organise and carry out fire protection
 19.4 | o | citizen (građanin) | organise and carry out fire protection in one's own flat, house and other objects and spaces used for one's own needs
 19.5 | o | owner of an object connected to the low-voltage network | have the object protected by fuse switch disconnectors (osigurači - sklopke - nastavljači) at the point of connection, meeting BAS EN 60947-3 | the text names no actor (passive) | deadline_years=3; deadline_from=entry into force of this Law | Svi objekti koji...BAS EN 60947-3
-19.5 | c | competent electricity distributor (nadležna elektrodistribucija) | set the optimal number of such switches at the branches of the network |  |  | Osigurači - sklopke - nastavljači se mogu
+19.5 | c | competent electricity distributor (nadležna elektrodistribucija) | set the optimal number of such switches at the branches of the network |  |  | Osigurači – sklopke
 # čl. 20 (Osnovni nosilac organiziranja i provođenja zaštite od požara)
 20.1 | d | municipality; canton | be the basic holders of organising and carrying out fire protection, the canton being responsible for it in its territory
 20.2 | c | CAS | adopt the canton's fire protection plan, which lays down the organisation and functioning of fire protection in the canton | on the proposal of the cantonal government
@@ -109,7 +110,7 @@
 # čl. 22 (Izvršioci zadataka po planu zaštite od požara)
 22 | o | legal person, natural person, state authority or other institution | carry out the tasks of the fire protection plan of čl. 21 st. 1 that concern it
 # čl. 23 (Dužnosti izvršilaca po planu zaštite od požara)
-*23.1 | o | LP | regulate by its general act the organisation and functioning of fire protection in its objects and spaces: the way of organising it, measures, informing employees of the dangers, duties of employees, training and work instructions, the employee in charge of fire protection, its own fire protection plan, internal control and records, places where open fire is forbidden, conduct in a fire, disciplinary liability |  |  | Pravna lica, državni organi i druge institucije
+*23.1 | o | LP | regulate by its general act the organisation and functioning of fire protection in its objects and spaces: the way of organising it, measures, informing employees of the dangers, duties of employees, training and work instructions, the employee in charge of fire protection, its own fire protection plan, internal control and records, places where open fire is forbidden, conduct in a fire, disciplinary liability |  |  | Pravno lice, državni
 23.1.f | o | LP | name an employee to look after the fire protection measures of the general act, specially trained for that work
 23.2 | p | legal person with greater sources of danger | form an expert fire protection service instead of the person of st. 1 tač. f) and set its competence, by the regulation of čl. 21 st. 4 | exceptionally
 23.3 | o | LP | inform all employees of the general act and train them for fire protection as čl. 128 provides
@@ -120,7 +121,7 @@
 # čl. 25 (Organizacija i rad dimnjačarske djelatnosti)
 25 | c | MCC | regulate by its decision chimney sweeping: organisation, terms of cleaning, conditions of the service and supervision of it
 # čl. 26 (Opće mjere za zaštitu od požara)
-*26.1 | d | general fire protection measures (opće mjere) | be: choice of site and materials, access roads for fire vehicles, fire staircases and exits, water and means of extinguishing, observation service and firebreaks in the open, ban of open fire where it is dangerous, safe technological processes, alarm, extinguishing and gas detection devices, upkeep of installations, training of employees and citizens in using extinguishers |  |  | Opće mjere za zaštitu od požara, u smislu ovog zakona su
+*26.1 | d | general fire protection measures (opće mjere) | be: choice of site and materials, access roads for fire vehicles, fire staircases and exits, water and means of extinguishing, observation service and firebreaks in the open, ban of open fire where it is dangerous, safe technological processes, alarm, extinguishing and gas detection devices, upkeep of installations, training of employees and citizens in using extinguishers |  |  | Opće mjere zaštite
 26.1.f | x | OWN | use open fire and other sources of ignition where this could cause a fire
 26.2 | o | OWN | carry out the general measures of st. 1
 # čl. 27 (Mjere zaštite od požara u oblasti prostornog planiranja)
@@ -139,8 +140,8 @@
 # čl. 31 (Elaborat zaštite od požara)
 31.1 | o | designer (projektant) | draw up a fire protection study (elaborat) as part of the design documents | the building is for producing or storing explosives, flammable liquids and gases, a business or industrial building with installations using them, a building for collective housing, a residential and business building where such substances are produced or stored, an industrial building or a building for public use; not for individual housing; the text names no actor (passive)
 *31.2 | o | maker of the study (elaborat) | include at least: the fire risk assessment, technical solutions, measures for evacuation and rescue, equipment and means for extinguishing, organisation of work and instructions, drawings, list of regulations and standards applied |  |  | Elaborat minimalno sadrži
-31.3 | p | legal person registered for that activity | make the study | it meets the conditions for designing of the law on spatial planning |  | Elaborat mogu raditi pravna lica...stav (1) ovog zakona
-31.3 | p | natural person | make the study | a registered and authorised legal person checks the design and issues the certificate |  | i fizička lica
+31.3 | p | legal person registered for that activity | make the study | it meets the conditions for designing of the law on spatial planning |  | Elaborat može raditi...ovoga zakona
+31.3 | p | natural person | make the study | a registered and authorised legal person checks the design and issues the certificate |  | i fizičko lice,
 # čl. 32 (Primjena mjera zaštite od požara pri projektovanju i gradnji)
 *32.1 | o | designer, contractor or manufacturer | provide for and apply fire protection measures in designing and building and in installing connections, equipment and devices that will: lower the chance of fire, detect and report it in time, allow rescue, limit fire and smoke, allow extinguishing, and secure areas for emergency vehicles | the text names no actor (passive) |  | Pri projektovanju i gradnji građevina
 32.2 | o | contractor (izvođač radova) | draw up a fire protection study for the building site, obtain the consent of the competent fire protection inspection of the cantonal ministry of the interior and secure enough means and equipment for extinguishing | before building begins
@@ -157,7 +158,7 @@
 36 | c | MUP | set the special building conditions of fire protection in the procedure for the location permit | objects where explosives, flammable liquids and gases are produced, stored or handled; under the special law
 # čl. 37 (Izdavanje rješenja o odobrenju za građenje)
 37.1 | o | investor | enclose with the main design an expert opinion of the authorised legal person of čl. 38 that the fire protection regulations and standards were applied and the measures work | to obtain a building permit; for the buildings of čl. 31 st. 1 and čl. 33 st. 1
-37.2 | o | investor | enclose, with the expert opinion of st. 1, a certificate of the competent fire protection inspection of the cantonal ministry of the interior | objects and spaces where explosives, flammable liquids and gases will be stored or used
+37.2 | o | investor | enclose a certificate of the competent fire protection inspection of the cantonal ministry of the interior | objects and spaces where explosives, flammable liquids and gases will be stored or used
 37.3 | x | legal person that took part in the main design | give the expert opinion of st. 1
 # čl. 38 (Lica ovlaštena za davanje stručne ocjene i mišljenja)
 38.1 | p | legal person registered for fire protection | be authorised to give the expert opinion of čl. 37 | permanently employs the required number of persons of different professions with at least VII degree in fire protection, safety and technical fields; has devices for testing materials and equipment | education_degree_min=7
@@ -203,10 +204,10 @@
 47.1.f | o | cantonal forestry administration (Kantonalna uprava za šumarstvo) | secure a guard service on duty in forests and forest land meant for outings | on holidays and other non-working days
 47.2 | p | professional or voluntary firefighter, or another person trained under čl. 128 st. 6 | carry out the fire watch
 47.3 | p | OWN | organise the fire watch itself or engage a legal person or agency that does it professionally
-47.4 | o | organiser of an event | draw up a plan of preventive security with the number of firefighters on duty, equipment and the evacuation plan | events of st. 1 tač. c); the text names no actor (passive) |  | Za dežurstvo iz stava (1)...plan evakuacije
+47.4 | o | organiser of an event | draw up a plan of preventive security with the number of firefighters on duty, equipment and the evacuation plan | events of st. 1 tač. c); the text names no actor (passive) |  | Za dežurstvo iz...plan evakuacije
 47.4 | o | organiser of an event | keep all doors on evacuation routes unlocked and the routes passable | for the duration of the event |  | Za vrijeme trajanja
-47.5 | o | OWN | organise an observation and alarm service for the watch of st. 1 tač. d) | by the special regulation |  | Za dežurstvo iz stava (1)...ova materija
-47.5 | o | body, legal person or other institution that uses and manages a protected area of nature or cultural and historical heritage | organise the watch of st. 1 tač. e) as a permanent one |  |  | a dežurstvo iz stava (1)
+47.5 | o | OWN | organise an observation and alarm service for the watch of st. 1 tač. d) | by the special regulation |  | Za dežurstvo iz...ta materija
+47.5 | o | body, legal person or other institution that uses and manages a protected area of nature or cultural and historical heritage | organise the watch of st. 1 tač. e) as a permanent one |  |  | Za dežurstvo iz
 47.6 | o | organiser of the fire watch | keep the watch as long as the need for it lasts
 # čl. 48 (Ispravnost i funkcionalnost uređaja, opreme i sredstava za dojavu i gašenje požara)
 48.1 | o | OWN | obtain a certificate that a built-in active fire protection system works, before starting to use it, and carry out its constant technical control
@@ -216,10 +217,10 @@
 48.3 | o | legal person that meets the conditions for testing | test and certify by the regulations of st. 1
 48.4 | d | extent and procedure of testing, content of the certificate and conditions for the legal persons that do this work | be regulated by the regulation of čl. 159 tač. 5 of the Federal Law |  |  |  | Zakon o zaštiti od požara i vatrogastvu (64/09) čl. 159
 # čl. 49 (Održavanje u ispravnom stanju i kontrola ispravnosti uređaja za dojavu i gašenje požara)
-49 | o | OWN of a building with a built-in alarm and extinguishing system | have the system and devices tested regularly, keep records and have documents of it | at least twice a year | count_per_year_min=2
+49 | o | OWN of a building with a built-in alarm and extinguishing system | have the system and devices tested regularly for proper working, under this Law, the technical regulations and the maker's instructions, keep records and have documents of it
 # čl. 50 (Protočni kapacitet i pritisak vode u hidrantskoj mreži)
 50.1 | o | public company or other legal person managing the water supply and hydrant network | secure the prescribed flow and pressure of water for extinguishing fires, in accordance with the technical norms | in building, reconstructing and using the network
-50.2 | o | public company or other legal person managing the water supply and hydrant network | keep the hydrant network in order at all times, keep records and report on it once a year to the competent professional fire unit |  | interval_years=1
+50.2 | o | public company or other legal person managing the water supply and hydrant network | keep the hydrant network in order at all times, keep records and report on it once a year to the competent professional and voluntary fire units |  | interval_years=1
 50.3 | o | owner of buildings and spaces; manager of a residential building (upravitelj stambenog objekta) | keep the inner and outer hydrant network and the water supply network in order, check it regularly and keep records | such a network is provided for in the design and built in
 # čl. 51 (Održavanje instalacija)
 51.1 | o | owner of buildings and spaces; manager of a residential building (upravitelj stambenog objekta) | keep plants, devices, electric, gas, ventilation and other installations, chimneys and fireplaces that can cause a fire in order, keep records and have documents
@@ -255,7 +256,7 @@
 60 | d | municipality; canton | be the basic holders of organising, preparing and carrying out firefighting in the canton
 # čl. 61 (Struktura vatrogasnih snaga)
 61.1 | d | structure of the fire forces | be laid down by the fire risk assessment and the staff, material and other conditions of the canton, municipality and legal person, and by the tasks of st. 2
-*61.2 | o | canton or municipality | organise and deploy the fire forces so as to cover the whole territory of the canton, special interventions, forest and open fires, traffic, rescue of people and goods | the text names no actor (passive) |  | Struktura vatrogasnih snaga iz člana 62.
+*61.2 | o | canton or municipality | organise and deploy the fire forces so as to cover the whole territory of the canton, special interventions, forest and open fires, traffic, rescue of people and goods | the text names no actor (passive) |  | Struktura vatrogasnih snaga
 # čl. 62 (Vatrogasne snage)
 62.1.a | d | professional fire units (profesionalne vatrogasne jedinice) | be the basic firefighting forces, founded by the canton and municipality
 62.1.b | d | voluntary fire units and fire units of legal persons | be the supplementary firefighting forces
@@ -268,7 +269,7 @@
 63.3 | o | municipality and canton | found and deploy the unit and its branches so that it can put out fires in time in the whole territory at any moment | the text names no actor (passive)
 63.4 | p | municipality and canton | found the units as a squad, platoon, company or brigade, as the founding act sets
 # čl. 64 (Način osnivanja profesionalnih vatrogasnih jedinica)
-64.1 | o | municipality and canton | secure the protection of life, health and goods from fire in their territory by founding professional fire units in one of the ways of this article |  |  | Općina kao jedinice lokalne samouprave...ovoj odredbi.
+64.1 | o | municipality and canton | secure the protection of life, health and goods from fire in their territory by founding professional fire units in one of the ways of this article |  |  | Općina kao jedinica...ovom odredbom.
 64.1.a | c | CG; MY | decide on founding a joint professional fire unit of the canton for the canton and all or some municipalities | the fire risk assessments point to it, the available staff, material and financial conditions are taken into account, and a joint unit is rational and economical
 64.1.b | o | MC | found its own professional fire unit, alone or jointly by agreement with neighbouring municipalities or with legal persons that have the people and equipment | it did not settle the question through the canton's joint unit
 64.2 | p | municipalities of the canton | take part in founding the canton's joint unit, especially small and undeveloped municipalities that cannot found their own |  |  | U osnivanju zajedničke...vatrogasnu jedinicu
@@ -299,25 +300,25 @@
 70.1 | o | PFU | work without interruption in shifts, with a yearly average of no more than 40 hours a week and no shift longer than 12 hours |  | weekly_hours_max=40; shift_hours_max=12
 70.2 | p | commander of the fire unit directing the intervention | prolong the shift that is at an intervention beyond 12 hours | exceptionally; it is necessary to finish the intervention
 70.3 | p | commander of the fire unit directing the intervention | call to work firefighters of the unit who are off shift or absent, except on sick leave | the conditions of st. 2; needed to finish the intervention efficiently |  | starješina vatrogasne jedinice koji rukovodi...okončanja intervencije
-70.3 | o | FF | answer that call |  |  | pozvani vatrogasci su se dužni odazvati tom pozivu
+70.3 | o | FF | answer that call |  |  | pozvani vatrogasci su
 # čl. 71 (Veličina profesionalnih vatrogasnih jedinica i njihov raspored na terenu)
 71.1 | o | municipality and canton | set the number of firefighters so that the unit on duty in each shift is able, by its number and equipment, to put out fires and rescue people and goods fast and efficiently | the text names no actor (passive)
 71.2 | o | body drawing up the fire protection plan | set in the plan the total number of firefighters needed and the least number in the branches
 71.3 | o | municipality and canton | equip each fire unit with equipment, vehicles and means needed to put out fires, by its material establishment | the text names no actor (passive)
 71.4 | o | competent authority | draw up the staff establishment (lična formacija) of the unit with the total number of firefighters of the unit and its branches | the text names no actor (passive)
-71.5 | c | MY | set the staff and material establishment of the municipal professional fire unit | on the proposal of the civil protection service |  | Ličnu i materijalnu formaciju...općine,
+71.5 | c | MY | set the staff and material establishment of the municipal professional fire unit | on the proposal of the civil protection service |  | Ličnu i materijalnu...jedinice općine
 71.5 | c | CG | set the staff and material establishment of the canton's joint unit, together with the mayors who found it | on the agreed proposal of the cantonal administration for civil protection |  | a zajedničke profesionalne vatrogasne jedinice Kantona, Vlada Kantona
 71.6 | o | fire unit of the canton or municipality | keep the equipment, vehicles and means in order and ready, in the objects provided, by the maker's instructions, and keep records
 # čl. 72 (Dužnosti vatrogasca)
-72.1 | o | FF | keep to the rules of the service |  |  | Za vrijeme vršenja poslova...pravila službe
-72.1 | x | FF | be under the influence of alcohol, narcotics or stupefying medicines while doing the work of the fire unit |  |  | ne smiju biti pod uticajem alkohola, opojnih droga ili omamljujućih lijekova
+72.1 | o | FF | keep to the rules of the service |  |  | Za vrijeme obavljanja...pravila službe
+72.1 | x | FF | be under the influence of alcohol, narcotics or stupefying medicines while doing the work of the fire unit |  |  | ne smiju biti
 72.1 | o | FF | wear the fire uniform and the prescribed protective equipment on duty |  |  | za vrijeme dužnosti vatrogasci
 72.2 | o | CMD | remove from work a firefighter found under the influence of alcohol, narcotics or stupefying medicines and report them for disciplinary proceedings
 72.3 | x | FF | wear the uniform when not at work or on an official task
 # čl. 73 (Službena iskaznica vatrogasca)
 73.1 | o | FF | carry the service card during interventions and on duty
 73.2 | c | FA | prescribe the form and content of the firefighter's service card
-73.3 | c | CA | issue the service card and keep records of the cards issued
+73.3 | c | CMD | issue the service card to the firefighter; records of the cards issued are kept
 # čl. 74 (Vođenje evidencije u vatrogasnim jedinicama)
 74.1 | o | fire units of čl. 64 | keep records of the fires and disasters in which the unit acted and of the working time of firefighters under čl. 70 st. 2 and 3
 74.2 | c | FA | prescribe the content and the way of keeping these records
@@ -327,8 +328,8 @@
 75.3 | c | maker of the regulation of st. 2 | set the names of the posts of the commanders of fire units | the text names no actor (passive)
 75.4 | o | deputy commander of the fire unit | meet the same conditions as the commander
 # čl. 76 (Postavljenje starješine vatrogasnih jedinica)
-76.1 | c | MY | appoint the commander and deputy commander of the municipal fire unit |  |  | Postavljenje starješina...općinski načelnik
-76.1 | c | director of the cantonal administration for civil protection (direktor Kantonalne uprave) | appoint the commander and deputy commander of the canton's joint fire unit |  |  | a zajedničke vatrogasne jedinice Kantona vrši
+76.1 | c | MY | appoint the commander and deputy commander of the municipal fire unit |  |  | Starješinu vatrogasne jedinice...općinski načelnik
+76.1 | c | director of the cantonal administration for civil protection (direktor Kantonalne uprave) | appoint the commander and deputy commander of the canton's joint fire unit |  |  | a na radno
 76.2 | o | appointing authority | appoint by the procedure for civil servants or employees of the laws of čl. 104
 76.3 | d | CMD; deputy commander of the fire unit | be appointed for four years, after which a new procedure is held |  | term_years=4
 # čl. 77 (Ovlaštenja starješine vatrogasnih jedinica)
@@ -337,7 +338,7 @@
 # čl. 78 (Komandir dobrovoljne vatrogasne jedinice)
 78.1 | c | COM | direct the voluntary fire unit or the fire unit of a legal person
 78.2 | o | COM | direct the unit in preparation and during interventions and look after staffing, means, equipment and training
-78.3 | c | competent organ of the fire association or legal person | appoint the commander of the unit | in agreement with the commander of the professional fire unit
+78.3 | c | competent organ of the fire association or legal person | appoint the commander of the unit | with the consent of the commander of the municipal or cantonal professional fire unit
 78.4 | o | COM | have at least the III degree of secondary schooling in fire protection or a mechanical, electrical, chemical or other technical field and the exam for a leader of a firefighting action in voluntary firefighting |  | education_degree_min=3
 # čl. 79 (Rukovođenje i dužnost osiguranja izlaska vatrogasne jedinice)
 79 | o | commanders of professional and voluntary fire units and of units of legal persons | secure that the unit goes out to an intervention in the conditions of čl. 92 and when the head of the civil protection body or the headquarters orders it, and follow their orders
@@ -349,7 +350,7 @@
 # čl. 82 (Osnivanje i rad dobrovoljnih vatrogasnih jedinica)
 82.1 | p | VS | found a voluntary fire unit the size of a squad, platoon or company, in agreement with the civil protection body | the risk assessment and plan show the need; it has the staff, material and other conditions
 82.2 | o | VS | found the voluntary fire unit within the time set in the fire protection plan | the plan provides for a voluntary fire unit in that association; the conditions of st. 1 |  | Ako je planom zaštite od požara...ili Kantona.
-82.2 | o | municipality or canton | secure the funds and other means for the work of that unit, laid down in the plan |  |  | U tom slučaju finansijska
+82.2 | o | municipality or canton | secure the funds and other means for the work of that unit, laid down in the plan |  |  | U tom slučaju,
 82.3 | d | voluntary fire units | be founded and trained for forests and forest land, farm land, residential, business and public objects and vehicles | as a rule
 82.4 | c | PFU | supervise and instruct directly the founding and work of the voluntary fire unit in its territory
 # čl. 83 (Lična i materijalna formacija dobrovoljnih vatrogasnih jedinica)
@@ -382,14 +383,14 @@
 91.1 | o | LPC | help put out fires and rescue people and goods and put at disposal tools, vehicles and other means that the competent civil protection headquarters orders
 91.2 | o | civil protection bodies and headquarters | engage first the professional and voluntary fire units and units of legal persons, then the forces and means of civil protection, then the persons of st. 1 | the text names no actor (passive)
 91.3 | c | head of the civil protection body of the municipality or canton | engage the fire units and civil protection forces | until the competent headquarters is activated |  | Do aktiviranja nadležnog...općine i Kantona
-91.3 | c | HQ | engage all forces and means and direct the action until the intervention ends | after it is activated |  | a po aktiviranju nadležnog štaba
+91.3 | c | HQ | engage all forces and means and direct the action until the intervention ends | after it is activated |  | a nakon aktiviranja
 # čl. 92 (Dužnost vatrogasne jedinice u slučaju požara)
 92 | o | commander of the fire unit or branch | organise at once, on their own initiative, the going out of the unit and start putting out the fire and rescuing people and goods, whoever they belong to | on receiving a report of a fire in the unit's territory
 # čl. 93 (Rukovođenje vatrogasnom intervencijom gašenja požara)
 93.1 | c | LEAD | direct the firefighting action | their unit was the first to start putting out the fire
 93.2 | c | LEAD of the professional fire unit | take over the direction of the intervention on arrival | a voluntary unit or a unit of a legal person was the first to intervene
 # čl. 94 (Angažiranje dodatnih vatrogasnih jedinica)
-94.1 | o | CMD directing the action | report at once to the head of the municipal civil protection service | judges that the engaged unit and means cannot finish the intervention |  | Ako starješina vatrogasne...civilne zaštite općine
+94.1 | o | CMD directing the action | report at once to the head of the municipal civil protection service | judges that the engaged unit and means cannot finish the intervention |  | Ako starješina vatrogasne...civilnu zaštitu
 94.1 | o | head of the municipal civil protection service | decide at once on engaging the municipal professional unit or a branch of the canton's joint unit and the voluntary units of the municipality |  |  | Rukovodilac te službe dužan je
 94.2 | o | head of the municipal civil protection service | order at once the engagement of the municipal civil protection forces and activate the municipal headquarters | the units of st. 1 are not enough
 # čl. 95 (Mjere koje poduzima štab civilne zaštite općine)
@@ -399,11 +400,11 @@
 95.1.d | c | MHQ | order the evacuation of people and goods from the endangered area | the conditions of čl. 94 st. 2
 95.2 | o | fire units, legal persons, state authorities, other institutions, independent businesses and citizens | follow the order of the headquarters made under st. 1
 # čl. 96 (Ovlaštenja štaba civilne zaštite Kantona)
-96.1 | c | commander of the municipal civil protection headquarters | ask the cantonal administration for civil protection for help | the municipality's forces cannot put out the fire efficiently |  | Ako se gašenje...uprave za civilnu zaštitu
-96.1 | o | head of the cantonal civil protection administration | order at once the engagement of the canton's joint professional unit and its branches and of voluntary units formed at the level of the canton |  |  | Rukovodilac te uprave dužan je
-96.2 | o | CA | order the engagement of the canton's civil protection units and services and activate the cantonal headquarters | the units of st. 1 are not enough |  | Ako angažirane jedinice...antonalni štab civilne zaštite
+96.1 | c | commander of the municipal civil protection headquarters | ask the cantonal administration for civil protection for help | the municipality's forces cannot put out the fire efficiently |  | Ako se požar...civilnu zaštitu
+96.1 | o | head of the cantonal civil protection administration | order at once the engagement of the canton's joint professional unit and its branches and of voluntary units formed at the level of the canton |  |  | Rukovodilac Kantonalne uprave
+96.2 | o | CA | order the engagement of the canton's civil protection units and services and activate the cantonal headquarters | the units of st. 1 are not enough |  | Ako angažovane jedinice...štab civilne zaštite
 96.2 | c | CHQ | take over the direction on the endangered area and order the engagement of forces and means of čl. 95 | where needed |  | koji preuzima rukovođenje
-96.3 | o | commanders of fire units, state authorities and legal persons to which the order applies | carry out the measures the cantonal headquarters orders |  |  | Realizaciju mjera...naredba štaba odnosi
+96.3 | o | commanders of fire units, state authorities and legal persons to which the order applies | carry out the measures the cantonal headquarters orders |  |  | Realizovanje mjera koje...Štaba odnosi
 96.3 | o | member of the cantonal civil protection headquarters in charge of fire protection and firefighting | secure the coordination of the activities |  |  | a koordinaciju predviđenih aktivnosti
 96.4 | o | commander of the cantonal civil protection headquarters | ask the Federal Administration for Civil Protection for help | the fire cannot be put out efficiently with the forces and means of st. 1 and 2 and the help of other cantons is needed
 # čl. 97 (Postupanje po naredbi organa uprave civilne zaštite i štaba civilne zaštite)
@@ -440,12 +441,12 @@
 102 | c | CA | ask for the help of fire units of Republika Srpska or Brčko District, of other states and of the Armed Forces of BiH, through the Federal Administration for Civil Protection | that help is needed for the intervention; in the way of čl. 102 of the Federal Law |  |  | Zakon o zaštiti od požara i vatrogastvu (64/09) čl. 102
 # čl. 103 (Organizacija zaštite od požara u periodu povećane opasnosti od požara)
 103.1 | o | CG | adopt, with the mayors, a plan for sending firefighters from other units of the canton to temporary work in municipalities with a greater danger of fire | summer tourist season; those municipalities cannot secure protection with their own units
-103.2 | o | CG | set in the plan the municipalities, number of firefighters, units, means and equipment, time of stay, funds and other questions |  |  | Plan iz stava (1)...iz tog plana
-103.2 | o | CA | prepare the draft plan with the municipal services |  |  | Prijedlog plana priprema...općina
-103.2 | c | head of the cantonal civil protection administration; MY | make the decisions sending firefighters of their unit to temporary work | on the basis of the plan |  | Na osnovu utvrđenog plana
+103.2 | o | CG | set in the plan the municipalities, number of firefighters, units, means and equipment, time of stay, funds and other questions |  |  | Plan iz stava...toga plana
+103.2 | o | CA | prepare the draft plan with the municipal services |  |  | Prijedlog plana priprema...službama za civilnu zaštitu
+103.2 | c | head of the cantonal civil protection administration; MY | make the decisions sending firefighters of their unit to temporary work | on the basis of the plan |  | Na osnovu utvrđenoga
 103.3 | c | FG | decide on engaging firefighters of other cantons, on the request of the cantonal government | the help of two or more cantons is needed; on the proposal of the Federal Administration for Civil Protection
 # čl. 104 (Primjena pravnih propisa na radno-pravni status profesionalnih vatrogasaca)
-104 | d | employment of professional firefighters | be governed by the Law on civil service (at least VII degree) or the Law on employees in the bodies of the civil service (higher or secondary qualification) and by this Law |  |  |  | Zakon o državnoj službi Federacije Bosne i Hercegovine; Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine
+104 | d | employment of professional firefighters | be governed by the canton's Law taking over the Law on civil service in the Federation (at least VII degree) or the Law on employees in the bodies of the civil service (higher or secondary qualification) and by this Law |  |  |  | Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine (Službene novine Srednjobosanskog kantona 7/11); Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine
 # čl. 105 (Opći uslovi za zasnivanje radnog odnosa profesionalnih vatrogasaca)
 105.1 | x | civil protection body | employ for the work of the professional fire unit anyone but firefighters, save other persons (civil servants and employees) for certain tasks
 105.2.a | o | candidate for professional firefighter | have at least the III degree of schooling in a technical field |  | education_degree_min=3
@@ -458,8 +459,8 @@
 106.1.b | o | CMD; deputy commander of the fire unit; commanding person who directs the unit during a fire | take the exam for a leader of a firefighting action
 106.2.a | o | FF | take the firefighter's exam within one year |  | deadline_years=1; deadline_from=day of employment
 106.2.b | o | CMD; deputy commander of the fire unit | take the exam for a leader of a firefighting action before appointment, at the latest within three months of it |  | deadline_months=3; deadline_from=day of appointment | lica iz tačke b)...na to radno mjesto
-106.2.b | o | commanding person who directs the unit during a fire | take the exam five years after passing the firefighter's exam |  | waiting_years=5 | s tim da starješine
-106.3 | c | FA | appoint the commission for the exam of a leader of a firefighting action |  |  | Ispit iz stava (1)...Federalna uprava civilne zaštite
+106.2.b | o | commanding person who directs the unit during a fire | take the exam five years after passing the firefighter's exam |  | waiting_years=5 | s tim da
+106.3 | c | FA | appoint the commission for the exam of a leader of a firefighting action |  |  | Ispit iz tačke...civilnu zaštitu
 106.3 | c | CA | appoint the commission for the firefighter's exam |  |  | a ispit vatrogasca
 106.4 | o | civil protection body that sends the candidate | bear the costs of the exam
 106.5 | d | exam passed before these commissions | be valid for all professional fire units in the Federation
@@ -475,7 +476,7 @@
 109.2 | c | competent health institution | check fitness by the regulation provided for by the Federal Law
 # čl. 110 (Raspoređivanje na drugo radno mjesto i prekobrojnost)
 110.1 | o | civil protection body | move a firefighter or commander found unfit to another post that fits their remaining abilities; if there is none, declare them surplus | the text names no actor (passive)
-110.2 | d | status of a firefighter or commander declared surplus | be settled by the Law on civil service (higher education) or the Law on employees (secondary and higher vocational) |  |  |  | Zakon o državnoj službi Federacije Bosne i Hercegovine; Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine
+110.2 | d | status of a firefighter or commander declared surplus | be settled by the Law on civil service (higher education) or the Law on employees (secondary and higher vocational) |  |  |  | Zakon o državnoj službi u Federaciji Bosne i Hercegovine; Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine
 # čl. 111 (Prijem u radni odnos na određeno vrijeme)
 111.1 | p | CA; MS | employ for a fixed term voluntary firefighters or others with the firefighter's or voluntary firefighter's exam and deploy them in the professional unit | in summer, when the danger of fire is greater; not longer than five months; they meet the conditions of čl. 105 st. 2 | term_months_max=5
 111.2 | d | employment for a fixed term under st. 1 | be made without a public competition or advertisement
@@ -487,21 +488,21 @@
 113.2 | c | FG | regulate the work on which the increased period is recognised and the payment of contributions | on the agreed proposal of the Federal Administration for Civil Protection and the Federal Ministry of Labour and Social Policy
 113.3 | p | FF; CMD | have collective accident insurance during official work or in connection with it
 # čl. 114 (Plata i naknade)
-114.1 | d | pay of the commander, deputy commander and firefighter of the professional fire unit of the canton and municipality and of the inspectors of čl. 145 st. 1 and 148 st. 2 | be set as for civil servants and employees, increased by 30% |  | supplement_percent=30 | Zbog posebnih uslova rada...uvećan za 30%
+114.1 | d | pay of the commander, deputy commander and firefighter of the professional fire unit of the canton and municipality and of the inspectors of čl. 145 st. 1 and 148 st. 2 | be set as for civil servants and employees, increased by 30% |  | supplement_percent=30 | Zbog posebnih uvjeta...za 30%
 114.1 | p | other civil servants and employees in the professional fire unit | have a pay supplement of up to 20% |  | supplement_percent_max=20 | a ostali službenici
 114.2 | o | CA; MY | set by the rulebook on pay and compensation the posts to which the increase of 30% or up to 20% belongs, by the posts of the rulebook on internal organisation | the text names no actor (passive)
 # čl. 115 (Pravo profesionalnih vatrogasaca na jednokratnu novčanu pomoć)
 115.1 | p | FF | receive a single payment by the degree of bodily damage | injured or ill without fault while firefighting, training or exercising; bodily damage of at least 20% | damage_percent_min=20
 115.2 | p | family of a professional firefighter | receive the single payment | the firefighter lost their life in the conditions of st. 1 |  | Ako profesionalni...pripada njegovoj porodici
-115.2 | o | civil protection body that employed the firefighter | bear the costs of the burial, in the place the family chooses |  |  | biti će sahranjen o trošku
+115.2 | o | civil protection body that employed the firefighter | bear the costs of the burial, in the place the family chooses |  |  | će biti sahranjen u
 115.3 | d | single payment of st. 1 and 2 | be realised by the procedure and in the amount of the Government's regulation for members of civil protection |  |  |  | Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća
 # čl. 116 (Pravo dobrovoljnih vatrogasaca i vatrogasaca pravnih lica na jednokratnu novčanu pomoć)
 116.1 | p | VF; firefighter of the unit of a legal person | have the rights of čl. 115 | takes part in extinguishing and rescue, training or exercise on the order of the competent civil protection body, headquarters or other body
 116.2 | p | VF; firefighter of the unit of a legal person | have the rights of čl. 119 | injured, ill or killed while doing the tasks of st. 1
 # čl. 117 (Pravo dobrovoljnih vatrogasaca na novčanu naknadu)
 117.1 | p | VF employed in a legal person, state authority or other institution | receive a payment in the way of čl. 120 | takes part in an intervention on order during working hours
-117.2 | p | VF who is not employed | receive a payment of the average net pay in the Federation, in proportion to the time spent | takes part in interventions, training or exercises |  | Dobrovoljni vatrogasac koji nije...vježbi.
-117.2 | o | civil protection body that ordered the participation | pay it |  |  | Ovu naknadu isplaćuje
+117.2 | p | VF who is not employed | receive a payment of the average net pay in the Federation, in proportion to the time spent | takes part in interventions, training or exercises |  | Ako dobrovoljni vatrogasac...ili vježbi.
+117.2 | o | civil protection body that ordered the participation | pay it |  |  | Tu naknadu isplaćuje
 117.3 | o | LP employing a voluntary firefighter | allow the firefighter to be absent from work | called to firefighting under st. 1
 # čl. 118 (Prava građana na jednokratnu novčanu pomoć i novčanu naknadu)
 118.1 | p | CIT | receive a single payment in the way and conditions of čl. 115 | takes part in extinguishing and rescue on order; injured or ill without fault; bodily damage of at least 20% | damage_percent_min=20
@@ -515,14 +516,14 @@
 119.3 | d | rights of st. 1 and 2 | be realised under the regulations on pension, disability and health insurance
 119.4 | o | civil protection body whose headquarters ordered the participation | pay the costs of the burial
 # čl. 120 (Naknada licima u radnom odnosu za učešće u vatrogasnoj intervenciji)
-120.1 | p | employed person who takes part in extinguishing and rescue on order | receive a payment in the amount of their average monthly pay of the previous month, in proportion to the time spent |  |  | Lica u radnom odnosu...materijalnih dobara ugroženih požarom, imaju pravo na novčanu naknadu
+120.1 | p | employed person who takes part in extinguishing and rescue on order | receive a payment in the amount of their average monthly pay of the previous month, in proportion to the time spent |  |  | Lice u radnom...novčanu naknadu
 120.1 | o | employer (pravno lice, državni organ ili druga institucija) | calculate and pay it |  |  | koju obračunava i isplaćuje pravno lice
 120.2 | o | employer (pravno lice, državni organ ili druga institucija) | count the time as years of work and pay the contributions for pension, disability and health insurance
 120.3 | p | employer (pravno lice, državni organ ili druga institucija) | ask the civil protection body whose headquarters ordered the participation to refund the payment
 # čl. 121 (Naknada licima koja samostalno obavljaju neku djelatnost i nezaposlenim licima)
-121.1 | p | self-employed person who takes part in extinguishing and rescue on order | receive a payment | the participation lasted at least eight hours | hours_min=8 | Lica koja samostalno...osam ili više sati
+121.1 | p | self-employed person who takes part in extinguishing and rescue on order | receive a payment | the participation lasted at least eight hours | hours_min=8 | Lice koje samostalno...više sati
 121.1 | o | civil protection body whose headquarters ordered the participation | pay it at the person's request |  |  | Tu naknadu na zahtjev...u gašenju požara
-121.1 | o | self-employed person who takes part in extinguishing and rescue on order | pay the contributions for pension, disability and health insurance from their own means |  |  | s tim da ta lica
+121.1 | o | self-employed person who takes part in extinguishing and rescue on order | pay the contributions for pension, disability and health insurance from their own means |  |  | s tim da
 121.2 | d | payment of st. 1 | be the average daily earnings from the average monthly net pay in the Federation, set by a decision
 121.3 | p | unemployed person who takes part in extinguishing and rescue on order | receive the payment in the way of st. 1 and 2
 # čl. 122 (Naknada štete za uništena i oštećena materijalna sredstva)
@@ -553,20 +554,20 @@
 128.2 | d | training of employees | cover all sources of danger and the way of carrying out the measures of the general act of čl. 23
 128.3 | o | LP | train all employees and test their knowledge of fire protection by the programme of st. 6, at least once in two years |  | interval_years_max=2
 128.4 | p | LP | carry out the training itself or entrust it to registered legal persons |  |  | Poslove stručnog osposobljavanja...za tu djelatnost
-128.4 | c | CA | authorise legal persons that meet the conditions for carrying out the training |  |  | a koja dobiju ovlaštenje
+128.4 | c | CA | authorise legal persons that meet the conditions for carrying out the training |  |  | a koje za
 128.5 | o | employee named to look after fire protection or deployed in the fire protection service | have at least secondary education, as a rule technical, and the exam for fire protection
 128.6 | c | FA | set the training programme of st. 3 and the content and way of the exam of st. 5
 # čl. 129 (Stručno osposobljavanje i usavršavanje profesionalnih vatrogasaca)
 129.1 | o | FF | undergo constant training |  |  | Svi profesionalni vatrogasci...usavršavanja
-129.1 | o | CA; MS | organise and carry out the training of the fire units within them |  |  | koje organiziraju i provode
-129.2 | c | FA | adopt the plan and programme for training professional firefighters (courses, seminars, exercises) |  |  | Stručno osposobljavanje i usavršavanje...Federalna uprava civilne zaštite
-129.2 | o | CMD | carry out that plan and programme |  |  | a koji realiziraju starješine
+129.1 | o | CA; MS | organise and carry out the training of the fire units within them |  |  | koje za vatrogasne
+129.2 | c | FA | adopt the plan and programme for training professional firefighters (courses, seminars, exercises) |  |  | Stručno osposobljavanje i...civilnu zaštitu
+129.2 | o | CMD | carry out that plan and programme |  |  | a koji realizuju
 129.2 | p | FF | be sent to training organised by other institutions | questions of firefighting |  | Profesionalni vatrogasci mogu se uputiti
 129.3 | o | PFU | organise and carry out constantly, in its regular work, the training and conditioning of its firefighters
 129.4 | c | FA | adopt the plan and programme of the training of st. 3
 129.5 | o | FA; CA | secure together the funds for the training of st. 2 and 3
 129.6 | o | FA | take measures, with the cantonal ministry competent for education, to bring fire protection and firefighting into the curricula of certain secondary schools
-129.7 | c | FA | adopt the plan and programme of training for the inspectors of čl. 145 st. 1 and carry it out |  |  | Federalna uprava civilne zaštite donosi...provodi tu obuku
+129.7 | c | FA | adopt the plan and programme of training for the inspectors of čl. 145 st. 1 and carry it out |  |  | Federalna uprava za...tu obuku
 129.7 | c | FMUP | adopt the plan and programme of training for the inspectors of čl. 148 st. 2 and carry it out |  |  | a Federalno ministarstvo unutrašnjih poslova
 # čl. 130 (Stručno osposobljavanje i usavršavanje dobrovoljnih vatrogasaca)
 130.1 | o | VF; voluntary firefighter in the unit of a legal person | undergo training and take the exam for a voluntary firefighter
@@ -604,7 +605,7 @@
 135.2 | o | MC | plan and secure these funds in its budget | on the proposal of its civil protection service
 # čl. 136 (Finansiranje iz premije osiguranja)
 136.1 | o | INS; other legal person insuring property | set aside 6% of the premium for insurance of property against fire and natural forces, and 1% of the functional premium collected for motor vehicle insurance |  | premium_percent=6; vehicle_premium_percent=1
-136.2 | o | INS; other legal person insuring property | pay the funds to a special account of the cantonal budget (treasury) |  |  | Sredstva iz stava (1)...Kantona i općine
+136.2 | o | INS; other legal person insuring property | pay the funds to a special account of the cantonal budget (treasury) |  |  | Sredstva iz stava...i općinskoga
 136.2 | d | funds of st. 1 | be shared: 10% to the Federation, 20% to the canton (4% of it for voluntary units), 70% to the municipality where they were raised (6% of it for voluntary units) |  | federation_percent=10; canton_percent=20; municipality_percent=70; canton_voluntary_percent=4; municipality_voluntary_percent=6 | Ta sredstva se raspodjeljuju
 136.3 | d | funds of st. 1 | be shared: 5% to the Federation and 95% to the canton (10% of it for voluntary units) | exceptionally, if the canton has formed a joint professional fire unit; not for municipalities outside the joint unit | federation_percent=5; canton_percent=95; canton_voluntary_percent=10
 136.4 | d | funds not spent | not lapse at the end of the fiscal year but add to the funds of the next year
@@ -623,7 +624,7 @@
 140.2 | c | FG | name the municipalities of st. 1 and the way of securing the funds for lasting financing | together with the cantonal government; on the proposal of the Federal Administration for Civil Protection
 140.3 | d | municipalities of st. 1 | be named by the categories of the areas of special protection and the fire risk assessment of the Federation
 # čl. 141 (Finansiranje iz drugih izvora)
-141.1 | p | MC | adopt a decision on fees or charges for firefighting (takse, naknade za vatrogastvo) | under čl. 132 tač. f) and čl. 8 of the Law on the principles of local self-government |  |  | Zakon o principima lokalne samouprave u Federaciji BiH (49/06) čl. 8
+141.1 | p | MC | adopt a decision on fees or charges for firefighting (takse, naknade za vatrogastvo) | under čl. 132 tač. f) and čl. 8 of the Law on the principles of local self-government |  |  | Zakon o principima lokalne samouprave u Federaciji BiH (49/06, 51/09) čl. 8
 141.2 | c | MCC | set by a special decision who pays, the amount of the fee or charge, the way of collection and other questions
 141.3 | d | legal persons that form their own professional fire unit | be excluded from the duty to pay the charge of st. 1
 141.4 | x | municipality | use the funds of st. 1 for anything but the purposes of čl. 136 st. 5
@@ -659,7 +660,7 @@
 144.3.j | c | CINS | inspect the training of voluntary firefighters under čl. 130
 144.4 | c | cantonal inspector for firefighting (kantonalni inspektor za vatrogastvo) | order any measure that can remove or prevent harmful consequences and secure conduct in accordance with this Law | in the inspection of st. 3
 # čl. 145 (Inspektori Kantonalne uprave za civilnu zaštitu)
-145.1 | c | CINS | carry out the inspection of čl. 144, with the rights and duties of inspectors of the Law on the organisation of administrative bodies (35/05) |  |  | Poslove inspekcijskog nadzora...broj 35/05) | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
+145.1 | c | CINS | carry out the inspection of čl. 144, with the rights and duties of inspectors of the Law on the organisation of administrative bodies (35/05) |  |  | Poslove inspekcijskoga nadzora...broj 35/05) | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
 145.1 | o | CINS | carry out the inspection by the rules of the Law on administrative procedure |  |  | Inspekcijski nadzor se provodi | Zakon o upravnom postupku
 145.2 | o | CINS | have at least the VII degree in fire protection, safety and technical fields and five years of work | the inspector for fire protection also the inspector's exam; the inspector for firefighting also the exam for a leader of a firefighting action | education_degree_min=7; experience_years_min=5
 145.3 | c | federal inspection of the Federal Administration for Civil Protection | carry out the inspection temporarily | no cantonal inspector for fire protection or for firefighting is appointed; until the appointment
@@ -690,7 +691,7 @@
 148.3 | o | IINS | meet the conditions of čl. 145 st. 2
 148.4 | c | FMUP | adopt the regulation on the content and way of the inspection of st. 1
 # čl. 149 (Postupanje inspektora Ministarstva unutrašnjih poslova)
-*149.1 | c | IINS | have the rights and duties of inspectors of the Law on the organisation of administrative bodies and order the measures of this paragraph to prevent the outbreak and spread of fire: test installations, bring them into order, repair or rebuild objects, ban the use of objects or devices whose danger cannot be removed otherwise, remove obstacles, flammable materials and waste, ban open flame and unsafe use of flammable matter, mark fire and evacuation routes, secure exits, supervision, fire watch and extinguishing devices, stop works, correct designs, and other measures of technical regulations |  |  | Inspektori iz člana 148....sljedeće mjere | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
+*149.1 | c | IINS | have the rights and duties of inspectors of the Law on the organisation of administrative bodies and order the measures of this paragraph to prevent the outbreak and spread of fire: test installations, bring them into order, repair or rebuild objects, ban the use of objects or devices whose danger cannot be removed otherwise, remove obstacles, flammable materials and waste, ban open flame and unsafe use of flammable matter, mark fire and evacuation routes, secure exits, supervision, fire watch and extinguishing devices, stop works, correct designs, and other measures of technical regulations |  |  | Inspektori iz stava...sljedećih mjera | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
 149.1.e | c | IINS | ban the use of an object, plant, device or installation | the danger of fire to people and others' goods cannot be removed by rebuilding or other measures
 149.1.q | c | IINS | ban further work until the contractor takes the measures and secures the means for extinguishing fire
 149.1.r | c | IINS | order faults in design documents to be removed and, where needed, ban further work until they are
@@ -810,6 +811,6 @@
 163.2 | p | CMD; deputy commander of the fire unit | stay at the post until they obtain the required degree of schooling | in the post on the day of entry into force; has one degree less than this Law requires; at most two years | deadline_years=2; deadline_from=entry into force of this Law
 163.3 | o | FF; CMD | pass the firefighter's exam or the exam for a leader of a firefighting action | has not passed it on the day of entry into force | deadline_months=6; deadline_from=entry into force of the regulation of čl. 107
 # čl. 164 (Prestanak primjene)
-164 | d | Zakon o zaštiti od požara (SBK 11/02, 12/05) | cease to be applied on the day this Law enters into force
+164 | d | Zakon o zaštiti od požara (SBK 11/02, 12/05) | cease to be in force on the day this Law enters into force
 # čl. 165 (Stupanje na snagu)
 165 | d | LAW | enter into force on the eighth day after publication in Službene novine Srednjobosanskog kantona |  | days_after_publication=8
