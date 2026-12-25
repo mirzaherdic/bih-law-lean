@@ -15912,6 +15912,107 @@
       "known": []
     },
     {
+      "id": "k10-ls-18",
+      "title": "Kanton 10 law on local self-government čl. 16, 18, 21: the majority of the elected councillors a decision of the municipal council needs",
+      "module": "BihLaw.Discovery.K10Ls18",
+      "rules": 4,
+      "features": [
+        {
+          "field": "decision",
+          "kind": "enum",
+          "values": [
+            "statute",
+            "budget",
+            "closingAccount",
+            "rules",
+            "electMayor",
+            "other"
+          ],
+          "article": "čl. 18 st. 2"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 18 st. 3",
+          "status": "unsupported",
+          "why": "leaves the majority for other matters to the council's rules of procedure"
+        },
+        {
+          "article": "čl. 21 st. 5",
+          "status": "unsupported",
+          "why": "the dismissal of the mayor needs two thirds of the councillors, not said to be the elected ones; read by hand, special to čl. 18 st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 18 st. 1",
+                "čl. 18 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "decision": "statute"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 18 st. 2",
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "decision": "rules"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 18 st. 1",
+                "čl. 21 st. 2"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "decision": "electMayor"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 21 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "decision": "statute"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-os-50",
       "title": "Kanton 10 Zakon o osnovnom školstvu čl. 50 st. 1 and čl. 51 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of subjects graded 'nedovoljan (1)' at the end of the teaching year",
       "module": "BihLaw.Discovery.K10Os50",

@@ -344,6 +344,7 @@ Acts: `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-
   - Unsko-sanski 8/11 čl. 24 and 26 use 'načelnik' for the city mayor too and so apply 19/08 to them; Posavina 15/19 čl. 22 and Zapadnohercegovački čl. 23 refer to 19/08 only for the
     municipal mayor and name no rule for a city mayor.
   - Against 49/06: its čl. 12 to 15 name the mayor as executive organ and say nothing on election or recall; no lead.
+  - The Kanton 10 law (4/98) čl. 21 against čl. 4, 6 and 7: recorded by MH-1690 (BIH-2272, 2273, 2274); do not record it again.
 
 ## Administrative fees law (MH-1395)
 

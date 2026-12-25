@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2274",
+  "title": "Who stands in for a municipal mayor temporarily unable to act in Kanton 10: the chair of the municipal council (Zakon o lokalnoj samoupravi čl. 21 st. 5) vs an official or employee of the municipal administration whom the mayor authorises (FBiH law 19/08 čl. 7 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 21 st. 5",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "U slučaju da općinski načelnik privremeno nije u mogućnosti da obavlja svoju dužnost predsjedavajući općinskog vijeća vršit će funkciju općinskog načelnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 7 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Načelnika za vrijeme privremene odsutnosti ili spriječenosti zamjenjuje dužnosnik ili djelatnik općinskih organa uprave, kojeg on ovlasti."
+    }
+  ],
+  "explanation": "Found in MH-1690 (documentation/leads/mh-1690-canton-10-local-self-government.md). Witness: the mayor of a municipality in the canton is ill for some weeks and has authorised an official of the municipal administration. The cantonal law has the chair of the council perform the mayor's function; the federal law has the authorised official replace the mayor. The function is performed by one person, and acts signed by the wrong one are open to challenge. Text of the cantonal law: 4/98 with 13/00 and 10/05 applied in this project; no official consolidated text and no repeal was found. Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, and 49/06 does not say who replaces the mayor, so it did not end this one. Inside the cantonal law the sentence also stands beside čl. 21 st. 3 (mayor and councillor are incompatible); there it is the special rule for a temporary case. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) where the mayor could authorise no one, 19/08 names nobody and the cantonal rule might fill that case; the witness is a mayor who did; (2) the chair would have to be a 'dužnosnik općinskih organa uprave' for both to be kept: the chair is a councillor and presides over the representative body (čl. 12 st. 1, 17 st. 1), not an official of the administration.",
+  "found_in": "MH-1690",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,171 @@
+{
+ "issue": "MH-1690",
+ "kind": "sweep",
+ "title": "Find candidates: the Kanton 10 law on local self-government (4/98, 13/00, 10/05) within itself and against the FBiH laws 49/06 and 19/08, the budget law and the FBiH Constitution",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-lokalnoj-samoupravi",
+   "fingerprint": "deb86e67ce38a1679cae92165322d67806e76ec873cb66ee4bd46e5eec2cbf50",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–50, 24a, 47a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "Every article read, within the law and against 49/06 and 19/08, both read whole, the budget law čl. 32, 34 to 38 and the FBiH Constitution čl. IV.C.10, V.2, VI.1 to VI.7; other acts where a lead went there (listed in the leads file). Provisions ended by 49/06 čl. 58 st. 4 are listed there as settled, the dropped pairs with their reasons.",
+    "findings": [
+     "BIH-2272",
+     "BIH-2273",
+     "BIH-2274",
+     "BIH-2275",
+     "BIH-2276",
+     "BIH-2277"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 16 st. 2, 18 st. 1, 2, 21 st. 2 (majorities of the council)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md",
+     "scripts/discovery/schedules/k10-ls-18.json"
+    ],
+    "note": "The subject of a decision against the majority it needs. The overlaps, čl. 18 st. 1 with st. 2 and with čl. 21 st. 2, are settled by lex specialis; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-ls-18"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 18 st. 3, 21 st. 5 sentence 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "The majority left to the rules of procedure, and two thirds 'općinskih vijećnika' without 'izabranih': outside the schedule. Both read by hand (semantic): each is special to čl. 18 st. 1."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "The other categories (organs, competences, revenues, bodies of appeal) are each sorted by one provision. The tool takes one act, so the comparison with the federal acts was made by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–50, 24a, 47a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "The numbers (terms of čl. 14, 30 days in čl. 21 st. 4, a third and a quarter in čl. 26, 20% and three months in čl. 28, three months in čl. 36 and 48, 8 and 30 days in čl. 44, 90 days in čl. 45) stand once each for their case; no two provisions sort cases by one measure.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–50, 24a, 47a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "Every condition and in-text reference read. Čl. 45 st. 1 indent 3 (time limit of čl. 48) is spent in fact, not contradictory in its words; čl. 44 st. 5 names the Župan, who can still start a procedure as far as the text goes.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–50, 24a, 47a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "Every time limit read with what starts it. Čl. 21 st. 4, 28 st. 4, 44 st. 1 can be met; čl. 45 st. 1 indent 1 asks the council to carry out a suspension already ordered, which it can.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the definitions of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "definitions.py finds no definition in the act (two abbreviations only), no circle and no pair of one term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-lokalnoj-samoupravi"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "The express domain of čl. 1 read against the chapters: each matter named has its provisions."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 14 st. 2, 21, 36, 44, 45, 48–50",
+     "49/06 čl. 58–61",
+     "19/08 čl. 10, 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "49/06 čl. 58 st. 4 ended the contrary provisions when 49/06 entered into force (list in the leads file); 19/08 ended only its forerunner 20/04, which is not in the corpus and was not read. The norms of the six candidates are in force together today, as far as the amendment check in meta.json goes. The second half of čl. 14 st. 2 and čl. 48 are spent."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–50, 24a, 47a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1690-canton-10-local-self-government.md"
+    ],
+    "note": "No quotas or shares on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2272",
+  "title": "Election of the municipal mayor in Kanton 10: by the municipal council (Zakon o lokalnoj samoupravi čl. 21 st. 2) vs by the voters in direct and secret elections (Ustav Federacije BiH čl. VI.3 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 21 st. 2",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VI.3 st. 3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Općinske vijećnike i općinskog načelnika biraju, demokratskim putem, birači na neposrednim i tajnim izborima na cijelom području općine na način utvrđen zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 4 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Načelnik se bira direktnim izborom od birača upisanih u Centralni birački spisak u toj općini."
+    }
+  ],
+  "explanation": "Found in MH-1690 (documentation/leads/mh-1690-canton-10-local-self-government.md). Witness: the mayor of a municipality in the canton is to be elected for a new term. The cantonal law has the council elect the mayor by two thirds of the elected councillors; the Constitution has the voters do so directly, and 19/08 čl. 4 st. 1 carries that out. One office has one election. The same rule stands in čl. 22 item 2; čl. 21 st. 4 has the council elect a new mayor within 30 days when the office falls vacant (19/08 čl. 7 st. 2 and 8: an acting person and early elections within 60 days), and čl. 45 st. 1, second indent, lets the Assembly dissolve a council that elected no mayor within 90 days. The same defect as BIH-1973 (Kanton Sarajevo). Text of the cantonal law: 4/98 with 13/00 and 10/05 applied in this project; no official consolidated text and no repeal was found. Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, and 49/06 does not say who elects the mayor, so it did not end this one. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) whether a federal law ended the cantonal provision expressly: 19/08 (čl. 10, 13) has only the municipal statutes aligned and ended its forerunner 20/04, which is not in the corpus and was not read; the Izborni zakon BiH (čl. 13.7) leaves the way of election to 'ustavima, entitetskim zakonima i statutom' and ends nothing; (2) mayors are in fact elected by the voters, so the defect is a text left standing.",
+  "found_in": "MH-1690",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2275",
+  "title": "Term of municipal councillors in Kanton 10: two years (Zakon o lokalnoj samoupravi čl. 14 st. 2) vs four years (Ustav Federacije BiH čl. VI.3 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 14 st. 2",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Mandat općinskih vijećnika je dvije godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VI.3 st. 2",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Mandat članova općinskog vijeća i općinskog načelnika je četiri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.11",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
+    }
+  ],
+  "explanation": "Found in MH-1690 (documentation/leads/mh-1690-canton-10-local-self-government.md). Witness: a councillor of a municipality in the canton, elected at regular elections, in the third year after them. Under the cantonal law the term has ended; under the Constitution, and the state Izborni zakon, it runs for two more years. One term has one length. The second half of čl. 14 st. 2 (one year for the first councillors) is spent. Text of the cantonal law: 4/98 with 13/00 and 10/05 applied in this project; no official consolidated text and no repeal was found. Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, and 49/06 does not say how long a council sits, so it did not end this one. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. The state law is likewise higher and names the term itself. Doubts: (1) čl. 14 st. 1 has the election held 'u skladu sa Ustavom', but st. 2 gives its own number and makes no reservation; (2) the councils in fact sit for four years, so the defect is a text left standing; the Constitution of the canton is not in the corpus.",
+  "found_in": "MH-1690",
+  "found_at": "2026-12-25"
+}

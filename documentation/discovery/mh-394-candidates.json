@@ -12665,6 +12665,110 @@
       }
     },
     {
+      "schedule": "k10-ls-18",
+      "pair": [
+        "čl. 18 st. 1",
+        "čl. 18 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "decision": "statute"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Ls18",
+        "theorem": "BihLaw.Discovery.K10Ls18.settled_c18_1_c18_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 law on local self-government čl. 16, 18, 21: čl. 18 st. 1 and čl. 18 st. 2 both apply at  (decision = statute)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+            "article": "čl. 18 st. 1",
+            "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+            "article": "čl. 18 st. 2",
+            "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+            "quote": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-ls-18: at  (decision = statute) both čl. 18 st. 1 and čl. 18 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 18 st. 2 is strictly narrower): not a candidate. Readings taken as input: čl. 18 st. 1 is written without a condition, so it collides with the two-thirds rules; čl. 18 st. 2 and čl. 21 st. 2 are narrower and lex specialis decides. A decision adopted by two thirds also has a simple majority; the two majorities are read as the least majority the decision needs, of which there is one. The text is read as printed. Čl. 58 st. 4 of the FBiH law 49/06 ended čl. 18 st. 2 for the budget on 7. 9. 2006 (49/06 čl. 18 st. 1: a majority of all councillors). Čl. 21 st. 2 against the Constitution of the Federation is a finding of its own (MH-1690). Not modelled: čl. 18 st. 3 (leaves the majority for other matters to the council's rules of procedure); čl. 21 st. 5 (the dismissal of the mayor needs two thirds of the councillors, not said to be the elected ones; read by hand, special to čl. 18 st. 1).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-ls-18",
+      "pair": [
+        "čl. 18 st. 1",
+        "čl. 21 st. 2"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "decision": "electMayor"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Ls18",
+        "theorem": "BihLaw.Discovery.K10Ls18.settled_c18_1_c21_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 law on local self-government čl. 16, 18, 21: čl. 18 st. 1 and čl. 21 st. 2 both apply at  (decision = electMayor)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+            "article": "čl. 18 st. 1",
+            "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o lokalnoj samoupravi",
+            "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+            "article": "čl. 21 st. 2",
+            "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+            "quote": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-ls-18: at  (decision = electMayor) both čl. 18 st. 1 and čl. 21 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 21 st. 2 is strictly narrower): not a candidate. Readings taken as input: čl. 18 st. 1 is written without a condition, so it collides with the two-thirds rules; čl. 18 st. 2 and čl. 21 st. 2 are narrower and lex specialis decides. A decision adopted by two thirds also has a simple majority; the two majorities are read as the least majority the decision needs, of which there is one. The text is read as printed. Čl. 58 st. 4 of the FBiH law 49/06 ended čl. 18 st. 2 for the budget on 7. 9. 2006 (49/06 čl. 18 st. 1: a majority of all councillors). Čl. 21 st. 2 against the Constitution of the Federation is a finding of its own (MH-1690). Not modelled: čl. 18 st. 3 (leaves the majority for other matters to the council's rules of procedure); čl. 21 st. 5 (the dismissal of the mayor needs two thirds of the councillors, not said to be the elected ones; read by hand, special to čl. 18 st. 1).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "k10-uredba-4",
       "pair": [
         "čl. 5 tač. d",

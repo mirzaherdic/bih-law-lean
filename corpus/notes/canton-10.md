@@ -201,4 +201,4 @@ Acts: `canton-10/zakon-o-lokalnoj-samoupravi`
   the first indent of čl. 45 st. 1 has three grounds and three norms. `term_years` as in the USK law, `signatures_min_percent` and `budget_period_years` as in the Sarajevo law.
 - **Doubts said in `conditions`**, not settled: the election, replacement and dismissal of the mayor (čl. 4 st. 4, 21 st. 2, 4, 5, 22 item 2, 45 indent 2) and the two-year term (čl. 14 st. 2) beside 19/08 and the FBiH Constitution čl. VI.3; the 2/3 majority for the budget (čl. 18 st. 2),
   the 20% of signatures (čl. 28 st. 4), the structure of the services by statute (čl. 24a st. 1) and temporary financing (čl. 36 st. 4) beside 49/06 čl. 18, 45 st. 3 and 15 st. 1 indent 7; the Župan and the Predsjedatelj Skupštine in čl. 44; the citation in čl. 45 st. 1.
-- **Leads, not findings**: `documentation/leads/mh-1689-canton-10-local-self-government.md`.
+- **Leads, not findings**: `documentation/leads/mh-1689-canton-10-local-self-government.md`. Searched in MH-1690: BIH-2272 to 2277, the rest in `documentation/leads/mh-1690-canton-10-local-self-government.md`.

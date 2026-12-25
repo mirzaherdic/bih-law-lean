@@ -125,6 +125,7 @@ import BihLaw.Discovery.HnkZg17
 import BihLaw.Discovery.HnkZps101
 import BihLaw.Discovery.HnkZpu20
 import BihLaw.Discovery.HnkZpu53
+import BihLaw.Discovery.K10Ls18
 import BihLaw.Discovery.K10Os50
 import BihLaw.Discovery.K10Ss83
 import BihLaw.Discovery.K10Uredba4

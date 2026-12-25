@@ -1,0 +1,198 @@
+{
+  "act_dir": "canton-10/zakon-o-lokalnoj-samoupravi",
+  "act": "Zakon o lokalnoj samoupravi",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+  "version": "4/98 with 13/00 and 10/05 applied in corpus/ (no official consolidated text)",
+  "id": "k10-ls-18",
+  "module": "K10Ls18",
+  "title": "Kanton 10 law on local self-government čl. 16, 18, 21: the majority of the elected councillors a decision of the municipal council needs",
+  "situation": {
+    "name": "CouncilDecision",
+    "doc": "One decision of a municipal council in Kanton 10, by its subject."
+  },
+  "features": [
+    {
+      "field": "decision",
+      "kind": "enum",
+      "type": "DecisionKind",
+      "name": "the subject of the decision",
+      "evidence": {
+        "article": "čl. 18 st. 2",
+        "quote": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+      },
+      "values": [
+        {
+          "ctor": "statute",
+          "label": "Statut",
+          "evidence": {
+            "article": "čl. 18 st. 2",
+            "quote": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "budget",
+          "label": "proračun",
+          "evidence": {
+            "article": "čl. 18 st. 2",
+            "quote": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "closingAccount",
+          "label": "završni račun",
+          "evidence": {
+            "article": "čl. 18 st. 2",
+            "quote": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "rules",
+          "label": "Poslovnik",
+          "evidence": {
+            "article": "čl. 16 st. 2",
+            "quote": "Poslovnik se donosi većinom glasova izabranih općinskih vijećnika."
+          }
+        },
+        {
+          "ctor": "electMayor",
+          "label": "Općinskog načelnika bira općinsko vijeće",
+          "evidence": {
+            "article": "čl. 21 st. 2",
+            "quote": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+          }
+        },
+        {
+          "ctor": "other",
+          "label": "odluke",
+          "evidence": {
+            "article": "čl. 18 st. 1",
+            "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Majority",
+    "doc": "the majority of the elected councillors",
+    "values": [
+      {
+        "ctor": "simple",
+        "label": "većinom glasova izabranih općinskih vijećnika"
+      },
+      {
+        "ctor": "twoThirds",
+        "label": "dvotrećinsk"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the municipal council: čl. 18 st. 1 gives the rule for its decisions",
+    "evidence": {
+      "article": "čl. 18 st. 1",
+      "quote": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 18 st. 1",
+      "norm": "canton-10/zakon-o-lokalnoj-samoupravi#cl-18-1",
+      "when": [],
+      "out": "simple",
+      "evidence": "Općinsko vijeće donosi odluke većinom glasova izabranih općinskih vijećnika."
+    },
+    {
+      "cite": "čl. 18 st. 2",
+      "norm": "canton-10/zakon-o-lokalnoj-samoupravi#cl-18-2",
+      "given": [
+        [
+          "decision",
+          "statute",
+          "Statut"
+        ]
+      ],
+      "when": [],
+      "out": "twoThirds",
+      "evidence": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika.",
+      "or": [
+        {
+          "given": [
+            [
+              "decision",
+              "budget",
+              "proračun"
+            ]
+          ],
+          "when": [],
+          "evidence": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+        },
+        {
+          "given": [
+            [
+              "decision",
+              "closingAccount",
+              "završni račun"
+            ]
+          ],
+          "when": [],
+          "evidence": "Statut, proračun i završni račun donose se dvotrećinskom većinom glasova izabranih općinskih vijećnika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 16 st. 2",
+      "norm": "canton-10/zakon-o-lokalnoj-samoupravi#cl-16-2",
+      "given": [
+        [
+          "decision",
+          "rules",
+          "Poslovnik"
+        ]
+      ],
+      "when": [],
+      "out": "simple",
+      "evidence": "Poslovnik se donosi većinom glasova izabranih općinskih vijećnika."
+    },
+    {
+      "cite": "čl. 21 st. 2",
+      "norm": "canton-10/zakon-o-lokalnoj-samoupravi#cl-21-2",
+      "given": [
+        [
+          "decision",
+          "electMayor",
+          "Općinskog načelnika bira općinsko vijeće"
+        ]
+      ],
+      "when": [],
+      "out": "twoThirds",
+      "evidence": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+    }
+  ],
+  "readings": [
+    "čl. 18 st. 1 is written without a condition, so it collides with the two-thirds rules; čl. 18 st. 2 and čl. 21 st. 2 are narrower and lex specialis decides.",
+    "A decision adopted by two thirds also has a simple majority; the two majorities are read as the least majority the decision needs, of which there is one.",
+    "The text is read as printed. Čl. 58 st. 4 of the FBiH law 49/06 ended čl. 18 st. 2 for the budget on 7. 9. 2006 (49/06 čl. 18 st. 1: a majority of all councillors). Čl. 21 st. 2 against the Constitution of the Federation is a finding of its own (MH-1690)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 18 st. 3",
+      "quote": "Poslovnikom se mogu odrediti i druga pitanja o kojima se odlučuje dvotrećinskom većinom glasova izabranih općinskih vijećnika.",
+      "status": "unsupported",
+      "why": "leaves the majority for other matters to the council's rules of procedure"
+    },
+    {
+      "article": "čl. 21 st. 5",
+      "quote": "Općinski načeinik bit će smjenjen sa dužnosti ako se za njegovu smjenu izjasni dvije trećine općinskih vijećnika.",
+      "status": "unsupported",
+      "why": "the dismissal of the mayor needs two thirds of the councillors, not said to be the elected ones; read by hand, special to čl. 18 st. 1"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

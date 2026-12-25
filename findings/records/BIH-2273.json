@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2273",
+  "title": "Dismissal of the municipal mayor in Kanton 10: by two thirds of the councillors (Zakon o lokalnoj samoupravi čl. 21 st. 5) vs only by the vote of the citizens (FBiH law 19/08 čl. 6 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 21 st. 5",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Općinski načeinik bit će smjenjen sa dužnosti ako se za njegovu smjenu izjasni dvije trećine općinskih vijećnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/08",
+      "article": "čl. 6 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/6bos.htm",
+      "quote": "Ako općinsko vijeće donese odluku o prihvaćanju inicijative opoziva načelnika, provodi se postupak u kojem građani odlučuju direktnim tajnim glasanjem. Mandat načelnika prestaje ukoliko natpolovična većina građana koji su glasali donese odluku o opozivu načelnika."
+    }
+  ],
+  "explanation": "Found in MH-1690 (documentation/leads/mh-1690-canton-10-local-self-government.md). Witness: two thirds of a council's members vote to remove the mayor. Under the cantonal law the mayor is thereby dismissed; under 19/08 the council's decision only starts the procedure in which the citizens decide by direct secret vote, and the mayor stays in office unless a majority of those voting recalls them. The mayor cannot be both out of office and in it until the vote. The Constitution (čl. VI.3 st. 2 and 3) gives the mayor a term of four years from the voters. Text of the cantonal law: 4/98 with 13/00 and 10/05 applied in this project; no official consolidated text and no repeal was found. Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, and 49/06 does not say how a mayor is dismissed, so it did not end this one. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'smjena' could be read as another institution than 'opoziv', but 19/08 regulates the end of the term, recall and replacement of mayors (čl. 1) and names only the cases of čl. 5 (Izborni zakon čl. 1.10) and čl. 6, neither of which is a dismissal by the council; Izborni zakon čl. 1.10 speaks of one 'opozvan u skladu sa zakonom', which leads back to 19/08; (2) the rule belongs to the election by the council (čl. 21 st. 2) and is a text left standing with it. The Kanton Sarajevo pair (čl. 28 st. 2 there) is left to MH-1394.",
+  "found_in": "MH-1690",
+  "found_at": "2026-12-25"
+}
