@@ -1,7 +1,7 @@
 # Leads in the weapons and public order laws of Srednjobosanski kanton, Kanton 10 and Hercegovačko-neretvanski kanton, noticed in MH-1649
 
 Acts ingested in MH-1649: weapons and public order of Srednjobosanski kanton (SBK), public order of Kanton 10 (K10) and Hercegovačko-neretvanski kanton (HNK). The K10 weapons law of 2013 was read too, but a law of 2026
-replaced it (`corpus/sources/canton-10.md`). Noticed while ingesting. **Not checked as
+replaced it (`corpus/sources/canton-10--police-and-weapons.md`). Noticed while ingesting. **Not checked as
 conflicts**: each needs the reading of scope and exceptions of the candidate stage (`docs/method.md`). KZ = Krivični zakon FBiH. The same subjects for three other cantons: `mh-1625-weapons-public-order.md`.
 
 ## Weapons, against KZ čl. 371

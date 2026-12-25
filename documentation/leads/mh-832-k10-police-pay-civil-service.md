@@ -21,7 +21,8 @@ Certify batch: MH-901 (without the gap).
 ## Point 1: pay law against the ZPS — read and dropped
 
 - ZPS čl. 96 st. 1 ('do 30 % od osnovne plaće') vs pay čl. 10 st. 1 (30 % of net pay): settled. 1/24 is later, and ZPS čl. 95 sends pay to
-  the pay law. ZPS čl. 96 st. 2–5 say the same as pay čl. 10 st. 2–5.
+  the pay law. ZPS čl. 96 st. 2–5 say the same as pay čl. 10 st. 2–5. (Since 26. 8. 2026 the difference is gone: 10/26 gave ZPS čl. 96 st. 1 the
+  words of pay čl. 10 st. 1, and with them the clash with st. 3: BIH-2270, MH-1686.)
 - ZPS čl. 79 st. 5 vs pay čl. 6 st. 6 (temporary post of a higher rank): settled, the pay law is later (1/24) and narrower. St. 6 leaves out the
   point and seniority and cites the base 'iz članka 6.' (it is in čl. 8).
 - ZPS čl. 98 st. 3 vs pay čl. 2 h, 17: free hours and pay for extra work do not exclude each other. Pay čl. 17 st. 1 takes the percentage

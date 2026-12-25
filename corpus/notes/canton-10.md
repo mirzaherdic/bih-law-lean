@@ -47,7 +47,7 @@ Acts: `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-10/zakon-o-
 Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10`
 
 - The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o policijskim
-  službenicima Kantona 10, both 11/23, as published) print the slips of the OCR-like source they were typeset from ('Bili'
+  službenicima Kantona 10, both 11/23, with 10/26 applied in MH-1686) print the slips of the OCR-like source they were typeset from ('Bili'
   for 'BiH', 'I Icrcegovini', 'stavka (I)', 'ureduju', 'jrolicijski', 'Hercegbosanske upanije'); `articles.jsonl` keeps
   them, quotes copy them, and norms give the intended word in `action` or `conditions` where it matters. Paragraph
   numbers misprinted '(l)', '1)' or '(1 )' (police law čl. 43, 59, 80, 88, 109, 111, 115, 116: the first paragraph) and
@@ -57,6 +57,8 @@ Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-po
   točka 1)' for tač. l, čl. 85 tač. c 'članak 53.' for čl. 54; police law čl. 58 st. (2) 'točke 1)', čl. 89 st. (1)
   'stavaka (3), (4) i (5) ovog članka', čl. 133 item 4 'članka 58. stavak (I) točka b)') are encoded as printed with the
   reading in the norm's conditions. The police officials law sets its article titles without parentheses (in `heading`).
+- 10/26 (MH-1686): police law čl. 89 st. (3) is deleted and st. (4)–(7) are now (3)–(6), but st. (1) still cites the old numbers; čl. 107 st. (3)
+  is printed '(4)' in 10/26; the new article is cited `čl. 119a`. The readings are in `meta.json` notes.
 
 ## Spatial planning and construction laws (MH-235)
 

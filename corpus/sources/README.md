@@ -38,7 +38,7 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki`, `canton-zapadnohercegovacki--education`, `canton-zapadnohercegovacki--health-and-planning`, `canton-zapadnohercegovacki--police` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1515) | `canton-sarajevo` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1580) | `canton-sarajevo--police-and-pay` |
-| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10` |
+| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10`, `canton-10--police-and-weapons` |
 | Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih--property-and-planning` |
 | Concession bylaws (MH-307) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Concession bylaws (MH-308) | `fbih--business`, `rs--finance`, `brcko` |
@@ -217,9 +217,10 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |
 | Hercegovačko-neretvanski kanton: weapons and public order laws (MH-1649) | `canton-hercegovacko-neretvanski` |
-| Kanton 10: weapons and public order laws (MH-1649) | `canton-10` |
+| Kanton 10: weapons and public order laws (MH-1649) | `canton-10--police-and-weapons` |
 | Srednjobosanski kanton: weapons and public order laws (MH-1649) | `canton-srednjobosanski` |
 | The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654) | `fbih--social-protection` |
 | Early retirement of veterans (41/13 to 6/26) and holders of war honours (70/05 to 6/26) (MH-1655) | `fbih--social-protection` |
 | Hercegovačko-neretvanski kanton: weapons law (MH-1675) | `canton-hercegovacko-neretvanski` |
-| Kanton 10: weapons law (MH-1677) | `canton-10` |
+| Kanton 10: weapons law (MH-1677) | `canton-10--police-and-weapons` |
+| Kanton 10: internal affairs laws, amendments of 10/26 (MH-1686) | `canton-10--police-and-weapons` |

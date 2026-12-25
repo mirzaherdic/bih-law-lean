@@ -9,8 +9,8 @@ by `decide`, so `lake build` fails if the stored answer is wrong.
 
 Kanton 10 Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of service (godine radnog staža), from 2 years.
 
-* act: Zakon o policijskim službenicima Kantona 10, Narodne novine Hercegbosanske županije 11/23; jurisdiction `canton-10`, rank `law`;
-  version: the corpus text of 11/23 as published (no amending act found to 10/25).
+* act: Zakon o policijskim službenicima Kantona 10, Narodne novine Hercegbosanske županije 11/23, 10/26; jurisdiction `canton-10`, rank `law`;
+  version: the corpus text of 11/23 with 10/26 applied (MH-1686).
 * situation: A police officer's paid annual leave for a year (čl. 101 st. 1), by the officer's length of service in completed years, for the rows of the table of st. 2 from 'od 2 do 4 godine'.
 * measures: godine radnog staža (godina; čl. 101 st. 2 row 2: "od 2 do 4 godine 22").
 * gap domain: every officer with at least two years of service: the table of st. 2 fixes the leave 'kako slijedi u tabeli' by years of service; its first row ('od 6 mjeseci do 2 godine', 20 days) counts months and years and is outside the grid, so the domain starts at 2 years, where the second row begins (čl. 101 st. 2: "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli:").
@@ -29,10 +29,10 @@ namespace BihLaw.Discovery.K10Zps101
 
 open BihLaw.Threshold BihLaw.Discovery
 
-/-- The source of a provision of the Zakon o policijskim službenicima Kantona 10 (Narodne novine Hercegbosanske županije 11/23). -/
+/-- The source of a provision of the Zakon o policijskim službenicima Kantona 10 (Narodne novine Hercegbosanske županije 11/23, 10/26). -/
 def src (article : String) : Source :=
   { jurisdiction := .canton "10", rank := .law, act := "Zakon o policijskim službenicima Kantona 10",
-    gazette := "Narodne novine Hercegbosanske županije 11/23", article }
+    gazette := "Narodne novine Hercegbosanske županije 11/23, 10/26", article }
 
 /-- The finite features the rules test (never measures). -/
 structure Features where

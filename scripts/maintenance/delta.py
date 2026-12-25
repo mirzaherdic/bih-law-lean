@@ -201,7 +201,7 @@ def paragraph_count(articles: list[dict], art: str) -> int:
 
 
 def affected_units(edits: list[dict], before: list[dict], after: list[dict]) -> list[dict]:
-    """[{provision, effect, by, edit}] per edit: changed, inserted, deleted, replaced, repealed or title."""
+    """[{provision, effect, by, edit}] per edit: changed, inserted, deleted, replaced, repealed, renumbered or title."""
     out = []
     text = copy.deepcopy(before)
     for e in edits:
@@ -215,8 +215,11 @@ def affected_units(edits: list[dict], before: list[dict], after: list[dict]) -> 
                 units.append(("the whole act", "changed"))
             elif "paragraph" in e and not single:
                 prov = f"{art} st. {e['paragraph']}"
-                point = item_of(text, art, e["paragraph"], e.get("new", ""))
-                units.append((f"{prov} tač. {point}" if point else prov, "changed"))
+                if number_only(e):
+                    units.append((prov, "renumbered"))
+                else:
+                    point = item_of(text, art, e["paragraph"], e.get("new", ""))
+                    units.append((f"{prov} tač. {point}" if point else prov, "changed"))
             else:
                 units.append((art, "changed"))
         elif op == "replace_paragraph":
@@ -243,6 +246,13 @@ def affected_units(edits: list[dict], before: list[dict], after: list[dict]) -> 
         for prov, effect in units:
             out.append({"provision": prov, "effect": effect, "by": by_act(e), "edit": f"{by} {op}"})
     return out
+
+
+def number_only(edit: dict) -> bool:
+    """True where the edit only gives a paragraph its new printed number ('(4) ' to '(3) ', MH-1686): the paragraph keeps
+    its words and the act's dates (corpus/README.md, "Validity dates")."""
+    label = re.compile(r"^\([0-9]+[a-z]?\) ?$")
+    return bool(label.match(edit.get("old", "")) and label.match(edit.get("new", "")))
 
 
 def item_of(text: list[dict], art: str, n: int, new: str) -> str | None:

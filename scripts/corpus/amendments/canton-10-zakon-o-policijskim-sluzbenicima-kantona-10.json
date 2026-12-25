@@ -1,0 +1,218 @@
+[
+ {
+  "op": "replace",
+  "by": "10/26 čl. 1",
+  "article": "čl. 64",
+  "paragraph": 1,
+  "old": "liječnički pregled i sigurnosne provjere",
+  "new": "liječnički pregled, sigurnosne provjere i provjere dostojnosti",
+  "count": 1,
+  "unquoted": true,
+  "note": "'iza riječi „liječnički pregled“ slovo „i“ se briše, dodaje se interpunkcijski znak zarez i iza riječi „sigurnosne provjere“ dodaju se riječi “i provjere dostojnosti“'"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 65",
+  "paragraph": 3,
+  "old": "liječnički pregled i sigurnosne provjere",
+  "new": "liječnički pregled, sigurnosne provjere i provjere dostojnosti",
+  "count": 1,
+  "unquoted": true,
+  "note": "'iza riječi „liječnički pregled“ slovo „i“ se briše, dodaje se interpunkcijski znak zarez i iza riječi „sigurnosne provjere“ dodaju se riječi “i provjere dostojnosti“' (čl. 2 prints the letter as 'I')"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 65",
+  "paragraph": 4,
+  "expect": "(4) Ako se neki",
+  "text": "(4) Ako se neki od kandidata ne podvrgne liječničkom pregledu ili na istom ne zadovolji ili ne prođe sigurnosne provjere i provjere dostojnosti, policijski komesar će na liječnički pregled, sigurnosne provjere i provjere dostojnosti uputiti sljedećeg kandidata prema kriterijima iz članka 4., 57. i 64. Zakona, a ukoliko se ne može zadovoljiti kriterij iz članka 4. ovog Zakona, na liječnički pregled, sigurnosne provjere i provjere dostojnosti upućuje sljedećeg kandidata s liste uspješnih kandidata."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "old": ", izuzev na radna mjesta u Specijalnoj policiji",
+  "new": "",
+  "count": 1,
+  "note": "10/26 quotes the words as '.izuzev na radna mjesta u Specijalnoj policiji'; the mark before them is read as the comma 11/23 prints there, which is deleted with them"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 3",
+  "article": "čl. 76",
+  "after": 1,
+  "text": "(2) Policijski službenici koji pružaju ispomoć moraju imati iskustva na istim ili sličnim poslovima za radno mjesto za koje se pruža ispomoć:",
+  "note": "ends with the colon 10/26 prints; the first paragraph keeps no number, as 10/26 adds none"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 86",
+  "after": 5,
+  "text": "(6) Policijski službenik koji se prijavljuje za promicanje u viši čin na radno mjesto koje zahtjeva posebne vještine i znanja i za koje su propisani posebni uvjeti, iste mora ispunjavati, a o čemu odlučuje posebno povjerenstvo iz članka 88. stavak (3) ovog Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 2,
+  "old": "dva puta",
+  "new": "tri puta",
+  "count": 1,
+  "unquoted": true,
+  "note": "'riječ „dva“ zamjenjuju se sa riječju „tri“'"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 3,
+  "expect": "(3) Policijski službenik ne može biti promaknut",
+  "renumber": {
+   "clause": "Dosadašnji stavci (4), (5), (6) i (7) postaju stavci (3), (4), (5) i (6).",
+   "unit": "paragraph",
+   "from": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "to": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 3,
+  "old": "(4) ",
+  "new": "(3) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 4,
+  "old": "(5) ",
+  "new": "(4) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 5,
+  "old": "(6) ",
+  "new": "(5) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 5",
+  "article": "čl. 89",
+  "paragraph": 6,
+  "old": "(7) ",
+  "new": "(6) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 6",
+  "article": "čl. 92",
+  "after": 4,
+  "text": "(5) Iznimno od odredbe članka 92. stavka (2) ovog Zakona, u slučaju kada u ustrojbenoj jedinici ne postoji policijski službenik s najmanje jednim višim činom od policijskog službenika koji se ocjenjuje, ocjenjivanje rada može vršiti neposredno nadređeni policijski službenik istog čina."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 7",
+  "article": "čl. 96",
+  "paragraph": 1,
+  "expect": "(1) Zbog prirode",
+  "text": "(1) Zbog prirode poslova koje obavljaju, njihove složenosti, rizika, odgovornosti, ovlaštenja koja primjenjuju i poslova za čije se obavljanje izdaju posebna sigurnosna ovlaštenja policijski službenik ima pravo na poseban (trajni) dodatak na plaću od 30% na neto plaću policijskog službenika, bez minulog rada iz članka 6. stavak (1) Zakona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 8",
+  "article": "čl. 98",
+  "after": 3,
+  "text": "(4) Iznimno, ukoliko korištenje slobodnih sati nije moguće omogućiti u navedenom roku zbog potreba službe , ostvareni višak sati smatra se prekovremenim radom, i isti se mora obračunati",
+  "note": "10/26 prints no full stop and no closing quotation mark after 'obračunati'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 9",
+  "article": "čl. 107",
+  "paragraph": 2,
+  "expect": "(2) Kaznena odgovornost",
+  "text": "(2) Kaznena ili prekršajna odgovornost ne isključuje stegovnu odgovornost policijskog službenika ukoliko je počinjenje kaznenog djela ili prekršaja također i povreda službene dužnosti:"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 9",
+  "article": "čl. 107",
+  "paragraph": 3,
+  "expect": "(3) Oslobađenje",
+  "text": "(3) Oslobađanje od kaznene ili prekršajne odgovornosti ne podrazumijeva istodobno i oslobađanje od stegovne odgovornosti.",
+  "note": "10/26 changes 'stavak (2) i (3)' and prints the new text of st. (3) under the number '(4)': it is st. (3); st. (4) of 11/23, on the bylaw, is not changed"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 10",
+  "article": "čl. 119",
+  "field": "heading",
+  "old": "Zastara postupka i brisanje stegovnih sankcija",
+  "new": "Zastara postupka, brisanje stegovnih sankcija i karakter rokova:",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 10",
+  "article": "čl. 119",
+  "paragraph": 3,
+  "expect": "(3) Zastara vođenja",
+  "text": "(3) Iznimno u slučajevima iz članka 118., stavka (3) ovog Zakoha ili u slučaju procesne nesposobnosti za sudjelovanje u stegovnom postupku zbog zdravstvenih razloga stegovno optuženog rokovi zastare ne teku.",
+  "note": "10/26 names st. (3), which held the rule on interruption of the limitation period; st. (4), whose rule the new st. (3) repeats and widens, is not changed"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 10",
+  "article": "čl. 119",
+  "after": 9,
+  "text": "(10) Rokovi iz članka 110., 113. i 118. iz ovog Zakona miruju za vrijeme dok se stegovni postupak ne može voditi zbog nastupanja više sile.",
+  "note": "the full stop stands after the closing quotation mark"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 11",
+  "article": "čl. 116",
+  "paragraph": 11,
+  "expect": "(11) O prestanku",
+  "text": "(11) Po prestanku razloga za suspenziju policijskog službenika donosi se rješenje o ukidanju suspenzije, te se policijski službenik raspoređuje na radno mjesto na kojem je radio prije suspenzije, a ako to radno mjesto nije upražnjeno, raspoređuje se na drugo upražnjeno radno mjesto u skladu s dodijeljenim činom.",
+  "note": "10/26 names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "insert_article",
+  "by": "10/26 čl. 12",
+  "after": "čl. 119",
+  "article": {
+   "article": "čl. 119a",
+   "heading": "Jedinstvena stegovna sankcija i primjena rokova",
+   "paragraphs": [
+    "Ako se policijski službenik tereti za lakšu povredu ili povrede i težu povredu ili povrede službene dužnosti koje su proistekle iz istog događaja odluku o jedinstvenoj stegovnoj sankciji donosi stegovno povjerenstvo i primjenjuju se rokovi za težu povredu službene dužnosti."
+   ]
+  }
+ }
+]

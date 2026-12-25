@@ -218,6 +218,15 @@ class Controls(unittest.TestCase):
         self.assertEqual(d["mode"], "unsupported")
         self.assertIn("not expressible", d["problem"])
 
+    def test_new_paragraph_number_is_a_renumbering(self):
+        before = [{"article": "čl. 1", "paragraphs": ["(1) Prvi.", "(3) Treći."]}]
+        after = [{"article": "čl. 1", "paragraphs": ["(1) Prvi.", "(2) Treći."]}]
+        edit = {"op": "replace", "by": "2/26 čl. 1", "article": "čl. 1", "paragraph": 2, "old": "(3) ", "new": "(2) "}
+        unit = delta.affected_units([edit], before, after)[0]
+        self.assertEqual((unit["provision"], unit["effect"]), ("čl. 1 st. 2", "renumbered"))
+        edit |= {"old": "(3) Treći", "new": "(2) Drugi"}
+        self.assertEqual(delta.affected_units([edit], before, after)[0]["effect"], "changed")
+
     def test_points_named(self):
         before = [{"article": "čl. 1", "paragraphs": ["Uvod.", "Organ:\na) prvo;\nb) drugo."]}]
         edits = [{"op": "replace", "by": "9/26 čl. 1", "article": "čl. 1", "paragraph": 2, "old": "b) drugo.",

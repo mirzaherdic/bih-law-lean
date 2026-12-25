@@ -39,6 +39,18 @@ Every round runs these steps on the acts it re-ingested; they come with the roun
 
 Bills and drafts are not amendments: they stay in `scripts/lint/drafts/` and out of this procedure.
 
+## Kanton 10 laws on internal affairs and on police officials (MH-1686, 2026-12-25)
+
+**Read.** The Cantonal Court in Livno's list of the canton's laws (up to 12/26) against all 22 Kanton 10 acts in `corpus/`; the two amending laws of
+10/26 as page images. Sources: `corpus/sources/canton-10--police-and-weapons.md`.
+
+**Applied** (delta: `documentation/maintenance/mh-1686.md`): Zakon o policijskim službenicima, 22 edits (čl. 64, 65, 76, 86, 89, 92, 96, 98, 107, 116, 119,
+new čl. 119a); Zakon o unutarnjim poslovima, čl. 37 item h). In force 26. 8. 2026.
+
+**Findings.** None cites a changed provision. New candidate BIH-2270 (police law čl. 96 st. 1 and 3; certify: MH-1694); the notes of BIH-0961 and BIH-1438 updated. No new linter entry.
+
+**Not checked.** Amendments of the two decrees after 10/25: the court's list has laws only.
+
 ## Judgments of the Constitutional Court of FBiH (MH-1152, 2026-12-24)
 
 **Read.** ustavnisudfbih.ba does not answer. The Internet Archive has 487 of its pages (`bs|hr/open_page_nw.php?…pid=N` and

@@ -3,12 +3,15 @@
 
   python3 scripts/corpus/hbz_internal_affairs.py [--offline] [--only SLUG] [--dump]
 
-The canton's laws on internal affairs and police officials, each in its current version (corpus/sources/canton-10.md,
-"Kanton 10: internal affairs laws (MH-233)"):
+The canton's laws on internal affairs and police officials, each in its current version
+(corpus/sources/canton-10--police-and-weapons.md,
+"Kanton 10: internal affairs laws (MH-233)" and "internal affairs laws, amendments of 10/26 (MH-1686)"):
 
   * Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23 (22 December 2023, item 505,
-    pp. 1179-1199), as published: no amending act in the free issues 1/24 to 10/25;
-  * Zakon o policijskim službenicima Kantona 10, 11/23 (item 506, pp. 1199-1237), as published.
+    pp. 1179-1199), with 10/26 applied;
+  * Zakon o policijskim službenicima Kantona 10, 11/23 (item 506, pp. 1199-1237), with 10/26 applied.
+
+The amending laws of 10/26 are scans: transcription, edits, dates and notes in hbz_internal_affairs_amendments.py.
 
 Both replaced earlier laws (Zakon o unutarnjim poslovima Kantona 10, 3/02 … 1/05; Zakon o policijskim službenicima
 Kantona 10, 4/07, 8/08, 7/18), which are not ingested.
@@ -41,6 +44,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
+import amend  # noqa: E402
+import hbz_internal_affairs_amendments as amendments  # noqa: E402
 import pdf_text  # noqa: E402  (loads the vendored pypdf)
 import usk_education as usk  # noqa: E402
 import zdk_education as zdk  # noqa: E402
@@ -67,7 +72,8 @@ ACTS = {
           # read in their sentences: 'glaso-vanju' (čl. 32), 'jrolici-jski' (čl. 39, the page's slip for 'policijski', printed 'jrolicijski' inside
           # a line in čl. 43) are divisions; 'drugiH-poslova' (čl. 25: 'obavljanje drugiH-' / 'poslova') is the page's
           # one token 'drugiHposlova' divided by the typesetting (no space before or after the hyphen), kept as one token
-          "compounds": (), "divisions": ("glaso-vanju", "jrolici-jski", "drugiH-poslova"),
+          # 'protu-elektronske' (čl. 12) was a compound by the corpus's count in MH-233, which other acts' texts have changed since
+          "compounds": ("protu-elektronske",), "divisions": ("glaso-vanju", "jrolici-jski", "drugiH-poslova"),
           "continues": (), "breaks": (),
           # section titles the layout step put at the end of a paragraph (čl. 36 st. (10): 'javnosti' / 'Odjeljak B.
           # Postupak izbora, …', the title printed in bold over two lines after the paragraph's last word) or that the
@@ -398,27 +404,27 @@ def build(slug: str, offline: bool, dump: bool) -> int:
           f"headings {len(report['headings'])}", file=sys.stderr)
     if dump:
         return 0
-    write(slug, act, articles, report)
+    log = amend.apply(articles, amendments.edits(slug))
+    write(slug, act, articles, report, log)
     return 0
 
 
-def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
+def write(slug: str, act: dict, articles: list[dict], report: dict, log: list[str]) -> None:
     folder = ROOT / "corpus" / JURISDICTION / slug
     meta = {
         "title": act["title"],
         "jurisdiction": JURISDICTION,
         "rank": "law",
-        "gazette": f"{GAZETTE_NAME} {ISSUE['number']}",
+        "gazette": f"{GAZETTE_NAME} {ISSUE['number']}, {amendments.NUMBER}",
         "published": {"issue": ISSUE["number"], "date": ISSUE["date"], "source": f"{ARCHIVE} ({ISSUE['dated_by']})"},
-        "source_urls": [ISSUE["url"]],
+        "source_urls": [ISSUE["url"], amendments.LAWS[slug]["url"]],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "consolidated": True,
-        "consolidation": {"status": "as_published", "by": f"{GAZETTE_NAME} {ISSUE['number']}",
-                          "by_bs": f"{GAZETTE_NAME} {ISSUE['number']}",
-                          "evidence": f"published in 11/23 as item {act['item']}"},
+        "consolidated": False,
         "articles": count_articles(articles),
-        "notes": NOTES.get(slug, []) + [
-            f"Text as extracted (scripts/corpus/hbz_internal_affairs.py) from the whole issue {ISSUE['number']} in the "
+        "validity": amendments.validity(slug),
+        "notes": amendments.NOTES[slug] + NOTES.get(slug, []) + [
+            f"Edits applied: {'; '.join(log)}.",
+            f"Text of 11/23 as extracted (scripts/corpus/hbz_internal_affairs.py) from the whole issue {ISSUE['number']} in the "
             f"Government's gazette archive, pp. {act['pages']} (item {act['item']}).",
             f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])}): "
             + "; ".join(report["joined"]) + ".",
@@ -434,13 +440,14 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
               f"them: " + "; ".join(report["sections"]) + "."] if report["sections"] else []),
     }
     folder.mkdir(parents=True, exist_ok=True)
+    amendments.write_amending_act(slug, folder)
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False) + "\n")
     old = folder / "meta.json"
     if old.exists():
         previous = json.loads(old.read_text(encoding="utf8"))
-        for key in ("norms_partial", "validity"):
+        for key in ("norms_partial",):
             if key in previous and key not in meta:
                 meta[key] = previous[key]
     old.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
@@ -458,13 +465,9 @@ SLIPS_NOTE = (
     "text exactly as published) and norms give the intended word where it matters: e.g. 'Bili' for 'BiH' (the glyphs B, i, "
     "l, i), 'I Icrcegovini' / 'I lercegovinc' / 'i lercegovinc' for 'Hercegovini/-e', 'ureduju' for 'uređuju', 'Upravc', "
     "'l Iprave' for 'Uprave', 'stavka (I)' for 'stavka (1)', 'jrolicijski' for 'policijski', 'ćc sc' for 'će se'.")
-AMENDMENT_NOTE = (
-    "Current version: no amending act was found. The act lists of every free issue after 11/23 (1/24 to 10/24, 1/25 to "
-    "10/25, read on 2026-12-21 in their text layers) hold none, and later acts cite the law as '11/23' (the last in 8/25). "
-    "The issues of 2026 need a subscription and were not read.")
 NOTES: dict[str, list[str]] = {
     ZUP: [
-        "As published: Zakon o unutarnjim poslovima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
+        "The base, 11/23: Zakon o unutarnjim poslovima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
         "session of 22. 11. 2023 (preamble), published in 11/23 as item 505 (pp. 1179-1199). The signature reads 'Broj: "
         "01-02-40.2/23 Tomislavgrad, 26. rujna 2023. godine', as printed (the preamble names the session of 22. 11. 2023).",
         SOURCE_NOTE, SLIPS_NOTE,
@@ -473,10 +476,9 @@ NOTES: dict[str, list[str]] = {
         "'Ž'.",
         "Entry into force: čl. 89, 'osmog dana od dana objavljivanja' (11/23 of 22. 12. 2023: 30. 12. 2023). Čl. 88 repeals "
         "the Zakon o unutarnjim poslovima Kantona 10 ('3/02. 6/03, 11/03. 1/05, i 7/18'), which is not in corpus/.",
-        AMENDMENT_NOTE,
     ],
     ZPS: [
-        "As published: Zakon o policijskim službenicima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
+        "The base, 11/23: Zakon o policijskim službenicima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
         "session of 22. 11. 2023, published in 11/23 as item 506 (pp. 1199-1237; 'Broj: 01-02-43.2/23 Tomislavgrad, 22. "
         "studenog 2023. godine').",
         SOURCE_NOTE, SLIPS_NOTE,
@@ -487,7 +489,6 @@ NOTES: dict[str, list[str]] = {
         "layer as one run of cells and are kept so.",
         "Entry into force: čl. 136, 'osmog dana od dana objave' (11/23 of 22. 12. 2023: 30. 12. 2023). Čl. 134 repeals the "
         "Zakon o policijskim službenicima Kantona 10 (4/07, 8/08 i 7/18), which is not in corpus/.",
-        AMENDMENT_NOTE,
     ],
 }
 

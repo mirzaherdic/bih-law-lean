@@ -9,8 +9,8 @@ by `decide`, so `lake build` fails if the stored answer is wrong.
 
 Kanton 10 Zakon o unutarnjim poslovima čl. 36 st. 8–9: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner.
 
-* act: Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23; jurisdiction `canton-10`, rank `law`;
-  version: the corpus text of 11/23 as published (no amending act found to 10/25).
+* act: Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23, 10/26; jurisdiction `canton-10`, rank `law`;
+  version: the corpus text of 11/23 with 10/26 applied (MH-1686).
 * situation: One decision put to the vote of the Independent Board for selection and review of Kanton 10 (seven members, čl. 28 st. 1), with the number of members who voted for it and whether it is a decision on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 36 st. 9).
 * measures: broj članova koji su glasali za odluku (član; čl. 36 st. 8: "za koje su glasovala najmanje četiri člana").
 * feature `commissioner` (yes/no): the decision is one on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 36 st. 9) (čl. 36 st. 9: "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara").
@@ -30,10 +30,10 @@ namespace BihLaw.Discovery.K10Zup36
 
 open BihLaw.Threshold BihLaw.Discovery
 
-/-- The source of a provision of the Zakon o unutarnjim poslovima Kantona 10 (Narodne novine Hercegbosanske županije 11/23). -/
+/-- The source of a provision of the Zakon o unutarnjim poslovima Kantona 10 (Narodne novine Hercegbosanske županije 11/23, 10/26). -/
 def src (article : String) : Source :=
   { jurisdiction := .canton "10", rank := .law, act := "Zakon o unutarnjim poslovima Kantona 10",
-    gazette := "Narodne novine Hercegbosanske županije 11/23", article }
+    gazette := "Narodne novine Hercegbosanske županije 11/23, 10/26", article }
 
 /-- The finite features the rules test (never measures). -/
 structure Features where

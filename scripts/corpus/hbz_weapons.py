@@ -6,7 +6,7 @@
   * Zakon o oružju i streljivu Hercegbosanske županije, Narodne novine Hercegbosanske županije 7/26 (11 May 2026, pp. 656-695),
     as published: no amending act was found.
 
-Source: the gazette's pages as the Cantonal Court in Livno posts them (corpus/sources/canton-10.md, "weapons law (MH-1677)"), an
+Source: the gazette's pages as the Cantonal Court in Livno posts them (corpus/sources/canton-10--police-and-weapons.md, "weapons law (MH-1677)"), an
 InDesign file with a text layer.
 
 Reading: pdf_text.page_lines. The gazette sets the first line of every paragraph and list item with an indent, so the indent alone

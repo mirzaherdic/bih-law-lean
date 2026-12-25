@@ -9,8 +9,8 @@ by `decide`, so `lake build` fails if the stored answer is wrong.
 
 Kanton 10 Zakon o unutarnjim poslovima čl. 22: who performs the duty of the minister when the minister is prevented, by the length of the absence.
 
-* act: Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23; jurisdiction `canton-10`, rank `law`;
-  version: the corpus text of 11/23 as published (no amending act found to 10/25).
+* act: Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23, 10/26; jurisdiction `canton-10`, rank `law`;
+  version: the corpus text of 11/23 with 10/26 applied (MH-1686).
 * situation: The minister of internal affairs of Kanton 10 cannot perform the duty, by the length of the absence in calendar days.
 * measures: trajanje spriječenosti ministra (dana) (dan; čl. 22 st. 1: "U slučaju privremene spriječenosti ministra do 30 dana").
 * gap domain: every absence of the minister: čl. 22 is titled 'Zamjena ministra' and its two paragraphs together speak of the minister prevented for up to 30 days and for longer than 30 days (čl. 22: "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršili svoju dužnost duže od 30 dana").
@@ -28,10 +28,10 @@ namespace BihLaw.Discovery.K10Zup22
 
 open BihLaw.Threshold BihLaw.Discovery
 
-/-- The source of a provision of the Zakon o unutarnjim poslovima Kantona 10 (Narodne novine Hercegbosanske županije 11/23). -/
+/-- The source of a provision of the Zakon o unutarnjim poslovima Kantona 10 (Narodne novine Hercegbosanske županije 11/23, 10/26). -/
 def src (article : String) : Source :=
   { jurisdiction := .canton "10", rank := .law, act := "Zakon o unutarnjim poslovima Kantona 10",
-    gazette := "Narodne novine Hercegbosanske županije 11/23", article }
+    gazette := "Narodne novine Hercegbosanske županije 11/23, 10/26", article }
 
 /-- The finite features the rules test (never measures). -/
 structure Features where
