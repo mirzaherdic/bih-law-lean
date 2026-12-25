@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1444 · BIH-2022 proved (injury report due in seven days, the inspector's opinion it must contain given later); BIH-2021 and BIH-2023 rejected with theorems (a further report to the employer is not excluded; the delivery to the worker presupposes a living recipient)
 - 2026-12-25 · MH-1445 · Seat, pension and Republika Srpska insurance conditions for authorised organisations (FBiH rulebooks 23/21, 24/21) searched against the constitutions, the labour and pension laws; 5 candidates (BIH-2377 to 2381); ingest of the state discrimination law filed (MH-1788)
 - 2026-12-25 · MH-1779 · State law on conflict of interest in the institutions of BiH (18/24) ingested: 41 articles, 238 norms, full coverage, no lint errors; it replaced the law 13/02 to 41/16 and has no amendment on the act lists to 2026.
 - 2026-12-25 · MH-1443 · Certify batch, FBiH rulebooks on authorised organisations and periodic inspections (23/21) vs the law on safety at work: BIH-2015, 2016, 2017, 2020 proved once, BIH-2019 rejected; cross-check filed
