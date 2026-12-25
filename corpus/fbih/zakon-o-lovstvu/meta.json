@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o lovstvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+  "source_urls": [
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:03:34Z",
+  "consolidated": false,
+  "articles": 98,
+  "notes": [
+    "Text from the gazette pages posted by the Federal Ministry of Agriculture, Water Management and Forestry (fmpvs.gov.ba); of the three language versions they print, the Bosnian one. Words the tight setting breaks ('or gan', 'pe riod') and lines the columns break were joined (BROKEN and goes_on in the recipe). 8/10 (in force the day after publication) and 81/14 are gazette pages from the same site; 8/10 is set in a Latin YU font and was decoded (yu_font.py).",
+    "The result was compared with the Ministry's unofficial working consolidation (Zakon-lovstvo-preciscena-verzija.pdf): no difference of substance (it words the final provisions as the amending law's own and puts t. 13a before t. 14).",
+    "Later amendments looked for in the act lists of Službene novine FBiH on sluzbenilist.ba, 2000 to 2026 (gazette_toc.py, 2026-12-24; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 81/14.",
+    "As printed: 'ako.' for 'ako:' and 'prekšraj' (8/10 čl. 3, 4); čl. 34 st. 1 without a conjunction after 81/14 čl. 15. čl. 48: the quotation in 81/14 closes two paragraphs early; both belong to the article, since čl. 83 cites its st. 7. 81/14 čl. 40 (the federal minister adjusts the bylaws) and its transitional rules are not in this text.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-lovstvu.json; every inserted text was found in the amending act's page): 8/10 čl. 1: replace čl. 82; 8/10 čl. 1: replace_paragraph čl. 82; 8/10 čl. 2: replace čl. 83; 8/10 čl. 2: replace čl. 83; 8/10 čl. 2: replace čl. 83; 8/10 čl. 2: replace_paragraph čl. 83; 8/10 čl. 3: replace čl. 84; 8/10 čl. 4: replace čl. 85; 81/14 čl. 1: replace čl. 1; 81/14 čl. 2: replace_article čl. 2; 81/14 čl. 3: replace čl. 5; 81/14 čl. 4: replace čl. 6; 81/14 čl. 5: replace čl. 7; 81/14 čl. 6: insert_paragraph čl. 10; 81/14 čl. 6: insert_paragraph čl. 10; 81/14 čl. 7: delete_paragraph čl. 12; 81/14 čl. 7: delete_paragraph čl. 12; 81/14 čl. 8: replace_article čl. 13; 81/14 čl. 9: replace čl. 15; 81/14 čl. 9: replace čl. 15; 81/14 čl. 10: replace_article čl. 17; 81/14 čl. 11: replace čl. 25; 81/14 čl. 12: replace_article čl. 26; 81/14 čl. 13: replace_article čl. 27; 81/14 čl. 14: replace_article čl. 31; 81/14 čl. 15: replace čl. 34; 81/14 čl. 15: replace čl. 34; 81/14 čl. 15: delete_paragraph čl. 34; 81/14 čl. 15: delete_paragraph čl. 34; 81/14 čl. 16: insert_article čl. 34a; 81/14 čl. 17: replace_article čl. 36; 81/14 čl. 18: replace_article čl. 37; 81/14 čl. 19: insert_article čl. 37a; 81/14 čl. 19: insert_article čl. 37b; 81/14 čl. 20: replace_article čl. 39; 81/14 čl. 21: replace_article čl. 44; 81/14 čl. 22: delete_paragraph čl. 45; 81/14 čl. 23: replace_article čl. 46; 81/14 čl. 24: replace_article čl. 48; 81/14 čl. 25: replace_paragraph čl. 49; 81/14 čl. 26: replace čl. 50; 81/14 čl. 27: replace_paragraph čl. 51; 81/14 čl. 28: replace_paragraph čl. 55; 81/14 čl. 29: replace_article čl. 56; 81/14 čl. 30: insert_paragraph čl. 58; 81/14 čl. 30: replace čl. 58; 81/14 čl. 31: replace čl. 67; 81/14 čl. 32: replace_paragraph čl. 75; 81/14 čl. 33: replace_article čl. 80; 81/14 čl. 34: insert_article čl. 80a; 81/14 čl. 34: insert_article čl. 80b; 81/14 čl. 34: insert_article čl. 80c; 81/14 čl. 34: insert_article čl. 80d; 81/14 čl. 35: replace_article čl. 81; 81/14 čl. 36: replace čl. 82; 81/14 čl. 36: replace čl. 82; 81/14 čl. 36: replace čl. 82; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 37: replace čl. 83; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 38: replace čl. 84; 81/14 čl. 39: replace_article čl. 88."
+  ],
+  "published": {
+    "issue": "4/06",
+    "date": "2006-02-01",
+    "source": "act list of Službene novine FBiH 4/06 on sluzbenilist.ba (gazette_toc.py, MH-1624)"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Zakon o vodama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 70/06",
+  "source_urls": [
+    "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Vodoprivreda/Vode-zakoni/zakon-vode-7006.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:03:32Z",
+  "consolidated": false,
+  "articles": 224,
+  "notes": [
+    "Text from the gazette pages posted by the Federal Ministry of Agriculture, Water Management and Forestry (fmpvs.gov.ba); of the three language versions they print, the Bosnian one. Words the tight setting breaks ('or gan', 'pe riod') and lines the columns break were joined (BROKEN and goes_on in the recipe). The article titles, printed in bold on the article's first line, are kept as headings; each was found also in the retyped Serbian-language copy on the Ministry's site (zakon-vode-7006.pdf).",
+    "Later amendments looked for in the act lists of Službene novine FBiH on sluzbenilist.ba, 2000 to 2026 (gazette_toc.py, 2026-12-24; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none to 70/06.",
+    "čl. 5: the watercourses and reservoirs of a district are printed in two columns; each line here holds a row of both ('1. Sava 1. Hazna'), and 'Sve preostale vode su vode II. kategorije.' closes the paragraph.",
+    "čl. 170 st. (1): the gazette prints the calculation rules of two charges as lines of their own between the items; they are kept in the paragraph, whose points the other paragraphs cite."
+  ],
+  "published": {
+    "issue": "70/06",
+    "date": "2006-11-20",
+    "source": "act list of Službene novine FBiH 70/06 on sluzbenilist.ba (gazette_toc.py, MH-1624)"
+  }
+}

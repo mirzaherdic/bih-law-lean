@@ -26234,7 +26234,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **129** · reference to a deleted provision: **35** · repeated word: **46**
+Total: broken reference to another act: **3** · broken internal reference: **130** · reference to a deleted provision: **35** · repeated word: **49**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26785,6 +26785,12 @@ broken internal reference: 1
 
 - LINT-00187 (probable, broken internal reference) čl. 389: “člana 298. tač. od d) do f) ovog zakona” → čl. 298 st. 1 tač. f. fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine čl. 298 st. 1 (čl. 298 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOKrivicnomPostupkuFederacijeBosneIHercegovine.lint_00187`
 
+### corpus/fbih/zakon-o-lovstvu
+
+broken internal reference: 1
+
+- LINT-00210 (probable, broken internal reference) čl. 82: “(član 36. stav 11., član 37a. stav 8. i član 37b. stav 3)” → čl. 36 st. 11. fbih/zakon-o-lovstvu čl. 36 has 10 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOLovstvu.lint_00210`
+
 ### corpus/fbih/zakon-o-maticnim-knjigama
 
 reference to a deleted provision: 1
@@ -26829,11 +26835,23 @@ repeated word: 1
 
 - LINT-00104 (probable, repeated word) čl. 77: “u u”. 'u u' in čl. 77, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOSumama.lint_00104`
 
+### corpus/fbih/zakon-o-upravljanju-otpadom
+
+repeated word: 1
+
+- LINT-00211 (probable, repeated word) čl. 4: “unutar unutar”. 'unutar unutar' in čl. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOUpravljanjuOtpadom.lint_00211`
+
 ### corpus/fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine
 
 broken internal reference: 1
 
 - LINT-00202 (certain, broken internal reference) čl. 89: “člana 6. stav (6) ovoga zakona” → čl. 6 st. 6. fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine čl. 6 has 5 paragraph(s) (numbered 1 to 5). Lean: `BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov.lint_00202`
+
+### corpus/fbih/zakon-o-vodama
+
+repeated word: 1
+
+- LINT-00228 (probable, repeated word) čl. 125: “i i”. 'i i' in čl. 125, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOVodama.lint_00228`
 
 ### corpus/fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca
 
@@ -26842,6 +26860,12 @@ broken internal reference: 3
 - LINT-00020 (probable, broken internal reference) čl. 36: “stava 3. člana 16. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00020`
 - LINT-00021 (probable, broken internal reference) čl. 146: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00021`
 - LINT-00022 (probable, broken internal reference) čl. 187: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00022`
+
+### corpus/fbih/zakon-o-zastiti-okolisa
+
+repeated word: 1
+
+- LINT-00229 (probable, repeated word) čl. 44: “okoliša okoliša”. 'okoliša okoliša' in čl. 44, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiOkolisa.lint_00229`
 
 ### corpus/fbih/zakon-o-zdravstvenom-osiguranju
 

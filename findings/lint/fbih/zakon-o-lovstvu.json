@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00210",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-lovstvu",
+  "article": "čl. 82",
+  "quote": "(član 36. stav 11., član 37a. stav 8. i član 37b. stav 3)",
+  "target": "čl. 36 st. 11",
+  "target_act": "fbih/zakon-o-lovstvu",
+  "target_article": "čl. 36",
+  "target_paragraph": 11,
+  "evidence": "fbih/zakon-o-lovstvu čl. 36 has 10 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOLovstvu.lint_00210",
+  "found_in": "MH-1624"
+ }
+]

@@ -202,6 +202,7 @@ Every section of the source records in this directory and the files that hold it
 | Programme of training of foster carers for 2026 (MH-1573) | `fbih--social-protection` |
 | The percentage of military disability and its List (41/04) (MH-1586) | `fbih--social-protection` |
 | The law on the rights of veterans (33/04 to 6/26) (MH-1589) | `fbih--social-protection` |
+| Environment, animals, cultural monuments and advocates (MH-1624) | `fbih--environment` |
 | FBiH cantons: laws on weapons and on public order (MH-1625) | `several` |
 | Tuzlanski kanton: weapons and public order laws (MH-1625) | `canton-tuzlanski` |
 | Unsko-sanski kanton: weapons and public order laws (MH-1625) | `canton-unsko-sanski` |

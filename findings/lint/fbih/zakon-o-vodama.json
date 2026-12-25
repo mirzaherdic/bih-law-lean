@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00228",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-vodama",
+  "article": "čl. 125",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 1,
+  "offset": 83,
+  "evidence": "'i i' in čl. 125, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOVodama.lint_00228",
+  "found_in": "MH-1624"
+ }
+]

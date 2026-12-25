@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00211",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-upravljanju-otpadom",
+  "article": "čl. 4",
+  "quote": "unutar unutar",
+  "target": "'unutar' twice",
+  "word": "unutar",
+  "paragraph": 1,
+  "offset": 3920,
+  "evidence": "'unutar unutar' in čl. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOUpravljanjuOtpadom.lint_00211",
+  "found_in": "MH-1624"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00229",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-zastiti-okolisa",
+  "article": "čl. 44",
+  "quote": "okoliša okoliša",
+  "target": "'okoliša' twice",
+  "word": "okoliša",
+  "paragraph": 1,
+  "offset": 322,
+  "evidence": "'okoliša okoliša' in čl. 44, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiOkolisa.lint_00229",
+  "found_in": "MH-1624"
+ }
+]

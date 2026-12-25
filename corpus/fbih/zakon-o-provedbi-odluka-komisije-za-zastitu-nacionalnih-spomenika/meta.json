@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika uspostavljene prema Aneksu 8. Općeg okvirnog sporazuma za mir u Bosni i Hercegovini",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 2/02, 8/02, 27/02, 6/04, 51/07",
+  "source_urls": [
+    "https://web.archive.org/web/20251124190006id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/zakon%20o%20nacionalnim%20spomenicima_bos.htm",
+    "https://web.archive.org/web/20251124190004id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/23_bos.htm",
+    "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/2%20bos.htm",
+    "https://web.archive.org/web/20260412030416id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2007/zakoni/9bos.htm"
+  ],
+  "fetched_at": "2026-12-25T00:02:44Z",
+  "consolidated": false,
+  "articles": 18,
+  "notes": [
+    "Text from the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni, Bosnian page), read in the Internet Archive's copy because the Government's site shows automated readers a browser check. So are the three amending laws. The High Representative's amending law 8/02, which 27/02 confirms (čl. 6), was not read; its changes are taken from 27/02.",
+    "The law was published as 'Zakon o zaštiti dobara koja su odlukama Komisije za zaštitu nacionalnih spomenika proglašena kao nacionalni spomenik Bosne i Hercegovine'; 27/02 čl. 1 gave it its present title.",
+    "Later amendments looked for in the act lists of Službene novine FBiH on sluzbenilist.ba, 2000 to 2026 (gazette_toc.py, 2026-12-24; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 51/07.",
+    "čl. 6 was deleted by 51/07 čl. 2. čl. 8 still refers to it and to 'kriteriji 2(2), 6. i 7.(1)', which 51/07 replaced. In čl. 14 the law cited is the Zakon of čl. 5 st. 1 (2/06), as 51/07 čl. 7 left it.",
+    "The law has no penal provisions. FBiH's general protection of cultural property (the SRBiH law of 1985 taken over) was not looked for here.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika.json; every inserted text was found in the amending act's page): 27/02 čl. 2: replace_paragraph čl. 2; 27/02 čl. 3: insert_paragraph čl. 7; 27/02 čl. 4: replace_article čl. 8; 27/02 čl. 5: insert_paragraph čl. 15; 6/04 čl. 1: replace čl. 5; 6/04 čl. 2: replace čl. 14; 51/07 čl. 1: replace čl. 5; 51/07 čl. 1: replace čl. 5; 51/07 čl. 1: replace čl. 5; 51/07 čl. 1: insert_paragraph čl. 5; 51/07 čl. 1: insert_paragraph čl. 5; 51/07 čl. 2: repeal čl. 6; 51/07 čl. 3: replace_article čl. 7; 51/07 čl. 4: replace čl. 9; 51/07 čl. 4: replace čl. 9; 51/07 čl. 5: replace_paragraph čl. 10; 51/07 čl. 6: replace čl. 13; 51/07 čl. 7: replace čl. 14."
+  ],
+  "published": {
+    "issue": "2/02",
+    "date": "2002-01-21",
+    "source": "act list of Službene novine FBiH 2/02 on sluzbenilist.ba (gazette_toc.py, MH-1624)"
+  },
+  "repealed": {
+    "čl. 6": {
+      "by": "51/07 čl. 2",
+      "footnote": "Član 6. briše se."
+    }
+  }
+}

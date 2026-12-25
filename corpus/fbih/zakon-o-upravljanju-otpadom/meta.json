@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o upravljanju otpadom",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24",
+  "source_urls": [
+    "https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm",
+    "https://web.archive.org/web/20260410115823id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/43bos.htm",
+    "https://parlamentfbih.gov.ba/dom_naroda/v2/userfiles/file/Usvojeni%20materijali_2017/ZAKON%20o%20izmj%20i%20dopun%20Zak%20o%20Uprav%20Otpad__bos.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Zakon_upravljanju_%20otpadom_bos(1).pdf"
+  ],
+  "fetched_at": "2026-12-25T00:01:24Z",
+  "consolidated": false,
+  "articles": 64,
+  "notes": [
+    "Text from the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni, Bosnian page), read in the Internet Archive's copy because the Government's site shows automated readers a browser check. 72/09 is a page of the same register, 92/17 and 72/24 are the Parliament's PDFs of the laws as adopted.",
+    "Later amendments looked for in the act lists of Službene novine FBiH on sluzbenilist.ba, 2000 to 2026 (gazette_toc.py, 2026-12-24; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 72/24.",
+    "čl. 53: its changes by 72/09 čl. 13 and 92/17 čl. 5 are not all in the edit list, because 72/24 čl. 5 replaced the whole article. For a time between 72/09 and 72/24 read the amending laws: the fines were 10.000 to 40.000 KM under 92/17.",
+    "Page and amending law differ: 72/09 čl. 8 replaces 'termalna obrada' where the page has 'termalno odlaganje' (čl. 33); 72/24 čl. 1 replaces 'Upravljanje' where it has 'Upravaljanje' (čl. 3). The replacements were made there. Grammar left by the amendments is kept ('svake pet godine', čl. 19; 'fizičke tretmane', čl. 33; 'i da:', čl. 39). The capital in čl. 39 st. 4 is ours, the clause before it being deleted. čl. 12: only 'tretmana otpada' was replaced, so 'i njegovog odlaganja' stays.",
+    "Paragraphs are not numbered except in čl. 33a and 53; the paragraphs 72/24 adds to čl. 49 and 58 as '(2)' and '(9)' stand without their numbers. čl. 52, the law's own criminal offences, has never been amended.",
+    "čl. 5: the principles are kept as lines of one paragraph; the page prints them without list marks. čl. 8: the title is printed with a full stop. The number 'Članak 37.' is written 'Član 37.' as in the other articles.",
+    "Lines the register's page breaks inside a sentence joined (4×): 'e potrebna, a najmanje 30' / 'godina nakon zatvaranja d'; 'nistarstvo kretanju nakon' / 'isporuke ili primitka otp'; '- provođenja člana 17 ,' / 'donijet ce federalni mini'; 'emikalija u poljoprivredi' / 'donijet će federalni mini'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-upravljanju-otpadom.json; every inserted text was found in the amending act's page): 72/09 čl. 1: replace čl. 4; 72/09 čl. 2: insert_paragraph čl. 6; 72/09 čl. 2: insert_paragraph čl. 6; 72/09 čl. 2: insert_paragraph čl. 6; 72/09 čl. 2: insert_paragraph čl. 6; 72/09 čl. 3: replace čl. 8; 72/09 čl. 3: replace čl. 8; 72/09 čl. 4: replace čl. 9; 72/09 čl. 5: replace čl. 12; 72/09 čl. 6: replace čl. 16; 72/09 čl. 7: replace čl. 19; 72/09 čl. 7: delete_paragraph čl. 19; 72/09 čl. 7: replace čl. 19; 72/09 čl. 8: replace čl. 33; 72/09 čl. 8: replace čl. 33; 72/09 čl. 8: replace čl. 33; 72/09 čl. 8: replace čl. 33; 72/09 čl. 8: replace_paragraph čl. 33; 72/09 čl. 8: insert_paragraph čl. 33; 72/09 čl. 9: insert_paragraph čl. 38; 72/09 čl. 10: replace čl. 39; 72/09 čl. 10: replace čl. 39; 72/09 čl. 10: replace čl. 39; 72/09 čl. 11: replace čl. 40; 72/09 čl. 11: replace čl. 40; 72/09 čl. 12: replace čl. 41; 72/09 čl. 12: replace čl. 41; 72/09 čl. 13: insert_paragraph čl. 53; 72/09 čl. 14: replace_paragraph čl. 55; 72/09 čl. 14: delete_paragraph čl. 55; 72/09 čl. 14: delete_paragraph čl. 55; 72/09 čl. 14: delete_paragraph čl. 55; 72/09 čl. 14: delete_paragraph čl. 55; 72/09 čl. 15: insert_paragraph čl. 58; 72/09 čl. 15: insert_paragraph čl. 58; 72/09 čl. 15: insert_paragraph čl. 58; 72/09 čl. 15: insert_paragraph čl. 58; 92/17 čl. 1: replace čl. 4; 92/17 čl. 1: replace čl. 4; 92/17 čl. 1: replace čl. 4; 92/17 čl. 2: insert_article čl. 18a; 92/17 čl. 2: insert_article čl. 18b; 92/17 čl. 3: insert_article čl. 37a; 92/17 čl. 4: replace čl. 49; 92/17 čl. 6: insert_paragraph čl. 58; 92/17 čl. 6: insert_paragraph čl. 58; 92/17 čl. 6: insert_paragraph čl. 58; 92/17 čl. 6: delete_paragraph čl. 58; 72/24 čl. 1: replace čl. 3; 72/24 čl. 2: replace čl. 4; 72/24 čl. 3: insert_article čl. 33a; 72/24 čl. 4: insert_paragraph čl. 49; 72/24 čl. 5: replace_article čl. 53; 72/24 čl. 6: insert_paragraph čl. 58."
+  ],
+  "published": {
+    "issue": "33/03",
+    "date": "2003-07-19",
+    "source": "act list of Službene novine FBiH 33/03 on sluzbenilist.ba (gazette_toc.py, MH-1624)"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o slatkovodnom ribarstvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+  "source_urls": [
+    "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Zakon_slatkovodno_ribarstvo.pdf"
+  ],
+  "fetched_at": "2026-12-25T00:01:25Z",
+  "consolidated": false,
+  "articles": 62,
+  "notes": [
+    "Text from the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni, Bosnian page), read in the Internet Archive's copy because the Government's site shows automated readers a browser check. 10/25 is the Parliament's PDF of the law as adopted.",
+    "Later amendments looked for in the act lists of Službene novine FBiH on sluzbenilist.ba, 2000 to 2026 (gazette_toc.py, 2026-12-24; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 10/25. 27/10, which 10/25 cites, is a correction of the Croatian text only ('Ispravka Zakona o slatkovodnom ribarstvu (objavljenog na hrvatskom jeziku)'); its text was not found and it does not touch the Bosnian one.",
+    "The page lost the numbers of most list items (some remain: '4. ugovor se može'). Each item stands on its own line, in the printed order, so that 'član 46. tač. 5.' is the fifth line after the opening words. Group titles printed above an article ('Ribički ispit') are kept as its section.",
+    "10/25 čl. 1 cites '(u daljnjem tekstu: …)' where the page has '(u daljem tekstu: …)' (čl. 5); its words end with a full stop.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-slatkovodnom-ribarstvu.json; every inserted text was found in the amending act's page): 10/25 čl. 1: replace čl. 5; 10/25 čl. 2: replace_article čl. 6; 10/25 čl. 3: replace_paragraph čl. 10; 10/25 čl. 4: replace_article čl. 17; 10/25 čl. 5: replace_paragraph čl. 18."
+  ],
+  "published": {
+    "issue": "64/04",
+    "date": "2004-11-20",
+    "source": "act list of Službene novine FBiH 64/04 on sluzbenilist.ba (gazette_toc.py, MH-1624)"
+  }
+}
