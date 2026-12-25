@@ -32,9 +32,31 @@
       "article": "čl. 63 st. 3",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
       "quote": "koriste se za troškove naknade ranijim vlasnicima, za troškove uređenja zemljišta i troškove izrade prostorno-planske dokumentacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 47 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Namjenski prihodi su javni prihodi koji su utvrđeni u skladu s posebnim zakonima i čije je korištenje i namjena utvrđeno tim zakonima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 65 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Ukoliko se naknadno utvrdi da je isplata iz budžeta izvršena nezakonito i/ili nenamjenski budžetski korisnik je dužan odmah zahtijevati povrat budžetskih sredstava na JRT."
     }
   ],
-  "explanation": "Found in MH-1197. Addressee: the municipality spending the money of the fees that the federal law prescribes. The federal law says what the money is used for: compensation to former owners, developing the land, planning documents. The cantonal law allows a further purpose, environmental protection, and 'other' ones left open. Witness: a municipality pays for an environmental project unrelated to developing building land from the development fee. Doubts: (1) čl. 63 st. 3 has no word 'samo' and may be read as naming the main uses; it is worded as a rule ('koriste se za'), and the fee covers actual costs of developing the land (čl. 70 st. 1). (2) Environmental measures that are part of developing the land fall under both. (3) The cantonal list leaves out compensation to former owners; settling property relations is part of preparing land in the other planning laws, so that difference is not claimed. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
+  "explanation": "Proved in MH-1494 (BihLaw.Findings.Bih2087.conflict : GenuineConflict), not yet cross-checked; one reading for three cantons (BIH-2085, 2086, 2087). Found in MH-1197. Addressee: the municipality that spends the money of the fee for the development of building land. The federal law has the money used for three costs: compensation of former owners, developing the land, planning documents (čl. 63 st. 3). The cantonal law lets it be spent also on environmental protection and, with an open end of the list, on other purposes. Witness: a municipality pays from the fee for an environmental project that develops no building land. The result rests on reading the federal list as closed, although it has no word 'samo'. Grounds: it is worded as a rule ('koriste se za'), names three costs and has no 'naročito' or 'i drugo'; the FBiH Zakon o budžetima, which covers municipal budgets (čl. 1), calls revenue earmarked when a special law sets its use (čl. 47 st. 1) and has payments made against the earmarking returned (čl. 65 st. 1); the fee covers the actual costs of preparing and equipping the land (ZGZ čl. 70 st. 1). Not taken: a list of the main uses only, which forbids nothing (no_collision_if_main_uses). Environmental measures that are part of developing the land fall under both laws and are not claimed. That the cantonal list leaves out compensation of former owners is not claimed either: settling property relations can be counted as preparing the land. Two legal orders, so no rule of priority settles the pair. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2087",
+    "theorem": "BihLaw.Findings.Bih2087.conflict"
+  }
 }

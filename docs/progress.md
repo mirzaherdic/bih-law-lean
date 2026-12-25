@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1494 · Cantonal planning laws against the FBiH building land law, fees: BIH-2079, 2080, 2082, 2083, 2084 (amount set by a separate act vs in the consent) and BIH-2085, 2086, 2087 (fee money for environmental protection) proved; BIH-2081, 2088, 2089 stay candidates with the doubt written; two cross-checks filed
 - 2026-12-25 · MH-1493 · Cantonal planning laws against the FBiH building land and public revenue laws: BIH-2073 to 2078 (building permit on an instalment contract, six cantons) proved; BIH-2072 rejected; BIH-2090 stays a candidate (whose revenue the pooled fees are is open)
 - 2026-12-25 · MH-1489 · Searched the RBiH decree on institutions (6/92, 8/93) whole, against FBiH law and by search against the cantons with no law on institutions: 2 candidates against the law on inspections (BIH-2417, 2418)
 - 2026-12-25 · MH-1490 · BIH-1625, BIH-1626 and BIH-1628 cross-checked and certified (cadastral plan for a removal permit in three cantons, against ZUP čl. 158 st. 4)
