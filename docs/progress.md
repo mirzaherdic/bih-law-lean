@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1474 · Cross-check: BIH-1597, BIH-1599, BIH-1600 certified (FBiH crafts law: household help in a supplementary craft; notice of resumption after a suspension under eight days; mandatory ban against the misdemeanour law)
 - 2026-12-25 · MH-1472 · Certify batch on the FBiH law on the survey and cadastre of real property: BIH-2044 (Kanton Sarajevo) and BIH-2045 (Županija Posavska) proved, cross-check filed; BIH-2042 rejected (lex specialis within the act), BIH-2043 rejected (ZUP čl. 3 leaves the time limit to the special federal law).
 - 2026-12-25 · MH-1476 · Cross-check: BIH-2046 certified (craftsman's court register decision on site, Županija Posavska; impossible duty, open term čl. 139 st. 2)
 - 2026-12-25 · MH-1468 · Brčko education laws against the Statute: BIH-2034 (foreign and stateless pupils pay) and BIH-2039 (adults may be charged for secondary education, now a permission conflict) proved; BIH-2035, 2036 (temporary contracts are not employment) and BIH-2037 (internal advertisement for serving staff) rejected with theorems.
