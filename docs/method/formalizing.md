@@ -96,6 +96,15 @@ it shows which article removes the case.
 - `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
   keep the model small (a case left unmodelled) can make it look special. Put such restrictions in
   the situation type, or in both norms alike.
+- **A ban on acting only for a certain reason** ('ne može se koristiti samo iz razloga …') against a permission for a special
+  situation (MH-1483, a firearm against a fleeing vessel: BIH-0914, BIH-1831). The reason can be modelled in two ways, and
+  *lex specialis* turns on the choice: in the ban's `scope` (a rule for the cases with that reason only) the conditions
+  usually cross and the conflict is genuine; in its conduct (a limit on every such act, `scope` wide) the permission is
+  strictly narrower and prevails. Neither is the default. Look first for words that decide: a priority clause, an exception
+  of the ban that names the situation, a permission that names the reason or refers to the ban. Without them, prove both
+  (`conflict` and `settled_if_general_limit`), give the grounds for each in `explanation`, and leave the finding a
+  `candidate`, also after a cross-check that proves `conflict` (`cross-check.md`, "Cross-check", step 4). Findings on one
+  model text in several acts get one treatment, unless an act's own words differ on this point.
 - Set `yields`/`overrides`/`outranks` only from a clause you read and quote in the norm's doc
   comment; leave them at their defaults otherwise.
 
