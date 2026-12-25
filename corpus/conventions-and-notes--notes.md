@@ -7,29 +7,30 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Izborni zakon BiH (MH-243) | `notes/state.md` |
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
-| Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state.md` |
-| Zakon o putnim ispravama BiH (MH-890) | `notes/state.md` |
-| Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state.md` |
-| Travel document price and shorter time limit (MH-972) | `notes/state.md` |
-| Travel document bylaws of 2009–2014 (MH-1023) | `notes/state.md` |
-| Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `notes/state.md` |
-| Rulebooks on the registers of the Agency for identification documents (MH-1720) | `notes/state.md` |
-| Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
-| Zakon o državljanstvu BiH and the guarantee rulebook (MH-1405) | `notes/state.md` |
 | Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state.md` |
-| State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state.md` |
-| Uputstvo on the central record of naturalised citizens (MH-1428) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
 | Zakon o komunikacijama (MH-1659) | `notes/state.md` |
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
 | Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
-| Pravilnik o ulasku i boravku stranaca (MH-1722) | `notes/state.md` |
-| Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH (MH-1714) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
+| Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state--registers-and-travel.md` |
+| Zakon o putnim ispravama BiH (MH-890) | `notes/state--registers-and-travel.md` |
+| Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state--registers-and-travel.md` |
+| Travel document price and shorter time limit (MH-972) | `notes/state--registers-and-travel.md` |
+| Travel document bylaws of 2009–2014 (MH-1023) | `notes/state--registers-and-travel.md` |
+| Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `notes/state--registers-and-travel.md` |
+| Rulebooks on the registers of the Agency for identification documents (MH-1720) | `notes/state--registers-and-travel.md` |
+| Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878) | `notes/state--registers-and-travel.md` |
+| Zakon o državljanstvu BiH and the guarantee rulebook (MH-1405) | `notes/state--registers-and-travel.md` |
+| State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state--registers-and-travel.md` |
+| Uputstvo on the central record of naturalised citizens (MH-1428) | `notes/state--registers-and-travel.md` |
+| Pravilnik o ulasku i boravku stranaca (MH-1722) | `notes/state--registers-and-travel.md` |
+| Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH (MH-1714) | `notes/state--registers-and-travel.md` |
+| Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `notes/state--registers-and-travel.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |

@@ -99,3 +99,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   licences (evidencija o vozačkim dozvolama)`, …). `stalni pristup` is 'permanent access', `povremeni pristup` 'occasional access', `the Law` in an action the
   Agency's law (56/08). The data a register holds, and those that may be transferred (a `permission` of the Agency), are one norm per article whose action names each
   datum, with a `covered` record. Value key: `change_interval_months`.
+
+- State bylaws on access to the Agency's systems, its fee and the protection of personal data (MH-1733) add: `user (korisnik)`, `payer of the fee`, `legal person with permanent access
+  (pravno lice)`; `controller (kontrolor)`, `processor (obrađivač)`, `person carrying out processing (izvršilac)`, `administrator of the data collection (administrator zbirke
+  ličnih podataka)`, `Agency for Personal Data Protection (…)`. Value keys: `fee_km`, `deadline_day_of_month`, `interval_months`, `min_retention_years`, `password_min_characters`,
+  `password_change_max_months`, `inactivity_max_minutes`, `failed_attempts`.

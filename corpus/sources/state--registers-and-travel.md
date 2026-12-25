@@ -232,9 +232,9 @@ every line was found in the free PDF of the whole issue.
 | Pravilnik o načinu pristupa evidencijama i razmjeni podataka | 35/09 (IDDEEA's PDF), 55/15 (`6lNgztz5k76kjn45hcd5SOY0=`) | **Ingested** (18 articles, 91 norms), 55/15 applied |
 | Pravilnik o sadržaju i načinu vođenja evidencija | 55/15 (`jvBF745032c=`) | **Ingested** (62 articles, 88 norms). A new act, not an amendment: čl. 61 repealed the one of 35/09 |
 | Pravilnik o sadržaju i načinu vođenja evidencija | 35/09 | Not ingested: repealed; title only in the act list |
-| Uputstvo o tehničkim i operativnim pravilima pristupa sistemima Agencije | 31/25 (`OSccoiNJpfE=`) | Not ingested; opened to see whether it amends the rulebook on access: it does not, its preamble cites it as '35/09 i 55/15' |
-| Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (IDDEEA's PDF, folder 1) | Not ingested, not opened; the rulebook on access, čl. 16, relies on it |
-| Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | Not ingested, not opened |
+| Uputstvo o tehničkim i operativnim pravilima pristupa sistemima Agencije | 31/25 (`OSccoiNJpfE=`) | Ingested in MH-1733 (below); it does not amend the rulebook on access, its preamble cites it as '35/09 i 55/15' |
+| Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (IDDEEA's PDF, folder 1) | Ingested in MH-1733 (below); the rulebook on access, čl. 16, relies on it |
+| Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | Ingested in MH-1733 (below) |
 
 - **35/09**: the PDF of the issue is not free (the address returns a web page) and the 2009 act list has no act pages; the text rests on IDDEEA's copy alone.
 - **55/15**: IDDEEA's PDFs are cuts of the gazette pages whose text layer lacks č, ć, ž, š, đ for `pdf_text.py`; the free PDF of the whole issue has them.
@@ -242,3 +242,20 @@ every line was found in the free PDF of the whole issue.
   not be checked: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71;
   2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76;
   2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+## Access to the Agency's systems, its fee, technical protection of personal data (MH-1733)
+
+`scripts/corpus/state_identification_agency_bylaws.py` (`--only SLUG` builds one act). IDDEEA's files: the folders of the section above (MH-1720), full URLs in each `meta.json`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uputstvo o tehničkim i operativnim pravilima pristupa sistemima Agencije | 31/25 (`OSccoiNJpfE=`) | **Ingested** (8 articles, 45 norms); every line found in the free PDF of the issue |
+| Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (`PW57zSQDe5Q=`) | **Ingested** (6 articles, 14 norms); every line found in the free PDF of the issue (YU font) and in IDDEEA's copy. It repealed 82/05 |
+| Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | **Ingested** (21 articles, 66 norms), not compared with the gazette. **Repealed** by the Zakon o zaštiti ličnih podataka 12/25, čl. 119 st. 2 |
+| Zakon o zaštiti ličnih podataka | 12/25 (`aCRNh0ohz4nh78h77P7BE=`) | Not ingested (MH-104); only its final articles read, for the repeal |
+| Uputstvo o načinu razmjene podataka između Agencije i nadležnih organa | 8/13 (`LAr6nYpeBSU=`) | Not ingested; opened: four articles, applies the rulebook on access to the identity card records |
+
+- **67/09**: the PDF of the issue is not free (the address returns a web page) and the 2009 act list has no act pages.
+- **Amendments**: act lists 2005–2026 (`gazette_toc.py --gazette bih`, patterns in `meta.json`, 2026-12-25) show no act that amends or repeals 31/25 or 43/10.
+  Issues that could not be checked: 2007: 17, 25, and from 2013 on those listed in the section above.
+- **PDF downloads** of whole issues can take minutes when several run at once; `--offline` uses the originals already in `raw/`.
