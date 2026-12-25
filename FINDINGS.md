@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **847** (cross-checked: **847**) · Candidates: **942** · Rejected: **578**
+Certified: **847** (cross-checked: **847**) · Candidates: **944** · Rejected: **578**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -24792,6 +24792,17 @@ Who: a civilian victim of war of group III (90 %) or IV (80 %) with no other dam
 - **Federation of BiH**, Pravilnik o dodatku za njegu i pomoć od strane drugog lica vojnih invalida, čl. 4 (Službene novine Federacije BiH 41/04) [source](https://web.archive.org/web/20220106205954id_/https://fmbi.gov.ba/wp-content/uploads/2004/05/Pravilnik-o-dodatku-za-njegu-i-pomoc.pdf)
   > Vojni invalidi II, III i IV grupe, kod kojih postoji oštećenje organizma za koje je, zajedno sa vojnim invaliditetom, u Listi procenata vojnog invaliditeta predviđeno 100% - I grupa vojnog invaliditeta, razvrstavaju se
 
+### BIH-2632 · Foster care in the home of the person in care: allowed exceptionally in their best interest (FBiH Zakon o hraniteljstvu čl. 16) vs the carer's home and the space for the person in care must be one building unit with a shared entrance (Pravilnik 31/18 čl. 3 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a foster carer who keeps living in their own home and looks after, say, an old or disabled person in that person's own flat in another building, where the centre finds this to be in the person's best interest. Law čl. 16 allows it as an exception. The rulebook, which sets the housing conditions every carer must meet (čl. 1), requires that the space the carer uses for living and the space where the person in care is placed form one building unit with a shared entrance, without an exception for čl. 16. The two spaces are then in different buildings, so what the law allows the rulebook forbids. Effect: such a carer does not meet the conditions of law čl. 17 st. 1 i) and could be refused the decision (čl. 24 st. 3, čl. 25 st. 5) or fined KM 1.200 to 4.000 (čl. 55 a). The law names the housing conditions as the Minister's to prescribe, but nothing in čl. 17 st. 1 i) lets the rulebook remove the exception of čl. 16; the law is of higher rank. Doubts for the certify session: (1) if the carer moves into the flat of the person in care, the carer uses that flat for living and čl. 3 st. 4 is met; the collision needs a carer who does not move in, and the definition of foster care as placement 'u hraniteljskoj porodici' (čl. 2 d) may be read to presuppose living together; (2) čl. 3 st. 4 may be read as speaking only of the carer's own housing ('stambeni prostor hranitelja', st. 1), so that the case of čl. 16 lies outside the rulebook; its words 'prostor za smještaj hranjenika' are not so limited; (3) 'najbolji interes' is an open term the centre decides. Not claimed: čl. 3 st. 1 (ownership, co-ownership or lease of the carer's home), which speaks of the carer's housing only. Both texts were read whole; no amendment of either was found in the act lists (MH-1548).
+
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 16 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > Hranitelj se stara o hranjeniku u svom stambenom prostoru, a izuzetno u stambenom prostoru hranjenika kada je to u najboljem interesu hranjenika.
+- **Federation of BiH**, Pravilnik o stambenim i materijalnim uslovima za obavljanje hraniteljstva u Federaciji Bosne i Hercegovine, čl. 3 st. 4 (Službene novine Federacije BiH 31/18) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/31_18.pdf)
+  > Stambeni prostor koji hranitelj koristi za stanovanje i prostor za smještaj hranjenika moraju predstavljati jednu građevinsku cjelinu sa zajedničkim ulazom.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -29894,6 +29905,21 @@ Who: the municipal body that sends the Commission the request of a person born o
   > Minimum dokumentacije koja se prilaže uz Obrazac Z1 ukoliko je dijete napušteno poslije rođenja čine dokumenti navedeni u stavu (1) tač. a), b), c) i dokumentacija iz stava (3) ovog člana, koju nadležni općinski organ osigurava po službenoj dužnosti.
 - **Federation of BiH**, Pravilnik o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata, čl. 6 st. 3 (Službene novine Federacije BiH 5/24) [source](https://api.fmrsp.gov.ba/files/f1b2825c-3189-44e0-9726-18ace93579f5)
   > nadležni centar za socijalni rad ima obavezu da Komisiji ustupi dokumentaciju koja se odnosi na napuštanje djeteta i/ili činjenice o okolnostima rađanja djeteta
+
+### BIH-2633 · Change the centre learns of only after eight days: must be entered in the foster care database and notified within eight days from the day it occurred (FBiH Pravilnik 35/18 čl. 3 st. 5)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: the centre for social work that keeps the data on a carer or a person in care. The duty covers 'sve promjene' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The centre depends on others for the data: law čl. 26 st. 2 has the carer report a change within five days 'od nastanka, odnosno saznanja', so by the law itself a report made in time can reach the centre long after the change, and a late or missing report does so all the more. Doubts for the certify session: (1) 'promjena' may be read as a change in the data the centre itself makes (a new decision, a revision, a contract, the end of a placement), of which it always knows; paragraph 4 counts from such acts; then the duty can be met and the finding is to be rejected; (2) a duty to enter a change may be read as presupposing knowledge of it; (3) that an entry needs knowledge is a fact of the world, shown in the text only by law čl. 51 st. 2 and čl. 26 st. 2, by which data come from reports. Effect: small; neither act fines a late entry (law čl. 56). Same shape as BIH-2140 (beneficiaries under 14/09 čl. 24) and BIH-1993. The time limits that count from the centre's own decision or contract (čl. 3 st. 4; law čl. 51 st. 3) can be met.
+
+- Duty: Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine, čl. 3 st. 5
+- Situation in its scope: A foster carer loses their job on 1 March; the register records the carer's employment status (čl. 5 point 2 k). The carer tells the centre only on 20 March, and the centre had no earlier sign of it.
+- Why it cannot be met: The eight days run from the day the change occurred and ended on 9 March. Until 20 March the centre did not know of the change and could neither enter nor notify it; from then on every entry and notification is late.
+
+- **Federation of BiH**, Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine, čl. 3 st. 5 (Službene novine Federacije BiH 35/18) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf)
+  > Centar je obavezan sve promjene unijeti u Bazu podataka i o tim promjenama dužan je obavijestiti kantonalno ministarstvo nadležno za oblast socijalne i dječije zaštite i Ministarstvo u roku osam dana od dana nastale promjene.
+- **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 26 st. 2 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
+  > hranitelj, odnosno potencijalni hranitelj dužan je najkasnije u roku pet dana od nastanka, odnosno saznanja za promjenu okolnosti obavijestiti nadležni centar
 
 ## Rejected candidates
 

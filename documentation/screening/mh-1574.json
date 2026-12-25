@@ -1,0 +1,221 @@
+{
+ "issue": "MH-1574",
+ "kind": "sweep",
+ "title": "FBiH rulebooks on foster care (housing conditions 31/18, central register 35/18), within themselves and against the foster care law 19/17",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "814dfc22de91e2dc8fa30e819d853e27767e32109f7e7252c8ff5a19750299b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "7e920b10e3b272fd6f82f67cee6e6b701bc31d603875bd81c2c65cb72fb6fe71",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "3579fb6e91e51963d999ab96a91a4d9400c7d56194d3d585fe073dd9ba28e3cb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "31/18 čl. 3 st. 4 against 19/17 čl. 16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "Care in the home of the person in care, allowed by the law, does not fit the one building unit of the rulebook.",
+    "findings": [
+     "BIH-2632"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "31/18 čl. 1-11",
+     "35/18 čl. 1-8",
+     "against 19/17 čl. 2, 8-29, 36, 38, 50, 51, 55-58"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "Both rulebooks read whole, within themselves and against the law, which was read whole too. Every other lead was dropped with its reason in the leads file: bedroom limits, lease, kinds of foster care, who deletes. Deletion before finality is in the law itself (čl. 27, 29) and with MH-1567.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "31/18 čl. 3, 4, 8, 10",
+     "35/18 čl. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "The cases (title to the home, settlement, age group, kind of decision) lead to several conditions on a space or steps of different bodies, not to one fixed value, and the comparison with the law needs two acts, where a schedule takes one. Read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "31/18 čl. 3 st. 3, čl. 4 st. 4, čl. 6 st. 2, čl. 8, čl. 10 st. 1 and 5",
+     "35/18 čl. 3 st. 4 and 5, čl. 4 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "Upper and lower limits on numbers of persons, m2, cm, meals and years: bound outcomes of a schedule are amounts in KM only. The time limits are each for another act or body. Read by hand: no two limits bind one thing.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "31/18 čl. 1-11",
+     "35/18 čl. 1-8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "Read. No rule joins conditions that exclude each other; the exceptions of 31/18 čl. 3 st. 2 and čl. 4 st. 2 have cases.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "31/18 čl. 1-11",
+     "35/18 čl. 1-8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "35/18 čl. 3 st. 5 counts from the change, also where the centre learns of it later. Entries for data that do not exist yet (čl. 5 points 4 and 5, čl. 7 point 3) read and dropped; the duties of 31/18 can be met.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2633"
+    ],
+    "related": [
+     "BIH-1993",
+     "BIH-2140"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "31/18 čl. 1-11",
+     "35/18 čl. 1-8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "definitions.py finds no definition in either rulebook; read: they define no term apart from short names and the clause on gender. The circles and the pair it lists are in the law (čl. 2, 34) and belong to MH-1567.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine corpus/fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "31/18 čl. 1-11",
+     "35/18 čl. 1-8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "Read against the domains of čl. 1 of each. A room for a preschool and a school-age child, or a parent with a child, falls under 31/18 čl. 5 st. 1; younger adults under čl. 3-7; the end of a decision by death under 35/18 čl. 3 st. 5.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "31/18 čl. 11",
+     "35/18 čl. 8",
+     "19/17 čl. 57, 58, 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "One version of each act. The law applies from 23. 3. 2018, the rulebooks from 3. 5. and 17. 5. 2018, so both sides of each candidate govern together since then. Čl. 57 (carers of the old system) is spent.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1574-fbih-foster-care-bylaws-search.md"
+    ],
+    "note": "No shares or quotas of one whole.",
+    "acts": [
+     "fbih/pravilnik-o-centralnom-registru-u-oblasti-hraniteljstva-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-stambenim-i-materijalnim-uslovima-za-obavljanje-hraniteljstva-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

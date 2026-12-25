@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2633",
+  "title": "Change the centre learns of only after eight days: must be entered in the foster care database and notified within eight days from the day it occurred (FBiH Pravilnik 35/18 čl. 3 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o centralnom registru u oblasti hraniteljstva u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/18",
+      "article": "čl. 3 st. 5",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/35_18.pdf",
+      "quote": "Centar je obavezan sve promjene unijeti u Bazu podataka i o tim promjenama dužan je obavijestiti kantonalno ministarstvo nadležno za oblast socijalne i dječije zaštite i Ministarstvo u roku osam dana od dana nastale promjene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 26 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "hranitelj, odnosno potencijalni hranitelj dužan je najkasnije u roku pet dana od nastanka, odnosno saznanja za promjenu okolnosti obavijestiti nadležni centar"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A foster carer loses their job on 1 March; the register records the carer's employment status (čl. 5 point 2 k). The carer tells the centre only on 20 March, and the centre had no earlier sign of it.",
+    "why_impossible": "The eight days run from the day the change occurred and ended on 9 March. Until 20 March the centre did not know of the change and could neither enter nor notify it; from then on every entry and notification is late."
+  },
+  "explanation": "Who: the centre for social work that keeps the data on a carer or a person in care. The duty covers 'sve promjene' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The centre depends on others for the data: law čl. 26 st. 2 has the carer report a change within five days 'od nastanka, odnosno saznanja', so by the law itself a report made in time can reach the centre long after the change, and a late or missing report does so all the more. Doubts for the certify session: (1) 'promjena' may be read as a change in the data the centre itself makes (a new decision, a revision, a contract, the end of a placement), of which it always knows; paragraph 4 counts from such acts; then the duty can be met and the finding is to be rejected; (2) a duty to enter a change may be read as presupposing knowledge of it; (3) that an entry needs knowledge is a fact of the world, shown in the text only by law čl. 51 st. 2 and čl. 26 st. 2, by which data come from reports. Effect: small; neither act fines a late entry (law čl. 56). Same shape as BIH-2140 (beneficiaries under 14/09 čl. 24) and BIH-1993. The time limits that count from the centre's own decision or contract (čl. 3 st. 4; law čl. 51 st. 3) can be met.",
+  "found_in": "MH-1574",
+  "found_at": "2026-12-25"
+}
