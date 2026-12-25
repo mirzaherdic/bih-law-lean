@@ -3841,6 +3841,25 @@
   "found_in": "MH-1844"
  },
  {
+  "id": "LINT-00258",
+  "category": "broken_internal_ref",
+  "act": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+  "article": "čl. 76",
+  "quote": "člana 74. stav (1) tačka d) ovog Pravilnika",
+  "target": "čl. 74 st. 1 tač. d",
+  "target_act": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+  "target_article": "čl. 74",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "d"
+  },
+  "evidence": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje čl. 74 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikODisciplinskojIMaterijalnojOdgovornostiZaposle.lint_00258",
+  "found_in": "MH-1848"
+ },
+ {
   "id": "LINT-00259",
   "category": "repeated_word",
   "act": "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",

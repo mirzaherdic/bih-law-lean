@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2461",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "title": "Staff of the Indirect Taxation Authority: pay during suspension fixed at 70% or 60% (rulebook čl. 84 st. 2, čl. 85 st. 2) vs set in each decision by all the circumstances (Zakon o Upravi za indirektno oporezivanje čl. 63 st. 5)",
+  "scope": "law_vs_bylaw",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 84 st. 2",
+      "quote": "Za vrijeme trajanja fakultativne suspenzije zaposleni ima pravo na 70% plate koju je ostvario u mjesecu koji je prethodio suspenziji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 85 st. 2",
+      "quote": "Za vrijeme trajanja obavezne suspenzije, zaposleni ima pravo na 60% plate koju je ostvario u mjesecu koji je prethodio suspenziji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 89/05",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "article": "čl. 63 st. 5",
+      "quote": "Prilikom donošenja odluke o suspenziji uzimaju se u obzir sve okolnosti konkretnog slučaja. Odlukom se određuje trajanje suspenzije i visina plaće koju zaposleni prima za vrijeme njenog trajanja."
+    }
+  ],
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who decides on suspension (čl. 63 st. 7). Witness: the director suspends an employee and, weighing the circumstances, wants to set the pay at 85%. The law tells the director to set the amount in the decision after weighing the case; the rulebook leaves one figure for each kind of suspension. Doubts: (1) the percentages can be read as the least the employee has a right to, leaving more open; the text says 'ima pravo na 70%', not 'najmanje'; (2) Zakon o radu u institucijama BiH čl. 63 st. 3 and čl. 66 st. 3 have the same 70% and 60%, but give way to the law on the Authority (its čl. 34 st. 4); (3) the rulebook may regulate 'ostala pitanja disciplinske … odgovornosti' (čl. 57 st. 4), and a figure written in advance may be seen as the director using the power in a general way.",
+  "found_in": "MH-1848",
+  "found_at": "2026-12-25"
+}

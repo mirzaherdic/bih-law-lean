@@ -25,6 +25,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
+| Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
 | Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state--registers-and-travel.md` |
 | Zakon o putnim ispravama BiH (MH-890) | `notes/state--registers-and-travel.md` |
 | Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state--registers-and-travel.md` |

@@ -1,0 +1,92 @@
+{
+ "act_dir": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+ "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 6/20",
+ "version": "the text of 6/20; no amending act found",
+ "id": "bih-puio-19e",
+ "module": "BihPuio19e",
+ "title": "Rulebook on disciplinary and material liability in the Indirect Taxation Authority (6/20) čl. 19 tač. e, čl. 22: class of the breach of unjustified absence, by its length",
+ "situation": {
+  "name": "UnjustifiedAbsence",
+  "doc": "An unjustified absence from work of a staff member of the Indirect Taxation Authority, by its length in working days in a month."
+ },
+ "measures": [
+  {
+   "field": "days",
+   "name": "trajanje neopravdanog izostanka u mjesecu (radnih dana)",
+   "unit": "radni dan",
+   "evidence": {
+    "article": "čl. 19 tač. e",
+    "quote": "neopravdan izostanak s posla do dva radna dana u mjesecu"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "BreachClass",
+  "doc": "the class of the breach of official duty",
+  "values": [
+   {
+    "ctor": "minor",
+    "label": "Lakšom povredom službene dužnosti smatra se"
+   },
+   {
+    "ctor": "serious",
+    "label": "Teža povreda službene dužnosti je"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every unjustified absence in one month, whatever its length",
+  "evidence": {
+   "article": "čl. 22",
+   "quote": "Teža povreda službene dužnosti je neopravdan izostanak s posla duže od dva radna dana u mjesecu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 tač. e",
+   "norm": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje#cl-19-te",
+   "when": [
+    [
+     "le",
+     "days",
+     2
+    ]
+   ],
+   "out": "minor",
+   "evidence": "neopravdan izostanak s posla do dva radna dana u mjesecu"
+  },
+  {
+   "cite": "čl. 22",
+   "norm": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje#cl-22",
+   "when": [
+    [
+     "gt",
+     "days",
+     2
+    ]
+   ],
+   "out": "serious",
+   "evidence": "Teža povreda službene dužnosti je neopravdan izostanak s posla duže od dva radna dana u mjesecu"
+  }
+ ],
+ "readings": [
+  "'do dva radna dana' is up to and including two (le); 'duže od dva radna dana' is above two (gt).",
+  "The outcome is the class of the breach, with its own measures (čl. 36 st. 1 and 2)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 31 tač. c",
+   "quote": "učestalo neopravdano napuštanje radnog mjesta u toku radnog vremena",
+   "status": "unsupported",
+   "why": "leaving the workplace during the day, frequent against once (čl. 19 tač. g): no number; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

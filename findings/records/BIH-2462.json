@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2462",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "low",
+  "title": "Staff of the Indirect Taxation Authority: no step in a disciplinary case after five years from the breach (rulebook čl. 76 st. 6) vs two years from learning of a serious breach and its author, with no outer limit (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 2, 6)",
+  "scope": "law_vs_bylaw",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 76 st. 6",
+      "quote": "propisane radnje ne mogu preduzimati po isteku roka od pet godina od dana činjenja povrede službene dužnosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 89/05",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "article": "čl. 62 st. 2",
+      "quote": "Pokretanje disciplinskog postupka za težu povredu službene dužnosti zastarijeva u roku od dvije godine od dana saznanja za povredu i učinioca."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 89/05",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "article": "čl. 62 st. 6",
+      "quote": "Ako postoje objektivne okolnosti koje utiču na preduzimanje radnji iz ovog člana, tok zastarjelosti se prekida."
+    }
+  ],
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority that starts a disciplinary procedure. Witness: a serious breach is discovered in the sixth year after it was done: the two years of the law have only begun, the rulebook bars every step. Doubts: (1) the permission is only implied: the law says when starting becomes time-barred, not that it is allowed until then; (2) the five years stand in a sentence on interruption, so they may bind only when the time was interrupted, a narrower case in which the clash remains, as st. 6 of the law sets no outer limit; (3) čl. 57 st. 4 lets the rulebook regulate 'rokovi'; (4) the outer limit favours the staff and serves legal certainty.",
+  "found_in": "MH-1848",
+  "found_at": "2026-12-25"
+}

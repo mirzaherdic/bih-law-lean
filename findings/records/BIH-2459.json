@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2459",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "high",
+  "title": "Staff of the Indirect Taxation Authority: three days to appeal against a decision on a light breach (rulebook čl. 39 st. 2) vs 15 days unless a law provides otherwise (Zakon o upravnom postupku čl. 218 st. 1)",
+  "scope": "law_vs_bylaw",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 39 st. 2",
+      "quote": "zaposleni ima pravo žalbe Drugostepenoj disciplinskoj komisiji u roku od tri dana od dana prijema rješenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 218 st. 1",
+      "quote": "Žalba protiv rješenja podnosi se u roku od 15 dana, ako zakonom nije drugačije određeno."
+    }
+  ],
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff punished for a light breach. The rulebook itself applies the administrative procedure law subsidiarily (čl. 5) and has the decision made as a 'rješenje' (čl. 39 st. 1). Witness: an appeal on the tenth day after service: in time under the law, late under the rulebook. The law lets only another law set a different time limit; Zakon o Upravi za indirektno oporezivanje čl. 61 st. 3 gives the appeal and sets none. Three days is also shorter than the eight days of Zakon o radu u institucijama BiH čl. 64 st. 1 and Zakon o državnoj službi čl. 63 st. 5, and than the eight days for serious breaches in the rulebook's own čl. 71 st. 1. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'disciplinski postupak, rokovi', which can be read as a law providing otherwise; (2) if the eight days of the labour law or the civil service law apply instead of the 15, the clash stays, with eight days in place of 15; (3) whether a disciplinary decision is an administrative matter.",
+  "found_in": "MH-1848",
+  "found_at": "2026-12-25"
+}

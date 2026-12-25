@@ -1,0 +1,85 @@
+{
+ "act_dir": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+ "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 6/20",
+ "version": "the text of 6/20; no amending act found",
+ "id": "bih-puio-19j",
+ "module": "BihPuio19j",
+ "title": "Rulebook on disciplinary and material liability in the Indirect Taxation Authority (6/20) čl. 19 tač. j, čl. 28: class of the breach of damage to the Authority, by the amount",
+ "situation": {
+  "name": "DamageToAuthority",
+  "doc": "Damage caused to the Indirect Taxation Authority by a staff member intentionally or through gross negligence, by its estimated amount."
+ },
+ "measures": [
+  {
+   "field": "damage",
+   "name": "procijenjeni iznos štete",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 19 tač. j",
+    "quote": "čiji procijenjeni iznos ne prelazi 3.000,00 KM"
+   }
+  }
+ ],
+ "features": [],
+ "outcome": {
+  "kind": "enum",
+  "type": "BreachClass",
+  "doc": "the class of the breach of official duty",
+  "values": [
+   {
+    "ctor": "minor",
+    "label": "Lakšom povredom službene dužnosti smatra se"
+   },
+   {
+    "ctor": "serious",
+    "label": "Teža povreda službene dužnosti je"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every damage to the property or assets of the Authority caused intentionally or through gross negligence, whatever its amount",
+  "evidence": {
+   "article": "čl. 28",
+   "quote": "Teža povreda službene dužnosti je prouzrokovanje Upravi veće materijalne štete na imovini ili aktivi, čiji procijenjeni iznos prelazi 3.000,00 KM"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 tač. j",
+   "norm": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje#cl-19-tj",
+   "when": [
+    [
+     "le",
+     "damage",
+     3000
+    ]
+   ],
+   "out": "minor",
+   "evidence": "čiji procijenjeni iznos ne prelazi 3.000,00 KM"
+  },
+  {
+   "cite": "čl. 28",
+   "norm": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje#cl-28",
+   "when": [
+    [
+     "gt",
+     "damage",
+     3000
+    ]
+   ],
+   "out": "serious",
+   "evidence": "Teža povreda službene dužnosti je prouzrokovanje Upravi veće materijalne štete na imovini ili aktivi, čiji procijenjeni iznos prelazi 3.000,00 KM"
+  }
+ ],
+ "readings": [
+  "'ne prelazi 3.000,00 KM' is up to and including the amount (le); 'prelazi' is above it (gt).",
+  "The outcome is the class of the breach, with its own measures (čl. 36 st. 1 and 2)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,204 @@
+{
+ "issue": "MH-1848",
+ "kind": "sweep",
+ "title": "Disciplinary rulebook of the Indirect Taxation Authority (6/20) within itself and against the law on the Authority, the system law and the state laws on labour, civil service, administrative procedure and administrative disputes",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+   "fingerprint": "cd8d2e44b18f50dd002a36516da3b7520eeb149db86ece34c439f4a533c4fd77",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–110"
+    ],
+    "note": "Every article read, within the rulebook and against the provisions listed in the leads file. The delegation of čl. 57 st. 4 and 64 st. 2 of the law on the Authority is weighed in every candidate.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ],
+    "findings": [
+     "BIH-2457",
+     "BIH-2458",
+     "BIH-2459",
+     "BIH-2460",
+     "BIH-2461",
+     "BIH-2462",
+     "BIH-2463",
+     "BIH-2464",
+     "BIH-2465",
+     "BIH-2466",
+     "BIH-2467",
+     "BIH-2468",
+     "BIH-2469"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 19–34",
+     "čl. 36, 64–66, 74"
+    ],
+    "note": "Lists of breaches with open terms, measures and decisions left to choice: no single outcome to compare. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 76 st. 3"
+    ],
+    "note": "Repeats čl. 62 st. 3 of the law on the Authority: one time limit for each class of breach; that rule is searched in MH-1517.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 19 tač. e, 22"
+    ],
+    "note": "Unjustified absence in a month, up to two working days or more: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-puio-19e.json",
+     "BihLaw/Discovery/BihPuio19e.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-puio-19e"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 19 tač. j, 28"
+    ],
+    "note": "Damage up to 3.000 KM or more: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-puio-19j.json",
+     "BihLaw/Discovery/BihPuio19j.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-puio-19j"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 76 st. 1, 2, 6",
+     "čl. 36 st. 2 tač. a with čl. 77, 80"
+    ],
+    "note": "Time limits with different starting days, and the length of a fine against the limit for executing it: not one measure. Read by hand; both are among the candidates.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 36 (percentages)",
+     "čl. 84, 85",
+     "the other articles"
+    ],
+    "note": "The percentages belong to different classes of breach or kinds of suspension; no two rules sort the same amount.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–110"
+    ],
+    "note": "Every condition read: none contradicts itself. Čl. 108 is for procedures begun before the rulebook.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–110"
+    ],
+    "note": "Every duty read with what starts its time limit; none falls due before it arises.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–110"
+    ],
+    "note": "Twelve definitions; the one circle reported ('Zaposleni u Upravi', 'zaposleno u Upravi') uses the word in its ordinary sense; no term is defined twice.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 19–34, 36",
+     "čl. 37–42",
+     "čl. 76, 77",
+     "čl. 89–103"
+    ],
+    "note": "By reading: both classes of breach have measures, bodies, appeal and time limits. No rule names who proceeds against the director; noted in the leads file. The tool found no gap in the two threshold rules.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 76, 107, 108, 110"
+    ],
+    "note": "One version (6/20), in force from the eighth day after 28. 1. 2020, no amending act found. The other norms of the candidates are in force together with it today.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–110"
+    ],
+    "note": "No rules on shares or numbers of members that meet in one body beyond the fixed sizes of čl. 42, 46, 94 and 95, compared by reading.",
+    "evidence": [
+     "documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md"
+    ]
+   }
+  ]
+ }
+}

@@ -252,6 +252,7 @@ Every section of the source records in this directory and the files that hold it
 | BPK Goražde: regulation on the fund for building land (MH-1832) | `canton-bosansko-podrinjski` |
 | FBiH: base for police salaries, 2024 to 2026 (MH-1836) | `fbih--labour-and-civil-service` |
 | FBiH rulebook on the conditions for private practice (MH-1844) | `fbih--health-and-pensions` |
+| The Authority's disciplinary rulebook (MH-1848) | `state--finance` |
 | Kanton 10: police pay base 2025 and 2026, not found (MH-1853) | `canton-10` |
 | Kanton Sarajevo: police pay base 2024 to 2026, not found (MH-1853) | `canton-sarajevo` |
 | ŽZH: police pay base 2024 and 2025, not found (MH-1853) | `canton-zapadnohercegovacki` |

@@ -42,3 +42,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `fine_min_percent`, `fine_max_percent`; an increase or reduction of a fine is `percent`. Limitation is `limitation_years`, working days
   `deadline_working_days`, the longest deferral `period_years_max`, a further period `extension_months`, a small brewery's output `production_hl_below`.
   'Nije nadležna za' is a `definition`. VAT law lists are printed '1.' and have no `tač.` form: norms sit on the paragraph.
+- Disciplinary rulebook of the Indirect Taxation Authority (MH-1848, state 6/20) follows the law on the Authority above. Further addressees: `president of the disciplinary commission
+  (predsjednik komisije)`, `president or member of the disciplinary commission (…)`, `initiator of the procedure (pokretač postupka)`, `person competent to conduct the procedure for a light
+  breach (…)`, `head of the worker (rukovodilac)`, `human resources section (…)`, `damages commission (Komisija za štete)`, `second-instance damages commission (…)`. A light or serious breach
+  is a `prohibition` norm per point, on `worker (zaposleni)`; the class is in `action`. Value keys: `absence_working_days_max` / `absence_working_days_above` (in a month), `damage_km_max` /
+  `damage_km_above`, `members`, `count_min`, `period_months_min` / `period_months_max`, `deadline_working_days`, `deadline_days_min` / `deadline_days_max`, `deadline_from`.

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2465",
+  "kind": "duty_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "title": "Staff of the Indirect Taxation Authority: a disciplinary fine is withheld for the whole time imposed, up to six months (rulebook čl. 80, čl. 36 st. 2 tač. a) vs execution time-barred two months after the decision is final (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 5)",
+  "scope": "law_vs_bylaw",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 80",
+      "quote": "Disciplinska mjera novčana kazna izvršava se obustavom od neto mjesečne plate zaposlenog u visini i trajanju kako je mjera izrečena."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 36 st. 2 tač. a",
+      "quote": "novčana kazna u iznosu od 15% do 30% od mjesečne plate zaposlenog ostvarene u mjesecu u kojem se mjera izriče, u trajanju do šest mjeseci"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 89/05",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "article": "čl. 62 st. 5",
+      "quote": "Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena."
+    }
+  ],
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority, which withholds the fine. Witness: a fine of 20% of the monthly pay for six months becomes final. The rulebook has it withheld for the six months; under the law its execution is time-barred after two, so the deductions of the third to the sixth month have no ground. The rulebook repeats the two months in čl. 77, so the same clash is inside it. BIH-2455 is the pair within the law (what fine may be imposed); this one is about the duty to execute it. Doubts: (1) the time limit may be meant for starting the execution, so that a fine begun in time runs to its end; neither text says so; (2) the law itself allows a fine of up to six months (čl. 60 st. 2 tač. a), which speaks for that reading; (3) a fine of up to two months can be executed in full.",
+  "found_in": "MH-1848",
+  "found_at": "2026-12-25"
+}

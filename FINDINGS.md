@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **835** (cross-checked: **835**) · Candidates: **819** · Rejected: **566**
+Certified: **835** (cross-checked: **835**) · Candidates: **832** · Rejected: **566**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15304,6 +15304,45 @@ Found in MH-1827. Addressee: the Police Administration, which calculates and pay
 - **Canton Unsko-sanski**, Kolektivni ugovor između Vlade Unsko-sanskog kantona, Sindikata policije Unsko-sanskog kantona i Sindikata policijskih službenika Ministarstva unutrašnjih poslova Unsko-sanskog kantona, čl. 30 st. 3 (Službeni glasnik Unsko-sanskog kantona 13/24) [source](https://www.sluzbeniglasnikusk.com/files/662f479882721_13.pdf)
   > Dodatak za posebne uvjete rada iznosi 35% od osnovne plaće.
 
+### BIH-2457 · Staff of the Indirect Taxation Authority: 30 days to sue against a final disciplinary or damages decision (rulebook čl. 75, 103) vs 60 days (Zakon o upravnim sporovima BiH čl. 19 st. 2)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a civil servant of the Authority, whom čl. 2 tač. 3 of the law lets sue against a final administrative act that violates a right from employment. Witness: the second-instance commission's decision is served; the civil servant sues on the 45th day. The law allows it, the rulebook gives only 30 days. A bylaw of the director cannot shorten a time limit of a law. Doubts: (1) Zakon o državnoj službi čl. 63 st. 5 gives 15 days for a lawsuit, but 'po odredbama ovog zakona', on acts reviewed by the civil service Appeals Board, which does not decide these cases; (2) Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4 lets the rulebook regulate 'rokovi', in a sentence on the disciplinary procedure, not on the court; (3) whether the decision is an administrative act for this law must be settled for the group of staff concerned: for employees see the pair with the labour law. The case of silence (the rulebook's other time limit) is left out: čl. 21 of the law asks first for a written reminder.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 75 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > zaposleni može podnijeti tužbu nadležnom sudu u roku od 30 dana od dana dostavljanja konačne odluke
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 103 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > zaposleni može podnijeti tužbu nadležnom sudu u roku od 30 dana od dana dostavljanja konačne odluke
+- **BiH (state)**, Zakon o upravnim sporovima Bosne i Hercegovine, čl. 19 st. 2 (Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10) [source](https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf)
+  > Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje
+
+### BIH-2458 · Staff of the Indirect Taxation Authority: 30 days to sue against a final disciplinary or damages decision (rulebook čl. 75, 103) vs one year (Zakon o radu u institucijama BiH čl. 83 st. 4, 5)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: an employee (zaposlenik) of the Authority, to whom the labour law applies unless the law on the Authority or on the indirect taxation system says otherwise (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4); neither has a rule on the lawsuit. Witness: an employee dismissed by a final disciplinary decision sues six months after it was served: allowed by the law, late under the rulebook. Same shape as BIH-0045. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'rokovi', but in the disciplinary procedure; (2) st. 5 speaks of 'zastarjelost', a limitation of the claim, and the rulebook of a time limit for the lawsuit: both decide until when the employee can still sue; (3) for civil servants the labour law applies only as far as the civil service law has no other rule.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 75 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > zaposleni može podnijeti tužbu nadležnom sudu u roku od 30 dana od dana dostavljanja konačne odluke
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 103 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > zaposleni može podnijeti tužbu nadležnom sudu u roku od 30 dana od dana dostavljanja konačne odluke
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 83 st. 4 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Zaposlenik može podnijeti tužbu pred Sudom Bosne i Hercegovine zbog povrede prava iz radnog odnosa
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 83 st. 5 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Zastarjelost nastupa u roku od jedne godine od dana dostave odluke kojom je povrijeđeno njegovo pravo
+
+### BIH-2459 · Staff of the Indirect Taxation Authority: three days to appeal against a decision on a light breach (rulebook čl. 39 st. 2) vs 15 days unless a law provides otherwise (Zakon o upravnom postupku čl. 218 st. 1)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff punished for a light breach. The rulebook itself applies the administrative procedure law subsidiarily (čl. 5) and has the decision made as a 'rješenje' (čl. 39 st. 1). Witness: an appeal on the tenth day after service: in time under the law, late under the rulebook. The law lets only another law set a different time limit; Zakon o Upravi za indirektno oporezivanje čl. 61 st. 3 gives the appeal and sets none. Three days is also shorter than the eight days of Zakon o radu u institucijama BiH čl. 64 st. 1 and Zakon o državnoj službi čl. 63 st. 5, and than the eight days for serious breaches in the rulebook's own čl. 71 st. 1. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'disciplinski postupak, rokovi', which can be read as a law providing otherwise; (2) if the eight days of the labour law or the civil service law apply instead of the 15, the clash stays, with eight days in place of 15; (3) whether a disciplinary decision is an administrative matter.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 39 st. 2 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > zaposleni ima pravo žalbe Drugostepenoj disciplinskoj komisiji u roku od tri dana od dana prijema rješenja
+- **BiH (state)**, Zakon o upravnom postupku, čl. 218 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Žalba protiv rješenja podnosi se u roku od 15 dana, ako zakonom nije drugačije određeno.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -23166,7 +23205,7 @@ Found in MH-1836, once the federal agreement for 2024 could be read. The federal
 
 Severity: medium · Kind: permission conflict · Scope: intra act
 
-Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: the Authority, which imposes and executes the measure. Witness: an employee is finally found to have committed a serious breach and is fined 20% of the monthly pay for six months. Čl. 60 allows that measure; the deductions of the third to the sixth month fall more than two months after the decision became final, when čl. 62 st. 5 says that execution is time-barred. A fine of up to two months can be executed in full, so the clash is only about longer ones. Doubts: (1) čl. 62 st. 5 may be read as a limit for starting the execution, so that a fine begun in time runs to its end; the text says 'zastarjelost za izvršenje' and does not speak of a start; (2) čl. 60 may be the special rule for a measure with a duration, as otherwise the words 'do šest mjeseci' have little use; (3) one norm is about imposing, the other about executing, so the Authority breaks neither by imposing six months and stopping after two; (4) čl. 62 st. 6 interrupts the time only for objective circumstances, and the length of the fine itself is hardly one. The Authority's rulebook on disciplinary and material liability (čl. 57) is not in the corpus and may settle how such a fine is executed.
+Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: the Authority, which imposes and executes the measure. Witness: an employee is finally found to have committed a serious breach and is fined 20% of the monthly pay for six months. Čl. 60 allows that measure; the deductions of the third to the sixth month fall more than two months after the decision became final, when čl. 62 st. 5 says that execution is time-barred. A fine of up to two months can be executed in full, so the clash is only about longer ones. Doubts: (1) čl. 62 st. 5 may be read as a limit for starting the execution, so that a fine begun in time runs to its end; the text says 'zastarjelost za izvršenje' and does not speak of a start; (2) čl. 60 may be the special rule for a measure with a duration, as otherwise the words 'do šest mjeseci' have little use; (3) one norm is about imposing, the other about executing, so the Authority breaks neither by imposing six months and stopping after two; (4) čl. 62 st. 6 interrupts the time only for objective circumstances, and the length of the fine itself is hardly one. The Authority's rulebook on disciplinary and material liability (6/20, ingested in MH-1848) does not settle it: its čl. 80 has the fine withheld for as long as it was imposed, and its čl. 77 repeats the two months (BIH-2465).
 
 - **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 60 st. 2 tač. a (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
   > novčana kazna u visini od 15% do 30% od mjesečne plaće zaposlenog ostvarene u mjesecu u kojem se mjera izriče, u trajanju do šest mjeseci;
@@ -23183,6 +23222,84 @@ Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). A
   > Pregled robe i prijevoznih sredstava pod carinskim nadzorom i carinskom plombom od drugih inpekcijskih ili državnih organa ne može se vršiti bez prisustva ovlaštenih lica UIO.
 - **BiH (state)**, Zakon o graničnoj kontroli, čl. 33 st. 4 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
   > U slučaju kada postoji osnova sumnje da lice u prijevoznom sredstvu prevozi skrivena lica, zabranjene stvari te stvari koje bi doprinijele utvrđivanju njegovog identiteta ili identiteta drugih putnika, policijski službenik Granične policije može obaviti pregled ili pretraživanje prijevoznog sredstva ili dijelova prijevoznog sredstva uključujući i njegovo rastavljanje.
+
+### BIH-2460 · Staff of the Indirect Taxation Authority: light breach of the head of a basic organisational unit decided by the first-instance disciplinary commission (rulebook čl. 37 st. 4, čl. 42 st. 1) vs by the competent head (Zakon o Upravi za indirektno oporezivanje čl. 61 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that decide on the light breach of a head of a basic organisational unit. The law splits the work by class of breach: light breaches to the competent head (st. 1), serious ones to the commission (st. 2). The rulebook takes the light breaches of one group of staff to the commission. Witness: a head of a sector is found to have committed a light breach: under the law the director, the superior head, imposes the measure; under the rulebook the commission. Doubts: (1) the rulebook says 'provodi' (conducts the procedure), the law 'izriče' (imposes the measure), and the commission could conduct it and leave the measure to the director, though the rulebook does not say so; (2) čl. 57 st. 4 of the law lets the rulebook regulate 'organi za vođenje postupka'; (3) čl. 37 st. 2 lets the director himself conduct the procedure against every member of staff, so the law can be followed by choice.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 37 st. 4 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Disciplinski postupak iz stava (3) ovog člana provodi prvostepena disciplinska komisija.
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 42 st. 1 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > lakšu povredu službene dužnosti protiv rukovodioca osnovne organizacione jedinice provodi prvostepena disciplinska komisija
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 61 st. 1 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Disciplinske mjere za lakše povrede službene dužnosti izriče nadležni rukovodilac.
+
+### BIH-2461 · Staff of the Indirect Taxation Authority: pay during suspension fixed at 70% or 60% (rulebook čl. 84 st. 2, čl. 85 st. 2) vs set in each decision by all the circumstances (Zakon o Upravi za indirektno oporezivanje čl. 63 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who decides on suspension (čl. 63 st. 7). Witness: the director suspends an employee and, weighing the circumstances, wants to set the pay at 85%. The law tells the director to set the amount in the decision after weighing the case; the rulebook leaves one figure for each kind of suspension. Doubts: (1) the percentages can be read as the least the employee has a right to, leaving more open; the text says 'ima pravo na 70%', not 'najmanje'; (2) Zakon o radu u institucijama BiH čl. 63 st. 3 and čl. 66 st. 3 have the same 70% and 60%, but give way to the law on the Authority (its čl. 34 st. 4); (3) the rulebook may regulate 'ostala pitanja disciplinske … odgovornosti' (čl. 57 st. 4), and a figure written in advance may be seen as the director using the power in a general way.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 84 st. 2 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Za vrijeme trajanja fakultativne suspenzije zaposleni ima pravo na 70% plate koju je ostvario u mjesecu koji je prethodio suspenziji.
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 85 st. 2 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Za vrijeme trajanja obavezne suspenzije, zaposleni ima pravo na 60% plate koju je ostvario u mjesecu koji je prethodio suspenziji.
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 63 st. 5 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Prilikom donošenja odluke o suspenziji uzimaju se u obzir sve okolnosti konkretnog slučaja. Odlukom se određuje trajanje suspenzije i visina plaće koju zaposleni prima za vrijeme njenog trajanja.
+
+### BIH-2463 · Staff of the Indirect Taxation Authority: late and careless performance of entrusted work a light breach (rulebook čl. 19 tač. a) vs a serious one (Zakon o Upravi za indirektno oporezivanje čl. 58 st. 2 tač. b)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach, which decides who imposes the measure and which measures there are (čl. 60, 61 of the law). Witness: an official does the entrusted work late and carelessly, with slight consequences. The law's tač. b makes late and negligent performance a serious breach whatever the consequences; the rulebook makes it light. The rulebook also repeats the law's words as a serious breach (čl. 21, tač. d and i), so within the rulebook the consequences are the only dividing line, and the law does not know it. Doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, so it may be meant to draw this line; (2) 'neuredno' (untidy) is not the same word as 'nemarno' (negligent), and the law's three adjectives are joined by 'i', so work that is late and untidy but conscientious may fall outside tač. b; (3) Zakon o radu u institucijama BiH čl. 60 st. 3 tač. j also counts late and untidy performance among the serious breaches, but gives way to the law on the Authority.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 19 tač. a (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > neblagovremeno i neuredno izvršavanje povjerenih poslova koje može imati lakše posljedice u vršenju službene dužnosti
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 58 st. 2 tač. b (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > neizvršavanje ili nesavjesno, nepravovremeno i nemarno vršenje povjerenih poslova
+
+### BIH-2464 · Staff of the Indirect Taxation Authority: private use of entrusted means and of working time a light breach (rulebook čl. 19 tač. l) vs a serious one, as conduct contrary to the law (Zakon o Upravi za indirektno oporezivanje čl. 58 st. 2 tač. o with čl. 36 st. 1 tač. c, f)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach. Witness: an official uses the Authority's car for a private trip in working time. Čl. 36 of the law forbids it in so many words, so it is conduct contrary to the law and serious under čl. 58 st. 2 tač. o; the rulebook calls it light. Within the rulebook čl. 20 tač. b (unauthorised use of entrusted means, serious) also covers it, and čl. 19 tač. l is there the special rule. Doubts: (1) čl. 58 st. 1 leaves the light breaches to the rulebook; tač. o read to the letter would leave no light breach of any duty of čl. 36, so it may have to be read narrowly, for conduct as grave as that of tač. a to n; (2) čl. 36 st. 2 says only that a breach of these duties brings disciplinary liability, not of which class.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 19 tač. l (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > korištenje povjerenih sredstava i radnog vremena u privatne svrhe
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 58 st. 2 tač. o (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > drugo ponašanje suprotno odredbama ovog zakona
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 36 st. 1 tač. f (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > tu imovinu i opremu ne koristi u privatne svrhe
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 36 st. 1 tač. c (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > poštuje radno vrijeme i da ga koristi za izvršavanje svojih službenih dužnosti
+
+### BIH-2465 · Staff of the Indirect Taxation Authority: a disciplinary fine is withheld for the whole time imposed, up to six months (rulebook čl. 80, čl. 36 st. 2 tač. a) vs execution time-barred two months after the decision is final (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority, which withholds the fine. Witness: a fine of 20% of the monthly pay for six months becomes final. The rulebook has it withheld for the six months; under the law its execution is time-barred after two, so the deductions of the third to the sixth month have no ground. The rulebook repeats the two months in čl. 77, so the same clash is inside it. BIH-2455 is the pair within the law (what fine may be imposed); this one is about the duty to execute it. Doubts: (1) the time limit may be meant for starting the execution, so that a fine begun in time runs to its end; neither text says so; (2) the law itself allows a fine of up to six months (čl. 60 st. 2 tač. a), which speaks for that reading; (3) a fine of up to two months can be executed in full.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 80 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Disciplinska mjera novčana kazna izvršava se obustavom od neto mjesečne plate zaposlenog u visini i trajanju kako je mjera izrečena.
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 36 st. 2 tač. a (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > novčana kazna u iznosu od 15% do 30% od mjesečne plate zaposlenog ostvarene u mjesecu u kojem se mjera izriče, u trajanju do šest mjeseci
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 62 st. 5 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena.
+
+### BIH-2466 · Staff of the Indirect Taxation Authority: compensation for damage withheld from the salary by the director's decision (rulebook čl. 91 st. 1, 2) vs no withholding without the employee's consent or a court's final decision (Zakon o radu u institucijama BiH čl. 51)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the business services of the Authority, which must withhold the sum. Witness: an employee admits having damaged a vehicle and does not dispute the amount, but does not agree to deductions from the salary, wanting to pay otherwise. The rulebook orders the withholding; the labour law forbids it without consent or a court decision. The labour law applies to employees (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4) and to civil servants where their law has no other rule (Zakon o državnoj službi čl. 45); the law on the Authority has no rule on withholding. The rulebook's own čl. 101 st. 1 tač. b asks for a signed consent where liability was disputed, and sends the rest to the court. Doubt: admitting the liability and the amount may be read as consent; but consent to the debt is not consent to the way it is collected.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 91 st. 1 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Kada šteta i iznos naknade štete nisu sporni, a zaposleni priznaje odgovornost za štetu, direktor donosi rješenje kojim se zaposleni obavezuje da nadoknadi nastalu štetu.
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 91 st. 2 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > izvršit će naplatu na ime naknade štete obustavom od ostvarene neto mjesečne plate zaposlenog, u iznosu i na način određen u rješenju iz stava (1) ovog člana
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 51 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Poslodavac ne može, bez saglasnosti zaposlenika ili konačne odluke nadležnog suda, svoje potraživanje prema njemu naplatiti uskraćivanjem isplate plate ili nekog njenog dijela
 
 ### BIH-2478 · Carrying unused appropriations for a multi-year capital project below 2.000.000 KM into the next year in the Federation: carried over by the framework budget document (2026 budget execution law čl. 16 st. 3) vs usable only until 31 January, with carry-over only for special funds and multi-year investments of at least 2.000.000 KM and three years (budgets law čl. 58 st. 1–3, čl. 2 item 56)
 
@@ -27591,6 +27708,54 @@ Found in MH-1825. Found by the grid search of the schedule bpk-kup-22 (overlaps 
 - **Canton Bosansko-podrinjski**, Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde, čl. 22 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 2/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf)
   > Ukupno trajanje godišnjeg odmora policijskog službenika utvrđuje se na način da se polazni osnov uvećava za zbir svih dodatnih dana utvrđenih u tačkama od a) do o) stava (1) ovog člana, s tim da ukupno trajanje godišnjeg odmora ne može biti duže od 36 radnih dana u jednoj godini.
 
+### BIH-2462 · Staff of the Indirect Taxation Authority: no step in a disciplinary case after five years from the breach (rulebook čl. 76 st. 6) vs two years from learning of a serious breach and its author, with no outer limit (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 2, 6)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority that starts a disciplinary procedure. Witness: a serious breach is discovered in the sixth year after it was done: the two years of the law have only begun, the rulebook bars every step. Doubts: (1) the permission is only implied: the law says when starting becomes time-barred, not that it is allowed until then; (2) the five years stand in a sentence on interruption, so they may bind only when the time was interrupted, a narrower case in which the clash remains, as st. 6 of the law sets no outer limit; (3) čl. 57 st. 4 lets the rulebook regulate 'rokovi'; (4) the outer limit favours the staff and serves legal certainty.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 76 st. 6 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > propisane radnje ne mogu preduzimati po isteku roka od pet godina od dana činjenja povrede službene dužnosti
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 62 st. 2 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Pokretanje disciplinskog postupka za težu povredu službene dužnosti zastarijeva u roku od dvije godine od dana saznanja za povredu i učinioca.
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 62 st. 6 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Ako postoje objektivne okolnosti koje utiču na preduzimanje radnji iz ovog člana, tok zastarjelosti se prekida.
+
+### BIH-2467 · Staff of the Indirect Taxation Authority: second-instance damages commission of a president and two members (rulebook čl. 95 st. 2) vs a president and four members (Zakon o radu u institucijama BiH čl. 70 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who appoints the commission (rulebook čl. 95 st. 3). Witness: any appointment: three members or five. The labour law applies to the Authority's employees unless the law on the Authority provides otherwise (čl. 34 st. 4 of the latter), and that law says nothing about the damages commissions. A commission of the wrong size can cost its decisions on appeal. Doubts: (1) čl. 64 st. 2 of the law on the Authority leaves the procedure for establishing material liability to the rulebook, and the make-up of the body may be part of the procedure; (2) čl. 70 st. 5 of the labour law also leaves the 'način i postupak rada' of the commissions to a rulebook, but after fixing their number itself.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 95 st. 2 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > Drugostepena komisija za štete se sastoji od predsjednika i dva člana, koji imaju zamjenike.
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 70 st. 4 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Drugostepenu komisiju za štete imenuje poslodavac na mandatni period koji ne može biti duži od četiri godine, a sastoji se od predsjednika i četiri člana i isto toliko zamjenika.
+
+### BIH-2468 · Staff of the Indirect Taxation Authority: damage by several workers whose shares cannot be determined: joint and several liability (rulebook čl. 89 st. 3) vs equal parts, joint liability only for intentional crime (Zakon o radu u institucijama BiH čl. 67 st. 3, 4)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority as creditor and the workers as debtors. Witness: three workers cause damage of 3,000 KM through gross negligence, their shares cannot be determined, and one cannot pay. Joint and several liability lets the Authority claim the whole from one; under the law each owes 1,000 KM, as only an intentional crime makes them jointly liable. Doubts: (1) the rulebook adds 'u jednakim dijelovima', which may mean that the Authority too collects only equal parts, and then nothing clashes; or that the parts are for the workers among themselves; (2) čl. 64 st. 2 of the law on the Authority leaves only the procedure to the rulebook, not the extent of liability, which speaks for the clash.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 89 st. 3 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > smatra se da su solidarno odgovorni i štetu nadoknađuju u jednakim dijelovima
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 67 st. 3 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > smatra se da su svi zaposlenici podjednako odgovorni i štetu naknađuju u jednakim dijelovima
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 67 st. 4 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Ako je više zaposlenika prouzrokovalo štetu krivičnim djelom s umišljajem, za štetu odgovaraju solidarno.
+
+### BIH-2469 · Staff of the Indirect Taxation Authority: special appeal against the conclusion that interrupts the disciplinary procedure (rulebook čl. 60 st. 3) vs only when a law provides it (Zakon o upravnom postupku čl. 212 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff or the initiator of the procedure who receives the conclusion. Witness: the commission interrupts the procedure because the employee is ill for months, and the employee files a special appeal: allowed by the rulebook, inadmissible under the law, as no law provides it for such an interruption. The rulebook applies the administrative procedure law subsidiarily (čl. 5). Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate the disciplinary procedure, so the law may be seen as providing it through the rulebook; (2) the rulebook's own rule goes before a law it applies only subsidiarily, if the procedure is not an administrative matter; (3) an interruption because of a preliminary question is outside the pair: čl. 135 st. 1 of the law itself allows the special appeal there.
+
+- **BiH (state)**, Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, čl. 60 st. 3 (Službeni glasnik BiH 6/20) [source](https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=)
+  > O prekidu postupka donosi se zaključak protiv kojeg je dozvoljena posebna žalba.
+- **BiH (state)**, Zakon o upravnom postupku, čl. 212 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Protiv zaključka može se izjaviti posebna žalba samo kad je to zakonom predviđeno.
+
 ### BIH-2476 · Quarterly operative plan of a federal budget user for the first quarter of 2026: due 15 days before the quarter begins, 17 December 2025 (FBiH budget execution law for 2026 čl. 9 st. 1), under a law in force only from 25 January 2026 (čl. 54)
 
 Severity: low · Kind: impossible duty · Scope: intra act
@@ -28319,7 +28484,7 @@ Found in MH-1853. As published (13/25), čl. 35 gave all persons of its first pa
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **147** · reference to a deleted provision: **35** · repeated word: **55**
+Total: broken reference to another act: **3** · broken internal reference: **148** · reference to a deleted provision: **35** · repeated word: **55**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -29163,6 +29328,12 @@ broken internal reference: 3
 broken internal reference: 1
 
 - LINT-00254 (probable, broken internal reference) čl. 32j: “stava (1) tačka d) ovog člana” → čl. 32j st. 1 tač. d. state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine čl. 32j st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StatePoslovnikVisokogSudskogITuzilackogVijecaBosneIHercegovi.lint_00254`
+
+### corpus/state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje
+
+broken internal reference: 1
+
+- LINT-00258 (probable, broken internal reference) čl. 76: “člana 74. stav (1) tačka d) ovog Pravilnika” → čl. 74 st. 1 tač. d. state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje čl. 74 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikODisciplinskojIMaterijalnojOdgovornostiZaposle.lint_00258`
 
 ### corpus/state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini
 

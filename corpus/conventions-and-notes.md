@@ -188,6 +188,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | State indirect tax laws (MH-1808: VAT, excise, indirect tax procedure, enforced collection, the indirect taxation system) | `conventions/tax.md` |
+| Disciplinary rulebook of the Indirect Taxation Authority (MH-1848, state 6/20) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |
 | Identity cards and personal names (MH-870, the state Zakon o ličnoj karti and the FBiH Zakon o ličnom imenu) | `conventions/traffic-and-identity.md` |
 | Travel documents, the unique personal number and registers (MH-890, the state Zakon o putnim ispravama and Zakon o jedinstvenom matičnom broju and the FBiH Zakon o matičnim knjigama) | `conventions/traffic-and-identity.md` |

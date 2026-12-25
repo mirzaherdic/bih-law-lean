@@ -398,6 +398,58 @@
       "known": []
     },
     {
+      "id": "bih-puio-19e",
+      "title": "Rulebook on disciplinary and material liability in the Indirect Taxation Authority (6/20) čl. 19 tač. e, čl. 22: class of the breach of unjustified absence, by its length",
+      "module": "BihLaw.Discovery.BihPuio19e",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 31 tač. c",
+          "status": "unsupported",
+          "why": "leaving the workplace during the day, frequent against once (čl. 19 tač. g): no number; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-puio-19j",
+      "title": "Rulebook on disciplinary and material liability in the Indirect Taxation Authority (6/20) čl. 19 tač. j, čl. 28: class of the breach of damage to the Authority, by the amount",
+      "module": "BihLaw.Discovery.BihPuio19j",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-vstv-23",
       "title": "State law on the High Judicial and Prosecutorial Council čl. 23–32: term of the presidents of courts and of chief prosecutors and their deputies",
       "module": "BihLaw.Discovery.BihVstv23",

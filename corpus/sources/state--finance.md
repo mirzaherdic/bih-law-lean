@@ -32,10 +32,22 @@ finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na
   false bold), which the ordinary reader gives as repeated and split lines: `yu_font.overprinted_lines` keeps each glyph once.
 - The Croatian edition (folder `H/`, plain Unicode) was compared article by article: the same articles, paragraphs and points.
 - The folder's `2_Pravilnici` and `3_Odluke` hold the Authority's bylaws on this law (discipline, internal organisation, appraisal,
-  transfer, authorised officials 98/06 and 19/24, professional exam); none is ingested.
+  transfer, authorised officials 98/06 and 19/24, professional exam); only the disciplinary rulebook (6/20) is ingested (MH-1848, below).
 - **Identity card copies.** The law names no identity card. Registration (čl. 18) is done 'na način i u roku koji je utvrđen zakonom i
   podzakonskim aktom'; čl. 11 st. 3, čl. 12 st. 1 and čl. 29 st. 1 tač. b and d ask for data, evidence and copies of documentation on
   indirect taxes in general terms. None prescribes a copy of an identity card (read for BIH-1698).
+
+## The Authority's disciplinary rulebook (MH-1848)
+
+| Legal order | Bylaw (law it implements) | Source | Status |
+|---|---|---|---|
+| state | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje, 6/20 (Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4) | sluzbenilist.ba act page `akt/TRymaNEtbjs=` | **Ingested** (110 articles), `tax_bylaws.py`. Compared word by word with the Authority's PDF (`PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/2_Pravilnici/B/B-3-…-6-20-28-01-20.pdf`), an OCR'd scan: only misread letters and dots after chapter numbers differ |
+
+- **Not ingested**: the forms Prilog 1 and Prilog 2 (disciplinary reports), which only the PDF carries; the earlier rulebook (77/08, 80/11), which čl. 107 repealed and čl. 108 keeps for
+  procedures begun before.
+- **Amendments**: act lists 2020–2026, no amending or repealing act. About 40 issues with an empty act list were not opened: 2020 nos. 3, 5, 9, 11, 19, 37, 42, 50; 2021 nos. 37, 55, 72;
+  2022 no. 13; 2023 no. 5; 2024 no. 4; 2025 no. 5; 2026 nos. 1, 5, and others the command lists (`gazette_toc.py --match DISCIPLINSK --match 'UPRAV. ZA INDIREKTNO'`).
+- The act page types two Latin 'a' as Cyrillic (čl. 19 tač. h and k); corrected, see `meta.json`.
 
 ## Tax bylaws (MH-74)
 

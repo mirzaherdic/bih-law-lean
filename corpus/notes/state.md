@@ -6,6 +6,7 @@ Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/state--agriculture.md`: agriculture, animals, plants and veterinary matters.
+`corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff.
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.
 
 ## Izborni zakon BiH (MH-243)

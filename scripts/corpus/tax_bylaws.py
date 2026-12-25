@@ -1403,6 +1403,45 @@ UNIFIED_SYSTEM_ACT = fbih_act(
 ACTS = [
     {
         "jurisdiction": "state",
+        "slug": "pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje",
+        "title": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+        "gazette": "Službeni glasnik BiH 6/20",
+        "law": "Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4",
+        "url": SL + "TRymaNEtbjs=",
+        "start": "Na osnovu člana 16. i člana 61. stav (2) Zakona o upravi",
+        "end": "Broj 01-02-2-219/20",
+        "published": {"issue": "6/20", "date": "2020-01-28",
+                      "source": "act list of Službeni glasnik BiH on sluzbenilist.ba: 6/20 [28.1.2020.]"},
+        "corrections": [
+            ("potrebne s\u0430radnje", "potrebne saradnje", "čl. 19 tač. h: the act page types the first a as a Cyrillic letter; "
+             "in print the two look the same, and the Authority's PDF reads 'saradnje'"),
+            ("neljubazan odnos prema građanima, s\u0430radnicima", "neljubazan odnos prema građanima, saradnicima",
+             "čl. 19 tač. k: the same Cyrillic a"),
+        ],
+        "notes": [
+            "Bylaw of the Director of the Indirect Taxation Authority under Zakon o Upravi za indirektno oporezivanje čl. 57 st. "
+            "(4) and Zakon o upravi čl. 16 and 61 st. (2) (disciplinary procedure, breaches of duty, measures, suspension and "
+            "material liability of the Authority's staff), 15 January 2020 (Broj 01-02-2-219/20); Službeni glasnik BiH 6/20 (28. "
+            "1. 2020). In force on the eighth day after publication; it repealed the rulebook of the same title of 77/08 and "
+            "80/11 (čl. 107), which still governs procedures begun before (čl. 108). The preamble names no approval of the "
+            "Governing Board (Zakon o sistemu indirektnog oporezivanja čl. 12 asks for one).",
+            "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba (free HTML). Compared word by word with the Authority's PDF "
+            "(uino.gov.ba, PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/2_Pravilnici/B/B-3-Pravilnik-o-disciplinskoj-"
+            "i-materijalnoj-odgovornosti-B-s-list-6-20-28-01-20.pdf), an OCR'd scan: it differs only in misread letters "
+            "('odgovomosti', 'namjemo', 'VHI') and dots after chapter numbers.",
+            "The forms Prilog 1 and Prilog 2 (disciplinary reports, čl. 37 st. 5 and 47 st. 4) are printed after the signature and "
+            "are not ingested; the act page does not carry them, the Authority's PDF does.",
+            "Kept as published: čl. 67 st. 1 cites 'člana 64. stav (1) tačka c)', where čl. 64 has a single unnumbered paragraph; "
+            "čl. 76 st. 5 cites 'člana 74. stav (1) tačka d)', where st. (1) has no points and tačka d) is in st. (2); čl. 47 st. 2 "
+            "cites 'člana 21. stav (1) tačka c)', where čl. 21 has a single unnumbered paragraph, and prints 'službene dužnost'; čl. 92 "
+            "numbers its only paragraph '(1)'.",
+            "Amendments: the act lists of Službeni glasnik BiH 2020–2026 (gazette_toc.py --match DISCIPLINSK --match 'UPRAV. ZA "
+            "INDIREKTNO', MH-1848, read 2026-12-25) show 6/20 and no act amending or repealing it. Issues that list no act and whose "
+            "PDF was not conclusive were not opened (about 40; the command lists them).",
+        ],
+    },
+    {
+        "jurisdiction": "state",
         "slug": "pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
         "title": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
         "gazette": "Službeni glasnik BiH 35/20",
