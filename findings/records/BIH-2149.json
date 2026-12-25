@@ -3,7 +3,7 @@
   "title": "Guard working in a school of Unsko-sanski kanton: must have a certificate of no convictions (USK Zakon o srednjem obrazovanju čl. 188 st. 7 tač. a) vs nobody may demand from citizens proof that they have or have not been convicted (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: a guard, and the school and inspection that check the guard. Witness: a guard sent to a school by a licensed agency is asked for the certificate. The cantonal law makes having it a condition of the work, and the inspection checks it (st. 9). Čl. 227 st. 3 lets citizens obtain the data when they need them for their rights, but st. 4 forbids anyone to demand them; a condition of no conviction as such is not touched, only the way it is proved. Doubts: (1) 'mora imati' may be met without anyone demanding the document from the guard, if the agency or the canton obtains the data another way; but čl. 227 st. 1–2 opens the record to authorities only in narrow cases; (2) st. 4 may be read as binding only those who act in or around criminal proceedings, though its words are 'niko'. Found in MH-1298 (documentation/screening/mh-1298.json).",
   "found_in": "MH-1298",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2149",
+    "theorem": "BihLaw.Findings.Bih2149.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1591): BihLaw.Findings.Bih2149.not_genuine. Čl. 227 st. 4 of the ZKP was read as binding everybody (one reading for BIH-2149 to 2152), but it forbids only demanding that a citizen submit the proof. Čl. 188 st. 7 orders the guard to have the certificate; unlike the provisions of BIH-2150, 2151 and 2152 it names nobody to whom it is submitted and gives nobody a right to demand it, and st. 9 speaks of supervision in general. The guard can obtain the certificate under čl. 227 st. 3 and show it unasked. A school, agency or inspector that demands it breaches the ZKP, but the cantonal law does not order that. If čl. 188 is read as also entitling them to demand it, the pair collides as in BIH-2150 (conflict_if_demand_allowed)."
 }

@@ -115848,9 +115848,13 @@
         "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
       }
     ],
-    "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders suspension within 24 hours (with 70% of the pay, čl. 115); under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. For heavier offences the canton's first alternative, proceedings 'pokrenut', can also come before the confirmation of the indictment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 114 st. 3 allows a suspension in the interest of the service on grounds of suspicion, so the same result could often be reached lawfully on another ground. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders suspension within 24 hours (with 70 % or 85 % of the pay, čl. 115). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for such an offence, only on the day of the convicting judgment. Proved in Lean in MH-1591 (Bih2146.conflict), on one reading for BIH-2146, 2147 and 2148: the suspension is a 'posljedica pokretanja postupka'. Čl. 19 covers every provision that ties a limitation of rights to the proceedings, whatever act holds it; this suspension follows from the state of the proceedings alone, without weighing the interest of the service, lasts until they end and takes away the work and part of the pay. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. The canton's first alternative even uses the words of čl. 19 ('pokrenut krivični postupak'). Doubts: (1) the suspension may be seen as a measure of the police service outside čl. 19; then nothing collides (no_conflict_if_service_measure) and the finding must be rejected; (2) čl. 114 st. 2 and 3 allow a suspension for disciplinary proceedings or on suspicion where staying in service would harm it, and a suspension on such a ground honours both laws (no_collision_with_other_ground), so the witness has none; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. Detention and a court's ban on official duties are left to the ZKP's own rules. For heavier offences the two laws agree once the indictment is confirmed; before that they collide too if proceedings can be 'pokrenut' earlier (collision_heavier_before_indictment). Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2146",
+      "theorem": "BihLaw.Findings.Bih2146.conflict"
+    }
   },
   {
     "id": "BIH-2147",
@@ -115897,9 +115901,13 @@
         "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
       }
     ],
-    "explanation": "Who: the police commissioner. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the offence; under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 131 st. 2 allows a suspension on suspicion where the reputation of the service would suffer, so the same result could often be reached on another ground; (3) the cantonal rule names the confirmed indictment and not the start of proceedings. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the police commissioner. Witness: the indictment of an officer for an offence punishable by up to three years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension whatever the offence (with 85 % of the pay, čl. 132). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for such an offence, only on the day of the convicting judgment. Proved in Lean in MH-1591 (Bih2147.conflict), on one reading for BIH-2146, 2147 and 2148: the suspension is a 'posljedica pokretanja postupka'. Čl. 19 covers every provision that ties a limitation of rights to the proceedings, whatever act holds it; this suspension follows from the state of the proceedings alone, without weighing the interest of the service, lasts until they end and takes away the work and part of the pay. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. The provision names the confirmed indictment and not the start of proceedings, but it ties the suspension to a stage of the same proceedings and not to a fact of the service. Doubts: (1) the suspension may be seen as a measure of the police service outside čl. 19; then nothing collides (no_conflict_if_service_measure) and the finding must be rejected; (2) čl. 131 st. 2 allows a suspension on suspicion where the reputation or interests of the service would suffer, or for disciplinary proceedings, and a suspension on such a ground honours both laws (no_collision_with_other_ground), so the witness has none; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. Detention and a court's ban on official duties are left to the ZKP's own rules. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2147",
+      "theorem": "BihLaw.Findings.Bih2147.conflict"
+    }
   },
   {
     "id": "BIH-2148",
@@ -115946,16 +115954,28 @@
         "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
       }
     ],
-    "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for a corruption offence punishable by up to five years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension; under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 122 st. 2 allows a suspension once proceedings are started, by decision and not by duty; (3) the pair is empty for corruption offences punishable by more than five years, and the law does not list which offences it calls 'koruptivna'. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for taking a gift to do what the duties require (Krivični zakon FBiH čl. 380 st. 2, up to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension (with 70 % or 85 % of the pay, čl. 123). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for such an offence, only on the day of the convicting judgment. Proved in Lean in MH-1591 (Bih2148.conflict), on one reading for BIH-2146, 2147 and 2148: the suspension is a 'posljedica pokretanja postupka'. Čl. 19 covers every provision that ties a limitation of rights to the proceedings, whatever act holds it; this suspension follows from the state of the proceedings alone, without weighing the interest of the service, lasts until they end and takes away the work and part of the pay. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. The provision names the confirmed indictment and not the start of proceedings, but it ties the suspension to a stage of the same proceedings and not to a fact of the service. Doubts: (1) the suspension may be seen as a measure of the police service outside čl. 19; then nothing collides (no_conflict_if_service_measure) and the finding must be rejected; (2) čl. 122 st. 2 and 3 allow a suspension for disciplinary proceedings or on suspicion where the service would be harmed, and a suspension on such a ground honours both laws (no_collision_with_other_ground), so the witness has none; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. Detention and a court's ban on official duties are left to the ZKP's own rules. The law does not say which offences are 'koruptivna', an open term; the pair is empty for those punishable by more than five years. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "open_terms": [
+      {
+        "term": "koruptivna kaznena djela",
+        "article": "čl. 122 st. 1 tač. b",
+        "decided_by": "the director of the police administration, on appeal the police board, under court review",
+        "why": "the act neither defines nor lists the offences it calls corruption offences"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih2148",
+      "theorem": "BihLaw.Findings.Bih2148.conflict"
+    }
   },
   {
     "id": "BIH-2149",
     "title": "Guard working in a school of Unsko-sanski kanton: must have a certificate of no convictions (USK Zakon o srednjem obrazovanju čl. 188 st. 7 tač. a) vs nobody may demand from citizens proof that they have or have not been convicted (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -115997,7 +116017,12 @@
     ],
     "explanation": "Who: a guard, and the school and inspection that check the guard. Witness: a guard sent to a school by a licensed agency is asked for the certificate. The cantonal law makes having it a condition of the work, and the inspection checks it (st. 9). Čl. 227 st. 3 lets citizens obtain the data when they need them for their rights, but st. 4 forbids anyone to demand them; a condition of no conviction as such is not touched, only the way it is proved. Doubts: (1) 'mora imati' may be met without anyone demanding the document from the guard, if the agency or the canton obtains the data another way; but čl. 227 st. 1–2 opens the record to authorities only in narrow cases; (2) st. 4 may be read as binding only those who act in or around criminal proceedings, though its words are 'niko'. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2149",
+      "theorem": "BihLaw.Findings.Bih2149.not_genuine"
+    },
+    "rejected_reason": "Both provisions can be honoured, proved in Lean (MH-1591): BihLaw.Findings.Bih2149.not_genuine. Čl. 227 st. 4 of the ZKP was read as binding everybody (one reading for BIH-2149 to 2152), but it forbids only demanding that a citizen submit the proof. Čl. 188 st. 7 orders the guard to have the certificate; unlike the provisions of BIH-2150, 2151 and 2152 it names nobody to whom it is submitted and gives nobody a right to demand it, and st. 9 speaks of supervision in general. The guard can obtain the certificate under čl. 227 st. 3 and show it unasked. A school, agency or inspector that demands it breaches the ZKP, but the cantonal law does not order that. If čl. 188 is read as also entitling them to demand it, the pair collides as in BIH-2150 (conflict_if_demand_allowed)."
   },
   {
     "id": "BIH-2150",
@@ -116035,9 +116060,13 @@
         "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
       }
     ],
-    "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person with ten years of experience applies; the application must contain 'dokaz o nekažnjavanju'. The federal law forbids demanding it. The condition itself (čl. 35 st. 6, no conviction for listed offences) is not touched, only the duty of the citizen to prove it. Doubts: (1) founders are mostly legal persons, to whom 'građani' does not apply; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights, which suggests they will use them somewhere. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person with ten years of experience applies and does not enclose the proof; the application must contain 'dokaz o nekažnjavanju'. The federal law gives nobody the right to demand it. Under čl. 67 of the FBiH Zakon o upravnom postupku a body that receives an incomplete application must have the gap filled, so the Ministry does demand what is missing. Proved in Lean in MH-1591 (Bih2150.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. The bar on convicted founders (čl. 35 st. 6) stays as it is. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) founders are mostly legal persons, to whom 'građani' does not apply; foreigners are left out as well. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2150",
+      "theorem": "BihLaw.Findings.Bih2150.conflict"
+    }
   },
   {
     "id": "BIH-2151",
@@ -116075,9 +116104,21 @@
         "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
       }
     ],
-    "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies. Čl. 41 st. 1 lists the proof among what the founder 'obavezno prilaže', and 'po potrebi' with the reference to čl. 40 st. 6 (a rule on natural persons) means exactly this founder. The federal law forbids demanding it. Doubts: (1) 'po potrebi' leaves room not to ask; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies without the proof and the ministry finds it needed. Čl. 41 st. 1 lists it among what the founder 'obavezno prilaže', 'po potrebi', with a reference to čl. 40 st. 6 (a rule on natural persons). The federal law gives nobody the right to demand it. Under čl. 67 of the FBiH Zakon o upravnom postupku a body that receives an incomplete application must have the gap filled, so the Ministry does demand what is missing. Proved in Lean in MH-1591 (Bih2151.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. 'Po potrebi' is an open term: the conflict stands where the ministry finds the proof needed. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) founders are mostly legal persons, to whom 'građani' does not apply; foreigners are left out as well. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "open_terms": [
+      {
+        "term": "po potrebi",
+        "article": "čl. 41 st. 1",
+        "decided_by": "the Ministry that receives the application, under court review",
+        "why": "the act does not say when the proof is needed; it only refers to čl. 40 st. 6, on convicted natural persons"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih2151",
+      "theorem": "BihLaw.Findings.Bih2151.conflict"
+    }
   },
   {
     "id": "BIH-2152",
@@ -116115,9 +116156,13 @@
         "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
       }
     ],
-    "explanation": "Who: the interior ministry and a citizen of the Federation who asks for release. Witness: the citizen encloses everything but the extract. The rulebook binds the citizen to enclose it; the law, of higher rank, gives nobody the right to demand it. The citizenship law (34/16, čl. 20 tač. b) sets conditions on criminal proceedings and a served sentence but does not say that the applicant must prove them with this extract, and its čl. 34 st. 3 has the cantonal ministry obtain missing documents. The rulebook's čl. 27 st. 1 tač. b asks the same of other applicants, most of them foreigners, to whom 'građani' may not apply. Doubts: (1) čl. 48 of the citizenship law lets the minister regulate the evidence, which may be read as a later special basis; (2) čl. 227 st. 3 lets citizens obtain the data for exercising their rights; (3) st. 4 may be read as a rule for the criminal record service only. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the interior ministry and a citizen of the Federation who asks for release. Witness: the citizen encloses everything but the extract. The rulebook binds the citizen to enclose it, so the ministry may demand it; the law, of higher rank, gives nobody the right to. The law prevails (law_prevails), which does not settle the pair. Proved in Lean in MH-1591 (Bih2152.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. The citizenship law (34/16, čl. 20 tač. b) sets conditions on criminal proceedings and a served sentence but does not say how the applicant proves them, and its čl. 34 st. 3 has the cantonal ministry obtain missing documents. The rulebook's čl. 27 st. 1 tač. b asks the like of stateless persons and refugees, to whom 'građani' may not apply. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) čl. 48 of the citizenship law lets the minister regulate the evidence; it was read as a general power that names no proof of convictions and no departure from the ZKP. If it is a later special basis, nothing collides (no_conflict_if_delegated). Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2152",
+      "theorem": "BihLaw.Findings.Bih2152.conflict"
+    }
   },
   {
     "id": "BIH-2153",
@@ -116155,9 +116200,13 @@
         "quote": "Ovlaštena službena osoba može ući u stan i druge prostorije bez naredbe i bez svjedoka i, po potrebi, izvršiti pretresanje ako stanar tog stana to želi, ako neko zove u pomoć, ako je potrebno uhvatiti učinitelja krivičnog djela koji je zatečen na djelu ili radi sigurnosti ljudi i imovine, ako se u stanu ili drugoj prostoriji nalazi osoba koja se po naredbi suda ima pritvoriti ili prinudno dovesti ili koja se tu sklonila od gonjenja."
       }
     ],
-    "explanation": "Who: the police. Witness: a person whom the court ordered to be detained, or who is being pursued after a finished offence, goes into a faculty building; the rector does not approve the entry. The federal law lets the officer go in; the state law gives no access, and its exception covers only preventing an offence or stopping one that is under way. The state law has no exception for a court order either, so a search ordered under čl. 67 meets the same bar. Seven other cantonal laws repeat the state rule and those of Kanton Sarajevo (čl. 11) and Unsko-sanski kanton (čl. 9) add an exception for a court order; they are not separate pairs. Doubts: (1) the state law sets principles of higher education and may not have been meant to limit criminal procedure, a field of the entity here; (2) the exception for 'zaustavljanje izvršenja' may be read to include the pursuit that follows at once. Found in MH-1298 (documentation/screening/mh-1298.json).",
+    "explanation": "Who: the police. Witness: a person whom a court ordered to be detained for a finished offence is in a faculty building; the rector does not approve the entry, and no new offence threatens. The federal law lets the officer go in; the state law gives no access. Proved in Lean in MH-1591 (Bih2153.conflict; collide_of for every ground of čl. 78 st. 1). The exception of čl. 23 st. 3 was checked: its aims are to prevent an offence or to stop its commission, and seizing a person after a finished offence has neither; where an offence is to be prevented or is under way, nothing collides (no_collision_in_exception). The state law has no exception for a court order. Seven other cantonal laws repeat the state rule and those of Kanton Sarajevo (čl. 11) and Unsko-sanski kanton (čl. 9) add an exception for a court order; they are not separate pairs. Priority: two legal orders and no clause between them; the state law addresses 'policija i drugi organi za gonjenje' by name. Doubts: (1) the state law sets principles of higher education and may not have been meant to limit criminal procedure, a field the entity regulates; if it does not reach the police acting under the ZKP, nothing collides; (2) 'zaustavljanje izvršenja' may be read to include the pursuit that follows at once, which would remove the case of the title in which the offender was just found in the act, but not the witness. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
     "found_in": "MH-1298",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2153",
+      "theorem": "BihLaw.Findings.Bih2153.conflict"
+    }
   },
   {
     "id": "BIH-2154",

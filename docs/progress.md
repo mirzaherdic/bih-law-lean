@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1591 · FBiH Zakon o krivičnom postupku against police, education, citizenship and higher education acts: BIH-2146, 2147, 2148, 2150, 2151, 2152, 2153 proved; BIH-2149 rejected
 - 2026-12-25 · MH-1916 · Council of Ministers' decision on per diem amounts for official travel (32/07, 6/12, 42/12, 52/24) ingested with 38 norms and compared with the travel decision and the state pay law; 1 candidate (BIH-2634, gap: USA outside New York and Washington)
 - 2026-12-25 · MH-1594 · Losses of a post, mandate or licence after a conviction vs the FBiH Krivični zakon čl. 117–118: 20 candidates (BIH-2654 to 2673), the rest dropped with reasons, record mh-1594.json; certify MH-1933 to 1936, weapons permits MH-1937
 - 2026-12-25 · MH-1597 · BIH-2177, 2180, 2181, 2182, 2203 proved (BPK, HNK, USK: school staff barred after an offence judged to make them unfit, vs the FBiH Krivični zakon čl. 117, 119, 121), each on an open term; where an HNK school body judges unworthiness, the case after prison is proved on both readings of the bar

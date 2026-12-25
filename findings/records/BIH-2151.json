@@ -34,7 +34,19 @@
       "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
     }
   ],
-  "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies. Čl. 41 st. 1 lists the proof among what the founder 'obavezno prilaže', and 'po potrebi' with the reference to čl. 40 st. 6 (a rule on natural persons) means exactly this founder. The federal law forbids demanding it. Doubts: (1) 'po potrebi' leaves room not to ask; (2) st. 4 may be read as a rule for the criminal record service, though its words are 'niko'; (3) čl. 227 st. 3 lets citizens obtain the data for exercising their rights. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies without the proof and the ministry finds it needed. Čl. 41 st. 1 lists it among what the founder 'obavezno prilaže', 'po potrebi', with a reference to čl. 40 st. 6 (a rule on natural persons). The federal law gives nobody the right to demand it. Under čl. 67 of the FBiH Zakon o upravnom postupku a body that receives an incomplete application must have the gap filled, so the Ministry does demand what is missing. Proved in Lean in MH-1591 (Bih2151.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. 'Po potrebi' is an open term: the conflict stands where the ministry finds the proof needed. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) founders are mostly legal persons, to whom 'građani' does not apply; foreigners are left out as well. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
   "found_in": "MH-1298",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "open_terms": [
+    {
+      "term": "po potrebi",
+      "article": "čl. 41 st. 1",
+      "decided_by": "the Ministry that receives the application, under court review",
+      "why": "the act does not say when the proof is needed; it only refers to čl. 40 st. 6, on convicted natural persons"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih2151",
+    "theorem": "BihLaw.Findings.Bih2151.conflict"
+  }
 }

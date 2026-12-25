@@ -43,7 +43,19 @@
       "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
     }
   ],
-  "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for a corruption offence punishable by up to five years is confirmed; there is no detention and no judgment. The cantonal law orders the suspension; under the federal law a limitation of rights prescribed for the start of proceedings begins, for such an offence, on the day of the convicting judgment. Doubts: (1) čl. 19 speaks of cases where 'pokretanje krivičnog postupka' is prescribed to limit rights; suspension may be seen as a measure of the police service and not as such a consequence; (2) čl. 122 st. 2 allows a suspension once proceedings are started, by decision and not by duty; (3) the pair is empty for corruption offences punishable by more than five years, and the law does not list which offences it calls 'koruptivna'. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "explanation": "Who: the director of the police administration. Witness: the indictment of an officer for taking a gift to do what the duties require (Krivični zakon FBiH čl. 380 st. 2, up to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension (with 70 % or 85 % of the pay, čl. 123). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for such an offence, only on the day of the convicting judgment. Proved in Lean in MH-1591 (Bih2148.conflict), on one reading for BIH-2146, 2147 and 2148: the suspension is a 'posljedica pokretanja postupka'. Čl. 19 covers every provision that ties a limitation of rights to the proceedings, whatever act holds it; this suspension follows from the state of the proceedings alone, without weighing the interest of the service, lasts until they end and takes away the work and part of the pay. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. The provision names the confirmed indictment and not the start of proceedings, but it ties the suspension to a stage of the same proceedings and not to a fact of the service. Doubts: (1) the suspension may be seen as a measure of the police service outside čl. 19; then nothing collides (no_conflict_if_service_measure) and the finding must be rejected; (2) čl. 122 st. 2 and 3 allow a suspension for disciplinary proceedings or on suspicion where the service would be harmed, and a suspension on such a ground honours both laws (no_collision_with_other_ground), so the witness has none; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. Detention and a court's ban on official duties are left to the ZKP's own rules. The law does not say which offences are 'koruptivna', an open term; the pair is empty for those punishable by more than five years. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
   "found_in": "MH-1298",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "open_terms": [
+    {
+      "term": "koruptivna kaznena djela",
+      "article": "čl. 122 st. 1 tač. b",
+      "decided_by": "the director of the police administration, on appeal the police board, under court review",
+      "why": "the act neither defines nor lists the offences it calls corruption offences"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih2148",
+    "theorem": "BihLaw.Findings.Bih2148.conflict"
+  }
 }
