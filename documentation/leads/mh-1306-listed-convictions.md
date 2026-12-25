@@ -94,6 +94,11 @@ What sets some apart:
   security obstacle (state Zakon o zaštiti tajnih podataka čl. 59 st. 1 tač. b), and BPK, Posavina and KS shut out candidates with one: six years of prison
   is then no safe witness. Two months of prison, with the deletion stopped by a later fined offence, is. Check this for the other cantons (BIH-2183, 2200,
   2213, 2214); a fine is no such obstacle.
+  Done in MH-1602: ZDK, HNK (čl. 53a), TK and K10 all shut out candidates with an obstacle, so BIH-2183, 2200, 2213 and 2214 rest on the two-month sentence.
+  In HNK and TK the unworthiness rule also names endangering traffic under the influence, a ground without an open term, used for the fined witness;
+  the shapes `applicantBar` and `Unworthy` are in `BihLaw/Findings/Bih2183.lean`.
+- **K10 civil service** (BIH-2215, proved in MH-1602 as a duty conflict): the offence of the witness has a least punishment of two years, so 'propisana kazna od
+  najmanje dvije godine' can be read either way.
 - **HNK police law čl. 127** (extraordinary ranks, 'da nije kažnjavan') is a transitional rule; it is only named in BIH-2183.
 
 ## Certified so far
