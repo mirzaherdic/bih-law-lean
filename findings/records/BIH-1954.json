@@ -3,7 +3,7 @@
   "title": "Certificate of citizenship for a naturalised person: issued by the Federal Ministry (FBiH Zakon o matičnim knjigama čl. 63 st. 6) vs by the municipal or city registry service, the Ministry only after an unfounded refusal (FBiH Zakon o državljanstvu čl. 43 st. 1 tač. a, st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "A naturalised woman needs a certificate of citizenship. Her citizenship is entered in the register of births (citizenship law čl. 39 st. 4), so čl. 43 st. 1 tač. a has the registry service issue it, and čl. 43 st. 2 lets the Federal Ministry act only when the service refuses without grounds. But the Ministry also keeps the records of naturalised persons (čl. 41), and for persons on whom it keeps records the registers law gives the certificate to the Ministry. Each body can send her to the other. Doubts: (1) the citizenship law is the later one (2016 against 37/12 and 80/14), and čl. 63 st. 6 may be held replaced; but it is the rule for a narrower group, refers expressly to the records of the citizenship law, and was not repealed; (2) čl. 44 st. 3 has certificates issued in the manner of the rules on registers, which could bring čl. 63 st. 6 back in. The registers law is 37/12 with 80/14. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
   "found_in": "MH-1404",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1954",
+    "theorem": "BihLaw.Findings.Bih1954.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1406): BihLaw.Findings.Bih1954.not_genuine (settled). The two do name different bodies for a naturalised person entered in the register of births, but the citizenship law is of the same order and rank and later (34/16, in force 5 May 2016, against 37/12; 80/14 did not touch čl. 63), and its čl. 43 regulates anew who issues the certificate, the Ministry's part included (st. 2). Čl. 63 st. 6 is not the narrower rule: the Ministry's records also hold persons not entered in a register of the Federation (residents of Brčko under čl. 28, rulebook 85/16 čl. 67 st. 2 and čl. 80 st. 1 tač. c; rulings not entered yet), for whom it keeps its use. Were all of them entered, the earlier rule would be special and the pair genuine (genuine_if_all_entered). The state law decides the same way: 22/16 čl. 39 st. 1 has the body keeping the register issue both certificates, st. 3 the entity ministry only after an unfounded refusal, and entity laws must agree with it (čl. 1 st. 2)."
 }

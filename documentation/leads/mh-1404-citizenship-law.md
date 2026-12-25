@@ -2,8 +2,8 @@
 
 Read: the law ("CL") whole, within itself and against the FBiH Zakon o matičnim knjigama ("ML", 37/12, 80/14, whole). The rulebook on entry of citizenship
 85/16 ("CR") was opened only where a pair needed it: čl. 9, 11, 12, 15, 16, 21, 22, 35, 36, 45, 55 to 60, 62, 63, 65 to 71, 75, 76, 80, 81; CR against CL is MH-1056.
-Also read: the state instruction 30/16 čl. 3 and the state Zakon o prebivalištu čl. 4. **Not in the corpus, so not compared: the state citizenship law
-(MH-1405)**, which CL cites throughout and which may settle several candidates.
+Also read: the state instruction 30/16 čl. 3 and the state Zakon o prebivalištu čl. 4. The state citizenship law, which CL cites
+throughout, was not in the corpus then; it was compared in MH-1406 (below).
 
 ## Candidates added (8)
 
@@ -19,6 +19,23 @@ Also read: the state instruction 30/16 čl. 3 and the state Zakon o prebivališt
 | BIH-1957 | CL čl. 5 | gap, child born in Brčko |
 
 BIH-1936 to BIH-1949 are MH-1056's and are not repeated; BIH-1943 (moment of the entry) and BIH-1952 (day of the end) share CL čl. 25.
+
+## Certification (MH-1406), with the state citizenship law (22/16, "SL") read whole
+
+| Id | Result | SL |
+|---|---|---|
+| BIH-1950 | proved (dead rule) | čl. 9 st. 1 d has the same words; rulebook 85/16 čl. 24 st. 3 b has the right ones |
+| BIH-1951 | rejected: live as printed unless čl. 47 looks at the day of filing | čl. 42 st. 1 has the same slip, but its last clause shows what was meant |
+| BIH-1952 | proved | čl. 24 st. 1 and 32 st. 2: the same pair |
+| BIH-1953 | proved | čl. 17, 19 st. 1, 21 d: the same pair |
+| BIH-1954 | rejected: the later law (CL) prevails | čl. 39 st. 1, 3 agree with CL |
+| BIH-1955 | rejected: gap filled | čl. 21, 22 with 27 |
+| BIH-1956 | rejected: gap filled | čl. 19 st. 2, 22 st. 1 c with 27 |
+| BIH-1957 | rejected: gap filled | čl. 6 b, 28 st. 1 |
+
+**Leads for MH-1414** (not searched here): SL čl. 24 st. 1 against čl. 32 st. 2 (the day of the end on release) and SL čl. 17 against čl. 19 st. 1 and 21 d (a guarantee
+only), the state twins of BIH-1952 and 1953; SL čl. 21 (release for who lives in BiH) against CL čl. 20 (in the Federation); SL čl. 39 st. 1 against ML čl. 63 st. 6 for
+persons in the Ministry's records entered only in Brčko; CL čl. 47 st. 1 and SL čl. 42 st. 1, 'nemaju' for 'imaju'.
 
 ## Dropped pairs
 

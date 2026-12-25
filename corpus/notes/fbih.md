@@ -139,9 +139,10 @@ Acts: `fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga`, `fbih/
 Acts: `fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine`
 
 - **Text.** 34/16, no amending act found. čl. 47 st. 1 reads 'osim ako nemaju prebivalište u Republici Srpskoj' and čl. 8 st. 1 tač. d 'i da je ova
-  odluka još na snazi': the norms keep both as printed (BIH-1950, BIH-1951).
+  odluka još na snazi': the norms keep both as printed (BIH-1950, BIH-1951); the state law has both slips too, čl. 42 st. 1 and čl. 9 st. 1 tač. d).
 - **Read with it.** The rulebook 85/16 (issued under čl. 48), the registers law (čl. 20 to 22, 54, 63) and the state instruction 30/16, whose čl. 3 st. 4
-  settles čl. 30 st. 6 tač. a against tač. c (čl. 30 st. 7). The state citizenship law it cites throughout is not in the corpus (MH-1405).
+  settles čl. 30 st. 6 tač. a against tač. c (čl. 30 st. 7). The state citizenship law it cites
+  throughout is 22/16 (MH-1405), renumbered: its čl. 37 and 38 are now čl. 41 and 42. It fills three gaps of this law (BIH-1955 to 1957).
 - **Leads, not findings.** čl. 39 st. 4 cites 'člana 16. stav (1)', which has no numbered paragraphs; čl. 33 tač. c 'ovog stava' likewise; čl. 30 st. 5 cites
   the instruction 27/00 and 57/09, replaced by 30/16.
 

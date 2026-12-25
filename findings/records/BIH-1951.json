@@ -3,7 +3,7 @@
   "title": "Cantonal ministry decides for persons of čl. 47 st. 1 with residence in the Federation when applying (FBiH Zakon o državljanstvu čl. 32 st. 1 tač. b), although čl. 47 st. 1 excepts everyone who does not have residence in Republika Srpska ('osim ako nemaju')",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "rule_norm": 1,
     "condition": "u momentu podnošenja zahtjeva za sticanje državljanstva Federacije imala prebivalište na teritoriji Federacije",
     "why_unsatisfiable": "a person of čl. 47 st. 1 is, as printed, one who has residence in Republika Srpska (the exception covers all who do not), and a citizen can have only one residence, so none has residence in the Federation at the same time"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1951",
+    "theorem": "BihLaw.Findings.Bih1951.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-1406): BihLaw.Findings.Bih1951.not_dead. Čl. 32 st. 1 tač. b looks at residence on the day of filing; čl. 47 st. 1 names no day for the residence in Republika Srpska ('nemaju'). The two exclude each other only if čl. 47 also looks at the day of filing (dead_if_filing). If it looks at the day of the decision, someone who files in the Federation and then moves to Republika Srpska meets both as printed; if at 1 January 1998, so does someone who lived there then and has moved back since (not_dead_1998). The state law it follows (22/16 čl. 42 st. 1, formerly čl. 38 st. 1) has the same slip but adds 'u kojem slučaju se smatraju državljanima toga entiteta', which shows that residence in the other entity is what is excepted; so read, the rule has its ordinary cases on any day (not_dead_as_meant). What remains is a fault of wording in čl. 47 st. 1 ('nemaju' for 'imaju'), kept in documentation/leads/mh-1404-citizenship-law.md."
 }
