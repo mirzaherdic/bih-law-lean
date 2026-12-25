@@ -1532,10 +1532,14 @@ import BihLaw.Findings.Bih1310CrossCheck
 import BihLaw.Findings.Bih1311
 import BihLaw.Findings.Bih1311CrossCheck
 import BihLaw.Findings.Bih1320
+import BihLaw.Findings.Bih1320CrossCheck
 import BihLaw.Findings.Bih1321
+import BihLaw.Findings.Bih1321CrossCheck
 import BihLaw.Findings.Bih1322
 import BihLaw.Findings.Bih1323
+import BihLaw.Findings.Bih1323CrossCheck
 import BihLaw.Findings.Bih1324
+import BihLaw.Findings.Bih1324CrossCheck
 import BihLaw.Findings.Bih1325
 import BihLaw.Findings.Bih1326
 import BihLaw.Findings.Bih1327
