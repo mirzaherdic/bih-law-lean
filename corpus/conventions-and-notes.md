@@ -115,6 +115,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Safety and health at work (MH-1078, the FBiH law 79/20) | `conventions/labour.md` |
 | Rulebooks on safety at work (MH-1087, the FBiH rulebooks 23/21, 34/21, 83/21 and 42/25 under the law 79/20) | `conventions/labour.md` |
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) | `conventions/labour.md` |
+| Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |
 | State misdemeanour law (MH-1475, state/zakon-o-prekrsajima) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
@@ -229,6 +230,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Zakon o zaštiti na radu (79/20) (MH-1078) | `notes/fbih--labour-and-civil-service.md` |
 | Rulebooks under the Zakon o zaštiti na radu (MH-1087) | `notes/fbih--labour-and-civil-service.md` |
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092) | `notes/fbih--labour-and-civil-service.md` |
+| Zakon o advokaturi Federacije Bosne i Hercegovine (MH-1635) | `notes/fbih--legal-profession.md` |
 | Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
 | Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |
 | Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705) | `notes/fbih--property-and-planning.md` |
