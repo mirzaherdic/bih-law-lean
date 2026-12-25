@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2419",
+  "title": "Seniority increase of a BPK police officer's salary: 0,6% for each completed year of service (BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 13 st. 4) vs 0,5% for each completed year (BPK Zakon o policijskim službenicima čl. 98 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 13 st. 4",
+      "quote": "Plaća policijskog službenika iz stava (1) ovog člana uvećava se za 0,6% za svaku navršenu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20%."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 98 st. 3",
+      "quote": "Plaća policijskog službenika iz stava (2) ovog člana uvećava se za 0,5% za svaku navršenu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20%."
+    }
+  ],
+  "explanation": "Found in MH-1816, comparing the Government's pay decree with the law it was adopted under (čl. 141 tač. f). Twin of BIH-1621 (HNK), but here the years are the same in both texts: 'svaku navršenu godinu radnog staža'. Addressee: the Uprava policije, which calculates and pays the salary of the canton's police officers. Law and decree raise the same salary, with the same ceiling of 20%, by 0,5% and by 0,6% for each completed year. Witness: an officer with exactly 10 completed years and only the basic salary, no supplements: 5% by the law, 6% by the decree, of the same amount (with a point of 1); one salary is paid. The two differ from the first completed year to the 39th and agree from 40 years up, where both reach 20%. A second difference goes the same way: the decree counts the one-off supplement for exceptional results into the salary that is raised (čl. 13 st. 1), the law does not list it there (čl. 98 st. 2). Priority: the law (13/19) is the higher act and nothing in čl. 97 to 107 lets the Government change the seniority rate; lex superior names the law, but the decree is the text that says how pay is calculated, and both are in force. Doubts: (1) the law's 0,5% may be read as what the law guarantees, which the Government as employer may exceed; the text fixes the rate and limits only the total. (2) Čl. 108 of the law lets collective agreements in only where the law does not provide otherwise. The collective agreement of the ministry's employees (2/26, applied from 1. 2. 2026; read in part on the gazette's page images, not in corpus/) has 0,6% for each started year of insurance service, at most 20% (čl. 36), and gives the more favourable right (čl. 3); it is of the rank of a bylaw here too, and does not change what the two texts say. Text: the decree has no official consolidation; corpus/ holds 6/22 with 16/23 applied, which touches only čl. 18 st. 2 (meta.json).",
+  "found_in": "MH-1816",
+  "found_at": "2026-12-25"
+}

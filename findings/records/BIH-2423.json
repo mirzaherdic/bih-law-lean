@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2423",
+  "title": "Basic salary of a BPK police officer when the point of the year is not 1: base times point times coefficient (BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 7 st. 1, 6 st. 3) vs base times coefficient (BPK Zakon o policijskim službenicima čl. 98 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "utvrđuje se množenjem osnovice za obračun plaće i boda za obračun plaće iz člana 6. ove Uredbe sa vrijednosti koeficijenta platnog razreda u koji je razvrstan čin policijskog službenika."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 6 st. 3",
+      "quote": "Pored osnovice za obračun plaće koristi se i bod za obračun plaće koji se utvrđuje zakonom o izvršavanju budžeta za svaku budžetsku godinu"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 98 st. 1",
+      "quote": "Osnovnu plaću policijskog službenika određuje osnovica iz člana 97. Stav (1) ovog Zakona pomnožena sa vrijednošću koeficijenta platnog razreda iz člana 97. stav (3) ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 97 st. 1",
+      "quote": "Obračun plaća za policijske službenike vrši se prema zajedničkoj osnovici plaća, koja je ista za sve policijske službenike i koju određuje Vlada Kantona."
+    }
+  ],
+  "explanation": "Found in MH-1816. Addressee: the Uprava policije, which calculates and pays the basic salary. The law determines it by two factors, the common base and the coefficient of the pay grade. The decree adds a third, the 'bod', set each year beside the base ('Pored osnovice'), and multiplies by it. Whenever the point is not 1 the two products differ. Witness (figures for illustration): base 450 KM, point 1,03, rank policajac (2,70), no years of service or supplements: 1.215 KM by the law, 1.251,45 KM by the decree. The case is not only thinkable: the budget execution law for 2026, as amended in 1/26 (read in the gazette, not in corpus/), sets such a point for the lowest coefficients. A point that depends on the coefficient would also stand against 'zajedničkoj osnovici … koja je ista za sve' (čl. 97 st. 1), if it is counted as a part of the base. Priority: the law is the higher act and čl. 97 to 107 name no point; lex superior names the law, but the decree is the text used to calculate. Doubts: (1) the point may be read as a part of the base, so that base times point is the law's 'osnovica'; čl. 6 st. 3 sets it 'pored osnovice', as something else. (2) With a point of 1 for all, as in some years, nothing collides. (3) The point is set by a yearly law, later than the police officials law and of the same rank; if that law is itself read as ordering the multiplication for police officers, it and not the decree departs from čl. 98. (4) The law may be read as fixing the least the officer gets. Text: the decree has no official consolidation; corpus/ holds 6/22 with 16/23 applied, which touches only čl. 18 st. 2 (meta.json).",
+  "found_in": "MH-1816",
+  "found_at": "2026-12-25"
+}

@@ -211,3 +211,16 @@ Act: `canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` 
 - **References kept as printed**: čl. 6 st. (7) and (10) name 'st. (4) and (5)', though st. (4) holds no decision and the ban is in st. (9); čl. 6 st. (11) names st. (6) for the approval of st. (1).
 - **Read from the context**: čl. 6 st. (5) and (9) do not say who refuses or forbids; the norms name the mayor (st. (1) and (6)), with the condition that the text names no actor.
 - Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`.
+
+## Decree on police pay (MH-1816)
+
+Acts: `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika`
+
+- **Basis and place.** The Government's decree under čl. 141 f of the police officials law (13/19 … 11/21). Čl. 107 st. 1 of that law leaves the coefficients and the criteria of the allowances to a *special law*,
+  which was not found; the decree has them (čl. 8, 17–28).
+- **The calculation.** Basic salary = base x **point** x coefficient (čl. 7 st. 1), base and point set by each year's law on the execution of the budget (čl. 6 st. 2–3); the police law knows no point (čl. 98 st. 1).
+  The coefficients are those of the federal law (45/10 čl. 9) for the same ten ranks. Seniority: 0,6 % for each completed year on the *whole* salary, with the award for results (čl. 13 st. 1, 4).
+- **Dates.** In force 16. 7. 2022, applied from 1. 6. 2022 (čl. 32); procedures open on 16. 7. 2022 end by the earlier decree (čl. 30). 16/23 took the words on official trips out of čl. 18 st. 2.
+- **Numbering.** Two divisions carry the number V; the articles run on.
+- **Collective agreement** of the ministry's employees (2/26, before it 4/22 and 6/25): not in the corpus, see the source record; it gives the more favourable right (its čl. 3).
+- Compared with the police law and FBiH 45/10 in MH-1816: `documentation/leads/mh-1816-bpk-police-pay-decree.md`.

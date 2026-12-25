@@ -1,0 +1,85 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+  "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+  "version": "6/22 with 16/23 applied; no official consolidation",
+  "id": "bpk-upns-28",
+  "module": "BpkUpns28",
+  "title": "BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 28 st. 2: severance of a police officer declared surplus, by years of service",
+  "situation": {
+    "name": "BpkSurplusSeverance",
+    "doc": "The severance of one BPK police officer whose employment ended because of surplus (čl. 28 st. 2), by completed years of service."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "radni staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 28 st. 2",
+        "quote": "Policijski službenik koji ima do 15 godina radnog staža ima pravo na otpremninu koja odgovara iznosu šest – mjesečnih neto plaća policijskog službenika u vrijeme kada je proglašen prekobrojnim"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "BpkSeveranceSalaries",
+    "doc": "the number of monthly net salaries of severance čl. 28 st. 2 gives",
+    "values": [
+      {
+        "ctor": "m6",
+        "label": "šest"
+      },
+      {
+        "ctor": "m12",
+        "label": "12"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer whose employment ends because of surplus: st. 1 gives each a severance",
+    "evidence": {
+      "article": "čl. 28 st. 1",
+      "quote": "Policijski službenik kojem prestane radni odnos zbog prekobrojnosti ima pravo na otpremninu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 28 st. 2",
+      "norm": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika#cl-28-2",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m6",
+      "evidence": "Policijski službenik koji ima do 15 godina radnog staža ima pravo na otpremninu koja odgovara iznosu šest – mjesečnih neto plaća policijskog službenika u vrijeme kada je proglašen prekobrojnim"
+    },
+    {
+      "cite": "čl. 28 st. 2 clause 2",
+      "norm": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika#cl-28-2.2",
+      "when": [
+        [
+          "ge",
+          "service",
+          15
+        ]
+      ],
+      "out": "m12",
+      "evidence": "policijski službenik koji ima 15 i više godina radnog staža ima pravo na otpremninu koja odgovara iznosu od 12 njegovih plaća u vrijeme kada je proglašen prekobrojnim"
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le), as in every schedule of this project; '15 i više' is at least 15 (ge): at exactly 15 years both apply.",
+    "St. 1 ('najmanje šest') is a minimum that both amounts of st. 2 meet; it is not a rule of the grid.",
+    "The canton's police officials law čl. 104 st. 2 gives 12 salaries 'najmanje 15 godina': another act of higher rank, told in the finding."
+  ],
+  "outside": [],
+  "known": []
+}

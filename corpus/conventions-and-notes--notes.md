@@ -168,6 +168,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Decree on architectural barriers (MH-1216) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1671) | `notes/canton-bosansko-podrinjski.md` |
 | Public order law (MH-1672) | `notes/canton-bosansko-podrinjski.md` |
+| Decree on police pay (MH-1816) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |

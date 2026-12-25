@@ -224455,6 +224455,80 @@
       ]
     }
   },
+  "bpk-upns-28": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                15
+              ],
+              "čl. 28 st. 2",
+              "čl. 28 st. 2 clause 2"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 28 st. 2 clause 2",
+              "čl. 28 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c28_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c28_2_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c28_2 c28_2_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c28_2_k2 c28_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "tk-zds-53": {
     "text": {
       "overlaps": [

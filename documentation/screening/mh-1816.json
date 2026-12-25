@@ -1,0 +1,249 @@
+{
+ "issue": "MH-1816",
+ "kind": "sweep",
+ "title": "Ingest the Bosansko-podrinjski kanton decree on police pay and compare it with the police officials law and the FBiH police pay law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+   "fingerprint": "59df7a4c42284a9e1782113db97a3cb55070d0fc44ac016d396a2443179e2e18",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "The decree read whole against both laws. Six pairs: the seniority rate against each law, the floor of 50%, the coefficient of the higher rank, the point as a third factor, the fixed 40% supplement. The rest read and not added, with reasons in the leads file.",
+    "findings": [
+     "BIH-2419",
+     "BIH-2420",
+     "BIH-2421",
+     "BIH-2422",
+     "BIH-2423",
+     "BIH-2424"
+    ],
+    "related": [
+     "BIH-1271",
+     "BIH-1310",
+     "BIH-1410",
+     "BIH-1411",
+     "BIH-1434",
+     "BIH-1621",
+     "BIH-1622",
+     "BIH-1623",
+     "BIH-2411"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK pay decree čl. 2, 3, 8",
+     "FBiH police pay law čl. 9"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "The only category is the rank: one row for each of the ten ranks (čl. 8), the same coefficients as the federal table, so no case has two values."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK pay decree čl. 28 st. 2"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-upns-28.json",
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "Severance by years of service: overlap at exactly 15 years, no gap.",
+    "findings": [
+     "BIH-2432"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK pay decree čl. 7, 9–11, 13 st. 4, 17, 18–23, 25",
+     "BPK police law čl. 98–106",
+     "FBiH police pay law čl. 6, 7, 33"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "Computed amounts against each other: percentages times years with a ceiling, products of base, point and coefficient, shares of the average salary and of a ticket price. No tool takes them; read and calculated by hand, the collisions are under semantic. The distances (2, 70, 80 km) are measured between different points in the two acts and were read."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "The floor and each exception of the decree can apply; no rule of one act empties one of another."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "Each duty of the decree can be met alone: a calculation, a payment or a decision by a named body."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "definitions.py on the three acts: 11 definitions, one in the decree (distance, čl. 17 st. 4), clear; no pair of one term in one legal order. The circles in federal čl. 2 are names mentioned in each other, harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "Every rank of police law čl. 80 has a grade and a coefficient; every officer declared surplus has a severance (grid); every distance from 2 km up has a transport allowance."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "Police law of 2019, decree of 2022 with 16/23, federal law of 2010: all in force together. Decree čl. 30–32 (applied from 1. 6. 2022, in force 16. 7. 2022, open procedures by the earlier decree) read: each reaches its own case."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK pay decree čl. 1–32",
+     "BPK police law čl. 71, 72, 96–111, 131, 132, 141 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1816-bpk-police-pay-decree.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

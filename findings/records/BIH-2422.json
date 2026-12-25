@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2422",
+  "title": "Coefficient of a BPK police officer doing the work of a post for the next higher rank: the coefficient of that higher rank (BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 7 st. 5) vs coefficients tied to the rank the officer holds (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 7 st. 5",
+      "quote": "čini osnovica i bod iz člana 6. ove Uredbe pomnožena sa vrijednosti koeficijenta platnog razreda u koji je razvrstan neposredno viši čin."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 31 st. 2",
+      "quote": "Koeficijenti i platni razredi iz stava 1. ovog člana vezuju se za čin koji ima policijski službenik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 7 st. 1",
+      "quote": "Plaća policijskog službenika veže se uz njegov čin."
+    }
+  ],
+  "explanation": "Found in MH-1816; twin of the certified BIH-1271 (TK) and BIH-1434 (Kanton 10). The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Its čl. 31 st. 2 ties the coefficients and pay grades of cantonal police officers to the rank the officer holds, and čl. 31 st. 1 orders the canton to align its rule with čl. 7, whose st. 1 ties the salary to the officer's own rank. The decree, as an exception to its own čl. 7 st. 1, sets the basic salary of an officer who by the commissioner's order or an internal transfer does the work of a post for which the next higher rank is needed with the coefficient of that higher rank. Witness: an inspektor (4,00 in both acts) ordered to do the work of a post for a viši inspektor (4,30): the decree orders base x point x 4,30, federal čl. 31 st. 2 a coefficient tied to the rank held, 4,00. St. 6 does the same for the head of a sector who exercises the powers of the police commissioner (the coefficient of generalni inspektor policije, 6,95), more than one rank up for a head who is not glavni inspektor. The federal law has no rule for such work. 'Izuzetno' is an exception to the canton's own rule and does not say how it stands to the federal one. Within the canton nothing collides: the police officials law čl. 71 st. 5 and 72 st. 3 let the officer keep the rank and salary held and give 'pravo na razliku plaće', the interior law čl. 23 st. 3 the difference up to the commissioner's basic salary; the sums can be the same, but only the decree puts them into the basic salary through the coefficient. Doubts: (1) U-36/11 calls čl. 31 to 35 a frame of principles, so a narrow temporary exception may be read as inside it. (2) Čl. 31 st. 2 may be read as ordering only a table built by rank; that reading was weighed and not taken in BIH-1271 and BIH-1434. (3) The decree may be read as only the way to calculate the difference that the two cantonal laws give beside the officer's own pay. Text: the decree has no official consolidation; corpus/ holds 6/22 with 16/23 applied, which touches only čl. 18 st. 2 (meta.json).",
+  "found_in": "MH-1816",
+  "found_at": "2026-12-25"
+}
