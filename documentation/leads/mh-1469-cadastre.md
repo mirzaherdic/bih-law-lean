@@ -19,6 +19,8 @@
 | BIH-2044 | KS planning law čl. 118 st. 4, 117 st. 2 vs PKN čl. 177 st. 3 | Technical inspection in 15 days vs survey first |
 | BIH-2045 | ŽP planning law čl. 142 st. 4, 141 st. 2 vs PKN čl. 177 st. 3 | The same, 30 days, no cadastral document in the request |
 
+MH-1472: BIH-2042 rejected (čl. 36 st. 3 is the special rule for reproduced working originals), BIH-2043 rejected (ZUP čl. 3), BIH-2044 and 2045 proved.
+
 Already recorded: BIH-0852 and BIH-1625 to 1631 (cadastral documents demanded from the applicant; MH-1194); BIH-0901, 0932, 0947 (the same in K10, HNK, TK).
 
 ## 3. Compared and dropped
