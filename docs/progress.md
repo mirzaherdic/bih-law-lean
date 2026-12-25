@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1618 · FBiH Krivični zakon, čl. 149–224 (MH-1311 batch 4): BIH-2231, 2232, 2233, 2235 proved once, BIH-2219 rejected ('od deset godina' in čl. 166a is a minimum, so the punishments are equal).
 - 2026-12-25 · MH-1621 · BIH-2251, 2252, 2258, 2260 proved, BIH-2261 rejected (FBiH Krivični zakon čl. 303–398, batch 1: careless service, duty to report, go-between in bribery, bought breach of duty; čl. 392 is special to čl. 383). Cross-check filed.
 - 2026-12-25 · MH-1613 · BIH-2247, 2248 proved and BIH-2249 rejected in Lean (one act, two penalty bands in the FBiH Krivični zakon); BIH-2250 stays a candidate until the laws on bills, cheques and securities are ingested
 - 2026-12-25 · MH-1619 · FBiH training programme for foster carers 2026 searched within itself and against the law 19/17: 6 candidates (BIH-2725 to 2730: additional training once a year, one basic training for two kinds of care, PRIDE, final grade, notice, number of modules); the other leads of MH-1573 dropped with reasons; no programme for 2027 posted; certification filed

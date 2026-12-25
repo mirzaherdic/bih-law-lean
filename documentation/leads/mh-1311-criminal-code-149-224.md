@@ -114,3 +114,17 @@ A cross-check session of BIH-2224 to 2227 reads this section only after its own 
   objection. With intent required, čl. 222 st. 3 and 219 st. 3 would be narrower than čl. 172 st. 4 and prevail.
 - **Violence, ill-treatment and injury are three words for different facts:** čl. 362 st. 1, 277 st. 2, 358 st. 2, 172 st. 6 list them side by side.
 - **'Ili domaćinstva' in čl. 222 adds no one:** čl. 2 st. 15 already counts persons of one household as family.
+
+## 7. Certified or rejected (MH-1618: BIH-2219, 2231 to 2233, 2235)
+
+A cross-check session of BIH-2231, 2232, 2233 and 2235 reads this section only after its own modules are committed.
+
+| Finding | Outcome |
+|---|---|
+| BIH-2219 | Rejected: 'od deset godina' in čl. 166a st. 1 is a minimum, as 'najmanje deset godina' in čl. 166 st. 2, so the punishments are equal. A fixed term would be the only one in the act and lie below the maximum for an ordinary killing |
+| BIH-2231, 2232, 2233, 2235 | Proved once |
+
+- **A privileged form (provoked rage) against an aggravated one (a family member):** the act orders them nowhere and their conditions cross, so BIH-2232 and 2233 are proved. The view that the
+  privileged form prevails is kept as the doubt, with a control in each module.
+- **'Grubo kršeći' (čl. 193)** is an open term; the court decides it.
+- **A denial of language needs no discriminatory ground** (čl. 177 st. 3), so st. 3 does not lie inside st. 2.

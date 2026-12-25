@@ -119959,7 +119959,7 @@
     "title": "FBiH Krivični zakon: gender-based killing of a woman who is a close person or pregnant, ten years of prison or long-term prison (čl. 166a st. 1) vs at least ten years or long-term prison (čl. 166 st. 2 tač. f, g)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -119992,7 +119992,12 @@
     ],
     "explanation": "A man kills his wife because she is a woman. Čl. 166a st. 1 lays down prison 'od deset godina' (no 'najmanje') or long-term prison (21 to 45 years, čl. 43b st. 1); čl. 166 st. 2 tač. f at least ten years, so up to 20 (čl. 43 st. 1), or long-term prison. A sentence of 15 years is allowed by čl. 166 and, read literally, not by čl. 166a. The conditions cross: čl. 166a covers a stranger killed on gender grounds, čl. 166 st. 2 tač. f a killed husband. Both were enacted together (58/25 čl. 25 and 26), so neither is later. Doubts: (1) 'od deset godina' may be a slip for 'najmanje deset godina', as everywhere else in the act; then the ranges are equal and nothing collides. Literally the act has no minimum here, so that čl. 51 st. 1 tač. f could even be thought to apply. (2) Čl. 166a may be meant as the special offence for every such killing; then its fixed term stands alone. Against tač. c (hatred, which by čl. 2 st. 11 includes sex) čl. 166a looks narrower and is not cited. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2219",
+      "theorem": "BihLaw.Findings.Bih2219.no_conflict"
+    },
+    "rejected_reason": "The two punishments are the same, proved in Lean (MH-1618): BihLaw.Findings.Bih2219.no_conflict, no_conflict_reversed. 'Kaznom zatvora od deset godina' (čl. 166a st. 1) is read as 'from ten years', up to the general maximum of 20 (čl. 43 st. 1), as 'najmanje deset godina' in čl. 166 st. 2. The words could also name a term of exactly ten years, but that reading is not taken: a court sets every sentence within limits (čl. 49 st. 1) and no other prison term in the act is fixed; the graver offence would have a lower prison maximum (ten years) than an ordinary killing (čl. 166 st. 1, up to 20), although čl. 2 st. 41 treats gender-based violence as aggravating; and nothing would explain the gap between ten years and 21 (čl. 43b st. 1). The missing 'najmanje' is a slip of 58/25 čl. 26 (čl. 25 of the same act has the word). On the literal reading the conflict would be genuine (conflict_if_fixed_term), so an authentic interpretation or a correction by the legislator would be useful."
   },
   {
     "id": "BIH-2220",
@@ -120523,9 +120528,21 @@
         "quote": "Ako krivično djelo iz stava (1) ovog člana učini službena ili odgovorna osoba u vršenju službe ili javnih ovlašćenja kaznit će se kaznom zatvora do tri godine."
       }
     ],
-    "explanation": "A clerk of a company uses customers' data from a computer database without any right, in gross breach of the data protection law. Čl. 186 st. 2 sets up to six months, čl. 193 st. 1 up to one year. Nine months is allowed by čl. 193 and forbidden by čl. 186. For an official čl. 186 st. 4 has a minimum of three months and čl. 193 st. 2 none. The conditions cross: čl. 186 st. 2 needs a computer database but no gross breach, čl. 193 a gross breach but no computer database. Doubt: čl. 193 is the later text (58/25; čl. 186 is of 2003), and a court could take it to have replaced the milder rule for gross breaches; nothing says so. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A clerk of a company uses customers' data from its computer database with no right to and in gross breach of the data protection law. Čl. 193 st. 1 allows nine months (up to one year); čl. 186 st. 2 forbids more than six. For an official čl. 193 st. 2 (up to three years) allows two months and čl. 186 st. 4 has a floor of three (conflict_official; this one supposes no mitigating circumstances). Formalized in MH-1618 (BihLaw.Findings.Bih2231.conflict). It rests on the court finding the breach gross ('grubo', an open term). The conditions cross: čl. 186 st. 2 needs a computer database and only an unauthorised use, čl. 193 a gross breach of a law or regulation and no computer database. A use with an aim of gain or harm (čl. 186 st. 3, 5) is left out. Main objection, concurrence (čl. 54): read as one offence described twice, because the act, the data and the harm (the victim's say over their data) are the same and both articles stand in one chapter; if a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). Second doubt: čl. 193 is the later text (58/25; čl. 186 is of 2003), and a court could take it to have replaced the milder rule for gross breaches (no_collision_if_displaced); nothing says so, and within one act the later text has no priority. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2231",
+      "theorem": "BihLaw.Findings.Bih2231.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "grubo kršeći uvjete",
+        "article": "čl. 193 st. 1",
+        "decided_by": "the court trying the offence",
+        "why": "the act does not say when a breach of the conditions for the use of personal data is gross"
+      }
+    ]
   },
   {
     "id": "BIH-2232",
@@ -120554,9 +120571,13 @@
         "quote": "Ako je krivično djelo iz st. (1) do (3) ovog člana učinjeno prema djetetu ili trudnoj ženi ili članu porodice ili bliskoj osobi … kaznit će se za krivično djelo iz stava (1) ovog člana kaznom zatvora od jedne do osam godina, za krivično djelo iz stava (2) ovog člana kaznom zatvora od dvije do deset godina"
       }
     ],
-    "explanation": "A woman whom her husband has just beaten injures him grievously in a sudden rage. St. 6 punishes the offence of st. 1 or 2 done in such a state with three months to three years; st. 4 punishes the same offence against a family member with one to eight, or two to ten. Six months follows st. 6 and breaks st. 4; five years the reverse. Both paragraphs start from the offences of st. 1 to 3 and neither names the other: st. 6 does not mention st. 4. The conditions cross (a provoked act against a stranger; an unprovoked one against a relative), and both are from 58/25 čl. 29. For the death of the injured (st. 3) the ranges are six months to five years and three to 15. Read as ranges only, one to three years fits both; the pair is a duty conflict only if the court is bound to the mild or the heavy form, so a certifying session should take the permission form of BIH-0096. Doubt: that a privileged form prevails over an aggravated one is accepted in legal writing, but the act does not say it. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A woman whom her husband has just beaten injures him grievously in a sudden rage. Čl. 172 st. 4 (victim a family member) allows five years (one to eight; two to ten for an injury of st. 2); st. 6 (provoked rage) forbids more than three. If he dies of it, st. 4 allows ten years and st. 6 no more than five (conflict_gravest, conflict_fatal). Formalized in MH-1618 (BihLaw.Findings.Bih2232.conflict). Both paragraphs start from the offences of st. 1 to 3, and st. 6 does not name st. 4. The conditions cross (a provoked act against a stranger; an unprovoked one against a relative), and both are from 58/25 čl. 29. Main doubt: legal writing (not in corpus/) commonly lets the privileged form prevail over the aggravated one, and a court may do so here; the act does not say it, and neither norm is strictly narrower. With such an unwritten exception nothing would collide (no_collision_if_privileged_prevails); with the reverse one neither (no_collision_if_aggravated_prevails). The two are forms of one offence, so čl. 54 has nothing to join (no_collision_if_two shows the other case). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2232",
+      "theorem": "BihLaw.Findings.Bih2232.conflict"
+    }
   },
   {
     "id": "BIH-2233",
@@ -120585,9 +120606,13 @@
         "quote": "Kaznom zatvora najmanje deset godina ili kaznom dugotrajnog zatvora kaznit će se: … f) ko usmrti člana porodice ili blisku osobu;"
       }
     ],
-    "explanation": "A woman whom her husband has just attacked kills him in a sudden rage. Čl. 167 sets one to ten years; čl. 166 st. 2 tač. f, since 58/25 čl. 25, at least ten years or long-term prison for killing any family member or close person. Only exactly ten years fits both; four years is allowed by čl. 167 and forbidden by čl. 166. The conditions cross (a provoked killing of a stranger; an unprovoked one of a relative) and neither names the other. Tač. f is the later text, čl. 167 of 2003. Čl. 169 (a mother killing her child at birth) is by contrast wholly inside tač. f and g and is settled as special. Doubt: that the privileged form prevails over the aggravated one is accepted in legal writing, but the act does not say it. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "A woman whom her husband has just attacked kills him in a sudden rage. Čl. 166 st. 2 tač. f, since 58/25 čl. 25, allows 15 years (at least ten years or long-term prison for killing a family member or close person); čl. 167 forbids more than ten (one to ten). Only exactly ten years fits both (only_ten_years_fits). Formalized in MH-1618 (BihLaw.Findings.Bih2233.conflict). The conditions cross (a provoked killing of a stranger; an unprovoked one of a relative) and neither article names the other. Tač. f is the later text, čl. 167 of 2003; within one act that gives no priority. Čl. 169 (a mother killing her child at birth) is by contrast wholly inside tač. f and g and is settled as special. Main doubt: legal writing (not in corpus/) commonly lets the privileged form prevail over the aggravated one, and a court may do so here; the act does not say it, and neither norm is strictly narrower. With such an unwritten exception nothing would collide (no_collision_if_privileged_prevails); with the reverse one neither (no_collision_if_aggravated_prevails). One killing is one offence, so čl. 54 has nothing to join (no_collision_if_two shows the other case). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2233",
+      "theorem": "BihLaw.Findings.Bih2233.conflict"
+    }
   },
   {
     "id": "BIH-2234",
@@ -120679,9 +120704,13 @@
         "quote": "Ko na osnovu razlike u rasi, boji kože, narodnosnoj ili etničkoj pripadnosti, vjeri, političkom ili drugom uvjerenju, spolu, spolnoj sklonosti, jeziku, obrazovanju, društvenom položaju ili socijalnom porijeklu, uskrati ili ograniči građanska prava utvrđena međunarodnim ugovorom, Ustavom, zakonom"
       }
     ],
-    "explanation": "An official refuses a citizen's submission in their own language because of the citizen's nationality or language. St. 3 sets a fine or up to one year for denying the use of one's language; st. 2 with st. 1 one to eight years for an official who, because of nationality or language, denies a civil right laid down by the Constitution or a law. A fine is allowed by st. 3 and forbidden by st. 2; three years the reverse. The conditions cross: st. 3 needs no discriminatory ground, st. 2 covers every other right. Doubt: st. 3 is special by the right it names and may be meant to cover every denial of language, whatever the reason; then st. 2 yields. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+    "explanation": "An official returns a citizen's submission written in the citizen's own language, because of the citizen's nationality. Čl. 177 st. 2 with st. 1 allows three years (one to eight, for an official who denies a civil right on such a ground); st. 3 forbids more than one year (a fine or up to one year, for an official who denies the use of a language). Formalized in MH-1618 (BihLaw.Findings.Bih2235.conflict). The conditions cross: st. 3 names no ground and covers an official who only cannot read the script; st. 2 covers every other right. Doubts: (1) if every denial of a language were made 'na osnovu razlike u … jeziku', st. 3 would lie inside st. 2 and prevail as special (settled_if_always_discriminatory); st. 1 asks for the reason of the denial, not its object, so this is not taken. (2) St. 3 may be meant to cover every denial of language, whatever the reason; the act does not say so, and an official would then risk less (one year) than anyone else under st. 1 (six months to five years). One refusal of one right in one article is read as one offence; were they two (čl. 54), nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
     "found_in": "MH-1311",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2235",
+      "theorem": "BihLaw.Findings.Bih2235.conflict"
+    }
   },
   {
     "id": "BIH-2236",
