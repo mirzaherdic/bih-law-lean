@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2756",
+  "title": "Bar on new entry for a lawyer punished with the 'disciplinary measure of permanent loss of the right to practise' (FBiH Zakon o advokaturi čl. 44 st. 1): the law has no such measure, its longest ban is five years (čl. 114 st. 1 and 6)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 44 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "ili kome je izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 114 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "advokatu se mogu izreći sljedeće disciplinske sankcije:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 114 st. 6",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "Disciplinska kazna, zabrana obavljanja djelatnosti i brisanje iz Imenika advokata može se izreći u trajanju od šest mjeseci do pet godina."
+    }
+  ],
+  "explanation": "Who: lawyers struck off by a disciplinary court. The second case of čl. 44 st. 1 supposes a measure of permanent loss of the right. The list of sanctions in čl. 114 st. 1 is closed (warning, public warning, fine, ban with deletion), and st. 6 limits the ban to between six months and five years, after which a new application is open (čl. 114 st. 8, 44 st. 2). Under this law nobody can meet the condition. Only the second half of the sentence is meant; the first (conviction) has its own cases. Doubts: (1) a permanent measure imposed under the earlier law (40/02 and amendments, not in the corpus), or in proceedings finished under it (čl. 127), would give the clause a case; whether that law had one was not checked, and if it had, the rule is not dead; (2) the Statute or the disciplinary rulebook cannot add a sanction to the law's list (čl. 105 st. 2), and neither was read. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "found_in": "MH-1642",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature",
+    "why_unsatisfiable": "The sanctions of čl. 114 st. 1 are a closed list without a permanent loss, and čl. 114 st. 6 limits the ban with deletion to five years."
+  }
+}

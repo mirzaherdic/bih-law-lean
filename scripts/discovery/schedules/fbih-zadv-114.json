@@ -1,0 +1,151 @@
+{
+ "act_dir": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine",
+ "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 1/25",
+ "version": "1/25 as adopted (Parliament's text, not compared with the gazette pages)",
+ "id": "fbih-zadv-114",
+ "module": "FbihZadv114",
+ "title": "FBiH Zakon o advokaturi čl. 114 st. 5 and čl. 119 st. 2: disciplinary fines by person and gravity of the breach",
+ "situation": {
+  "name": "Breach114",
+  "doc": "A disciplinary breach fined under the law, by who committed it and how grave it is."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "lawyer",
+   "kind": "bool",
+   "name": "počinilac je advokat (inače stručni saradnik ili pripravnik)",
+   "evidence": {
+    "article": "čl. 114 st. 5",
+    "quote": "Advokatu se za lakšu disciplinsku povredu može izreći novčana kazna"
+   }
+  },
+  {
+   "field": "grave",
+   "kind": "bool",
+   "name": "teža disciplinska povreda",
+   "evidence": {
+    "article": "čl. 114 st. 5",
+    "quote": "za težu disciplinsku povredu"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Fine114",
+  "doc": "range of the fine",
+  "values": [
+   {
+    "ctor": "a",
+    "label": "od 100 KM do 2.000 KM"
+   },
+   {
+    "ctor": "b",
+    "label": "od 500 KM do 10.000 KM"
+   },
+   {
+    "ctor": "c",
+    "label": "od 50 KM do 1.000 KM"
+   },
+   {
+    "ctor": "d",
+    "label": "od 250 KM do 5.000 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every disciplinary breach of a lawyer, legal associate or trainee",
+  "evidence": {
+   "article": "čl. 111 st. 2",
+   "quote": "Advokati odgovaraju za lakše i teže povrede dužnosti i ugled advokature."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 114 st. 5 clause 1",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-114-5",
+   "given": [
+    [
+     "lawyer",
+     true,
+     "Advokatu"
+    ],
+    [
+     "grave",
+     false,
+     "za lakšu disciplinsku povredu"
+    ]
+   ],
+   "when": [],
+   "out": "a",
+   "evidence": "Advokatu se za lakšu disciplinsku povredu može izreći novčana kazna od 100 KM do 2.000 KM"
+  },
+  {
+   "cite": "čl. 114 st. 5",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-114-5.2",
+   "given": [
+    [
+     "lawyer",
+     true,
+     "Advokatu"
+    ],
+    [
+     "grave",
+     true,
+     "za težu disciplinsku povredu"
+    ]
+   ],
+   "when": [],
+   "out": "b",
+   "evidence": "Advokatu se za lakšu disciplinsku povredu može izreći novčana kazna od 100 KM do 2.000 KM, a za težu disciplinsku povredu novčana kazna od 500 KM do 10.000 KM."
+  },
+  {
+   "cite": "čl. 119 st. 2",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-119-2",
+   "given": [
+    [
+     "lawyer",
+     false,
+     "Advokatskom stručnom saradniku i advokatskom pripravniku"
+    ],
+    [
+     "grave",
+     false,
+     "za lakšu disciplinsku povredu"
+    ]
+   ],
+   "when": [],
+   "out": "c",
+   "evidence": "Advokatskom stručnom saradniku i advokatskom pripravniku može se za lakšu disciplinsku povredu izreći novčana kazna od 50 KM do 1.000 KM"
+  },
+  {
+   "cite": "čl. 119",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-119-2.2",
+   "given": [
+    [
+     "lawyer",
+     false,
+     "Advokatskom stručnom saradniku i advokatskom pripravniku"
+    ],
+    [
+     "grave",
+     true,
+     "za težu disciplinsku povredu"
+    ]
+   ],
+   "when": [],
+   "out": "d",
+   "evidence": "Advokatskom stručnom saradniku i advokatskom pripravniku može se za lakšu disciplinsku povredu izreći novčana kazna od 50 KM do 1.000 KM i za težu disciplinsku povredu novčana kazna od 250 KM do 5.000 KM."
+  }
+ ],
+ "readings": [
+  "Čl. 119 st. 1 applies the provisions on lawyers to associates and trainees; st. 2 sets their fines, so čl. 114 st. 5 ('Advokatu') is read for lawyers only."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

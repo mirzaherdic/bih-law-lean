@@ -11602,6 +11602,117 @@
       }
     },
     {
+      "schedule": "fbih-zadv-73",
+      "pair": [
+        "čl. 99 st. 1 tač. d",
+        "čl. 73 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "status": "associate"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZadv73",
+        "theorem": "BihLaw.Discovery.FbihZadv73.settled_c99_1_d_c73_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2752",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o advokaturi čl. 43, 73, 86 and 99: čl. 99 st. 1 tač. d and čl. 73 st. 2 both apply at  (status = associate)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 1/25",
+            "article": "čl. 99 st. 1 tač. d",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+            "quote": "donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 1/25",
+            "article": "čl. 73 st. 2",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+            "quote": "Rješenje o brisanju iz stava (1) ovog člana donosi nadležni organ Advokatske komore."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zadv-73: at  (status = associate) both čl. 99 st. 1 tač. d and čl. 73 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 73 st. 2 is strictly narrower): not a candidate. Readings taken as input: The decision on the end of the right (čl. 43, 99) and the decision on deletion (čl. 73, 86) are taken as one decision, as čl. 43 st. 2 does for lawyers. Čl. 73 st. 2 speaks of the deletion of st. 1, which is that of legal associates. Čl. 86 st. 3 covers two grounds only (the bar exam passed, two years run out); the grounds are not modelled, so its collision stands for those grounds. Not modelled: čl. 42 st. 6 (a reference 'shodno': whether the deletion by the regional bar association (st. 3) carries over to associates is a question of interpretation; read by hand); čl. 43 st. 2 (a power in default of the regional body, an exception by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zadv-73",
+      "pair": [
+        "čl. 99 st. 1 tač. d",
+        "čl. 86 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "status": "trainee"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZadv73",
+        "theorem": "BihLaw.Discovery.FbihZadv73.settled_c99_1_d_c86_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o advokaturi čl. 43, 73, 86 and 99: čl. 99 st. 1 tač. d and čl. 86 st. 3 both apply at  (status = trainee)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 1/25",
+            "article": "čl. 99 st. 1 tač. d",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+            "quote": "donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 1/25",
+            "article": "čl. 86 st. 3",
+            "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+            "quote": "Advokatska komora donosi rješenje o brisanju advokatskog pripravnika iz Imenika advokatskih pripravnika"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zadv-73: at  (status = trainee) both čl. 99 st. 1 tač. d and čl. 86 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 86 st. 3 is strictly narrower): not a candidate. Readings taken as input: The decision on the end of the right (čl. 43, 99) and the decision on deletion (čl. 73, 86) are taken as one decision, as čl. 43 st. 2 does for lawyers. Čl. 73 st. 2 speaks of the deletion of st. 1, which is that of legal associates. Čl. 86 st. 3 covers two grounds only (the bar exam passed, two years run out); the grounds are not modelled, so its collision stands for those grounds. Not modelled: čl. 42 st. 6 (a reference 'shodno': whether the deletion by the regional bar association (st. 3) carries over to associates is a question of interpretation; read by hand); čl. 43 st. 2 (a power in default of the regional body, an exception by its own words).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zdm-56",
       "pair": [
         "čl. 56 tač. 1",

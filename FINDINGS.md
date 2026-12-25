@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1005** · Rejected: **603**
+Certified: **883** (cross-checked: **883**) · Candidates: **1018** · Rejected: **603**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26129,6 +26129,143 @@ Who: a municipality that builds a forest road away from any watercourse. Čl. 10
 - **Federation of BiH**, Zakon o vodama, čl. 139 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
   > 10. aktivnosti iz člana 109. stav 2. tač. od 1. do 4. ovog Zakona.
 
+### BIH-2749 · Status of legal associate (FBiH Zakon o advokaturi čl. 68 st. 1): needs an employment contract with a lawyer and also the condition of not being employed at the moment of entry (čl. 6 st. 1 tač. i), which is not among the exceptions
+
+Severity: medium · Kind: dead rule · Scope: intra act
+
+Who: every graduate with the bar exam who wants to be entered as a legal associate, and the bar association that decides. Čl. 68 st. 1 asks for all conditions of čl. 6 except items e) (two years of experience) and l) (premises), and joins to them a concluded employment contract as an associate. Item i) of čl. 6, not excepted, asks that the person is not employed at the moment of entry. By the definition in čl. 2 st. 1 tač. m the associate is one who has founded an employment relationship with the lawyer. Read by the words, nobody meets both. Doubts for the certify session: (1) the Zakon o radu founds the employment relationship on starting work under a contract (čl. 4 st. 1) but, since čl. 20a st. 1 was added, on concluding it; on the first reading a contract concluded and not yet begun meets both conditions on the day of entry, and the rule is not dead; (2) by purpose, item i) keeps out persons employed outside the profession (compare čl. 42 st. 1 tač. m), but its words do not say so and the list of exceptions leaves it standing; (3) item i) speaks of entry in the Register of Lawyers ('Imenik advokata'); čl. 68 carries the conditions over to another register, so 'the moment of entry' is read as entry there. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- Condition no situation meets: a koji je zaključio ugovor o radu na poslovima advokatski stručni saradnik
+- in: Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 68 st. 1
+- Why: The contract makes the person employed with the lawyer, while čl. 6 st. 1 tač. i, which čl. 68 does not except, asks that the person is not employed at the moment of entry.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 68 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > koja ispunjava uvjete propisane članom 6. ovog zakona, izuzev uvjeta iz člana 6. stav (1) tač. e) i l) ovog zakona, a koji je zaključio ugovor o radu na poslovima advokatski stručni saradnik s advokatom, advokatom iz zajedničke kancelarije ili advokatskim društvom
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 6 st. 1 tač. i (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > da nije u radnom odnosu u trenutku upisa u Imenik advokata
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 2 st. 1 tač. m (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > kao poslodavcem, osnovao radni odnos radi obavljanja pravnih poslova iz djelatnosti poslodavca
+- **Federation of BiH**, Zakon o radu, čl. 4 st. 1 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Stupanjem na rad radnika na osnovu zaključenog ugovora o radu zasniva se radni odnos
+
+### BIH-2750 · Status of trainee lawyer (FBiH Zakon o advokaturi čl. 77 st. 1): needs an employment contract with a lawyer and also the condition of not being employed at the moment of entry (čl. 6 st. 1 tač. i), which is not among the exceptions
+
+Severity: medium · Kind: dead rule · Scope: intra act
+
+Who: every law graduate who wants to be entered as a trainee lawyer. Čl. 77 st. 1 asks for all conditions of čl. 6 except items c), d), e) and l), and joins to them a concluded employment contract as a trainee. Item i) of čl. 6, not excepted, asks that the person is not employed at the moment of entry; čl. 76 st. 4 says that the trainee is taken into employment. Read by the words, nobody meets both. The same shape as for legal associates (čl. 68 st. 1), with another list of exceptions. Doubts for the certify session: (1) the Zakon o radu founds the employment relationship on starting work under a contract (čl. 4 st. 1) but, since čl. 20a st. 1 was added, on concluding it; on the first reading a contract concluded and not yet begun meets both conditions on the day of entry, and the rule is not dead; (2) by purpose, item i) keeps out persons employed outside the profession (compare čl. 42 st. 1 tač. m), but its words do not say so and the list of exceptions leaves it standing; (3) item i) speaks of entry in the Register of Lawyers ('Imenik advokata'); čl. 77 carries the conditions over to another register, so 'the moment of entry' is read as entry there. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- Condition no situation meets: a koji je zaključio ugovor o radu na poslovima advokatski pripravnik
+- in: Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 77 st. 1
+- Why: The contract makes the person employed with the lawyer, while čl. 6 st. 1 tač. i, which čl. 77 does not except, asks that the person is not employed at the moment of entry.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 77 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > koja ispunjava uvjete propisane članom 6. ovog zakona, izuzev uvjeta iz člana 6. stav (1) tač. c), d), e) i l) ovog zakona, a koji je zaključio ugovor o radu na poslovima advokatski pripravnik s advokatom, advokatom iz zajedničke kancelarije ili advokatskim društvom
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 6 st. 1 tač. i (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > da nije u radnom odnosu u trenutku upisa u Imenik advokata
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 76 st. 4 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokatskog pripravnika može primiti u radni odnos i obučavati samo advokat
+- **Federation of BiH**, Zakon o radu, čl. 4 st. 1 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
+  > Stupanjem na rad radnika na osnovu zaključenog ugovora o radu zasniva se radni odnos
+
+### BIH-2751 · Trainee lawyer standing in for the lawyer at a hearing: allowed (FBiH Zakon o advokaturi čl. 26 st. 1) vs a trainee may not provide the legal aid of čl. 4, which includes representation (čl. 84 st. 2, čl. 4 tač. d)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: trainee lawyers, the lawyers who send them to court, and their clients. Witness: a trainee represents the client at a hearing in place of the lawyer in whose office they work. Čl. 26 st. 1 allows it; čl. 84 st. 2 says that a trainee may not engage in the legal aid of čl. 4, and representation is item d) there. Neither rule is the narrower one as written: čl. 26 also covers legal associates, čl. 84 also covers the other kinds of legal aid. Doubts: (1) 'baviti se' may mean practising on one's own account, not standing in for a lawyer; čl. 84 st. 1, on work within the lawyer's authority, supports that; (2) for trainees alone and representation alone čl. 26 st. 1 can be taken as the special rule; (3) 'pod uvjetima predviđenim zakonom' may point to the procedure laws, or to čl. 84 itself. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 26 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > U zastupanju stranke, pod uvjetima predviđenim zakonom, advokata smije zamijeniti advokatski stručni saradnik i advokatski pripravnik koji radi u njegovoj kancelariji ili kancelariji advokata koji ga zamjenjuje
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 84 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokatski pripravnik ne može se baviti pružanjem pravne pomoći iz člana 4. ovog zakona
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 4 tač. d (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > zastupanje i odbranu domaćih i stranih fizičkih i pravnih osoba
+
+### BIH-2752 · Deletion of a legal associate from the register: the regional bar association deletes within 15 days (FBiH Zakon o advokaturi čl. 42 st. 3 with st. 6) vs the decision on deletion is made by the Bar Association (čl. 73 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: legal associates and both levels of the bar. Witness: an associate starts serving a prison sentence of a year, a ground in čl. 42 st. 1 tač. i and in čl. 73 st. 1 tač. k. Under čl. 42 st. 3 and 6, and čl. 99 st. 1 tač. d, the regional bar association decides and deletes; under čl. 73 st. 2 the competent body of the Bar Association does. It matters for the remedy: a regional decision is open to appeal to the Bar Association (čl. 43 st. 3, 120 st. 2), a final decision of the Bar Association only to a court (čl. 121). Each rule reaches cases the other does not (čl. 42 st. 1 has the loss of the Federation's citizenship and unpaid dues; čl. 73 st. 1 has the end of the employment contract), so neither is narrower. Against čl. 99 st. 1 tač. d alone, čl. 73 st. 2 is the narrower rule and prevails: the generated module BihLaw.Discovery.FbihZadv73 proves that pair settled. Doubts: (1) 'shodno' may adapt čl. 42 st. 3 so that the body is the one of čl. 73; (2) deciding on deletion (čl. 73) and carrying it out (čl. 42, 'provede brisanje') may be two steps by two bodies. The parallel pair for trainees, čl. 86 st. 3 against čl. 99 st. 1 tač. d, is settled by specialis and not recorded. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Nadležna regionalna komora je dužna da u roku od 15 dana od dana nastupanja nekog od razloga za prestanak prava na obavljanje advokature iz stava (1) ovog člana provede brisanje iz Imenika advokata
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 6 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Odredbe st. (1) do (4) ovog člana shodno se primjenjuju i na advokatske stručne saradnike i advokatske pripravnike.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 73 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Rješenje o brisanju iz stava (1) ovog člana donosi nadležni organ Advokatske komore.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 99 st. 1 tač. d (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika
+
+### BIH-2753 · Trainee lawyer who has met the conditions for the bar exam and not yet passed it: deleted when the traineeship runs out (FBiH Zakon o advokaturi čl. 79 tač. l with čl. 76 st. 3) vs the status ends only if the exam is not passed two years after that (čl. 86 st. 2 and 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: every trainee who does not pass the bar exam at once. Witness: a trainee acquired the right to take the exam three months ago and has not passed it. The traineeship lasts until the conditions for the exam are met (čl. 76 st. 3), and its running out is a ground for deletion (čl. 79 tač. l): the trainee is to be deleted now. Čl. 86 st. 2 and 3 end the status, and order the deletion, only when two years have passed since the right was acquired. The conduct at stake is the deletion on that day. Doubts: (1) čl. 86 may be read as the last possible end, not as a right to stay; then there is no collision, but its two years would have no use; (2) čl. 86 can be called the special rule on the time after the conditions are met, and the running out in čl. 79 tač. l be read through it; (3) the condition of experience for the bar exam is in a law outside this one and is taken as a fact. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 79 tač. l (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > polaganjem pravosudnog ispita ili protekom vremena pripravničkog staža u skladu sa članom 76. st. (3) i (5) ovog zakona.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 76 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Pripravnički staž traje do sticanja uvjeta za polaganje pravosudnog ispita, a najduže četiri godine
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 86 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokatskom pripravniku prestaje status pripravnika ako ne položi pravosudni ispit ni poslije dvije godine od sticanja prava na polaganje ili iz člana 76. stav (5).
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 86 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > isteka roka iz stava (2) ovog člana Advokatska komora donosi rješenje o brisanju advokatskog pripravnika iz Imenika advokatskih pripravnika
+
+### BIH-2754 · Lawyer who appeals against the decision ending the right to practise: deleted within 15 days of the ground arising (FBiH Zakon o advokaturi čl. 42 st. 3) vs an appeal, open for 15 days from service, delays enforcement (čl. 120 st. 2 and 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: lawyers whose right to practise ends, and the regional bar association. Witness: on 1 March the regional association finds that a lawyer has not practised for more than six months (čl. 42 st. 1 tač. j); it decides on 5 March, the lawyer appeals on 10 March, and the Bar Association has not decided by 16 March. Čl. 42 st. 3 orders the deletion by 16 March; čl. 120 st. 3 forbids enforcing the decision while the appeal runs, and by čl. 42 st. 4 the right itself has not ended before the decision is final. Even without an appeal the period for it, counted from service, runs out only after the 15 days counted from the ground. Doubts: (1) 'osim ako ovim zakonom nije drugačije propisano': čl. 42 st. 3 could be such a provision, but where the law takes away the delaying effect it says so (čl. 48 st. 1, temporary ban); (2) 'provede brisanje' may mean only that the procedure is to be opened and decided in 15 days; (3) the grounds of items c), g) and h) rest on a final court decision (čl. 42 st. 4) and are left out. The Zakon o upravnom postupku čl. 228 st. 1 has the same rule on delay. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Nadležna regionalna komora je dužna da u roku od 15 dana od dana nastupanja nekog od razloga za prestanak prava na obavljanje advokature iz stava (1) ovog člana provede brisanje iz Imenika advokata
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 120 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Izjavljena žalba odgađa izvršenje prvostepenog rješenja, osim ako ovim zakonom nije drugačije propisano.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 120 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Protiv svih prvostepenih rješenja organa regionalnih komora dozvoljena je žalba Advokatskoj komori u roku od 15 dana, računajući od dana dostavljanja takvog rješenja.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 4 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > U svim ostalim slučajevima pravo na obavljanje advokatske djelatnosti prestaje danom kada je odluka postala konačna, odnosno s danom koji je u njoj naznačen
+
+### BIH-2755 · Lawyer convicted of an offence in legal practice and banned from it by a security measure: may apply for entry again when the measure runs out (FBiH Zakon o advokaturi čl. 44 st. 2) vs may never be entered again (čl. 44 st. 1 with čl. 7 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a lawyer whose right ended because a criminal court banned them from practising. Such a measure may be imposed only for an offence connected with the person's profession (Krivični zakon FBiH čl. 76 st. 1), and guilt of an offence connected with work in the profession makes a person unworthy (čl. 7 st. 2). So whoever čl. 44 st. 2 names for a security measure falls under čl. 44 st. 1 too: the one opens a new application when the measure runs out, the other shuts out entry without a time limit. Neither is narrower: st. 1 also covers convictions without a measure, st. 2 also disciplinary measures. Doubts: (1) st. 2 gives a right to apply, not to be entered; an application that must be refused is an empty right, but the words can both be followed; (2) čl. 125 of the Krivični zakon deletes a conviction after three to 15 years, and st. 1 can be read to end then: the finding claims the time before that; (3) for the security-measure half alone st. 2 can be called the special rule. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 44 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Ukoliko je advokatu prestalo pravo na obavljanje advokatske djelatnosti na osnovu mjere sigurnosti ili disciplinske mjere, on stiče pravo podnošenja zahtjeva za ponovni upis istekom roka na koji je mjera izrečena
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 44 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokat ne može biti ponovo upisan u Imenik advokata ako je osuđen za krivično djelo koje ga čini nedostojnim u skladu sa članom 7. ovog zakona
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 7 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Nije dostojna za obavljanje advokature osoba kojoj je pravosnažnom presudom utvrđena krivnja za krivično djelo povezano s njezinim radom u advokaturi
+
+### BIH-2758 · Lawyer elected or appointed to a public office: the right to practise ceases temporarily and revives after the office (FBiH Zakon o advokaturi čl. 45 st. 3) vs it ends and the lawyer is deleted within 15 days (čl. 42 st. 1 tač. k and st. 3 with čl. 25 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: lawyers who become ministers, mayors, judges or members of other public bodies. Witness: a lawyer is appointed minister in a cantonal government, an office that cannot be held beside legal practice. By čl. 45 st. 3 the right ceases for the time of the office, a temporary stand-in is named (čl. 46), and the lawyer is deleted only if no request to go on follows within 30 days after the office (čl. 45 st. 6). By čl. 42 st. 1 tač. k with čl. 25 st. 1, performing an incompatible public duty ends the right, and the regional association deletes the lawyer within 15 days; a new entry then needs a new procedure (čl. 44 st. 3). Neither rule is narrower: čl. 45 st. 3 covers every public office in the bodies it names, also a compatible one; čl. 25 covers posts in companies, banks and other bodies too. Doubts: (1) čl. 45 st. 3 may be meant as the special rule for public office, which leaves čl. 25 for a lawyer who takes the office and goes on practising; the words of čl. 42 st. 1 tač. k ('obavljanja djelatnosti') do not ask for that; (2) which public duties are incompatible is left to the Statute and the Code (čl. 25 st. 2), not read; the certify session may need an open term. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 45 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokatu privremeno prestaje pravo na obavljanje advokature u slučaju izbora, imenovanja ili postavljenja na javnu funkciju u organu Bosne i Hercegovine, Federacije, kantona ili jedinice lokalne samouprave.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 1 tač. k (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > u slučaju obavljanja djelatnosti predviđene članom 25. ovog zakona
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 25 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > ili vršiti javnu dužnost koja je nespojiva s advokatskom djelatnošću
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Nadležna regionalna komora je dužna da u roku od 15 dana od dana nastupanja nekog od razloga za prestanak prava na obavljanje advokature iz stava (1) ovog člana provede brisanje iz Imenika advokata
+
+### BIH-2761 · Defence counsel asking for the file during the investigation: may be refused where disclosure would endanger the aim of the investigation (Zakon o krivičnom postupku čl. 61 st. 1) vs state bodies must give a lawyer access to files and evidence they hold (FBiH Zakon o advokaturi čl. 38 st. 1 and 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: prosecutors and lawyers acting as defence counsel. Witness: during an investigation counsel, a lawyer, asks the prosecutor for a statement whose disclosure would endanger the aim of the investigation. The Zakon o krivičnom postupku lets the prosecutor refuse it; and čl. 61 st. 1 opens the file at that stage only for what favours the suspect. The Zakon o advokaturi obliges every state body to give a lawyer access to the files and evidence it holds, with no exception for investigations: 'u skladu s ovim zakonom' refers to the law itself, which has none. Priority: same legal order and rank. Čl. 61 st. 1 is the earlier and narrower rule (35/03), čl. 38 the later and wider one (1/25), so specialis and posterior point opposite ways and neither law has a clause on the other. Doubts: (1) a later general law is usually taken to leave an earlier special one untouched; then the refusal stands and the pair is settled; (2) counsel need not be a lawyer (čl. 53 st. 2 of the procedure law), so čl. 61 is not wholly inside čl. 38: compare the situations with care, since if they cross the later law would prevail; (3) whether a prosecutor's office is a 'državni organ' for čl. 38 is taken as yes. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 61 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Ovo pravo se branitelju može uskratiti ako je riječ o spisima i predmetima čije bi otkrivanje moglo dovesti u opasnost cilj istrage.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 38 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Državni, odnosno drugi nadležni organi, ustanove i privredna društva dužna su da, u skladu s ovim zakonom, advokatu omoguće pristup informacijama, spisima i dokazima iz stava (1) ovog člana.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 38 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > od državnih, odnosno drugih nadležnih organa, ustanova, privrednih društava i drugih organizacija traži i pravovremeno dobije informacije, spise i dokaze koji su u njihovom posjedu ili pod njihovom kontrolom
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31383,6 +31520,74 @@ Who: the owner of land in the flood channel. Witness: a farmer plants poplars th
   > izričito zabranjene i sve aktivnosti koje mogu za vrijeme poplava imati štetan uticaj na vode, vodno dobro, priobalno zemljište i zaštitne objekte, a naročito: … 1. na odbrambenom nasipu, odnosno obodnom kanalu i inundacionom području kopati zemlju, saditi drveće i grmlje, pobijati kolje i druge predmete, kao i postavljati rampe, ako ovim Zakonom nije drugačije određeno;
 - **Federation of BiH**, Zakon o vodama, čl. 96 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
   > Zabranjeno je, bez pisane saglasnosti nadležnog organa za vode: … 1. u inundacionom području saditi drveće i grmlje, sjeći drveće i krčiti rastinje;
+
+### BIH-2756 · Bar on new entry for a lawyer punished with the 'disciplinary measure of permanent loss of the right to practise' (FBiH Zakon o advokaturi čl. 44 st. 1): the law has no such measure, its longest ban is five years (čl. 114 st. 1 and 6)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: lawyers struck off by a disciplinary court. The second case of čl. 44 st. 1 supposes a measure of permanent loss of the right. The list of sanctions in čl. 114 st. 1 is closed (warning, public warning, fine, ban with deletion), and st. 6 limits the ban to between six months and five years, after which a new application is open (čl. 114 st. 8, 44 st. 2). Under this law nobody can meet the condition. Only the second half of the sentence is meant; the first (conviction) has its own cases. Doubts: (1) a permanent measure imposed under the earlier law (40/02 and amendments, not in the corpus), or in proceedings finished under it (čl. 127), would give the clause a case; whether that law had one was not checked, and if it had, the rule is not dead; (2) the Statute or the disciplinary rulebook cannot add a sanction to the law's list (čl. 105 st. 2), and neither was read. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- Condition no situation meets: izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature
+- in: Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 44 st. 1
+- Why: The sanctions of čl. 114 st. 1 are a closed list without a permanent loss, and čl. 114 st. 6 limits the ban with deletion to five years.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 44 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > ili kome je izrečena disciplinska mjera trajnog gubitka prava na obavljanje advokature
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 114 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > advokatu se mogu izreći sljedeće disciplinske sankcije:
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 114 st. 6 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Disciplinska kazna, zabrana obavljanja djelatnosti i brisanje iz Imenika advokata može se izreći u trajanju od šest mjeseci do pet godina.
+
+### BIH-2757 · Lawyer prevented from working by a sudden event other than illness or care: the request for temporary cessation is due 30 days before it begins (FBiH Zakon o advokaturi čl. 45 st. 2 with st. 1 tač. a)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: lawyers who suddenly cannot work. 'Privremena spriječenost' stands in both items of čl. 45 st. 1. For the causes of item b) (illness, maternity leave, care) the request may follow within 30 days. For any other cause item a) applies, and the request is due 30 days before the right is used, though a sudden event is not known 30 days ahead; who misses the period is deleted from the Register (st. 5). Doubts: (1) the period runs to the beginning of the use of the right, not of the impediment: the lawyer can apply at once and use the right from the 31st day; then the duty can be met, and only an impediment shorter than 30 days, or its first 30 days, stay without the right; the certify session should reject the finding if it takes that reading; (2) the list in item b) may be read as examples, so that every sudden impediment falls under it. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- Duty: Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 45 st. 2
+- Situation in its scope: A flood on 1 June cuts a lawyer off from the office and the courts for six weeks. The lawyer uses the right to temporary cessation 'za vrijeme privremene spriječenosti' from that day.
+- Why it cannot be met: The request was due on 2 May at the latest, when nothing was known of the impediment; every request after the event is late, and čl. 45 st. 2 allows a later one only for the causes of item b).
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 45 st. 2 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokat je dužan najkasnije 30 dana prije početka korištenja prava iz stava (1) tačka a) ovog člana
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 45 st. 1 tač. a (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > radi stručnog usavršavanja ili drugih opravdanih razloga i za vrijeme privremene spriječenosti, dok traju ti razlozi
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 45 st. 5 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Ako advokat ne postupi u skladu s obavezom iz stava (2) ovog člana, regionalna komora će po službenoj dužnosti donijeti rješenje o njegovom brisanju iz Imenika advokata.
+
+### BIH-2759 · Minimum sum of a lawyer's liability insurance: set by the Bar Association (FBiH Zakon o advokaturi čl. 39 st. 4) vs fixed by the law at 250,000 and 1,000,000 KM (čl. 40 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: lawyers, insurers and the Bar Association. Čl. 39 st. 4 empowers the Bar Association to determine the minimum sum insured; čl. 40 st. 1 states the lowest sum itself ('Najniža suma osiguranja … iznosi'), and čl. 15 st. 1 binds the lawyer to the minimum fixed by the law. Witness: the Bar Association sets 400,000 KM and a lawyer insures for 250,000: enough under čl. 40 and 15, not under the sum that čl. 39 lets it set. Doubts: (1) the two can be joined: the law's sum is a floor and the Bar Association may go above it; then only the wording 'najniža' and čl. 15 st. 1 stand against it; (2) čl. 39 st. 4 is a power, and nothing collides until it is used for another sum; (3) if the Bar Association only repeats the law's sums, both are met. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 39 st. 4 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Advokatska komora utvrđuje minimalnu sumu osiguranja za štetu od profesionalne odgovornosti.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 40 st. 1 tač. a (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > 250.000 KM za advokata, bez obzira na to obavlja li advokaturu samostalno ili kao član u zajedničkoj advokatskoj kancelariji ili kao član advokatskog društva
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 15 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > na sumu ne manju od minimalne sume osiguranja za štetu od profesionalne odgovornosti utvrđene ovim zakonom
+
+### BIH-2760 · Day on which the right to practise ends when a lawyer dies, or is unworthy under čl. 7 st. 3 without a conviction (FBiH Zakon o advokaturi čl. 42 st. 4): tied to a court decision that does not exist
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Čl. 42 st. 4 fixes the day the right ends for every ground of st. 1. For items c), g) and h) it is the day a court decision becomes final. A lawyer who dies gets no court decision (only a missing person declared dead does), and the unworthiness of čl. 7 st. 3 is assessed by the bar, not by a court. The second sentence, on the day the bar's decision is final, is for 'all other cases' and so leaves these out. Practical weight lies in item g): the bar finds a lawyer unworthy for earlier activity, and no provision says when practice must stop. Doubts: (1) čl. 7 st. 3 may concern applicants only ('osobi podnosioca zahtjeva'), though čl. 42 st. 1 tač. g refers to čl. 7 whole; (2) for death the day of death is meant beyond doubt. The text is the Parliament's copy of the law as adopted, not the gazette page.
+
+- Intended domain: the day on which the right to practise ends in the cases of čl. 42 st. 1 tač. c, g and h
+- declared in: Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 4
+- Situation with no applicable outcome: The bar finds that a registered lawyer is unworthy because of earlier activity outside the judiciary and administration (čl. 7 st. 3). There is no criminal conviction and no court decision.
+- Provisions read: Zakon o advokaturi čl. 7, 10, 42 to 46; Zakon o advokaturi čl. 47 to 49: a temporary ban (čl. 47 st. 2 tač. c) can stop the practice meanwhile but does not end the right; Zakon o advokaturi čl. 120, 121; Zakon o upravnom postupku čl. 227, 228 (subsidiary): when a decision can be enforced, not when the right ends
+- Why not silence or a discretion: Čl. 42 st. 4 speaks of these items by name and leaves no choice; its residual sentence covers only the other items.
+
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 4 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > U slučajevima iz stava (1) tač. c), g) i h) ovog člana pravo na obavljanje advokatske djelatnosti prestaje s danom pravosnažnosti odluke nadležnog suda.
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 1 tač. g (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > u slučaju nastupanja razloga nedostojnosti iz člana 7. ovog zakona
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 42 st. 1 tač. c (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > u slučaju smrti ili proglašenja za umrlog
+- **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 7 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
+  > Nije dostojna za obavljanje advokature osoba čija ranija djelatnost izvan organa iz stava (2) ovog člana ne garantira da će ona savjesno obavljati advokatsku djelatnost
 
 ## Rejected candidates
 

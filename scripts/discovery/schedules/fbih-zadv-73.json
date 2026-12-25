@@ -1,0 +1,158 @@
+{
+ "act_dir": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine",
+ "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 1/25",
+ "version": "1/25 as adopted (Parliament's text, not compared with the gazette pages)",
+ "id": "fbih-zadv-73",
+ "module": "FbihZadv73",
+ "title": "FBiH Zakon o advokaturi čl. 43, 73, 86 and 99: which bar association decides that a lawyer, legal associate or trainee is deleted",
+ "situation": {
+  "name": "Deletion",
+  "doc": "The end of the status of a person entered in a register of the Bar Association, by the kind of person."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "status",
+   "kind": "enum",
+   "type": "Status73",
+   "name": "svojstvo upisane osobe",
+   "evidence": {
+    "article": "čl. 99 st. 1 tač. d",
+    "quote": "donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika"
+   },
+   "values": [
+    {
+     "ctor": "lawyer",
+     "label": "advokatske djelatnosti",
+     "evidence": {
+      "article": "čl. 43 st. 1",
+      "quote": "O prestanku prava na obavljanje advokatske djelatnosti"
+     }
+    },
+    {
+     "ctor": "associate",
+     "label": "Advokatski stručni saradnici",
+     "evidence": {
+      "article": "čl. 73 st. 1",
+      "quote": "Advokatski stručni saradnici brišu se iz Imenika advokatskih stručnih saradnika"
+     }
+    },
+    {
+     "ctor": "trainee",
+     "label": "advokatskog pripravnika",
+     "evidence": {
+      "article": "čl. 86 st. 3",
+      "quote": "donosi rješenje o brisanju advokatskog pripravnika"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Body73",
+  "doc": "the body that decides",
+  "values": [
+   {
+    "ctor": "regional",
+    "label": "Regionalna komora",
+    "spellings": [
+     "Regionalna komora",
+     "regionalne komore"
+    ]
+   },
+   {
+    "ctor": "central",
+    "label": "Advokatska komora",
+    "spellings": [
+     "Advokatska komora",
+     "Advokatske komore"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "the end of the status of every lawyer, legal associate and trainee",
+  "evidence": {
+   "article": "čl. 99 st. 1 tač. d",
+   "quote": "donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 99 st. 1 tač. d",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-99-1-td",
+   "given": [],
+   "when": [],
+   "out": "regional",
+   "evidence": "donosi odluke o sticanju i prestanku prava na obavljanje advokatske djelatnosti, djelatnosti advokatskog stručnog saradnika i advokatskog pripravnika"
+  },
+  {
+   "cite": "čl. 43 st. 1",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-43-1",
+   "given": [
+    [
+     "status",
+     "lawyer",
+     "advokatske djelatnosti"
+    ]
+   ],
+   "when": [],
+   "out": "regional",
+   "evidence": "O prestanku prava na obavljanje advokatske djelatnosti odluku donosi nadležni organ regionalne komore"
+  },
+  {
+   "cite": "čl. 73 st. 2",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-73-2",
+   "given": [
+    [
+     "status",
+     "associate",
+     "iz stava (1) ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "central",
+   "evidence": "Rješenje o brisanju iz stava (1) ovog člana donosi nadležni organ Advokatske komore."
+  },
+  {
+   "cite": "čl. 86 st. 3",
+   "norm": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine#cl-86-3",
+   "given": [
+    [
+     "status",
+     "trainee",
+     "advokatskog pripravnika"
+    ]
+   ],
+   "when": [],
+   "out": "central",
+   "evidence": "Advokatska komora donosi rješenje o brisanju advokatskog pripravnika iz Imenika advokatskih pripravnika"
+  }
+ ],
+ "readings": [
+  "The decision on the end of the right (čl. 43, 99) and the decision on deletion (čl. 73, 86) are taken as one decision, as čl. 43 st. 2 does for lawyers.",
+  "Čl. 73 st. 2 speaks of the deletion of st. 1, which is that of legal associates.",
+  "Čl. 86 st. 3 covers two grounds only (the bar exam passed, two years run out); the grounds are not modelled, so its collision stands for those grounds."
+ ],
+ "outside": [
+  {
+   "article": "čl. 42 st. 6",
+   "quote": "shodno se primjenjuju i na advokatske stručne saradnike i advokatske pripravnike",
+   "status": "unsupported",
+   "why": "a reference 'shodno': whether the deletion by the regional bar association (st. 3) carries over to associates is a question of interpretation; read by hand"
+  },
+  {
+   "article": "čl. 43 st. 2",
+   "quote": "Advokatska komora je ovlaštena neposredno donijeti rješenje",
+   "status": "unsupported",
+   "why": "a power in default of the regional body, an exception by its own words"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

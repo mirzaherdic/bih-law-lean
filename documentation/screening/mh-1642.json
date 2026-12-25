@@ -1,0 +1,209 @@
+{
+ "issue": "MH-1642",
+ "kind": "sweep",
+ "title": "FBiH Zakon o advokaturi (1/25), within itself and against the Krivični zakon, the procedure, misdemeanour, companies, labour and tax laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine",
+   "fingerprint": "c6ab8532147737881872e722fe2ec6b223c9b04fb8a599ab056765ee60bda2b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act, čl. 1-130",
+     "against KZ čl. 71-76, 117-125, 187, 297, 344-346, 377; ZKP čl. 53-79, 96-98; ZUP; Zakon o prekršajima čl. 28-34, 69; Zakon o privrednim društvima; Zakon o radu; Zakon o porezu na dohodak čl. 2, 12-18; Zakon o Poreznoj upravi čl. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "The act read whole; in the other acts the articles named, found by word search (advokat, branitelj, punomoćnik, tajna, posljedice osude, udjeli). Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2751",
+     "BIH-2752",
+     "BIH-2753",
+     "BIH-2754",
+     "BIH-2755",
+     "BIH-2758",
+     "BIH-2759",
+     "BIH-2761"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "against the FBiH laws on civil procedure and on notaries"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Neither law is in the corpus; ingest is MH-1981.",
+    "issue": "MH-1982"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 43 st. 1, 73 st. 2, 86 st. 3, 99 st. 1 tač. d"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md",
+     "scripts/discovery/schedules/fbih-zadv-73.json"
+    ],
+    "note": "Who decides on deletion, by kind of person: two raw collisions, both settled by specialis (čl. 73 st. 2 and čl. 86 st. 3 against čl. 99 st. 1 tač. d). Reading čl. 42 st. 3 with st. 6, which the schedule leaves outside, makes the first a candidate.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zadv-73 fbih-zadv-114"
+    ],
+    "findings": [
+     "BIH-2752"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 114 st. 5, 119 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md",
+     "scripts/discovery/schedules/fbih-zadv-114.json"
+    ],
+    "note": "Disciplinary fines by person and gravity: no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zadv-73 fbih-zadv-114"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 10, 39, 42, 45, 47, 73, 79"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Grounds for a ban, suspension, end or annulment are open facts and applied 'shodno' across registers; no small list of features states them. Read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 42 st. 1 tač. j, lj, čl. 47 st. 2 tač. e, čl. 73 st. 1 tač. l, čl. 79 tač. k, čl. 76 st. 3-5, čl. 86 st. 2, čl. 114 st. 6, čl. 115-117"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Periods in days, months and years for different acts and persons, computed maxima (twice the period) and 'za šest mjeseci' without an endpoint word. Not searched by the tool; read by hand."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 6 st. 1 tač. b, c, čl. 34 st. 4, čl. 65 st. 1, čl. 112 st. 3, čl. 124 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "One condition each with nothing in the act to compare on a grid. Read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act, čl. 1-130"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Conditions joined in čl. 68 and 77; a measure the law does not have in čl. 44 st. 1. No other rule joins conditions that exclude each other.",
+    "findings": [
+     "BIH-2749",
+     "BIH-2750",
+     "BIH-2756"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act, čl. 1-130"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Čl. 45 st. 2 for a sudden impediment (weak). The 15 days of čl. 42 st. 3 fail only against čl. 120 st. 3 and are recorded as a duty conflict.",
+    "findings": [
+     "BIH-2757"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2 st. 1, čl. 52 st. 1, čl. 111 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "18 definitions, four circles, no pair of one term. C1 (advokat / Imenik advokata) is recursion through the register; C2 rests on 'ako ovim zakonom nije drugačije određeno' and the next item printed on the same line; C3 (zastupanje) extends the ordinary word to defence; C4 is a register named after its members. All harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act, čl. 1-130"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "Read against the domains the act names (čl. 1, 42, 43). One case: the day the right ends in čl. 42 st. 4.",
+    "findings": [
+     "BIH-2760"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 123-130"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "One version, no amendment found; in force from the eighth day after publication on 10. 1. 2025. Pending entry and disciplinary procedures end under the old law (čl. 126, 127), which matters only for BIH-2756. The other acts compared are in force at the same time.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1642-legal-profession-search.md"
+    ],
+    "note": "No shares or quotas of one whole. The one composition rule has fixed numbers that add up: 11 members of the Management Board (čl. 96) are five regional, five elected and the President."
+   }
+  ]
+ }
+}

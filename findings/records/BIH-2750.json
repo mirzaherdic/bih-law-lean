@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2750",
+  "title": "Status of trainee lawyer (FBiH Zakon o advokaturi čl. 77 st. 1): needs an employment contract with a lawyer and also the condition of not being employed at the moment of entry (čl. 6 st. 1 tač. i), which is not among the exceptions",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 77 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "koja ispunjava uvjete propisane članom 6. ovog zakona, izuzev uvjeta iz člana 6. stav (1) tač. c), d), e) i l) ovog zakona, a koji je zaključio ugovor o radu na poslovima advokatski pripravnik s advokatom, advokatom iz zajedničke kancelarije ili advokatskim društvom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 6 st. 1 tač. i",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "da nije u radnom odnosu u trenutku upisa u Imenik advokata"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 76 st. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "Advokatskog pripravnika može primiti u radni odnos i obučavati samo advokat"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 4 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Stupanjem na rad radnika na osnovu zaključenog ugovora o radu zasniva se radni odnos"
+    }
+  ],
+  "explanation": "Who: every law graduate who wants to be entered as a trainee lawyer. Čl. 77 st. 1 asks for all conditions of čl. 6 except items c), d), e) and l), and joins to them a concluded employment contract as a trainee. Item i) of čl. 6, not excepted, asks that the person is not employed at the moment of entry; čl. 76 st. 4 says that the trainee is taken into employment. Read by the words, nobody meets both. The same shape as for legal associates (čl. 68 st. 1), with another list of exceptions. Doubts for the certify session: (1) the Zakon o radu founds the employment relationship on starting work under a contract (čl. 4 st. 1) but, since čl. 20a st. 1 was added, on concluding it; on the first reading a contract concluded and not yet begun meets both conditions on the day of entry, and the rule is not dead; (2) by purpose, item i) keeps out persons employed outside the profession (compare čl. 42 st. 1 tač. m), but its words do not say so and the list of exceptions leaves it standing; (3) item i) speaks of entry in the Register of Lawyers ('Imenik advokata'); čl. 77 carries the conditions over to another register, so 'the moment of entry' is read as entry there. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "found_in": "MH-1642",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "a koji je zaključio ugovor o radu na poslovima advokatski pripravnik",
+    "why_unsatisfiable": "The contract makes the person employed with the lawyer, while čl. 6 st. 1 tač. i, which čl. 77 does not except, asks that the person is not employed at the moment of entry."
+  }
+}

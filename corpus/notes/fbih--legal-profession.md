@@ -18,3 +18,5 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
   st. 7, 116 and 118; the norms name the term where a period runs from it.
 - The bylaws of čl. 125 and the Statute, Code and Tariff are not in the corpus. The law leaves to them, among others, the minor breaches (čl. 111 st. 4)
   and the period for deciding on an appeal against a temporary ban (čl. 48 st. 2).
+- **Candidate search done** (MH-1642): BIH-2749 to 2761; dropped pairs in `documentation/leads/mh-1642-legal-profession-search.md`. The laws on civil procedure and notaries are still
+  to be compared (MH-1981, MH-1982).

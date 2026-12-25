@@ -1,0 +1,61 @@
+{
+  "id": "BIH-2760",
+  "title": "Day on which the right to practise ends when a lawyer dies, or is unworthy under čl. 7 st. 3 without a conviction (FBiH Zakon o advokaturi čl. 42 st. 4): tied to a court decision that does not exist",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 42 st. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "U slučajevima iz stava (1) tač. c), g) i h) ovog člana pravo na obavljanje advokatske djelatnosti prestaje s danom pravosnažnosti odluke nadležnog suda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 42 st. 1 tač. g",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "u slučaju nastupanja razloga nedostojnosti iz člana 7. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 42 st. 1 tač. c",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "u slučaju smrti ili proglašenja za umrlog"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 7 st. 3",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "Nije dostojna za obavljanje advokature osoba čija ranija djelatnost izvan organa iz stava (2) ovog člana ne garantira da će ona savjesno obavljati advokatsku djelatnost"
+    }
+  ],
+  "explanation": "Čl. 42 st. 4 fixes the day the right ends for every ground of st. 1. For items c), g) and h) it is the day a court decision becomes final. A lawyer who dies gets no court decision (only a missing person declared dead does), and the unworthiness of čl. 7 st. 3 is assessed by the bar, not by a court. The second sentence, on the day the bar's decision is final, is for 'all other cases' and so leaves these out. Practical weight lies in item g): the bar finds a lawyer unworthy for earlier activity, and no provision says when practice must stop. Doubts: (1) čl. 7 st. 3 may concern applicants only ('osobi podnosioca zahtjeva'), though čl. 42 st. 1 tač. g refers to čl. 7 whole; (2) for death the day of death is meant beyond doubt. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "found_in": "MH-1642",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "the day on which the right to practise ends in the cases of čl. 42 st. 1 tač. c, g and h",
+    "domain_norm": 1,
+    "situation": "The bar finds that a registered lawyer is unworthy because of earlier activity outside the judiciary and administration (čl. 7 st. 3). There is no criminal conviction and no court decision.",
+    "searched": [
+      "Zakon o advokaturi čl. 7, 10, 42 to 46",
+      "Zakon o advokaturi čl. 47 to 49: a temporary ban (čl. 47 st. 2 tač. c) can stop the practice meanwhile but does not end the right",
+      "Zakon o advokaturi čl. 120, 121",
+      "Zakon o upravnom postupku čl. 227, 228 (subsidiary): when a decision can be enforced, not when the right ends"
+    ],
+    "not_discretion": "Čl. 42 st. 4 speaks of these items by name and leaves no choice; its residual sentence covers only the other items."
+  }
+}

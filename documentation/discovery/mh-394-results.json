@@ -13102,6 +13102,153 @@
       "known": []
     },
     {
+      "id": "fbih-zadv-114",
+      "title": "FBiH Zakon o advokaturi čl. 114 st. 5 and čl. 119 st. 2: disciplinary fines by person and gravity of the breach",
+      "module": "BihLaw.Discovery.FbihZadv114",
+      "rules": 4,
+      "features": [
+        {
+          "field": "lawyer",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 5"
+        },
+        {
+          "field": "grave",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 5"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zadv-73",
+      "title": "FBiH Zakon o advokaturi čl. 43, 73, 86 and 99: which bar association decides that a lawyer, legal associate or trainee is deleted",
+      "module": "BihLaw.Discovery.FbihZadv73",
+      "rules": 4,
+      "features": [
+        {
+          "field": "status",
+          "kind": "enum",
+          "values": [
+            "lawyer",
+            "associate",
+            "trainee"
+          ],
+          "article": "čl. 99 st. 1 tač. d"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 42 st. 6",
+          "status": "unsupported",
+          "why": "a reference 'shodno': whether the deletion by the regional bar association (st. 3) carries over to associates is a question of interpretation; read by hand"
+        },
+        {
+          "article": "čl. 43 st. 2",
+          "status": "unsupported",
+          "why": "a power in default of the regional body, an exception by its own words"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 99 st. 1 tač. d",
+                "čl. 73 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "status": "associate"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 73 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "status": "lawyer"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2752",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 99 st. 1 tač. d",
+                "čl. 86 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "status": "trainee"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 86 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "status": "lawyer"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zdm-56",
       "title": "FBiH law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
       "module": "BihLaw.Discovery.FbihZdm56",

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2757",
+  "title": "Lawyer prevented from working by a sudden event other than illness or care: the request for temporary cessation is due 30 days before it begins (FBiH Zakon o advokaturi čl. 45 st. 2 with st. 1 tač. a)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 45 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "Advokat je dužan najkasnije 30 dana prije početka korištenja prava iz stava (1) tačka a) ovog člana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 45 st. 1 tač. a",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "radi stručnog usavršavanja ili drugih opravdanih razloga i za vrijeme privremene spriječenosti, dok traju ti razlozi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o advokaturi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/25",
+      "article": "čl. 45 st. 5",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf",
+      "quote": "Ako advokat ne postupi u skladu s obavezom iz stava (2) ovog člana, regionalna komora će po službenoj dužnosti donijeti rješenje o njegovom brisanju iz Imenika advokata."
+    }
+  ],
+  "explanation": "Who: lawyers who suddenly cannot work. 'Privremena spriječenost' stands in both items of čl. 45 st. 1. For the causes of item b) (illness, maternity leave, care) the request may follow within 30 days. For any other cause item a) applies, and the request is due 30 days before the right is used, though a sudden event is not known 30 days ahead; who misses the period is deleted from the Register (st. 5). Doubts: (1) the period runs to the beginning of the use of the right, not of the impediment: the lawyer can apply at once and use the right from the 31st day; then the duty can be met, and only an impediment shorter than 30 days, or its first 30 days, stay without the right; the certify session should reject the finding if it takes that reading; (2) the list in item b) may be read as examples, so that every sudden impediment falls under it. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "found_in": "MH-1642",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A flood on 1 June cuts a lawyer off from the office and the courts for six weeks. The lawyer uses the right to temporary cessation 'za vrijeme privremene spriječenosti' from that day.",
+    "why_impossible": "The request was due on 2 May at the latest, when nothing was known of the impediment; every request after the event is late, and čl. 45 st. 2 allows a later one only for the causes of item b)."
+  }
+}
