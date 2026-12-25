@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1502 · BIH-1672 and BIH-1673 (public health institute's and chamber's opinions on founding a pharmacy, FBiH rulebook 44/12 against the health care law) cross-checked and certified.
 - 2026-12-25 · MH-1504 · Cross-check: BIH-1674 (records in a pharmacy depot), BIH-1677 (doctor as owner of a pharmacy selling medical devices) and BIH-1678 (retail trade in unregistered medical devices) certified; the blind second formalizations prove all three.
 - 2026-12-25 · MH-1500 · BIH-1664 cross-checked and certified (FBiH pay law čl. 5 st. 3 vs čl. 59 st. 2: the salary base a canton sets without an agreement)
 - 2026-12-25 · MH-1499 · BIH-1658 to BIH-1662 (Srednjobosanski kanton, assessing teachers and preschool staff) cross-checked and certified; the rulebook's čl. 4 conditions added to the first module of BIH-1660
