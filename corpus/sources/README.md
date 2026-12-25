@@ -239,3 +239,4 @@ Every section of the source records in this directory and the files that hold it
 | Administrative disputes law (MH-1778) | `state--courts-and-officials` |
 | Conflict of interest law (MH-1779) | `state--courts-and-officials` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state--courts-and-officials` |
+| Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794) | `state--courts-and-officials` |

@@ -87,7 +87,7 @@ Part of `corpus/sources/state.md`, which names the other parts; moved here word 
 | Text | Where | Use |
 |---|---|---|
 | Pravilnik o sukobu interesa članova VSTV-a BiH 61/14 (5. 8. 2014) | sluzbenilist.ba `/page/akt/bz2B4QZtvrs=`; the free PDF of the issue prints the same | **Repealed, not ingested** |
-| Poslovnik VSTV-a BiH, Odjeljak J and K (čl. 32i–32z): 35/21 (11. 6. 2021), 68/21 (9. 11. 2021), 27/24 (19. 4. 2024) | `/page/akt/XO21E1tq96Y=`, `Ot5uMVggztz5k76kjn45hKSw=`, `T1oquRXW7ps=` | **Ingested** as an excerpt, `scripts/corpus/state_judicial_council_rules.py` |
+| Poslovnik VSTV-a BiH, Odjeljak J and K (čl. 32i–32z): 35/21 (11. 6. 2021), 68/21 (9. 11. 2021), 27/24 (19. 4. 2024) | `/page/akt/XO21E1tq96Y=`, `Ot5uMVggztz5k76kjn45hKSw=`, `T1oquRXW7ps=` | **Ingested**, `scripts/corpus/state_judicial_council_rules.py`; the rest of the act in the section below |
 | Poslovnik, 'Prečišćeni tekst', September 2026 (55/13 to 66/26) | the Council's site vstv.pravosudje.ba, 'Propisi → Poslovnik VSTV-a BiH' (article 91980), file `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/171229` | Compared line by line |
 
 - **61/14 is not in force.** 35/21 čl. 53 ended it (and the rulebook on the election of members) when 35/21 entered into force, eight days after 11. 6. 2021 (čl. 54). No act
@@ -95,10 +95,25 @@ Part of `corpus/sources/state.md`, which names the other parts; moved here word 
   of that body's later acts too.
 - **What replaced it**: čl. 32o to 32z of the Poslovnik. After the law got its own definition (čl. 10a, 63/23), 27/24 rewrote čl. 32r, 32s and 32t.
 - **The Council's consolidated text** is an old Word file whose paragraph and item numbers are Word list numbers: read it with `doc_text.py --lists`. It has all articles
-  (čl. 1 to 121) and is the way to ingest the rest of the Poslovnik. In čl. 32i to 32z it changes single words of the gazette; the gazette's words are kept here.
+  (čl. 1 to 121); MH-1794 took čl. 33 to 121 from it. In čl. 32i to 32z it changes single words of the gazette; the gazette's words are kept here.
 - **Act lists**: 2013–2026, body VISOKO; the issues not conclusive are in `meta.json`.
-- **Seen, not ingested**: the rest of the Poslovnik; the Council's rulebook on property and interest reports 20/24 (`/page/akt/EuDaTJz30ohz4nh78h77g=`) with 57/24,
+- **Seen, not ingested**: the Council's rulebook on property and interest reports 20/24 (`/page/akt/EuDaTJz30ohz4nh78h77g=`) with 57/24,
   37/25, 14/26 (correction 20/26), 33/26 and 86/26, issued under čl. 86i of the law.
+
+## Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794)
+
+| Text | Where | Use |
+|---|---|---|
+| Poslovnik VSTV-a BiH 55/13 and its 25 amending acts and corrections to 66/26 | act pages of sluzbenilist.ba, ids in `PAGES` of the recipe and `source_urls` of `meta.json` | Čl. 1–32z: text of 35/21 with 68/21, 9/24, 27/24. Čl. 33–121: every line of the Council's text looked for in them |
+| 'Prečišćeni tekst', September 2026 | `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/171229` | Čl. 33–121 (after čl. 121 it prints the final articles of the amending acts, cut) |
+
+- **35/21 čl. 50 wrote Poglavlje I anew**, so no act before it is needed for čl. 3 to 32z.
+- **The Council's text is not safe in Poglavlje I.** It changes many single words, and in čl. 10 st. 2 c. the meaning ('potpredsjednika' for 'predsjednika', 27/24 čl. 4).
+  The differing lines are in `scripts/corpus/state_judicial_council_rules.json` (`consolidated_differs`); lines that no single act page prints whole are in `composed`.
+- **96/13** moves the date of čl. 120 st. 1 and 121 st. 2 to 'do 01.05.2014. godine'; the Council's text missed it in čl. 120. The gazette is applied, though 'do' for 'od' looks like a slip.
+- **9/24 čl. 2** keeps čl. 4 from being applied until a new law on the Council is adopted. The Council's text prints the article without saying so.
+- **Transitional rules** on competitions announced earlier (41/18, 12/21, 26/23, 27/24, 79/25, 63/26) are only in the amending acts; `meta.json` lists them.
+- **No act after 66/26** in the act lists to December 2026; the issues not conclusive are in `meta.json`.
 
 ## Administrative disputes law (MH-1778)
 

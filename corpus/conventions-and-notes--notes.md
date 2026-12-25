@@ -16,7 +16,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
 | Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH (MH-1779) | `notes/state.md` |
 | Zakon o zaštiti ličnih podataka (MH-1424) | `notes/state.md` |
-| Poslovnik Visokog sudskog i tužilačkog vijeća BiH, čl. 32i–32z (MH-1790) | `notes/state.md` |
+| Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state.md` |
 | Zakon o upravnim sporovima BiH (MH-1778) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |

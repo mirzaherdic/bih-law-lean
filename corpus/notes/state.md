@@ -204,17 +204,20 @@ Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
 - **Addressees**: `controller (kontrolor podataka)`, `controller (kontrolor podataka) or processor (obrađivač)`, `data subject (nosilac podataka)`, `legislators`. A ground of processing is a
   `permission`, the rule that there must be one a `prohibition`.
 
-## Poslovnik Visokog sudskog i tužilačkog vijeća BiH, čl. 32i–32z (MH-1790)
+## Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794)
 
 Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
 
-- **Excerpt**: Odjeljak J (rights, duties, removal, suspension of members) and K (conflict of interest, recusal). A reference to another article of the Poslovnik (čl. 32e, 76,
-  Poglavlje IV) has no text in `corpus/`; do not build a finding on it.
+- **Whole act, norms for čl. 1–67** (`norms_partial`): Poglavlje I (the Council's organisation) and II (competitions, interviews, scoring, appointment). Čl. 68–121 are text only.
+- **Čl. 4 is not applied** until a new law on the Council is adopted (9/24 čl. 2); its norms have that condition. No finding on it as law in force.
+- **Čl. 121 st. 2** says Poglavlje II and III apply 'do' (until) 1. 5. 2014 since 96/13; later acts amend both as law in force. Read as 'od'; do not build a finding on it.
+- **Competitions**: which version governs one depends on when it was announced (transitional rules in the notes of `meta.json`).
 - **Never use the Pravilnik o sukobu interesa članova 61/14**: ended in June 2021 (35/21 čl. 53). Čl. 10 st. 2 and čl. 10a st. 3 of the law send to a 'Pravilnik Vijeća'; the rules are in
   this Poslovnik.
-- **'Zakon' is the law on the Council**, always. 'Komisija' is the special commission of čl. 6a of that law (čl. 32k st. 2), not a standing or interview commission.
+- **'Zakon' is the law on the Council**, always. 'Komisija' in čl. 32k–32n is the special commission of čl. 6a of that law (čl. 32k st. 2), in čl. 41–59 the interview commission.
+- **Unnamed bodies.** Many sentences are passive ('objavljuje se', 'dostavlja se'): the addressee says '(not named)'. Points tables (čl. 54a–54e, 59a) have one norm per item, `points`, `points_max` or `points_min`.
 - **Versions.** Čl. 32k to 32o and 32r to 32t stand in the wording of 27/24 (in force about 27. 4. 2024), čl. 32v and 32z in that of 68/21. The čl. 32o of 35/21 was another article.
-- **Norms**: all 14 articles, every paragraph and list item. Addressees as in the law on the Council (MH-1431), and `special commission for the removal of a member of the Council (Komisija)`.
+- **Norms**: every paragraph and list item. Addressees as in the law on the Council (MH-1431), and `special commission for the removal of a member of the Council (Komisija)`.
 - **Leads, not findings** (read at extraction, not searched; MH-1780 takes them):
   - čl. 32i st. 1 tač. c gives members the right to abstain, within the limits of 'čl. 14 stav (4)' of the law; čl. 14 of the law has three paragraphs and st. 3 forbids abstaining;
   - čl. 32j st. 5 cites 'stava (1) tačka d)', the duties are in st. 2 (LINT-00254); čl. 32l st. 2 says 'izuzeće' for 'razrješenje'; čl. 32o st. 7 publishes the decisions of st. 4 and 5, not the
@@ -222,6 +225,14 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 32s st. 1 tač. a, b and e with čl. 10a st. 1 of the law: which relatives, and whether a relative's application falls under tač. a or b of the law;
   - čl. 32t st. 1 tač. a leaves out the situations that end the term; čl. 6 st. 1 tač. d of the law ends it for all of čl. 10a st. 1 tač. a, čl. 10a st. 2 only when the member applies;
   - čl. 32u st. 4 lets the Council ask a member with a 'minimal' conflict of interest to go on; čl. 32t st. 1 excludes a member in any conflict, čl. 57a tač. e of the law punishes not asking for recusal.
+- **Leads in čl. 1–67, not findings** (read at extraction, for the candidate search filed by MH-1794):
+  - čl. 61 st. 2: the condition for appointing another candidate breaks off after 83/23 čl. 22; no text says what the candidates must be;
+  - čl. 54e st. 12 sends to 'st. (1) do (9) tačka a)', but st. 1 has no items; čl. 49 st. 7 still cites the deleted st. 6 tač. a; čl. 30 st. 7 sends to st. 5 for an introduction that is in st. 3;
+  - čl. 46 st. 6 and 8: 'Kandidati' must deliver a programme of work or be excluded; only candidates for leading posts have one (st. 5);
+  - čl. 61b st. 1 (three candidates) with st. 2 (fewer than three applied), and čl. 61b st. 11 and 12 on what the Council votes on then;
+  - čl. 62b sends only to st. 2 and 3 of čl. 59b, čl. 60 st. 2 and 62c also to st. 4 (minimum success);
+  - čl. 10 st. 2 (president elected at most 'dva puta uzastopno') and čl. 11, 12 with the law on the Council čl. 11; čl. 31 st. 2 (votes by e-mail and telephone) with čl. 14 of the law (quorum of members present);
+  - čl. 65 st. 4 names a 'stalna komisija … nadležna za pitanja pravosudne uprave' that čl. 17 st. 1 does not list.
 
 ## Zakon o upravnim sporovima BiH (MH-1778)
 

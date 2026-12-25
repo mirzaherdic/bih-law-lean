@@ -6,39 +6,56 @@
   "source_urls": [
     "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
     "https://www.sluzbenilist.ba/page/akt/Ot5uMVggztz5k76kjn45hKSw=",
+    "https://www.sluzbenilist.ba/page/akt/d9DUvBBtkGY=",
     "https://www.sluzbenilist.ba/page/akt/T1oquRXW7ps=",
+    "https://www.sluzbenilist.ba/page/akt/ASWhGykavck=",
+    "https://www.sluzbenilist.ba/page/akt/Qe15523TSohz4nh78h770=",
+    "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77S13t02fnMQ=",
+    "https://www.sluzbenilist.ba/page/akt/0P2uW094tEA=",
+    "https://www.sluzbenilist.ba/page/akt/3bHsFZCPevE=",
+    "https://www.sluzbenilist.ba/page/akt/YLzGnJqSKohz4nh78h77I=",
+    "https://www.sluzbenilist.ba/page/akt/uccQ8gF1Yohz4nh78h77I=",
+    "https://www.sluzbenilist.ba/page/akt/WNUuYGa8xqY=",
+    "https://www.sluzbenilist.ba/page/akt/alaeoM8NC9g=",
+    "https://www.sluzbenilist.ba/page/akt/enkfNFgztz5k76kjn45hohz4nh78h77vEI=",
+    "https://www.sluzbenilist.ba/page/akt/hfJH2ohz4nh78h77nlneg=",
+    "https://www.sluzbenilist.ba/page/akt/F4GWZBNidLA=",
+    "https://www.sluzbenilist.ba/page/akt/Fj8CfljA6Ks=",
+    "https://www.sluzbenilist.ba/page/akt/AP0EqkIkQJM=",
+    "https://www.sluzbenilist.ba/page/akt/aae9VqRElTs=",
+    "https://www.sluzbenilist.ba/page/akt/x3DUCxofWoc=",
+    "https://www.sluzbenilist.ba/page/akt/hM8xRxT4TeQ=",
+    "https://www.sluzbenilist.ba/page/akt/AMCtNUzGZcg=",
+    "https://www.sluzbenilist.ba/page/akt/KnuWYohz4nh78h77gpj9A=",
+    "https://www.sluzbenilist.ba/page/akt/w74OHrU5jNg=",
+    "https://www.sluzbenilist.ba/page/akt/giWQT60oFaY=",
+    "https://www.sluzbenilist.ba/page/akt/bq6hPHfyxBw=",
+    "https://www.sluzbenilist.ba/page/akt/uSkEcVgztz5k76kjn45hg6lI=",
     "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/171229"
   ],
-  "fetched_at": "2026-12-25T08:46:39Z",
+  "fetched_at": "2026-12-25T09:33:15Z",
   "consolidated": false,
-  "articles": 14,
+  "articles": 200,
   "notes": [
-    "Rules of procedure of the High Judicial and Prosecutorial Council under čl. 16 of the law on the Council. Excerpt: only Odjeljak J (Prava, dužnosti i odgovornost članova Vijeća, čl. 32i to 32o) and Odjeljak K (Sprečavanje sukoba interesa i izuzeće, čl. 32p to 32z) of Poglavlje I (MH-1790).",
-    "These sections took the place of the Pravilnik o sukobu interesa članova Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine (Službeni glasnik BiH 61/14, act page bz2B4QZtvrs= of sluzbenilist.ba), which 35/21 čl. 53 ended when 35/21 entered into force, eight days after its publication on 11. 6. 2021 (čl. 54).",
-    "Text: 35/21 čl. 50, which inserted čl. 32a to 32z, with 68/21 (9. 11. 2021) and 27/24 (19. 4. 2024) applied; all three from their act pages. sluzbenilist.ba says of them that the act 'nije unešen na bosanskom jeziku'; the Latin text it shows is the one taken (its wording is Bosnian).",
+    "Rules of procedure of the High Judicial and Prosecutorial Council under čl. 16 of the law on the Council. MH-1790 ingested čl. 32i to 32z, MH-1794 the rest.",
+    "Text of čl. 1 to 32z (Poglavlje I): 35/21, which wrote the chapter anew, with 68/21, 9/24 and 27/24 applied from their act pages. sluzbenilist.ba says of the act pages that the act 'nije unešen na bosanskom jeziku'; the Latin text it shows is the one taken (its wording is Bosnian).",
+    "Text of čl. 33 to 121: the consolidated text the Council posts on its site ('Prečišćeni tekst', September 2026, 55/13 to 66/26, the last of source_urls, an old Word file; without the final articles of the amending acts it prints after čl. 121). Each line was looked for in the act pages of all 26 issues; lines an act changed by words or renumbered ('composed' in scripts/corpus/state_judicial_council_rules.json) were read against that act's instructions (MH-1794).",
+    "The Council's text differs from the gazette in Poglavlje I in many single words ('sa' for 's', 'pol' for 'spol', 'internet stranica' for 'web-stranica'; 'consolidated_differs' in the same file); the gazette's words are kept. One difference changes the meaning: čl. 10 st. 2 c., added by 27/24 čl. 4, says 's mjesta predsjednika Vijeća na mjesto člana Vijeća'; the Council's text prints 'potpredsjednika'.",
+    "Put right in the Council's text of čl. 33 to 121 (FIXES in the recipe): paragraph numbers (4) and (5) of čl. 56, which its Word lists print as (1) and (2); a doubled or stray full stop in čl. 61 st. 2 and 61b st. 1 and 2, which come from the instructions of 83/23; line breaks, commas and quotation marks. The table of čl. 56 st. 2 is written in rows; the formula of st. 3, an image in the gazette, is read from the Council's text, where it is a fraction: (GgrB – DgrB) over (GgrO – DgrO).",
+    "96/13 čl. 1 replaced '01.12.2013. godine' by 'do 01.05.2014. godine' in čl. 120 st. 1 and čl. 121 st. 2. The Council's text did not change čl. 120. Applied in both as the gazette says, so that čl. 121 st. 2 now reads that Poglavlje II and III 'primjenjivat će se do 01.05.2014. godine', where 'od' stood before; later acts amend both chapters as law in force, up to 63/26.",
+    "Čl. 4 (9/24) is not applied: by 9/24 čl. 2 st. 1 'Član 4. Poslovnika neće se primjenjivati do donošenja novog zakona o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine'; until then the existing distribution of nationality and sex by electoral bases stays (st. 2).",
+    "Transitional provisions of the amending acts, not in articles.jsonl: competitions announced before an act entered into force follow the earlier rules (41/18 čl. 24, 12/21 čl. 12, 26/23 čl. 35, 63/26 čl. 22 st. 1); in later ones the results of interviews held under earlier rules are annulled, an exception from čl. 49 st. 2 and 3 (26/23 čl. 35, 79/25 čl. 2, 63/26 čl. 22 st. 2; for legal associates 27/24 čl. 67). 63/26 was published on 28. 8. 2026 and entered into force eight days later (čl. 23).",
+    "Deleted articles are kept as '(brisano)' with their last title: čl. 4a, 4b, 4c, 6a, 6b, 7a, 16a, 16b, 23a (35/21), 42 (46/14), 43 and 55 (26/23), 105 and 114 (27/24), 52 (63/26). 27/24 čl. 3 deletes a čl. 9a, which 35/21 had not kept.",
     "68/21 čl. 4 and 5 (čl. 32r, 32s) are not in the edit list: 27/24 čl. 15 and 16 replaced both articles as a whole. 27/24 čl. 14 deleted the čl. 32o of 35/21 (the definition of a conflict of interest, now čl. 10a of the law) and čl. 13 put another čl. 32o in Odjeljak J. There is no čl. 32q.",
-    "Compared with the consolidated text the Council posts on its site ('Prečišćeni tekst', September 2026, 55/13 to 66/26, the last of source_urls, an old Word file): same articles, paragraphs and items; it has other words in a few lines (CONSOLIDATED_DIFFERS in the recipe), none of which changes the meaning. The gazette's words are kept. By that text and the act pages read, no act after 27/24 changed these articles.",
-    "Kept as printed: 'iz stava (1) tačka d) ovog člana' (čl. 32j st. 5; the duties are listed in st. 2); 'razlozima za izuzeće' (čl. 32l st. 2, where the other paragraphs say 'razrješenje'); 'Odluke iz st. (4) i (5)' (čl. 32o st. 7; the decision changing a suspension is in st. 6).",
+    "Čl. 32o to 32z took the place of the Pravilnik o sukobu interesa članova Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine (Službeni glasnik BiH 61/14), which 35/21 čl. 53 ended when 35/21 entered into force, eight days after its publication on 11. 6. 2021 (čl. 54).",
+    "Kept as printed: 'iz stava (1) tačka d) ovog člana' (čl. 32j st. 5; the duties are listed in st. 2); 'razlozima za izuzeće' (čl. 32l st. 2, where the other paragraphs say 'razrješenje'); 'Odluke iz st. (4) i (5)' (čl. 32o st. 7; the decision changing a suspension is in st. 6); čl. 61 st. 2, whose condition breaks off after 83/23 čl. 22 ('ukoliko između kandidata koji mogu biti predloženi za imenovanja u skladu sa članom 59b. st. (2), (3) i (4).').",
     "Amending acts looked for in the act lists of Službeni glasnik BiH 2013 to 2026 (gazette_toc.py --gazette bih, body VISOKO, 2026-12-25). Issues whose list was not conclusive: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5. The Council's consolidated text lists the same acts as found here.",
-    "The title of Poglavlje I in 'part' is taken from the Council's consolidated text; 35/21 čl. 50 names the chapter by number.",
-    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 68/21 čl. 6: replace čl. 32u; 68/21 čl. 7: replace čl. 32v; 68/21 čl. 8: replace čl. 32z; 68/21 čl. 8: replace_paragraph čl. 32z; 68/21 čl. 8: insert_paragraph čl. 32z; 68/21 čl. 8: replace čl. 32z; 68/21 čl. 8: insert_paragraph čl. 32z; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 8: insert_paragraph čl. 32j; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 9: replace čl. 32k; 27/24 čl. 9: replace_article čl. 32k; 27/24 čl. 10: replace čl. 32l; 27/24 čl. 10: replace_article čl. 32l; 27/24 čl. 11: replace čl. 32m; 27/24 čl. 11: replace_article čl. 32m; 27/24 čl. 12: replace čl. 32n; 27/24 čl. 12: replace_article čl. 32n; 27/24 čl. 14: delete_article čl. 32o; 27/24 čl. 13: insert_article čl. 32o; 27/24 čl. 15: replace čl. 32r; 27/24 čl. 15: replace_article čl. 32r; 27/24 čl. 16: replace čl. 32s; 27/24 čl. 16: replace_article čl. 32s; 27/24 čl. 17: replace_article čl. 32t; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: insert_paragraph čl. 32u; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: replace čl. 32u."
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 68/21 čl. 1: replace čl. 32; 68/21 čl. 1: replace_paragraph čl. 32; 68/21 čl. 1: insert_paragraph čl. 32; 68/21 čl. 2: delete_paragraph čl. 32d; 68/21 čl. 2: replace čl. 32d; 68/21 čl. 3: replace čl. 32f; 68/21 čl. 3: replace_article čl. 32f; 68/21 čl. 6: replace čl. 32u; 68/21 čl. 7: replace čl. 32v; 68/21 čl. 8: replace čl. 32z; 68/21 čl. 8: replace_paragraph čl. 32z; 68/21 čl. 8: insert_paragraph čl. 32z; 68/21 čl. 8: replace čl. 32z; 68/21 čl. 8: insert_paragraph čl. 32z; 9/24 čl. 1: replace_article čl. 4; 27/24 čl. 1: replace_article čl. 5; 27/24 čl. 2: replace_article čl. 9; 27/24 čl. 4: replace čl. 10; 27/24 čl. 5: replace čl. 11; 27/24 čl. 6: insert_article čl. 11a; 27/24 čl. 7: replace čl. 32f; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 8: insert_paragraph čl. 32j; 27/24 čl. 8: replace čl. 32j; 27/24 čl. 9: replace čl. 32k; 27/24 čl. 9: replace_article čl. 32k; 27/24 čl. 10: replace čl. 32l; 27/24 čl. 10: replace_article čl. 32l; 27/24 čl. 11: replace čl. 32m; 27/24 čl. 11: replace_article čl. 32m; 27/24 čl. 12: replace čl. 32n; 27/24 čl. 12: replace_article čl. 32n; 27/24 čl. 14: delete_article čl. 32o; 27/24 čl. 13: insert_article čl. 32o; 27/24 čl. 15: replace čl. 32r; 27/24 čl. 15: replace_article čl. 32r; 27/24 čl. 16: replace čl. 32s; 27/24 čl. 16: replace_article čl. 32s; 27/24 čl. 17: replace_article čl. 32t; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: insert_paragraph čl. 32u; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: replace čl. 32u; 27/24 čl. 18: replace čl. 32u."
   ],
+  "norms_partial": "MH-1794: norms extracted for čl. 1 to 67 (Poglavlje I and II, with čl. 32i to 32z from MH-1790). Poglavlje III to VII (čl. 68 to 121: legal associates, disciplinary liability and procedure, incompatibility and immunity, the end of the term, final provisions) are ingested and not extracted.",
   "published": {
     "issue": "55/13",
     "date": "2013-07-15",
     "source": "act list of Službeni glasnik BiH 55/13 on sluzbenilist.ba (gazette_toc.py, MH-1790)"
-  },
-  "excerpt": {
-    "chapters": [
-      "POGLAVLJE I – ORGANIZACIJA I NAČIN RADA VIJEĆA / Odjeljak J. Prava, dužnosti i odgovornost članova Vijeća",
-      "POGLAVLJE I – ORGANIZACIJA I NAČIN RADA VIJEĆA / Odjeljak K. Sprečavanje sukoba interesa i izuzeće"
-    ],
-    "left_out": [
-      [
-        1,
-        121
-      ]
-    ],
-    "note": "Only Odjeljak J and K of Poglavlje I (čl. 32i to 32z) are ingested, the rules on the duties, removal, conflict of interest and recusal of members of the Council. The other articles, čl. 1 to 32h and 33 to 121 (with any lettered article), are not."
   }
 }
