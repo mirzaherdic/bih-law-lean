@@ -1756,9 +1756,13 @@ import BihLaw.Findings.Bih1524
 import BihLaw.Findings.Bih1526
 import BihLaw.Findings.Bih1527
 import BihLaw.Findings.Bih1528
+import BihLaw.Findings.Bih1528CrossCheck
 import BihLaw.Findings.Bih1529
+import BihLaw.Findings.Bih1529CrossCheck
 import BihLaw.Findings.Bih1530
+import BihLaw.Findings.Bih1530CrossCheck
 import BihLaw.Findings.Bih1531
+import BihLaw.Findings.Bih1531CrossCheck
 import BihLaw.Findings.Bih1532
 import BihLaw.Findings.Bih1533
 import BihLaw.Findings.Bih1534
