@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1714 · Norms of the state law on the Agency for identification documents (56/08) extracted: 161 norms, every paragraph and item linked; leads in corpus/notes/state.md
 - 2026-12-25 · MH-1391 · BIH-1894, 1895, 1896, 1897, 1898 proved (candidate, awaiting cross-check): refugees' travel document through an authorised person, in the last three months of the card, once proceedings on the status have started and after a seizure; appeal body for refugees and stateless persons. Asylum law čl. 78 st. 2 read as a right, čl. 75 'može izdati' as naming who issues
 - 2026-12-25 · MH-1390 · BIH-1890, 1891, 1892, 1893 proved: stateless persons' travel document refused with the court's consent, once cancellation of residence has started and by the time left of the residence; certificate of identity some applicants never get
 - 2026-12-25 · MH-1374 · Certify (MH-1367 batch): BIH-1873 (acting director of a kindergarten, a year vs six months) and BIH-1875 (name only in the Latin script) proved for Zapadnohercegovački kanton; BIH-1872 (start of work) and BIH-1874 (dispute against the Government's ruling) rejected

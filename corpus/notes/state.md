@@ -343,3 +343,23 @@ Acts: `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i
   čl. 17 st. 9 (an annual report of st. 6 and 7, which are on quarterly ones), čl. 28 st. 7 (čl. 19 st. 3).
 - **Garbled condition**: čl. 19 st. 5 ('osim ako … i ako bi se … onemogućilo') read literally lifts the restriction where publication does harm.
 - **Pairs compared and dropped**: `documentation/leads/mh-1278-freedom-of-information.md`.
+
+## Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH (MH-1714)
+
+Acts: `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine`
+
+- **Norms**: all 26 articles, every paragraph and list item. The text is the Agency's copy, not compared with the gazette.
+- **Passive clauses**: čl. 9 st. 3 tač. g (who informs the minister) and čl. 22 st. 1 (who completes the appointment) name no one; the norms say from where the addressee is taken.
+- **Leads, not findings** (read at extraction, not searched):
+  - access: čl. 9 st. 1 has the Agency allow 'nesmetan pristup, prijenos i razmjenu podataka' between competent authorities, st. 3 transfers data only on a request that meets its rules,
+    and lets the director refuse or stop a transfer; st. 3 may simply be the special rule;
+  - price of travel documents: čl. 4 st. 3 (the Council of Ministers, on the Agency's proposal) agrees with čl. 28 st. 4 of the Zakon o putnim ispravama, not with its st. 5 (the Ministry of
+    Civil Affairs defines the prices by a special act); see also the lead in the notes on that law;
+  - standards of the Centre: čl. 5 st. 4 gives them, with 'sva druga pitanja značajna za funkcioniranje Centra', to the Council of Ministers on the director's proposal, čl. 23 st. 3 tač. d to the
+    director alone, without consent;
+  - rules of data exchange: čl. 21 tač. e (decision of the Council of Ministers), čl. 23 st. 2 tač. b (rulebook of the director with its consent), čl. 9 st. 2 (the Agency's technical and operational rules);
+  - content of the registers: čl. 21 tač. b (special decision) and čl. 23 st. 1 tač. b (rulebook), both of the Council of Ministers;
+  - rulebook on internal organisation: čl. 19 st. 2 tač. a has the director propose it to the Council of Ministers, čl. 23 st. 2 tač. a has the director adopt it with the Council's consent;
+  - inventory of equipment: čl. 23 st. 1 tač. c (on the director's proposal), čl. 24 st. 3 (also with the prior consent of two ministers); čl. 24 st. 1 gives the Agency all property of the
+    Directorate, st. 2 gives part of the equipment to the authorities that use it;
+  - data protection rules: čl. 11 st. 3 and čl. 23 st. 1 tač. a (the Council of Ministers) against čl. 6 and čl. 40 st. 3 of the Zakon o ličnoj karti (the Agency).

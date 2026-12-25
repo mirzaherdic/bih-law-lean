@@ -199,7 +199,7 @@ every line was found in the free PDF of the whole issue.
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| state | Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine | 56/08 | IDDEEA's PDF, linked from `https://www.iddeea.gov.ba/bs/zakonodavsvo/` (not from its page of laws): `wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf` | **Ingested** (26 articles), norms not extracted |
+| state | Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine | 56/08 | IDDEEA's PDF, linked from `https://www.iddeea.gov.ba/bs/zakonodavsvo/` (not from its page of laws): `wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf` | **Ingested** (26 articles, 161 norms) |
 | state | Pravilnik o načinu pristupa evidencijama i razmjeni podataka (the Agency's director; čl. 23 st. 2 tač. b) | 35/09, amended 55/15 | IDDEEA's PDFs (`…/WEB/POCETNA/Razmjena%20podataka/`) | Not ingested; 35/09 opened |
 | state | Pravilnik o sadržaju i načinu vođenja evidencija (Council of Ministers; čl. 21, 23 st. 1 tač. b) | 55/15 amends it | found by a web search only | Not ingested, not opened |
 

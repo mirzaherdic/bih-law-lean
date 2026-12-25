@@ -87,3 +87,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `obligation`, a waiver a `permission`. The data a record holds are one `definition` that lists each datum. `refs` name the Law's articles by the numbers of
   22/16. Value keys: `min_language_level`, `period_from`, `period_to`, `in_force_days`.
   The Uputstvo on the central record (MH-1428) uses the same words, `citizen (državljanin)` for the rights to one's data, and `in_force_days` 0 for the day of publication.
+
+- Agency for identification documents (MH-1714, the state law 56/08) adds: `source authority (izvorni organ)`, `receiving authority (prijemni organ)`, `authority submitting
+  the request (organ koji podnosi zahtjev)`, `director of the Agency`, `deputy director of the Agency`. `evidencija` is 'register', `centralna evidencija` 'central register'.
+  A task, document or register of the Agency is one `competence` per list item; each ground on which data are transferred is a `permission` of the authority that asks.
+  Value keys: `retention_years`, `min_experience_years`, `term_years`, `imprisonment_months_exceeding`, `in_force_days`.
