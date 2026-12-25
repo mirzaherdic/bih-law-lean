@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1703 · Cross-checked BIH-1850 and BIH-1853: both certified; end of the 30-day period on a non-working day added to the first module of BIH-1850
 - 2026-12-25 · MH-1700 · BIH-1835, 1836, 1840 and 1842 (FBiH instruction on keeping registers against the law on registers) certified after the blind cross-check. Two dropped conditions were added to first modules: tač. 47 covers only the mistakes of čl. 46 (BIH-1835); a name is for the registry service only if miscopied from an authority's act, a religious register or one of births (BIH-1842, čl. 47 st. 4).
 - 2026-12-25 · MH-1701 · Cross-check of BIH-1837, 1839, 1841 and 1845: all four certified; the first module of BIH-1839 completed (names differing only among registers, miscopies, deceased persons), the title of BIH-1845 narrowed to a death in the family.
 - 2026-12-25 · MH-1702 · Cross-check: BIH-1846 (conciliation council of the Federation or of the canton) and BIH-1849 (craftsman's fine from 50 KM against the floor of 100 KM) proved a second time and certified; čl. 1 st. 1 of the law on labour disputes, left out by the first modules, encoded and shown not to remove either conflict.

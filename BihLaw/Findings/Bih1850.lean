@@ -3,7 +3,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-1850: time limit for a claim against the second-instance tax ruling: 30 working days (FBiH Zakon o Poreznoj upravi čl. 78 st. 2) vs 30 days (FBiH Zakon o upravnim sporovima čl. 18 st. 2)
 
-Formalized in MH-1356.
+Formalized in MH-1356; `shift` added after the cross-check (MH-1703).
 
 * Zakon o Poreznoj upravi Federacije BiH (ZPU; 33/02 to 44/22) čl. 78 st. 1 and 2: 'Protiv rješenja drugostepenog organa, dopuštena je tužba nadležnom
   sudu u Federaciji.' 'Tužba nadležnom sudu u Federaciji podnosi se u roku od trideset (30) radnih dana od dana prijema rješenja drugostepenog
@@ -41,6 +41,9 @@ structure Claim where
   workingDays : Nat
   /-- Saturdays, Sundays and public holidays in the same time -/
   otherDays : Nat
+  /-- days by which the end of the 30-day period moves when day 30 is a holiday, a Sunday or another day the court does not work
+  (ZUS čl. 55 with čl. 324 st. 4 of the law on civil procedure); 0 when day 30 is a working day. Added in MH-1703. -/
+  shift : Nat := 0
   deriving Repr
 
 /-- Calendar days from the delivery to the claim. -/
@@ -68,16 +71,16 @@ def taxLimit (date : Nat) : Norm Claim Ruling :=
     deontic := .duty fun s c => c = .rejectsAsLate ↔ 30 < s.workingDays }
 
 /-- ZUS čl. 18 st. 2 with čl. 25 st. 1 (quoted above): every claim of a party the act was delivered to. Compliant: the claim is rejected as late exactly
-when more than 30 days have passed. -/
+when more than 30 days have passed, the end of the period moved to a working day where needed (`shift`). -/
 def generalLimit : Norm Claim Ruling :=
   { source :=
       { jurisdiction := .fbih, rank := .law, act := zusAct, gazette := "Službene novine Federacije BiH 9/05", article := "čl. 18 st. 2" }
     enacted := 20050224
     scope := fun _ => True
-    deontic := .duty fun s c => c = .rejectsAsLate ↔ 30 < s.calendarDays }
+    deontic := .duty fun s c => c = .rejectsAsLate ↔ 30 + s.shift < s.calendarDays }
 
-/-- The norms collide on every tax claim lodged after the 30th day and within 30 working days. -/
-theorem collide_of (date : Nat) (s : Claim) (ht : s.taxRuling = true) (hw : s.workingDays ≤ 30) (hc : 30 < s.calendarDays) :
+/-- The norms collide on every tax claim lodged after the 30-day period has ended and within 30 working days. -/
+theorem collide_of (date : Nat) (s : Claim) (ht : s.taxRuling = true) (hw : s.workingDays ≤ 30) (hc : 30 + s.shift < s.calendarDays) :
     Collide (taxLimit date) generalLimit s := by
   refine ⟨Norm.applies_of_no_exceptions rfl ht, Norm.applies_of_no_exceptions rfl trivial, ?_⟩
   intro c ⟨h1, h2⟩
@@ -86,7 +89,7 @@ theorem collide_of (date : Nat) (s : Claim) (ht : s.taxRuling = true) (hw : s.wo
   omega
 
 theorem more_specific (date : Nat) : MoreSpecific (taxLimit date) generalLimit :=
-  ⟨fun _ _ => trivial, ⟨false, 0, 0⟩, trivial, fun h => Bool.noConfusion h⟩
+  ⟨fun _ _ => trivial, ⟨false, 0, 0, 0⟩, trivial, fun h => Bool.noConfusion h⟩
 
 /-- The special law's own clause points to it as well. -/
 theorem express_tax (date : Nat) : PrevailsBy .express (taxLimit date) generalLimit :=
@@ -96,7 +99,7 @@ theorem express_tax (date : Nat) : PrevailsBy .express (taxLimit date) generalLi
 theorem posterior_general : PrevailsBy .posterior generalLimit (taxLimit 20020727) :=
   ⟨rfl, rfl, by decide, by decide, by decide⟩
 
-/-- Delivered on Monday 1. 6. 2026, lodged on Monday 6. 7. 2026: 35 days, of which 25 are working days. -/
+/-- Delivered on Monday 1. 6. 2026, lodged on Monday 6. 7. 2026: 35 days, of which 25 are working days. Day 30, 1. 7. 2026, is a Wednesday. -/
 def witness : Claim := { taxRuling := true, workingDays := 25, otherDays := 10 }
 
 /-- The witness in words: the Ministry's ruling refusing a tax appeal reaches the taxpayer on 1 June, and the claim is lodged on 6 July. Under ZPU čl. 78 st. 2
