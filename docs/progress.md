@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1449 · FBiH debt bylaws: BIH-2025, 2027 and 2028 proved (law 45/25 čl. 45, 52 against the guarantee rulebook 98/25); BIH-2026 (base rate is the class's own matrix rate) and BIH-2029 (lex specialis) rejected with a theorem. Cross-check filed.
 - 2026-12-25 · MH-1790 · The Council's rulebook on conflicts of interest of its members (61/14) was repealed in 2021 (35/21 čl. 53) and is not ingested; the rules that replaced it, čl. 32i to 32z of the Council's Poslovnik (35/21, 68/21, 27/24), are: 14 articles, 109 norms, full coverage, LINT-00254. The rest of the Poslovnik and the rulebook on property reports (20/24) filed
 - 2026-12-25 · MH-1448 · Cross-check: BIH-1582, 1584, 1587, 1588 certified (Zapadnohercegovački kanton budget laws; BIH-1582 conditional on the open term 'od posebnog značaja'; exception of čl. 46 added to its cross-check)
 - 2026-12-25 · MH-1450 · Cross-checked and certified BIH-1589 (Tuzlanski kanton) and BIH-1590 (Unsko-sanski kanton): shortened procedure for amending a planning document vs FBiH law on spatial planning čl. 23 st. 5; both conditional on the open term

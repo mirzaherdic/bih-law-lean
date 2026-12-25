@@ -34,7 +34,11 @@
       "quote": "U slučaju potrebe, nadležni organ izdavaoca garancije može angažovati nezavisne stručnjake, revizore ili druge vanjske savjetnike radi dodatne procjene rizika"
     }
   ],
-  "explanation": "Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Doubt for the certify session: the rulebook's čl. 6 st. 4 refers to čl. 45 st. 5 of the law, so its silence in čl. 7 may be read as leaving čl. 45 st. 9 to apply directly; and informing within 90 days would meet both. Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "explanation": "Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Proved in MH-1449. The Ministry could meet both by informing within 90 days; the conflict is that the rulebook makes unlawful what the law allows. Čl. 6 st. 4 of the rulebook refers to čl. 45 st. 5 of the law (engaging the adviser), not to st. 9 (the time). If its silence were read as taking over st. 9, nothing would collide (no_conflict_if_taken_over). Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
   "found_in": "MH-1112",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2028",
+    "theorem": "BihLaw.Findings.Bih2028.conflict"
+  }
 }
