@@ -30,6 +30,8 @@ Modelling choices.
 * The situation is one decision on an employee's rights, duties or liability; the conduct is whether the head applies ZN to it.
 * Čl. 1 states ZN's field; read with čl. 15 st. 1 it binds the head to decide by ZN on the questions ZN regulates.
 * Čl. 62 names 49/05; 103/21 amended that law and made no new one, so it is read as covering the law as amended.
+* Pay and allowances: the federal pay law (45/10, čl. 69) ended the application of ZN's provisions on them, so ZN does not ask the head
+  to apply them. An exception to the federal norm, added in the cross-check (MH-1339).
 * ZN čl. 79 (cantons repeal their laws on employees within three months of 2005) confirms čl. 1 and is not modelled.
 * Priority: two legal orders, so *specialis* and *posterior* do not order the norms, and neither text gives way to the other
   (`unsettled_of_order_ne`).
@@ -57,6 +59,8 @@ structure Decision where
   onEmployee : Bool
   /-- The question is one ZN regulates (ZN čl. 2). -/
   regulatedByZn : Bool
+  /-- It concerns pay or allowances (ZN čl. 40 to 47). -/
+  onPay : Bool
   /-- The day of the decision, `YYYYMMDD`. -/
   day : Nat
   deriving DecidableEq, Repr
@@ -76,32 +80,47 @@ def cantonal : Norm Decision Handling :=
     scope := fun d => d.inCanton = true ∧ d.onEmployee = true ∧ d.regulatedByZn = true ∧ 20081118 ≤ d.day
     deontic := .duty fun _ h => h.appliesZn = false }
 
+/-- Zakon o plaćama i naknadama u organima vlasti FBiH čl. 69: 'prestaje primjena … odredbi Zakona o namještenicima … koje se odnose
+na plaće i naknade namještenika'. -/
+def payLaw : Exception Decision :=
+  { source :=
+      { jurisdiction := .fbih, rank := .law
+        act := "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine"
+        gazette := "Službene novine Federacije BiH 45/10", article := "čl. 69" }
+    holds := fun d => d.onPay = true }
+
 /-- ZN čl. 1 with čl. 2 and 15 st. 1 (quoted above).
 
-Conditions encoded: a cantonal, city or municipal body; an employee; a question ZN regulates; ZN in force (16. 8. 2005).
+Conditions encoded: a cantonal, city or municipal body; an employee; a question ZN regulates; ZN in force (16. 8. 2005); not
+pay or allowances (exception).
 Compliant: ZN is applied. -/
 def federal : Norm Decision Handling :=
   { source := znSource "čl. 1"
     enacted := 20050816
     scope := fun d => d.inCanton = true ∧ d.onEmployee = true ∧ d.regulatedByZn = true ∧ 20050816 ≤ d.day
+    exceptions := [payLaw]
     deontic := .duty fun _ h => h.appliesZn = true }
 
-/-- Every decision both laws reach since 18. 11. 2008 is a collision. -/
-theorem collide (d : Decision) (h : cantonal.scope d) : Collide cantonal federal d := by
-  refine ⟨Norm.applies_of_no_exceptions rfl h, Norm.applies_of_no_exceptions rfl
-    ⟨h.1, h.2.1, h.2.2.1, Nat.le_trans (by decide) h.2.2.2⟩, ?_⟩
+/-- Every decision both laws reach since 18. 11. 2008, but one on pay, is a collision. -/
+theorem collide (d : Decision) (h : cantonal.scope d) (hp : d.onPay = false) : Collide cantonal federal d := by
+  refine ⟨Norm.applies_of_no_exceptions rfl h,
+    ⟨⟨h.1, h.2.1, h.2.2.1, Nat.le_trans (by decide) h.2.2.2⟩, by simp [federal, payLaw, hp]⟩, ?_⟩
   intro c ⟨h₁, h₂⟩
   exact Bool.noConfusion (h₁.symm.trans h₂)
 
-/-- Witness: on 1. 9. 2024 the head of a cantonal body decides on an employee's rights, a question ZN regulates. -/
-def witness : Decision := { inCanton := true, onEmployee := true, regulatedByZn := true, day := 20240901 }
+/-- Witness: on 1. 9. 2024 the head of a cantonal body decides on an employee's rights other than pay, a question ZN regulates. -/
+def witness : Decision := { inCanton := true, onEmployee := true, regulatedByZn := true, onPay := false, day := 20240901 }
 
 /-- In the witness čl. 62 tells the head to leave ZN aside and ZN čl. 1 with čl. 15 st. 1 to decide by it. -/
 theorem conflict : GenuineConflict cantonal federal :=
-  ⟨witness, collide witness ⟨rfl, rfl, rfl, by decide⟩, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
+  ⟨witness, collide witness ⟨rfl, rfl, rfl, by decide⟩ rfl, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Control: before 18. 11. 2008 only ZN speaks. -/
 theorem no_collision_before (d : Decision) (h : d.day < 20081118) : ¬ Collide cantonal federal d :=
   fun hc => Nat.not_le_of_lt h hc.1.1.2.2.2
+
+/-- Control: on pay and allowances ZN no longer speaks. -/
+theorem no_collision_on_pay (d : Decision) (h : d.onPay = true) : ¬ Collide cantonal federal d :=
+  not_collide_of_defeated_right ⟨payLaw, List.Mem.head _, h⟩
 
 end BihLaw.Findings.Bih1341
