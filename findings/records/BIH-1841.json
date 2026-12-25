@@ -3,7 +3,7 @@
   "title": "Stillborn child, or child who dies in the maternity ward: birth entered where the child was born (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 78 st. 2) vs where the mother has her registered residence (FBiH Zakon o matičnim knjigama čl. 13 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Upis rođenja djeteta u matičnu knjigu rođenih obavlja matičar službe za matične knjige općine i grada u kojoj majka djeteta ima prijavljeno prebivalište"
     }
   ],
-  "explanation": "Formalized and proved in MH-1345 (BihLaw.Findings.Bih1841.conflict : GenuineConflict); awaits the cross-check. A woman with registered residence in Gračanica gives birth in Tuzla and the child dies in the maternity ward the next day. The law has the birth entered by the registrar of the mother's residence (Gračanica); the instruction has the registry service of the place of birth (Tuzla) enter it. The same holds for a stillborn child. The law names other places for other cases (čl. 13 st. 3, čl. 18 to 20) but none for these children, čl. 15 st. 1 treats a birth 'živo ili mrtvo' alike, and čl. 7 st. 2 leaves exceptions from the residence rule to the law itself. A birth is entered once: a second entry in another municipality is annulled (čl. 51 st. 2), so entering it in both places does not meet both. Nothing collides when the mother resides where the child was born or has no registered residence (apart_at_residence, apart_without_residence). Not claimed: the entry of the death (law čl. 27 st. 2), since the texts read do not settle whether a newborn has a registered residence. A mother resident in Republika Srpska or Brčko is outside the model. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "Formalized and proved in MH-1345 (BihLaw.Findings.Bih1841.conflict : GenuineConflict). A woman with registered residence in Gračanica gives birth in Tuzla and the child dies in the maternity ward the next day. The law has the birth entered by the registrar of the mother's residence (Gračanica); the instruction has the registry service of the place of birth (Tuzla) enter it. The same holds for a stillborn child. The law names other places for other cases (čl. 13 st. 3, čl. 18 to 20) but none for these children, čl. 15 st. 1 treats a birth 'živo ili mrtvo' alike, and čl. 7 st. 2 leaves exceptions from the residence rule to the law itself. A birth is entered once: a second entry in another municipality is annulled (čl. 51 st. 2), so entering it in both places does not meet both. Nothing collides when the mother resides where the child was born or has no registered residence (apart_at_residence, apart_without_residence). Not claimed: the entry of the death (law čl. 27 st. 2), since the texts read do not settle whether a newborn has a registered residence. A mother resident in Republika Srpska or Brčko is outside the model. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-check (MH-1701): The second module was written and committed before the first was opened (BihLaw.Findings.Bih1841CrossCheck) and proves the same conflict, for a stillborn child and for one who dies in the maternity ward. Same conditions: the child's fate, the mother's registered residence in another municipality of the Federation than the place of birth, no child of foreigners (čl. 13 st. 3); same conduct, the one municipality that enters the birth. Differences: (1) A child of unknown parents (čl. 18) is an exception in the cross-check and outside the situations in the first module; čl. 13 st. 3 is an exception there and in the scope here. Same effect. (2) The witness is a stillborn child in the cross-check and a child who dies in the ward here; each falls under the other module's conditions. (3) The cross-check adds an argument: čl. 77a of the law speaks of the 'promjene mjesne nadležnosti' for the registers of births made by the new čl. 13, so the move from the place of birth to the mother's residence was intended, and tač. 72 st. 2 of the instruction follows it for all other children. Neither module claims anything on the entry of the death. Certified. No error was found in either module.",
   "found_in": "MH-1026",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1841",
-    "theorem": "BihLaw.Findings.Bih1841.conflict"
+    "theorem": "BihLaw.Findings.Bih1841.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1841CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1841CrossCheck.conflict",
+      "issue": "MH-1701"
+    }
   }
 }

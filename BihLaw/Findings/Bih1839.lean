@@ -3,7 +3,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-1839: establishing one personal name for a person entered under different names: the names law is not applied (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 54 st. 9), and the ministry acts in accordance with the rules on personal names (FBiH Zakon o matičnim knjigama čl. 50 st. 2)
 
-Formalized in MH-1345. A ministry's instruction against the law it is issued under: Uputstvo o načinu vođenja matičnih knjiga (Službene novine
+Formalized in MH-1345; the conditions of the two rules completed in the cross-check (MH-1701). A ministry's instruction against the law it is issued under: Uputstvo o načinu vođenja matičnih knjiga (Službene novine
 Federacije BiH 51/13; tač. 54 replaced by 6/15, published 28. 1. 2015, in force the next day) and Zakon o matičnim knjigama (ZMK; 37/12,
 80/14).
 
@@ -39,8 +39,14 @@ open BihLaw
 
 /-- A request to a cantonal ministry about a person's name. -/
 structure Request where
-  /-- the person's name is entered differently in the register of births and in other registers or identity documents -/
-  differentlyEntered : Bool
+  /-- the name in the register of births differs from the name in the person's other registers -/
+  differsBetweenRegisters : Bool
+  /-- the name in the registers differs from the name in the person's identity documents -/
+  differsFromIdentityDocuments : Bool
+  /-- a deceased person whose relatives have no succession or other legal interest tied to the name (ZMK čl. 50a st. 3) -/
+  deceasedWithoutInterest : Bool
+  /-- the name was only wrongly copied from a decision, a religious register or another register of births (ZMK čl. 47 st. 4) -/
+  miscopied : Bool
   /-- the request raises a question that the rules on personal names regulate -/
   regulatedByNamesRules : Bool
   deriving DecidableEq, Repr
@@ -54,33 +60,42 @@ def zmkSrc (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o matičnim knjigama",
     gazette := "Službene novine Federacije BiH 37/12, 80/14", article }
 
-/-- Tač. 54 st. 9 with st. 2 (quoted above). Condition encoded: a request to establish identity and name after differing entries. Compliant: the names
-law is not applied. -/
+/-- ZMK čl. 47 st. 4: the name is established by the ministry 'osim u slučajevima kada se radi o pogrešnom prepisu ličnog imena …, o čemu odlučuje
+općinska i gradska služba za matične knjige'. It takes the case out of both rules (added in the cross-check, MH-1701). -/
+def miscopy : Exception Request := { source := zmkSrc "čl. 47 st. 4", holds := fun r => r.miscopied = true }
+
+/-- Tač. 54 st. 9 with st. 2 and 5 (quoted above). Conditions encoded: a request to establish identity and name after differing entries, between the
+registers or between them and the identity documents; for a deceased person, with the relatives' legal interest. Compliant: the names law is not
+applied. -/
 def notApplied : Norm Request Handling :=
   { source :=
       { jurisdiction := .fbih, rank := .bylaw, act := "Uputstvo o načinu vođenja matičnih knjiga",
         gazette := "Službene novine Federacije BiH 51/13, 55/13, 82/13, 6/15", article := "čl. 54 st. 9" }
     enacted := 20150129
-    scope := fun r => r.differentlyEntered = true
+    scope := fun r => (r.differsBetweenRegisters = true ∨ r.differsFromIdentityDocuments = true) ∧ r.deceasedWithoutInterest = false
+    exceptions := [miscopy]
     deontic := .duty fun _ h => h.appliesNamesRules = false }
 
-/-- ZMK čl. 50 st. 2 (quoted above). Condition encoded: the names are entered differently. Compliant: the names rules are applied to every question
+/-- ZMK čl. 50 st. 2 (quoted above). Condition encoded: the names differ between the registers and the identity documents. Compliant: the names rules are applied to every question
 they regulate. -/
 def inAccordance : Norm Request Handling :=
   { source := zmkSrc "čl. 50 st. 2"
     enacted := 20120511
-    scope := fun r => r.differentlyEntered = true
+    scope := fun r => r.differsFromIdentityDocuments = true
+    exceptions := [miscopy]
     deontic := .duty fun r h => r.regulatedByNamesRules = true → h.appliesNamesRules = true }
 
 /-- 'Mehmed' in the register of births, 'Meho' in the identity card; the request comes through a proxy (names law čl. 15 st. 3 and 4). -/
-def witness : Request := { differentlyEntered := true, regulatedByNamesRules := true }
+def witness : Request := 
+  { differsBetweenRegisters := false, differsFromIdentityDocuments := true, deceasedWithoutInterest := false, miscopied := false
+    regulatedByNamesRules := true }
 
 /-- The witness in words: a man is 'Mehmed' in the register of births and 'Meho' in his identity card. His proxy asks the cantonal ministry to
 establish one name and brings no certified statement of his own on the name he will use. The law has the ministry decide in accordance with the
 rules on personal names, which ask for that statement; the instruction says that the names law is not applied. The ministry cannot do both. -/
 theorem conflict : GenuineConflict notApplied inAccordance :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl,
+    ⟨⟨⟨Or.inr rfl, rfl⟩, by simp [notApplied, miscopy, witness]⟩, ⟨rfl, by simp [inAccordance, miscopy, witness]⟩,
       fun _ h => Bool.noConfusion (h.1.symm.trans (h.2 rfl))⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
@@ -91,9 +106,9 @@ theorem apart_if_nothing_regulated (r : Request) (h : r.regulatedByNamesRules = 
 /-- ZMK čl. 50 st. 2 under a reading **not** taken: čl. 50a takes these requests out of it. -/
 def inAccordanceUnless50a : Norm Request Handling :=
   { inAccordance with
-    exceptions := [{ source := zmkSrc "čl. 50a", holds := fun r => r.differentlyEntered = true }] }
+    exceptions := [{ source := zmkSrc "čl. 50a", holds := fun r => r.differsFromIdentityDocuments = true }] }
 
 theorem not_genuine_if_50a_replaces : ¬ GenuineConflict notApplied inAccordanceUnless50a :=
-  fun ⟨_, h⟩ => not_genuine_of_defeated (Or.inr ⟨_, List.mem_singleton.2 rfl, h.1.1.1⟩) h
+  fun ⟨_, h⟩ => not_genuine_of_defeated (Or.inr ⟨_, List.mem_singleton.2 rfl, h.1.2.1.1⟩) h
 
 end BihLaw.Findings.Bih1839

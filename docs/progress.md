@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1701 · Cross-check of BIH-1837, 1839, 1841 and 1845: all four certified; the first module of BIH-1839 completed (names differing only among registers, miscopies, deceased persons), the title of BIH-1845 narrowed to a death in the family.
 - 2026-12-25 · MH-1702 · Cross-check: BIH-1846 (conciliation council of the Federation or of the canton) and BIH-1849 (craftsman's fine from 50 KM against the floor of 100 KM) proved a second time and certified; čl. 1 st. 1 of the law on labour disputes, left out by the first modules, encoded and shown not to remove either conflict.
 - 2026-12-25 · MH-1699 · BIH-2272 to 2276 proved once (Kanton 10 law on local self-government: who elects, dismisses and stands in for the mayor, councillors' term, temporary financing); cross-check filed, BIH-2277 left to its own issue
 - 2026-12-25 · MH-1698 · Cross-check of BIH-1831 (firearm against a fleeing vessel, FBiH police officials law): both modules prove the conflict on one reading of čl. 28 st. 2 and lex specialis on the other; stays a candidate (rule of MH-1483)
