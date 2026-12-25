@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2484",
+  "title": "Selection commission for a civil service post in an institution of BiH that has no civil servant or only one: two members must be civil servants of that institution (state Zakon o državnoj službi čl. 24 st. 2), and the substitute from another institution is allowed only for one kind of secretary's post (čl. 24 st. 6)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "komisiju za izbor sačinjava pet članova, od kojih su dva člana državni službenici iz institucije na koju se javni konkurs odnosi"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 24 st. 6",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "Kada institucija nema na raspolaganju jednog ili oba državna službenika iz stava 2. ovog člana, u komisiju za izbor sekretara s posebnim zadatkom koji rukovodi samostalnom upravnom organizacijom institucija uz saglasnost Agencije predlaže rukovodećeg državnog službenika iz drugih institucija."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 60 st. 5",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "Agencija je dužna, najkasnije 15 dana od dana prijema operacionog plana kadrovskog popunjavanja novoosnovane institucije, objaviti prvi javni konkurs za popunu odnosne institucije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "a institucija ne može osigurati novog člana koji ima akademsko i profesionalno iskustvo u oblastima obuhvaćenim procesom javnog konkursa, Agencija imenuje novog člana s liste eksperata"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a newly founded institution of BiH without any civil servant, for which the Agency publishes the first public competition, for a post of expert adviser, within 15 days of the staffing plan",
+    "why_impossible": "čl. 24 st. 2 requires two civil servants of that institution in the commission and it has none; čl. 24 st. 6 admits a servant of another institution only for the choice of a secretary with a special task who heads an independent administrative organisation, and čl. 25 st. 2 an expert only as a replacement after a resignation"
+  },
+  "explanation": "Found in MH-1525. Addressee: the Agency for Civil Service, which appoints the commission (čl. 24 st. 1). Witness: a newly founded institution has no civil servant yet; the Agency publishes its first competition within 15 days of the staffing plan (čl. 60 st. 5), for a post of expert adviser. The commission needs two civil servants of that institution and there is none. The exceptions do not reach the case: čl. 24 st. 6 (18/24 čl. 8) lets a managing civil servant of another institution in only for the choice of a secretary with a special task who heads an independent administrative organisation; čl. 25 st. 2 lets an expert in only as a replacement after a member's resignation. Čl. 63a st. 10 b) fines proposing a person who is not a civil servant. The law itself knows institutions with a head only (čl. 30 st. 5). For institutions founded by a transfer of competence čl. 32a st. 2 c) also applies čl. 24. Dates: two members from the institution since 48/05 čl. 12 (three in 19/02); čl. 60 st. 5 also from 48/05. Doubts: (1) the posts may first be filled by a transfer (čl. 19, 32a, 33), whose servants can then sit; nothing makes that possible in every case, and čl. 60 st. 5 asks for the competition within 15 days; (2) 'na način utvrđen podzakonskim aktima': a bylaw may give a substitute; it was not read (not in corpus/) and could not change the law's number; (3) st. 6 may be applied by analogy. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+  "found_in": "MH-1525",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2485",
+  "title": "Next candidate from the reserve list to be appointed when a civil servant of an institution of BiH is dismissed for an unsatisfactory probation or for any other legal reason (state Zakon o državnoj službi čl. 29 st. 5), although the list is kept only until the probation ends (čl. 28 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 29 st. 5",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "slijedeći uspješni kandidat sa rezervne liste iz člana 28. stav 3. ovog zakona postavlja se na upražnjeno radno mjesto državnog službenika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 28 st. 5",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "Rezervna lista uspješnih kandidata čuva se do isteka probnog rada postavljenog državnog službenika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 29 st. 2",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "odgovoran za davanje ocjene rada na kraju probnog perioda"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 29 st. 3 tač. b",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1207",
+      "quote": "nezadovoljavajuća, institucija razrješava dužnosti državnog službenika"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the twelve-month probation ended on 28 February 2026, the grade given at its end was unsatisfactory and the servant was dismissed on 10 March 2026",
+    "why_impossible": "čl. 29 st. 5 asks for the next candidate from the reserve list, but čl. 28 st. 5 keeps that list only until the probation ends, so after 28 February 2026 there is no list to appoint from"
+  },
+  "explanation": "Found in MH-1525. Addressee: the body that appoints. Witness: a servant takes duty on 1 March 2025; the twelve months of probation (čl. 29 st. 1) end on 28 February 2026; the grade given at its end is unsatisfactory and the institution dismisses the servant on 10 March 2026, or it was satisfactory and the servant is dismissed two years later for another legal reason. Čl. 29 st. 5 has the next candidate of the reserve list appointed to the post, but the list was kept only until 28 February 2026. Pattern of BIH-1426 and BIH-1404 (certified). Dates: both provisions from 19/02; 'ili iz bilo kog drugog zakonskog razloga' was added by 48/05 čl. 15, which made the gap in time larger. The reference to čl. 28 st. 3 is to today's st. 5 (renumbered since 19/02; mechanical). Doubts: (1) a dismissal on the last day of the probation, or during it, still finds the list, so the duty is impossible only for later dismissals; 'any other legal reason' may be read as reasons arising during the probation; (2) čl. 28 st. 5 may be read as a rule on keeping the document, so that a candidate can still be appointed after it; (3) the post can be advertised again, hence severity low. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+  "found_in": "MH-1525",
+  "found_at": "2026-12-25"
+}

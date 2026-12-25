@@ -19689,6 +19689,124 @@
       }
     },
     {
+      "schedule": "state-zds-65",
+      "pair": [
+        "čl. 65 st. 2 tač. a",
+        "čl. 65 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.StateZds65",
+        "theorem": "BihLaw.Discovery.StateZds65.genuine_c65_2_a_c65_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2489",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o državnoj službi čl. 65 st. 2: čl. 65 st. 2 tač. a and čl. 65 st. 2 tač. b both apply at radni staž osiguranja = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+            "article": "čl. 65 st. 2 tač. a",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+            "quote": "do 5 godina 1,33"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+            "article": "čl. 65 st. 2 tač. b",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+            "quote": "od 5 do 10 godina 2,00"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on state-zds-65: at radni staž osiguranja = 5 godina both čl. 65 st. 2 tač. a and čl. 65 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "state-zds-65",
+      "pair": [
+        "čl. 65 st. 2 tač. b",
+        "čl. 65 st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.StateZds65",
+        "theorem": "BihLaw.Discovery.StateZds65.genuine_c65_2_b_c65_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2489",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o državnoj službi čl. 65 st. 2: čl. 65 st. 2 tač. b and čl. 65 st. 2 tač. c both apply at radni staž osiguranja = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+            "article": "čl. 65 st. 2 tač. b",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+            "quote": "od 5 do 10 godina 2,00"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+            "article": "čl. 65 st. 2 tač. c",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+            "quote": "od 10 do 20 godina 2,66"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on state-zds-65: at radni staž osiguranja = 10 godina both čl. 65 st. 2 tač. b and čl. 65 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "tk-zpnps-11",
       "pair": [
         "čl. 11 st. 1",

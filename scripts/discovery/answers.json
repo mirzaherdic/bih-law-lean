@@ -289815,5 +289815,213 @@
         }
       ]
     }
+  },
+  "state-zds-65": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                5
+              ],
+              "čl. 65 st. 2 tač. a",
+              "čl. 65 st. 2 tač. b"
+            ],
+            [
+              [
+                5
+              ],
+              "čl. 65 st. 2 tač. b",
+              "čl. 65 st. 2 tač. a"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 65 st. 2 tač. b",
+              "čl. 65 st. 2 tač. c"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 65 st. 2 tač. c",
+              "čl. 65 st. 2 tač. b"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c65_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c65_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c65_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c65_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c65_2_a c65_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c65_2_a c65_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c65_2_a c65_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c65_2_b c65_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c65_2_b c65_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c65_2_b c65_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c65_2_c c65_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c65_2_c c65_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c65_2_c c65_2_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c65_2_d c65_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c65_2_d c65_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ],
+        "c65_2_d c65_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                21
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

@@ -1,0 +1,296 @@
+{
+ "issue": "MH-1525",
+ "kind": "sweep",
+ "title": "Find candidates: state Zakon o državnoj službi u institucijama BiH (19/02 to 18/24), within itself and against the labour, ministries and administrative procedure laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "87f38f093cf29f98ca3ebba34b7f7ff16bad0ba7d4c060139d74144738cf1e81",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "0bab213bab51bdf8f55e077410003ce9e0cf7292b6e5aca326adff599b5834e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
+   "fingerprint": "ef2eae806733db37a49f5897430faa9c5dac9ba93fd3399cf6af334c94a196db",
+   "coverage": {
+    "paragraphs_unread": 64,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Norms are extracted for one article only (norms_partial). Čl. 1–8, 13, 14, 16 and 18–31 were read in articles.jsonl; čl. 9–12, 15, 15a, 17 and 32 were not read."
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0ede23b57d039b3bb3cd7e6f8838a061adb7f61aaf90148bc098bd076bb44fc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+   "fingerprint": "a8b4f47629ef47769921aebd0538c711065e5a2e349f44bba7221e543c8ad1f0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "d44ae43069208c3dc9e9ebea957d5089407839333d2b61834dfa2550ceba7a39",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 1–70 (all)",
+     "ZoR (all)",
+     "Pravilnik (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "The ZDS read whole and compared within itself, with the ZoR and the transfer rulebook. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2482",
+     "BIH-2483",
+     "BIH-2486",
+     "BIH-2488"
+    ],
+    "related": [
+     "BIH-2118"
+    ],
+    "whole_act": true,
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+     "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o ministarstvima čl. 1–8, 13, 14, 16, 18–31",
+     "ZUP čl. 1–3, 5, 15, 18, 214–224, 228, 229, 259, 260, 262",
+     "ZUS čl. 1–4, 8–20, 82–85"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Read against the ZDS only; settled by specialis or by clauses of these laws.",
+    "acts": [
+     "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
+     "state/zakon-o-upravnom-postupku",
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS čl. 33 st. 3 tač. c, čl. 52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Severance of a surplus servant depends on the state pay law (50/08), not in corpus/.",
+    "issue": "MH-1859"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "The categories (managing and other civil servants, secretaries, advisers) each have one rule or a named special one; no table of cases for a schedule.",
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 65 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md",
+     "scripts/discovery/schedules/state-zds-65.json"
+    ],
+    "note": "Severance coefficient by years of service: collisions at exactly 5 and 10 years, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-zds-65"
+    ],
+    "findings": [
+     "BIH-2489"
+    ],
+    "related": [
+     "BIH-1308"
+    ],
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 28a, 46, 63a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Periods and fines that depend on open terms or on who acts, one row each; read by hand, no two rows for one case besides the candidates.",
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Every condition and in-text reference read; the wrong references are mechanical.",
+    "whole_act": true,
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Every duty with a time limit, a composition or a source of candidates read.",
+    "findings": [
+     "BIH-2484",
+     "BIH-2485",
+     "BIH-2487"
+    ],
+    "related": [
+     "BIH-0534",
+     "BIH-1404",
+     "BIH-1426"
+    ],
+    "whole_act": true,
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the ZDS, the ZoR and the Pravilnik"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "5, 5 and no definitions; no pair of one term; the two circles read and harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+     "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–70 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "Read against the domain of čl. 1 and 4; the ZoR (čl. 45) fills what the ZDS leaves out.",
+    "whole_act": true,
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 58 st. 3, 5",
+     "ZDS čl. 24, 28, 29, 50, 57, 60, 62a, 63a with the amending laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "The words of the leads dated in the amending laws: čl. 58 st. 5 b) is older than the suspension on disciplinary proceedings (43/09).",
+    "findings": [
+     "BIH-2486"
+    ],
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 24 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1525-state-civil-service.md"
+    ],
+    "note": "One composition rule for one commission, no second rule to meet together with it; its impossible case is BIH-2484.",
+    "acts": [
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

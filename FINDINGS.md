@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **835** (cross-checked: **835**) · Candidates: **810** · Rejected: **566**
+Certified: **835** (cross-checked: **835**) · Candidates: **818** · Rejected: **566**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -23203,6 +23203,83 @@ Witness: a federal budget user has part of a 2026 appropriation left for a capit
 - **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 105 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
   > U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon.
 
+### BIH-2482 · Advertising a civil service post in an institution of BiH again after its advertisement was annulled: free one year after the advertisement was published (state Zakon o državnoj službi čl. 21a) vs an offence until one year after the annulment (čl. 63a st. 9 tač. a)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1525. Addressee: the responsible person in the institution that seeks the new advertisement. Witness: an advertisement published on 1 March 2025 is annulled on 1 June 2025; on 1 April 2026 the institution asks for the post to be advertised again. The ban of čl. 21a ended on 1 March 2026 and čl. 19 st. 3 sends a vacant post to a public competition, but čl. 63a st. 9 a) fines the attempt until 1 June 2026. The clash exists for every advertisement annulled later than the day it was published, in the time between the two anniversaries. Dates: both provisions were inserted by 43/09, so neither is later. Priority: one act, the same post and the same act, no clause. Doubts: (1) čl. 21a contains only a ban; that the post may be advertised after it is read from its end and from čl. 19 st. 3, and a reader who sees two bans can honour both by waiting for the longer one; (2) a penal provision may be read as sanctioning only what the substantive one forbids, so that 'poništenja' is a slip; (3) it cites čl. 28 st. 8 (the oath), a wrong reference left as printed. The Agency advertises (čl. 21 st. 1), the fine is for the institution's responsible person who tries to have it advertised. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 21a (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > ista radna mjesta ne mogu ponovo oglašavati u periodu od jedne godine od dana objavljivanja oglasa
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 63a st. 9 tač. a (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > poništi oglas bez obrazloženog zahtjeva ili pokuša isto radno mjesto ponovo oglasiti prije isteka roka od jedne godine od dana poništenja (član 28. stav 8.)
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 19 st. 3 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > upražnjeno mjesto oglašava se putem javnog konkursa
+
+### BIH-2483 · Civil servant appointed in an institution of BiH who without a justified reason does not take the oath: the appointment is annulled, with a two-year ban from competitions (state Zakon o državnoj službi čl. 28 st. 9) vs employment ended by dismissal, with a three-year ban on admission (čl. 50 st. 1 tač. h, st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1525. Addressee: the body that made the appointment. Duty is taken by the oath (čl. 28 st. 8), so an appointed servant who refuses it without justification has not taken duty. Witness: a servant appointed from 1 March refuses the oath that day for no reason. Čl. 28 st. 9 has the body annul the appointment, which removes it, and bars the person from competitions for two years from the final act; čl. 50 st. 1 h) has the employment end by dismissal, which presupposes an appointment that stands, and st. 2 bars admission for three years from the dismissal (čl. 22 st. 1 f) likewise counts three years for a refused oath). One case cannot be closed both by annulling the appointment and by dismissing from it. Dates: čl. 50 st. 1 h) is from 19/02; čl. 28 st. 9 and čl. 50 st. 2 were inserted by 43/09. Priority: one act, so the later wording does not decide. The scopes cross: st. 9 also covers a servant who does not appear, h) also a justified refusal and a refusal to sign. Doubts: (1) h) may be read as the special rule for refusing the oath, st. 9 as the rule for not appearing; (2) h) may be read as applying to a servant already in service who refuses an oath later; (3) the two bans differ in kind (competitions, admission) and may run together, so the clash rests on the two acts to be issued. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 28 st. 9 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Ako postavljeni državni službenik neopravdano ne preuzme dužnost, organ koji je izvršio postavljenje poništit će rješenje o postavljenju u roku od 15 dana od dana predviđenog za preuzimanje dužnosti, i u tom slučaju se to lice suspendira od učešća na javnim konkursima za zapošljavanje državnih službenika u institucijama u periodu od dvije godine od pravosnažnosti akta o poništenju.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 28 st. 8 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Postavljeni državni službenik preuzima dužnost polaganjem zakletve vjernosti.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 50 st. 1 tač. h (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > odbijanja polaganja zakletve i/ili potpisivanja teksta zakletve
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 50 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Državni službenik razriješen dužnosti u skladu sa stavom 1. tač. h), l), m) i n) ne može biti primljen u državnu službu tri godine od dana razrješenja.
+
+### BIH-2484 · Selection commission for a civil service post in an institution of BiH that has no civil servant or only one: two members must be civil servants of that institution (state Zakon o državnoj službi čl. 24 st. 2), and the substitute from another institution is allowed only for one kind of secretary's post (čl. 24 st. 6)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Found in MH-1525. Addressee: the Agency for Civil Service, which appoints the commission (čl. 24 st. 1). Witness: a newly founded institution has no civil servant yet; the Agency publishes its first competition within 15 days of the staffing plan (čl. 60 st. 5), for a post of expert adviser. The commission needs two civil servants of that institution and there is none. The exceptions do not reach the case: čl. 24 st. 6 (18/24 čl. 8) lets a managing civil servant of another institution in only for the choice of a secretary with a special task who heads an independent administrative organisation; čl. 25 st. 2 lets an expert in only as a replacement after a member's resignation. Čl. 63a st. 10 b) fines proposing a person who is not a civil servant. The law itself knows institutions with a head only (čl. 30 st. 5). For institutions founded by a transfer of competence čl. 32a st. 2 c) also applies čl. 24. Dates: two members from the institution since 48/05 čl. 12 (three in 19/02); čl. 60 st. 5 also from 48/05. Doubts: (1) the posts may first be filled by a transfer (čl. 19, 32a, 33), whose servants can then sit; nothing makes that possible in every case, and čl. 60 st. 5 asks for the competition within 15 days; (2) 'na način utvrđen podzakonskim aktima': a bylaw may give a substitute; it was not read (not in corpus/) and could not change the law's number; (3) st. 6 may be applied by analogy. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- Duty: Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 24 st. 2
+- Situation in its scope: a newly founded institution of BiH without any civil servant, for which the Agency publishes the first public competition, for a post of expert adviser, within 15 days of the staffing plan
+- Why it cannot be met: čl. 24 st. 2 requires two civil servants of that institution in the commission and it has none; čl. 24 st. 6 admits a servant of another institution only for the choice of a secretary with a special task who heads an independent administrative organisation, and čl. 25 st. 2 an expert only as a replacement after a resignation
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 24 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > komisiju za izbor sačinjava pet članova, od kojih su dva člana državni službenici iz institucije na koju se javni konkurs odnosi
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 24 st. 6 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Kada institucija nema na raspolaganju jednog ili oba državna službenika iz stava 2. ovog člana, u komisiju za izbor sekretara s posebnim zadatkom koji rukovodi samostalnom upravnom organizacijom institucija uz saglasnost Agencije predlaže rukovodećeg državnog službenika iz drugih institucija.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 60 st. 5 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Agencija je dužna, najkasnije 15 dana od dana prijema operacionog plana kadrovskog popunjavanja novoosnovane institucije, objaviti prvi javni konkurs za popunu odnosne institucije.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 25 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > a institucija ne može osigurati novog člana koji ima akademsko i profesionalno iskustvo u oblastima obuhvaćenim procesom javnog konkursa, Agencija imenuje novog člana s liste eksperata
+
+### BIH-2486 · Disciplinary procedure against a civil servant of an institution of BiH suspended from duty because of that procedure alone: stayed until a final court judgment, though no court case exists (state Zakon o državnoj službi čl. 58 st. 5 tač. b) vs to be carried out and ended with a measure (čl. 55 st. 3 tač. b; čl. 58 st. 5 tač. a)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened for unjustified absences, with no crime in question; the institution suspends the servant because witnesses may be influenced (čl. 58 st. 3 b)). Čl. 58 st. 5 b) stays the disciplinary procedure 'u slučaju preventivne suspenzije' until the final judgment of the competent court; no court case exists, so the stay has no end. Čl. 55 st. 3 b) has the institution carry the procedure out and impose the measure or forward the case, and čl. 58 st. 5 a) counts on the disciplinary procedure ending while the servant is suspended. Dates: item b) was written when the law knew preventive suspension only with criminal proceedings (19/02, čl. 58 rewritten by 48/05 čl. 21); 43/09 čl. 27 added st. 3 and the words 'odnosno disciplinskog' in item a), and left item b). Scope amendment. Priority: one act; b) is limited to suspended servants, so it could be the special rule. Doubts: (1) on that reading the procedure never ends and the full pay runs on, which defeats st. 3 and a); (2) b) may be read as concerning only the suspension with criminal proceedings of st. 1 and 2, as čl. 57 st. 1 does, and then there is no conflict; nothing in its words says so. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 58 st. 5 tač. b (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > disciplinski postupak suspendira se do donošenja pravosnažne presude nadležnog suda
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 58 st. 3 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Kada se pokrene postupak u skladu s članom 55. ovog zakona, institucija u kojoj je državni službenik zaposlen suspendirat će ga u slučajevima ako:
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 55 st. 3 tač. b (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > nakon provedenog postupka, izriče disciplinske mjere pismene opomene ili pismeni ukor, a u slučaju da smatra da povreda dužnosti od strane državnog službenika zaslužuje strožiju mjeru, predmet će proslijediti Agenciji
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 58 st. 5 tač. a (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > državni službenik koji je suspendiran prima puni iznos plaće do okončanja krivičnog, odnosno disciplinskog postupka
+
+### BIH-2488 · Civil servant of an institution of BiH dismissed because criminal proceedings are pending and then acquitted: returns to the former post (state Zakon o državnoj službi čl. 57 st. 2 tač. a) vs may not be admitted to the civil service for three years from the dismissal (čl. 50 st. 1 tač. n, st. 2; čl. 22 st. 1 tač. g)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened against a servant and a criminal procedure on the same facts begins on 1 March 2025; the servant no longer meets the condition of čl. 22 st. 1 g) and is dismissed under čl. 50 st. 1 n) on 1 April 2025; on 1 April 2026 a final judgment acquits the servant. Čl. 57 st. 2 a) returns the servant to the former post; čl. 50 st. 2 bars admission to the civil service until 1 April 2028. Dates: čl. 57 from 19/02; čl. 50 st. 1 n) and st. 2 inserted by 43/09. Priority: one act, the scopes cross, no clause. Doubts: (1) 'vraća se' may be a return to a post kept during a suspension, not an admission; čl. 57 may presuppose that the servant was suspended and not dismissed; (2) čl. 58 is the special rule for pending criminal proceedings and may exclude a dismissal under n) for g), in which case the situation does not arise; it orders suspension only in listed cases; (3) čl. 57 speaks of the facts considered in disciplinary proceedings, so the case needs both proceedings. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 57 st. 2 tač. a (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > državni službenik vraća se na svoje ranije radno mjesto
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 50 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Državni službenik razriješen dužnosti u skladu sa stavom 1. tač. h), l), m) i n) ne može biti primljen u državnu službu tri godine od dana razrješenja.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 50 st. 1 tač. n (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > ukoliko se utvrdi da je u međuvremenu prestao da ispunjava uslove propisane ovim zakonom
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 22 st. 1 tač. g (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > da se protiv nje ne vodi krivični postupak
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -27594,6 +27671,53 @@ Witness: in September 2025 the Ministry of Finance issues treasury bills of 100.
   > Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo
 - **Federation of BiH**, Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2025. godinu, čl. 50 (Službene novine Federacije BiH 7/25) [source](https://fbihvlada.gov.ba/bs/3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu)
   > U slučaju da drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta i pravima i obavezama korisnika budžetskih sredstava, koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona.
+
+### BIH-2485 · Next candidate from the reserve list to be appointed when a civil servant of an institution of BiH is dismissed for an unsatisfactory probation or for any other legal reason (state Zakon o državnoj službi čl. 29 st. 5), although the list is kept only until the probation ends (čl. 28 st. 5)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-1525. Addressee: the body that appoints. Witness: a servant takes duty on 1 March 2025; the twelve months of probation (čl. 29 st. 1) end on 28 February 2026; the grade given at its end is unsatisfactory and the institution dismisses the servant on 10 March 2026, or it was satisfactory and the servant is dismissed two years later for another legal reason. Čl. 29 st. 5 has the next candidate of the reserve list appointed to the post, but the list was kept only until 28 February 2026. Pattern of BIH-1426 and BIH-1404 (certified). Dates: both provisions from 19/02; 'ili iz bilo kog drugog zakonskog razloga' was added by 48/05 čl. 15, which made the gap in time larger. The reference to čl. 28 st. 3 is to today's st. 5 (renumbered since 19/02; mechanical). Doubts: (1) a dismissal on the last day of the probation, or during it, still finds the list, so the duty is impossible only for later dismissals; 'any other legal reason' may be read as reasons arising during the probation; (2) čl. 28 st. 5 may be read as a rule on keeping the document, so that a candidate can still be appointed after it; (3) the post can be advertised again, hence severity low. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- Duty: Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 29 st. 5
+- Situation in its scope: the twelve-month probation ended on 28 February 2026, the grade given at its end was unsatisfactory and the servant was dismissed on 10 March 2026
+- Why it cannot be met: čl. 29 st. 5 asks for the next candidate from the reserve list, but čl. 28 st. 5 keeps that list only until the probation ends, so after 28 February 2026 there is no list to appoint from
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 29 st. 5 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > slijedeći uspješni kandidat sa rezervne liste iz člana 28. stav 3. ovog zakona postavlja se na upražnjeno radno mjesto državnog službenika
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 28 st. 5 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Rezervna lista uspješnih kandidata čuva se do isteka probnog rada postavljenog državnog službenika.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 29 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > odgovoran za davanje ocjene rada na kraju probnog perioda
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 29 st. 3 tač. b (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > nezadovoljavajuća, institucija razrješava dužnosti državnog službenika
+
+### BIH-2487 · Register of employees of the institutions of BiH to be set up 'najkasnije u roku od dvije godine od dana stupanja na snagu ovog zakona' (state Zakon o državnoj službi čl. 62a st. 8, inserted by 18/24): read in the act, the two years ended in August 2004, almost twenty years before the duty existed (23 March 2024)
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+Found in MH-1525. Addressee: the Agency for Civil Service, which keeps the register with the institutions (čl. 62a st. 1). The law was published on 25 July 2002 (19/02) and came into force on the eighth day after publication (čl. 70), in August 2002; two years from then ended in August 2004. Čl. 62a was inserted by 18/24 čl. 18, published on 15 March 2024 and in force from 23 March 2024 (its čl. 19). Read in the act where it stands, 'ovog zakona' is the law of 2002, and the time limit had passed before the duty began. Pattern of BIH-0534 (certified). Scope amendment. Doubt: 'ovog zakona' may be read as the amending law, which gives 23 March 2026 and removes the defect; that is plainly what was meant, and the wording should have been 'ovog zakona o izmjenama i dopunama'. Whether the register was set up was not checked. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- Duty: Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 62a st. 8
+- Situation in its scope: any day from 23 March 2024, when čl. 62a came into force
+- Why it cannot be met: the time limit runs from the entry into force of the law of 19/02, in August 2002, so it had ended in August 2004, before čl. 62a existed; no act done after 23 March 2024 is within it
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 62a st. 8 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Registar zaposlenih bit će uspostavljen najkasnije u roku od dvije godine od dana stupanja na snagu ovog zakona.
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 70 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u "Službenom glasniku BiH".
+
+### BIH-2489 · Severance pay of an employee of an institution of BiH whose employment ends in the revision, with exactly five years of insurance service: coefficient 1,33 'do 5 godina' vs 2,00 'od 5 do 10 godina' (state Zakon o državnoj službi čl. 65 st. 2 tač. a, b); the same at exactly ten years (2,00 vs 2,66)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1525. The same table as BIH-1308 (certified, ŽZH). Addressee: the body that appoints, which decides on the severance pay with the end of the employment (čl. 66 st. 1). Search: schedule state-zds-65, collisions at 5 and at 10 years, no gap. Witness: an employee with exactly five completed years of insurance service whose employment ends within the meaning of čl. 64: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Dates: the consolidation's text; the table is not among the provisions later amended. Doubts: (1) 'do 5' may be read as below five where the next row begins with the same number; against it, 'preko 20 godina' leaves exactly 20 years a row only if 'do 20' includes 20; (2) the provision is transitional (the employees of 2002) and probably spent, which decides whether it still governs a case. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 65 st. 2 tač. a (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > do 5 godina 1,33
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 65 st. 2 tač. b (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > od 5 do 10 godina 2,00
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 65 st. 2 tač. c (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > od 10 do 20 godina 2,66
 
 ## Rejected candidates
 

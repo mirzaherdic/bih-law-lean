@@ -1,0 +1,127 @@
+{
+ "act_dir": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+ "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+ "version": "the unofficial consolidation to 93/17 with 18/24 applied by the project; čl. 65 as in 19/02",
+ "id": "state-zds-65",
+ "module": "StateZds65",
+ "title": "State Zakon o državnoj službi čl. 65 st. 2: coefficient of the severance pay at the end of employment under čl. 64, by years of insurance service",
+ "situation": {
+  "name": "TransitionSeverance",
+  "doc": "The severance pay of an employee whose employment ends within the meaning of čl. 64, by total insurance service in completed years (čl. 65 st. 2)."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "radni staž osiguranja",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 65 st. 2 tač. a",
+    "quote": "do 5 godina 1,33"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SeveranceCoefficient",
+  "doc": "the coefficient by which the salary of st. 1 is multiplied",
+  "values": [
+   {
+    "ctor": "k133",
+    "label": "1,33"
+   },
+   {
+    "ctor": "k200",
+    "label": "2,00"
+   },
+   {
+    "ctor": "k266",
+    "label": "2,66"
+   },
+   {
+    "ctor": "k300",
+    "label": "3,00"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every employee with a right to the severance pay of st. 1: st. 2 pays it for the total insurance service, whatever its length",
+  "evidence": {
+   "article": "čl. 65 st. 2",
+   "quote": "isplaćuje se radniku za ukupan radni staž osiguranja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 65 st. 2 tač. a",
+   "norm": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine#cl-65-2-ta",
+   "when": [
+    [
+     "le",
+     "years",
+     5
+    ]
+   ],
+   "out": "k133",
+   "evidence": "do 5 godina 1,33"
+  },
+  {
+   "cite": "čl. 65 st. 2 tač. b",
+   "norm": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine#cl-65-2-tb",
+   "when": [
+    [
+     "ge",
+     "years",
+     5
+    ],
+    [
+     "le",
+     "years",
+     10
+    ]
+   ],
+   "out": "k200",
+   "evidence": "od 5 do 10 godina 2,00"
+  },
+  {
+   "cite": "čl. 65 st. 2 tač. c",
+   "norm": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine#cl-65-2-tc",
+   "when": [
+    [
+     "ge",
+     "years",
+     10
+    ],
+    [
+     "le",
+     "years",
+     20
+    ]
+   ],
+   "out": "k266",
+   "evidence": "od 10 do 20 godina 2,66"
+  },
+  {
+   "cite": "čl. 65 st. 2 tač. d",
+   "norm": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine#cl-65-2-td",
+   "when": [
+    [
+     "gt",
+     "years",
+     20
+    ]
+   ],
+   "out": "k300",
+   "evidence": "preko 20 godina 3,00"
+  }
+ ],
+ "readings": [
+  "Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only.",
+  "The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact)."
+ ],
+ "outside": [],
+ "known": []
+}
