@@ -1,0 +1,220 @@
+{
+ "issue": "MH-1673",
+ "kind": "sweep",
+ "title": "Find candidates: weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton, within themselves, against their canton's public order law and against the FBiH Krivični zakon, criminal procedure, misdemeanour and hunting laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+   "fingerprint": "00e7cc2f3df8f564d153df5fca8916a563bed0f786ee6fe7db3c32c2d74d2466",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+   "fingerprint": "51af84e0d9d4c88dbb61d50e93e4c1fb12103547a663eceb617757e81caeb5e8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "Every article of the two acts read, with definitions and transitional articles; each act compared within itself, with its canton's public order law (read whole for this), and with the federal articles listed in the leads file. The public order laws within themselves are MH-1674. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2914",
+     "BIH-2915",
+     "BIH-2916",
+     "BIH-2917",
+     "BIH-2918",
+     "BIH-2919",
+     "BIH-2920",
+     "BIH-2921",
+     "BIH-2922",
+     "BIH-2923",
+     "BIH-2924",
+     "BIH-2925",
+     "BIH-2926",
+     "BIH-2927",
+     "BIH-2928",
+     "BIH-2932"
+    ],
+    "related": [
+     "BIH-2776",
+     "BIH-2777",
+     "BIH-2779",
+     "BIH-2780",
+     "BIH-2782",
+     "BIH-2787",
+     "BIH-2789",
+     "BIH-1779",
+     "BIH-0096"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "The categories of weapons (KS čl. 6, BPK čl. 6) sort by many technical features and a residual item, and no schedule was written for them. Not searched with the tool; read by hand under semantic and dead_rule, which gave the long hunting rifle in no permitted category (KS), the empty item 6 (KS) and the air weapon in two categories (BPK)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "The other categories (natural or legal person, kind of document, body) are each sorted by one provision; the points of the penal articles name different breaches, and the repeated ones were compared by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "Joules, metres per second, newtons, volts, centimetres of barrel and rounds of a magazine are not units run.py takes. Read by hand: the BPK air weapons overlap (semantic); exactly 450 N and a stun gun over 10.000 V are in no BPK class (leads file)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "Ages, time limits and fine ranges: each number is the single condition of one rule, or the outcome (a fine range), not a threshold by which two rules sort the same case. The number of pieces of a collector (nine, more than ten) is compared under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "Every condition and in-text reference read. Wrong references are lint and are named in the leads file.",
+    "findings": [
+     "BIH-2929",
+     "BIH-2930",
+     "BIH-2931"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "Every duty with a time limit or a document read with what makes it possible. The others can be met.",
+    "findings": [
+     "BIH-2933"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "definitions.py: 90 (KS) and 57 (BPK) definitions, no pair of one term in one scope. The circles all pass through 'oružje' or 'vatreno oružje': genus and species, or the ordinary word inside a definition (the classes no_meaning? are a negated mention of ammunition, a sight or a firearm that is no longer usable, not a definition by its own negation). Read by hand: harmless. The candidate comes from reading the KS definition of ammunition with the exclusion list of čl. 5 st. 2.",
+    "findings": [
+     "BIH-2934"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "The express domains (čl. 1 of each act) read against the provisions, with the FBiH Zakon o upravnom postupku as subsidiary law. The BPK classes that miss 450 N and 10.000 V are silence, not a case of an express domain without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "One version of each act is in corpus/, the amending laws applied. BPK čl. 84 (16/23) and the legalisation of čl. 83 (ended 26. 10. 2018) never governed together. The hand-in term of BPK čl. 84 st. 2 ended on 1. 1. 2025; the finding on it says for whom it still matters.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS weapons čl. 1–92 (all)",
+     "BPK weapons čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1673-weapons-ks-bpk.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2930",
+  "title": "Approval only to hold for an heir without a justified reason in Kanton Sarajevo: every heir has a justified reason (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 29 st. 4, čl. 12 st. 5 tač. b, čl. 11 st. 4 tač. a)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 29 st. 4",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "Fizičkom licu, koje je naslijedilo oružje na osnovu pravosnažnog rješenja o nasljeđivanju i kome je izdato odobrenje za nabavljanje oružja, a koje ne ispunjava uslove iz člana 11. stav (4) tačka a) i člana 12. st. (3) i (6) ovog zakona, prilikom registracije izdaje se odobrenje za držanje oružja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 12 st. 5",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "Izuzetno od st. (2) i (3) ovog člana fizičko lice ima opravdani razlog za nabavljanje oružja ukoliko je:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 12 st. 5 tač. b",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "oružje stečeno na osnovu naslijeđa"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 11 st. 4 tač. a",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "da ima opravdani razlog za nabavljanje oružja"
+    }
+  ],
+  "explanation": "Who: the police department and a person who inherits a hunting rifle and is no hunter. Čl. 29 st. 4 gives an approval only to hold, without carrying, to the heir who inherited the weapon and does not meet čl. 11 st. 4 tač. a, the justified reason. But čl. 12 st. 5 tač. b says that a person has a justified reason when the weapon was inherited. So every heir meets the condition and st. 4 has no case; the heir gets the full weapon licence under st. 3. The rule also asks that an approval to acquire was issued, which itself needs the justified reason (čl. 11 st. 3, 19 st. 1). Doubt: st. 4 may mean the heir who has no reason other than the inheritance (no membership of a hunting or shooting club); that is probably what was meant, but tač. a then has no meaning of its own beside čl. 12 st. 3 and 6. The conditions are joined by 'i'; if a missing club membership alone were enough, the rule would work: prove it as a control.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "a koje ne ispunjava uslove iz člana 11. stav (4) tačka a)",
+    "why_unsatisfiable": "The rule is about a weapon that was inherited, and čl. 12 st. 5 tač. b makes the inheritance itself the justified reason that čl. 11 st. 4 tač. a asks for."
+  }
+}

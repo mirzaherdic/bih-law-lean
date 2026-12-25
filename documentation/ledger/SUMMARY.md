@@ -12,15 +12,15 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 40 | 129 | 255 | 0 | 0 | 0 | 352 | 438 |
-| finite_case | 9 | 40 | 176 | 183 | 10 | 53 | 298 | 21 | 408 |
-| threshold_grid | 20 | 40 | 192 | 179 | 45 | 120 | 188 | 6 | 431 |
-| dead_rule | 15 | 40 | 62 | 283 | 0 | 0 | 11 | 379 | 400 |
-| impossible_duty | 15 | 40 | 62 | 292 | 0 | 0 | 11 | 370 | 409 |
-| definition_defect | 13 | 0 | 94 | 84 | 0 | 0 | 74 | 525 | 191 |
-| gap | 15 | 40 | 62 | 366 | 0 | 0 | 11 | 296 | 483 |
-| temporal_scope | 14 | 40 | 59 | 406 | 0 | 0 | 35 | 236 | 519 |
-| joint_compliance | 7 | 40 | 190 | 128 | 0 | 34 | 390 | 1 | 365 |
+| semantic | 14 | 40 | 127 | 255 | 0 | 0 | 0 | 354 | 436 |
+| finite_case | 9 | 40 | 174 | 183 | 10 | 55 | 298 | 21 | 406 |
+| threshold_grid | 20 | 40 | 190 | 179 | 45 | 122 | 188 | 6 | 429 |
+| dead_rule | 15 | 40 | 60 | 283 | 0 | 0 | 11 | 381 | 398 |
+| impossible_duty | 15 | 40 | 60 | 292 | 0 | 0 | 11 | 372 | 407 |
+| definition_defect | 13 | 0 | 92 | 84 | 0 | 0 | 74 | 527 | 189 |
+| gap | 15 | 40 | 60 | 366 | 0 | 0 | 11 | 298 | 481 |
+| temporal_scope | 14 | 40 | 57 | 406 | 0 | 0 | 35 | 238 | 517 |
+| joint_compliance | 7 | 40 | 188 | 128 | 0 | 34 | 392 | 1 | 363 |
 | amendment_regression | 3 | 0 | 276 | 2 | 0 | 116 | 361 | 32 | 281 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -38,7 +38,7 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
 | other | 49 | 160 | 635 | 741 | 14 | 147 | 776 | 1288 | 1585 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
-| procurement | 0 | 0 | 87 | 140 | 0 | 9 | 30 | 54 | 227 |
+| procurement | 0 | 0 | 69 | 140 | 0 | 13 | 32 | 66 | 209 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 56 | 99 | 163 | 1 | 16 | 19 | 64 | 320 |
@@ -49,10 +49,10 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
 | canton-10 | 8 | 16 | 29 | 45 | 7 | 10 | 55 | 90 | 98 |
-| canton-bosansko-podrinjski | 3 | 8 | 23 | 56 | 7 | 5 | 45 | 63 | 90 |
+| canton-bosansko-podrinjski | 3 | 8 | 14 | 56 | 7 | 7 | 46 | 69 | 81 |
 | canton-hercegovacko-neretvanski | 0 | 8 | 30 | 32 | 0 | 13 | 50 | 47 | 70 |
 | canton-posavski | 0 | 16 | 18 | 45 | 3 | 8 | 57 | 123 | 79 |
-| canton-sarajevo | 0 | 40 | 27 | 62 | 5 | 15 | 46 | 75 | 129 |
+| canton-sarajevo | 0 | 40 | 18 | 62 | 5 | 17 | 47 | 81 | 120 |
 | canton-srednjobosanski | 3 | 16 | 44 | 33 | 3 | 6 | 48 | 77 | 96 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
 | canton-unsko-sanski | 0 | 0 | 29 | 158 | 1 | 11 | 52 | 39 | 187 |
@@ -115,6 +115,7 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 | `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -172,6 +173,7 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
+| `canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -904,6 +906,7 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 - `documentation/screening/mh-1668.json (MH-1668)`
 - `documentation/screening/mh-1669.json (MH-1669)`
 - `documentation/screening/mh-167.json (MH-167)`
+- `documentation/screening/mh-1673.json (MH-1673)`
 - `documentation/screening/mh-1674.json (MH-1674)`
 - `documentation/screening/mh-1686.json (MH-1686)`
 - `documentation/screening/mh-169.json (MH-169)`
@@ -1072,4 +1075,4 @@ Acts: 790 (750 with extracted norms). Techniques: 10. Pairs: 7900.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2249.
+Findings named by `searched` entries (new or related): 2270.

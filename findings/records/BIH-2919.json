@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2919",
+  "title": "Repeating hunting rifle with a long rifled barrel in Kanton Sarajevo: category A, prohibited (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 st. 1 tač. a item 11, čl. 7 st. 1) vs the weapon with which game may be shot, and for roe deer the only one (FBiH Zakon o lovstvu čl. 54)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 6 st. 1 tač. a",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "ostalo vatreno oružje koje nije obuhvaćeno kategorijama A1, B, C ili D"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 6 st. 1 tač. c",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "repetirajuće i poluautomatsko dugocijevno vatreno oružje sa glatkom ili užljebljenom cijevi ukupne dužine do 60 cm"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 7 st. 1",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "Zabranjeno je nabavljanje, posjedovanje, držanje ili nošenje … kategorije A, osim ako ovim zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 54 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "quote": "Odstrjel divljači dozvoljen je samo lovačkom puškom kuglaricom sa izolučenom cijevi i puškom sačmaricom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 54 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "quote": "odstrjel medvjeda, kozoroga, muflona, srne i divokoze dozvoljen je samo lovačkom puškom kuglaricom sa izolučenom cijevi."
+    }
+  ],
+  "explanation": "Who: a licensed hunter in the canton and the police. Witness: a bolt-action rifle, 115 cm long, with a rifled barrel of 65 cm and a five-round magazine. It is in no permitted category of čl. 6: category B lists repeating long weapons only 'do 60 cm' (item 8), single-shot long weapons only with smooth barrels (item 11), combined weapons (item 7) and semi-automatic ones; A1 is semi-automatic, and C and D list no such rifle. So it falls into the residual item 11 of category A, which čl. 7 st. 1 prohibits and čl. 75 st. 1 tač. a punishes. The federal hunting law allows shooting game with exactly this kind of weapon, and for bear, mouflon, roe deer and chamois with nothing else; shooting with it needs carrying it. Single-shot rifles with a rifled barrel are in the same position. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) 'ukupne dužine do 60 cm' may be the length of the barrel, not of the weapon; the witness is longer on both readings, but many rifles would then be category B; (2) čl. 5 st. 1 tač. a item 7 defines hunting weapons as category B weapons with which game may be hunted, and čl. 12 st. 3 has them approved, so a reader may put every hunting rifle in category B against the list of čl. 6: prove that reading as a control; (3) čl. 54 may be held to regulate only the manner of hunting and to leave acquiring to the weapons laws; it still says which weapon is allowed; (4) a combined weapon with a rifled barrel is category B, so roe deer hunting is not made wholly impossible. The Bosansko-podrinjski law has these rifles in category B (čl. 6 tač. b items 9 and 10) and the USK law in category C (čl. 6 tač. c items 1 and 2), which suggests a class lost in drafting. Documents issued before 18/26 stay valid (čl. 83 st. 1), so new purchases are hit first.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

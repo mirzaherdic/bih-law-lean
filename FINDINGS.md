@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1163** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1184** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16895,6 +16895,68 @@ Who: the misdemeanour court and an owner with a licence to carry who carries a p
 - **Canton Zapadnohercegovački**, Zakon o oružju i streljivu, čl. 39 st. 4 (Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21) [source](https://mupzzh.gov.ba/zakoni-i-propisi/)
   > Fizička osoba iz stavka (3) ovog članka ne smije nositi oružje kada je pod utjecajem alkohola, opojnih droga ili drugih omamljujućih sredstava, odnosno kada je u takvom stanju da nije u mogućnosti shvatiti značenje svog postupanja, odnosno vladati svojom voljom.
 
+### BIH-2919 · Repeating hunting rifle with a long rifled barrel in Kanton Sarajevo: category A, prohibited (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 st. 1 tač. a item 11, čl. 7 st. 1) vs the weapon with which game may be shot, and for roe deer the only one (FBiH Zakon o lovstvu čl. 54)
+
+Severity: high · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: a licensed hunter in the canton and the police. Witness: a bolt-action rifle, 115 cm long, with a rifled barrel of 65 cm and a five-round magazine. It is in no permitted category of čl. 6: category B lists repeating long weapons only 'do 60 cm' (item 8), single-shot long weapons only with smooth barrels (item 11), combined weapons (item 7) and semi-automatic ones; A1 is semi-automatic, and C and D list no such rifle. So it falls into the residual item 11 of category A, which čl. 7 st. 1 prohibits and čl. 75 st. 1 tač. a punishes. The federal hunting law allows shooting game with exactly this kind of weapon, and for bear, mouflon, roe deer and chamois with nothing else; shooting with it needs carrying it. Single-shot rifles with a rifled barrel are in the same position. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) 'ukupne dužine do 60 cm' may be the length of the barrel, not of the weapon; the witness is longer on both readings, but many rifles would then be category B; (2) čl. 5 st. 1 tač. a item 7 defines hunting weapons as category B weapons with which game may be hunted, and čl. 12 st. 3 has them approved, so a reader may put every hunting rifle in category B against the list of čl. 6: prove that reading as a control; (3) čl. 54 may be held to regulate only the manner of hunting and to leave acquiring to the weapons laws; it still says which weapon is allowed; (4) a combined weapon with a rifled barrel is category B, so roe deer hunting is not made wholly impossible. The Bosansko-podrinjski law has these rifles in category B (čl. 6 tač. b items 9 and 10) and the USK law in category C (čl. 6 tač. c items 1 and 2), which suggests a class lost in drafting. Documents issued before 18/26 stay valid (čl. 83 st. 1), so new purchases are hit first.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 6 st. 1 tač. a (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > ostalo vatreno oružje koje nije obuhvaćeno kategorijama A1, B, C ili D
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 6 st. 1 tač. c (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > repetirajuće i poluautomatsko dugocijevno vatreno oružje sa glatkom ili užljebljenom cijevi ukupne dužine do 60 cm
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 7 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Zabranjeno je nabavljanje, posjedovanje, držanje ili nošenje … kategorije A, osim ako ovim zakonom nije drugačije propisano.
+- **Federation of BiH**, Zakon o lovstvu, čl. 54 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Odstrjel divljači dozvoljen je samo lovačkom puškom kuglaricom sa izolučenom cijevi i puškom sačmaricom.
+- **Federation of BiH**, Zakon o lovstvu, čl. 54 st. 2 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > odstrjel medvjeda, kozoroga, muflona, srne i divokoze dozvoljen je samo lovačkom puškom kuglaricom sa izolučenom cijevi.
+
+### BIH-2920 · Fine for a craftsman in Kanton Sarajevo for one weapons misdemeanour: 10.000 to 20.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 1) vs 2.000 to 4.000 KM (čl. 79 st. 2)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Who: the police or the misdemeanour court and a craftsman, a natural person with one legal personality. Witness: a craftsman who trades in weapons buys pistols for sale without the approval of čl. 63 st. 1. Čl. 79 st. 1 sets at least 10.000 KM, st. 2 at most 4.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i obrtnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the craftsman more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i obrtnik' may mean the responsible person in a legal person and the one employed by the craftsman; the words then need 'kod obrtnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 78 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 79 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Novčanom kaznom od 10.000,00 do 20.000,00 KM kaznit će se za prekršaj:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 79 st. 1 tač. aa (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > trgovac ili posrednik oružjem koji postupi suprotno odredbama člana 63. ovog zakona
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 79 st. 2 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Za prekršaje iz stava (1) ovog člana kaznit će se novčanom kaznom od 2.000,00 do 4.000,00 KM i odgovorno lice u pravnom licu i obrtnik.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. d (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > "trgovac oružjem" je pravno lice ili obrtnik
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. d (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > "obrtnik" je fizičko lice koje obavlja djelatnost u svoje ime i za svoj račun
+
+### BIH-2921 · Fine for an entrepreneur in Bosansko-podrinjski kanton for one weapons misdemeanour: 10.000 to 15.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1) vs 2.000 to 3.000 KM (čl. 76 st. 2)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Who: the police or the misdemeanour court and an entrepreneur, a natural person. Witness: an entrepreneur brokers a sale of weapons without the approval of čl. 63 st. 1. Čl. 76 st. 1 sets at least 10.000 KM, st. 2 at most 3.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i poduzetnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the entrepreneur more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i poduzetnik' may mean the responsible person in a legal person and the one employed by the entrepreneur; the words then need 'kod poduzetnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 77 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 76 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Новчаном казном од 10.000,00 до 15.000,00 КМ казнит ће се за прекршај:
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 76 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > правно лице и подузетник који се бави посредовањем у промету оружја и муниције без одобрења надлежне полицијске управе
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 76 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > За прекршаје из става (1) овог члана казниће се новчаном казном од 2.000,00 до 3.000,00 КМ и одговорно лице у правном лицу и подузетник.
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 5 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > “Самостални подузетник” је физичко лице које на основу посебних прописа обавља регистровану дјелатност
+
+### BIH-2925 · Unregistered category B weapon held when the new law of Kanton Sarajevo entered into force: hand it over at once (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 85 st. 1) vs apply for its registration (čl. 86 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Who: a person who on the day the law entered into force had an old, never registered pistol at home without an approval. Čl. 85 orders it handed over at once; čl. 86 orders the holder to apply for its registration and a document. Neither article names the choice or the other article. Handing over ends the holding: čl. 85 st. 2 treats it as a voluntary surrender that frees from liability, and surrendered weapons go to the commission of čl. 57. Registration means keeping the weapon: only when the application fails do the police take it (čl. 86 st. 4), so the applicant still has it until then. Main doubt: a person could hand the weapon over and also apply; the USK and TK laws say so expressly (the police keep the weapon while the request is decided) and were dropped for that reason in MH-1650, but this law has no such paragraph. Prove the reading 'hand over for keeping' as a control under which nothing collides. Specialis: the conditions cross (čl. 85: held on that day, also category A; čl. 86: any time, only unregistered A1 and B). If čl. 86 is read as the special way for weapons that can be legalised, it settles the pair. Stakes: čl. 75 st. 1 tač. a punishes holding such a weapon, and only čl. 85 st. 2 frees from liability; čl. 86 says nothing about it.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 85 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Lice koje na dan stupanja na snagu ovog zakona posjeduje oružje kategorije A, A1 i B suprotno odredbama čl. 11. stav (1) i 21. stav (1) ovog zakona obavezno je da ga odmah preda nadležnoj policijskoj upravi.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 86 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Lice koje posjeduje oružje kategorije A1 i B bez isprave o oružju, a koje prema ranije važećim propisima nije registrovano, dužno je nadležnoj policijskoj upravi podnijeti zahtjev za registraciju i izdavanje isprave o oružju.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 86 st. 4 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > U slučaju iz stava (3) ovog člana nadležna policijska uprava će oduzeti oružje, o čemu se donosi posebno rješenje.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -27954,6 +28016,176 @@ Who: a person who has drunk too much. Witness: they shout and quarrel in front o
 - **Canton Bosansko-podrinjski**, Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде, čl. 7 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 11/14) [source](https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf)
   > Новчаном казном од 250,00 до 1.000,00 КМ ће се казнити за прекршај: … ко конзумира алкохол у већим количинама усљед чега долази до нарушавања јавног реда и мира
 
+### BIH-2914 · Buying or selling a weapon without an approval in Kanton Sarajevo: a fine or prison from six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 75 st. 1 tač. a, b) vs prison only, from 30 days (FBiH Krivični zakon čl. 371 st. 1, čl. 43 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the criminal court and a person who buys a category B pistol without the approval of čl. 11, or a private owner who sells one to a buyer without an approval. Both are 'neovlašćeno' under the KZ. Witness 1: the court imposes a fine, which the cantonal law allows and the KZ does not prescribe. Witness 2: two months in prison, which the KZ allows and the cantonal law does not (a fine or at least six months). Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Doubt: a court may replace prison by a fine or go below a minimum when mitigating (KZ čl. 50, 51), so the witness has no mitigating circumstances. Decided alike with BIH-2779 and BIH-2780. Overlap: acquiring and selling any firearm, and holding category A; the KZ does not punish merely holding what citizens may acquire (A1 and B), nor lending (tač. c). For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years, above the cantonal ceiling of three (the question of BIH-2781).
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 75 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Novčanom kaznom ili kaznom zatvora od šest mjeseci do tri godine kaznit će se za krivično djelo:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 75 st. 1 tač. a (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > ko bez odobrenja nabavi, drži ili nosi vatreno oružje kategorije A, A1 i B
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 75 st. 1 tač. b (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > ko proda vatreno oružje kategorije A, A1 i B pravnom licu, obrtniku ili fizičkom licu koji nemaju odobrenje za nabavljanje te vrste oružja
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 371 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 43 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina.
+
+### BIH-2915 · Buying, holding or selling a category A weapon in Bosansko-podrinjski kanton: a fine or prison from six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 73 st. 1) vs prison only, from 30 days (FBiH Krivični zakon čl. 371 st. 1, čl. 43 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the criminal court and a person who keeps an automatic rifle at home. Čl. 7 st. 2 of the cantonal law prohibits category A, so citizens may not acquire it and holding it falls under the KZ too. Witness 1: a fine, allowed by the cantonal law and not prescribed by the KZ. Witness 2: two months in prison, allowed by the KZ and below the cantonal minimum. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Doubt: a court may replace prison by a fine or go below a minimum when mitigating (KZ čl. 50, 51), so the witness has no mitigating circumstances. Decided alike with BIH-2779 and BIH-2780. Item b (selling category A) has the same band. The exceptional approval for makers of ammunition (čl. 21 st. 3) is authority and outside the case. For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years (the question of BIH-2781).
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 73 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Новчаном казном или казном затвора од шест мјесеци до три године казниће се за кривично дјело:
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 73 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ко набави, држи или носи ватрено оружје, дијелове за ватрено оружје и муницију, када се за набављање тог оружја, дијелова за оружје не може издати одобрење - категорија А
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 371 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 43 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina.
+
+### BIH-2916 · Voluntary hand-in of an illegal weapon in Bosansko-podrinjski kanton by 1 January 2025: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 84 st. 2) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, 228, Krivični zakon čl. 371 st. 1 and 3)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: a person who held a prohibited weapon, the police station and the prosecutor. Witness: a man reported his automatic rifle and handed it in in December 2024, before any police action, and said he had held it for years. The cantonal law says no criminal proceedings are started against him. Under the federal law handing in lets the court punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings, and the prosecutor must prosecute (ZKP čl. 18). Time: the term of st. 2 ended on 1. 1. 2025, but it limits the hand-in, not the protection, so the clash stays for those who met it while prosecution is not time-barred: five years (KZ čl. 15 st. 1 tač. e), counted from the end of the unlawful holding (čl. 16 st. 1). Who hands in later is outside st. 2. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) 'osim ako zakonom nije drugačije propisano' in ZKP čl. 18 may include a cantonal law; the officials' duty to report (čl. 228 st. 1) and čl. 371 st. 3 have no such words; (2) KZ čl. 2 st. 1 counts cantonal criminal provisions as criminal legislation in the Federation; (3) whether a canton may regulate prosecution is a question of competence, not claimed. For category B the KZ is met only if the weapon was also acquired without authority. Decided alike with BIH-2776 and BIH-2777.
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 84 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Osoba koja najkasnije do 1. 1. 2025. godine postupi sukladno stavku (1) ovog članka … protiv te osobe se neće pokretati prekršajni niti krivični postupak.
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 84 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Osoba koja posjeduje ili pronađe oružje, bitne dijelove oružja, municiju i minsko-eksplozivna sredstava čije je nabavljanje, držanje i nošenje ovim Zakonom zabranjeno ili je za isto potrebno odobrenje za nabavku, obvezno je isto bez odgađanja prijaviti najbližoj policijskoj stanici radi njegove predaje.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 18 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano.
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 228 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način.
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 371 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 371 st. 3 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti.
+
+### BIH-2917 · Repeated weapons misdemeanour in Kanton Sarajevo: the ban on the activity is obligatory, up to six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 4) vs the court may impose it, on a natural person only on finding a danger and for at least three months (FBiH Zakon o prekršajima čl. 32 st. 3, 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and a company or craftsman ('obrtnik', a natural person, čl. 5 st. 1 tač. d item 5) that trades in or repairs weapons. Witness 1: a company that repairs weapons breaks čl. 59 for the second time and the court finds no danger of new offences. The cantonal law orders a ban; the federal law lets the court leave it out, and for a craftsman does not allow it without that danger. Witness 2: a ban of one month on a craftsman, which the cantonal law allows and čl. 32 st. 3 does not. For a first offence st. 3 says 'može se izreći', so only witness 2 applies there. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 79 st. 4 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > a za ponovljene prekršaje iz stava (1) tač. b), c), d), g), k), n), r), s), t), u), v), z), aa), bb), cc), dd) i ee) obavezno se izriče i zaštitna mjera zabrane vršenja djelatnosti u trajanju do šest mjeseci.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2918 · Weapons misdemeanour of a company or entrepreneur in Bosansko-podrinjski kanton: the ban on the activity is always imposed and lasts six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 3, čl. 77 st. 3) vs the court may impose it, for the time it finds needed (FBiH Zakon o prekršajima čl. 29 st. 2, čl. 32 st. 3, 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and a company or entrepreneur ('poduzetnik', a natural person, čl. 5 tač. b item 13). Witness 1: a dealer sells ammunition once to a buyer without a document (čl. 77 st. 1 tač. j) and the court sees no danger of a new offence. The cantonal law orders the ban; the federal law lets the court leave it out, and for a natural person does not allow it without that danger. Witness 2: the court finds two months enough for a company. The federal law then fixes two months; the cantonal law knows only six. The ban follows a first offence, unlike the Sarajevo law (čl. 79 st. 3 and 4). Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 76 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > изрећи ће се и заштитна мјера забране вршења дјелатности у трајању од шест мјесеци.
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 77 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > а за прекршаје из става (1) тачка ј) изрећи ће се и заштитна мјера забране вршења дјелатности у трајању од шест мјесеци.
+- **Federation of BiH**, Zakon o prekršajima, čl. 29 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Trajanje zaštitne mjere predstavlja najkraći period potreban da se okrivljeni spriječi da počini sličan prekršaj, kao što je određeno od suda
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2922 · Carrying a category B weapon without any document in Bosansko-podrinjski kanton: a fine of 1.000 to 3.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. a) vs 500 to 1.000 KM (čl. 75 st. 1 tač. e, čl. 34 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the misdemeanour court and a person stopped in the street with a pistol for which he has no document at all. He carries it 'bez odobrenja' and 'bez oružnog lista'. Witness: a fine of 2.000 KM, allowed by čl. 74 and above the ceiling of čl. 75. Read as two duties only, the ranges meet at exactly 1.000 KM (the doubt noted in BIH-0096). The confiscation differs too: čl. 74 st. 2 orders it for tač. a, čl. 75 st. 2 leaves tač. e out. One misdemeanour or two: both punish the same act against the one prohibition of carrying category B without a document (čl. 7 st. 3). Main doubt, specialis: if 'odobrenje' is only the approval to acquire (čl. 10, which tač. a cites), a carrier without it normally has no licence either, so tač. a is the narrower rule and settles the pair, and čl. 75 keeps those who have an approval but no licence. If 'odobrenje' stands for the document that allows holding and carrying, the two points describe the same case and nothing orders them. The certification must decide it.
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 74 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Новчаном казном од 1.000,00 до 3.000,00 КМ казниће се за прекршај:
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 74 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ко без одобрења набави, држи или носи ватрено оружје категорије Б
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 75 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Новчаном казном од 500,00 до 1.000,00 КМ казниће се за прекршај:
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 75 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ко поступи противно одредбама члана 34. овог Закона
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 34 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Оружје категорије Б се не смије носити без оружног листа.
+
+### BIH-2923 · Unsafe keeping of a weapon by its owner in Kanton Sarajevo: a fine of 500 to 1.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1 tač. a) vs 1.000 to 2.000 KM (čl. 77 st. 1 tač. l, čl. 43 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the misdemeanour court and an owner who has no metal cabinet and keeps a pistol in an unlocked drawer. He does not meet the conditions for safe keeping (tač. a) and keeps the weapon contrary to čl. 43 st. 1 (tač. l). Witness: a fine of 1.500 KM, allowed by čl. 77 and above the ceiling of čl. 76 (the ranges meet only at 1.000 KM, the doubt of BIH-0096). Čl. 77 st. 2 also orders confiscation, čl. 76 st. 2 does not for tač. a. Main doubt: one rule or two. Čl. 11 st. 5 tač. c is a condition for the approval, stated by the applicant, and čl. 43 the standing duty; if they are two rules there are two misdemeanours and nothing collides (control). For one rule: what must be met under both is the same safe keeping, and the bylaw of čl. 21 st. 7 describes it for both. Specialis does not order them: a person may lack a cabinet and have the weapon with a dealer, and an owner with a cabinet may leave the weapon out.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 76 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Novčanom kaznom od 500,00 do 1.000,00 KM kaznit će se za prekršaj fizičko lice:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 76 st. 1 tač. a (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > koje ne ispunjava uslove za siguran smještaj i čuvanje oružja (član 11. stav (5) tačka c) ovog zakona);
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 77 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Novčanom kaznom od 1.000,00 do 2.000,00 KM kaznit će se za prekršaj fizičko lice koje:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 77 st. 1 tač. l (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > postupi suprotno odredbama člana 43. ovog zakona
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 43 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Oružje i municija moraju se čuvati tako da nisu dostupni fizičkom licu koje nije ovlašteno posjedovati ga
+
+### BIH-2924 · Air weapon of 4,5 mm with more than 10,5 J and less than 200 m/s in Bosansko-podrinjski kanton: category C, not to be held without a certificate (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 tač. c item 6, čl. 7 st. 4) vs category D, no approval or report (čl. 6 tač. d item 4, čl. 32 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: an adult who owns an air rifle, and the police. Both classes join energy and speed by 'ili', so they overlap. Witness: a 4,5 mm air rifle that shoots a pellet of 0,85 g at 190 m/s, about 15 J. Its energy is 10,5 J or more, so it is category C, which must be reported within eight days (čl. 30 st. 2) and may not be held without the certificate. Its speed is below 200 m/s and its calibre 4,5 mm, so it is category D, which may be held without a report. The reading rests on how 'ili' and 'i' group: 'energy, or (speed and calibre)' in both items. On the grouping '(energy or speed) and calibre' the calibre divides the classes and nothing overlaps, but then a powerful 4,5 mm rifle is in neither; prove it as a control. Neither class is narrower than the other. The same wording and question as BIH-2787 (Zeničko-dobojski kanton).
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 6 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ваздушно оружје чија је кинетичка енергија 10,5 Ј или већа или је брзина пројектила 200 м/с или већа и калибра већег од 4,5 мм
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 7 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Забрањено је држање или ношење оружја категорије Ц без
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 6 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ваздушно оружје чија је кинетичка енергија мања од 10,5 Ј или је брзина пројектила мања од 200 м/с и калибра 4,5 мм и мањег
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 32 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Физичко лице старије од 18 година, правно лице и подузетник, могу набављати и држати без одобрења и пријаве надлежној полицијској управи оружје из категорије Д.
+
+### BIH-2927 · Weapon temporarily seized in Bosansko-podrinjski kanton from an owner found not liable: it is returned (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 52 st. 5) vs it is confiscated where public safety requires (FBiH Zakon o krivičnom postupku čl. 412 st. 1, Zakon o prekršajima čl. 31 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the police, the court and the owner of a registered pistol. Witness: the owner threatens a neighbour with the pistol in a psychotic state; the court finds that he was not accountable and therefore not guilty. The cantonal law says the seized weapon 'će se vratiti vlasniku'. The federal laws order it confiscated all the same when public safety requires it. Priority: different legal orders, so neither the later nor the special rule decides; for misdemeanours čl. 113 st. 2 of the Zakon o prekršajima names the law to apply, which is kept as a finding. Main doubt: čl. 54 of the cantonal law says that weapons seized in concluded proceedings are dealt with as the court decides; if it covers this case, čl. 52 st. 5 is left for cases without a court decision on the weapon and nothing collides (control). Against that, čl. 52 st. 5 speaks of the outcome of the same proceedings and has no exception. The police could also take the weapon again in administrative proceedings (čl. 50), which does not change the duty to return it. 'Interesi opće sigurnosti' is an open term for the court: the proof needs it as a hypothesis. The Sarajevo law avoids the clash (čl. 53 st. 5: as the competent authority decides).
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 52 st. 5 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Уколико се у поступку утврди да власник није прекршајно, односно кривично одговоран, одузето оружје, муниција и исправе о оружју ће се вратити власнику
+- **Federation of BiH**, Zakon o krivičnom postupku Federacije Bosne i Hercegovine, čl. 412 st. 1 (Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm)
+  > Predmeti koji se po KZFBiH moraju oduzeti oduzet će se i kad se krivični postupak ne završi presudom kojom se optuženi proglašava krivim, ako to zahtijevaju interesi opće sigurnosti
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 78 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih)
+  > Predmeti koji su na bilo koji način, u cjelini ili djelimično, upotrijebljeni ili su bili namijenjeni da budu upotrijebljeni za učinjenje krivičnog djela ili koji su nastali učinjenjem krivičnog djela bit će oduzeti ako su vlasništvo učinitelja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 31 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Predmeti koji se prema zakonu mogu oduzeti ili se oduzimaju, oduzet će se i kada se prekršajni postupak ne završi odlukom kojom se okrivljeni oglašava odgovornim, ako to zahtjevaju interesi opće sigurnosti ili razlozi morala
+
+### BIH-2928 · Minor of 14 or 15 with a category D weapon in Kanton Sarajevo: a fine of 500 to 1.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1 tač. o) vs only educational measures (FBiH Zakon o prekršajima čl. 41 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Who: the misdemeanour court and a boy of 15 who buys and carries a pepper spray or a flick knife. Only persons over 18 may (over 16 for sprays, čl. 7 st. 4 and 35). The cantonal law fines 'prekršajno odgovorno maloljetno lice'; the federal law allows only educational measures for a minor of 14 or 15. Main doubt: 'prekršajno odgovorno' may mean only minors who can be fined, those of 16 and 17 (čl. 41 st. 2), and then nothing collides (control). Against that, the federal law makes minors answer for misdemeanours from 14 (čl. 40 st. 2) and separates liability from the kind of sanction. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md keeps as a finding. The fine for the parent in the same point agrees with čl. 40 st. 8 and is no part of the claim. The other laws read here and in MH-1650 do not name minors as persons to be fined in these words.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 76 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Novčanom kaznom od 500,00 do 1.000,00 KM kaznit će se za prekršaj fizičko lice:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 76 st. 1 tač. o (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > prekršajno odgovorno maloljetno lice koje nabavi, drži i nosi oružje kategorije D suprotno odredbama člana 35. ovog zakona
+- **Federation of BiH**, Zakon o prekršajima, čl. 41 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Maloljetniku koji je u vrijeme izvršenja prekršaja navršio 14 a nije navršio 16 godina života (mlađi maloljetnik) mogu se izreći samo odgojne mjere.
+- **Federation of BiH**, Zakon o prekršajima, čl. 40 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prema maloljetniku koji u vrijeme izvršenja prekršaja nije navršio 14 godina života ne može se pokrenuti, ni voditi prekršajni postupak.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -33681,6 +33913,123 @@ Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-sea
   > klanje životinja dopušteno je i izvan klaonice samo u slučaju klanja iz nužde koje nije moguće obaviti u klaonici
 - **BiH (state)**, Zakon o veterinarstvu u Bosni i Hercegovini, čl. 28 st. 1 (Službeni glasnik BiH 34/02) [source](https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf)
   > Klanje životinja i proizvodnja prehrambenih proizvoda i stočne hrane izvan registriranih objekata bit će dozvoljeni jedino u izuzetnim slučajevima koje propisuje Vijeće ministara, na prijedlog Ureda.
+
+### BIH-2926 · Weapon of a minor heir kept by the police in Bosansko-podrinjski kanton: kept until the heir is 18 (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 49 st. 2) vs property of the Ministry after three years (čl. 49 st. 6)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the police and a child who inherits a hunting rifle. Witness: the owner dies when his daughter, the only heir, is 10; the family hands the rifle over within 60 days (čl. 48 st. 1). St. 2 orders it kept for her until she is 18, eight years. St. 6 makes it the Ministry's property three years after the hand-over, because no heir took it over; she could not, since she is a minor. In the fourth year the police cannot both keep it for her and treat it as the Ministry's. Specialis is the doubt: st. 2 is about one kind of heir and st. 6 about all, which would settle the pair; against that, st. 2 is worded as an exception to st. 1 only, and st. 6 does not except minors. The same question as BIH-2789 (Zeničko-dobojski kanton). In the Sarajevo law nothing collides: čl. 49 st. 7 speaks of cases without probate proceedings.
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 49 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Изузетно од става (1) овог члана, оружје и муниција малољетног насљедника чуваће се код надлежне полицијске управе док не наврши 18 година живота.
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 49 st. 6 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Уколико законски насљедници умрлог лица не преузму оружје и муницију од надлежне полицијске управе у року од три године од дана предаје, оружје и муниција постају власништво Министарства.
+
+### BIH-2929 · Semi-automatic long weapon that both fires more than 11 rounds and holds at most three: category B item 6 of the Kanton Sarajevo weapons law describes no weapon (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 st. 1 tač. c item 6, tač. b item 2)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: the police department that must place a semi-automatic rifle in a category. Item 6 of category B takes 'the weapon listed in' category A1 item 2, which can fire more than 11 rounds without reloading and has a magazine of more than 10. It then asks that magazine and chamber together hold no more than three. No weapon meets both. A semi-automatic rifle over 60 cm for three rounds with a removable magazine is then in no item of categories A1 to D: item 4 of category B starts above three. It would fall to the prohibited residual class (tač. a item 11). Doubts: (1) 'navedeno u' may refer only to the kind of weapon (semi-automatic, long, centre-fire) and not to its capacity; then the item works, and it is probably what was meant; (2) a rifle with a removable magazine may be A1 with a large magazine and item 6 with a small one, if the class follows the magazine that can be inserted rather than the one that is. Prove both readings as controls. The USK law has the same item with the same reference (čl. 6 tač. b item 6); MH-1650 did not record it, so decide it together.
+
+- Condition no situation meets: poluautomatsko dugocijevno vatreno oružje navedeno u stavu (1) tačka b) alineja 2) ovog člana, kod kojeg spremnik i ležište metka ne mogu zajedno primiti više od tri metka
+- in: Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 6 st. 1 tač. c
+- Why: The weapon must be one of tač. b item 2 (more than 11 rounds without reloading, a magazine of more than 10) and at the same time hold at most three rounds in magazine and chamber together.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 6 st. 1 tač. c (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > poluautomatsko dugocijevno vatreno oružje navedeno u stavu (1) tačka b) alineja 2) ovog člana, kod kojeg spremnik i ležište metka ne mogu zajedno primiti više od tri metka
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 6 st. 1 tač. b (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > dugo vatreno oružje koje omogućuje ispaljivanje više od 11 metaka bez ponovnog punjenja, ako je spremnik kapaciteta većeg od 10 metaka dio tog vatrenog oružja ili se u njega umeće odvojivi spremnik kapaciteta većeg od 10 metaka
+
+### BIH-2930 · Approval only to hold for an heir without a justified reason in Kanton Sarajevo: every heir has a justified reason (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 29 st. 4, čl. 12 st. 5 tač. b, čl. 11 st. 4 tač. a)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: the police department and a person who inherits a hunting rifle and is no hunter. Čl. 29 st. 4 gives an approval only to hold, without carrying, to the heir who inherited the weapon and does not meet čl. 11 st. 4 tač. a, the justified reason. But čl. 12 st. 5 tač. b says that a person has a justified reason when the weapon was inherited. So every heir meets the condition and st. 4 has no case; the heir gets the full weapon licence under st. 3. The rule also asks that an approval to acquire was issued, which itself needs the justified reason (čl. 11 st. 3, 19 st. 1). Doubt: st. 4 may mean the heir who has no reason other than the inheritance (no membership of a hunting or shooting club); that is probably what was meant, but tač. a then has no meaning of its own beside čl. 12 st. 3 and 6. The conditions are joined by 'i'; if a missing club membership alone were enough, the rule would work: prove it as a control.
+
+- Condition no situation meets: a koje ne ispunjava uslove iz člana 11. stav (4) tačka a)
+- in: Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 29 st. 4
+- Why: The rule is about a weapon that was inherited, and čl. 12 st. 5 tač. b makes the inheritance itself the justified reason that čl. 11 st. 4 tač. a asks for.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 29 st. 4 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Fizičkom licu, koje je naslijedilo oružje na osnovu pravosnažnog rješenja o nasljeđivanju i kome je izdato odobrenje za nabavljanje oružja, a koje ne ispunjava uslove iz člana 11. stav (4) tačka a) i člana 12. st. (3) i (6) ovog zakona, prilikom registracije izdaje se odobrenje za držanje oružja.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 12 st. 5 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Izuzetno od st. (2) i (3) ovog člana fizičko lice ima opravdani razlog za nabavljanje oružja ukoliko je:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 12 st. 5 tač. b (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > oružje stečeno na osnovu naslijeđa
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 11 st. 4 tač. a (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > da ima opravdani razlog za nabavljanje oružja
+
+### BIH-2931 · Fine for not reporting a purchase of ammunition within the prescribed time in Bosansko-podrinjski kanton: no such duty or time is prescribed (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. e, čl. 76 st. 1 tač. e, čl. 24)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: an owner who buys ammunition, and the police. The second half of tač. e in čl. 74 and 76 fines the buyer who 'u propisanom roku ne prijavi nabavku municije' and cites čl. 24. Čl. 24 sets no duty to report and no time; the only report is the dealer's (čl. 60 st. 2), with its own fine (čl. 76 st. 1 tač. aa). So nobody can miss the prescribed time. The claim is limited to that half; the first half (ammunition without a document) works. Doubts: a bylaw might set such a time (čl. 70 st. 1 keeps a register 'prijavi nabavke municije'), though none of the bylaws čl. 78 calls for is about it, and a duty backed by a fine needs a legal basis; the point may be a leftover of an earlier text with that duty. The Sarajevo law has the duty and eight days (čl. 25 st. 2).
+
+- Condition no situation meets: у прописаном року не пријави набавку муниције
+- in: Закон о набављању, држању и ношењу оружја и муниције, čl. 74 st. 1
+- Why: The cited čl. 24 and the rest of the act prescribe no time within which a buyer must report a purchase of ammunition, so no purchase is reported outside it.
+
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 74 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > ко набави муницију за оружје за које нема издат оружни лист или у прописаном року не пријави набавку муниције (члан 24. овог Закона),
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 76 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > правно лице и подузетник који набави муницију за оружје за које нема издат оружни лист или у прописаном року не пријави набавку муниције (члан 24. овог Закона),
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 24 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Муниција се може набављати само за врсту оружја за које лице има важећу исправу о оружју
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 24 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Набављање муниције може извршити лице којем је издат оружни лист уз посједовање истог и личне карте, или уз посједовање одобрења за држање оружја.
+- **Canton Bosansko-podrinjski**, Закон о набављању, држању и ношењу оружја и муниције, čl. 60 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23) [source](https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf)
+  > Овлаштени трговац оружја може продавати муницију само лицу која има важећу исправу о оружју, а у року од пет дана од дана продаје дужан је о томе обавијестити полицијску управу која је издала важећу исправу о оружју.
+
+### BIH-2932 · Collector with nine registered old weapons in Kanton Sarajevo: the permit is issued from nine pieces (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 33 st. 1) vs it is a document for who has more than ten (čl. 5 st. 1 tač. c item 5)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the police department and a collector who owns exactly nine (or ten) registered old weapons and no others, and meets all other conditions. Čl. 33 st. 1 has the document issued from nine pieces; the definition says the collector's permit is issued to who has more than ten. The department either issues it or refuses. Doubts: (1) the definition may only describe the document and not set a condition; then čl. 33 alone decides and nothing collides (control); (2) čl. 33 st. 1 speaks of the 'odobrenje za sakupljanje starog oružja' and may mean by it the approval of čl. 9 st. 1 tač. f, with the permit of tač. h left to the definition; but st. 1, 2 and 3 treat collectors as well and give the number nine for them; (3) the definition counts all registered weapons, čl. 33 only old ones, so the witness owns no others. Neither rule is narrower.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 33 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Nadležna policijska uprava izdaje odobrenje za sakupljanje starog oružja fizičkom licu, pravnom licu i obrtniku koji se bavi sakupljanjem starog oružja ili kolekcionarstvom, koji posjeduje najmanje četiri, odnosno devet komada za kolekcionare, registrovanog starog oružja
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. c (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > "kolekcionarska dozvola" je isprava za sakupljanje i držanje starog oružja koja se izdaje fizičkom, pravnom licu i obrtniku odnosno kolekcionaru koje posjeduje više od deset komada različitog registrovanog oružja
+
+### BIH-2933 · Trophy cold weapon in Kanton Sarajevo: the owner must enclose a certificate that it was disabled, which no authorised workshop may give (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 34 st. 3, čl. 59 st. 1, čl. 5 st. 1 tač. a item 14)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a person who receives his grandfather's sabre as a keepsake. A cold weapon kept as a memory is trophy weapon (čl. 5) and so category C (čl. 6 st. 1 tač. d item 4), to be reported within eight days with a certificate that it was disabled. The definition asks for disabling only of firearms and air weapons, so the sabre was never disabled. The workshops of čl. 58 may take in only weapons with a valid document; a cold weapon has none (category D needs none), and the certificate of report comes only after the report. So the certificate cannot lawfully be had in time. Doubts: (1) 'ovlaštena organizacija' in čl. 34 st. 3 may be another body than the workshops of čl. 58; (2) the certificate may be asked only where the definition asks for disabling, so not for cold weapons, which would settle it: prove this reading as a control; (3) a cold weapon kept as a memory might be treated as plain category D (item 3), but the special class prevails. The Bosansko-podrinjski law takes cold weapons out of category C (čl. 6 tač. c item 5).
+
+- Duty: Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 34 st. 3
+- Situation in its scope: A sabre kept as a family memory, never disabled and without any document, is acquired and must be reported within eight days.
+- Why it cannot be met: The certificate that it was disabled can come only from an authorised workshop, which may take in only a weapon with a valid document (čl. 59 st. 1); the first document for this weapon is the certificate of report, issued after the report the other certificate must accompany.
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 34 st. 3 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Lice koje prijavljuje trofejno oružje, donosi oružje na uvid u nadležnu policijsku upravu i pored dokaza o porijeklu, prilaže i potvrdu o onesposobljenosti, izdatu od strane ovlaštene organizacije ili obrtnika.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. a (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > "trofejno oružje" je vatreno i vazdušno oružje koje je od strane ovlaštene organizacije ili ovlaštenog pojedinca trajno onesposobljeno za upotrebu i hladno oružje koje se čuva kao uspomena iz ranijeg perioda historije
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 59 st. 1 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Pravna lica i obrtnici iz člana 58. ovog zakona mogu primiti radi popravljanja, modifikacije, prepravljanja ili trajnog onesposobljavanja oružja, samo oružje za koje je izdata važeća isprava o oružju.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 34 st. 2 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Lica iz stava (1) ovog člana obavezna su da u roku od osam dana od dana nabavljanja oružja nadležnoj policijskoj upravi prijave oružje.
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 34 st. 4 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > Nadležna policijska uprava izdaje potvrdu o prijavi oružja.
+
+### BIH-2934 · Are empty cases and bullets ammunition in Kanton Sarajevo? Named as ammunition (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 5 st. 1 tač. b item 1) and excluded as non-explosive components (čl. 5 st. 2 tač. i)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Who: a person who has a box of brass cases or bullets, and the police. Item 1 says ammunition is also its component parts and names cases and bullets; both hold no explosive, and st. 2 tač. i says non-explosive components are not ammunition. No meaning of 'municija' for the whole act makes both true for a case. It matters for the prohibition of category A ammunition parts (čl. 7 st. 1), for the duty to report purchases (čl. 25 st. 2) and for sales (čl. 64 st. 5). Main doubt: st. 2 may be read as an exception to st. 1, which has a meaning that satisfies both; then the words 'čahure' and 'zrna' in item 1 have no effect. Item 2 of tač. a writes such an exception for firearms ('osim izuzetaka u stavu (2) ovog člana'), item 1 of tač. b does not, which speaks for the failure. In the Bosansko-podrinjski law the heading of čl. 4 ('Izuzeci od pojma oružja i municije') makes it an exception, so that law is no part of the claim.
+
+- Term: municija
+- defined in: Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. b; Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 2; Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 2 tač. i
+- Failure: unsatisfiable
+- Why: A brass case is ammunition under st. 1 tač. b item 1, which names 'čahure', and is not under st. 2 tač. i, because it is a non-explosive component.
+- Reading it rests on: St. 2 is taken as a second definition for the whole act ('u smislu ovog zakona') and not as an exception to st. 1, since st. 1 refers to the exceptions of st. 2 only for firearms (tač. a item 2).
+
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 1 tač. b (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > "municija" su meci kao cjelina ili njegovi sastavni dijelovi, uključujući čahure, inicijalne kapisle, potisno punjenje, zrna ili projektili koji se koriste u vatrenom oružju
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 2 (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > U smislu ovog zakona ne smatra se oružjem i municijom:
+- **Canton Sarajevo**, Zakon o nabavljanju, držanju i nošenju oružja i municije, čl. 5 st. 2 tač. i (Službene novine Kantona Sarajevo 18/26) [source](https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf)
+  > neeksplozivne komponente municije
 
 ## Rejected candidates
 

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2918",
+  "title": "Weapons misdemeanour of a company or entrepreneur in Bosansko-podrinjski kanton: the ban on the activity is always imposed and lasts six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 3, čl. 77 st. 3) vs the court may impose it, for the time it finds needed (FBiH Zakon o prekršajima čl. 29 st. 2, čl. 32 st. 3, 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 76 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "изрећи ће се и заштитна мјера забране вршења дјелатности у трајању од шест мјесеци."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 77 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "а за прекршаје из става (1) тачка ј) изрећи ће се и заштитна мјера забране вршења дјелатности у трајању од шест мјесеци."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 29 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Trajanje zaštitne mjere predstavlja najkraći period potreban da se okrivljeni spriječi da počini sličan prekršaj, kao što je određeno od suda"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a company or entrepreneur ('poduzetnik', a natural person, čl. 5 tač. b item 13). Witness 1: a dealer sells ammunition once to a buyer without a document (čl. 77 st. 1 tač. j) and the court sees no danger of a new offence. The cantonal law orders the ban; the federal law lets the court leave it out, and for a natural person does not allow it without that danger. Witness 2: the court finds two months enough for a company. The federal law then fixes two months; the cantonal law knows only six. The ban follows a first offence, unlike the Sarajevo law (čl. 79 st. 3 and 4). Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

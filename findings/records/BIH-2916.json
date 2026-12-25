@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2916",
+  "title": "Voluntary hand-in of an illegal weapon in Bosansko-podrinjski kanton by 1 January 2025: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 84 st. 2) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, 228, Krivični zakon čl. 371 st. 1 and 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 84 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Osoba koja najkasnije do 1. 1. 2025. godine postupi sukladno stavku (1) ovog članka … protiv te osobe se neće pokretati prekršajni niti krivični postupak."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Osoba koja posjeduje ili pronađe oružje, bitne dijelove oružja, municiju i minsko-eksplozivna sredstava čije je nabavljanje, držanje i nošenje ovim Zakonom zabranjeno ili je za isto potrebno odobrenje za nabavku, obvezno je isto bez odgađanja prijaviti najbližoj policijskoj stanici radi njegove predaje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 228 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
+    }
+  ],
+  "explanation": "Who: a person who held a prohibited weapon, the police station and the prosecutor. Witness: a man reported his automatic rifle and handed it in in December 2024, before any police action, and said he had held it for years. The cantonal law says no criminal proceedings are started against him. Under the federal law handing in lets the court punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings, and the prosecutor must prosecute (ZKP čl. 18). Time: the term of st. 2 ended on 1. 1. 2025, but it limits the hand-in, not the protection, so the clash stays for those who met it while prosecution is not time-barred: five years (KZ čl. 15 st. 1 tač. e), counted from the end of the unlawful holding (čl. 16 st. 1). Who hands in later is outside st. 2. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) 'osim ako zakonom nije drugačije propisano' in ZKP čl. 18 may include a cantonal law; the officials' duty to report (čl. 228 st. 1) and čl. 371 st. 3 have no such words; (2) KZ čl. 2 st. 1 counts cantonal criminal provisions as criminal legislation in the Federation; (3) whether a canton may regulate prosecution is a question of competence, not claimed. For category B the KZ is met only if the weapon was also acquired without authority. Decided alike with BIH-2776 and BIH-2777.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

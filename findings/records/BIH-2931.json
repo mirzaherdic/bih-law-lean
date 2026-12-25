@@ -1,0 +1,63 @@
+{
+  "id": "BIH-2931",
+  "title": "Fine for not reporting a purchase of ammunition within the prescribed time in Bosansko-podrinjski kanton: no such duty or time is prescribed (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. e, čl. 76 st. 1 tač. e, čl. 24)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "ко набави муницију за оружје за које нема издат оружни лист или у прописаном року не пријави набавку муниције (члан 24. овог Закона),"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 76 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "правно лице и подузетник који набави муницију за оружје за које нема издат оружни лист или у прописаном року не пријави набавку муниције (члан 24. овог Закона),"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Муниција се може набављати само за врсту оружја за које лице има важећу исправу о оружју"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Набављање муниције може извршити лице којем је издат оружни лист уз посједовање истог и личне карте, или уз посједовање одобрења за држање оружја."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 60 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Овлаштени трговац оружја може продавати муницију само лицу која има важећу исправу о оружју, а у року од пет дана од дана продаје дужан је о томе обавијестити полицијску управу која је издала важећу исправу о оружју."
+    }
+  ],
+  "explanation": "Who: an owner who buys ammunition, and the police. The second half of tač. e in čl. 74 and 76 fines the buyer who 'u propisanom roku ne prijavi nabavku municije' and cites čl. 24. Čl. 24 sets no duty to report and no time; the only report is the dealer's (čl. 60 st. 2), with its own fine (čl. 76 st. 1 tač. aa). So nobody can miss the prescribed time. The claim is limited to that half; the first half (ammunition without a document) works. Doubts: a bylaw might set such a time (čl. 70 st. 1 keeps a register 'prijavi nabavke municije'), though none of the bylaws čl. 78 calls for is about it, and a duty backed by a fine needs a legal basis; the point may be a leftover of an earlier text with that duty. The Sarajevo law has the duty and eight days (čl. 25 st. 2).",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "у прописаном року не пријави набавку муниције",
+    "why_unsatisfiable": "The cited čl. 24 and the rest of the act prescribe no time within which a buyer must report a purchase of ammunition, so no purchase is reported outside it."
+  }
+}

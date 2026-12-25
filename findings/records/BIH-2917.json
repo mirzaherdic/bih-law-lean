@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2917",
+  "title": "Repeated weapons misdemeanour in Kanton Sarajevo: the ban on the activity is obligatory, up to six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 4) vs the court may impose it, on a natural person only on finding a danger and for at least three months (FBiH Zakon o prekršajima čl. 32 st. 3, 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 79 st. 4",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "a za ponovljene prekršaje iz stava (1) tač. b), c), d), g), k), n), r), s), t), u), v), z), aa), bb), cc), dd) i ee) obavezno se izriče i zaštitna mjera zabrane vršenja djelatnosti u trajanju do šest mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti ili narediti zatvaranje poslovnih prostorija ili nametnuti druga ograničenja u vršenju djelatnosti pravnom licu u periodu do šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court and a company or craftsman ('obrtnik', a natural person, čl. 5 st. 1 tač. d item 5) that trades in or repairs weapons. Witness 1: a company that repairs weapons breaks čl. 59 for the second time and the court finds no danger of new offences. The cantonal law orders a ban; the federal law lets the court leave it out, and for a craftsman does not allow it without that danger. Witness 2: a ban of one month on a craftsman, which the cantonal law allows and čl. 32 st. 3 does not. For a first offence st. 3 says 'može se izreći', so only witness 2 applies there. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

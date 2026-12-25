@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2915",
+  "title": "Buying, holding or selling a category A weapon in Bosansko-podrinjski kanton: a fine or prison from six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 73 st. 1) vs prison only, from 30 days (FBiH Krivični zakon čl. 371 st. 1, čl. 43 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Новчаном казном или казном затвора од шест мјесеци до три године казниће се за кривично дјело:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 73 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "ко набави, држи или носи ватрено оружје, дијелове за ватрено оружје и муницију, када се за набављање тог оружја, дијелова за оружје не може издати одобрење - категорија А"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 371 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 43 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
+    }
+  ],
+  "explanation": "Who: the criminal court and a person who keeps an automatic rifle at home. Čl. 7 st. 2 of the cantonal law prohibits category A, so citizens may not acquire it and holding it falls under the KZ too. Witness 1: a fine, allowed by the cantonal law and not prescribed by the KZ. Witness 2: two months in prison, allowed by the KZ and below the cantonal minimum. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Doubt: a court may replace prison by a fine or go below a minimum when mitigating (KZ čl. 50, 51), so the witness has no mitigating circumstances. Decided alike with BIH-2779 and BIH-2780. Item b (selling category A) has the same band. The exceptional approval for makers of ammunition (čl. 21 st. 3) is authority and outside the case. For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years (the question of BIH-2781).",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

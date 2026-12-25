@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2921",
+  "title": "Fine for an entrepreneur in Bosansko-podrinjski kanton for one weapons misdemeanour: 10.000 to 15.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1) vs 2.000 to 3.000 KM (čl. 76 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 76 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Новчаном казном од 10.000,00 до 15.000,00 КМ казнит ће се за прекршај:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 76 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "правно лице и подузетник који се бави посредовањем у промету оружја и муниције без одобрења надлежне полицијске управе"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 76 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "За прекршаје из става (1) овог члана казниће се новчаном казном од 2.000,00 до 3.000,00 КМ и одговорно лице у правном лицу и подузетник."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 5",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "“Самостални подузетник” је физичко лице које на основу посебних прописа обавља регистровану дјелатност"
+    }
+  ],
+  "explanation": "Who: the police or the misdemeanour court and an entrepreneur, a natural person. Witness: an entrepreneur brokers a sale of weapons without the approval of čl. 63 st. 1. Čl. 76 st. 1 sets at least 10.000 KM, st. 2 at most 3.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i poduzetnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the entrepreneur more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i poduzetnik' may mean the responsible person in a legal person and the one employed by the entrepreneur; the words then need 'kod poduzetnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 77 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

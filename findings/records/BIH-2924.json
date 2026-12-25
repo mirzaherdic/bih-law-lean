@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2924",
+  "title": "Air weapon of 4,5 mm with more than 10,5 J and less than 200 m/s in Bosansko-podrinjski kanton: category C, not to be held without a certificate (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 tač. c item 6, čl. 7 st. 4) vs category D, no approval or report (čl. 6 tač. d item 4, čl. 32 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 6",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "ваздушно оружје чија је кинетичка енергија 10,5 Ј или већа или је брзина пројектила 200 м/с или већа и калибра већег од 4,5 мм"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Забрањено је држање или ношење оружја категорије Ц без"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 6",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "ваздушно оружје чија је кинетичка енергија мања од 10,5 Ј или је брзина пројектила мања од 200 м/с и калибра 4,5 мм и мањег"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 32 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Физичко лице старије од 18 година, правно лице и подузетник, могу набављати и држати без одобрења и пријаве надлежној полицијској управи оружје из категорије Д."
+    }
+  ],
+  "explanation": "Who: an adult who owns an air rifle, and the police. Both classes join energy and speed by 'ili', so they overlap. Witness: a 4,5 mm air rifle that shoots a pellet of 0,85 g at 190 m/s, about 15 J. Its energy is 10,5 J or more, so it is category C, which must be reported within eight days (čl. 30 st. 2) and may not be held without the certificate. Its speed is below 200 m/s and its calibre 4,5 mm, so it is category D, which may be held without a report. The reading rests on how 'ili' and 'i' group: 'energy, or (speed and calibre)' in both items. On the grouping '(energy or speed) and calibre' the calibre divides the classes and nothing overlaps, but then a powerful 4,5 mm rifle is in neither; prove it as a control. Neither class is narrower than the other. The same wording and question as BIH-2787 (Zeničko-dobojski kanton).",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2920",
+  "title": "Fine for a craftsman in Kanton Sarajevo for one weapons misdemeanour: 10.000 to 20.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 1) vs 2.000 to 4.000 KM (čl. 79 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 79 st. 1",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "Novčanom kaznom od 10.000,00 do 20.000,00 KM kaznit će se za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 79 st. 1 tač. aa",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "trgovac ili posrednik oružjem koji postupi suprotno odredbama člana 63. ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 79 st. 2",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se novčanom kaznom od 2.000,00 do 4.000,00 KM i odgovorno lice u pravnom licu i obrtnik."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 5 st. 1 tač. d",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "\"trgovac oružjem\" je pravno lice ili obrtnik"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 5 st. 1 tač. d",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "\"obrtnik\" je fizičko lice koje obavlja djelatnost u svoje ime i za svoj račun"
+    }
+  ],
+  "explanation": "Who: the police or the misdemeanour court and a craftsman, a natural person with one legal personality. Witness: a craftsman who trades in weapons buys pistols for sale without the approval of čl. 63 st. 1. Čl. 79 st. 1 sets at least 10.000 KM, st. 2 at most 4.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i obrtnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the craftsman more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i obrtnik' may mean the responsible person in a legal person and the one employed by the craftsman; the words then need 'kod obrtnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 78 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25"
+}

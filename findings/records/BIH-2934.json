@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2934",
+  "title": "Are empty cases and bullets ammunition in Kanton Sarajevo? Named as ammunition (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 5 st. 1 tač. b item 1) and excluded as non-explosive components (čl. 5 st. 2 tač. i)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 5 st. 1 tač. b",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "\"municija\" su meci kao cjelina ili njegovi sastavni dijelovi, uključujući čahure, inicijalne kapisle, potisno punjenje, zrna ili projektili koji se koriste u vatrenom oružju"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 5 st. 2",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "U smislu ovog zakona ne smatra se oružjem i municijom:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Kantona Sarajevo 18/26",
+      "article": "čl. 5 st. 2 tač. i",
+      "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+      "quote": "neeksplozivne komponente municije"
+    }
+  ],
+  "explanation": "Who: a person who has a box of brass cases or bullets, and the police. Item 1 says ammunition is also its component parts and names cases and bullets; both hold no explosive, and st. 2 tač. i says non-explosive components are not ammunition. No meaning of 'municija' for the whole act makes both true for a case. It matters for the prohibition of category A ammunition parts (čl. 7 st. 1), for the duty to report purchases (čl. 25 st. 2) and for sales (čl. 64 st. 5). Main doubt: st. 2 may be read as an exception to st. 1, which has a meaning that satisfies both; then the words 'čahure' and 'zrna' in item 1 have no effect. Item 2 of tač. a writes such an exception for firearms ('osim izuzetaka u stavu (2) ovog člana'), item 1 of tač. b does not, which speaks for the failure. In the Bosansko-podrinjski law the heading of čl. 4 ('Izuzeci od pojma oružja i municije') makes it an exception, so that law is no part of the claim.",
+  "found_in": "MH-1673",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "municija",
+    "definition_norms": [
+      1,
+      2,
+      3
+    ],
+    "failure": "unsatisfiable",
+    "why": "A brass case is ammunition under st. 1 tač. b item 1, which names 'čahure', and is not under st. 2 tač. i, because it is a non-explosive component.",
+    "reading": "St. 2 is taken as a second definition for the whole act ('u smislu ovog zakona') and not as an exception to st. 1, since st. 1 refers to the exceptions of st. 2 only for firearms (tač. a item 2)."
+  }
+}
