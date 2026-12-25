@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2746",
+  "title": "Hydropower plant of more than 2 and up to 5 MW on second-category water, less than 2 km from another such plant: water acts issued by the water agency (FBiH Zakon o vodama čl. 139 st. 1 tač. 7) vs by the cantonal ministry (čl. 139 st. 2 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 139 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Agencija za vodno područje nadležna je za izdavanje vodnih akata za: … 7. izgradnju hidroelektrane za proizvodnju električne energije kada je: … – dva ili više postrojenja locirano je na površinskim vodama II. kategorije, snage veće od po 2MNJ, a nalaze se na međusobnoj udaljenosti manjoj od 2 kilometra;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 139 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Kantonalno ministarstvo nadležno za vode nadležno je za izdavanje vodnih akata za: … 4. izgradnju hidroelektrane za proizvodnju električne energije kada je postrojenje locirano na površinskim vodama II. kategorije, snage do 5MNJ;"
+    }
+  ],
+  "explanation": "Who: the body that issues the water acts. Witness: two plants of 3 MW each, 1.5 km apart on a second-category river. By st. 1 tač. 7 the agency issues the acts; by st. 2 tač. 4 the cantonal ministry does, for each plant of up to 5 MW. An act of the wrong body is unlawful, and one plant cannot have both as the first instance (čl. 120 st. 3). 'MNJ' is a misprint for MW. Doubts: (1) the third indent of st. 1 is narrower for plants between 2 and 5 MW and may be the special rule (main objection); it is also wider, because it takes in plants above 5 MW, so the conditions cross as written; (2) st. 1 speaks of two or more plants built together, st. 2 of one; where a second plant is added later, it is open which body decides.",
+  "found_in": "MH-1640",
+  "found_at": "2026-12-25"
+}

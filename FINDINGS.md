@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **987** · Rejected: **603**
+Certified: **883** (cross-checked: **883**) · Candidates: **1005** · Rejected: **603**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -25927,6 +25927,208 @@ Who: a person, not a kinship carer, who applies to care for children and for adu
 - **Federation of BiH**, Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine, čl. 50 st. 2 (Službene novine Federacije BiH 19/17) [source](https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html)
   > Osposobljavanje i edukacija za obavljanje hraniteljstva koje mora završiti hranitelj za odrasla lica, izuzev srodničkog hranitelja, prije izdavanja rješenja o ispunjavanju uvjeta za obavljanje hraniteljstva obuhvata sljedeća područja:
 
+### BIH-2731 · Incomplete application for an environmental permit not completed in time: dismissed by a conclusion (FBiH Zakon o zaštiti okoliša čl. 87 st. 2) vs refused by a decision (čl. 92 st. 1, 4)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the ministry competent for the environmental permit. Witness: an operator applies without the waste management plan, is given 15 days to add it (čl. 87 st. 1) and sends nothing. Čl. 87 st. 2 orders a conclusion that dismisses the application without deciding on it; čl. 92 st. 1 orders the refusal of an application that was not completed in time, by a decision on the merits that is also sent to the inspection (st. 4). One application is either dismissed or refused; both provisions say 'će'. The case is the same: 'ne dostavi … u određenom roku' and 'nije blagovremeno upotpunjen'. Consequences differ: the act that is challenged, the notice to the inspection, and what a refusal decides for a new application. Same act, same day, neither narrower. Doubts: (1) 'odbiti' in čl. 92 may be loose wording for every negative end, čl. 87 then giving the form; (2) čl. 92 st. 1 could be kept for an application completed late, čl. 87 for one not completed at all; the words 'nije blagovremeno upotpunjen' take in both.
+
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 87 st. 2 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Ako podnosiocj zahtjeva ne dostavi tražene podatke ili dokumentaciju u određenom roku, nadležno ministarstvo će bez odgađanja donijeti zaključak o odbacivanju zahtjeva.
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 92 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Nadležno ministarstvo za izdavanje okolinske dozvole će odbiti zahtjev za izdavanje iste ukoliko zahtjev nije blagovremeno upotpunjen ili sadrži netačne podatke koji su od uticaja za izdavanje okolinske dozvole.
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 92 st. 4 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Rješenje o odbijanju zahtjeva za izdavanje okolinske dozvole dostavlja se podnosiocu zahtjeva u roku od 7 dana od dana donošenja rješenja i o tome obavještava nadležni inspekcijski organ.
+
+### BIH-2732 · Installation whose emissions exceed the limits of its environmental permit: the ministry revises and amends the permit (FBiH Zakon o zaštiti okoliša čl. 94 st. 1 tač. a) vs decides that the permit has ceased (čl. 97 st. 1 tač. c, st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the ministry that issued the permit. Witness: measurements show that a plant emits more dust than the limit in its permit, for months. The limits are part of the permit (čl. 89 st. 2 tač. a), so the operator no longer meets its conditions. Čl. 94 st. 1 tač. a has the ministry review and amend the permit; čl. 97 st. 1 tač. c with st. 2 has it decide that the permit has ceased. A permit that has ceased cannot be amended and go on. Both are stated as what the ministry does, with no discretion. Doubts: (1) čl. 94 names exceeding the limits, one breach among those of čl. 97 tač. c, so it may be the special rule and čl. 97 be left the other breaches; the strongest objection; against it, tač. a speaks of 'zagađenje koje stvara pogon', also without a breach of a measure, so the conditions need not be nested; (2) 'prestane da ispunjava' may mean a lasting failure, but a lasting excess meets it; (3) čl. 135 st. 3 gives the operator a period to comply and čl. 140 st. 2 has the inspector ask for annulment only after a repeated breach or serious danger, which suggests that ceasing is the last step; neither binds the ministry under čl. 97 st. 2.
+
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 94 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Nadležno ministarstvo ponovno razmatra, revidira uslove definisane u okolinskoj dozvoli i vrši izmjenu okolinske dozvole: … a) ako zagađenje koje stvara pogon i postrojenje prelazi granične vrijednosti utvrđene u okolinskoj dozvoli;
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 97 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Okolinska dozvola prestaje važiti ukoliko: … c) operater prestane da ispunjava uslove i mjere koji su utvrđeni dozvolom;
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 97 st. 2 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Ako se ispuni jedan ili više uslova iz stava (1) ovog člana, nadležno ministarstvo donosi rješenje o prestanku važenja rješenja o okolinskoj dozvoli, koje dostavlja operateru, nadležnoj inspekciji i organima nadležnim za vode i prostorno uređenje i građenje.
+
+### BIH-2734 · Not reporting a change in the operation of a plant with dangerous substances: fine of 20,000 to 200,000 KM (FBiH Zakon o zaštiti okoliša čl. 141 st. 1 tač. g, čl. 95) vs 5,000 to 15,000 KM (čl. 142 st. 1 tač. b, čl. 104 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the court or body that fines a company. Witness: a chemical plant with a federal environmental permit and dangerous substances above the thresholds of čl. 102 changes its process so that the danger of a major accident grows, and tells the Federal Ministry nothing. Čl. 141 st. 1 tač. g allows no fine below 20,000 KM, čl. 142 st. 1 tač. b none above 15,000 KM; no amount keeps both. The more dangerous case has the lighter fine. The bands for the responsible person do overlap (1,000 to 20,000, čl. 141 st. 3; 1,000 to 1,500, čl. 142 st. 3). For the closing of a plant they do not: 5,000 to 15,000 KM (čl. 141 st. 5, also citing čl. 95) against 1,000 to 1,500 KM. Doubts: (1) čl. 104 st. 3 concerns plants with dangerous substances and may be the special rule for them, which settles it for the lighter fine (main objection); against it, čl. 95 is limited to a permit in force and to planned changes, čl. 104 is not, so neither set of cases contains the other; (2) two notices with two aims may be two offences, each fined by itself.
+
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 141 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Novčanom kaznom od 20.000,00 KM do 200.000,00 KM kaznit će se za prekršaj pravno lice ako: … g) ne obavijesti Federalno ministarstvo o svakoj promjeni u radu postrojenja (član 95.);
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 142 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Novčanom kaznom od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice ako: … b) ne postupi u skladu sa odredbom člana 104. stav (3) ovoga Zakona;
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 95 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Ukoliko operater pogona i postrojenja tokom trajanja važenja izdate okolinske dozvole planira promjenu prirode ili funkcionisanja postrojenja ili proširenje postrojenja koje može uticati na okoliš, dužan je da o tome u pisanoj formi obavijesti nadležni organ za izdavanje okolinske dozvole.
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 104 st. 3 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > promjene u radu pogona i postrojenja ili uređaja koja bi mogla znatno uticati na opasnost od velikih razmjera ili trajnog zatvaranja postrojenja, operater obavještava Federalno ministarstvo o promjeni stanja.
+
+### BIH-2735 · Ban on duties for the responsible person: 30 days to six months (FBiH Zakon o zaštiti zraka čl. 75, 76 st. 3) vs three months to one year (FBiH Zakon o prekršajima čl. 32 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the misdemeanour court. Witness: a plant manager is fined for exceeding the emission limits, and the court bans them from managing the plant for 45 days. The air law allows it (from 30 days); the Zakon o prekršajima allows no such ban under three months. The other way round, a ban of nine months is allowed by the latter and forbidden by the former. Čl. 78 st. 2 of the air law repeats the band for craftsmen. For the company itself the laws agree (up to six months, čl. 32 st. 4). Priority: the air law (72/24) is later than čl. 32, but čl. 113 st. 2 gives the Zakon o prekršajima precedence over contrary laws; the rules point opposite ways, as in BIH-1600 and BIH-1779, which docs/method/conflicts.md keeps as a finding. Doubts: (1) čl. 32 st. 3 sentence 2 stands in the paragraph on natural persons; it speaks of 'obavlja određene poslove', the words of st. 1 and 2 on the responsible person, so it is read as covering them; if not, no period is set for them and nothing collides; (2) čl. 28 lets laws prescribe protective measures, and may leave their length to them; (3) čl. 113 st. 2 may not bind a later legislator. The corpus text of the air law is the bill as passed on to the Parliament, not the gazette page.
+
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 75 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Za prekršaje iz člana 74. ovog Zakona mogu se izreći i sljedeće zaštitne mjere za period koji nije kraći od 30 dana niti duži od šest mjeseci: … b) zabrana odgovornom licu da vrši određene dužnosti.
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 76 st. 3 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Za prekršaj iz stava (1) ovog člana pravnom licu može se izreći i zaštitna mjera zabrane vršenja određene djelatnosti, a odgovornom licu da vrši određene poslove za period koji nije kraći od 30 dana, niti duži od šest mjeseci.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine, računajući od pravomoćnosti rješenja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2736 · Retail sale of ozone-depleting substances to a buyer without a permit: the responsible person is fined 2,000 to 10,000 KM (FBiH Zakon o zaštiti zraka čl. 74 st. 2 tač. c, st. 4) vs 500 to 1,000 KM (čl. 76 st. 1 tač. f, st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the court that fines the responsible person of a shop. Witness: a shop sells a cylinder of refrigerant over the counter to a customer without the permit of čl. 47. The sale is one breach of one ban (čl. 49 tač. c) and matches both items. For the responsible person the least fine is 2,000 KM under čl. 74 st. 4 and the greatest 1,000 KM under čl. 76 st. 2: no fine keeps both. For the company the bands meet only from 4,000 to 10,000 KM. The conditions cross: čl. 74 tač. c is any sale (also wholesale) to a buyer without a permit, čl. 76 tač. f any retail trade. Same act and day. Doubts: (1) čl. 49 tač. c may contain two bans, retail trade as such and sale to a person without a permit, and the shop then breaks both, two offences by one act (main objection); 'odnosno' reads more naturally as an explanation of one ban; (2) čl. 76 tač. f could be kept for retail sale to buyers who do have a permit, but čl. 49 would then forbid all retail trade. The corpus text is the bill as passed on to the Parliament, not the gazette page.
+
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 74 st. 2 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Novčanom kaznom od 4.000,00 KM do 20.000,00 KM bit će kažnjeno za prekršaj pravno lice ako: … c) vrši prodaju supstanci koje oštećuju ozonski omotač i zamjenskih supstanci licima koja nemaju pribavljene dozvole (član 49.),
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 74 st. 4 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Za prekršaj iz stava (2) ovog člana bit će kažnjeno i odgovorno lice u pravnom licu novčanom kaznom od 2.000,00 KM do 10.000,00 KM.
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 76 st. 1 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Novčanom kaznom od 2.000,00 KM do 10.000,00 KM bit će kažnjeno za prekršaj pravno lice ako: … f) stavlja u promet na malo supstance koje oštećuju ozonski omotač i zamjenske supstance (član 49.).
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 76 st. 2 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Za prekršaj iz stava (1) ovog člana bit će kažnjeno novčanom kaznom od 500,00 KM do 1.000,00 KM i odgovorno lice u pravnom licu.
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 49 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > c) stavljanje u promet na malo supstanci koje oštećuju ozonski omotač i zamjenskih supstanci, odnosno zabrana prodaje kupcima koji nemaju pribavljenu dozvolu iz člana 47. ovog Zakona,
+
+### BIH-2738 · Outdoor event louder than the permitted level at a place and time fixed by the authority: provided for (FBiH Zakon o zaštiti od buke čl. 17 st. 2) vs exceeding the level only after disasters and on building sites (čl. 19)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the organiser of an outdoor event. Witness: a town fixes a square and the hours 19 to 22 for a concert whose loudspeakers exceed the level of table 2 for the zone; the organiser keeps to the decision. Čl. 17 st. 2 has the authority provide for such events also where the level may be exceeded, which makes sense only if the event may then be held. Čl. 19 lets a source exceed the level 'samo' in two cases, and its cross-reference names čl. 12 st. 2 and not čl. 17 st. 2. The organiser can be fined under čl. 30 for čl. 17. Doubts: (1) čl. 17 st. 2 as the special rule for events may prevail over čl. 19 (main objection); against it, čl. 19 is itself written as the closed list of exceptions; (2) čl. 17 st. 2 may only steer place and time so that the level is kept, the permission being inferred and not stated.
+
+- **Federation of BiH**, Zakon o zaštiti od buke, čl. 17 st. 2 (Službene novine Federacije BiH 110/12) [source](https://web.archive.org/web/20251124185846id_/https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/35bos.html)
+  > Radi zadovoljavanja potreba za održavanjem javnih skupova i organiziranja zabavnih i sportskih priredbi te drugih aktivnosti na otvorenom prostoru i kada postoji mogućnost prekoračenja dozvoljenog nivoa buke, nadležni organ svojom odlukom odredit će mjesto održavanja i vrijeme trajanja navedenih aktivnosti.
+- **Federation of BiH**, Zakon o zaštiti od buke, čl. 19 (Službene novine Federacije BiH 110/12) [source](https://web.archive.org/web/20251124185846id_/https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/35bos.html)
+  > Izvori buke mogu se koristiti i kada prelaze najviši dozvoljeni nivo buke samo u slučaju otklanjanja posljedica elementarnih nepogoda i stanja koja bi mogla izazvati veće materijalne štete ili ugroziti zdravlje ljudi i njihove okoline, te u slučajevima iz člana 12. stav 2. ovog zakona.
+
+### BIH-2739 · Outdoor event with music after 22 h within the time fixed by the authority (FBiH Zakon o zaštiti od buke čl. 17 st. 2) vs the ban on activities that disturb the night's rest by noise from 22 to 06 (čl. 20 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the organiser of an outdoor event and the authority. Witness: a municipality fixes 20 to 01 h for a summer festival in the town centre; the music exceeds the night level and keeps the neighbours awake. Čl. 17 st. 2 leaves the time to the authority's decision and sets no end hour; čl. 20 st. 1 forbids exactly this, music included, and its two exceptions (st. 2 disasters, st. 3 continuous processes) do not name such events. Doubts: (1) the authority's power under čl. 17 st. 2 may be bound by čl. 20, so that it may fix only hours before 22; the act does not say so, and then nothing collides (main objection); (2) čl. 17 st. 2 as the special rule for events may prevail. The cantonal public order laws punish public music without or against an approval at any hour (e.g. HNK čl. 5 st. 4 tač. h, TK čl. 3 tač. 21) and set no other night hours for noise, except Kanton 10 čl. 8 st. 4 and čl. 9, which also use 22 to 06.
+
+- **Federation of BiH**, Zakon o zaštiti od buke, čl. 17 st. 2 (Službene novine Federacije BiH 110/12) [source](https://web.archive.org/web/20251124185846id_/https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/35bos.html)
+  > Radi zadovoljavanja potreba za održavanjem javnih skupova i organiziranja zabavnih i sportskih priredbi te drugih aktivnosti na otvorenom prostoru i kada postoji mogućnost prekoračenja dozvoljenog nivoa buke, nadležni organ svojom odlukom odredit će mjesto održavanja i vrijeme trajanja navedenih aktivnosti.
+- **Federation of BiH**, Zakon o zaštiti od buke, čl. 20 st. 1 (Službene novine Federacije BiH 110/12) [source](https://web.archive.org/web/20251124185846id_/https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/35bos.html)
+  > Zabranjeno je obavljati radove, odnosno djelatnosti koje zbog prekomjerne buke, uključujući i reprodukciju muzike, ometaju noćni mir i odmor u naseljenim mjestima u vremenu od 22 do 06 sati idućeg dana.
+- **Federation of BiH**, Zakon o zaštiti od buke, čl. 20 st. 2 (Službene novine Federacije BiH 110/12) [source](https://web.archive.org/web/20251124185846id_/https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/35bos.html)
+  > Zabrana iz stava 1. ovog člana ne odnosi se na obavljanje radova na uklanjanju posljedica elementarnih nepogoda i stanja koja bi mogla izazvati veće materijalne štete ili ugroziti zdravlje ljudi i njihovu okolinu.
+
+### BIH-2740 · Handling waste without a permit so that life or health is endangered: prison of three months to three years (FBiH Zakon o upravljanju otpadom čl. 52 st. 1), for toxic waste one to five years (st. 2), vs a fine or prison up to three years (FBiH Krivični zakon čl. 305 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the criminal court. Witness: a haulier without a permit dumps toxic sludge by a well field, so that the drinking water is polluted and people's health is endangered. One act, one protected interest, two federal offences. The KZ allows a fine; čl. 52 of the waste law does not (at least three months, for toxic waste at least one year), and for toxic waste it allows a sentence of four years, which the KZ does not. Both are criminal offences, so the rules on a crime and a misdemeanour (KZ čl. 57 st. 2, Zakon o prekršajima čl. 76 tač. 5) do not help; KZ čl. 2 st. 1 counts the penal provisions of other federal laws as criminal law. The conditions cross: čl. 52 asks for the missing permit, čl. 305 st. 2 for a threat to the quality of air, soil or water, with or without a permit. Priority: published within the same summer of 2003 (33/03, 36/03); neither law orders which prevails. Čl. 52 has not been changed by 72/09, 92/17 or 72/24. The negligent forms agree (a fine or up to one year). Doubts: (1) *lex specialis*: čl. 52 names the missing permit and, in st. 2, the kind of waste, and may displace čl. 305 (main objection); (2) concurrence under KZ čl. 54, each sentence set by itself; hard to accept where act, consequence and interest are the same; (3) the KZ as the later and complete code could be held to have replaced čl. 52; it says nothing of it; (4) the more lenient law rule concerns changes of law in time, not two laws in force. Compare BIH-2256 (čl. 305 against čl. 303).
+
+- **Federation of BiH**, Zakon o upravljanju otpadom, čl. 52 st. 1 (Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24) [source](https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm)
+  > Ko prikuplja, tretira, pohranjuje, prevozi i odlaže otpad bez dozvole i time izazove opasnost po život i zdravlje ljudi, ili zagađenje zraka, vode ili zemlje, ili rizik za biljni i životinjski svijet čini krivično djelo, i kaznit će se zatvorom od tri mjeseca do tri godine.
+- **Federation of BiH**, Zakon o upravljanju otpadom, čl. 52 st. 2 (Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24) [source](https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm)
+  > Ko odlaže eksploziv, zapaljivi, toksični ili zarazni otpad bez odobrenja i tim izazove opasnost po život i zdravlje ljudi, ili zagađenje zraka, vode ili zemlje, ili rizik za biljni i životinjski svijet čini krivično djelo i kaznit će se zatvorom od jedne do pet godina.
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 305 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Ko protivno propisima odbacuje, odlaže, skuplja, skladišti, obrađuje i prevozi otpad ili uopće njime postupa na način kojim se ugrožava kakvoća zraka, tla, vode, vodotoka, mora, morskog dna ili morskog podzemlja na širem području i u mjeri koja može pogoršati uvjete života ljudi ili životinja ili ugroziti opstanak šuma, bilja ili drugog raslinja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine.
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 305 st. 2 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Kaznom iz stava 1. ovog člana kaznit će se ko odbacuje, odlaže, skuplja, obrađuje i prevozi otpad ili uopće s njim postupa na način kojim se ugrožava kakvoća zraka, tla, vode, vodotoka, mora, morskog dna ili morskog podzemlja i time izazove opasnost za život ili zdravlje ljudi
+- **Federation of BiH**, Krivični zakon Federacije Bosne i Hercegovine, čl. 49 st. 1 (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm)
+  > Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo
+
+### BIH-2741 · Threatened pollution of water: the inspector orders measures at once, also orally (FBiH Zakon o vodama čl. 188 st. 2, 3) vs measures only on the results of an authorised laboratory's analysis (čl. 64 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the federal water inspector (a cantonal one by čl. 198 st. 3). Witness: a leaking tank stands above a spring used for drinking water; nothing has reached the water yet, and no sample can show anything. Čl. 188 st. 2 tač. 4 has the inspector decide and order execution at once; čl. 64 st. 4 lets measures for a breach of the water protection rules be taken only on the results of a laboratory analysis, which do not exist and would take days. The leak breaches a rule on water protection (čl. 61 st. 1: the polluter must act at once). Čl. 193 st. 1, which has the inspector act as soon as they learn of an accident, points the same way as čl. 188. Doubts: (1) čl. 188 as the special rule for urgent cases may prevail over čl. 64 (main objection); against it, čl. 64 says 'samo' and names no exception, and it is narrower in another way (only water protection), so the conditions cross; (2) čl. 64 st. 4 may mean only breaches of limit values, for which an analysis makes sense, but its words cover the supervision of all provisions on water protection; (3) measures against a danger may not be measures 'zbog povrede'.
+
+- **Federation of BiH**, Zakon o vodama, čl. 64 st. 4 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Nadzor nad provođenjem odredbi o zaštiti voda utvrđenih ovim Zakonom, preduzimanje mjera i izricanje kazni zbog njihove povrede može se vršiti samo na osnovu rezultata analize referentne, odnosno ovlaštene laboratorije.
+- **Federation of BiH**, Zakon o vodama, čl. 188 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Federalni vodni inspektor donosi pisano rješenje i odmah naređuje njegovo izvršenje, ako: … 4. postoji neposredna opasnost za zagađenje izvora vode namijenjenog snabdijevanju vodom za piće;
+- **Federation of BiH**, Zakon o vodama, čl. 188 st. 3 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Izuzetno, federalni vodni inspektor za slučajeve iz tač. 1., 3., 4., 7. i 10. stav 2. ovog člana može donijeti usmeno rješenje i narediti njegovo izvršenje bez odlaganja, s tim što je dužan donijeti pisano rješenje najkasnije u roku od osam dana od dana donošenja usmenog rješenja.
+
+### BIH-2742 · Sanitary protection zones of a spring that reach into other municipalities or cantons: set by the administration of the municipality of the spring (FBiH Zakon o vodama čl. 68 st. 1) vs by the decision of the canton's body or the Government of the Federation (čl. 68 st. 3, 4, čl. 66 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the body that fixes the zones. Witness: a spring lies in one municipality, its recharge area in two cantons. By čl. 68 st. 1 the administration of the municipality of the spring sets the zones and the protective measures; by st. 4 the Government of the Federation adopts the decision, and čl. 66 st. 4 puts the borders of the zones and the measures into that decision. Two bodies are given one task, and a municipal body would bind land outside its area. The same holds inside one municipality (st. 2: the council, not the administration). Doubts: (1) st. 1 may mean the preparatory, expert setting of the zones, which the decision of st. 2 to 5 then adopts (main objection); st. 1 has no word such as 'predlaže', which the act uses elsewhere (čl. 70 st. 1); (2) st. 2 to 5 may be special and leave st. 1 without a case of its own.
+
+- **Federation of BiH**, Zakon o vodama, čl. 68 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Zone sanitarne zaštite i zaštitne mjere utvrđuje općinski organ uprave nadležan za vode na čijem području se nalazi izvorište.
+- **Federation of BiH**, Zakon o vodama, čl. 68 st. 4 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Odluku o zaštiti izvorišta čije se zone sanitarne zaštite prostiru na području dvaju ili više kantona donosi Vlada Federacije na prijedlog Federalnog ministarstva.
+- **Federation of BiH**, Zakon o vodama, čl. 68 st. 3 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Odluku o zaštiti izvorišta čije se zone sanitarne zaštite prostiru na području više gradova ili općina u sastavu istog kantona donosi organ određen propisom kantona.
+- **Federation of BiH**, Zakon o vodama, čl. 66 st. 4 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Odluka sadrži naročito: granice zona sanitarne zaštite, sanitarne i druge uvjete u pojedinim zonama i druge mjere zaštite, zabrane i ograničenja
+
+### BIH-2743 · Water permit not used for two years with a justified reason: it stays in force (FBiH Zakon o vodama čl. 118 st. 1 tač. 3) vs the water act is taken away for good (čl. 137 tač. 5)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the body that issued the permit and its holder. Witness: a small hydropower plant with a permit for 15 years stands still for 26 months because a flood destroyed the intake and the repair waits for a building permit. The reason is justified, so the permit does not end under čl. 118; čl. 137 tač. 5 has the same body withdraw it for good, with no regard to the reason. A water permit is a water act (čl. 107 st. 1). Reading: čl. 118 names non-use without a justified reason, so it leaves the right to one who has such a reason. Doubts: (1) that is an argument a contrario; čl. 118 on the end by law and čl. 137 on withdrawal may stand side by side (main objection), but then the words 'bez opravdanih razloga' have no effect, because the permit is always lost after two years; (2) čl. 118 is about permits only and may be the special rule against čl. 137 on all water acts, which would settle it for the holder.
+
+- **Federation of BiH**, Zakon o vodama, čl. 118 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodna dozvola prestaje važiti: … 3. nekorištenjem prava iz vodne dozvole bez opravdanih razloga duže od dvije godine.
+- **Federation of BiH**, Zakon o vodama, čl. 137 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodni akt oduzima se trajno, ako: … 5. aktivnost se ne vrši u periodu od dvije uzastopne godine,
+- **Federation of BiH**, Zakon o vodama, čl. 107 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodni akti, u smislu ovog Zakona, su: … 3. vodna dozvola.
+
+### BIH-2745 · Water act needed for an environmental permit: the body issuing the environmental permit applies for it (FBiH Zakon o vodama čl. 112 st. 2) vs the applicant must attach it as a final act or the application is dismissed (FBiH Zakon o zaštiti okoliša čl. 86 st. 3 tač. j, čl. 87 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: an investor who applies for an environmental permit for a new plant, and the ministry. Witness: the investor files the application without a water act and says that the ministry has to obtain the preliminary water consent. Under the water law that is right: the consent is obtained in the environmental permit procedure and the ministry applies for it. Under the environment law a final water act is part of the application, the preliminary consent being one of the acts meant (čl. 4), and without it the application is dismissed. The ministry has to apply for the consent and to dismiss the application for want of it. Priority: the environment law is later (2021 against 2006); the water law is the special law on water acts, and čl. 147 of the environment law keeps other laws in force where they do not contradict it. If *lex posterior* decides, čl. 112 st. 2 is dead (main objection: then settled). Doubts: (1) water law čl. 120 st. 1 also lets the investor apply, so an investor who obtains the consent first keeps both laws; the clash remains for one who relies on čl. 112; (2) the scope of čl. 112 is only plants that need both acts, the scope of čl. 86 every environmental permit, also for plants without a water act.
+
+- **Federation of BiH**, Zakon o vodama, čl. 112 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Zahtjev za izdavanje prethodne vodne saglasnosti iz stava 1. ovog člana podnosi organ nadležan za izdavanje okolinske dozvole.
+- **Federation of BiH**, Zakon o vodama, čl. 111 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Prethodna vodna saglasnost iz stava 1. ovog člana pribavlja se u postupku izdavanja okolinske dozvole
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 86 st. 3 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Uz zahtjev iz stava (1) ovog člana prilaže se dokumentacija koja sadrži slijedeće podatke: … j) pravomoćni vodni akt;
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 87 st. 2 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Ako podnosiocj zahtjeva ne dostavi tražene podatke ili dokumentaciju u određenom roku, nadležno ministarstvo će bez odgađanja donijeti zaključak o odbacivanju zahtjeva.
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 4 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > "vodni akt" – podrazumijeva prethodnu vodnu saglasnost ili vodnu saglasnost ili vodnu dozvolu u skladu sa Zakonom o vodama;
+
+### BIH-2746 · Hydropower plant of more than 2 and up to 5 MW on second-category water, less than 2 km from another such plant: water acts issued by the water agency (FBiH Zakon o vodama čl. 139 st. 1 tač. 7) vs by the cantonal ministry (čl. 139 st. 2 tač. 4)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the body that issues the water acts. Witness: two plants of 3 MW each, 1.5 km apart on a second-category river. By st. 1 tač. 7 the agency issues the acts; by st. 2 tač. 4 the cantonal ministry does, for each plant of up to 5 MW. An act of the wrong body is unlawful, and one plant cannot have both as the first instance (čl. 120 st. 3). 'MNJ' is a misprint for MW. Doubts: (1) the third indent of st. 1 is narrower for plants between 2 and 5 MW and may be the special rule (main objection); it is also wider, because it takes in plants above 5 MW, so the conditions cross as written; (2) st. 1 speaks of two or more plants built together, st. 2 of one; where a second plant is added later, it is open which body decides.
+
+- **Federation of BiH**, Zakon o vodama, čl. 139 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Agencija za vodno područje nadležna je za izdavanje vodnih akata za: … 7. izgradnju hidroelektrane za proizvodnju električne energije kada je: … – dva ili više postrojenja locirano je na površinskim vodama II. kategorije, snage veće od po 2MNJ, a nalaze se na međusobnoj udaljenosti manjoj od 2 kilometra;
+- **Federation of BiH**, Zakon o vodama, čl. 139 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Kantonalno ministarstvo nadležno za vode nadležno je za izdavanje vodnih akata za: … 4. izgradnju hidroelektrane za proizvodnju električne energije kada je postrojenje locirano na površinskim vodama II. kategorije, snage do 5MNJ;
+
+### BIH-2748 · Water acts for roads, bridges, landfills, trade in dangerous substances and river regulation that affect no waters: always required (FBiH Zakon o vodama čl. 109 st. 1 tač. 9–11, 13, 14), but no body is competent to issue them (čl. 139)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a municipality that builds a forest road away from any watercourse. Čl. 109 st. 1 requires all water acts whatever the effects; čl. 120 st. 3 gives their issue to the body named in čl. 139; čl. 139 lists abstraction, discharge, recharge, extraction, hydropower, reservoirs and flood protection, and for the agency the activities of čl. 109 st. 2, those that can harm waters. A road without such effects is in neither list, and the same goes for landfills, bridges, trade in dangerous substances and river regulation, on waters of either category. Doubts: (1) st. 1 tač. 10 may be read as the residual rule: almost every such work can degrade water or raise the risk of erosion (main objection); but čl. 109 separates the two groups, and st. 2 begins 'Pored aktivnosti iz stava 1.'; (2) the bylaw of čl. 107 st. 4, not in the corpus, may name the body, which a bylaw cannot do against čl. 120 st. 3; (3) the general rules on competence in the Zakon o upravnom postupku point to the law of the field, and so back to čl. 139.
+
+- Intended domain: The issue of the water acts that čl. 109 st. 1 requires for the activities it lists, whatever their effects
+- declared in: Zakon o vodama, čl. 109 st. 1
+- Situation with no applicable outcome: An investor applies for the preliminary water consent for a forest road that affects no waters (čl. 109 st. 1 tač. 9).
+- Provisions read: Zakon o vodama čl. 1–224 read whole (čl. 101, 107–139, 156, 181, 214–218 on water acts); Zakon o vodama čl. 139 st. 3 (only passes cantonal competence on); The bylaw of čl. 107 st. 4 is not in corpus/.
+- Why not silence or a discretion: Čl. 120 st. 3 refers to čl. 139 as the whole division of competence; no provision leaves the choice of the body to anyone, and none names a body for the remaining acts.
+
+- **Federation of BiH**, Zakon o vodama, čl. 109 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Prethodna vodna saglasnost, vodna saglasnost i vodna dozvola moraju se pribaviti, bez obzira na njihove uticaje za sljedeće aktivnosti: … 9. izgradnju saobraćajnica (cestovne i željezničke) uključujući i šumske puteve;
+- **Federation of BiH**, Zakon o vodama, čl. 120 st. 3 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodne akte izdaje nadležni organ iz člana 139. ovog Zakona.
+- **Federation of BiH**, Zakon o vodama, čl. 139 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > 10. aktivnosti iz člana 109. stav 2. tač. od 1. do 4. ovog Zakona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31135,6 +31337,52 @@ Who: the pair of educators engaged for a group, the Ministry that approves their
   > Dodatne edukacije će se tokom 2026. godine provoditi kroz sljedeća tri modula: … e) Modul 5: Sadržaj modula usmjeren je na prepoznavanje i razumijevanje emocionalnih zahtjeva koje hraniteljstvo nosi
 - **Federation of BiH**, Program osnovnih i dodatnih edukacija hranitelja u Federaciji Bosne i Hercegovine za 2026. godinu, čl. 20 st. 4 (not in the gazette: website of the Federal Ministry of Labour and Social Policy, broj 05-31/11-671/26 of 20. 2. 2026) [source](https://api.fmrsp.gov.ba/files/c5a6a56b-f073-4b32-879c-90398e71ac7b)
   > Po jednoj se edukatorskoj grupi angažuju dva edukatora koji zajednički, odnosno u paru realizuju svih 10 modula osnovnih edukacija, odnosno tri modula dodatnih edukacija utvrđenih ovim Programom edukacija.
+
+### BIH-2733 · Time for giving environmental information on request: 15 days, extendable to one month for complex information (FBiH Zakon o zaštiti okoliša čl. 38 st. 3) vs 15 days without extension (čl. 41 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the federal or a cantonal ministry asked for environmental information. Witness: a resident asks for all emission reports of a steelworks for ten years; the ministry extends the time because of the volume and gives them on the 25th day. Čl. 38 st. 3 allows that; čl. 41 st. 1 sets 15 days with no exception. Doubts: (1) čl. 38 st. 3 and 4 are detailed rules on the time, and čl. 41 may only repeat the basic one, so that the extension applies to it too (main objection); (2) čl. 41 st. 2 lists the information it means (the proposed activity, the study), so it can be read as the special rule for a file in a procedure; then the overlap is a complex request for such a file, and čl. 41 governs it as the narrower rule.
+
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 38 st. 3 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Informacije o okolišu iz stava (1) ovoga člana se stavljaju na raspolaganje što je prije moguće, a najkasnije u roku od 15 dana od dana podnošenja zahtjeva osim u slučajevima kada sadržaj i složenost datih informacija opravdava produženje ovoga roka do jednog mjeseca.
+- **Federation of BiH**, Zakon o zaštiti okoliša, čl. 41 st. 1 (Službene novine Federacije BiH 15/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf)
+  > Federalno i kantonalno ministarstvo na zahtjev javnosti, u roku od 15 dana, dostavlja informacije o okolišu ili ih čini javno dostupnim putem internet stranice ministarstva o čemu podnosioca zahtjeva obavještava u pisanom obliku.
+
+### BIH-2737 · Permit for measuring emissions held by a laboratory that no longer meets the conditions: it is withdrawn (FBiH Zakon o zaštiti zraka čl. 55 st. 3) vs the ministry may withdraw it (čl. 57 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the Federal Ministry of the environment. Witness: on an inspector's initiative the ministry establishes that a laboratory has lost its accredited equipment and measures against the rules; it leaves the permit in force with a warning. Čl. 57 st. 1 ('može') allows that; čl. 55 st. 3 ('oduzet će se') does not. Doubts: (1) 'može' in čl. 57 may only give the power and the procedure, the duty coming from čl. 55 (main objection); (2) čl. 57 speaks of a founded suspicion, čl. 55 of an established fact; once the ministry has established that the suspicion is founded, the two are hard to keep apart; (3) čl. 55 joins two conditions with 'i', so the duty may arise only where both are met, as in the witness. The corpus text is the bill as passed on to the Parliament, not the gazette page.
+
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 55 st. 3 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Dozvole za mjerenje emisije oduzet će se ako pravno lice prestane da ispunjava propisane uslove i ako se utvrdi da pravno lice ove poslove ne obavlja u skladu sa izdatim dozvolama i propisima iz čl. 33. i 34. ovog Zakona.
+- **Federation of BiH**, Zakon o zaštiti zraka, čl. 57 st. 1 (Službene novine Federacije BiH 72/24) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf)
+  > Federalno ministarstvo na osnovu inicijative inspektora, a nakon utvrđivanja osnovanosti sumnje, može oduzeti dozvolu iz čl. 55. i 56. ovog Zakona.
+
+### BIH-2744 · Water permit for a lasting activity: the act sets a time for ending the activity of at most five years (FBiH Zakon o vodama čl. 108 tač. 5) vs a permit for up to 15 years (čl. 117 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the body that issues a water permit. Witness: a waterworks gets a permit to abstract water for 15 years. Čl. 117 allows it and čl. 129 st. 2 reckons with permits of more than five years. Čl. 108 has every water act, the permit included (čl. 107 st. 1), carry the time by which its activity ends, at most five years; the activity of this permit is the abstraction itself (čl. 116 st. 1: use of water, working regime, discharge). Doubts: (1) 'završetak aktivnosti' may mean the works, which fits the consents that come before building, not the permit that comes after it; čl. 108 does not draw the line, but tač. 3 ('vremensko važenje akta') beside tač. 5 suggests that the validity of the act is another time (main objection); (2) čl. 117 is the special rule for the permit.
+
+- **Federation of BiH**, Zakon o vodama, čl. 108 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodni akt sadrži naročito: … 5. rok za završetak aktivnosti iz akta koji se izdaje, koji može biti najviše pet godina;
+- **Federation of BiH**, Zakon o vodama, čl. 117 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Vodna dozvola izdaje se na određeno vrijeme, a najduže do 15 godina.
+- **Federation of BiH**, Zakon o vodama, čl. 129 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Ako je vodna dozvola izdata na period duži od pet godina, utvrđeni uvjeti iz dozvole moraju se preispitati svakih pet godina.
+
+### BIH-2747 · Planting trees and shrubs in the flood channel: forbidden outright (FBiH Zakon o vodama čl. 96 st. 1 tač. 1) vs forbidden only without the written consent of the water authority (čl. 96 st. 2 tač. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the owner of land in the flood channel. Witness: a farmer plants poplars there with the written consent of the water authority. St. 2 tač. 1 forbids planting only without the consent, so allows it with one; st. 1 tač. 1 forbids it outright. The fines differ too: 5,000 to 50,000 KM for a company under čl. 204 st. 1 tač. 12, 2,000 to 20,000 KM under čl. 205 st. 1 tač. 14. Doubts: (1) st. 1 tač. 1 ends 'ako ovim Zakonom nije drugačije određeno', and st. 2 may be such another rule, which settles it (main objection); after 'kao i postavljati rampe' the clause can also be read as limiting only the ramps; (2) st. 1 tač. 1 may concern the channel only along an embankment. If the clause covers the whole item, reject.
+
+- **Federation of BiH**, Zakon o vodama, čl. 96 st. 1 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > izričito zabranjene i sve aktivnosti koje mogu za vrijeme poplava imati štetan uticaj na vode, vodno dobro, priobalno zemljište i zaštitne objekte, a naročito: … 1. na odbrambenom nasipu, odnosno obodnom kanalu i inundacionom području kopati zemlju, saditi drveće i grmlje, pobijati kolje i druge predmete, kao i postavljati rampe, ako ovim Zakonom nije drugačije određeno;
+- **Federation of BiH**, Zakon o vodama, čl. 96 st. 2 (Službene novine Federacije BiH 70/06) [source](https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf)
+  > Zabranjeno je, bez pisane saglasnosti nadležnog organa za vode: … 1. u inundacionom području saditi drveće i grmlje, sjeći drveće i krčiti rastinje;
 
 ## Rejected candidates
 

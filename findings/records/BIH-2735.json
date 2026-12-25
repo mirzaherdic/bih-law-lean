@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2735",
+  "title": "Ban on duties for the responsible person: 30 days to six months (FBiH Zakon o zaštiti zraka čl. 75, 76 st. 3) vs three months to one year (FBiH Zakon o prekršajima čl. 32 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti zraka",
+      "gazette": "Službene novine Federacije BiH 72/24",
+      "article": "čl. 75",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf",
+      "quote": "Za prekršaje iz člana 74. ovog Zakona mogu se izreći i sljedeće zaštitne mjere za period koji nije kraći od 30 dana niti duži od šest mjeseci: … b) zabrana odgovornom licu da vrši određene dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti zraka",
+      "gazette": "Službene novine Federacije BiH 72/24",
+      "article": "čl. 76 st. 3",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf",
+      "quote": "Za prekršaj iz stava (1) ovog člana pravnom licu može se izreći i zaštitna mjera zabrane vršenja određene djelatnosti, a odgovornom licu da vrši određene poslove za period koji nije kraći od 30 dana, niti duži od šest mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 32 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine, računajući od pravomoćnosti rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the misdemeanour court. Witness: a plant manager is fined for exceeding the emission limits, and the court bans them from managing the plant for 45 days. The air law allows it (from 30 days); the Zakon o prekršajima allows no such ban under three months. The other way round, a ban of nine months is allowed by the latter and forbidden by the former. Čl. 78 st. 2 of the air law repeats the band for craftsmen. For the company itself the laws agree (up to six months, čl. 32 st. 4). Priority: the air law (72/24) is later than čl. 32, but čl. 113 st. 2 gives the Zakon o prekršajima precedence over contrary laws; the rules point opposite ways, as in BIH-1600 and BIH-1779, which docs/method/conflicts.md keeps as a finding. Doubts: (1) čl. 32 st. 3 sentence 2 stands in the paragraph on natural persons; it speaks of 'obavlja određene poslove', the words of st. 1 and 2 on the responsible person, so it is read as covering them; if not, no period is set for them and nothing collides; (2) čl. 28 lets laws prescribe protective measures, and may leave their length to them; (3) čl. 113 st. 2 may not bind a later legislator. The corpus text of the air law is the bill as passed on to the Parliament, not the gazette page.",
+  "found_in": "MH-1640",
+  "found_at": "2026-12-25"
+}

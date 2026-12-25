@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2743",
+  "title": "Water permit not used for two years with a justified reason: it stays in force (FBiH Zakon o vodama čl. 118 st. 1 tač. 3) vs the water act is taken away for good (čl. 137 tač. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 118 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Vodna dozvola prestaje važiti: … 3. nekorištenjem prava iz vodne dozvole bez opravdanih razloga duže od dvije godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 137",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Vodni akt oduzima se trajno, ako: … 5. aktivnost se ne vrši u periodu od dvije uzastopne godine,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 107 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Vodni akti, u smislu ovog Zakona, su: … 3. vodna dozvola."
+    }
+  ],
+  "explanation": "Who: the body that issued the permit and its holder. Witness: a small hydropower plant with a permit for 15 years stands still for 26 months because a flood destroyed the intake and the repair waits for a building permit. The reason is justified, so the permit does not end under čl. 118; čl. 137 tač. 5 has the same body withdraw it for good, with no regard to the reason. A water permit is a water act (čl. 107 st. 1). Reading: čl. 118 names non-use without a justified reason, so it leaves the right to one who has such a reason. Doubts: (1) that is an argument a contrario; čl. 118 on the end by law and čl. 137 on withdrawal may stand side by side (main objection), but then the words 'bez opravdanih razloga' have no effect, because the permit is always lost after two years; (2) čl. 118 is about permits only and may be the special rule against čl. 137 on all water acts, which would settle it for the holder.",
+  "found_in": "MH-1640",
+  "found_at": "2026-12-25"
+}

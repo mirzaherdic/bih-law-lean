@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2748",
+  "title": "Water acts for roads, bridges, landfills, trade in dangerous substances and river regulation that affect no waters: always required (FBiH Zakon o vodama čl. 109 st. 1 tač. 9–11, 13, 14), but no body is competent to issue them (čl. 139)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 109 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Prethodna vodna saglasnost, vodna saglasnost i vodna dozvola moraju se pribaviti, bez obzira na njihove uticaje za sljedeće aktivnosti: … 9. izgradnju saobraćajnica (cestovne i željezničke) uključujući i šumske puteve;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 120 st. 3",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Vodne akte izdaje nadležni organ iz člana 139. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 139 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "10. aktivnosti iz člana 109. stav 2. tač. od 1. do 4. ovog Zakona."
+    }
+  ],
+  "explanation": "Who: a municipality that builds a forest road away from any watercourse. Čl. 109 st. 1 requires all water acts whatever the effects; čl. 120 st. 3 gives their issue to the body named in čl. 139; čl. 139 lists abstraction, discharge, recharge, extraction, hydropower, reservoirs and flood protection, and for the agency the activities of čl. 109 st. 2, those that can harm waters. A road without such effects is in neither list, and the same goes for landfills, bridges, trade in dangerous substances and river regulation, on waters of either category. Doubts: (1) st. 1 tač. 10 may be read as the residual rule: almost every such work can degrade water or raise the risk of erosion (main objection); but čl. 109 separates the two groups, and st. 2 begins 'Pored aktivnosti iz stava 1.'; (2) the bylaw of čl. 107 st. 4, not in the corpus, may name the body, which a bylaw cannot do against čl. 120 st. 3; (3) the general rules on competence in the Zakon o upravnom postupku point to the law of the field, and so back to čl. 139.",
+  "found_in": "MH-1640",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "The issue of the water acts that čl. 109 st. 1 requires for the activities it lists, whatever their effects",
+    "domain_norm": 1,
+    "situation": "An investor applies for the preliminary water consent for a forest road that affects no waters (čl. 109 st. 1 tač. 9).",
+    "searched": [
+      "Zakon o vodama čl. 1–224 read whole (čl. 101, 107–139, 156, 181, 214–218 on water acts)",
+      "Zakon o vodama čl. 139 st. 3 (only passes cantonal competence on)",
+      "The bylaw of čl. 107 st. 4 is not in corpus/."
+    ],
+    "not_discretion": "Čl. 120 st. 3 refers to čl. 139 as the whole division of competence; no provision leaves the choice of the body to anyone, and none names a body for the remaining acts."
+  }
+}

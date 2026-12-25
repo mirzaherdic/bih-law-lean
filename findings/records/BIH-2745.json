@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2745",
+  "title": "Water act needed for an environmental permit: the body issuing the environmental permit applies for it (FBiH Zakon o vodama čl. 112 st. 2) vs the applicant must attach it as a final act or the application is dismissed (FBiH Zakon o zaštiti okoliša čl. 86 st. 3 tač. j, čl. 87 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 112 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Zahtjev za izdavanje prethodne vodne saglasnosti iz stava 1. ovog člana podnosi organ nadležan za izdavanje okolinske dozvole."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vodama",
+      "gazette": "Službene novine Federacije BiH 70/06",
+      "article": "čl. 111 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2020/11/zakon-o-vodama-fbih_sn.pdf",
+      "quote": "Prethodna vodna saglasnost iz stava 1. ovog člana pribavlja se u postupku izdavanja okolinske dozvole"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 86 st. 3",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "quote": "Uz zahtjev iz stava (1) ovog člana prilaže se dokumentacija koja sadrži slijedeće podatke: … j) pravomoćni vodni akt;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 87 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "quote": "Ako podnosiocj zahtjeva ne dostavi tražene podatke ili dokumentaciju u određenom roku, nadležno ministarstvo će bez odgađanja donijeti zaključak o odbacivanju zahtjeva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "quote": "\"vodni akt\" – podrazumijeva prethodnu vodnu saglasnost ili vodnu saglasnost ili vodnu dozvolu u skladu sa Zakonom o vodama;"
+    }
+  ],
+  "explanation": "Who: an investor who applies for an environmental permit for a new plant, and the ministry. Witness: the investor files the application without a water act and says that the ministry has to obtain the preliminary water consent. Under the water law that is right: the consent is obtained in the environmental permit procedure and the ministry applies for it. Under the environment law a final water act is part of the application, the preliminary consent being one of the acts meant (čl. 4), and without it the application is dismissed. The ministry has to apply for the consent and to dismiss the application for want of it. Priority: the environment law is later (2021 against 2006); the water law is the special law on water acts, and čl. 147 of the environment law keeps other laws in force where they do not contradict it. If *lex posterior* decides, čl. 112 st. 2 is dead (main objection: then settled). Doubts: (1) water law čl. 120 st. 1 also lets the investor apply, so an investor who obtains the consent first keeps both laws; the clash remains for one who relies on čl. 112; (2) the scope of čl. 112 is only plants that need both acts, the scope of čl. 86 every environmental permit, also for plants without a water act.",
+  "found_in": "MH-1640",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,239 @@
+{
+ "issue": "MH-1640",
+ "kind": "sweep",
+ "title": "FBiH laws on the environment (15/21), air (72/24), water (70/06), waste (33/03 to 72/24) and noise (110/12), within themselves, against each other, the Krivični zakon čl. 303–317, the laws on misdemeanours and inspections and the cantonal public order laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-okolisa",
+   "fingerprint": "f56493a0c5f105e1bb409be2537e87514c573c54e9e251f64fe92bdf5ab1e415",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-zraka",
+   "fingerprint": "baa7faa834a7441cfd4b5581ca62004e69818fcbae623633e41e3f3635609fd4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-vodama",
+   "fingerprint": "ce6d66c88f28fc6a45303bc346939103703bcdfdeb9b108d85aa6dda75092306",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-upravljanju-otpadom",
+   "fingerprint": "a8ccbfdfc5748b030fb787d34ec92e75aba3bd199daaeb9b8766d0522eee4bcf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-od-buke",
+   "fingerprint": "6f36d6d0a5f740948ddba83b79d0bb11ebdf8e5a2e5b4e64232d7170b0047823",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 1–149",
+     "ZZZ čl. 1–83",
+     "ZV čl. 1–224",
+     "ZUO čl. 1–60 (as amended to 72/24)",
+     "ZZB čl. 1–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "All five acts read whole and against each other, and against the articles of the Krivični zakon, the laws on misdemeanours and inspections and the ten cantonal public order laws that the leads file names. The leads of MH-1629 to 1632 are settled there. Missing: the bylaws, the cantonal water laws, the law on access to information; of the cantonal communal laws only SBK was read.",
+    "findings": [
+     "BIH-2731",
+     "BIH-2732",
+     "BIH-2733",
+     "BIH-2734",
+     "BIH-2735",
+     "BIH-2736",
+     "BIH-2737",
+     "BIH-2738",
+     "BIH-2739",
+     "BIH-2740",
+     "BIH-2741",
+     "BIH-2742",
+     "BIH-2743",
+     "BIH-2744",
+     "BIH-2745",
+     "BIH-2746",
+     "BIH-2747"
+    ],
+    "related": [
+     "BIH-2256",
+     "BIH-2257"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZO čl. 87, 92, 94, 97",
+     "ZV čl. 109, 114, 115, 118, 137",
+     "ZUO čl. 12"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "Cases are sorted by open terms (serious threat, justified reason, significant impact) or by lists left to bylaws, no small set of features. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZV čl. 139",
+     "ZZB čl. 4 (Tabele 1–4)",
+     "ZZO čl. 141–144",
+     "ZZZ čl. 74–78",
+     "ZUO čl. 53"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "A schedule for ZV čl. 139 was tried: run.py does not read 'većoj od' or the units printed there, so it was removed. Compared by hand: 10 l/s and 2,000 inhabitants meet exactly, the power of hydropower plants overlaps (BIH-2746, listed under semantic). The limits of the other laws stand in bylaws or in the noise tables."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–149",
+     "ZZZ čl. 1–83",
+     "ZV čl. 1–224",
+     "ZUO čl. 1–60 (as amended to 72/24)",
+     "ZZB čl. 1–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "Every condition read. Penal provisions that cite the wrong paragraph (ZZO čl. 141 st. 1 tač. h, j, m; ZZZ čl. 78 st. 1 tač. n) are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–149",
+     "ZZZ čl. 1–83",
+     "ZV čl. 1–224",
+     "ZUO čl. 1–60 (as amended to 72/24)",
+     "ZZB čl. 1–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "Every duty read with its time and body. ZZO čl. 78 st. 4 with 76 st. 3 and ZV čl. 108 tač. 4 with 114 st. 6 are tight but can be kept.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–149",
+     "ZZZ čl. 1–83",
+     "ZV čl. 1–224",
+     "ZUO čl. 1–60 (as amended to 72/24)",
+     "ZZB čl. 1–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "definitions.py: 86 definitions, 11 circles, all a term that names itself except površinske vode and obalne morske vode, which has a geographic mark of its own. Same term twice: očuvanje tla (two lists) and strateška procjena (a heading). The tool finds none in the air and waste laws; their definitions were read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-okolisa corpus/fbih/zakon-o-zastiti-zraka corpus/fbih/zakon-o-vodama corpus/fbih/zakon-o-upravljanju-otpadom corpus/fbih/zakon-o-zastiti-od-buke"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 1–149",
+     "ZZZ čl. 1–83",
+     "ZV čl. 1–224",
+     "ZUO čl. 1–60 (as amended to 72/24)",
+     "ZZB čl. 1–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "Read against the express domains. ZV čl. 109 st. 1 requires water acts for which čl. 139 names no body.",
+    "findings": [
+     "BIH-2748"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 146–149",
+     "ZZZ čl. 79–83",
+     "ZV čl. 207–224",
+     "ZUO čl. 54–60",
+     "ZZB, final articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "Pairs of two laws: each governs together with the other at a date after the later law. Procedural parts of federal laws ended by the law on inspections (čl. 178 st. 3) and transitional terms already past were dropped.",
+    "findings": [
+     "BIH-2735",
+     "BIH-2740",
+     "BIH-2745"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZV čl. 164 st. 2",
+     "ZV čl. 177 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "note": "ZV čl. 164 st. 2 (composition of the council) can be met together; the shares of čl. 177 st. 1 are 40, 45 and 15%, together 100. Read by hand, not searched by the tool."
+   }
+  ]
+ }
+}
