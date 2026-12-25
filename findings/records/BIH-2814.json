@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2814",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "found_in": "MH-1660",
+  "found_at": "2026-12-25",
+  "title": "Council of Ministers to adopt the decision on lawful interception and keeping of telecommunications data 'u roku od mjesec dana od dana stupanja na snagu ovog zakona' (state Zakon o komunikacijama čl. 4 st. 4, inserted by 75/06): read in the act, the month ended in November 2003, almost three years before the duty existed (27 September 2006)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 4 st. 4",
+      "url": "https://web.archive.org/web/2020id_/http://www.mkt.gov.ba/Content/OpenAttachment?id=ab956751-48b0-40a8-9537-3f69d452db5b&lang=bs",
+      "quote": "Vijeće ministara Bosne i Hercegovine će odluku iz stava 3. ovog člana donijeti u roku od mjesec dana od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 50 st. 1",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "Ovaj zakon stupa na snagu osam dana nakon objavljivanja u \"Službenom glasniku BiH\"."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "any day from 27 September 2006, when čl. 4 st. 4 came into force",
+    "why_impossible": "the month runs from the entry into force of the law of 31/03, eight days after 21 October 2003, so it had ended in November 2003, before čl. 4 st. 4 existed; no decision adopted after 27 September 2006 is within it"
+  },
+  "explanation": "Addressee: the Council of Ministers. The law was published on 21 October 2003 (31/03) and came into force eight days later (čl. 50 st. 1); a month from then ended in November 2003. Čl. 4 st. 3 and 4 were inserted by 75/06 čl. 1, published on 19 September 2006 and in force on the eighth day after publication (its čl. 2), 27 September 2006. Read in the act where it stands, 'ovog zakona' is the law of 2003, and the time limit had passed before the duty began. The final article of 75/06 was read (MH-1660): it sets only the entry into force and no time limit of its own. Pattern of BIH-0534 (certified). Doubt: 'ovog zakona' may be read as the amending law, which gives 27 October 2006 and removes the defect; that is plainly what was meant. Whether the decision was adopted in time was not checked. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md."
+}

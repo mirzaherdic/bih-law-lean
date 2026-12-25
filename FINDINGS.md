@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1039** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1044** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26374,6 +26374,45 @@ A manufacturer in the Federation has an approval for a medicine without antibiot
 - dozvole za uvoz lijekova Ministarstva za vanjsku trgovinu i ekonomske odnose Bosne i Hercegovine - Ureda za veterinarstvo,
 - izvještaja ovlaštenog pravnog lica za ispitivanje i kontrolu lijekova o obavljenoj posebnoj kontroli lijeka.
 
+### BIH-2811 · Fine for a repeated breach by a telecommunications operator or broadcaster that is a legal person: up to 300.000 KM (state Zakon o komunikacijama čl. 46 st. 3 tač. d) vs at most 200.000 KM may be prescribed for a legal person (state Zakon o prekršajima čl. 19 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the Regulatory Agency for Communications and a licence holder that is a legal person. Witness: a company breaches its licence again and the Agency fines it 250.000 KM. Čl. 46 allows it; under the Zakon o prekršajima no law may lay down more than 200.000 KM for a legal person. A fine up to 200.000 KM honours both. The first breach (up to 150.000 KM) is within the limit for a legal person. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: čl. 19 is worded for whoever lays the fine down ('može se propisati'); whether it reaches a power to fine under an older law is the question MH-1810 decides for BIH-2396 to 2400. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md.
+
+- **BiH (state)**, Zakon o komunikacijama, čl. 46 st. 3 tač. d (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > U slučaju da se povrede ponove, izrečena novčana kazna ne smije biti veća od 300.000 KM.
+- **BiH (state)**, Zakon o prekršajima, čl. 19 st. 3 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Zakonom se može propisati fizičkom licu novčana kazna u najvećem iznosu od 10.000,00 KM, odgovornom licu u pravnom licu novčana kazna u najvećem iznosu od 20.000,00 KM, a pravnom licu novčana kazna u najvećem iznosu od 200.000,00 KM.
+
+### BIH-2812 · Fine for a broadcaster who is a natural person: up to 150.000 KM, and 300.000 KM for a repeated breach (state Zakon o komunikacijama čl. 46 st. 3 tač. d, čl. 2 st. 2 tač. c) vs at most 10.000 KM for a natural person and 20.000 KM for an independent business (state Zakon o prekršajima čl. 19 st. 3 and 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the Regulatory Agency for Communications and a broadcaster who is a natural person, which čl. 2 st. 2 tač. c expressly admits. Čl. 46 st. 3 tač. d names no offender and draws no line between legal and natural persons. Witness: a natural person who runs a radio station breaches the licence negligently and is fined 50.000 KM: allowed by čl. 46, above both limits of the Zakon o prekršajima (20.000 KM if the person carries on an independent business, 10.000 KM otherwise). A fine within the limits honours both. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: čl. 19 is worded for whoever lays the fine down ('može se propisati'); whether it reaches a power to fine under an older law is the question MH-1810 decides for BIH-2396 to 2400. Third doubt: the duty to keep the fine proportionate (čl. 46 st. 3) may in practice keep it lower for a natural person, but it sets no figure. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md.
+
+- **BiH (state)**, Zakon o komunikacijama, čl. 46 st. 3 tač. d (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > iznos određene novčane kazne ne smije biti veći od 150.000 KM u slučaju namjerne povrede ili povrede iz nehata pojedinih odredbi zakona ili uslova koji se navode u izdatoj dozvoli ili kodeksima rada i pravilima Agencije.
+- **BiH (state)**, Zakon o komunikacijama, čl. 2 st. 2 tač. c (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > Emiter označava pravno ili fizičko lice koje se bavi emitiranjem
+- **BiH (state)**, Zakon o prekršajima, čl. 19 st. 3 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Zakonom se može propisati fizičkom licu novčana kazna u najvećem iznosu od 10.000,00 KM, odgovornom licu u pravnom licu novčana kazna u najvećem iznosu od 20.000,00 KM, a pravnom licu novčana kazna u najvećem iznosu od 200.000,00 KM.
+- **BiH (state)**, Zakon o prekršajima, čl. 19 st. 5 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Za prekršaj, koji počini pojedinac obavljajući samostalnu poslovnu djelatnost, zakonom se može propisati novčana kazna u najvećem iznosu od 20.000,00 KM
+
+### BIH-2813 · Regulatory Agency for Communications sets the fine itself, anywhere up to 150.000 KM (state Zakon o komunikacijama čl. 46 st. 3 tač. d) vs an authorised body may impose only a fixed, calculated or minimum fine, by misdemeanour order (state Zakon o prekršajima čl. 27 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the Regulatory Agency for Communications and any licence holder in breach. Witness: the Agency weighs a breach and fines the operator 60.000 KM by its own decision. Čl. 46 authorises it to set the amount by the gravity of the breach. Under the Zakon o prekršajima an authorised body imposes a fine itself only by a misdemeanour order, and only a fixed, calculated or minimum one; čl. 46 lays down only a maximum, so the Agency would have to ask the court (čl. 26 st. 1 tač. b). The review differs too: an appeal to the Council that does not delay enforcement and then the Court of BiH (čl. 47), against a request to the misdemeanour court that voids the sanctions of the order (Zakon o prekršajima čl. 32 st. 2). Same shape as BIH-2408 (Concessions Commission). Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: the overview of breaches and fines adopted by the Council of Ministers (čl. 46 st. 3 tač. d, last sentence) could fix amounts and so open the way to an order; it is not in corpus/. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md.
+
+- **BiH (state)**, Zakon o komunikacijama, čl. 46 st. 3 tač. d (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > Agencija je ovlaštena da primjenjuje izvršne mjere srazmjerno prekršajima kako slijedi: … iznos određene novčane kazne ne smije biti veći od 150.000 KM u slučaju namjerne povrede ili povrede iz nehata pojedinih odredbi zakona ili uslova koji se navode u izdatoj dozvoli ili kodeksima rada i pravilima Agencije. Iznos izrečene novčane kazne srazmjeran je težini prekršaja
+- **BiH (state)**, Zakon o prekršajima, čl. 27 st. 2 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Prekršajni nalog se može izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči da izrekne minimalnu novčanu kaznu
+- **BiH (state)**, Zakon o prekršajima, čl. 26 st. 1 tač. b (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > podnošenjem zahtjeva za pokretanje prekršajnog postupka nadležnom sudu.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31875,6 +31914,36 @@ A landfill operator finds on Monday that waste water has been leaking since Frid
 
 - **Federation of BiH**, Zakon o upravljanju otpadom, čl. 48 st. 3 (Službene novine Federacije BiH 33/03, 72/09, 92/17, 72/24) [source](https://web.archive.org/web/20251124185920id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/38bos.htm)
   > dužni su obavijestiti nadležni organ o otkrivenim negativnim uticajima na okoliš odmah a najkasnije 12 sati nakon pojave negativnog uticaja.
+
+### BIH-2814 · Council of Ministers to adopt the decision on lawful interception and keeping of telecommunications data 'u roku od mjesec dana od dana stupanja na snagu ovog zakona' (state Zakon o komunikacijama čl. 4 st. 4, inserted by 75/06): read in the act, the month ended in November 2003, almost three years before the duty existed (27 September 2006)
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+Addressee: the Council of Ministers. The law was published on 21 October 2003 (31/03) and came into force eight days later (čl. 50 st. 1); a month from then ended in November 2003. Čl. 4 st. 3 and 4 were inserted by 75/06 čl. 1, published on 19 September 2006 and in force on the eighth day after publication (its čl. 2), 27 September 2006. Read in the act where it stands, 'ovog zakona' is the law of 2003, and the time limit had passed before the duty began. The final article of 75/06 was read (MH-1660): it sets only the entry into force and no time limit of its own. Pattern of BIH-0534 (certified). Doubt: 'ovog zakona' may be read as the amending law, which gives 27 October 2006 and removes the defect; that is plainly what was meant. Whether the decision was adopted in time was not checked. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md.
+
+- Duty: Zakon o komunikacijama, čl. 4 st. 4
+- Situation in its scope: any day from 27 September 2006, when čl. 4 st. 4 came into force
+- Why it cannot be met: the month runs from the entry into force of the law of 31/03, eight days after 21 October 2003, so it had ended in November 2003, before čl. 4 st. 4 existed; no decision adopted after 27 September 2006 is within it
+
+- **BiH (state)**, Zakon o komunikacijama, čl. 4 st. 4 (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://web.archive.org/web/2020id_/http://www.mkt.gov.ba/Content/OpenAttachment?id=ab956751-48b0-40a8-9537-3f69d452db5b&lang=bs)
+  > Vijeće ministara Bosne i Hercegovine će odluku iz stava 3. ovog člana donijeti u roku od mjesec dana od dana stupanja na snagu ovog zakona.
+- **BiH (state)**, Zakon o komunikacijama, čl. 50 st. 1 (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > Ovaj zakon stupa na snagu osam dana nakon objavljivanja u "Službenom glasniku BiH".
+
+### BIH-2815 · Parliamentary Assembly to set up the commission for appointing the Council of the Regulatory Agency for Communications 'u roku od 15 dana od dana stupanja na snagu ovog zakona' (state Zakon o komunikacijama čl. 39 st. 4, inserted by 98/12): read in the act, the 15 days ended in November 2003, nine years before the duty existed (18 December 2012)
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+Addressee: the Parliamentary Assembly of BiH. The law was published on 21 October 2003 (31/03) and came into force eight days later (čl. 50 st. 1); 15 days from then ended in November 2003. Čl. 39 st. 4 was inserted by 98/12 čl. 1, published on 10 December 2012 and in force on the eighth day after publication (its čl. 2), 18 December 2012. Read in the act where it stands, 'ovog zakona' is the law of 2003; the paragraphs inserted with it use the words so ('na poslovima iz djelokruga Agencije, utvrđenim ovim zakonom' in st. 3 tač. c, 'član 36. stav 4. ovog zakona' in st. 9). The final article of 98/12 was read (MH-1660): it sets only the entry into force and no time limit of its own. Pattern of BIH-0534 (certified). Doubt: 'ovog zakona' may be read as the amending law, which gives 2 January 2013 and removes the defect for the first appointment. On either reading the act gives no start of the period for the later appointments, which st. 2 requires every four years. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md.
+
+- Duty: Zakon o komunikacijama, čl. 39 st. 4
+- Situation in its scope: any day from 18 December 2012, when čl. 39 st. 4 came into force, also at every later appointment of the Council
+- Why it cannot be met: the 15 days run from the entry into force of the law of 31/03, eight days after 21 October 2003, so they had ended in November 2003, before čl. 39 st. 4 existed; no commission set up after 18 December 2012 is within them
+
+- **BiH (state)**, Zakon o komunikacijama, čl. 39 st. 4 (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://www.sluzbenilist.ba/page/akt/vclwItzubYc=)
+  > Parlamentarna skupština Bosne i Hercegovine, u roku od 15 dana od dana stupanja na snagu ovog zakona, na prijedlog Vijeća ministara Bosne i Hercegovine, osniva ad hoc komisiju za provođenje postupka imenovanja Vijeća Agencije
+- **BiH (state)**, Zakon o komunikacijama, čl. 50 st. 1 (Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12) [source](https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf)
+  > Ovaj zakon stupa na snagu osam dana nakon objavljivanja u "Službenom glasniku BiH".
 
 ## Rejected candidates
 

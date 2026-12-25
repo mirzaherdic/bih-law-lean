@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2812",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1660",
+  "found_at": "2026-12-25",
+  "title": "Fine for a broadcaster who is a natural person: up to 150.000 KM, and 300.000 KM for a repeated breach (state Zakon o komunikacijama čl. 46 st. 3 tač. d, čl. 2 st. 2 tač. c) vs at most 10.000 KM for a natural person and 20.000 KM for an independent business (state Zakon o prekršajima čl. 19 st. 3 and 5)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 46 st. 3 tač. d",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "iznos određene novčane kazne ne smije biti veći od 150.000 KM u slučaju namjerne povrede ili povrede iz nehata pojedinih odredbi zakona ili uslova koji se navode u izdatoj dozvoli ili kodeksima rada i pravilima Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 2 st. 2 tač. c",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "Emiter označava pravno ili fizičko lice koje se bavi emitiranjem"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "article": "čl. 19 st. 3",
+      "quote": "Zakonom se može propisati fizičkom licu novčana kazna u najvećem iznosu od 10.000,00 KM, odgovornom licu u pravnom licu novčana kazna u najvećem iznosu od 20.000,00 KM, a pravnom licu novčana kazna u najvećem iznosu od 200.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "article": "čl. 19 st. 5",
+      "quote": "Za prekršaj, koji počini pojedinac obavljajući samostalnu poslovnu djelatnost, zakonom se može propisati novčana kazna u najvećem iznosu od 20.000,00 KM"
+    }
+  ],
+  "explanation": "Who: the Regulatory Agency for Communications and a broadcaster who is a natural person, which čl. 2 st. 2 tač. c expressly admits. Čl. 46 st. 3 tač. d names no offender and draws no line between legal and natural persons. Witness: a natural person who runs a radio station breaches the licence negligently and is fined 50.000 KM: allowed by čl. 46, above both limits of the Zakon o prekršajima (20.000 KM if the person carries on an independent business, 10.000 KM otherwise). A fine within the limits honours both. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: čl. 19 is worded for whoever lays the fine down ('može se propisati'); whether it reaches a power to fine under an older law is the question MH-1810 decides for BIH-2396 to 2400. Third doubt: the duty to keep the fine proportionate (čl. 46 st. 3) may in practice keep it lower for a natural person, but it sets no figure. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md."
+}

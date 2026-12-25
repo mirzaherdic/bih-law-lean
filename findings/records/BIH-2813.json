@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2813",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1660",
+  "found_at": "2026-12-25",
+  "title": "Regulatory Agency for Communications sets the fine itself, anywhere up to 150.000 KM (state Zakon o komunikacijama čl. 46 st. 3 tač. d) vs an authorised body may impose only a fixed, calculated or minimum fine, by misdemeanour order (state Zakon o prekršajima čl. 27 st. 2)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 46 st. 3 tač. d",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "Agencija je ovlaštena da primjenjuje izvršne mjere srazmjerno prekršajima kako slijedi: … iznos određene novčane kazne ne smije biti veći od 150.000 KM u slučaju namjerne povrede ili povrede iz nehata pojedinih odredbi zakona ili uslova koji se navode u izdatoj dozvoli ili kodeksima rada i pravilima Agencije. Iznos izrečene novčane kazne srazmjeran je težini prekršaja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "article": "čl. 27 st. 2",
+      "quote": "Prekršajni nalog se može izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči da izrekne minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "article": "čl. 26 st. 1 tač. b",
+      "quote": "podnošenjem zahtjeva za pokretanje prekršajnog postupka nadležnom sudu."
+    }
+  ],
+  "explanation": "Who: the Regulatory Agency for Communications and any licence holder in breach. Witness: the Agency weighs a breach and fines the operator 60.000 KM by its own decision. Čl. 46 authorises it to set the amount by the gravity of the breach. Under the Zakon o prekršajima an authorised body imposes a fine itself only by a misdemeanour order, and only a fixed, calculated or minimum one; čl. 46 lays down only a maximum, so the Agency would have to ask the court (čl. 26 st. 1 tač. b). The review differs too: an appeal to the Council that does not delay enforcement and then the Court of BiH (čl. 47), against a request to the misdemeanour court that voids the sanctions of the order (Zakon o prekršajima čl. 32 st. 2). Same shape as BIH-2408 (Concessions Commission). Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: the overview of breaches and fines adopted by the Council of Ministers (čl. 46 st. 3 tač. d, last sentence) could fix amounts and so open the way to an order; it is not in corpus/. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md."
+}

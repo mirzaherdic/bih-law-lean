@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2815",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "found_in": "MH-1660",
+  "found_at": "2026-12-25",
+  "title": "Parliamentary Assembly to set up the commission for appointing the Council of the Regulatory Agency for Communications 'u roku od 15 dana od dana stupanja na snagu ovog zakona' (state Zakon o komunikacijama čl. 39 st. 4, inserted by 98/12): read in the act, the 15 days ended in November 2003, nine years before the duty existed (18 December 2012)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 39 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/vclwItzubYc=",
+      "quote": "Parlamentarna skupština Bosne i Hercegovine, u roku od 15 dana od dana stupanja na snagu ovog zakona, na prijedlog Vijeća ministara Bosne i Hercegovine, osniva ad hoc komisiju za provođenje postupka imenovanja Vijeća Agencije"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 50 st. 1",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "Ovaj zakon stupa na snagu osam dana nakon objavljivanja u \"Službenom glasniku BiH\"."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "any day from 18 December 2012, when čl. 39 st. 4 came into force, also at every later appointment of the Council",
+    "why_impossible": "the 15 days run from the entry into force of the law of 31/03, eight days after 21 October 2003, so they had ended in November 2003, before čl. 39 st. 4 existed; no commission set up after 18 December 2012 is within them"
+  },
+  "explanation": "Addressee: the Parliamentary Assembly of BiH. The law was published on 21 October 2003 (31/03) and came into force eight days later (čl. 50 st. 1); 15 days from then ended in November 2003. Čl. 39 st. 4 was inserted by 98/12 čl. 1, published on 10 December 2012 and in force on the eighth day after publication (its čl. 2), 18 December 2012. Read in the act where it stands, 'ovog zakona' is the law of 2003; the paragraphs inserted with it use the words so ('na poslovima iz djelokruga Agencije, utvrđenim ovim zakonom' in st. 3 tač. c, 'član 36. stav 4. ovog zakona' in st. 9). The final article of 98/12 was read (MH-1660): it sets only the entry into force and no time limit of its own. Pattern of BIH-0534 (certified). Doubt: 'ovog zakona' may be read as the amending law, which gives 2 January 2013 and removes the defect for the first appointment. On either reading the act gives no start of the period for the later appointments, which st. 2 requires every four years. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md."
+}

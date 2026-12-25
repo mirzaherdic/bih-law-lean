@@ -1,0 +1,86 @@
+{
+ "act_dir": "state/zakon-o-komunikacijama",
+ "act": "Zakon o komunikacijama",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+ "version": "31/03 with 75/06, 32/10 and 98/12 applied here (no official consolidated text)",
+ "id": "state-zkom-20",
+ "module": "StateZkom20",
+ "title": "State Zakon o komunikacijama čl. 20 st. 3 and 4: consent to an operator's terms of business, or submission to the Agency",
+ "situation": {
+  "name": "TermsOfBusiness",
+  "doc": "The terms of business of a telecommunications operator for one service, by whether the operator has significant market power and by the service."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "significantPower",
+   "kind": "bool",
+   "name": "značajna tržišna snaga operatora",
+   "evidence": {"article": "čl. 20 st. 3", "quote": "O pitanju uslova poslovanja operatora telekomunikacija sa značajnom tržišnom snagom"}
+  },
+  {
+   "field": "service",
+   "kind": "enum",
+   "type": "Service",
+   "name": "telekomunikaciona usluga",
+   "evidence": {"article": "čl. 20 st. 3", "quote": "Agencija daje saglasnost za sljedeće telekomunikacione usluge"},
+   "values": [
+    {"ctor": "voice", "label": "govorna telefonska usluga", "evidence": {"article": "čl. 20 st. 3 tač. a", "quote": "govorna telefonska usluga putem fiksne ili mobilne mreže"}},
+    {"ctor": "leasedLines", "label": "iznajmljivanje linija", "evidence": {"article": "čl. 20 st. 3 tač. b", "quote": "iznajmljivanje linija"}},
+    {"ctor": "other", "label": "usluge koje nude", "evidence": {"article": "čl. 20 st. 1", "quote": "Operatori telekomunikacija određuju uslove poslovanja, opisuju usluge koje nude i preciziraju relevantne cijene."}}
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Review",
+  "doc": "what the Agency's part in the terms of business is",
+  "values": [
+   {"ctor": "consent", "label": "daje saglasnost"},
+   {"ctor": "submitted", "label": "predočavaju se Agenciji"}
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "the terms of business of every telecommunications operator, for every service it offers",
+  "evidence": {"article": "čl. 20 st. 1", "quote": "Operatori telekomunikacija određuju uslove poslovanja, opisuju usluge koje nude i preciziraju relevantne cijene."}
+ },
+ "rules": [
+  {
+   "cite": "čl. 20 st. 3 tač. a",
+   "norm": "state/zakon-o-komunikacijama#cl-20-3-ta",
+   "given": [["significantPower", true, "sa značajnom tržišnom snagom", "lead-in"], ["service", "voice", "govorna telefonska usluga"]],
+   "when": [],
+   "out": "consent",
+   "evidence": "a) govorna telefonska usluga putem fiksne ili mobilne mreže"
+  },
+  {
+   "cite": "čl. 20 st. 3 tač. b",
+   "norm": "state/zakon-o-komunikacijama#cl-20-3-tb",
+   "given": [["significantPower", true, "sa značajnom tržišnom snagom", "lead-in"], ["service", "leasedLines", "iznajmljivanje linija"]],
+   "when": [],
+   "out": "consent",
+   "evidence": "b) iznajmljivanje linija"
+  },
+  {
+   "cite": "čl. 20 st. 4",
+   "norm": "state/zakon-o-komunikacijama#cl-20-4",
+   "given": [["significantPower", false, "nema značajnu tržišnu snagu"]],
+   "when": [],
+   "out": "submitted",
+   "evidence": "Ako operater telekomunikacija nema značajnu tržišnu snagu, uslovi poslovanja i znatnije promjene tih uslova predočavaju se Agenciji prije početka pružanja usluga ili datuma stupanja promjena na snagu."
+  }
+ ],
+ "readings": [
+  "Prices are sorted the same way by st. 6 and 7 of the article, for the same two services; they are not a second schedule.",
+  "The value 'other' stands for a service that st. 3 does not list. For an operator with significant market power such a service falls under no rule of this schedule, but čl. 20 st. 1 covers it: the terms of business of every operator are sent to the Agency and published, and consent is needed only 'shodno st. 3. i 6.'. The gap the search reports is therefore not one of the act.",
+  "St. 1 is left out of the rules because sending the terms to the Agency is compatible with needing its consent; as a fixed outcome it would appear to collide with st. 3."
+ ],
+ "outside": [
+  {"article": "čl. 20 st. 4", "quote": "Agencija može osporiti uslove poslovanja u roku od osam sedmica", "status": "unsupported", "why": "a period in which the Agency may object if the terms are contrary to the law: a power, not an outcome sorted by the features"}
+ ],
+ "variants": [],
+ "known": []
+}

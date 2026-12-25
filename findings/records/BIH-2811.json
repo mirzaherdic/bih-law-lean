@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2811",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1660",
+  "found_at": "2026-12-25",
+  "title": "Fine for a repeated breach by a telecommunications operator or broadcaster that is a legal person: up to 300.000 KM (state Zakon o komunikacijama čl. 46 st. 3 tač. d) vs at most 200.000 KM may be prescribed for a legal person (state Zakon o prekršajima čl. 19 st. 3)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o komunikacijama",
+      "gazette": "Službeni glasnik BiH 31/03, 75/06, 32/10, 98/12",
+      "article": "čl. 46 st. 3 tač. d",
+      "url": "https://fmks.gov.ba/wp-content/uploads/2013/06/41.pdf",
+      "quote": "U slučaju da se povrede ponove, izrečena novčana kazna ne smije biti veća od 300.000 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "article": "čl. 19 st. 3",
+      "quote": "Zakonom se može propisati fizičkom licu novčana kazna u najvećem iznosu od 10.000,00 KM, odgovornom licu u pravnom licu novčana kazna u najvećem iznosu od 20.000,00 KM, a pravnom licu novčana kazna u najvećem iznosu od 200.000,00 KM."
+    }
+  ],
+  "explanation": "Who: the Regulatory Agency for Communications and a licence holder that is a legal person. Witness: a company breaches its licence again and the Agency fines it 250.000 KM. Čl. 46 allows it; under the Zakon o prekršajima no law may lay down more than 200.000 KM for a legal person. A fine up to 200.000 KM honours both. The first breach (up to 150.000 KM) is within the limit for a legal person. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07) and general, čl. 46 is earlier (31/03, not touched by 75/06, 32/10 or 98/12) and special: no rule settles that (docs/method/conflicts.md, `law_vs_law`), and the state law has no clause like čl. 113 st. 2 of the FBiH law. Main doubt, common to the three candidates on čl. 46: are these breaches misdemeanours in the sense of the Zakon o prekršajima? For: čl. 46 st. 3 itself speaks of measures 'srazmjerno prekršajima' and of the 'težini prekršaja', the breaches are of rules on an economic activity laid down by law with a sanction (Zakon o prekršajima čl. 2 st. 1), and an authorised body may be a legal person with public powers (čl. 3 st. 1 tač. a). Against: the same item also calls them 'povrede', the fine is one of several regulatory measures, and it is reviewed by an appeal to the Council of the Agency under the administrative procedure law and by the Court of BiH (čl. 47), not by the misdemeanour courts. If they are administrative sanctions of their own kind, there is no conflict. Second doubt: čl. 19 is worded for whoever lays the fine down ('može se propisati'); whether it reaches a power to fine under an older law is the question MH-1810 decides for BIH-2396 to 2400. Text: corpus/state; the communications law is consolidated by the project, the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1660-communications-law.md."
+}
