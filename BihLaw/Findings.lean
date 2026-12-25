@@ -1941,6 +1941,7 @@ import BihLaw.Findings.Bih1639
 import BihLaw.Findings.Bih1640
 import BihLaw.Findings.Bih1641
 import BihLaw.Findings.Bih1642
+import BihLaw.Findings.Bih1642CrossCheck
 import BihLaw.Findings.Bih1643
 import BihLaw.Findings.Bih1645
 import BihLaw.Findings.Bih1645CrossCheck
