@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2770",
+  "title": "Fish caught before the closed season, sold after its first 48 hours (FBiH Zakon o slatkovodnom ribarstvu čl. 44): forbidden (st. 1), allowed with written proof of origin and of the date of the catch (st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 44 st. 1",
+      "quote": "Ribe koje su ulovljene prije ustanovljenja lovostaja ne mogu se stavljati u promet poslije isteka 48 sati od ustanovljenja lovostaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 44 st. 2",
+      "quote": "U vrijeme lovostaja fizičko i pravno lice može stavljati u promet ribu na koju se odnosi lovostaj, ako ima pismeni dokaz o:"
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a trader sells, on the fifth day of the closed season, trout caught in the Federation a day before it began, and holds written proof of origin, species, quantity, date and place of the catch. St. 1 forbids the sale (48 hours have passed); st. 2 allows it. Both are fined together (čl. 52 st. 1, which cites 'član 44. st. 1. i 2.'). St. 2 names 'datumu i mjestu ulova' as part of the proof, so it is written for caught fish too, not only for imported fish or fish from aquaculture. Doubts: (1) st. 2 may be meant for fish that st. 1 does not cover (imported, bred), and then st. 1 is the special rule for fish caught before the season; its words do not limit it so, and neither rule's cases lie within the other's (st. 1 also covers sellers without proof, st. 2 also imported fish); (2) the definition of the closed season (čl. 2: such fish 'ne mogu loviti i stavljati u promet') speaks for the ban.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25"
+}

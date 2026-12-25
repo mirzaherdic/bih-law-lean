@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1017** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1031** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26251,6 +26251,105 @@ Who: prosecutors and lawyers acting as defence counsel. Witness: during an inves
 - **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 38 st. 1 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
   > od državnih, odnosno drugih nadležnih organa, ustanova, privrednih društava i drugih organizacija traži i pravovremeno dobije informacije, spise i dokaze koji su u njihovom posjedu ili pod njihovom kontrolom
 
+### BIH-2762 · Who pays for the ten-year hunting management plan (FBiH Zakon o lovstvu): the user of the ground and the cantonal ministry half each (čl. 45 st. 5), or the user alone (čl. 46 st. 4, text of 81/14)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a user who holds a ground without a concession (and not a special ground, 'posebno lovište') has the plan made. By čl. 45 st. 5 the cantonal ministry bears 50% of the cost; by čl. 46 st. 4 the user finances it, with one exception only (special grounds, from the Federation's budget). The ministry cannot both owe half and owe nothing, and the user cannot both pay half and pay all. For a concessionaire the two agree (čl. 45 st. 5: the whole amount). Čl. 46 was replaced by 81/14 čl. 23; 81/14 čl. 22 deleted a paragraph of čl. 45 and left this rule standing, so it looks like a leftover. Doubts: (1) 'lovno-gospodarska osnova' and 'lovno-privredna osnova' are read as one document (čl. 2 st. 9 and čl. 45 st. 2 describe the same ten-year plan, and čl. 82 st. 1 tač. 12 cites čl. 45 and 46 for one plan); (2) čl. 46 st. 4 can be read as naming who orders and advances the money, with the ministry's share still due, but its exception for the budget speaks for a full rule; (3) both stand in one consolidated act, so lex posterior does not order them by the project's method, though a court might prefer the paragraph of 2014.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 45 st. 5 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > U finansiranju izrade lovno-gospodarske osnove sudjeluje 50% korisnik lovišta i 50% kantonalno ministarstvo
+- **Federation of BiH**, Zakon o lovstvu, čl. 46 st. 4 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf)
+  > Izradu lovno-privrednih osnova finansira korisnik lovišta
+
+### BIH-2763 · 'Vrhunski trofej' defined twice (FBiH Zakon o lovstvu): a trophy with more points than the strongest one recorded (čl. 2 st. 12), or any of the three strongest (čl. 67 st. 1)
+
+Severity: medium · Kind: definition defect · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A trophy that ranks second or third in the data bank, and never beat the strongest recorded one, is a top trophy by čl. 67 st. 1 and not by čl. 2 st. 12. What hangs on it: a top trophy may not leave the Federation until it falls to fourth place (čl. 67 st. 4, with the minister's exception in st. 7), a legal person that lets it out is fined (čl. 83 st. 1 tač. 16), and Krivični zakon FBiH čl. 319 st. 1 punishes taking a 'vrhunski trofej' of greater value out of the country without authority. Čl. 2 was replaced whole by 81/14 čl. 2; čl. 67 is of 2006. Doubt: čl. 67 may be read as the only operative meaning, since its st. 4 ('ne dođe na 4. mjesto') works only with the three strongest; the act does not say that čl. 2 gives way.
+
+- Term: Vrhunski trofej
+- defined in: Zakon o lovstvu, čl. 2 st. 12; Zakon o lovstvu, čl. 67 st. 1
+- Failure: unsatisfiable
+- Why: Both provisions fix the meaning of the term for the whole law: čl. 2 opens with 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem', čl. 67 st. 1 says what 'smatraju se' top trophies. For the second strongest trophy of a species, scored after a stronger one was already recorded, čl. 67 st. 1 says yes and čl. 2 st. 12 says no; no meaning of the term agrees with both.
+- Reading it rests on: 'Evidentirani najjači trofej' in čl. 2 st. 12 is read as the strongest trophy on record when the trophy is scored, and 'smatraju se' in čl. 67 st. 1 as a definition of equal rank with čl. 2. If čl. 67 st. 1 is a special rule that replaces čl. 2 for the export ban, there is one meaning there and no defect for čl. 67.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 2 st. 12 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf)
+  > Vrhunski trofej divljači je trofej ocijenjen većim brojem bodova od evidentiranog najjačeg trofeja pojedine vrste divljači u Federaciji
+- **Federation of BiH**, Zakon o lovstvu, čl. 67 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Vrhunskim trofejima smatraju se tri po broju CIC poena najjača trofeja određene vrste divljači u Federaciji na osnovu banke podataka o vrijednim trofejima.
+
+### BIH-2765 · Two ranges of fines on a legal person for hunting without the permit or hunting card (FBiH Zakon o lovstvu čl. 56): 10,000 to 15,000 KM (čl. 82 st. 1 tač. 15) and 5,000 to 10,000 KM (čl. 83 st. 1 tač. 14)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a legal person has big game hunted without the permit for hunting that čl. 56 st. 1 requires. It acts contrary to čl. 56 st. 1 (tač. 15: 10,000 to 15,000 KM), and it did not secure the permit (tač. 14: 5,000 to 10,000 KM). A fine of 12,000 KM is allowed by the one and barred by the other, 7,000 KM the other way round; only exactly 10,000 KM meets both. The fines on the responsible person differ too (čl. 82 st. 2: 2,000 to 3,000; čl. 83 st. 2: 1,000 to 2,000). Both came from 8/10. Doubts: tač. 14 may mean only the user of the ground who fails to issue the papers (čl. 56 st. 3), and tač. 15 the one who hunts; the words do not name different addressees, although other points of both articles say 'korisnik lovišta' when they mean the user.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 82 st. 1 tač. 15 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > postupi protivno odredbama člana 56. st. 1. i 2.
+- **Federation of BiH**, Zakon o lovstvu, čl. 83 st. 1 tač. 14 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > ne osigura odobrenje za odstrjel, odnosno lovnu kartu (član 56.)
+- **Federation of BiH**, Zakon o lovstvu, čl. 82 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > Novčanom kaznom u iznosu od 10.000 KM do 15.000 KM kaznit će se za prekršaj pravno lice ako:
+- **Federation of BiH**, Zakon o lovstvu, čl. 83 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > Novčanom kaznom u iznosu od 5.000 KM do 10.000 KM kaznit će se za prekršaj pravno lice ako:
+
+### BIH-2768 · 'Ribolovne vode' defined twice (FBiH Zakon o slatkovodnom ribarstvu): all waters where fish live (čl. 2), or all fresh waters except protected nature, ponds and drinking-water sources (čl. 3 st. 1)
+
+Severity: medium · Kind: definition defect · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A river with fish in a specially protected part of nature (or a lake reserved for public water supply) is a fishing water by čl. 2 and not by čl. 3 st. 1. A fresh water without fish is one by čl. 3 st. 1 and not by čl. 2. What hangs on it: the bans of čl. 46 st. 1 (explosives, poison, pollution) apply 'na ribolovnom području i drugoj ribolovnoj vodi', and so do the permit for research fishing (čl. 31 st. 1) and the approval for new species (čl. 34 st. 3); by čl. 3 they do not reach the protected waters, by čl. 2 they do. Doubt: čl. 3 st. 1 may be read as an exception to čl. 2; the act does not say so ('osim' limits its own 'sve slatke vode'), and čl. 2 itself takes out ponds and cages expressly but not the protected waters.
+
+- Term: ribolovne vode
+- defined in: Zakon o slatkovodnom ribarstvu, čl. 2; Zakon o slatkovodnom ribarstvu, čl. 3 st. 1
+- Failure: unsatisfiable
+- Why: Both provisions say what fishing waters are for the whole law (čl. 2 st. 1: 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem'; čl. 3 st. 1: 'Ribolovne vode su'). For a river with fish in a part of nature protected under a special law, čl. 2 says yes and čl. 3 st. 1 says no; no meaning of the term agrees with both.
+- Reading it rests on: Čl. 3 st. 1 is read as a definition of equal rank with čl. 2, not as an exception to it. Read as an exception (waters with fish, less the four groups), the term has one meaning and there is no defect. That reading does not explain why čl. 3 st. 1 covers 'sve slatke vode', with or without fish.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 2 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > ribolovne vode su vode rijeka, rječica, potoka, prirodnih i vještačkih jezera, bara, kanala i druge vode u kojima žive ribe
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 3 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Ribolovne vode su sve slatke vode, osim voda:
+
+### BIH-2770 · Fish caught before the closed season, sold after its first 48 hours (FBiH Zakon o slatkovodnom ribarstvu čl. 44): forbidden (st. 1), allowed with written proof of origin and of the date of the catch (st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a trader sells, on the fifth day of the closed season, trout caught in the Federation a day before it began, and holds written proof of origin, species, quantity, date and place of the catch. St. 1 forbids the sale (48 hours have passed); st. 2 allows it. Both are fined together (čl. 52 st. 1, which cites 'član 44. st. 1. i 2.'). St. 2 names 'datumu i mjestu ulova' as part of the proof, so it is written for caught fish too, not only for imported fish or fish from aquaculture. Doubts: (1) st. 2 may be meant for fish that st. 1 does not cover (imported, bred), and then st. 1 is the special rule for fish caught before the season; its words do not limit it so, and neither rule's cases lie within the other's (st. 1 also covers sellers without proof, st. 2 also imported fish); (2) the definition of the closed season (čl. 2: such fish 'ne mogu loviti i stavljati u promet') speaks for the ban.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 44 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Ribe koje su ulovljene prije ustanovljenja lovostaja ne mogu se stavljati u promet poslije isteka 48 sati od ustanovljenja lovostaja.
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 44 st. 2 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > U vrijeme lovostaja fizičko i pravno lice može stavljati u promet ribu na koju se odnosi lovostaj, ako ima pismeni dokaz o:
+
+### BIH-2771 · Two ranges of fines on a legal person for bringing a new fish species into a fishing water without the minister's approval (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3): 2,000 to 8,000 KM (čl. 52 st. 1) and 1,000 to 5,000 KM (čl. 53 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a company stocks a lake with a species new to it and has no approval of the federal minister. It stocks contrary to čl. 34 st. 3 (čl. 52: 2,000 to 8,000 KM) and brings in a new species without approval (čl. 53: 1,000 to 5,000 KM). A fine of 7,000 KM is allowed by the first and barred by the second, 1,500 KM the other way round. The protective measure of čl. 53 st. 3 (taking the gain) goes with the second only. Doubts: 'poribljavanje' is planned stocking on the basis of the fishing plan (čl. 2), so stocking outside any plan may fall under čl. 53 alone; but čl. 52 cites st. 3, which speaks only of new species, so the lawmaker meant new species there too. (For fishing associations čl. 54 has its own range, a special rule.)
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 52 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > vrši poribljavanje ribolovne vode i ribnjaka suprotno odredbama člana 34.st.2.i 3.;
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 53 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > unese novu vrstu ribe u ribolovne vode bez odobrenja federalnog ministra (član 34. stav 3.);
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 52 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Novčanom kaznom od 2.000,00 KM do 8.000,00 KM kazniće se pravno lice za prekršaj ako:
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 53 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kazniće se za prekršaj pravno lice, ako:
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 34 st. 3 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Unošenje novih vrsta ribe u ribolovnu vodu, nakon pribavljenog mišljenja naučno-stručne institucije iz člana 48. ovog zakona odobrava federalni ministar.
+
+### BIH-2774 · Emergency slaughter of a sick cow that cannot be brought to a slaughterhouse (FBiH Zakon o veterinarstvu čl. 75): allowed outside it (st. 2), allowed only in a slaughterhouse (st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a cow falls ill with a disease for which slaughter is not forbidden, is about to die, and cannot be moved to a slaughterhouse in time. St. 2 allows emergency slaughter on the spot; st. 3 allows the slaughter of sick cloven-hoofed animals only in a slaughterhouse. St. 2 is an exception from st. 1 alone ('Iznimno od odredbe stava 1. ovog člana'), so its words do not limit st. 3. Neither rule's cases lie within the other's: st. 2 covers all animals (also injured ones), st. 3 also slaughter that is not urgent. Doubts: st. 3 may be meant as the stricter rule for sick animals, with emergency slaughter left for injuries; or emergency slaughter may be a notion of its own that st. 3 does not think of. The keeper's choice is then between letting the animal die and breaking st. 3.
+
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 75 st. 2 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > klanje životinja dopušteno je i izvan klaonice samo u slučaju klanja iz nužde koje nije moguće obaviti u klaonici
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 75 st. 3 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Klanje kopitara i papkara oboljelih od bolesti zbog kojih klanje nije zabranjeno, dopušteno je samo u klaonici, bez obzira da li je njihovo meso namijenjeno javnoj potrošnji ili potrošnji u vlastitom domaćinstvu.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -31573,6 +31672,109 @@ Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for th
   > u slučaju smrti ili proglašenja za umrlog
 - **Federation of BiH**, Zakon o advokaturi Federacije Bosne i Hercegovine, čl. 7 st. 3 (Službene novine Federacije BiH 1/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20-%20Pr%20Zakona%20o%20advokaturi.pdf)
   > Nije dostojna za obavljanje advokature osoba čija ranija djelatnost izvan organa iz stava (2) ovog člana ne garantira da će ona savjesno obavljati advokatsku djelatnost
+
+### BIH-2764 · 'Trofej divljači' defined twice (FBiH Zakon o lovstvu): game or a part of it processed so that it can be scored (čl. 2 st. 11), or a closed list of horns, tusks, skulls and furs, processed or not (čl. 64 st. 1)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). The horns of a roebuck just shot, not yet processed, are a trophy by čl. 64 st. 1 and not by čl. 2 st. 11. It matters when they are carried out of the ground: a trophy needs the trophy sheet (čl. 64 st. 2, fine čl. 84 st. 1 tač. 13), other parts of game only the user's certificate of origin (čl. 63 st. 1). Čl. 2 was replaced whole by 81/14 čl. 2, čl. 64 is of 2006. Doubts: čl. 64 may be read as naming which parts can be trophies and čl. 2 as adding that they must be processed; then the term has one meaning, both conditions together, but čl. 64 st. 1 says 'u smislu ovog Zakona' and asks for no processing. The effect is small, since some paper is needed either way.
+
+- Term: Trofej divljači
+- defined in: Zakon o lovstvu, čl. 2 st. 11; Zakon o lovstvu, čl. 64 st. 1
+- Failure: unsatisfiable
+- Why: Both provisions define the term for the whole law ('U ovom zakonu u upotrebi su pojmovi', čl. 2 st. 1; 'u smislu ovog Zakona', čl. 64 st. 1). Unprocessed horns of a roebuck are a trophy by čl. 64 st. 1 and, for want of processing, not by čl. 2 st. 11; no meaning of the term agrees with both.
+- Reading it rests on: 'Obrađen na odgovarajući način' is read as a condition of being a trophy, and the list of čl. 64 st. 1 as complete in itself. If the two are read together (a listed part, once processed), the term has one meaning and there is no defect.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 2 st. 11 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf)
+  > Trofej divljači predstavlja divljač ili određeni dio divljači, obrađen na odgovarajući način, tako da se može ocjenjivati prema međunarodnim formulama za ocjenu trofeja
+- **Federation of BiH**, Zakon o lovstvu, čl. 64 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Trofejima od divljači, u smislu ovog Zakona, smatraju se rogovi srndaća, jelena, jelena lopatara, divojarca, divokoze, muflona i alpskog kozoroga, kljove divljeg vepra, lubanja i krzno medvjeda, vuka i divlje mačke, lubanja jazavca i lisice, kao i cijeli primjerak velikog i malog tetrijeba.
+
+### BIH-2766 · Two ranges of fines on a natural person for hunting in the closed season (FBiH Zakon o lovstvu): 1,000 to 1,500 KM (čl. 84 st. 1 tač. 1) and 500 to 1,500 KM (čl. 85 st. 1 tač. 2 with čl. 9 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a hunter shoots a roebuck in its closed season. That is hunting in the closed season (čl. 84 st. 1 tač. 1) and hunting outside the set time (čl. 85 st. 1 tač. 2, čl. 9 st. 2: 'u određeno vrijeme'). A fine of 700 KM is within the second range and below the first. Doubts: (1) the 'i' of tač. 2 may join its three circumstances, so that it needs forbidden means, an improper way and the wrong time together; then the overlap is only the hunter who does all three; it is read here as a list, as čl. 9 st. 2 sets three separate duties; (2) for hunting alone tač. 1 may be the special rule (closed season within all wrong times), which would settle it by lex specialis, though tač. 1 also covers chasing and disturbing, which tač. 2 does not.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 84 st. 1 tač. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > za vrijeme zabrane lova ili lovostaja proganja, lovi ili uznemirava divljač, ili na neki drugi način ugrožava opstanak divljači (član 14. stav 2.)
+- **Federation of BiH**, Zakon o lovstvu, čl. 85 st. 1 tač. 2 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > lovi divljač nedozvoljenim sredstvima, na nepropisan način i izvan određenog vremena (član 9. stav 2.)
+- **Federation of BiH**, Zakon o lovstvu, čl. 84 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > Novčanom kaznom u iznosu od 1.000 KM do 1.500 KM kaznit će se za prekršaj fizičko lice ako
+- **Federation of BiH**, Zakon o lovstvu, čl. 85 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-1008.pdf)
+  > Novčanom kaznom u iznosu od 500 KM do 1.500 KM
+
+### BIH-2767 · Hunting ground with no more than half of its area in any of the three altitude bands: neither lowland, hill nor mountain (FBiH Zakon o lovstvu čl. 33)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Čl. 33 st. 1 sorts all grounds into three kinds, and each kind needs more than 50% of the area in its band. A ground with 40% below 400 m, 40% between 400 and 1,000 m and 20% above is none of them; so is one with exactly half below 400 m and half between. The effect is small: no other article of the law uses the three kinds, so they matter only for planning and for bylaws. A gap has no proof predicate and stays a candidate.
+
+- Intended domain: all hunting grounds in the Federation, sorted by altitude
+- declared in: Zakon o lovstvu, čl. 33 st. 1
+- Situation with no applicable outcome: A ground of 5,000 ha: 2,000 ha below 400 m, 2,000 ha between 400 and 1,000 m, 1,000 ha above 1,000 m. No band holds more than 50% of the area.
+- Provisions read: Zakon o lovstvu čl. 1-90 with 34a, 37a, 37b and 80a onwards (all articles; the kinds are named only in čl. 33)
+- Why not silence or a discretion: St. 1 states the kinds as complete ('Lovišta su ...'), and st. 2 to 4 fix each by a number; no body is given a choice of the kind, and there is no rule for the largest share.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 33 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Lovišta su dolinska (nizinska), brdska i planinska.
+- **Federation of BiH**, Zakon o lovstvu, čl. 33 st. 2 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Nizinskim lovištem smatra se lovište u kojem je više od 50% površine ispod 400 m nadmorske visine.
+- **Federation of BiH**, Zakon o lovstvu, čl. 33 st. 3 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Brdskim lovištem smatra se lovište u kojem je više od 50% površine lovišta između 400 i 1.000 m nadmorske visine.
+- **Federation of BiH**, Zakon o lovstvu, čl. 33 st. 4 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Planinskim lovištem smatra se lovište u kojem je više od 50% površine iznad 1.000 m nadmorske visine.
+
+### BIH-2769 · Who sets the closed season for fish (FBiH Zakon o slatkovodnom ribarstvu čl. 37): the cantonal ministry establishes it (st. 1), the Federal Ministry orders it (st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: a closed season for trout is to be set on one fishing area of a canton. By st. 1 the cantonal ministry sets it, by st. 2 the Federal Ministry orders that same closed season ('Lovostaj i zabranu iz stava 1.'). Read as giving each the decision, the two name different bodies for one act, and a fisher cannot tell whose order binds: a closed season set by the canton alone, or by the Federation alone, is fined under čl. 52 st. 1 either way. Doubts: (1) the two can be steps of one procedure, the canton deciding on the season and the Ministry putting it in force; the law does not describe such a procedure (no proposal, no consent); (2) 'naređuje' may be an old word for a general order that sets the least closed season, which the canton adds to. On either reading there is no conflict.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 37 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > kantonalno ministarstvo ustanovljava lovostaj za sve ili pojedine vrste ribe na ribolovnom području ili na dijelovima ribolovnog područja
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 37 st. 2 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Lovostaj i zabranu iz stava 1. ovog člana naređuje Federalno ministarstvo.
+
+### BIH-2772 · Research fishing in a natural spawning ground (FBiH Zakon o slatkovodnom ribarstvu): allowed with the Federal Ministry's permit on fishing waters (čl. 31 st. 1), while every kind of fishing but 'sanacioni' is forbidden there (čl. 36 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: an institute holds the Ministry's permit to take samples of spawning fish on a river stretch declared a natural spawning ground. Čl. 31 st. 1 lets it fish there with the permit; čl. 36 st. 2 forbids 'sve vrste ribolova' with one exception, which is not research. Neither rule's cases lie within the other's: the first is limited by purpose and covers all fishing waters, the second by place and covers all purposes. Doubts: (1) the ban may be meant as the stricter rule on the place, and the Ministry would then not name spawning grounds in the permit (čl. 31 st. 2 makes it name the waters); (2) the definition of 'ribolov' in čl. 2 knows only commercial and sport fishing, so research fishing may not be a 'vrsta ribolova' at all, though čl. 31 calls it 'ribolov'.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 31 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Ribolov za naučno-istraživačke svrhe na ribolovnim vodama može se obavljati na osnovu dozvole koju izdaje Federalno ministarstvo
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 36 st. 2 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > U prirodnim ribljim mrjestilištima zabranjene su sve vrste ribolova, osim sanacionog ribolova predviđenim ribarskom osnovom
+
+### BIH-2773 · Who prescribes the form of the animal passport (FBiH Zakon o veterinarstvu): the federal minister (čl. 52 st. 4), or the Veterinary Chamber (čl. 54 st. 6)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Čl. 54 st. 5 speaks of 'pasošu iz člana 51. stav 1. ovog zakona', the same passport that čl. 52 regulates, so st. 6 gives the Chamber the form and content of a document whose form čl. 52 st. 4 gives to the federal minister. If each prescribes its own form, a veterinary organization cannot issue one passport on both. Doubts: (1) the duties fall on two bodies, and both are met if the two forms are the same; the conflict rests on reading each rule as giving the power to one body alone; (2) st. 6 may mean only the confirmation of the check at loading that is written into the passport. The state veterinary law 34/02 came later and has rules on animal identification of its own; that comparison is MH-1664.
+
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 52 st. 4 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Obrazac pasoša, način postupanja sa izdatim pasošima, te sadržaj, oblik i način vođenja registra i ostale dokumentacije o izdatim pasošima, kao i visinu naknada za izdate pasoše propisuje federalni ministar.
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 54 st. 6 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Oblik i sadržaj prijave iz st. 2. i 3. potvrde i pasoša iz stava 5. ovog člana propisuje Veterinarska komora Federacije (u daljem tekstu: Veterinarska komora).
+
+### BIH-2775 · 'Ugroženo područje' defined twice (FBiH Zakon o veterinarstvu): the area to which a disease may spread from an infected area (čl. 10 st. 4), or the infected or threatened territory the minister determines (čl. 41 st. 1)
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A territory where the disease already is, determined by the cantonal minister, is a threatened area by čl. 41 st. 1; by čl. 10 it is an infected area (st. 2), which čl. 10 keeps apart from the threatened one (st. 4). And an area to which the disease can spread is threatened by čl. 10 st. 4 without any act of the minister. What hangs on it: the keeper loses compensation for an animal moved between a threatened and an unthreatened area (čl. 47 st. 1 tač. 3), consignments from a threatened area are stopped (čl. 55, 56), and the costs of blocking a threatened area are paid by the budget (čl. 123). Doubt: the abbreviation of čl. 41 may hold only for čl. 41 to 48, on measures in outbreaks, and čl. 10 st. 4 for the rest; the act does not say so ('u daljem tekstu').
+
+- Term: ugroženo područje
+- defined in: Zakon o veterinarstvu, čl. 10 st. 4; Zakon o veterinarstvu, čl. 41 st. 1
+- Failure: unsatisfiable
+- Why: Čl. 10 st. 4 defines the term 'u smislu ovog zakona', čl. 41 st. 1 introduces it 'u daljem tekstu' for the infected territory too. For an infected territory with the minister's act, čl. 41 st. 1 says yes; čl. 10 st. 4 says no, since it is the area the disease comes from and not one it may be carried to. No meaning of the term agrees with both.
+- Reading it rests on: The abbreviation of čl. 41 st. 1 is read as a definition of equal rank for the text after it, and čl. 10 st. 2 and 4 as two separate kinds of area. If an infected area may also count as one the disease can spread to (within itself), or if čl. 41 speaks only for its own chapter, there is no defect.
+
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 10 st. 4 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Ugroženo područje, u smislu ovog zakona, jeste područje na koje se može prenijeti zarazna bolest iz zaraženog područja i na kojem postoje uvjeti za širenje zarazne bolesti.
+- **Federation of BiH**, Zakon o veterinarstvu, čl. 41 st. 1 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
+  > Zaraženu ili od zarazne bolesti ugroženu teritoriju kantona (u daljem tekstu: ugroženo područje) određuje kantonalni ministar.
 
 ## Rejected candidates
 

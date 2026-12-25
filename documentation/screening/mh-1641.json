@@ -1,0 +1,354 @@
+{
+ "issue": "MH-1641",
+ "kind": "sweep",
+ "title": "FBiH laws on hunting, freshwater fishing, veterinary matters and national monuments, within themselves, against each other and against Krivični zakon čl. 303-322, 327",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-lovstvu",
+   "fingerprint": "942f454d367dd3d4e6d066767a9000887b995f9be8a60147b2a192043acfe3e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-slatkovodnom-ribarstvu",
+   "fingerprint": "e9116ec82dd876066044e9c139f3f80535298ce2fe29fa2c1cd8318355409bbe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-veterinarstvu",
+   "fingerprint": "a44156afd8f8c17fdfe1cf3acbaaf5b11157fc529be8d84aaef882a7cbb621ba",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika",
+   "fingerprint": "f81543539210e6076c77cc026d6e06bd06f642f9941e732b129d2652760a7982",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZL čl. 45 st. 5 with 46 st. 4; 56 with 82, 83; 14 st. 2 and 9 st. 2 with 84, 85",
+     "ZSR čl. 31 with 36; 37; 44; 34 st. 3 with 52, 53",
+     "ZV čl. 52 st. 4 with 54 st. 6; 75 st. 2 with st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Costs of the plan, double fines, the closed season, sale of fish, research fishing, passport form, emergency slaughter.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu"
+    ],
+    "findings": [
+     "BIH-2762",
+     "BIH-2765",
+     "BIH-2766",
+     "BIH-2769",
+     "BIH-2770",
+     "BIH-2771",
+     "BIH-2772",
+     "BIH-2773",
+     "BIH-2774"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 1-90 with the inserted articles",
+     "ZSR čl. 1-62",
+     "ZV all articles",
+     "ZNS all articles",
+     "against each other",
+     "against KZ čl. 57, 117-119, 303-322, 327",
+     "against ZŠ čl. 7, 11, 15; ZI čl. 136-138, 178; ZP čl. 22, 28, 113"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Each law read whole. Against the other laws no candidate: every lead was settled by a later or special rule or both norms can be met; reasons in the leads file. The state veterinary law is MH-1664.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZL čl. 16, 26, 85, 90",
+     "ZSR čl. 17 st. 2, 33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Groups proposed by scripts/bulk/triage.py: lists of species, papers and bylaws, whose outcomes are duties on different matters and not values of one outcome. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZV and ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "No categories that sort one case into different outcomes; the triage proposes no finite case group.",
+    "acts": [
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZL čl. 33 st. 2-4",
+     "ZL čl. 43 st. 3 with 36",
+     "ZL čl. 82-85",
+     "ZSR čl. 44, 52-54",
+     "ZV čl. 10 st. 3, 40 st. 3, 142-147"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Shares of one area in three bands, a term against a term under two legal bases, ranges of fines chosen by the conduct and not by an amount, and distances as lower limits: none is one measure against constant thresholds with one outcome. Not searched by the tool; read by hand (candidates under semantic and gap).",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Only single time limits (30 days, one year), no amounts or grades.",
+    "acts": [
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 1-90 with the inserted articles",
+     "ZSR čl. 1-62",
+     "ZV all articles",
+     "ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Read for conditions that exclude each other. ZSR čl. 46 tač. 10 ('uzrokuje opstanak') is a textual slip; ZL čl. 82 tač. 9 and ZNS čl. 8 lean on a missing paragraph or article, which is mechanical, and their other parts work.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 1-90 with the inserted articles",
+     "ZSR čl. 1-62",
+     "ZV all articles",
+     "ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Read for duties that cannot be met: the report on the hunting year due before it ends (ZL čl. 44 st. 4, 50 st. 3) can be read as one on the year before; ZL čl. 46 st. 2 (new plan four months before the old one ends) and the 24 hours of ZV čl. 54 st. 2 can be met.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZL čl. 2 st. 11, 12 with 64 st. 1, 67 st. 1",
+     "ZSR čl. 2 with 3 st. 1",
+     "ZV čl. 10 st. 4 with 41 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "definitions.py lists 19 definitions in the four laws, no circle and no pair of one term; it does not take the lists of ZL čl. 2 and ZSR čl. 2. The pairs were found by reading those lists against the articles.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu"
+    ],
+    "findings": [
+     "BIH-2763",
+     "BIH-2764",
+     "BIH-2768",
+     "BIH-2775"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-lovstvu corpus/fbih/zakon-o-slatkovodnom-ribarstvu corpus/fbih/zakon-o-veterinarstvu corpus/fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every definition of the four laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "The other terms are defined once in their scope, or compatibly (lovište in ZL čl. 2 st. 5 and 31 st. 1, ribarska osnova, lovno-privredna osnova, epizootija, zaraženo područje, rehabilitacija).",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-lovstvu corpus/fbih/zakon-o-slatkovodnom-ribarstvu corpus/fbih/zakon-o-veterinarstvu corpus/fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZL čl. 33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "A ground with no band over 50% of the area.",
+    "acts": [
+     "fbih/zakon-o-lovstvu"
+    ],
+    "findings": [
+     "BIH-2767"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 1-90 with the inserted articles",
+     "ZSR čl. 1-62",
+     "ZV all articles",
+     "ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Read for express domains left without an outcome. Conduct that the lists of fines leave out (snakes in ZSR čl. 42, some points of ZSR čl. 46) is not a gap: the lists do not claim to be complete.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL as changed by 8/10 and 81/14 (final provisions)",
+     "ZSR čl. 61, 62 and 10/25",
+     "ZV final provisions",
+     "ZNS as changed by 8/02 to 51/07",
+     "ZŠ until 2009"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "One consolidated version of each law; the paired norms of every candidate are in force together. ZŠ ended in 2009 (U-26/08), before 81/14. Rules left from before ZP 63/14 fall under its čl. 113, procedural ones of before ZI under its čl. 178 st. 3.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-veterinarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZL, ZSR, ZNS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "No quotas or shares of one whole but the two halves of ZL čl. 45 st. 5, which add up.",
+    "acts": [
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu",
+     "fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZV čl. 83"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md"
+    ],
+    "note": "Composition of a board by appointing bodies; read by hand: 2+1+1+1 makes the five members and 1+1+1 the three. No tool run.",
+    "acts": [
+     "fbih/zakon-o-veterinarstvu"
+    ]
+   }
+  ]
+ }
+}

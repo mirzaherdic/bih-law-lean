@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2775",
+  "title": "'Ugroženo područje' defined twice (FBiH Zakon o veterinarstvu): the area to which a disease may spread from an infected area (čl. 10 st. 4), or the infected or threatened territory the minister determines (čl. 41 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "article": "čl. 10 st. 4",
+      "quote": "Ugroženo područje, u smislu ovog zakona, jeste područje na koje se može prenijeti zarazna bolest iz zaraženog područja i na kojem postoje uvjeti za širenje zarazne bolesti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "article": "čl. 41 st. 1",
+      "quote": "Zaraženu ili od zarazne bolesti ugroženu teritoriju kantona (u daljem tekstu: ugroženo područje) određuje kantonalni ministar."
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A territory where the disease already is, determined by the cantonal minister, is a threatened area by čl. 41 st. 1; by čl. 10 it is an infected area (st. 2), which čl. 10 keeps apart from the threatened one (st. 4). And an area to which the disease can spread is threatened by čl. 10 st. 4 without any act of the minister. What hangs on it: the keeper loses compensation for an animal moved between a threatened and an unthreatened area (čl. 47 st. 1 tač. 3), consignments from a threatened area are stopped (čl. 55, 56), and the costs of blocking a threatened area are paid by the budget (čl. 123). Doubt: the abbreviation of čl. 41 may hold only for čl. 41 to 48, on measures in outbreaks, and čl. 10 st. 4 for the rest; the act does not say so ('u daljem tekstu').",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "ugroženo područje",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Čl. 10 st. 4 defines the term 'u smislu ovog zakona', čl. 41 st. 1 introduces it 'u daljem tekstu' for the infected territory too. For an infected territory with the minister's act, čl. 41 st. 1 says yes; čl. 10 st. 4 says no, since it is the area the disease comes from and not one it may be carried to. No meaning of the term agrees with both.",
+    "reading": "The abbreviation of čl. 41 st. 1 is read as a definition of equal rank for the text after it, and čl. 10 st. 2 and 4 as two separate kinds of area. If an infected area may also count as one the disease can spread to (within itself), or if čl. 41 speaks only for its own chapter, there is no defect."
+  }
+}

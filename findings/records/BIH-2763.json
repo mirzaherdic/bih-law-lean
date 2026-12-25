@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2763",
+  "title": "'Vrhunski trofej' defined twice (FBiH Zakon o lovstvu): a trophy with more points than the strongest one recorded (čl. 2 st. 12), or any of the three strongest (čl. 67 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf",
+      "article": "čl. 2 st. 12",
+      "quote": "Vrhunski trofej divljači je trofej ocijenjen većim brojem bodova od evidentiranog najjačeg trofeja pojedine vrste divljači u Federaciji"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 67 st. 1",
+      "quote": "Vrhunskim trofejima smatraju se tri po broju CIC poena najjača trofeja određene vrste divljači u Federaciji na osnovu banke podataka o vrijednim trofejima."
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A trophy that ranks second or third in the data bank, and never beat the strongest recorded one, is a top trophy by čl. 67 st. 1 and not by čl. 2 st. 12. What hangs on it: a top trophy may not leave the Federation until it falls to fourth place (čl. 67 st. 4, with the minister's exception in st. 7), a legal person that lets it out is fined (čl. 83 st. 1 tač. 16), and Krivični zakon FBiH čl. 319 st. 1 punishes taking a 'vrhunski trofej' of greater value out of the country without authority. Čl. 2 was replaced whole by 81/14 čl. 2; čl. 67 is of 2006. Doubt: čl. 67 may be read as the only operative meaning, since its st. 4 ('ne dođe na 4. mjesto') works only with the three strongest; the act does not say that čl. 2 gives way.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "Vrhunski trofej",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both provisions fix the meaning of the term for the whole law: čl. 2 opens with 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem', čl. 67 st. 1 says what 'smatraju se' top trophies. For the second strongest trophy of a species, scored after a stronger one was already recorded, čl. 67 st. 1 says yes and čl. 2 st. 12 says no; no meaning of the term agrees with both.",
+    "reading": "'Evidentirani najjači trofej' in čl. 2 st. 12 is read as the strongest trophy on record when the trophy is scored, and 'smatraju se' in čl. 67 st. 1 as a definition of equal rank with čl. 2. If čl. 67 st. 1 is a special rule that replaces čl. 2 for the export ban, there is one meaning there and no defect for čl. 67."
+  }
+}

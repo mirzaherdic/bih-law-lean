@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2773",
+  "title": "Who prescribes the form of the animal passport (FBiH Zakon o veterinarstvu): the federal minister (čl. 52 st. 4), or the Veterinary Chamber (čl. 54 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "article": "čl. 52 st. 4",
+      "quote": "Obrazac pasoša, način postupanja sa izdatim pasošima, te sadržaj, oblik i način vođenja registra i ostale dokumentacije o izdatim pasošima, kao i visinu naknada za izdate pasoše propisuje federalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "article": "čl. 54 st. 6",
+      "quote": "Oblik i sadržaj prijave iz st. 2. i 3. potvrde i pasoša iz stava 5. ovog člana propisuje Veterinarska komora Federacije (u daljem tekstu: Veterinarska komora)."
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Čl. 54 st. 5 speaks of 'pasošu iz člana 51. stav 1. ovog zakona', the same passport that čl. 52 regulates, so st. 6 gives the Chamber the form and content of a document whose form čl. 52 st. 4 gives to the federal minister. If each prescribes its own form, a veterinary organization cannot issue one passport on both. Doubts: (1) the duties fall on two bodies, and both are met if the two forms are the same; the conflict rests on reading each rule as giving the power to one body alone; (2) st. 6 may mean only the confirmation of the check at loading that is written into the passport. The state veterinary law 34/02 came later and has rules on animal identification of its own; that comparison is MH-1664.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25"
+}

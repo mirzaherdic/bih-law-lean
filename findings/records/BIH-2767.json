@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2767",
+  "title": "Hunting ground with no more than half of its area in any of the three altitude bands: neither lowland, hill nor mountain (FBiH Zakon o lovstvu čl. 33)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 33 st. 1",
+      "quote": "Lovišta su dolinska (nizinska), brdska i planinska."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "Nizinskim lovištem smatra se lovište u kojem je više od 50% površine ispod 400 m nadmorske visine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 33 st. 3",
+      "quote": "Brdskim lovištem smatra se lovište u kojem je više od 50% površine lovišta između 400 i 1.000 m nadmorske visine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 33 st. 4",
+      "quote": "Planinskim lovištem smatra se lovište u kojem je više od 50% površine iznad 1.000 m nadmorske visine."
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Čl. 33 st. 1 sorts all grounds into three kinds, and each kind needs more than 50% of the area in its band. A ground with 40% below 400 m, 40% between 400 and 1,000 m and 20% above is none of them; so is one with exactly half below 400 m and half between. The effect is small: no other article of the law uses the three kinds, so they matter only for planning and for bylaws. A gap has no proof predicate and stays a candidate.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "all hunting grounds in the Federation, sorted by altitude",
+    "domain_norm": 1,
+    "situation": "A ground of 5,000 ha: 2,000 ha below 400 m, 2,000 ha between 400 and 1,000 m, 1,000 ha above 1,000 m. No band holds more than 50% of the area.",
+    "searched": [
+      "Zakon o lovstvu čl. 1-90 with 34a, 37a, 37b and 80a onwards (all articles; the kinds are named only in čl. 33)"
+    ],
+    "not_discretion": "St. 1 states the kinds as complete ('Lovišta su ...'), and st. 2 to 4 fix each by a number; no body is given a choice of the kind, and there is no rule for the largest share."
+  }
+}

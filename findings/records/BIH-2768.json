@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2768",
+  "title": "'Ribolovne vode' defined twice (FBiH Zakon o slatkovodnom ribarstvu): all waters where fish live (čl. 2), or all fresh waters except protected nature, ponds and drinking-water sources (čl. 3 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 2",
+      "quote": "ribolovne vode su vode rijeka, rječica, potoka, prirodnih i vještačkih jezera, bara, kanala i druge vode u kojima žive ribe"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 3 st. 1",
+      "quote": "Ribolovne vode su sve slatke vode, osim voda:"
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). A river with fish in a specially protected part of nature (or a lake reserved for public water supply) is a fishing water by čl. 2 and not by čl. 3 st. 1. A fresh water without fish is one by čl. 3 st. 1 and not by čl. 2. What hangs on it: the bans of čl. 46 st. 1 (explosives, poison, pollution) apply 'na ribolovnom području i drugoj ribolovnoj vodi', and so do the permit for research fishing (čl. 31 st. 1) and the approval for new species (čl. 34 st. 3); by čl. 3 they do not reach the protected waters, by čl. 2 they do. Doubt: čl. 3 st. 1 may be read as an exception to čl. 2; the act does not say so ('osim' limits its own 'sve slatke vode'), and čl. 2 itself takes out ponds and cages expressly but not the protected waters.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "ribolovne vode",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both provisions say what fishing waters are for the whole law (čl. 2 st. 1: 'U ovom zakonu u upotrebi su pojmovi sa slijedećim značenjem'; čl. 3 st. 1: 'Ribolovne vode su'). For a river with fish in a part of nature protected under a special law, čl. 2 says yes and čl. 3 st. 1 says no; no meaning of the term agrees with both.",
+    "reading": "Čl. 3 st. 1 is read as a definition of equal rank with čl. 2, not as an exception to it. Read as an exception (waters with fish, less the four groups), the term has one meaning and there is no defect. That reading does not explain why čl. 3 st. 1 covers 'sve slatke vode', with or without fish."
+  }
+}

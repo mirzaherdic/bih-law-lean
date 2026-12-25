@@ -12,15 +12,15 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 148 | 251 | 0 | 0 | 0 | 326 | 438 |
-| finite_case | 9 | 25 | 190 | 170 | 10 | 45 | 294 | 21 | 394 |
-| threshold_grid | 20 | 25 | 207 | 162 | 45 | 114 | 185 | 6 | 414 |
-| dead_rule | 15 | 25 | 80 | 280 | 0 | 0 | 11 | 353 | 400 |
-| impossible_duty | 15 | 25 | 80 | 287 | 0 | 0 | 11 | 346 | 407 |
-| definition_defect | 13 | 0 | 97 | 84 | 0 | 0 | 70 | 500 | 194 |
-| gap | 15 | 25 | 80 | 358 | 0 | 0 | 11 | 275 | 478 |
-| temporal_scope | 14 | 25 | 77 | 398 | 0 | 0 | 35 | 215 | 514 |
-| joint_compliance | 8 | 25 | 208 | 126 | 0 | 34 | 362 | 1 | 367 |
+| semantic | 14 | 25 | 144 | 251 | 0 | 0 | 0 | 330 | 434 |
+| finite_case | 9 | 25 | 186 | 172 | 10 | 45 | 296 | 21 | 392 |
+| threshold_grid | 20 | 25 | 203 | 165 | 45 | 114 | 186 | 6 | 413 |
+| dead_rule | 15 | 25 | 76 | 280 | 0 | 0 | 11 | 357 | 396 |
+| impossible_duty | 15 | 25 | 76 | 287 | 0 | 0 | 11 | 350 | 403 |
+| definition_defect | 13 | 0 | 93 | 84 | 0 | 0 | 70 | 504 | 190 |
+| gap | 15 | 25 | 76 | 358 | 0 | 0 | 11 | 279 | 474 |
+| temporal_scope | 14 | 25 | 73 | 398 | 0 | 0 | 35 | 219 | 510 |
+| joint_compliance | 8 | 25 | 204 | 127 | 0 | 34 | 365 | 1 | 364 |
 | amendment_regression | 3 | 0 | 267 | 2 | 0 | 115 | 345 | 32 | 272 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 | health | 17 | 8 | 76 | 167 | 4 | 23 | 88 | 167 | 268 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 9 | 24 | 61 | 76 | 0 | 7 | 16 | 37 | 170 |
-| other | 49 | 40 | 741 | 685 | 14 | 135 | 727 | 1159 | 1515 |
+| other | 49 | 40 | 705 | 691 | 14 | 135 | 733 | 1183 | 1485 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 96 | 140 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 | canton-unsko-sanski | 0 | 0 | 29 | 155 | 1 | 9 | 48 | 28 | 184 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 91 | 2 | 26 | 98 | 135 | 159 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 5 | 11 | 35 | 85 | 74 |
-| fbih | 49 | 88 | 354 | 526 | 11 | 79 | 345 | 578 | 1017 |
+| fbih | 49 | 88 | 318 | 532 | 11 | 79 | 351 | 602 | 987 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 391 | 440 | 1 | 63 | 350 | 538 | 858 |
 
@@ -428,6 +428,7 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 | `fbih/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-licnom-imenu` | partial | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | not_applicable |
+| `fbih/zakon-o-lovstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-maticnim-knjigama` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -451,9 +452,11 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 | `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine` | searched | searched | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
+| `fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-radu` | partial | not_applicable | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
+| `fbih/zakon-o-slatkovodnom-ribarstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-strajku` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-stvarnim-pravima` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
@@ -464,6 +467,7 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 | `fbih/zakon-o-upravnim-sporovima` | searched | searched | not_applicable | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
 | `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | partial | not_applicable |
+| `fbih/zakon-o-veterinarstvu` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-vodama` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zastiti-civilnih-zrtava-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
@@ -862,6 +866,7 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 - `documentation/screening/mh-162.json (MH-162)`
 - `documentation/screening/mh-164.json (MH-164)`
 - `documentation/screening/mh-1640.json (MH-1640)`
+- `documentation/screening/mh-1641.json (MH-1641)`
 - `documentation/screening/mh-1642.json (MH-1642)`
 - `documentation/screening/mh-167.json (MH-167)`
 - `documentation/screening/mh-1686.json (MH-1686)`
@@ -1029,4 +1034,4 @@ Acts: 764 (739 with extracted norms). Techniques: 10. Pairs: 7640.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2100.
+Findings named by `searched` entries (new or related): 2114.

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2764",
+  "title": "'Trofej divljači' defined twice (FBiH Zakon o lovstvu): game or a part of it processed so that it can be scored (čl. 2 st. 11), or a closed list of horns, tusks, skulls and furs, processed or not (čl. 64 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-8114.pdf",
+      "article": "čl. 2 st. 11",
+      "quote": "Trofej divljači predstavlja divljač ili određeni dio divljači, obrađen na odgovarajući način, tako da se može ocjenjivati prema međunarodnim formulama za ocjenu trofeja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "article": "čl. 64 st. 1",
+      "quote": "Trofejima od divljači, u smislu ovog Zakona, smatraju se rogovi srndaća, jelena, jelena lopatara, divojarca, divokoze, muflona i alpskog kozoroga, kljove divljeg vepra, lubanja i krzno medvjeda, vuka i divlje mačke, lubanja jazavca i lisice, kao i cijeli primjerak velikog i malog tetrijeba."
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). The horns of a roebuck just shot, not yet processed, are a trophy by čl. 64 st. 1 and not by čl. 2 st. 11. It matters when they are carried out of the ground: a trophy needs the trophy sheet (čl. 64 st. 2, fine čl. 84 st. 1 tač. 13), other parts of game only the user's certificate of origin (čl. 63 st. 1). Čl. 2 was replaced whole by 81/14 čl. 2, čl. 64 is of 2006. Doubts: čl. 64 may be read as naming which parts can be trophies and čl. 2 as adding that they must be processed; then the term has one meaning, both conditions together, but čl. 64 st. 1 says 'u smislu ovog Zakona' and asks for no processing. The effect is small, since some paper is needed either way.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "Trofej divljači",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both provisions define the term for the whole law ('U ovom zakonu u upotrebi su pojmovi', čl. 2 st. 1; 'u smislu ovog Zakona', čl. 64 st. 1). Unprocessed horns of a roebuck are a trophy by čl. 64 st. 1 and, for want of processing, not by čl. 2 st. 11; no meaning of the term agrees with both.",
+    "reading": "'Obrađen na odgovarajući način' is read as a condition of being a trophy, and the list of čl. 64 st. 1 as complete in itself. If the two are read together (a listed part, once processed), the term has one meaning and there is no defect."
+  }
+}

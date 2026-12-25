@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2772",
+  "title": "Research fishing in a natural spawning ground (FBiH Zakon o slatkovodnom ribarstvu): allowed with the Federal Ministry's permit on fishing waters (čl. 31 st. 1), while every kind of fishing but 'sanacioni' is forbidden there (čl. 36 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 31 st. 1",
+      "quote": "Ribolov za naučno-istraživačke svrhe na ribolovnim vodama može se obavljati na osnovu dozvole koju izdaje Federalno ministarstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "article": "čl. 36 st. 2",
+      "quote": "U prirodnim ribljim mrjestilištima zabranjene su sve vrste ribolova, osim sanacionog ribolova predviđenim ribarskom osnovom"
+    }
+  ],
+  "explanation": "Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monuments-search.md). Situation: an institute holds the Ministry's permit to take samples of spawning fish on a river stretch declared a natural spawning ground. Čl. 31 st. 1 lets it fish there with the permit; čl. 36 st. 2 forbids 'sve vrste ribolova' with one exception, which is not research. Neither rule's cases lie within the other's: the first is limited by purpose and covers all fishing waters, the second by place and covers all purposes. Doubts: (1) the ban may be meant as the stricter rule on the place, and the Ministry would then not name spawning grounds in the permit (čl. 31 st. 2 makes it name the waters); (2) the definition of 'ribolov' in čl. 2 knows only commercial and sport fishing, so research fishing may not be a 'vrsta ribolova' at all, though čl. 31 calls it 'ribolov'.",
+  "found_in": "MH-1641",
+  "found_at": "2026-12-25"
+}
