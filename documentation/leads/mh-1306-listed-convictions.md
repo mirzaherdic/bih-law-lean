@@ -66,6 +66,10 @@ bar is a legal consequence, it ends with the deletion, and the general part spea
 | BIH-2217 | FBiH | Convicted person as member of the Concession Commission of FBiH | čl. 10 st. 4 | ten years and fine | MH-1603 |
 | BIH-2218 | FBiH | Convicted person as founder of a bank in FBiH | čl. 14 st. 3 tač. c, čl. 14 st. 1 tač. c | only a law may bar; fine; ten years | MH-1603 |
 
+Done: BIH-2174, 2175, 2176, 2185 and 2186 are proved (MH-1595), after prison and after a fine. `BihLaw/Findings/Bih2174.lean` holds the shape of a bar after
+listed offences (`listedBar`, `listed_after_prison`, `listed_after_fine`) for the other batches. Where a school body judges the unworthiness (BIH-2176), the
+theorem takes that judgment as a hypothesis (`OpenTerm`); an open 'neko drugo kazneno djelo' at the end of a list only adds persons and is left out.
+
 What sets some apart:
 
 - **An open term judged by a school body** (HNK, SBK teachers; the K10 and Posavina preschool laws add such a body too): the bar may be that body's decision rather

@@ -2500,10 +2500,15 @@ import BihLaw.Findings.Bih2151
 import BihLaw.Findings.Bih2152
 import BihLaw.Findings.Bih2153
 import BihLaw.Findings.Bih2165
+import BihLaw.Findings.Bih2174
+import BihLaw.Findings.Bih2175
+import BihLaw.Findings.Bih2176
 import BihLaw.Findings.Bih2177
 import BihLaw.Findings.Bih2180
 import BihLaw.Findings.Bih2181
 import BihLaw.Findings.Bih2182
+import BihLaw.Findings.Bih2185
+import BihLaw.Findings.Bih2186
 import BihLaw.Findings.Bih2187
 import BihLaw.Findings.Bih2194
 import BihLaw.Findings.Bih2203
