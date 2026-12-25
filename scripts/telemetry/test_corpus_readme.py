@@ -98,7 +98,8 @@ class CorpusReadmeSplit(unittest.TestCase):
         self.assertFalse(moved & {h for h, names in self.where.items() if "README.md" in names})
 
     def test_index_names_every_moved_block_and_file(self):
-        rows = [line for line in indexes.block_index(ROOT, []).splitlines() if line.startswith("| ")]
+        rows = [line for folder in ("conventions", "notes") for line in indexes.block_index(ROOT, [], folder).splitlines()
+                if line.startswith("| ")]
         listed = set(re.findall(r"`((?:conventions|notes)/[a-z0-9-]+\.md)`", "\n".join(rows)))   # digits: notes/canton-10.md (MH-229)
         self.assertEqual(listed, {n for n in self.files if n != "README.md"})
         for entry in FIXTURE:
@@ -139,7 +140,7 @@ class CorpusReadmeSplit(unittest.TestCase):
 
 
 class BlockIndex(unittest.TestCase):
-    """The generated index corpus/conventions-and-notes.md (MH-1039)."""
+    """The generated indexes corpus/conventions-and-notes.md and corpus/conventions-and-notes--notes.md (MH-1039)."""
 
     def index(self, files: dict[str, str]) -> tuple[list[str], list[str]]:
         with tempfile.TemporaryDirectory() as tmp:
@@ -147,7 +148,8 @@ class BlockIndex(unittest.TestCase):
                 (Path(tmp) / "corpus" / name).parent.mkdir(parents=True, exist_ok=True)
                 (Path(tmp) / "corpus" / name).write_text(text, encoding="utf8")
             errors: list[str] = []
-            rows = indexes.block_index(Path(tmp), errors).split("|---|---|\n")[1].splitlines()
+            rows = [row for folder in ("conventions", "notes")
+                    for row in indexes.block_index(Path(tmp), errors, folder).split("|---|---|\n")[1].splitlines()]
             return rows, errors
 
     def test_new_convention_and_note_get_a_row(self):
@@ -170,7 +172,7 @@ class BlockIndex(unittest.TestCase):
 
 
 def self_and_corpus_docs() -> list[Path]:
-    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
+    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, ROOT / indexes.NOTES, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
             *(CORPUS / "conventions").glob("*.md"), *(CORPUS / "notes").glob("*.md")]
 
 

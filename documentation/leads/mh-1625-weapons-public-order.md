@@ -42,6 +42,23 @@ hands them in voluntarily 'može se blaže kazniti'.
 - **TK čl. 3 item 5 and item 34**: an order of an authority (150 to 1.500 KM) and an order against infectious diseases (100 to 500 KM); ZDK items 5 and 29 likewise (200 to 500 KM, 100 to 500 KM).
 - **Begging**: a misdemeanour of the beggar in all three; USK items 14 and 15, ZDK 14 and 15, TK 16 and 17: compare the KZ and the family and social protection laws for children.
 
+## Noticed while extracting the public order norms (MH-1646)
+
+Not checked as conflicts either; for the candidate search MH-1651.
+
+- **Fireworks: announcement or approval.** ZDK čl. 5 and TK čl. 5 ask only a report (15 and 8 days before) and let the police forbid the event, but ZDK čl. 3 item 22 and TK čl. 3 item 25 fine setting off rockets or
+  firecrackers in a public place 'bez odobrenja nadležnog organa'. No article provides for such an approval. Counter-reading: the items are about persons outside a reported event, or an approval under other
+  laws. USK čl. 8 asks a report (st. 1) and an approval (st. 4) without saying how the approval is applied for.
+- **USK čl. 8 st. (5)**: items lettered a), b), a), b): a reference to 'tačka a)' would be ambiguous.
+- **ZDK čl. 5a st. 7**: the appeal goes to the municipal or city body 'koji je izdao rješenje', though the mayor decides (st. 5): compare the FBiH law on administrative procedure on the second-instance body.
+- **USK čl. 9 st. (6)** names no body for the appeal.
+- **TK čl. 10** fines a legal person for čl. 3 item 14 (taking narcotic drugs in a public place), which a legal person cannot do by itself.
+- **TK čl. 3 item 13** fines giving alcohol to a drunk or mentally ill person but not to a minor; USK item 12 and ZDK item 12 include minors. A gap at most, unless another law covers it.
+- **TK čl. 7 st. 2** punishes the parent of a minor offender and names no fine of its own (ZDK item 25: 100 to 300 KM, USK item 37: 300 to 700 KM).
+- **USK čl. 13** leaves out item 24 (selling firecrackers without approval) for legal persons; TK čl. 10 includes it.
+- **ZDK čl. 8 st. 5** gives the ban on an independent activity no duration (čl. 10 st. 3: up to six months; TK čl. 9 st. 6: three months to one year): compare the FBiH misdemeanour law.
+- **ZDK čl. 10 st. 4 and TK čl. 11 st. 4**: protective measures also where no punishment was imposed: compare the FBiH misdemeanour law.
+
 ## Noticed while extracting the ZDK norms (MH-1644)
 
 ZDK weapons law, read in full. **Not checked as conflicts**; the norms (`norms.jsonl`) carry the same remarks.

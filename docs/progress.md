@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1646 · Norms of the public order laws of Unsko-sanski (151), Zeničko-dobojski (95) and Tuzlanski kanton (125): 371 norms, each listed conduct with its fine; coverage complete; leads added for MH-1651
 - 2026-12-25 · MH-1637 · State laws on animal welfare (25/09, 9/18), veterinary matters (34/02), plant health (23/03) and plant protection products (49/04) ingested (308 articles); the state veterinary law does not repeal the FBiH law 46/00 (čl. 99); lint LINT-00240, 00241; filed MH-1661 to MH-1663 (norms) and MH-1664 (candidates)
 - 2026-12-25 · MH-1648 · Weapons and public order laws of Županija Posavska (4/18 with 11/22, 8/25; 2/16 with 18/21, not 5/00 as noted before) and Županija Zapadnohercegovačka (5/17 with 16/18, 9/19, 2/21; 4/09 transcribed from a scan) ingested: 219 articles, 154 edits; 2 linter entries; leads filed; MH-1665 to MH-1669
 - 2026-12-25 · MH-1633 · Norms of the FBiH Zakon o lovstvu (4/06 to 81/14), 535, and Zakon o slatkovodnom ribarstvu (64/04, 10/25), 386: all 160 articles, every paragraph and list item linked or reviewed; linter run again, nothing new; conventions `corpus/conventions/environment.md`, notes `corpus/notes/fbih--environment.md`; leads for MH-1641 in `documentation/leads/mh-1633-hunting-and-fishing.md`

@@ -21,3 +21,15 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   misdemeanours` is the BiH legislature or the Council of Ministers (čl. 4). New keys: `limitation_years_max` (the longest limitation period a
   law may set, čl. 22 st. 2; on the legislature's norm, not on a prosecution) and `deadline_working_days_abroad` (delivery by post outside
   BiH, čl. 29 st. 3, next to `deadline_working_days` for delivery in BiH).
+- Cantonal public order laws (MH-1646, the Zakon o javnom redu i miru of USK, ZDK and TK). **Each listed conduct is a `prohibition` that carries its fine**: the norm on
+  the list (USK čl. 7 st. 1, ZDK and TK čl. 3 st. 1) opens `action` with `(item N)`, has the fine of the penal article in `values` and names that provision in `refs`
+  (the quote holds the conduct only). An item with separate kinds of conduct (refusing an order, obstructing an official) has one norm each. The offender's penal article
+  has one norm per range, naming its items; articles that fine a legal person and its responsible person for listed items (USK čl. 13, TK čl. 10, ZDK čl. 9) one norm per
+  item and kind of offender, the conduct repeated in `action`.
+  Addressees: `any person`, `parent, adoptive parent or guardian (…)`, `organizer of the event (priređivač)`, `police directorate (policijska uprava)`, `police officer
+  (policijski službenik)`, `shop owner (imalac radnje)`, `person entrusted with running the shop (…)`, `responsible person in the legal person (…)`, `mayor of the
+  municipality …`, `court (sud)`. A protective measure 'može se izreći' is a `permission` for the court with the condition 'the text names no actor (passive)'.
+  'In a public place' is a condition, `in a public place (na javnom mjestu)`: an item without the words has none.
+  Value keys: `fine_min_km`, `fine_max_km`, `fine_km` (a fixed fine), `deadline_days_before` and `deadline_hours_before` (before the event), `start_hour` / `end_hour`
+  (ZDK item 26 prints 24), `age_under`, `age_from`, `age_years_max`, `ban_min_months`, `ban_max_months`, `ban_max_years`, `period_years`, `days_after_publication`.
+  Citing: TK čl. 2 prints its three terms as paragraphs '1.' to '3.': all on `čl. 2`, `(item N)` in `action`. USK čl. 8 st. 5 letters its items a), b), a), b): on the paragraph.

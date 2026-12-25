@@ -4,7 +4,7 @@ Part of the method (`docs/method.md`). Read for every ingest and every norm-extr
 themselves are in `corpus/README.md` (layout, text rules, the `norms.jsonl` conventions, "Coverage by paragraph and
 list item", "Validity dates"; read it whole); the norm conventions for each kind of act (the addressees and value keys
 of a domain's laws and bylaws) in `corpus/conventions/<domain>.md`; notes on single acts in
-`corpus/notes/<jurisdiction>.md` (MH-638; `corpus/conventions-and-notes.md`, generated, lists every block and its file); sources per legal
+`corpus/notes/<jurisdiction>.md` (MH-638; `corpus/conventions-and-notes.md` and, for the notes, `corpus/conventions-and-notes--notes.md`, generated, list every block and its file); sources per legal
 order in `corpus/SOURCES.md` (licence, sites, URL patterns, access limits, gaps; read it whole) and the records of
 the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the blocks of a sweep over several legal orders in
 `corpus/sources/several.md` (MH-642; `corpus/sources/README.md` lists every section and its files); the linter run after ingesting in `mechanical-errors.md`.
