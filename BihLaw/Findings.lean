@@ -1511,6 +1511,7 @@ import BihLaw.Findings.Bih1263
 import BihLaw.Findings.Bih1263CrossCheck
 import BihLaw.Findings.Bih1264
 import BihLaw.Findings.Bih1265
+import BihLaw.Findings.Bih1265CrossCheck
 import BihLaw.Findings.Bih1270
 import BihLaw.Findings.Bih1270CrossCheck
 import BihLaw.Findings.Bih1271
