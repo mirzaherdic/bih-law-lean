@@ -13249,6 +13249,82 @@
       "known": []
     },
     {
+      "id": "fbih-zdb-31",
+      "title": "FBiH Zakon o pravima demobiliziranih branilaca čl. 31 st. 2: extra annual leave by months of war service",
+      "module": "BihLaw.Discovery.FbihZdb31",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 31 st. 4",
+          "status": "unsupported",
+          "why": "a ceiling on the whole leave, set by another act; it limits every item alike"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 31 st. 2 tač. a",
+                "čl. 31 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  18
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  19
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2816",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-2816",
+          "role": "found by reading in the same issue (MH-1656)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "fbih-zdm-56",
       "title": "FBiH law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
       "module": "BihLaw.Discovery.FbihZdm56",

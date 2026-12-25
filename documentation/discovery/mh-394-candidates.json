@@ -11713,6 +11713,65 @@
       }
     },
     {
+      "schedule": "fbih-zdb-31",
+      "pair": [
+        "čl. 31 st. 2 tač. a",
+        "čl. 31 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          18
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZdb31",
+        "theorem": "BihLaw.Discovery.FbihZdb31.genuine_c31_2_a_c31_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2816",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pravima demobiliziranih branilaca čl. 31 st. 2: čl. 31 st. 2 tač. a and čl. 31 st. 2 tač. b both apply at učešće u odbrambeno-oslobodilačkom/domovinskom ratu (mjeseci) = 18 mjesec",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+            "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+            "article": "čl. 31 st. 2 tač. a",
+            "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+            "quote": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu 12-18 mjeseci – iznosi 1 dan"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+            "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+            "article": "čl. 31 st. 2 tač. b",
+            "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+            "quote": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu 18-30 mjeseci – iznosi 2 dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zdb-31: at učešće u odbrambeno-oslobodilačkom/domovinskom ratu (mjeseci) = 18 mjesec both čl. 31 st. 2 tač. a and čl. 31 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A band with a dash ('12-18 mjeseci') holds both its ends. Item c begins above 30 ('više od 30'), so the drafter counts 30 in item b: the upper end belongs to the band, and by the same reading 18 belongs to item a; 18 is also the first number of item b. The grid counts whole months. A service of 18 months and some days lies above 18 and falls in item b only. 'Iznosi' fixes the increase: each item is read as a duty of the employer to grant that number of days, within the maximum of st. 4. Not modelled: čl. 31 st. 4 (a ceiling on the whole leave, set by another act; it limits every item alike).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zdm-56",
       "pair": [
         "čl. 56 tač. 1",

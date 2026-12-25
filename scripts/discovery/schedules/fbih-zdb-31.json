@@ -1,0 +1,133 @@
+{
+ "act_dir": "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica",
+ "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+ "version": "the corpus text of 54/19 with every change to 59/26 applied (not an official consolidated text; čl. 31 st. 2 as 54/19 published it)",
+ "id": "fbih-zdb-31",
+ "module": "FbihZdb31",
+ "title": "FBiH Zakon o pravima demobiliziranih branilaca čl. 31 st. 2: extra annual leave by months of war service",
+ "situation": {
+  "name": "VeteranLeave",
+  "doc": "An employed demobilised veteran, by the whole months of taking part in the war."
+ },
+ "measures": [
+  {
+   "field": "months",
+   "name": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu (mjeseci)",
+   "unit": "mjesec",
+   "evidence": {
+    "article": "čl. 31 st. 2 tač. c",
+    "quote": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu više od 30 mjeseci"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "ExtraLeave",
+  "doc": "the increase of the annual leave",
+  "values": [
+   {
+    "ctor": "jedan",
+    "label": "1 dan"
+   },
+   {
+    "ctor": "dva",
+    "label": "2 dana"
+   },
+   {
+    "ctor": "tri",
+    "label": "3 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [
+   [
+    "ge",
+    "months",
+    12
+   ]
+  ],
+  "doc": "every employed veteran with at least 12 months of service, where the first band begins; a veteran has at least a year (čl. 2 st. 1), and the minor volunteer of čl. 2 st. 2 with less is left out",
+  "evidence": {
+   "article": "čl. 31 st. 2 tač. a",
+   "quote": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu 12-18 mjeseci"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 31 st. 2 tač. a",
+   "norm": "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica#cl-31-2-ta",
+   "when": [
+    [
+     "ge",
+     "months",
+     12
+    ],
+    [
+     "le",
+     "months",
+     18
+    ]
+   ],
+   "out": "jedan",
+   "evidence": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu 12-18 mjeseci – iznosi 1 dan"
+  },
+  {
+   "cite": "čl. 31 st. 2 tač. b",
+   "norm": "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica#cl-31-2-tb",
+   "when": [
+    [
+     "ge",
+     "months",
+     18
+    ],
+    [
+     "le",
+     "months",
+     30
+    ]
+   ],
+   "out": "dva",
+   "evidence": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu 18-30 mjeseci – iznosi 2 dana"
+  },
+  {
+   "cite": "čl. 31 st. 2 tač. c",
+   "norm": "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica#cl-31-2-tc",
+   "when": [
+    [
+     "gt",
+     "months",
+     30
+    ]
+   ],
+   "out": "tri",
+   "evidence": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu više od 30 mjeseci – iznosi 3 dana"
+  }
+ ],
+ "readings": [
+  "A band with a dash ('12-18 mjeseci') holds both its ends. Item c begins above 30 ('više od 30'), so the drafter counts 30 in item b: the upper end belongs to the band, and by the same reading 18 belongs to item a; 18 is also the first number of item b.",
+  "The grid counts whole months. A service of 18 months and some days lies above 18 and falls in item b only.",
+  "'Iznosi' fixes the increase: each item is read as a duty of the employer to grant that number of days, within the maximum of st. 4."
+ ],
+ "outside": [
+  {
+   "article": "čl. 31 st. 4",
+   "quote": "Propisano uvećanje godišnjeg odmora ne može prelaziti propisani maksimum trajanja godišnjeg odmora.",
+   "status": "unsupported",
+   "why": "a ceiling on the whole leave, set by another act; it limits every item alike"
+  }
+ ],
+ "known": [
+  {
+   "finding": "BIH-2816",
+   "pair": [
+    "čl. 31 st. 2 tač. a",
+    "čl. 31 st. 2 tač. b"
+   ],
+   "role": "found by reading in the same issue (MH-1656)"
+  }
+ ]
+}

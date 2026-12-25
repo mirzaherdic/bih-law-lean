@@ -292968,6 +292968,130 @@
       ]
     }
   },
+  "fbih-zdb-31": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                18
+              ],
+              "čl. 31 st. 2 tač. a",
+              "čl. 31 st. 2 tač. b"
+            ],
+            [
+              [
+                18
+              ],
+              "čl. 31 st. 2 tač. b",
+              "čl. 31 st. 2 tač. a"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c31_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c31_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ],
+        "c31_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c31_2_a c31_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c31_2_a c31_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                12
+              ]
+            ]
+          }
+        ],
+        "c31_2_b c31_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ],
+        "c31_2_b c31_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                18
+              ]
+            ]
+          }
+        ],
+        "c31_2_c c31_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ],
+        "c31_2_c c31_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "fbih-zadv-114": {
     "text": {
       "overlaps": [

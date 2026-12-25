@@ -119,7 +119,7 @@ Acts: `fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodic
 - **Left behind by amendments.** 54/19 čl. 27 st. 2 measures against a yearly sum in st. 1 that 81/23 deleted. 82/09 čl. 7 st. 1 names 'osnovno osiguranje', deleted from čl. 2 st. 5 by 103/21; čl. 1 c) names the earlier law on demobilised veterans, ended in 9/10, not 54/19.
 - **Amounts.** The egzistencijalna naknada is set by the Government's decisions (54/19 čl. 22 st. 4, 27 st. 3), not in the law.
 - **Cited, not in the corpus**: the rulebooks on the medical commissions (MH-1654).
-- **Leads, not findings**: `documentation/leads/mh-1609-veterans-laws.md` (search: MH-1656).
+- **Leads**: `documentation/leads/mh-1609-veterans-laws.md`, settled in `documentation/leads/mh-1656-veterans-laws.md`.
 
 ## Early retirement of veterans (41/13) and holders of war honours (70/05) (MH-1655)
 

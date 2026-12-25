@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2823",
+  "title": "Municipal veterans' service that denies a demobilised veteran their rights: the legal person is fined up to 50.000 KM (FBiH Zakon o pravima demobiliziranih branilaca čl. 52 st. 1 item a) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 52 st. 1",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Novčanom kaznom do 50.000.00 KM kaznit će se pravno lice, a novčanom kaznom od 20.000.00 KM kaznit će se za prekršaj odgovorno lice u organu uprave, ustanovi ili javnom preduzeću ili drugom pravnom licu, ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 52 st. 1 tač. a",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "korisniku suprotno odredbama ovog zakona uskrati ili ograniči prava koja mu pripadaju;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 23 st. 1",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Nadležna općinska služba za boračko-invalidsku zaštitu, prema mjestu prebivališta podnosioca zahtjeva, rješava u prvom stepenu o pravu na novčanu egzistencijalnu naknadu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "The first-instance body is the municipal service (čl. 23, 50d), a part of the municipality, which is the legal person. Witness: the service refuses the allowance to a veteran who meets the conditions: this law says that the legal person shall be fined, the misdemeanour law that a municipality cannot be. Priority: 54/19 is later than 63/14, while čl. 113 st. 2 of the misdemeanour law says that it applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113'). Twin of BIH-2507 and BIH-2595; decide them alike. Doubt, stronger here than there: 'pravno lice' is a general word and may mean only legal persons that can be liable, such as institutions and companies; for the conflict: the same sentence names the 'organ uprave' first, and only the services decide on the rights item a) protects. The fine of the responsible person is not affected. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+  "found_in": "MH-1656",
+  "found_at": "2026-12-25"
+}

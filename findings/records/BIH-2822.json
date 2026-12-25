@@ -1,0 +1,51 @@
+{
+  "id": "BIH-2822",
+  "title": "Widow who receives the subsistence allowance and whose income later passes 50 % of the lowest pension: no rule on whether her right ends (FBiH Zakon o pravima demobiliziranih branilaca čl. 26 st. 1 item b names only the veteran's income)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 1",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Ovim zakonom uređuju se prava, uslovi i postupak za ostvarivanje prava demobiliziranih branilaca i članova njihovih porodica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 26 st. 1 tač. b",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "ukoliko po navedenom demobilizirani branilac ostvaruje mjesečne prihode u iznosu većem od 50% minimalne penzije isplaćene u Federaciji"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 19 st. 5",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "ukoliko ne ostvaruje mjesečne prihode u iznosu većem od 50% minimalne penzije isplaćene u Federaciji"
+    }
+  ],
+  "explanation": "Who: the widow of a demobilised veteran (čl. 19 st. 4, 5) and the service that would end her right (čl. 26 st. 4). She gets the allowance only if her income is not above the limit, but the list of events that end the right measures the income of the 'demobilizirani branilac', who in her case is dead. Doubts: (1) 'demobilizirani branilac' may stand for every beneficiary: 29/22 added the wives to čl. 19 and may have left čl. 26 unchanged, so the defect may be only one of wording; (2) the clause 'ukoliko …' may limit the events for veterans only, so that a widow loses the right by any employment or pension, which would be a rule, though a harsh one; (3) the entry condition of čl. 19 may be read as lasting, though the law has a separate list of the reasons for the end. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+  "found_in": "MH-1656",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "The rights of demobilised veterans and members of their families, the conditions and the procedure (čl. 1)",
+    "domain_norm": 1,
+    "situation": "A widow receives the subsistence allowance under čl. 19 st. 5; two years later she takes a job, and her monthly income passes 50 % of the lowest pension.",
+    "searched": [
+      "Zakon o pravima demobiliziranih branilaca, whole act (čl. 19, 21, 25, 26, 28, 50g on the end of rights, 53)",
+      "Zakon o upravnom postupku FBiH, on the end and change of a decision: it has no ground that turns on income",
+      "Zakon o pravima branilaca čl. 20–22, 37: they govern its own family benefits only"
+    ],
+    "not_discretion": "Čl. 26 lists the events that end the right and orders the service to issue the decision (st. 4); it leaves no choice to the service, and no provision says that the end of a widow's right is left to it."
+  }
+}

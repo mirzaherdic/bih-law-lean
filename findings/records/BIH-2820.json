@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2820",
+  "title": "Veteran's benefits paid on a fictitious record of service: to be returned in full (FBiH Zakon o pravima branilaca čl. 61) vs all payments made before 30. 12. 2009 are definitive and final (FBiH law on the control of the legality of veterans' rights čl. 18)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 61",
+      "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+      "quote": "Ako se u postupku revizije izdatih uvjerenja o pripadnosti Oružanim snagama utvrdi fiktivno vođenje pripadnosti Oružanim snagama, korisnik stečenih prava iz ovog osnova dužan je vratiti puni novčani iznos"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite",
+      "gazette": "Službene novine Federacije BiH 82/09, 11/10, 103/21",
+      "article": "čl. 18",
+      "url": "https://web.archive.org/web/20220806195244id_/https://fmbi.gov.ba/wp-content/uploads/2020/05/zakon_o_provodjenju_kontrole.pdf",
+      "quote": "Sve isplate izvršene do stupanja na snagu ovog Zakona su definitivne i konačne."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite",
+      "gazette": "Službene novine Federacije BiH 82/09, 11/10, 103/21",
+      "article": "čl. 2 st. 1",
+      "url": "https://web.archive.org/web/20220806195244id_/https://fmbi.gov.ba/wp-content/uploads/2020/05/zakon_o_provodjenju_kontrole.pdf",
+      "quote": "Pod revizijom, u smislu ovog Zakona, podrazumijeva se preispitivanje svih uvjerenja o svojstvu (pripadnosti)"
+    }
+  ],
+  "explanation": "Who: a beneficiary whose certificate of membership in the armed forces turns out, in the revision, to be fictitious, and the body that would reclaim the money. Witness: benefits paid from 2005 to 2012, the fiction found in a revision in 2015. The veterans' law obliges the beneficiary to return the full amount; the law on the control says that what was paid before it came into force is definitive and final, so the part to the end of 2009 may be kept. Priority: both are federal laws. The control law is later (2009 vs 2004), but čl. 18 is general, on all payments, while čl. 61 covers only those on fictitious service found in the revision; it also reaches payments after 2009, so the conditions cross on the date of payment. A certify issue has to say whether the later law settles it or čl. 61 stays as the special rule. For čl. 61: the control law was made to find such cases, and čl. 61 stayed in force through the five amendments of its law made since. Doubts: (1) 'definitivne i konačne' may mean only that lawful payments are not computed anew, not that fraud is forgiven; the heading of čl. 18 is on the beginning and duration of payment; (2) čl. 56 st. 3 of the veterans' law caps a return at the last three years, so few cases of before 2010 remain, but čl. 61 asks for the full amount. Text: both laws consolidated by the project from the Ministry's copies, not official consolidated texts. Record: documentation/leads/mh-1656-veterans-laws.md.",
+  "found_in": "MH-1656",
+  "found_at": "2026-12-25"
+}

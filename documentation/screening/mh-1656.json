@@ -1,0 +1,195 @@
+{
+ "issue": "MH-1656",
+ "kind": "sweep",
+ "title": "FBiH laws on demobilised veterans (54/19 to 59/26) and on the control of the legality of veterans' rights (82/09 to 103/21), within themselves, against each other, the veterans' and honours laws, misdemeanours, labour and hiring rules, the state law on discrimination and the Statute of Brčko",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica",
+   "fingerprint": "53b964bd0cd1488b5bd8f2a9b0b7c45a37272dacefdebbd0e2b29d5ad617f8f0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite",
+   "fingerprint": "b2dea4663b4ce7bbe2ac6810e3e17ed8efae170b207177050d53e72d203e27be",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDB čl. 1 to čl. 55 (as amended to 59/26)",
+     "ZKZ čl. 1 to čl. 20 (as amended to 103/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Both laws read whole, within themselves and against each other; the other acts in the articles the leads file names. Every lead of MH-1609 settled there. Not in the corpus: the state law on gender equality, the Government's decisions on amounts.",
+    "findings": [
+     "BIH-2816",
+     "BIH-2817",
+     "BIH-2818",
+     "BIH-2819",
+     "BIH-2820",
+     "BIH-2821",
+     "BIH-2823"
+    ],
+    "related": [
+     "BIH-2705",
+     "BIH-2707",
+     "BIH-2507",
+     "BIH-2595"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDB čl. 11, 27, 34, 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "triage.py names these as groups of cases: amounts by a coefficient, statuses, and rights by family member, with open terms or outcomes that do not exclude each other. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDB čl. 31 st. 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zdb-31.json",
+     "BihLaw/Discovery/FbihZdb31.lean",
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "run.py --search on the schedule fbih-zdb-31 (whole months of service from 12): one genuine collision, items a and b at 18; no gap in the domain.",
+    "findings": [
+     "BIH-2816"
+    ],
+    "acts": [
+     "fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only fbih-zdb-31"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDB čl. 19, 21, 26, 50b",
+     "ZKZ čl. 7 st. 3, 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Shares of a pension whose amount is not in the corpus, ages that all open the same right, and dates of service. ZKZ has no eligible group in triage.py. Not searched by the tool; limits compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDB čl. 1 to čl. 55 (as amended to 59/26)",
+     "ZKZ čl. 1 to čl. 20 (as amended to 103/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Every condition read. ZDB čl. 27 st. 2 and ZKZ čl. 7 st. 1 hold words left behind by amendments (mechanical); each still has cases.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDB čl. 1 to čl. 55 (as amended to 59/26)",
+     "ZKZ čl. 1 to čl. 20 (as amended to 103/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Every duty read with its time and papers. ZDB čl. 26 st. 3 taken literally asks a dead beneficiary to report; the duty falls on a living one.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDB čl. 1 to čl. 55 (as amended to 59/26)",
+     "ZKZ čl. 1 to čl. 20 (as amended to 103/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "definitions.py: 9 definitions. It reports a circle on 'revizija' (ZKZ čl. 2 st. 5, 6) and several definitions of the term; the paragraphs are parts of one definition ('podrazumijeva i'), so no defect.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica corpus/fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDB čl. 1 to čl. 55 (as amended to 59/26)",
+     "ZKZ čl. 1 to čl. 20 (as amended to 103/21)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Read against the express domains (ZDB čl. 1, 19, 26, 50b, 50d; ZKZ čl. 1, 2). One gap, on the end of a widow's right.",
+    "findings": [
+     "BIH-2822"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDB čl. 19, 21, 22, 26, 50a–50j, 55 and the own dates of 29/22, 81/23, 60/24, 59/26",
+     "ZKZ čl. 18, 20 and the own dates of 11/10, 103/21",
+     "ZPB čl. 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1656-veterans-laws.md"
+    ],
+    "note": "Every pair dated: 59/26 applies from 1. 1. 2027 (the Brčko pair only from then); the payments pair turns on 30. 12. 2009. Amendments of one act give no order by date. ZDB čl. 55 (retroactive) has no live case.",
+    "findings": [
+     "BIH-2818",
+     "BIH-2820"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No provision asks for several numeric or share constraints on one thing; triage.py gives no such group in either act."
+   }
+  ]
+ }
+}
