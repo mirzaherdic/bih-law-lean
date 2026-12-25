@@ -24,8 +24,20 @@
       "quote": "vratiti će se pošiljatelju ili ako to ne iziskuje značajne troškove, uz naznaku kome se pismeno dostavlja, na prikladan način, dostavit će se onome kome je upućeno"
     }
   ],
-  "explanation": "Who: a registry that opens an envelope and finds an act meant for someone else. The federal rulebook has it sent to the addressee in every case; the cantonal one returns it to the sender, or sends it on if that costs little. Witness: a heavy parcel of files for a body in another town, costly to send: the federal rule wants it sent on, the cantonal one returned. Where the cost is small, sending on meets both. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: 'značajni troškovi' is an open term, and the choice in čl. 43 st. 1 can be read as free, which would make the pair a permission conflict. For submissions in administrative matters the law on administrative procedure decides (separate candidate of this issue). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: a registry that opens an envelope and finds an act meant for someone else. The federal rulebook has it sent to the addressee in every case; the cantonal one returns it to the sender, or sends it on if that costs little. Witness: an act with bulky enclosures for a company abroad, found in an envelope the body opened as its own, costly to send: the federal rule wants it sent on, the cantonal one returned. Where the cost is small, sending on meets both. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1398 (BihLaw.Findings.Bih1920.conflict) if the registry finds the cost considerable: 'značajni troškovi' is an open term. 'To' in čl. 43 st. 1 is the delivery to the addressee, so in the costly case only the return is left; where the cost is small, sending on meets both rules (no_collision_if_cheap), also if the choice between the two is free. Submissions in administrative matters are left out: there the law on administrative procedure decides (čl. 65 st. 4; BIH-1918). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1920",
+    "theorem": "BihLaw.Findings.Bih1920.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "značajne troškove",
+      "article": "čl. 43 st. 1",
+      "decided_by": "the body that received the item (its registry), under the supervision of the cantonal administrative inspection",
+      "why": "the rulebook gives no amount and no criterion"
+    }
+  ]
 }

@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Who: a registry that opens a file marked secret. Under the federal rulebook all files entered in the register of secret acts go into the cover marked red; under the cantonal one only 'vrlo tajno' is red, 'tajno' is yellow, 'povjerljivo' blue and 'interno' grey. Witness: a file marked 'tajno' in a cantonal ministry. A yellow mark means a second-instance file in the federal scheme (čl. 40 st. 3 tač. d), so the difference can mislead. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the marks are in different places (a 2 cm strip on the left edge, čl. 40 st. 4; 3 cm from the outer edges of the front), so a cover with both can be imagined, though each rule means one colour as the mark of the file; (2) the cantonal paragraph speaks of a register 'za povjerljivu i strogo povjerljivu poštu', which čl. 10 and 14 name differently. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1922",
+    "theorem": "BihLaw.Findings.Bih1922.not_genuine"
+  },
+  "rejected_reason": "One cover can carry both marks, proved in Lean (MH-1398): BihLaw.Findings.Bih1922.not_genuine (both_honoured). The federal mark is a strip 2 cm wide along the left edge (čl. 40 st. 4) and tells the register; the cantonal one is a band 3 cm wide on the front from the outer edges inwards (čl. 53 st. 6) and tells the level of secrecy. The canton uses the left strip too, for its other covers (čl. 53 st. 4), and says nothing about it for secret files. The cover is a folded sheet (federal form 7, read in the source PDF of the rulebook, pages 46 and 47, has a front and a first inner side; it shows no colour), so the left edge is the fold and the outer edges are the other three. Neither rulebook says that its colour is the only one. If the band also ran along the left edge, or each colour had to be the only one, there would be a conflict (conflict_if_one_colour); the words do not say so."
 }

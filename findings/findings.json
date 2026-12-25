@@ -103086,10 +103086,14 @@
         "quote": "Otisak pečata se stavlja tako da manjim dijelom zahvati naziv službene dužnosti i potpis osobe ovlaštene za potpisivanje, ako posebnim propisima nije drukčije određeno."
       }
     ],
-    "explanation": "Who: every body of the canton, its cities and municipalities that sends out an act. One seal either touches the name of the function or does not. Witness: a cantonal ministry seals a letter to a citizen. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the cantonal rule yields to 'posebnim propisima'; read so widely that the federal rulebook is one of them, the pair is settled, but a general rulebook on the same matter is hardly a special regulation; (2) the federal rule covers acts that are sent out ('koji se otprema'), the cantonal one every act: they meet in the acts sent out. First noted in BIH-1455, whose proof does not use it. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: every body of the canton, its cities and municipalities that sends out an act. One seal either touches the name of the function or does not. Witness: a cantonal ministry seals a letter to a citizen. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1398 (BihLaw.Findings.Bih1919.conflict): every act that is sent out collides, except one on which the facsimile was used irregularly (no seal at all: federal čl. 59 st. 2, cantonal čl. 72 st. 2) and one for which a special regulation decides otherwise. Reading: the cantonal rule yields to 'posebnim propisima'; the federal rulebook is not one, because it is the general regulation of the same matter and the cantonal rulebook replaces other office-work regulations (čl. 108) rather than giving way to them. If it were one, the pair would be settled (settled_if_federal_rulebook_is_special). Scope: the federal rule covers acts that are sent out ('koji se otprema'), the cantonal one every act: they meet in the acts sent out. First noted in BIH-1455, whose proof does not use it. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1919",
+      "theorem": "BihLaw.Findings.Bih1919.conflict"
+    }
   },
   {
     "id": "BIH-1920",
@@ -103117,10 +103121,22 @@
         "quote": "vratiti će se pošiljatelju ili ako to ne iziskuje značajne troškove, uz naznaku kome se pismeno dostavlja, na prikladan način, dostavit će se onome kome je upućeno"
       }
     ],
-    "explanation": "Who: a registry that opens an envelope and finds an act meant for someone else. The federal rulebook has it sent to the addressee in every case; the cantonal one returns it to the sender, or sends it on if that costs little. Witness: a heavy parcel of files for a body in another town, costly to send: the federal rule wants it sent on, the cantonal one returned. Where the cost is small, sending on meets both. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: 'značajni troškovi' is an open term, and the choice in čl. 43 st. 1 can be read as free, which would make the pair a permission conflict. For submissions in administrative matters the law on administrative procedure decides (separate candidate of this issue). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: a registry that opens an envelope and finds an act meant for someone else. The federal rulebook has it sent to the addressee in every case; the cantonal one returns it to the sender, or sends it on if that costs little. Witness: an act with bulky enclosures for a company abroad, found in an envelope the body opened as its own, costly to send: the federal rule wants it sent on, the cantonal one returned. Where the cost is small, sending on meets both. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Proved in MH-1398 (BihLaw.Findings.Bih1920.conflict) if the registry finds the cost considerable: 'značajni troškovi' is an open term. 'To' in čl. 43 st. 1 is the delivery to the addressee, so in the costly case only the return is left; where the cost is small, sending on meets both rules (no_collision_if_cheap), also if the choice between the two is free. Submissions in administrative matters are left out: there the law on administrative procedure decides (čl. 65 st. 4; BIH-1918). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1920",
+      "theorem": "BihLaw.Findings.Bih1920.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "značajne troškove",
+        "article": "čl. 43 st. 1",
+        "decided_by": "the body that received the item (its registry), under the supervision of the cantonal administrative inspection",
+        "why": "the rulebook gives no amount and no criterion"
+      }
+    ]
   },
   {
     "id": "BIH-1921",
@@ -103167,9 +103183,14 @@
       }
     ],
     "explanation": "Who: a registry that sends on an act addressed to another body. The federal rulebook keeps such acts out of the 'knjige evidencije', and čl. 6 st. 3 counts the books for dispatching post among them; the cantonal rulebook has them entered in exactly those books. Witness: a municipality opens a letter meant for a court and posts it to the court. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'ne zavode se u knjige evidencije' can be read as the registers in which files are opened (čl. 29), not the dispatch books; the federal rulebook itself sends post through its dispatch books (čl. 74, 75), which supports that reading and would remove the conflict. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1921",
+      "theorem": "BihLaw.Findings.Bih1921.not_genuine"
+    },
+    "rejected_reason": "The rules speak of different books, proved in Lean (MH-1398): BihLaw.Findings.Bih1921.not_genuine. 'Zavođenje' is the federal rulebook's word for registering a received act (chapter VII, čl. 29 st. 1); in the books of dispatch acts 'upisuju se' (čl. 74 st. 2). The sentence before the one quoted has the same act sent on 'kurirom ili putem pošte', the two ways of dispatch that have their own books (čl. 74, 75). So the item gets no number in the registers and is entered as outgoing post, which is what the cantonal čl. 43 st. 2 asks. Čl. 6 st. 3 does count the books of dispatch among the auxiliary 'knjige evidencija'; if čl. 26 st. 3 meant them too, there would be a conflict (conflict_if_all_books), but the federal rulebook would then also contradict its own čl. 74 st. 2 (wide_reading_contradicts_74)."
   },
   {
     "id": "BIH-1922",
@@ -103207,9 +103228,14 @@
       }
     ],
     "explanation": "Who: a registry that opens a file marked secret. Under the federal rulebook all files entered in the register of secret acts go into the cover marked red; under the cantonal one only 'vrlo tajno' is red, 'tajno' is yellow, 'povjerljivo' blue and 'interno' grey. Witness: a file marked 'tajno' in a cantonal ministry. A yellow mark means a second-instance file in the federal scheme (čl. 40 st. 3 tač. d), so the difference can mislead. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) the marks are in different places (a 2 cm strip on the left edge, čl. 40 st. 4; 3 cm from the outer edges of the front), so a cover with both can be imagined, though each rule means one colour as the mark of the file; (2) the cantonal paragraph speaks of a register 'za povjerljivu i strogo povjerljivu poštu', which čl. 10 and 14 name differently. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1922",
+      "theorem": "BihLaw.Findings.Bih1922.not_genuine"
+    },
+    "rejected_reason": "One cover can carry both marks, proved in Lean (MH-1398): BihLaw.Findings.Bih1922.not_genuine (both_honoured). The federal mark is a strip 2 cm wide along the left edge (čl. 40 st. 4) and tells the register; the cantonal one is a band 3 cm wide on the front from the outer edges inwards (čl. 53 st. 6) and tells the level of secrecy. The canton uses the left strip too, for its other covers (čl. 53 st. 4), and says nothing about it for secret files. The cover is a folded sheet (federal form 7, read in the source PDF of the rulebook, pages 46 and 47, has a front and a first inner side; it shows no colour), so the left edge is the fold and the outer edges are the other three. Neither rulebook says that its colour is the only one. If the band also ran along the left edge, or each colour had to be the only one, there would be a conflict (conflict_if_one_colour); the words do not say so."
   },
   {
     "id": "BIH-1923",
@@ -103256,9 +103282,14 @@
       }
     ],
     "explanation": "Who: the cantonal Ministry of Justice and Administration, the one body that keeps the register of facsimiles made in the canton (federal čl. 61 st. 3; cantonal čl. 68 st. 2). The federal rulebook prescribes a horizontal A-3 book, the cantonal one a vertical A-4 form, and both forbid any departure from the format (čl. 92 st. 3; čl. 99 st. 1). Witness: the register the ministry opens when the first facsimile is reported. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: two registers kept side by side would meet both on paper, but each rulebook means one register of the same facsimiles. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1923",
+      "theorem": "BihLaw.Findings.Bih1923.not_genuine"
+    },
+    "rejected_reason": "The canton's own form 14 is an A-3 form, proved in Lean on that form (MH-1398): BihLaw.Findings.Bih1923.not_genuine. Cantonal čl. 68 st. 4 has the register kept on form 14, and the forms are a part of the rulebook (čl. 100). The form was read in the source PDF of the act (page 47, gazette page 55; the annex is not yet in the corpus, MH-1739): it is marked 'Format A - 3' and drawn lying down, with the same title and columns as the federal form 14. A register kept on it meets the federal čl. 61 st. 4. What is left is a contradiction inside the cantonal rulebook, between the form and čl. 98 st. 1 tač. d (form_against_98), whose list also gives form 15 two formats (BIH-1914). Tač. d taken alone would conflict with the federal rule (conflict_if_98_alone), but it cannot be said to be the canton's rule for this register while its own form says the opposite. MH-1739 compares all forms with čl. 98 and records the internal contradiction."
   },
   {
     "id": "BIH-1924",

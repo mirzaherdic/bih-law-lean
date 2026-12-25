@@ -43,7 +43,12 @@
     }
   ],
   "explanation": "Who: the cantonal Ministry of Justice and Administration, the one body that keeps the register of facsimiles made in the canton (federal čl. 61 st. 3; cantonal čl. 68 st. 2). The federal rulebook prescribes a horizontal A-3 book, the cantonal one a vertical A-4 form, and both forbid any departure from the format (čl. 92 st. 3; čl. 99 st. 1). Witness: the register the ministry opens when the first facsimile is reported. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubt: two registers kept side by side would meet both on paper, but each rulebook means one register of the same facsimiles. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1923",
+    "theorem": "BihLaw.Findings.Bih1923.not_genuine"
+  },
+  "rejected_reason": "The canton's own form 14 is an A-3 form, proved in Lean on that form (MH-1398): BihLaw.Findings.Bih1923.not_genuine. Cantonal čl. 68 st. 4 has the register kept on form 14, and the forms are a part of the rulebook (čl. 100). The form was read in the source PDF of the act (page 47, gazette page 55; the annex is not yet in the corpus, MH-1739): it is marked 'Format A - 3' and drawn lying down, with the same title and columns as the federal form 14. A register kept on it meets the federal čl. 61 st. 4. What is left is a contradiction inside the cantonal rulebook, between the form and čl. 98 st. 1 tač. d (form_against_98), whose list also gives form 15 two formats (BIH-1914). Tač. d taken alone would conflict with the federal rule (conflict_if_98_alone), but it cannot be said to be the canton's rule for this register while its own form says the opposite. MH-1739 compares all forms with čl. 98 and records the internal contradiction."
 }

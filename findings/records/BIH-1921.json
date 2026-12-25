@@ -43,7 +43,12 @@
     }
   ],
   "explanation": "Who: a registry that sends on an act addressed to another body. The federal rulebook keeps such acts out of the 'knjige evidencije', and čl. 6 st. 3 counts the books for dispatching post among them; the cantonal rulebook has them entered in exactly those books. Witness: a municipality opens a letter meant for a court and posts it to the court. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) 'ne zavode se u knjige evidencije' can be read as the registers in which files are opened (čl. 29), not the dispatch books; the federal rulebook itself sends post through its dispatch books (čl. 74, 75), which supports that reading and would remove the conflict. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1921",
+    "theorem": "BihLaw.Findings.Bih1921.not_genuine"
+  },
+  "rejected_reason": "The rules speak of different books, proved in Lean (MH-1398): BihLaw.Findings.Bih1921.not_genuine. 'Zavođenje' is the federal rulebook's word for registering a received act (chapter VII, čl. 29 st. 1); in the books of dispatch acts 'upisuju se' (čl. 74 st. 2). The sentence before the one quoted has the same act sent on 'kurirom ili putem pošte', the two ways of dispatch that have their own books (čl. 74, 75). So the item gets no number in the registers and is entered as outgoing post, which is what the cantonal čl. 43 st. 2 asks. Čl. 6 st. 3 does count the books of dispatch among the auxiliary 'knjige evidencija'; if čl. 26 st. 3 meant them too, there would be a conflict (conflict_if_all_books), but the federal rulebook would then also contradict its own čl. 74 st. 2 (wide_reading_contradicts_74)."
 }
