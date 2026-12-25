@@ -344,3 +344,13 @@ Acts: `state/zakon-o-porezu-na-dodatu-vrijednost`, `state/zakon-o-akcizama-u-bos
   - VAT law čl. 52 st. 7 pays interest after 30 days, although st. 4 allows 60 days for the refund, and st. 5 sends to st. 3 (six months) for its time limit;
   - VAT law čl. 57 st. 8 (apply eight days before taxable business starts) with st. 9 (by the 20th of the month after the threshold is passed);
   - enforced collection čl. 3 st. 2: no starting day where the Authority made an estimate instead of a return.
+
+## Zakon o Vijeću ministara BiH and the decision on its Appeals Council (MH-2116)
+
+Acts: `state/zakon-o-vijecu-ministara-bosne-i-hercegovine`, `state/odluka-o-formiranju-zalbenog-vijeca-pri-vijecu-ministara-bosne-i-hercegovine`
+
+- **Two bodies.** The Appeals Council is a body of the Council of Ministers with legal personality (decision čl. 1), three appointed members (čl. 3) and its own
+  votes (čl. 6). It decides an appeal only if no law names another body (čl. 2), so where a law names the Council of Ministers, that body decides.
+- **Numbers printed twice** in the law: čl. 27a and 27b (Direkcija za ekonomsko planiranje), then again (Ured koordinatora Brčko Distrikta).
+- **čl. 14, 15, 16, 18, 32** have an authentic interpretation with the force of law (94/07, `meta.json` notes): read it before building on them.
+- **No norms yet** in either act.

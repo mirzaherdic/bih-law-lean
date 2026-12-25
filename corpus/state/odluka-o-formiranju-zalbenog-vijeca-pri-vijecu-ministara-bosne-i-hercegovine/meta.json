@@ -1,0 +1,27 @@
+{
+  "title": "Odluka o formiranju Žalbenog vijeća pri Vijeću ministara Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 75/18, 20/19, 24/24",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/3rT20ohz4nh78h774X2R4=",
+    "https://www.sluzbenilist.ba/page/akt/qmuSohz4nh78h77tnJ1vw=",
+    "https://www.sluzbenilist.ba/page/akt/AQBB34x8KSs="
+  ],
+  "fetched_at": "2026-12-25T23:39:52Z",
+  "consolidated": false,
+  "articles": 11,
+  "notes": [
+    "Decision of the Council of Ministers of BiH, VM 189/18 of 25. 9. 2018, under čl. 17 and čl. 22 st. 1 of the Zakon o Vijeću ministara and čl. 215 of the Zakon o upravnom postupku; in force on the day it was adopted (čl. 11), published on 26. 10. 2018. It ended the decision of the same title 73/07 (čl. 10 st. 3).",
+    "Text: the act pages of sluzbenilist.ba (Bosnian wording, though the page says 'Ovaj akt nije unešen na bosanskom jeziku'). Not a consolidated text: 20/19 (VM 25/19 of 26. 2. 2019) and then 24/24 (VM 50/24 of 12. 3. 2024) replace čl. 5, each in force on the day it was adopted.",
+    "čl. 2 limits the Appeals Council to appeals for which no law names another body, so it does not decide an appeal a law sends to the Council of Ministers (BIH-1881, BIH-1898).",
+    "Earlier decisions, not in corpus/ since the act lists give titles only: 12/01 (founding and composition of a Žalbeno vijeće), 35/03 (mandates renewed), 73/07. The rulebooks of 2009 (55/09) and 2016 (65/16) on travel documents were made while 73/07 applied; its text was not read.",
+    "Amending acts looked for in the act lists of Službeni glasnik BiH 1997 to 2026 (gazette_toc.py --gazette bih --match 'ALBEN\\w+ VIJE' --match 'ALBEN\\w+ SAVJET', 2026-12-25): 20/19 and 24/24; the other hits are appointments. Issues whose list was not conclusive: 2007: 17, 25; 2012: 72; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-odluka-o-formiranju-zalbenog-vijeca-pri-vijecu-ministara-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 20/19 čl. 1: replace_article čl. 5; 24/24 čl. 1: replace_article čl. 5."
+  ],
+  "published": {
+    "issue": "75/18",
+    "date": "2018-10-26",
+    "source": "act list of Službeni glasnik BiH 75/18 on sluzbenilist.ba (gazette_toc.py, MH-2116)"
+  }
+}

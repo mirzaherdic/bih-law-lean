@@ -22,6 +22,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state.md` |
 | Zakon o upravnim sporovima BiH (MH-1778) | `notes/state.md` |
 | State indirect tax laws: VAT, excise, procedure, enforced collection, system (MH-1808) | `notes/state.md` |
+| Zakon o Vijeću ministara BiH and the decision on its Appeals Council (MH-2116) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |

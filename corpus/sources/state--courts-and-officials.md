@@ -241,3 +241,21 @@ Nine decisions of the Council of Ministers in `corpus/state/`, built by `scripts
 - **parlament.ba**: the list of consolidated laws has 14 pages (`Read?categoryId=3&page=N`); this law is on page 12. Read all pages before saying that a law is not there.
 - **Amendment check**: act lists 2002–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
 - **Not searched**: decisions of the Constitutional Court on this law.
+
+## Council of Ministers and its Appeals Council (MH-2116)
+
+Recipe: `scripts/corpus/state_council_of_ministers.py`. L = the Ministry of Justice's library through the Wayback Machine,
+`web.archive.org/web/2020id_/http://www.mpr.gov.ba/userfiles/file/Biblioteka/zakoni/bh/ZAKON%20O%20VIJECU%20MINISTARA%2030-03/` (retyped copies).
+
+| Act | Gazette | Where | Use |
+|---|---|---|---|
+| Zakon o Vijeću ministara BiH | 38/02 to 24/08 | parlament.ba, `lawId=1192`, unofficial consolidated text of November 2022 | **Ingested**; three struck-through passages taken out |
+| | 30/03, 42/03, 81/06 (appointments), 76/07, 24/08 | L | Compared with the consolidated text |
+| | 81/07, 94/07 (High Representative: amendments, authentic interpretation) | ohr.int, URLs in `meta.json`; 94/07 is worded in Croatian there | Compared; 94/07 is described in `meta.json` notes, not ingested |
+| | 81/06, the second law of that issue (Direkcija za ekonomsko planiranje) | not found | Not read |
+| Odluka o formiranju Žalbenog vijeća pri Vijeću ministara BiH | 75/18, 20/19, 24/24 | sluzbenilist.ba, `/page/akt/3rT20ohz4nh78h774X2R4=`, `qmuSohz4nh78h77tnJ1vw=`, `AQBB34x8KSs=` | **Ingested**, amendments applied |
+| Earlier decisions on a Žalbeno vijeće | 12/01, 35/03, 73/07 | act lists only, no text | Not read; 73/07 ended by 75/18 čl. 10 st. 3 |
+
+- **The law does not found the Appeals Council**; the decision does, on the ground of čl. 22 st. 1 of the law and čl. 215 of the Zakon o upravnom postupku.
+- The Zakon o upravi (32/02, 102/09, 72/17; parlament.ba `lawId=1150`) was searched for the Appeals Council: it does not mention it. Not ingested.
+- **Not ingested**: the Council of Ministers' rules of procedure (22/03 and later); the Appeals Council's own rules (decision čl. 9, 10), not looked for.
