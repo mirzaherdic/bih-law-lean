@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1338 · Cross-check: BIH-1351, BIH-1357 and BIH-1364 (employees of Zapadnohercegovački kanton: urgent fixed-term admission, unsuccessful candidate's appeal period, who decides appeals) certified
 - 2026-12-25 · MH-1337 · Cross-check: BIH-1369, 1374, 1379, 1388, 1391 certified (Zapadnohercegovački kanton against the FBiH employees law); the first modules of BIH-1369 and 1374 got the transitional rule of čl. 63 as an exception, three got the right dates
 - 2026-12-25 · MH-1336 · Candidate search of the FBiH law on the execution of criminal sanctions (44/98 to 39/24) against the criminal procedure, civil service, employees and profit tax laws: **BIH-2271** (economic units of prisons pay no profit tax vs federal institutions owe it on their market activity). Search of a dwelling: a prison guard is not an authorised official of the criminal procedure law. Staff: the service laws yield to the special law for prisons (čl. 74, čl. 73). Record mh-1336, reasons in documentation/leads/mh-1336-sanctions-other-laws.md; certify MH-1696.
 - 2026-12-25 · MH-1334 · Hercegovačko-neretvanski kanton Constitution, term and Government: BIH-1809 (two or four years), BIH-1810 (who forms the Government), BIH-1811 (deputy ministers, now a permission conflict) proved once; BIH-1812 rejected with a proof of no conflict (a minister can be deputy president); BIH-1813 was already rejected (MH-1152)
