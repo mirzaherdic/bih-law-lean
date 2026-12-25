@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2073 · Srednjobosanski kanton decree on working bodies and their fees (4/26) ingested (16 articles, 55 norms) and compared with the decision on the commission for appeals: 3 candidates (BIH-2991 to 2993); pay law 12/25 filed as MH-2078
 - 2026-12-25 · MH-2060 · FBiH law on catering (32/09) and Hercegovačko-neretvanski kanton law on catering (12/17, transcribed from the gazette's scan) ingested; new legal domain 'Trade, catering and tourism'. Working hours compared with the public order laws of HNK and Kanton 10: no conflict with those. One candidate between the two catering laws, BIH-2990 (semantic; the other techniques: MH-2076). 25 norms (working hours only; the rest: MH-2075). Certification: MH-2077.
 - 2026-12-25 · MH-2067 · Norms of the FBiH Zakon o tržištu vrijednosnih papira, part 1 (čl. 1–131, čl. 132 deleted): 536 norms, no unread or ambiguous unit; conventions for securities market laws and notes on the act (five references that do not fit as printed).
 - 2026-12-25 · MH-2071 · Norms of the Covenant on Civil and Political Rights (238), the European Convention (189) and Protocols 1, 4, 7, 12 and 16 (16, 20, 29, 20, 25): 530 new norms, every paragraph and item covered; conventions for human rights treaties; candidate searches filed (MH-2084, MH-2085)

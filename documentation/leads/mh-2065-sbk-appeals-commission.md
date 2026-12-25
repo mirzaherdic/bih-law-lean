@@ -1,7 +1,7 @@
 # SBK: the Government's commission for second-instance administrative decisions (7/26): what was compared (MH-2065)
 
-Act: `corpus/canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje` (11 articles, 22 norms). "The decision" below is this act. No candidate was recorded: what looks like a clash rests
-on two acts that are not in `corpus/` yet (first section). Everything else was read and dropped, with the reason.
+Act: `corpus/canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje` (11 articles, 22 norms). "The decision" below is this act. No candidate was recorded: what looked like a clash rested
+on two acts that were not in `corpus/` then (first section). Everything else was read and dropped, with the reason.
 
 ## Leads that wait for a text
 
@@ -13,7 +13,7 @@ force as they say, but not before they are published in the canton's gazette. Fo
 - Doubt: whether a decision that sets up a commission is a 'propis'. For it: it is general, gives powers over parties' appeals and ends earlier decisions.
 - Doubt: the 2003 decision had set up the same Commission, so in those days parties had a commission on either reading; what changes is its fee and composition rules.
 
-**2. The fees, against the Uredba on working bodies (MH-2073).** The decision names the Uredba (4/26) as its legal basis (čl. 4 st. 4 and čl. 10). Points to compare once it is ingested:
+**2. The fees, against the Uredba on working bodies.** *Done in MH-2073: BIH-2991 to 2993, `mh-2073-sbk-working-bodies-fees.md`; what follows is the lead as it stood.* The decision names the Uredba (4/26) as its legal basis (čl. 4 st. 4 and čl. 10). Points to compare once it is ingested:
 
 - Secretary: 45 KM a case (decision čl. 8 st. 3); the Uredba (čl. 10 st. 7) gives secretaries of permanent bodies 50 % of a member's fee, which is 50 KM where a member gets 100 KM.
 - Members: 100 KM a case (čl. 8 st. 2); the Uredba (čl. 10 st. 1) gives a monthly fee of up to 320 KM, so four cases in a month pass it. Doubt: its st. 2 lets a body set up 'u skladu sa posebnim propisom' be paid per case, with no cap; whether this Commission is one depends on the Zakon o Vladi, not read.

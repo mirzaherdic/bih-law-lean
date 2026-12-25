@@ -302,3 +302,4 @@ Every section of the source records in this directory and the files that hold it
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `state--human-rights` |
 | Hercegovačko-neretvanski kanton: law on catering (MH-2060) | `canton-hercegovacko-neretvanski` |
 | Law on catering (MH-2060) | `fbih--business` |
+| SBK: decree on working bodies and their fees (MH-2073) | `canton-srednjobosanski` |

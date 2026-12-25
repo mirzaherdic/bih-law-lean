@@ -349,4 +349,17 @@ Recipe: `scripts/corpus/sbk_appeals_commission.py`. Searched on 2026-12-25.
   and for inspectors (čl. 89), none for a ministry's own decisions. To check against 5/98 when the gazette office supplies it.
 - **Constitution of the canton** (`https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-hr.pdf`, SHA-256 `b985751c…01cc6`, Croatian): searched for 'žalb', 'priziv' and 'drugostup'; no hit. Not ingested.
 - **To request from the Government's gazette office**: 5/98, 10/01, 15/01, 5/03, 14/03.
-- **Found in MH-2065, not ingested yet**: the Uredba on working bodies and their fees, 4/26 of 18. 3. 2026, Bosnian text pp. 1537–1540 (`https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf`, SHA-256 `b02b475a…d6eb23`; MH-2073). The Constitution file above also holds a consolidated text after the amendments (MH-2074).
+- **Found in MH-2065, not ingested yet**: the Constitution file above also holds a consolidated text after the amendments (MH-2074). The Uredba on working bodies found then is in the next section.
+
+## SBK: decree on working bodies and their fees (MH-2073)
+
+Recipe: `scripts/corpus/sbk_working_bodies.py`. Searched on 2026-12-25.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela … | 4/26 (18. 3. 2026, item 305, pp. 1537–1540) | **Ingested**, Bosnian edition, as published |
+| The decision of 2005 it replaces | 3/05, 12/05; ended by 4/26 item 366 (p. 1606) | Not ingested, not looked for |
+| Zakon o platama i naknadama u organima vlasti (its basis, čl. 38) | 12/25 (26. 11. 2025) | Not ingested yet: MH-2078 |
+
+- **4/26**: the whole issue, `https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf` (SHA-256 `b02b475a…d6eb23`), 436 pages with a text layer; the decree is on 0-based pages 286 to 289.
+- **Amendment check**: the text of all eleven issues 5/26 to 15/26 was searched for the title and for '4/26'; they cite the decree, none amends it. The file of 14/26 is named only `images/NOVINE/Binder1.pdf`.

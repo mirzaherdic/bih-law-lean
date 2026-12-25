@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1232** · Rejected: **612**
+Certified: **883** (cross-checked: **883**) · Candidates: **1235** · Rejected: **612**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -28804,6 +28804,17 @@ Who: the municipal or city administrative body competent for catering, 'nadležn
 - **Canton Hercegovačko-neretvanski**, Zakon o ugostiteljskoj djelatnosti, čl. 9 st. 2 (Službene novine Hercegovačko-neretvanskog kantona 12/17) [source](https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf)
   > Nadležni organ može najduže za 2 sata odlukom produžiti propisano radno vrijeme ugostiteljskih objekata iz stava 1. tačka a) ovog člana.
 
+### BIH-2992 · Fee of a member of the Srednjobosanski kanton Commission for appeals in a month with four or more completed cases: at most 320 KM a month (decree on working bodies 4/26 čl. 10 st. 1) vs 100 KM for each case (decision on the Commission 7/26 čl. 8 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Witness: in one month the Commission holds a session, the member attends it, and four cases are completed. The decision gives the member 400 KM; the decree allows 320 KM. **Main doubt, which decides the finding**: čl. 10 st. 2 of the decree says 'Izuzetno, za stalno radno tijelo Vlade osnovano u skladu sa posebnim propisom naknada za rad ostvaruje se po završenom predmetu', with no ceiling. If the Commission is such a body, nothing collides. Against that: čl. 3 item 1 keeps apart the bodies set up 'u skladu sa Zakonom o Vladi', among them those that make decisions in administrative procedure, and those set up 'u skladu s posebnim zakonima', and the decision cites the Zakon o Vladi (čl. 30, čl. 17 st. 1 item g), not a special law. For it: only a body that decides cases can be paid per case, and the FBiH law on administrative procedure (čl. 224 st. 1), which calls for such a body, may count as the special regulation. The Zakon o Vladi (5/03, 14/03) has no official text online. Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.
+
+- **Canton Srednjobosanski**, Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe, čl. 10 st. 1 (Službene novine Srednjobosanskog kantona 4/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf)
+  > Član stalnog radnog tijela Vlade ostvaruje pravo na mjesečnu naknadu za rad u visini do 320 KM
+- **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 8 st. 2 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
+  > Predsjednik i članovi Komisije za rad u Komisiji imaju pravo na naknadu u neto iznosu od po 100 KM za svakog člana, po urađenom predmetu.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -34754,6 +34765,28 @@ Found in MH-2059. Who: a private person who let premises for prostitution in Kan
   > Ako poslije izvršenja ovog krivičnog djela zakon predviđa lakšu kaznu, krivac treba da se koristi time.
 - **BiH (state)**, Konvencija za zaštitu ljudskih prava i osnovnih sloboda, čl. 7 st. 1 (Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation) [source](https://www.echr.coe.int/documents/d/echr/Convention_BOS)
   > Isto tako, izrečena kazna neće biti teža od one koja se primjenjivala u vrijeme izvršenja krivičnog djela.
+
+### BIH-2991 · Fee of the secretary of the Srednjobosanski kanton Commission for appeals: 50 % of a member's fee, which is 50 KM a case (decree on working bodies 4/26 čl. 10 st. 7) vs 45 KM a case (decision on the Commission 7/26 čl. 8 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Witness: the Commission completes one case; its secretary is to be paid. A member gets 100 KM net for it (decision čl. 8 st. 2), so the decree gives the secretary 50 KM, the decision 45 KM. Whoever pays cannot pay both amounts as the fee for that case. The Commission is a permanent working body of the Government: čl. 3 item 1 of the decree names commissions set up 'radi … donošenja rješenja u upravnom postupku', and the decision cites čl. 4 st. 4 and čl. 10 of the decree as its basis (meta.json). The percentage applies whether the member is paid monthly or per case (čl. 10 st. 1, 2). Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Other doubt: the decree does not say 'neto'; half of a net fee is read as a net fee. The difference is 5 KM a case. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.
+
+- **Canton Srednjobosanski**, Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe, čl. 10 st. 7 (Službene novine Srednjobosanskog kantona 4/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf)
+  > Sekretarima stalnih radnih tijela, odnosno licima koja vrše poslove stručne i administrativno-tehničke poslove za potrebe radnog tijela pripada pravo na naknadu u visini od 50 % od visine naknade za člana radnog tijela.
+- **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 8 st. 3 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
+  > Sekretar Komisije za rad u Komisiji ima pravo na naknadu u neto iznosu od 45 KM po urađenom predmetu.
+
+### BIH-2993 · Who pays the fee of a member of the Srednjobosanski kanton Commission for appeals who was proposed by another body: the body that proposed the member (decree on working bodies 4/26 čl. 11 st. 1 b) vs the body the member comes from (decision on the Commission 7/26 čl. 8 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Witness: a civil servant of ministry A is appointed to the Commission on the proposal of the head of ministry B. The decree has the fee paid from B's funds, the decision from A's. The fee is paid once. The Commission was set up by a decision of the Government, so čl. 11 st. 1 b) applies and not a), which is for bodies set up by the Government's rules of procedure. The decree lets the prime minister or the heads of bodies propose members (čl. 4 st. 4) and does not say that a head may propose only the body's own staff. Doubts: (1) usually a head proposes people of the same body, and then both texts name one payer; (2) čl. 11 st. 1 b) speaks of bodies set up 'na prijedlog premijera … ili na prijedlog rukovodioca resornog kantonalnog organa'; the text of the decision does not say on whose proposal it was made; (3) where the prime minister proposed the member, it is unclear which body's funds are meant. Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.
+
+- **Canton Srednjobosanski**, Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe, čl. 11 st. 1 tač. b (Službene novine Srednjobosanskog kantona 4/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf)
+  > iz sredstava organa državne službe ili službe na čiji je prijedlog lice imenovano za člana radnog tijela
+- **Canton Srednjobosanski**, Odluka o osnivanju Komisije za drugostepeno upravno rješavanje, čl. 8 st. 4 (Službene novine Srednjobosanskog kantona 7/26) [source](https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf)
+  > Naknade članovima Komisije isplaćivat će se iz sredstava kantonalnog organa državne službe iz kojeg je član Komisije.
 
 ## Rejected candidates
 

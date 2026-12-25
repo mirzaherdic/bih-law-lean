@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2992",
+  "title": "Fee of a member of the Srednjobosanski kanton Commission for appeals in a month with four or more completed cases: at most 320 KM a month (decree on working bodies 4/26 čl. 10 st. 1) vs 100 KM for each case (decision on the Commission 7/26 čl. 8 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+      "article": "čl. 10 st. 1",
+      "quote": "Član stalnog radnog tijela Vlade ostvaruje pravo na mjesečnu naknadu za rad u visini do 320 KM"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Odluka o osnivanju Komisije za drugostepeno upravno rješavanje",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf",
+      "article": "čl. 8 st. 2",
+      "quote": "Predsjednik i članovi Komisije za rad u Komisiji imaju pravo na naknadu u neto iznosu od po 100 KM za svakog člana, po urađenom predmetu."
+    }
+  ],
+  "explanation": "Witness: in one month the Commission holds a session, the member attends it, and four cases are completed. The decision gives the member 400 KM; the decree allows 320 KM. **Main doubt, which decides the finding**: čl. 10 st. 2 of the decree says 'Izuzetno, za stalno radno tijelo Vlade osnovano u skladu sa posebnim propisom naknada za rad ostvaruje se po završenom predmetu', with no ceiling. If the Commission is such a body, nothing collides. Against that: čl. 3 item 1 keeps apart the bodies set up 'u skladu sa Zakonom o Vladi', among them those that make decisions in administrative procedure, and those set up 'u skladu s posebnim zakonima', and the decision cites the Zakon o Vladi (čl. 30, čl. 17 st. 1 item g), not a special law. For it: only a body that decides cases can be paid per case, and the FBiH law on administrative procedure (čl. 224 st. 1), which calls for such a body, may count as the special regulation. The Zakon o Vladi (5/03, 14/03) has no official text online. Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.",
+  "found_in": "MH-2073",
+  "found_at": "2026-12-25"
+}

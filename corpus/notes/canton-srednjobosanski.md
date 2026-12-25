@@ -319,4 +319,14 @@ Act: `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno
 - **It is a Government decision.** The FBiH law (čl. 224 st. 1) wants the body 'određen zakonom kantona'; the cantonal law it rests on, Zakon o Vladi čl. 17 st. 1 tač. g), was not read.
 - **Norms (MH-2065)**: 22, every paragraph linked. Fees per completed case are `fee_km_per_case`. Unnumbered paragraphs are further norms on the article (`#cl-7`, `#cl-7.2`).
 - **Inspectors of the Kantonalna uprava za inspekcijske poslove** have no minister, so ZOOU čl. 126 st. 2 tač. 2 names nobody for them; where no special law does, the Commission hears the appeal.
-- **What was compared, and what waits** for the Uredba 4/26 (MH-2073) and the canton's Constitution (MH-2074): `documentation/leads/mh-2065-sbk-appeals-commission.md`.
+- **What was compared, and what waits** for the canton's Constitution (MH-2074): `documentation/leads/mh-2065-sbk-appeals-commission.md`; the fees against the decree 4/26: next section.
+
+## Uredba on working bodies and the fees for work in them (MH-2073)
+
+Act: `canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela` (4/26, in force 19. 3. 2026; 55 norms)
+
+- **Which fee rule applies** goes by the kind of body: permanent or occasional, of the Government or of a cantonal body (čl. 3, 10). A permanent body of the Government set up under a special regulation is paid per case, without a ceiling (čl. 10 st. 2).
+- **It replaces the decision of 2005** (3/05, 12/05), ended by 4/26 item 366; the budget execution law for 2026 čl. 21 st. 10 still names that one.
+- **Pay law 12/25 čl. 38** is its basis and is not in the corpus (MH-2078): read it before settling who sets a commission's fee.
+- **Norms**: ceilings are `amount_max_km` with `interval_months`; the secretary's half is `percent_of_member_fee`. The second paragraph of čl. 11 st. (2) has no number: its norm is on st. 2.
+- **Compared** with the commission for appeals: BIH-2991 to 2993, `documentation/leads/mh-2073-sbk-working-bodies-fees.md`.

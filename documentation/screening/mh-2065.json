@@ -28,14 +28,19 @@
     ]
    },
    {
-    "state": "deferred",
+    "state": "found",
     "provisions": [
      "čl. 8 st. 2–4"
     ],
-    "note": "Fees and their payer against the Uredba on working bodies (4/26), not in corpus/; also čl. 21 st. 10 of the budget execution law for 2026, which refers to the Government's rules on such fees.",
-    "issue": "MH-2073",
+    "note": "Fees and their payer against the Uredba on working bodies (4/26), deferred here and done in MH-2073 when the Uredba was ingested; also čl. 21 st. 10 of the budget execution law for 2026. See mh-2073.json.",
     "evidence": [
-     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+     "documentation/leads/mh-2065-sbk-appeals-commission.md",
+     "documentation/leads/mh-2073-sbk-working-bodies-fees.md"
+    ],
+    "related": [
+     "BIH-2991",
+     "BIH-2992",
+     "BIH-2993"
     ]
    },
    {
@@ -61,7 +66,7 @@
    {
     "state": "not_applicable",
     "provisions": [],
-    "note": "The numbers (three members, four years, more than five years of experience, 100 and 45 KM a case, 30 days) each stand alone: no two provisions of the act measure the same thing. The fees against the Uredba 4/26 are deferred under semantic (MH-2073)."
+    "note": "The numbers (three members, four years, more than five years of experience, 100 and 45 KM a case, 30 days) each stand alone: no two provisions of the act measure the same thing. The fees against the Uredba 4/26: semantic (done in MH-2073)."
    }
   ],
   "dead_rule": [

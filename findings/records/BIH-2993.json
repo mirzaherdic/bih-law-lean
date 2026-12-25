@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2993",
+  "title": "Who pays the fee of a member of the Srednjobosanski kanton Commission for appeals who was proposed by another body: the body that proposed the member (decree on working bodies 4/26 čl. 11 st. 1 b) vs the body the member comes from (decision on the Commission 7/26 čl. 8 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+      "article": "čl. 11 st. 1 tač. b",
+      "quote": "iz sredstava organa državne službe ili službe na čiji je prijedlog lice imenovano za člana radnog tijela"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Odluka o osnivanju Komisije za drugostepeno upravno rješavanje",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf",
+      "article": "čl. 8 st. 4",
+      "quote": "Naknade članovima Komisije isplaćivat će se iz sredstava kantonalnog organa državne službe iz kojeg je član Komisije."
+    }
+  ],
+  "explanation": "Witness: a civil servant of ministry A is appointed to the Commission on the proposal of the head of ministry B. The decree has the fee paid from B's funds, the decision from A's. The fee is paid once. The Commission was set up by a decision of the Government, so čl. 11 st. 1 b) applies and not a), which is for bodies set up by the Government's rules of procedure. The decree lets the prime minister or the heads of bodies propose members (čl. 4 st. 4) and does not say that a head may propose only the body's own staff. Doubts: (1) usually a head proposes people of the same body, and then both texts name one payer; (2) čl. 11 st. 1 b) speaks of bodies set up 'na prijedlog premijera … ili na prijedlog rukovodioca resornog kantonalnog organa'; the text of the decision does not say on whose proposal it was made; (3) where the prime minister proposed the member, it is unclear which body's funds are meant. Priority is open. Both are bylaws of the same Government. The decision is later (in force 21 May 2026; the decree 19 March 2026) and about one commission, which speaks for it. Against it: the decree is the general rule for such founding acts, and says that they must hold a clause on the fee 'u skladu sa ovom Uredbom' (čl. 6) and be brought into line with it (čl. 14, for acts that existed then). Its list of commissions it does not reach (čl. 13 st. 2) leaves this one out. The scope 'law_vs_bylaw' is used as for other pairs of bylaws. **Do not certify before the canton's pay law (12/25) is in corpus/**: the decree rests on its čl. 38, which was not read as evidence here and may say who sets the amount for a single commission. Record: documentation/leads/mh-2073-sbk-working-bodies-fees.md.",
+  "found_in": "MH-2073",
+  "found_at": "2026-12-25"
+}
