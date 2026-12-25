@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1411 · Cross-check of BIH-1532 and BIH-1533 (Kanton 10 labour law against the FBiH law on representativeness): both certified, conditional on the open term of K10 čl. 1, which the blind modules had decided and now leave open
 - 2026-12-25 · MH-1410 · Cross-check of BIH-1520, BIH-1526, BIH-1527 (sick pay under the pay laws of Bosansko-podrinjski kanton and Županija Posavska vs the FBiH health insurance law): all certified.
 - 2026-12-25 · MH-1409 · Cross-check of BIH-1528, 1529, 1530, 1531 (Kanton 10 labour law vs FBiH law on representativeness): all four certified, conditional on the open term of K10 čl. 1 (whether the federal special law is a 'drugi zakon'); the blind modules lacked that term and were corrected after the comparison
 - 2026-12-25 · MH-1408 · BIH-1967 to 1971 proved once (local communities in Unsko-sanski and Zapadnohercegovački kanton vs 49/06: legal personality, entrusted tasks, election procedure, organs). BIH-1968 narrowed to 'stručni poslovi'; BIH-1970 and 1971 no longer rest on a closed list; BIH-1971 no longer cites USK čl. 47 st. 2. BIH-1964, 1965, 1972, 1973 left to a follow-up certify issue (cap of five).
