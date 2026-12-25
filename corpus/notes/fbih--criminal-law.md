@@ -106,7 +106,8 @@ Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
   - **Wrong references kept as published**: čl. 56 (čl. 53), čl. 75 st. 5 (čl. 65), čl. 77 st. 4 (čl. 66 st. 5), čl. 382b st. 10 (čl. 113, 114),
     čl. 44 st. 6 (čl. 47 with the heading of čl. 48), čl. 52 st. 2 (čl. 50 for the limits of čl. 51), čl. 54 st. 3–5 (items of st. 2 by their letters before 42/10).
   - **General part searched** (MH-1305): candidates and dropped pairs in `documentation/leads/mh-1305-criminal-law-general-part.md`. Chapter XIV is special for legal persons (čl. 14 st. 3).
-  - **Leads of čl. 149–224 (MH-1302), not findings** (a year count without a bound: čl. 43 st. 1, 30 days to 20 years). Search: MH-1311.
+  - **Leads of čl. 149–224 (MH-1302), not findings** (a year count without a bound: čl. 43 st. 1, 30 days to 20 years). Search: MH-1311, done: outcome of
+    each in `documentation/leads/mh-1311-criminal-code-149-224.md`.
     - čl. 166a st. 1: gender-based killing of a woman is punished 'kaznom zatvora od deset godina', without 'najmanje' (so 58/25 čl. 26), or long-term prison; čl. 166
       st. 1 (any killing) has at least five years, st. 2 (cruel, out of hatred, of a close person) at least ten. Read literally, no term between 10 and 21 years.
     - čl. 210c st. 3 (a child under 15, by force) at least three years; čl. 203 st. 5 (rape by force of a child older than 15) five to 15 years.

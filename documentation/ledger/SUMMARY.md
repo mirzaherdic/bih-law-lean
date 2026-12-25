@@ -14,7 +14,7 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 11 | 30 | 117 | 210 | 0 | 0 | 0 | 245 | 368 |
 | finite_case | 8 | 30 | 165 | 129 | 4 | 27 | 225 | 25 | 332 |
-| threshold_grid | 9 | 30 | 171 | 118 | 40 | 76 | 161 | 8 | 328 |
+| threshold_grid | 9 | 30 | 171 | 117 | 41 | 76 | 161 | 8 | 327 |
 | dead_rule | 13 | 30 | 43 | 258 | 0 | 0 | 12 | 257 | 344 |
 | impossible_duty | 13 | 30 | 43 | 262 | 0 | 0 | 12 | 253 | 348 |
 | definition_defect | 12 | 0 | 68 | 49 | 0 | 0 | 63 | 421 | 129 |
@@ -36,7 +36,7 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 | health | 17 | 8 | 75 | 161 | 4 | 22 | 76 | 157 | 261 |
 | internal-affairs | 12 | 0 | 20 | 130 | 15 | 12 | 72 | 39 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 484 | 475 | 12 | 87 | 493 | 707 | 1021 |
+| other | 22 | 40 | 484 | 474 | 13 | 87 | 493 | 707 | 1020 |
 | pensions | 0 | 0 | 16 | 40 | 0 | 4 | 11 | 9 | 56 |
 | procurement | 0 | 0 | 61 | 138 | 0 | 7 | 26 | 48 | 199 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -58,7 +58,7 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 | canton-unsko-sanski | 0 | 0 | 9 | 106 | 1 | 11 | 25 | 28 | 115 |
 | canton-zapadnohercegovacki | 21 | 0 | 30 | 56 | 2 | 23 | 77 | 131 | 107 |
 | canton-zenicko-dobojski | 0 | 0 | 11 | 37 | 3 | 8 | 30 | 71 | 48 |
-| fbih | 34 | 88 | 375 | 416 | 11 | 64 | 278 | 364 | 913 |
+| fbih | 34 | 88 | 375 | 415 | 12 | 64 | 278 | 364 | 912 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 40 | 217 | 369 | 0 | 32 | 214 | 339 | 655 |
 
@@ -274,7 +274,7 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | stale | partial | partial | not_applicable | pending |
+| `fbih/krivicni-zakon-federacije-bosne-i-hercegovine` | partial | partial | limited | partial | partial | stale | partial | partial | not_applicable | pending |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/odluka-o-cijeni-maticnih-knjiga-i-izvoda` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
@@ -677,6 +677,7 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 - `documentation/screening/mh-1301.json (MH-1301)`
 - `documentation/screening/mh-1305.json (MH-1305)`
 - `documentation/screening/mh-1306.json (MH-1306)`
+- `documentation/screening/mh-1311.json (MH-1311)`
 - `documentation/screening/mh-1329.json (MH-1329)`
 - `documentation/screening/mh-1331.json (MH-1331)`
 - `documentation/screening/mh-1367.json (MH-1367)`
@@ -834,4 +835,4 @@ Acts: 613 (583 with extracted norms). Techniques: 10. Pairs: 6130.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1561.
+Findings named by `searched` entries (new or related): 1579.

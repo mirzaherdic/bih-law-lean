@@ -394,6 +394,10 @@ class Mh548(unittest.TestCase):
         self.assertEqual(run.counted_endpoint("roditelj/skrbnik polaznika mlađeg od "), "lt")
         self.assertEqual(run.counted_endpoint("ugovor polaznika starijeg od "), "gt")
         self.assertEqual(run.counted_endpoint("polaznika ne starijeg od "), "le")
+        self.assertEqual(run.counted_endpoint("s djetetom mlađim od "), "lt")  # MH-1311
+        self.assertEqual(run.counted_endpoint("s djetetom starijim od "), "gt")
+        self.assertEqual(run.counted_endpoint("prema djetetu starijem od "), "gt")
+        self.assertEqual(run.counted_endpoint("djetetu mlađem od "), "lt")
         self.assertEqual(run.counted_endpoint("polaznika od "), "ge")
 
     def test_numbered_items(self):
@@ -998,6 +1002,12 @@ class Answers(unittest.TestCase):
         ("bih-zospi-26", "čl. 26 st. 2 tač. e", "čl. 26 st. 5"): "MH-1278: a request for an analysis nobody holds; the same facts as BIH-2107, not recorded apart",
         ("bih-zospi-26", "čl. 26 st. 2 tač. e", "čl. 26 st. 6 tač. d"): "MH-1278: abuse by requests that are none: a rare case, named in the leads file, not recorded",
         ("bih-zospi-26", "čl. 26 st. 5", "čl. 26 st. 6 tač. d"): "MH-1278: abuse by requests for information nobody holds: a rare case, named in the leads file, not recorded",
+        ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210c st. 1"): "MH-1311: a child under 15 cannot consent (čl. 203 st. 7), so čl. 210c is the special rule by age",
+        ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210c st. 2"): "MH-1311: a child under 15 cannot consent (čl. 203 st. 7), so čl. 210c is the special rule by age",
+        ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 222a st. 2"): "MH-1311: čl. 203 st. 4 and 210c st. 2 displace st. 1 for a relative; recorded against those",
+        ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 1"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
+        ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 2"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
+        ("fbih-kz-dijete-sila", "čl. 203 st. 5", "čl. 210c st. 1"): "MH-1311: čl. 210c st. 3 displaces st. 1 where there is force; recorded against st. 3",
     }
 
     def test_no_new_candidates(self):

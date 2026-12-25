@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2236",
+  "title": "FBiH Krivični zakon: kidnapping that lasts over 30 days or ends in death, six months to five years (čl. 180 st. 1) vs two to eight years, or at least five (čl. 179 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 180 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ko drugog protupravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 179 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ako je protupravno lišenje slobode trajalo duže od trideset dana … učinitelj će se kazniti kaznom zatvora od dvije do osam godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 179 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Ako je zbog krivičnog djela iz stava 1. ovog člana osoba kojoj je protupravno lišena slobode izgubila život, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+    }
+  ],
+  "explanation": "Someone locks up an adult for 40 days to force their family to pay. Čl. 180 st. 1 (deprivation of liberty to coerce) sets six months to five years, čl. 179 st. 2 (over 30 days, cruelly or with grave consequences) two to eight. One year is allowed by čl. 180 and forbidden by čl. 179; seven the reverse. If the victim dies, čl. 179 st. 3 has at least five years and čl. 180 no form of its own, so the heavier purpose carries the lower punishment. The conditions cross: čl. 180 adds the purpose, čl. 179 st. 2 and 3 the length and the outcome. The schedule fbih-kz-sloboda proves it (genuine_c179_2_c180_1, genuine_c179_3_c180_1). Doubt: čl. 180 is special against the basic form of čl. 179 st. 1 and may be taken to displace the whole article; then a death would have to be punished in concurrence with čl. 168 or 166. A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out, the witness having no mitigating ground. First objection, concurrence (čl. 54): if a court saw two offences, each range would bound its own sentence and nothing would collide. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+  "found_in": "MH-1311",
+  "found_at": "2026-12-24"
+}

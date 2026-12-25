@@ -2365,6 +2365,1294 @@
       }
     },
     {
+      "schedule": "fbih-kz-dijete-sila",
+      "pair": [
+        "čl. 203 st. 3",
+        "čl. 210c st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "force": true,
+          "weapon": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijeteSila",
+        "theorem": "BihLaw.Discovery.FbihKzDijeteSila.settled_c203_3_c210c_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: čl. 203 st. 3 and čl. 210c st. 3 both apply at dob djeteta = 0 godina (force = true, weapon = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugu osobu upotrebom sile ili prijetnje da će izravno napasti na njezin život ili tijelo ili na život ili tijelo njoj bliske osobe prisili na spolni odnošaj ili s njim izjednačenu spolnu radnju, na spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samom sobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je djelo iz stava (1) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete-sila: at dob djeteta = 0 godina (force = true, weapon = false) both čl. 203 st. 3 and čl. 210c st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 210c st. 3 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter. 'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name. Not modelled: čl. 210c st. 4 (the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete-sila",
+      "pair": [
+        "čl. 210c st. 1",
+        "čl. 210c st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "force": true,
+          "weapon": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijeteSila",
+        "theorem": "BihLaw.Discovery.FbihKzDijeteSila.settled_c210c_1_c210c_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: čl. 210c st. 1 and čl. 210c st. 3 both apply at dob djeteta = 0 godina (force = true, weapon = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je djelo iz stava (1) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete-sila: at dob djeteta = 0 godina (force = true, weapon = false) both čl. 210c st. 1 and čl. 210c st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 210c st. 3 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter. 'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name. Not modelled: čl. 210c st. 4 (the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete-sila",
+      "pair": [
+        "čl. 203 st. 3",
+        "čl. 203 st. 5"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "force": true,
+          "weapon": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijeteSila",
+        "theorem": "BihLaw.Discovery.FbihKzDijeteSila.settled_c203_3_c203_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: čl. 203 st. 3 and čl. 203 st. 5 both apply at dob djeteta = 0 godina (force = true, weapon = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugu osobu upotrebom sile ili prijetnje da će izravno napasti na njezin život ili tijelo ili na život ili tijelo njoj bliske osobe prisili na spolni odnošaj ili s njim izjednačenu spolnu radnju, na spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samom sobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 5",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (3) ovog člana učini pod okolnostima iz stava (4) ovog člana, kaznit će se kaznom zatvora od pet do 15 godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete-sila: at dob djeteta = 0 godina (force = true, weapon = true) both čl. 203 st. 3 and čl. 203 st. 5 apply and fix different outcomes. Priority: settled by lex specialis (čl. 203 st. 5 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter. 'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name. Not modelled: čl. 210c st. 4 (the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete-sila",
+      "pair": [
+        "čl. 203 st. 5",
+        "čl. 210c st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "force": true,
+          "weapon": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijeteSila",
+        "theorem": "BihLaw.Discovery.FbihKzDijeteSila.genuine_c203_5_c210c_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: čl. 203 st. 5 and čl. 210c st. 1 both apply at dob djeteta = 0 godina (force = true, weapon = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 5",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (3) ovog člana učini pod okolnostima iz stava (4) ovog člana, kaznit će se kaznom zatvora od pet do 15 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete-sila: at dob djeteta = 0 godina (force = true, weapon = true) both čl. 203 st. 5 and čl. 210c st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter. 'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name. Not modelled: čl. 210c st. 4 (the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete-sila",
+      "pair": [
+        "čl. 203 st. 5",
+        "čl. 210c st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "force": true,
+          "weapon": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijeteSila",
+        "theorem": "BihLaw.Discovery.FbihKzDijeteSila.genuine_c203_5_c210c_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2220",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: čl. 203 st. 5 and čl. 210c st. 3 both apply at dob djeteta = 0 godina (force = true, weapon = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 5",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (3) ovog člana učini pod okolnostima iz stava (4) ovog člana, kaznit će se kaznom zatvora od pet do 15 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je djelo iz stava (1) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete-sila: at dob djeteta = 0 godina (force = true, weapon = true) both čl. 203 st. 5 and čl. 210c st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter. 'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name. Not modelled: čl. 210c st. 4 (the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 210c st. 1",
+        "čl. 210c st. 2"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "nonconsent": false,
+          "trusted": true,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.settled_c210c_1_c210c_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 210c st. 1 and čl. 210c st. 2 both apply at dob djeteta = 0 godina (nonconsent = false, trusted = true, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od tri do 12 godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 0 godina (nonconsent = false, trusted = true, weakness = false, incest = false) both čl. 210c st. 1 and čl. 210c st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 210c st. 2 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 210c st. 2",
+        "čl. 222a st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "nonconsent": false,
+          "trusted": true,
+          "weakness": false,
+          "incest": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c210c_2_c222a_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2223",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 210c st. 2 and čl. 222a st. 2 both apply at dob djeteta = 0 godina (nonconsent = false, trusted = true, weakness = false, incest = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od tri do 12 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 222a st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko djelo iz stava (1) ovog člana učini s djetetom, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 0 godina (nonconsent = false, trusted = true, weakness = false, incest = true) both čl. 210c st. 2 and čl. 222a st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 210c st. 1"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_1_c210c_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 210c st. 1 both apply at dob djeteta = 0 godina (nonconsent = true, trusted = false, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 0 godina (nonconsent = true, trusted = false, weakness = false, incest = false) both čl. 203 st. 1 and čl. 210c st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 203 st. 4"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.settled_c203_1_c203_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 203 st. 4 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = false, incest = false) both čl. 203 st. 1 and čl. 203 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 203 st. 4 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 222a st. 2"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": false,
+          "incest": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_1_c222a_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 222a st. 2 both apply at dob djeteta = 0 godina (nonconsent = true, trusted = false, weakness = false, incest = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 222a st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko djelo iz stava (1) ovog člana učini s djetetom, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 0 godina (nonconsent = true, trusted = false, weakness = false, incest = true) both čl. 203 st. 1 and čl. 222a st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 4",
+        "čl. 222a st. 2"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": false,
+          "incest": true
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_4_c222a_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2223",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 4 and čl. 222a st. 2 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = false, incest = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 222a st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko djelo iz stava (1) ovog člana učini s djetetom, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = false, incest = true) both čl. 203 st. 4 and čl. 222a st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 210d st. 2"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": true,
+          "incest": false
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_1_c210d_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 210d st. 2 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = true, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210d st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = true, incest = false) both čl. 203 st. 1 and čl. 210d st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 4",
+        "čl. 210d st. 2"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "nonconsent": true,
+          "trusted": false,
+          "weakness": true,
+          "incest": false
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_4_c210d_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2221",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 4 and čl. 210d st. 2 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = true, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210d st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = false, weakness = true, incest = false) both čl. 203 st. 4 and čl. 210d st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 210c st. 2"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "nonconsent": true,
+          "trusted": true,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_1_c210c_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 210c st. 2 both apply at dob djeteta = 0 godina (nonconsent = true, trusted = true, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210c st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od tri do 12 godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 0 godina (nonconsent = true, trusted = true, weakness = false, incest = false) both čl. 203 st. 1 and čl. 210c st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 1",
+        "čl. 210d st. 1"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "nonconsent": true,
+          "trusted": true,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_1_c210d_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 1 and čl. 210d st. 1 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = true, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210d st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba koja izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom koje je navršilo 15 godina koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = true, weakness = false, incest = false) both čl. 203 st. 1 and čl. 210d st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-dijete",
+      "pair": [
+        "čl. 203 st. 4",
+        "čl. 210d st. 1"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "nonconsent": true,
+          "trusted": true,
+          "weakness": false,
+          "incest": false
+        },
+        "point": [
+          16
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzDijete",
+        "theorem": "BihLaw.Discovery.FbihKzDijete.genuine_c203_4_c210d_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2221",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: čl. 203 st. 4 and čl. 210d st. 1 both apply at dob djeteta = 16 godina (nonconsent = true, trusted = true, weakness = false, incest = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 203 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 210d st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba koja izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom koje je navršilo 15 godina koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-dijete: at dob djeteta = 16 godina (nonconsent = true, trusted = true, weakness = false, incest = false) both čl. 203 st. 4 and čl. 210d st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used. 'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on. čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not. Not modelled: čl. 210c st. 9 (a difference between two ages (a measure against a measure)); čl. 210c st. 8 (the perpetrator's mistake about the age, not the age).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 1",
+        "čl. 179 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "coerce": false,
+          "death": false
+        },
+        "point": [
+          31
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.settled_c179_1_c179_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 1 and čl. 179 st. 2 both apply at trajanje lišenja slobode = 31 dan (coerce = false, death = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili ga na drugi način liši slobode kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je protupravno lišenje slobode trajalo duže od trideset dana ili je učinjeno na okrutan način ili je osobi kojoj je protupravno lišena slobode zbog toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinitelj će se kazniti kaznom zatvora od dvije do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 31 dan (coerce = false, death = false) both čl. 179 st. 1 and čl. 179 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 179 st. 2 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 1",
+        "čl. 179 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "coerce": false,
+          "death": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.settled_c179_1_c179_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 1 and čl. 179 st. 3 both apply at trajanje lišenja slobode = 0 dan (coerce = false, death = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili ga na drugi način liši slobode kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je zbog krivičnog djela iz stava 1. ovog člana osoba kojoj je protupravno lišena slobode izgubila život, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 0 dan (coerce = false, death = true) both čl. 179 st. 1 and čl. 179 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 179 st. 3 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 2",
+        "čl. 179 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "coerce": false,
+          "death": true
+        },
+        "point": [
+          31
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.genuine_c179_2_c179_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2236",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 2 and čl. 179 st. 3 both apply at trajanje lišenja slobode = 31 dan (coerce = false, death = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je protupravno lišenje slobode trajalo duže od trideset dana ili je učinjeno na okrutan način ili je osobi kojoj je protupravno lišena slobode zbog toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinitelj će se kazniti kaznom zatvora od dvije do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je zbog krivičnog djela iz stava 1. ovog člana osoba kojoj je protupravno lišena slobode izgubila život, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 31 dan (coerce = false, death = true) both čl. 179 st. 2 and čl. 179 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 1",
+        "čl. 180 st. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "coerce": true,
+          "death": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.settled_c179_1_c180_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 1 and čl. 180 st. 1 both apply at trajanje lišenja slobode = 0 dan (coerce = true, death = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili ga na drugi način liši slobode kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 180 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 0 dan (coerce = true, death = false) both čl. 179 st. 1 and čl. 180 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 180 st. 1 is strictly narrower): not a candidate. Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 2",
+        "čl. 180 st. 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "coerce": true,
+          "death": false
+        },
+        "point": [
+          31
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.genuine_c179_2_c180_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2236",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 2 and čl. 180 st. 1 both apply at trajanje lišenja slobode = 31 dan (coerce = true, death = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je protupravno lišenje slobode trajalo duže od trideset dana ili je učinjeno na okrutan način ili je osobi kojoj je protupravno lišena slobode zbog toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinitelj će se kazniti kaznom zatvora od dvije do osam godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 180 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 31 dan (coerce = true, death = false) both čl. 179 st. 2 and čl. 180 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-kz-sloboda",
+      "pair": [
+        "čl. 179 st. 3",
+        "čl. 180 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "coerce": true,
+          "death": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihKzSloboda",
+        "theorem": "BihLaw.Discovery.FbihKzSloboda.genuine_c179_3_c180_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2236",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Krivični zakon čl. 179 and 180: čl. 179 st. 3 and čl. 180 st. 1 both apply at trajanje lišenja slobode = 0 dan (coerce = true, death = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 179 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ako je zbog krivičnog djela iz stava 1. ovog člana osoba kojoj je protupravno lišena slobode izgubila život, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Krivični zakon Federacije Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+            "article": "čl. 180 st. 1",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+            "quote": "Ko drugog protupravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-kz-sloboda: at trajanje lišenja slobode = 0 dan (coerce = true, death = true) both čl. 179 st. 3 and čl. 180 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched. čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180. Not modelled: čl. 180 st. 2 (a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-naputak-sume-47",
       "pair": [
         "čl. 42",

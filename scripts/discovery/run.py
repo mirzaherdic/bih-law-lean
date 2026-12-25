@@ -88,6 +88,9 @@ may name a list item numbered '1)' (`čl. 73 st. 1 tač. 1`).
 MH-862: the genitive 'starijeg od' / 'mlađeg od' ('polaznika mlađeg od 18 godina') likewise; before, 'mlađeg od' was
 read as a bare 'od' (ge).
 
+MH-1311: so are the dative 'starijem od' / 'mlađem od' and the instrumental 'starijim od' / 'mlađim od' ('s djetetom
+mlađim od 15 godina').
+
 MH-764: a count with no endpoint word ('ima jednu nedovoljnu ocjenu') is the atom `["eq", m, 1, {"exact": "ima"}]`, the
 words just before the count; a band printed with a dash alone ('nosi 85-94 bodova') is `ge` and `le`.
 
@@ -527,8 +530,8 @@ def counted_endpoint(before: str) -> str | None:
     pats = [("ge", r"(^|\s)(najmanje|najkraće)$"),
             ("le", r"(^|\s)(najviše|najduže|najdulje)$"),  # MH-732: 'najduže 30 dana'
            
-            ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
-            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg|em|im)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg|em|im)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             # MH-971: a reached age: 'nije navršio tri godine starosti' is below three (inverted by 'nije' below)
             ("ge", r"(^|\s)(navrši|napuni)(o|la|lo|li)$"),

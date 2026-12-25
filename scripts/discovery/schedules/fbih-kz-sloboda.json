@@ -1,0 +1,143 @@
+{
+  "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+  "act": "Krivični zakon Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+  "version": "36/03 with the amendments to 58/25 applied here (no official consolidated text)",
+  "id": "fbih-kz-sloboda",
+  "module": "FbihKzSloboda",
+  "title": "FBiH Krivični zakon čl. 179 and 180: imprisonment for unlawful deprivation of liberty, by its length, purpose and outcome",
+  "situation": {
+    "name": "Deprivation",
+    "doc": "An unlawful deprivation of liberty of an adult by one private person, by its length in days, its purpose and whether the victim died of it."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje lišenja slobode",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 179 st. 2",
+        "quote": "trajalo duže od trideset dana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "coerce",
+      "kind": "bool",
+      "name": "cilj prisiljavanja",
+      "evidence": {
+        "article": "čl. 180 st. 1",
+        "quote": "s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi"
+      }
+    },
+    {
+      "field": "death",
+      "kind": "bool",
+      "name": "smrt osobe",
+      "evidence": {
+        "article": "čl. 179 st. 3",
+        "quote": "izgubila život"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Penalty",
+    "doc": "the range of imprisonment laid down for the act",
+    "values": [
+      {
+        "ctor": "upto3",
+        "label": "novčanom kaznom ili kaznom zatvora do tri godine"
+      },
+      {
+        "ctor": "p2_8",
+        "label": "od dvije do osam godina"
+      },
+      {
+        "ctor": "p5",
+        "label": "najmanje pet godina"
+      },
+      {
+        "ctor": "m6_5",
+        "label": "od šest mjeseci do pet godina"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every unlawful deprivation of liberty",
+    "evidence": {
+      "article": "čl. 179 st. 1",
+      "quote": "Ko drugog protupravno zatvori, drži zatvorena ili ga na drugi način liši slobode kretanja"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 179 st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-179-1",
+      "given": [],
+      "when": [],
+      "out": "upto3",
+      "evidence": "Ko drugog protupravno zatvori, drži zatvorena ili ga na drugi način liši slobode kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+    },
+    {
+      "cite": "čl. 179 st. 2",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-179-2",
+      "given": [],
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "p2_8",
+      "evidence": "Ako je protupravno lišenje slobode trajalo duže od trideset dana ili je učinjeno na okrutan način ili je osobi kojoj je protupravno lišena slobode zbog toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinitelj će se kazniti kaznom zatvora od dvije do osam godina."
+    },
+    {
+      "cite": "čl. 179 st. 3",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-179-3",
+      "given": [
+        [
+          "death",
+          true,
+          "izgubila život"
+        ]
+      ],
+      "when": [],
+      "out": "p5",
+      "evidence": "Ako je zbog krivičnog djela iz stava 1. ovog člana osoba kojoj je protupravno lišena slobode izgubila život, učinitelj će se kazniti kaznom zatvora najmanje pet godina."
+    },
+    {
+      "cite": "čl. 180 st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-180-1",
+      "given": [
+        [
+          "coerce",
+          true,
+          "s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi"
+        ]
+      ],
+      "when": [],
+      "out": "m6_5",
+      "evidence": "Ko drugog protupravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina"
+    }
+  ],
+  "readings": [
+    "Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched.",
+    "čl. 180 st. 1 adds the purpose of coercion to the act of čl. 179 st. 1, čl. 179 st. 2 and 3 add length and death: st. 1 of čl. 179 is narrower than none, and the other two cross with čl. 180."
+  ],
+  "outside": [
+    {
+      "article": "čl. 180 st. 2",
+      "quote": "Ko krivično djelo iz stava 1. ovog člana učini prema djetetu",
+      "status": "unsupported",
+      "why": "a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

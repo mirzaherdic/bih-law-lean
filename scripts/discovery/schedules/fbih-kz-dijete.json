@@ -1,0 +1,246 @@
+{
+  "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+  "act": "Krivični zakon Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+  "version": "36/03 with the amendments to 58/25 applied here (no official consolidated text)",
+  "id": "fbih-kz-dijete",
+  "module": "FbihKzDijete",
+  "title": "FBiH Krivični zakon čl. 203, 210c, 210d, 222a: imprisonment for sexual intercourse with a child, by age, consent and relationship",
+  "situation": {
+    "name": "ChildVictim",
+    "doc": "A completed sexual intercourse, without force, with a child as victim, by the age of the child, consent and the relationship to the perpetrator."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "dob djeteta",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 210d st. 2",
+        "quote": "s djetetom starijim od 15 godina"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "nonconsent",
+      "kind": "bool",
+      "name": "bez pristanka",
+      "evidence": {
+        "article": "čl. 203 st. 1",
+        "quote": "bez njezina pristanka"
+      }
+    },
+    {
+      "field": "trusted",
+      "kind": "bool",
+      "name": "srodnik ili osoba kojoj je dijete povjereno",
+      "evidence": {
+        "article": "čl. 210c st. 2",
+        "quote": "srodnik po krvi u pravoj liniji do bilo kojeg stepena"
+      }
+    },
+    {
+      "field": "weakness",
+      "kind": "bool",
+      "name": "iskorištena nezrelost ili stanje nemoći",
+      "evidence": {
+        "article": "čl. 210d st. 2",
+        "quote": "iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći"
+      }
+    },
+    {
+      "field": "incest",
+      "kind": "bool",
+      "name": "krvni srodnik u pravoj liniji, brat ili sestra",
+      "evidence": {
+        "article": "čl. 222a st. 1",
+        "quote": "s krvnim srodnikom u pravoj liniji ili s bratom ili sestrom"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Penalty",
+    "doc": "the range of imprisonment laid down for the act",
+    "values": [
+      {
+        "ctor": "p1_5",
+        "label": "od jedne do pet godina"
+      },
+      {
+        "ctor": "p3_12",
+        "label": "od tri do 12 godina"
+      },
+      {
+        "ctor": "p1_10",
+        "label": "od jedne do deset godina",
+        "spellings": [
+          "Kaznom iz stava (1) ovog člana"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every sexual intercourse or equal act with a child",
+    "evidence": {
+      "article": "čl. 2 st. 12",
+      "quote": "Dijete je osoba koja nije navršila 18 godina života."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 203 st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-203-1",
+      "given": [
+        [
+          "nonconsent",
+          true,
+          "bez njezina pristanka"
+        ]
+      ],
+      "when": [],
+      "out": "p1_5",
+      "evidence": "Ko s drugom osobom bez njezina pristanka izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili navede drugu osobu da bez svog pristanka s trećom osobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju ili da bez svog pristanka nad samom sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do pet godina."
+    },
+    {
+      "cite": "čl. 203 st. 4",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-203-4",
+      "given": [
+        [
+          "nonconsent",
+          true,
+          "krivično djelo iz stava (1) ovog člana"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "age",
+          15
+        ]
+      ],
+      "out": "p3_12",
+      "evidence": "Ko krivično djelo iz stava (1) ovog člana učini prema članu porodice ili bliskoj osobi ili prema osobi posebno ranjivoj zbog bolesti, zavisnosti, trudnoće, invaliditeta, teže tjelesne ili duševne smetnje ili prema djetetu starijem od 15 godina ili na osobito okrutan ili osobito ponižavajući način ili iz mržnje ili zajedno s jednim ili više učinitelja pri čemu je prema istoj osobi izvršeno više spolnih odnošaja ili s njim izjednačenih spolnih radnji ili uz upotrebu oružja ili opasnog oruđa ili ako je silovana osoba teško tjelesno ozlijeđena ili je ostala trudna, kaznit će se kaznom zatvora od tri do 12 godina."
+    },
+    {
+      "cite": "čl. 210c st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210c-1",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "age",
+          15
+        ]
+      ],
+      "out": "p1_10",
+      "evidence": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "cite": "čl. 210c st. 2",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210c-2",
+      "given": [
+        [
+          "trusted",
+          true,
+          "srodnik po krvi u pravoj liniji do bilo kojeg stepena"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "age",
+          15,
+          {
+            "ref": "čl. 210c st. 1",
+            "quote": "s djetetom mlađim od 15 godina",
+            "words": "djelo iz stava (1) ovog člana",
+            "inherit": true
+          }
+        ]
+      ],
+      "out": "p3_12",
+      "evidence": "Ako djelo iz stava (1) ovog člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba kojoj je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinitelj će se kazniti kaznom zatvora od tri do 12 godina."
+    },
+    {
+      "cite": "čl. 210d st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210d-1",
+      "given": [
+        [
+          "trusted",
+          true,
+          "koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "age",
+          15
+        ]
+      ],
+      "out": "p1_10",
+      "evidence": "Srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojitelj, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili druga osoba koja izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom koje je navršilo 15 godina koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "cite": "čl. 210d st. 2",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210d-2",
+      "given": [
+        [
+          "weakness",
+          true,
+          "iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "age",
+          15
+        ]
+      ],
+      "out": "p1_10",
+      "evidence": "Kaznom iz stava (1) ovog člana kaznit će se i ko izvrši obljubu ili s njom izjednačenu spolnu radnju s djetetom starijim od 15 godina, iskoristivši njegovu psihičku nezrelost ili lakomislenost ili stanje nemoći ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju."
+    },
+    {
+      "cite": "čl. 222a st. 2",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-222a-2",
+      "given": [
+        [
+          "incest",
+          true,
+          "djelo iz stava (1) ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "p1_10",
+      "evidence": "Ko djelo iz stava (1) ovog člana učini s djetetom, kaznit će se kaznom zatvora od jedne do deset godina."
+    }
+  ],
+  "readings": [
+    "Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched.",
+    "The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used.",
+    "'Trusted' joins the relatives and the persons entrusted with the child of čl. 210c st. 2 and čl. 210d st. 1; a blood relative in the direct line is always one, so assignments with 'incest' and not 'trusted' are only possible for a relationship no rule here turns on.",
+    "čl. 203 st. 7 says when consent is missing; abuse of a position over a dependent person and use of a state in which the victim could not refuse are such cases, so 'trusted' or 'weakness' may stand together with 'nonconsent'. They need not."
+  ],
+  "outside": [
+    {
+      "article": "čl. 210c st. 9",
+      "quote": "ako razlika u dobi između osoba koje vrše spolni odnošaj ili s njim izjednačenu spolnu radnju nije veća od tri godine",
+      "status": "unsupported",
+      "why": "a difference between two ages (a measure against a measure)"
+    },
+    {
+      "article": "čl. 210c st. 8",
+      "quote": "Učinitelj koji je bio u otklonjivoj zabludi u odnosu na životnu dob djeteta",
+      "status": "unsupported",
+      "why": "the perpetrator's mistake about the age, not the age"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

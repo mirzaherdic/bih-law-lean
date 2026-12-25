@@ -1,0 +1,164 @@
+{
+  "act_dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+  "act": "Krivični zakon Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+  "version": "36/03 with the amendments to 58/25 applied here (no official consolidated text)",
+  "id": "fbih-kz-dijete-sila",
+  "module": "FbihKzDijeteSila",
+  "title": "FBiH Krivični zakon čl. 203 st. 3 and 5, čl. 210c st. 1 and 3: imprisonment for forced sexual intercourse with a child, by age and weapon",
+  "situation": {
+    "name": "ForcedChildVictim",
+    "doc": "A completed sexual intercourse with a child as victim, by the age of the child, the use of force and the use of a weapon."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "dob djeteta",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 210d st. 2",
+        "quote": "s djetetom starijim od 15 godina"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "force",
+      "kind": "bool",
+      "name": "upotreba sile ili prijetnje",
+      "evidence": {
+        "article": "čl. 203 st. 3",
+        "quote": "upotrebom sile"
+      }
+    },
+    {
+      "field": "weapon",
+      "kind": "bool",
+      "name": "upotreba oružja ili opasnog oruđa",
+      "evidence": {
+        "article": "čl. 203 st. 4",
+        "quote": "uz upotrebu oružja ili opasnog oruđa"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Penalty",
+    "doc": "the range of imprisonment laid down for the act",
+    "values": [
+      {
+        "ctor": "p1_10",
+        "label": "od jedne do deset godina"
+      },
+      {
+        "ctor": "p5_15",
+        "label": "od pet do 15 godina"
+      },
+      {
+        "ctor": "p3",
+        "label": "najmanje tri godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every sexual intercourse or equal act with a child",
+    "evidence": {
+      "article": "čl. 2 st. 12",
+      "quote": "Dijete je osoba koja nije navršila 18 godina života."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 203 st. 3",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-203-3",
+      "given": [
+        [
+          "force",
+          true,
+          "upotrebom sile"
+        ]
+      ],
+      "when": [],
+      "out": "p1_10",
+      "evidence": "Ko drugu osobu upotrebom sile ili prijetnje da će izravno napasti na njezin život ili tijelo ili na život ili tijelo njoj bliske osobe prisili na spolni odnošaj ili s njim izjednačenu spolnu radnju, na spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samom sobom izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "cite": "čl. 203 st. 5",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-203-5",
+      "given": [
+        [
+          "force",
+          true,
+          "krivično djelo iz stava (3) ovog člana"
+        ],
+        [
+          "weapon",
+          true,
+          "pod okolnostima iz stava (4) ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "p5_15",
+      "evidence": "Ko krivično djelo iz stava (3) ovog člana učini pod okolnostima iz stava (4) ovog člana, kaznit će se kaznom zatvora od pet do 15 godina."
+    },
+    {
+      "cite": "čl. 210c st. 1",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210c-1",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "age",
+          15
+        ]
+      ],
+      "out": "p1_10",
+      "evidence": "Ko izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da izvrši spolni odnošaj ili s njim izjednačenu spolnu radnju s trećom osobom ili da nad samim sobom izvrši sa spolnim odnošajem izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "cite": "čl. 210c st. 3",
+      "norm": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine#cl-210c-3",
+      "given": [
+        [
+          "force",
+          true,
+          "upotrebom sile"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "age",
+          15,
+          {
+            "ref": "čl. 210c st. 1",
+            "quote": "s djetetom mlađim od 15 godina",
+            "words": "djelo iz stava (1) ovog člana",
+            "inherit": true
+          }
+        ]
+      ],
+      "out": "p3",
+      "evidence": "Ako je djelo iz stava (1) ovog člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više osoba ili je uslijed djela nastupila teška tjelesna povreda, teško narušavanje zdravlja ili trudnoća osobe prema kojoj je djelo učinjeno, učinitelj će se kazniti kaznom zatvora najmanje tri godine."
+    }
+  ],
+  "readings": [
+    "Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched.",
+    "The victim is a child (čl. 2 st. 12, under 18). The grid value 15 is the 15th birthday; every age after it, a day or two years, sorts as above 15 ('starijem od 15 godina'). Only the order against the threshold is used.",
+    "čl. 203 st. 5 takes the circumstances of st. 4; the weapon stands here for the circumstances čl. 210c st. 3 does not name. A child older than 15 is itself such a circumstance and is left out of the rule: its range is the same, and for a child under 15 it does not matter.",
+    "'Prijetnja' in čl. 210c st. 3 is wider than the threat to life or body of čl. 203 st. 3; the feature is the force both name."
+  ],
+  "outside": [
+    {
+      "article": "čl. 210c st. 4",
+      "quote": "Ako je djelo iz stava (2) ovog člana učinjeno upotrebom sile",
+      "status": "unsupported",
+      "why": "the relative as perpetrator is not a feature here; its minimum (five years) equals that of čl. 203 st. 5"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

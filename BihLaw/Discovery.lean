@@ -34,6 +34,9 @@ import BihLaw.Discovery.FbihKz125
 import BihLaw.Discovery.FbihKz148
 import BihLaw.Discovery.FbihKz18
 import BihLaw.Discovery.FbihKz46
+import BihLaw.Discovery.FbihKzDijeteSila
+import BihLaw.Discovery.FbihKzDijete
+import BihLaw.Discovery.FbihKzSloboda
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihPkp92
