@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1420 · BIH-1547 proved (Kanton Sarajevo police agreement on 31 March 2028, the 91st day after its period), if KU čl. 74 st. 2 is no prolongation under Zakon o radu čl. 140 st. 4 (open term; no collision proved if it is)
 - 2026-12-25 · MH-1419 · Cross-check of BIH-1542 to BIH-1546 (Kanton Sarajevo police collective agreement 13/26 vs the police pay laws): BIH-1543, 1544, 1545, 1546 certified; BIH-1542 stays a candidate ('kantonalni propis' and 'usklađen' are open, as in BIH-1410)
 - 2026-12-25 · MH-1417 · Cross-check of BIH-1507, 1508, 1509, 1510 and 1512 (Zapadnohercegovački kanton Zakon o inspekcijama against the FBiH Zakon o inspekcijama and Zakon o prekršajima): all five certified, BIH-1509 on the open term 'osnovana sumnja'. The blind modules were built before the first ones were opened but, by a slip, committed after, unchanged.
 - 2026-12-25 · MH-1418 · Cross-check of BIH-1536 and BIH-1537: both proved again independently and certified
