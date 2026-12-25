@@ -4166,5 +4166,24 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonOUgostiteljskojDjelatnosti.lint_00308",
   "found_in": "MH-2060"
+ },
+ {
+  "id": "LINT-00309",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-arhivskoj-gradji",
+  "article": "čl. 42",
+  "quote": "član 12 tačka 2)",
+  "target": "čl. 12 st. 1 tač. 2",
+  "target_act": "canton-srednjobosanski/zakon-o-arhivskoj-gradji",
+  "target_article": "čl. 12",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-arhivskoj-gradji čl. 12 st. 1 (čl. 12 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOArhivskojGradji.lint_00309",
+  "found_in": "MH-2107"
  }
 ]

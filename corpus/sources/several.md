@@ -328,3 +328,27 @@ Gap found in MH-1651: ZDK public order law čl. 1 announces the conditions for p
 | Sarajevo | 32/09, 11/11: javno okupljanje | **Ingested** in MH-2000 (`canton-sarajevo--police-and-pay.md`) |
 | Bosansko-podrinjski | 11/15: javno okupljanje | **Ingested** in MH-2000 (`canton-bosansko-podrinjski--police-and-pay.md`) |
 | Hercegovačko-neretvanski | 4/00, 13/08: javno okupljanje | **Ingested** in MH-2000 (`canton-hercegovacko-neretvanski.md`) |
+
+## Archives: the Federation's decrees and the cantons' laws (MH-2107)
+
+Acts next to the FBiH Zakon o arhivskoj građi 45/02 (MH-2105). Searched on 2026-12-25: the act lists (FBiH, Sarajevo), the Archive of the
+Federation's site, the cantons' pages on the Federal Ministry of Culture and Sports' old site and web search. Files named `x/N.pdf` are at
+`https://fmks.gov.ba/kultura/legislativa/kantoni/x/N.pdf`: gazette pages or whole issues, live although the site no longer links the folder.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| Federation | Decree on archival work in legal persons, 12/03 | arhivfbih.gov.ba, Internet Archive's copy of 19. 6. 2021 (live: 404), SHA-256 `4b15c11f…` | **Ingested**, forms missing |
+| Federation | Decree on archival work in administration bodies, 22/03 | The same site, copy of 19. 4. 2022, `82312017…`; compared with the Croatian text with forms, `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/97054`, `055199a6…` | **Ingested**, forms missing |
+| Federation | Decree on the archivist's exam, 37/20 | The same site, copy of 19. 6. 2021, `5fe06046…` | **Ingested**, forms missing |
+| Sarajevo | Zakon o arhivskoj djelatnosti 50/16 | propisi.ks.gov.ba, Internet Archive's copy of 24. 7. 2022 (live: 404), `fda6a6ec…` | **Ingested**; ended 2/00, 3/05 |
+| Srednjobosanski | Zakon o arhivskoj građi 10/01 | `sbk/4.pdf`, scan, `ec01f080…` | **Ingested**, transcribed; amendments not searched. Exam decrees 1/06, 8/06: `sbk/1.pdf`, `sbk/2.pdf` |
+| Bosansko-podrinjski | Zakon o arhivskoj građi 11/03 | `bpk/4.pdf`, legible scan, 8 pp. | Found, MH-2111. Exam decree 3/04: `bpk/1.pdf` |
+| Unsko-sanski | Zakon o arhivskoj djelatnosti 6/99, 10/03 | `us/3.pdf` (scan, 7 pp.), `us/4.pdf` (issue with a text layer; amends čl. 44, 46) | Found, MH-2111 |
+| Zeničko-dobojski | Zakon o arhivskoj građi 4/06 | `zdk/1.pdf`, scan, 7 pp. | Found, MH-2111 |
+| Tuzlanski | Zakon o arhivskoj djelatnosti 15/00, 2/02, 13/11, 11/21 | `tk/2.pdf`, `tk/3.pdf` (text layers in old fonts); 13/11 and 11/21 not found yet. The Archive's file (arhivtk.ba, 2024/08) looks like a commercial consolidation: compare only | Partly found, MH-2112 |
+| Hercegovačko-neretvanski | Zakon o arhivskoj građi 6/04 | `hnk/2.pdf`, scan | Found, MH-2112 |
+| Zapadnohercegovački | Zakon o arhivskoj djelatnosti 14/26 | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1031_zakon-o-arhivskoj-djelatnosti-14-26.pdf`: HTTP 503 at every try | Named, not read; MH-2113. `zhk/1` to `10.pdf` hold no archive law |
+| Posavski | None found | `pk/1` to `10.pdf`: none. `pk/5.pdf`, Zakon o organizaciji i djelokrugu tijela uprave 4/08, čl. 20: a Županijski arhiv as an independent administrative organisation, its work done by a service of the Government until it is formed | Not found; the gazette's own archive was not searched (MH-2113) |
+| Kanton 10 | None found | `k10/1` to `10.pdf`: none (`9.pdf` is a scan, not read). `10.pdf` (2/96): a Županijski arhiv among the administrative bodies, čl. 21. vladahbz.com has only a draft law of 2026 | Not found; the gazette's own archive was not searched (MH-2113) |
+
+Where a canton has no archive of its own, decree 22/03 čl. 2 st. 3 makes the Archive of the Federation competent for its administration until one is founded.

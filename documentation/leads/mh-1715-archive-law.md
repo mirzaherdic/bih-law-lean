@@ -20,3 +20,13 @@ the text and holds. The act lists of Službene novine FBiH 2001–2026 name no a
 | čl. 47 | Cantons align their laws on archival material | – |
 
 No article founds a cantonal archive, requires one or says what kind of organisation it is. The law is also earlier than 35/05.
+
+## The canton's own law (MH-2107)
+
+`corpus/canton-srednjobosanski/zakon-o-arhivskoj-gradji` (10/01), read whole: **it names no form of organisation for the Kantonalni arhiv
+either.** Chapter III (čl. 31 to 40) lists its tasks and speaks of its 'direktor' and 'službenici'; no article founds it or calls it a public
+institution or an administrative organisation; čl. 41 gives supervision to the competent ministry. It does not disturb BIH-1889. Kanton Sarajevo
+does choose a form: its archive is a 'javna ustanova koju osniva Kanton' (50/16 čl. 39 st. 2). Amendments of 10/01 were not searched.
+
+Leads for the norm extraction and candidate search: SBK čl. 42 fines the responsible person of a holder 800 to 2.000 KM and čl. 43 st. 2 the
+responsible person in a legal person 100 to 1.000 KM for the same offences; čl. 42 t. 3 cites a point čl. 12 does not have; čl. 9 lacks a 'nije'.

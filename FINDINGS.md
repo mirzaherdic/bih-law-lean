@@ -36005,7 +36005,7 @@ The data kept on each driver are to be prescribed. The law on road traffic, in t
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **153** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **154** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -36317,6 +36317,12 @@ repeated word: 2
 
 - LINT-00118 (probable, repeated word) čl. 89: “traje traje”. 'traje traje' in čl. 89 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00118`
 - LINT-00119 (probable, repeated word) čl. 127: “listi listi”. 'listi listi' in čl. 127 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00119`
+
+### corpus/canton-srednjobosanski/zakon-o-arhivskoj-gradji
+
+broken internal reference: 1
+
+- LINT-00309 (probable, broken internal reference) čl. 42: “član 12 tačka 2)” → čl. 12 st. 1 tač. 2. canton-srednjobosanski/zakon-o-arhivskoj-gradji čl. 12 st. 1 (čl. 12 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOArhivskojGradji.lint_00309`
 
 ### corpus/canton-srednjobosanski/zakon-o-gradjenju
 
