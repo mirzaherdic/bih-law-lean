@@ -3,7 +3,7 @@
   "title": "Appeal against a second-instance decision on the unique personal number: allowed, to the Ministry of Civil Affairs (state Zakon o jedinstvenom matičnom broju čl. 3 st. 4) vs not allowed (state Zakon o upravnom postupku čl. 15 st. 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -32,13 +32,36 @@
       "article": "čl. 2",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
       "quote": "s tim da ne mogu biti protivna načelima ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim zakonom utvrđuju se pravila upravnog postupka po kojima postupaju organi uprave Bosne i Hercegovine kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima fizičkih lica, pravnih osoba ili drugih stranaka u upravnim stvarima koje su u nadležnosti institucija Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 3",
+      "quote": "U upravnim oblastima za koje je zakonom propisan poseban postupak, postupa se po odredbama tog zakona"
     }
   ],
-  "explanation": "The authority refuses to replace a person's number and refuses the appeal as the second instance (čl. 3 st. 3). Čl. 3 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (number law čl. 3 st. 1). Priority: lex specialis points to the number law; lex posterior to the procedure law (32/01, in force 28 March 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 3 st. 4 being a provision of 32/01: 63/08 rewrote st. 1 and 3 beside it, but in st. 4 changed only the name of the ministry. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the number law would prevail (settled_if_reenacted_and_unprotected). The identity card law (čl. 7 st. 4, BIH-1695) and the residence law (čl. 5 st. 3, BIH-1711) have the same three-step appeal. Text: the Parliamentary Assembly's unofficial consolidations of both laws; paragraphs of the number law are counted by position; 32/01 and 63/08 were also read in the copies of the Agency for Identification Documents. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1270.",
+  "explanation": "The authority refuses to replace a person's number and refuses the appeal as the second instance (čl. 3 st. 3). Čl. 3 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (number law čl. 3 st. 1). Priority: lex specialis points to the number law; lex posterior to the procedure law (32/01, in force 28 March 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 3 st. 4 being a provision of 32/01: 63/08 rewrote st. 1 and 3 beside it, but in st. 4 changed only the name of the ministry. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the number law would prevail (settled_if_reenacted_and_unprotected). The identity card law (čl. 7 st. 4, BIH-1695) and the residence law (čl. 5 st. 3, BIH-1711) have the same three-step appeal. Text: the Parliamentary Assembly's unofficial consolidations of both laws; paragraphs of the number law are counted by position; 32/01 and 63/08 were also read in the copies of the Agency for Identification Documents. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1270. Cross-check (MH-1533): a second formalization written before this module was opened (BihLaw.Findings.Bih1733CrossCheck) proves the same conflict on the same conditions: a second-instance decision on a personal number and a dissatisfied party, against every second-instance decision in a matter within the competence of the institutions of BiH. Both find that the state procedure law governs because a state ministry decides the third step, that lex specialis and lex posterior point apart (the same dates), and that čl. 3 st. 4 is a provision of 32/01 (its text and 63/08 čl. 2 and 14 were read again in the Agency's copies). Differences, none of which changes the result: (1) the cross-check reads čl. 2 as stopping čl. 3 from giving way here and proves the other reading of čl. 3 separately (conflict_if_yields); this module has both clauses as parameters of one theorem. (2) Čl. 2 as a clause that itself puts the procedure law first, and a re-enactment of čl. 3 st. 4 in 2008, are examined only here. (3) The witness is a decision of the Brčko authority here and of any competent authority there; both fall under both modules' norms. The cross-check session had seen the dates and citations, but not the reasoning, of the parallel BIH-1695 modules.",
   "found_in": "MH-971",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1733",
-    "theorem": "BihLaw.Findings.Bih1733.conflict"
+    "theorem": "BihLaw.Findings.Bih1733.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1733CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1733CrossCheck.conflict",
+      "issue": "MH-1533"
+    }
   }
 }

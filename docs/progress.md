@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1533 · Cross-check BIH-1730 (fines for crossing the border on an invalid travel document) and BIH-1733 (third-step appeal on the personal number): both certified; the first module of BIH-1730 now limits čl. 25a to travel documents of BiH
 - 2026-12-25 · MH-1530 · Kanton Sarajevo kindergarten co-financing and subsidies: BIH-2104, 2105 and 2106 proved once, BIH-2103 rejected (lex specialis, the free place prevails)
 - 2026-12-25 · MH-1534 · BIH-1737 (death in a vehicle at an unknown place) and BIH-1740 (birth-register extract for a marriage) cross-checked and certified
 - 2026-12-25 · MH-1532 · Cross-check: BIH-1725, BIH-1726, BIH-1727 and BIH-1732 certified (four second formalizations, no difference that changes a result)

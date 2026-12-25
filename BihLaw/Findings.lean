@@ -2077,10 +2077,12 @@ import BihLaw.Findings.Bih1727CrossCheck
 import BihLaw.Findings.Bih1728
 import BihLaw.Findings.Bih1729
 import BihLaw.Findings.Bih1730
+import BihLaw.Findings.Bih1730CrossCheck
 import BihLaw.Findings.Bih1731
 import BihLaw.Findings.Bih1732
 import BihLaw.Findings.Bih1732CrossCheck
 import BihLaw.Findings.Bih1733
+import BihLaw.Findings.Bih1733CrossCheck
 import BihLaw.Findings.Bih1734
 import BihLaw.Findings.Bih1735
 import BihLaw.Findings.Bih1736

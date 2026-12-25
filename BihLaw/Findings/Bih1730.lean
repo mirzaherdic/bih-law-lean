@@ -38,8 +38,10 @@ open BihLaw
 /-- The travel document on which a person relies to cross. -/
 inductive Document where
   | none
-  /-- issued in their name, but expired or declared invalid -/
+  /-- a travel document of Bosnia and Herzegovina issued in their name, but expired or declared invalid -/
   | ownInvalid
+  /-- an invalid document that the travel documents law does not regulate, such as an expired foreign passport -/
+  | foreignInvalid
   | ownValid
   | othersPerson
   deriving DecidableEq, Repr
@@ -70,7 +72,8 @@ def borderFine : Norm Crossing Nat :=
        { source := borderSrc "čl. 2 st. 2", holds := fun s => s.asylum = true }]
     deontic := .permission fun _ c => 100 ≤ c ∧ c ≤ 500 }
 
-/-- Travel documents law čl. 25a st. 1 tač. 1 (quoted above). Conditions encoded: crosses or attempts to cross; on an invalid travel document.
+/-- Travel documents law čl. 25a st. 1 tač. 1 (quoted above). Conditions encoded: crosses or attempts to cross; on an invalid travel document,
+which is one of those the law regulates (čl. 1: "vrste i oblik putnih isprava Bosne i Hercegovine"; čl. 4; added in the cross-check, MH-1533).
 Compliant: a fine of 100 to 400 KM. -/
 def travelFine : Norm Crossing Nat :=
   { source :=
