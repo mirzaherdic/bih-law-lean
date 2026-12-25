@@ -3,7 +3,7 @@
   "title": "Specialisation of a health worker aged 40 or more in Kanton Posavski: only a worker younger than 40 may be approved (ZP Zakon o zdravstvenoj zaštiti čl. 84 st. 1) vs may be approved without a limit of age (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 1, Pravilnik 75/20 čl. 12 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a doctor of 45, licensed, employed for fifteen years at the Dom zdravlja Orašje, whom the institution chooses for a specialisation in family medicine that stands in the plan. The federal law and the rulebook let the federal minister approve it; the cantonal law lets only a worker under 40 be approved. The decision is the federal minister's in both laws (ZP čl. 84 st. 3), and the criteria for admission are the federal minister's to set by rulebook (čl. 155 st. 2), which sets no age. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. The cantonal bar is read a contrario from its list of conditions ('može se odobriti … a mlađi je od 40 godina'). Doubts: (1) stricter cantonal conditions may be read as adding to the federal ones, since 'može' gives no right to an approval: a refusal honours both. MH-232 dropped the Kanton 10 conditions (čl. 88 st. 1) on that ground; there the canton's own ministry decides, and its st. 2 opens the approval above the age limit. Here a cantonal law binds the federal minister, and without an exception: 13/19 čl. 13 raised the limit from 35 to 40 and replaced st. 2, which until then began 'Iznimno, zdravstvenom djelatniku', by the present one on workers who are not employed. (2) Whether an age limit is compatible with the anti-discrimination law is another question and not claimed.",
   "found_in": "MH-1178",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2053",
+    "theorem": "BihLaw.Findings.Bih2053.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1486): BihLaw.Findings.Bih2053.not_genuine (no_collision, approval_honours_both_iff). Both paragraphs are the same sentence ('Specijalizacija se može odobriti … koji …') with a list of conditions; the candidate read it as a prohibition in the cantonal law and as a permission free of further conditions in the federal one. Read alike, the lists add up: an approval honours both laws exactly when the worker meets both, and refusing a worker of 45 breaks no federal rule, since 'može' gives no right to an approval, which also depends on the plan (čl. 154 st. 3) and the employer's choice (rulebook 75/20 čl. 13). The federal texts are silent on age; they do not say that it may not be asked about. Same ground as BIH-0922 and as MH-232 for Kanton 10 čl. 88 st. 1, which therefore stays dropped. That the canton binds the federal minister, who sets the admission criteria (čl. 155 st. 2), is a question of competence, not of two norms that cannot both be honoured; that 13/19 removed the exception for older workers makes the cantonal limit strict, not the federal text complete. They collide only if the federal list is all that may be asked (collide_if_complete)."
 }

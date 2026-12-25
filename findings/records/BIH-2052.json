@@ -3,7 +3,7 @@
   "title": "Plan of needed specialisations and subspecialisations in the Zapadnohercegovački kanton: adopted by the cantonal minister (ŽZH Zakon o zdravstvenoj zaštiti čl. 131 st. 2) vs adopted by the federal minister on the proposal of the cantonal ministries (FBiH Zakon o zdravstvenoj zaštiti čl. 154 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Who: the cantonal and the federal ministry of health. 'Ministar' in ŽZH čl. 131 st. 2 is the cantonal minister: the next sentence names the federal minister apart. Both texts speak of the same thing in the same words, the plan 'potrebnih specijalizacija i subspecijalizacija'; the canton has its minister adopt it ('donosi'), the federal law the federal minister ('donosi na prijedlog kantonalnih ministarstava'). Witness: in October 2026 a specialisation stands in the plan the cantonal minister adopted and not in the federal annual plan. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm without making the collision of the texts disappear, as in BIH-0883. MH-214 dropped this pair: the cantonal plan can be the canton's proposal on which the federal plan rests. It is taken up because the rulebook 75/20, not read then, separates the steps: what the canton sends is a 'prijedlog', and the plan is set by the Federal Ministry. Doubt: MH-214's reading remains open, since the cantonal st. 2 does not say that the approval rests on the cantonal plan (unlike Posavina čl. 84 st. 3); on it the two texts are met by a cantonal act that is called a plan and works as the proposal. A certify session decides that first.",
   "found_in": "MH-1178",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2052",
+    "theorem": "BihLaw.Findings.Bih2052.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1486): BihLaw.Findings.Bih2052.not_genuine (no_collision, both_acts_honour_both). The two texts order two acts, and both can be done: the cantonal minister adopts a plan of the canton's needs, the federal minister the annual plan on the cantonal ministries' proposal. Cantonal čl. 131 st. 2 does not say that the approval rests on the cantonal plan; it leaves the approval to the federal minister in its second sentence. Posavina čl. 84 st. 3 (BIH-2051) and Kanton 10 čl. 88 st. 3 (BIH-0883) do tie the approval to the cantonal plan, and that tie is their collision. The federal order itself gives the cantonal ministry a planning act for the canton (čl. 154 st. 5 'Godišnji prijedlog … za područje kantona'; rulebook 75/20 čl. 11 st. 2: the cantonal ministry 'utvrđuje' it), which the cantonal plan can serve as, and no federal provision forbids a canton to adopt one. So MH-214's reading holds after the rulebook was read. A plan that differs from the federal one is a proposal not accepted. Weak point: the two texts use the same words for the plan; were there a single plan to adopt, they would collide (one_plan_clash)."
 }

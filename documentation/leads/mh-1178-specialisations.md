@@ -84,3 +84,14 @@
 - `python3 scripts/discovery/run.py --search --only fbih-spec-35` (čl. 35 st. 1–3, 5 by attempt and withdrawal): one collision, st. 3 with st. 5 on the
   third attempt (BIH-2061); no gap.
 - `python3 scripts/corpus/definitions.py` on SPEC: no definitions, three aliases, no circle.
+
+## 6. Certification of batch 1 (MH-1486)
+
+| Finding | Result | Ground |
+|---|---|---|
+| BIH-2051 | Proved | ZP čl. 84 st. 3 rests the approval itself on the cantonal plan |
+| BIH-2052 | Rejected | ŽZH čl. 131 st. 2 does not tie the approval to the cantonal plan: two acts, both can be done (MH-214's reading) |
+| BIH-2053 | Rejected | Two lists of conditions for one approval add up |
+| BIH-2054, 2055 | Proved | The federal text names faculties, the cantonal 'samo' shuts them out |
+
+K10 čl. 88 st. 1 (section 4) is not reopened: BIH-2053 was not proved.
