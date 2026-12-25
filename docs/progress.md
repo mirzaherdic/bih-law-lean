@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1691 · Cross-check: BIH-1824, BIH-1825 (HNK Constitution, publication only 'as a rule') and BIH-1826 (top of the party's list vs the 20 % rule) proved a second time and certified
 - 2026-12-25 · MH-1693 · Cross-check of BIH-1814 to BIH-1817 (judges in Hercegovačko-neretvanski kanton: selection, dismissal, court president, pay): all four certified; no error found in the first modules.
 - 2026-12-25 · MH-1692 · Cross-check of BIH-1819 and BIH-1823 (Constitution of the Hercegovačko-neretvanski kanton against the Constitution of the Federation: leadership of the Assembly, majority for decrees with the force of law): both certified
 - 2026-12-25 · MH-1694 · BIH-2270 proved (Kanton 10 police officials law čl. 96: supplement fixed at 30 % and set by risk of the post, after 10/26), separate from BIH-0961; cross-check filed

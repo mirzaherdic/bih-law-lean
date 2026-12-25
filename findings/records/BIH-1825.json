@@ -3,7 +3,7 @@
   "title": "Entry into force of municipal regulations in Hercegovačko-neretvanski kanton before publication: possible, as publication comes first only 'u pravilu' (Ustav HNK čl. 73) vs never before publication (Ustav Federacije BiH čl. VI.5 st. 3)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "Općinski propisi stupaju na snagu kao što je u njima propisano ali ne prije nego što budu objavljeni."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that sets the day of its adoption for its entry into force and is published a week later: allowed under čl. 73 as a case outside the rule, forbidden by čl. VI.5 st. 3. The texts differ in the words 'u pravilu' and in the gazette, which only the cantonal one names. The text names no case that falls outside the rule, so 'u pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). The federal text does not name the gazette: any publication meets it. Priority: two legal orders. Čl. 66 st. 2 of the cantonal Constitution wants municipal regulations to conform to the federal Constitution, to the cantonal one and to cantonal legislation; it is read as stating the hierarchy, not as making čl. 73 give way. A reader who takes it as such a clause would find the pair settled for the federal rule. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md); proved once in MH-1332. Addressee: the municipal councils of the canton. Witness: a decision of a municipal council on a local tax that sets the day of its adoption for its entry into force and is published a week later: allowed under čl. 73 as a case outside the rule, forbidden by čl. VI.5 st. 3. The texts differ in the words 'u pravilu' and in the gazette, which only the cantonal one names. The text names no case that falls outside the rule, so 'u pravilu' is an open term and the theorem rests on it; in the cases of the rule the two agree (theorem rule_compatible). The federal text does not name the gazette: any publication meets it. Priority: two legal orders. Čl. 66 st. 2 of the cantonal Constitution wants municipal regulations to conform to the federal Constitution, to the cantonal one and to cantonal legislation; it is read as stating the hierarchy, not as making čl. 73 give way. A reader who takes it as such a clause would find the pair settled for the federal rule. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Cross-checked in MH-1691 (BihLaw.Findings.Bih1825CrossCheck.conflict): proved again, on a regulation that sets day 10 and is published on day 20. Both sessions, independently, encode the same conditions (a regulation of a municipality of this canton; cities have their own provisions and are left out by the cross-check in words, by the first module in its situation type), count publication in any gazette for the federal rule, and find no clause by which čl. 73 gives way. Differences, none of which removes the conflict: (1) the first module reads 'u pravilu' as an open term and its theorem holds if the case is one outside the rule; the cross-check's conflict takes the words as leaving the departure to the body that adopts the regulation, since the text sets no condition for it, and needs no such hypothesis. The first reading is the more careful one and is kept in open_terms. The cross-check covers it too: the conflict holds whatever the cases of departure are, as soon as one of them is published only after the day it sets (conflict_whatever_departure; with the first module's hypothesis, conflict_open_term, added after the comparison). (2) The first module proves the cases of the rule compatible (rule_compatible); the cross-check, that nothing collides where publication comes by the day set (no_collision_when_published). (3) The cross-check gives the federal rule its priority as outranks (Ustav FBiH čl. V.4) and proves that it is the one to apply (federal_prevails); that does not settle the pair. A narrower reading, on which 'u pravilu' only allows publication elsewhere than in the municipality's gazette, would leave no collision: it amounts to saying that no unpublished regulation is a case outside the rule. Čl. 73 does not say so: what it makes a rule only is that regulations do not enter into force before publication. On čl. 66 st. 2 both sessions agree: it binds the municipality to both constitutions at once and does not order them. Certified in MH-1691.",
   "found_in": "MH-1329",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1825",
-    "theorem": "BihLaw.Findings.Bih1825.conflict"
+    "theorem": "BihLaw.Findings.Bih1825.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1825CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1825CrossCheck.conflict",
+      "issue": "MH-1691"
+    }
   },
   "open_terms": [
     {
