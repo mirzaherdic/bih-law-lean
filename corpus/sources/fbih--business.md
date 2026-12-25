@@ -72,8 +72,24 @@ Read on 2026-12-25 on fba.ba ('Podzakonski akti - Banke'), PDFs with a text laye
 - **Reports on exchange operations** (law čl. 47 st. 2; Uredba 91/26 čl. 36 st. 3): the Agency's Odluka o izvještajima koje banka dostavlja Agenciji … u nadzorne i statističke svrhe 89/24 (13. 11. 2024), adopted also under the law's čl. 47. Its čl. 6
   has the **bank** report monthly, within 10 days, on its own exchange operations (M-2) and on those of the authorised exchange offices (M-1). Amended by 98/25 and 91/26 (forms renamed PP 01.00 to PP 03.00). PDFs under `/upload/docs/`:
   `1_odluka_o_izvjestajima_necorep_bos_05_11_24_vps.pdf`, `3_odl_o_izm_i_dop_za_nadz_i_stat_izvj_16_12_25_za_uo_bos_pnE.pdf`,
-  `odluka_izmjenama_i_dopunama_odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_nadzorne_i_statisticke_svrhe_STv.pdf`. **Not ingested, filed as MH-1882**.
+  `odluka_izmjenama_i_dopunama_odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_nadzorne_i_statisticke_svrhe_STv.pdf`. **Ingested in MH-1882** (section below).
   No act was found that sets the content and deadlines of a report the authorised exchange office itself sends to the Agency (the daily one of čl. 30 st. 2 ended with 103/18).
+
+## The Banking Agency's decision on bank reports (MH-1882)
+
+Read on 2026-12-25 on fba.ba, PDFs with a text layer under `/upload/docs/`, as adopted by the Agency's Upravni odbor; not the gazette pages. Built by `scripts/corpus/banking_bylaws.py --only fbih-bank-reports`.
+
+| Act | Gazette | File | Status |
+|---|---|---|---|
+| Odluka o izvještajima koje banka dostavlja Agenciji za bankarstvo FBiH u nadzorne i statističke svrhe | 89/24 (13. 11. 2024) | `1_odluka_o_izvjestajima_necorep_bos_05_11_24_vps.pdf` | **Ingested** (12, 59 norms) |
+| Odluka o izmjenama i dopunama … | 98/25 (24. 12. 2025) | `3_odl_o_izm_i_dop_za_nadz_i_stat_izvj_16_12_25_za_uo_bos_pnE.pdf` | Applied: čl. 2 st. 1 tač. 40 to 43 inserted, the later items renumbered; čl. 7a inserted |
+| Odluka o izmjenama i dopunama … | 91/26 (18. 11. 2026) | `odluka_izmjenama_i_dopunama_odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_nadzorne_i_statisticke_svrhe_STv.pdf` | Applied: čl. 1 st. 5 and čl. 6 st. 1 replaced, čl. 2 st. 1 tač. 69 to 71 added |
+
+- **Act lists** (`gazette_toc.py --gazette fbih --from 2020 --to 2026`, up to 100/26; patterns IZVJESTAJIMA KOJE, STATISTICKE SVRHE): no other amendment, no repeal. Issues 2022/004, 005 not conclusive.
+- **Reports on exchange operations** (law 47/10 čl. 47 st. 2; Uredba 91/26 čl. 36 st. 3) are its čl. 6: the bank reports monthly, within 10 days, on its own exchange operations (PP 02.00, earlier M-2) and on those of the authorised
+  exchange offices (PP 01.00, earlier M-1). It sets nothing for a report the exchange office itself sends. This answers "Not found in the lists" of "Foreign exchange bylaws (MH-1870)" for the banks only.
+- **Not ingested**: the forms and the Director's instructions (čl. 8), which are not in these PDFs; the earlier decision 86/20, 43/22, 103/22, 98/23 (replaced; its čl. 2 st. 1 tač. 27 to 31 applied until 30. 6. 2025); the separate decision on
+  reports under the COREP framework 41/24.
 
 ## Banking and AML laws (MH-117)
 

@@ -8,6 +8,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Banking and AML laws (MH-119) | `conventions/banking.md` |
 | Banking and AML bylaws (MH-120) | `conventions/banking.md` |
 | The Banking Agency's decision on exchange offices (MH-1877) | `conventions/banking.md` |
+| The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882) | `conventions/banking.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) | `conventions/border-and-residence.md` |

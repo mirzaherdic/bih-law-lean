@@ -48,6 +48,10 @@
                       imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti (90/17); two
                       articles printed "Član 10." kept as published.
 
+  MH-1882:
+  fbih-bank-reports   Odluka o izvještajima koje banka dostavlja Agenciji za bankarstvo … u nadzorne i statističke svrhe
+                      (89/24), with 98/25 and 91/26 applied.
+
 Scope and choice: corpus/sources/, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
@@ -1833,6 +1837,60 @@ ACTS = {
             "Kept as printed: 'blagajničko mjestu' (čl. 2), 'softwer', 'menjačkih' (čl. 13 st. 2), '- pojavi krivotvorenih novčanica …' printed as an "
             "item of its own though it continues the item above (čl. 13 st. 2), 'novčanica koje nisu u opticaju' (čl. 19 st. 3), '(4)Potvrda' "
             "without a space (čl. 19 st. 4).",
+        ],
+    },
+    # MH-1882: the reports a bank sends to the Agency, with the reports on exchange operations (Zakon o deviznom poslovanju čl. 47)
+    "fbih-bank-reports": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-izvjestajima-koje-banka-dostavlja-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-u-"
+                "nadzorne-i-statisticke-svrhe",
+        "title": "Odluka o izvještajima koje banka dostavlja Agenciji za bankarstvo Federacije Bosne i Hercegovine u "
+                 "nadzorne i statističke svrhe",
+        "gazette": "Službene novine Federacije BiH 89/24, 98/25, 91/26",
+        "published": {"issue": "89/24", "date": "2024-11-13",
+                      "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-1882)"},
+        "url": FBA + "/upload/docs/1_odluka_o_izvjestajima_necorep_bos_05_11_24_vps.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "join_also": ["(ITR1),", "(INC5),"],
+        "append_lines": ["28) i 29) ovog člana, koji se dostavljaju"],
+        "start": "Na osnovu čl. 129. i 130. Zakona o bankama",
+        "end": "Broj: U.O.-29-03/24",
+        "drop": [("ODLUKU", "Član 1.")],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "amendments": [
+            {"act": "98/25", "file": "98-25.pdf",
+             "url": FBA + "/upload/docs/3_odl_o_izm_i_dop_za_nadz_i_stat_izvj_16_12_25_za_uo_bos_pnE.pdf"},
+            {"act": "91/26", "file": "91-26.pdf",
+             "url": FBA + "/upload/docs/odluka_izmjenama_i_dopunama_odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_"
+                          "nadzorne_i_statisticke_svrhe_STv.pdf"},
+        ],
+        "notes": [
+            "Decision of the Upravni odbor of the Agencija za bankarstvo Federacije Bosne i Hercegovine of 5 November 2024 (broj "
+            "U.O.-29-03/24) under Zakon o bankama 27/17 čl. 129 and 130, Zakon o deviznom poslovanju 47/10 čl. 47 and Zakon o "
+            "Agenciji za bankarstvo FBiH 75/17 čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c; Službene novine Federacije BiH 89/24 "
+            "(13. 11. 2024); in force on the eighth day after publication, applied from the reports with the financial date 31. 12. "
+            "2024 (čl. 11). It replaced the decision of the same title 86/20, 43/22, 103/22, 98/23, except its čl. 2 st. 1 tač. 27) "
+            "to 31), applied until 30. 6. 2025 (čl. 10).",
+            FBA_SOURCE.format("PDFs /upload/docs/1_odluka_o_izvjestajima_necorep_bos_05_11_24_vps.pdf, "
+                              "3_odl_o_izm_i_dop_za_nadz_i_stat_izvj_16_12_25_za_uo_bos_pnE.pdf and odluka_izmjenama_i_dopunama_"
+                              "odluke_o_izvjestajima_koje_banka_dostavlja_agenciji_u_nadzorne_i_statisticke_svrhe_STv.pdf"),
+            "Not an official consolidated text: the decisions on amendments U.O.-41-03/25 of 16 December 2025 (98/25, 24. 12. 2025) "
+            "and U.O.-51-04/26 of 5 November 2026 (91/26, 18. 11. 2026), each in force on the eighth day after publication, applied by "
+            "scripts/corpus/banking_bylaws.py (amend.py). 98/25 čl. 5 has the forms BA 53.00 to BA 56.00 (čl. 2 st. 1 tač. 40 to 43) "
+            "apply from the financial date 31. 3. 2026 and those of čl. 7a from 30. 6. 2026; 91/26 names no other day of application.",
+            "Readings of the amendments: 98/25 čl. 4 names 'stav (1)' of čl. 8, which has one unnumbered paragraph; 98/25 čl. 2 numbers "
+            "two of its paragraphs (3); 91/26 čl. 3 st. 4 adds '(TPP-2)' after the words 'pravnim licima' of čl. 6 st. 2 tač. 2, which "
+            "reads 'pravnih lica': added after those words. The list items inserted by 98/25 čl. 2 st. 1 push the old tač. 40) to 64) to "
+            "44) to 68); it corrects the references in čl. 1 st. 5 and čl. 2 st. 2, 3 and 4 accordingly.",
+            "Kept as printed: 'za praćenje kreditne aktivnosti banke i mjerama usmjerenim na dužnike' (čl. 7a st. 1).",
+            "The forms (obrasci) and the Director's instructions for filling them in (čl. 8) are not part of the decision's PDF and are "
+            "not ingested.",
+            "Amendments: the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match 'IZVJESTAJIMA KOJE' "
+            "--match 'STATISTICKE SVRHE', read 2026-12-25 up to issue 100/26, MH-1882; issues 2022/004 and 2022/005 list no act and "
+            "were not conclusive) list 98/25 and 91/26 as the only acts amending this decision, and none repealing it.",
         ],
     },
 }

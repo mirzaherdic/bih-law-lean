@@ -37,12 +37,14 @@ ROOT = Path(__file__).resolve().parents[2]
 CORPUS = ROOT / "corpus"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 
-# The banking and AML bylaws (MH-118, MH-321 to MH-324): they must carry `validity` (MH-358).
+# The banking and AML bylaws (MH-118, MH-321 to MH-324, MH-1882): they must carry `validity` (MH-358).
 REQUIRED = [
     "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
     "state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-"
     "sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti",
     "fbih/odluka-o-izracunavanju-kapitala-banke",
+    "fbih/odluka-o-izvjestajima-koje-banka-dostavlja-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine-u-nadzorne-i-"
+    "statisticke-svrhe",
     "fbih/odluka-o-sistemu-internog-upravljanja-u-banci",
     "fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
     "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
