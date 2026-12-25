@@ -24,6 +24,9 @@ on seizure and annulment (103/13); loss = 45/09 on seized, lost, destroyed or st
 | BIH-1884 | law čl. 19c st. 1 vs biometric čl. 2 st. 2 | permission_conflict, 36 months |
 | BIH-1885 | identity card law čl. 25 st. 1 vs biometric čl. 2 st. 2 | duty_conflict, use of identity card data |
 
+Result of MH-1382: BIH-1877, 1878 and 1881 proved; BIH-1876 rejected (the later instruction 79/13 displaces the rulebook of 55/09), BIH-1879 rejected
+(deciding on a seizure and taking the document are two acts). For the ministry: the rulebook of 55/09 on collection was never expressly repealed.
+
 ## The leads that became no candidate
 
 | Lead | Result |
@@ -77,5 +80,5 @@ on seizure and annulment (103/13); loss = 45/09 on seized, lost, destroyed or st
 
 ## Not compared
 
-The Agency's law (56/08), the state criminal procedure code, the state citizenship law and the personal data law (MH-108) are not in the corpus or not
+The Agency's law (56/08), the state criminal procedure code, the state citizenship law (ingested since; MH-1382 read its čl. 18–24 for BIH-1879) and the personal data law (MH-108) are not in the corpus or not
 compared; BIH-1885 and BIH-1879 may turn on the first and third. The bylaws of MH-1024 are left to MH-1054.

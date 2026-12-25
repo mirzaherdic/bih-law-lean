@@ -3,7 +3,7 @@
   "title": "Collecting a travel document by proxy: open to every holder (state Zakon o putnim ispravama čl. 18 st. 7) vs in person, by proxy only where the application was taken by the mobile station (rulebook 55/09 čl. 2 st. 1, 3 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Izuzetno, putna isprava može se preuzeti putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave organ nadležan za izdavanje putne isprave zaprimio putem mobilne radne stanice."
     }
   ],
-  "explanation": "An applicant applied at the counter, not at a mobile station, and sends an authorised person to collect the passport. The law (paragraph added by 60/13) lets any travel document be collected in person, by proxy or by post; the rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. The rulebook is older than 60/13 and the corpus notes found no act repealing it. The ministry's later instruction (79/13 čl. 2 and 3) repeats the law's choice for every applicant and does not name the rulebook. Doubts: (1) the law leaves the manner to an instruction, which 79/13 is, so the rulebook may be regarded as tacitly replaced; (2) 'izuzetno' could be read as not exhaustive, but the exception would then have no effect. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The bylaw of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "explanation": "Rejected in MH-1382 (see rejected_reason). The case considered: an applicant applied at the counter, not at a mobile station, and sends an authorised person to collect the passport. The law (čl. 18 st. 7, added by 60/13) lets a travel document be collected in person, by proxy or by post, in a manner an instruction prescribes; the rulebook of 2009 allows a proxy only for applications taken by the mobile station. The instruction of 2013 repeats the law's choice for every applicant. It does not name the rulebook, no act repealing the rulebook was found, and IDDEEA still lists it: an official who followed it would act against the later instruction and the law, so the ministry should repeal it. If the instruction had not displaced it, the rulebook would be in genuine conflict with the law (conflict_if_rulebook_still_applied). The rulebook's rule is read as general with one exception, as it is worded, not as a special rule for applications at the counter. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. The rulebook was read in IDDEEA's copy, which could not be compared with the gazette's page. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md); examined in MH-1382.",
   "found_in": "MH-1052",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1876",
+    "theorem": "BihLaw.Findings.Bih1876.not_genuine"
+  },
+  "rejected_reason": "The rulebook's rule no longer governs the case, proved in Lean (MH-1382): BihLaw.Findings.Bih1876.instruction_settled, not_genuine. The ministry that issued the rulebook (55/09) has since regulated collection anew for every applicant in the instruction the law calls for (79/13 čl. 2: in person, by proxy or by post). Both are bylaws of one legal order, neither issued under the other, so lex posterior settles the pair for the instruction, and the instruction agrees with the law (law_and_instruction_agree). No norm that still governs the case contradicts the law."
 }

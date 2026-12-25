@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1382 · State bylaws of 55/09 on travel documents: BIH-1877, 1878, 1881 proved (await the cross-check); BIH-1876 rejected (settled by the later instruction 79/13), BIH-1879 rejected (deciding on a seizure and taking the document are two acts). ZUP čl. 215 st. 1 is not read as replacing the appeal body of a law of the field (čl. 214 st. 3).
 - 2026-12-25 · MH-1372 · Cross-check of BIH-1455 (classification codes of case files in Zapadnohercegovački kanton, federal 01 to 45 vs cantonal 01 to 49): second formalization proves it; certified
 - 2026-12-25 · MH-1370 · BIH-1866 and BIH-1867 proved (candidate, awaiting cross-check): the cantonal laws on institutions of Posavina and Kanton 10 give the court register to the cantonal court, the FBiH law on courts čl. 24 to the municipal courts in Orašje and Livno; the pharmacy rulebook is no longer the opposing norm.
 - 2026-12-25 · MH-1369 · Certify (MH-1200 batch 1): BIH-1870, 1871 proved (name of a public institution only in the Latin script, Posavina and Kanton 10); BIH-1865, 1868, 1869 rejected (private founder; dispute against the Government's ruling annulling a statute)
