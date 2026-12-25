@@ -27,7 +27,7 @@ BIH-1503, 1504, 1506–1511 fall. BIH-1502 does not depend on it: čl. 137 st. 2
 - In Lean: a `Reading` (both levels; cantonal inspectors only when they apply federal or BiH regulations; federal inspectors only). Choose a witness who
   applies a federal regulation, so that the conflict holds on the first two, and prove that nothing collides on the third (`Bih1503.lean`).
 
-Outcome of batch 1 (MH-1062): BIH-1502 to 1506 proved, awaiting the cross-check; BIH-1513 rejected (čl. 152 st. 3 yields to its own act).
+Outcome of batch 1 (MH-1062): BIH-1502 to 1506 proved, certified in the cross-check MH-1416; BIH-1513 rejected (čl. 152 st. 3 yields to its own act).
 
 ## Candidates added (12)
 
