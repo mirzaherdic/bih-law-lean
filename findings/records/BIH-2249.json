@@ -3,7 +3,7 @@
   "title": "Guardian who keeps an entrusted thing of small value: a fine or up to three years for a guardian (FBiH Krivični zakon čl. 290 st. 2) vs a fine or up to six months for a thing of small value (FBiH Krivični zakon čl. 290 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a guardian who keeps a ward's thing of small value, wanting no more than that. One year of prison is allowed by st. 2 and forbidden by st. 4. The conditions cross: st. 2 looks at the person, st. 4 at the value, and neither names the other. The usual rule that the gravest qualified form absorbs the others does not help, because one circumstance raises the penalty and the other lowers it. Both paragraphs are forms of one offence, so the objection of concurrence is weak here. Doubt: a court may hold that breach of guardianship excludes the milder form. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+  "explanation": "Who: a guardian who keeps a ward's thing of small value, wanting no more than that. St. 2 (guardian) allows up to three years, st. 4 (small value) up to six months, and neither names the other. But st. 2 is written for the offence of st. 1, and the act treats the small case as an offence of its own (čl. 290 st. 6; čl. 286 st. 3; čl. 287 st. 1 and 3), so only st. 4 applies: see the reason for rejection. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
   "found_in": "MH-1312",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2249",
+    "theorem": "BihLaw.Findings.Bih2249.not_genuine"
+  },
+  "rejected_reason": "The two paragraphs do not apply to one case, proved in Lean (MH-1613): BihLaw.Findings.Bih2249.not_genuine. St. 2 reaches the guardian who commits 'krivično djelo iz stava 1', and keeping a thing of small value is the offence of st. 4, not of st. 1: st. 6 lists the offences 'iz st. 1., 4. i 5.' side by side, as čl. 286 st. 3 does for theft. Čl. 287 shows what a reference to st. 1 means: aggravated theft is a 'krađa (član 286. stav 1.)', and a small theft ('član 286. stav 2.') in the same circumstances has its own band in čl. 287 st. 3. So a guardian who keeps a thing of small value is punished under st. 4 (only_small_band), and the guardianship counts within that band (čl. 49 st. 1). If instead the graver paragraph took the case, nothing would collide either (no_collision_if_graver_absorbs). Only if both applied at once would there be a conflict (conflict_if_both_apply); nothing in the article says that."
 }

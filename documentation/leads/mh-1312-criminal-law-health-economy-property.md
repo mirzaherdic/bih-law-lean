@@ -42,6 +42,11 @@ for that amount displaces the lower ones of its article, and what is left are th
 - **BIH-2239** proved. The loan need not be the gain: a loan the company cannot repay is damage in its full amount. Between 10,000 and 50,000 KM the clash turns round (also proved).
 - **BIH-2240** proved. Čl. 273 is not strictly narrower than čl. 247 st. 1 tač. c, and 'uskrati plaćanje' names no means.
 - **BIH-2241** proved, on the reading that whoever spends the tax money elsewhere withholds the payment; if only one who can pay on the due day can withhold, nothing collides.
+- **BIH-2247** proved. Čl. 252 is not special for legal persons: čl. 297 needs an aim of unlawful gain, čl. 252 does not.
+- **BIH-2248** proved, with a label false as to maker and place, so that the sense of 'porijeklo' does not matter. Main doubt: čl. 264 may protect the owner of the sign and čl. 265 the buyers (two offences).
+- **BIH-2249** rejected: 'krivično djelo iz stava 1' in čl. 290 st. 2 leaves out the small case of st. 4 (čl. 290 st. 6, 286 st. 3, 287 st. 1 and 3).
+- **BIH-2250** stays a candidate: whether bills and cheques are 'vrijednosni papiri' needs the laws on obligations, bills, cheques and the securities market, none of them in `corpus/`. Lead: the state law on the Central Bank
+  čl. 47 also punishes forging a cheque or security; not compared here.
 
 ## Leads of MH-1303 that were dropped
 
