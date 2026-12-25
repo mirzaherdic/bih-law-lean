@@ -18,6 +18,10 @@ and the rulebook on the electronic register čl. 7, 10, 12. Conflicts inside the
 BIH-1430 was rejected by MH-1005 while this search was under way: 'u vezi sa … vozačkim ispitima' means connected tasks. BIH-1806 has the same phrase over the same subjects, so the
 same result is to be expected; MH-1319 decides it.
 
+MH-1319 rejected both BIH-1806 and BIH-1808 with proofs (`BihLaw/Findings/Bih1806.lean`, `Bih1808.lean`). BIH-1808: the item has its content in the entries and
+corrections the register law leaves to the cantonal ministry (čl. 42 st. 2, 44, 47 st. 4–5, 50a; instruction tač. 52). The same words in the SBK law on the ministries
+(15/12, čl. 5: 'promjenu ličnog imena te naknadne upise i ispravke podataka u matičnim knjigama') are the same question: do not record it again.
+
 BIH-1807 has a history: traffic law čl. 177 st. 4 as published in 6/06 gave the control to the authorities for education **and** for internal affairs, through a joint body. The TK law
 (April 2010) copied that. 48/10 (čl. 46) rewrote čl. 177 and left only education. Read in the copies of iddeea.gov.ba (URLs in the act's `meta.json`).
 
