@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2687",
+  "title": "Public attorney of Županija Posavska or a deputy charged with an offence punishable by up to five years: must be removed from the service when criminal proceedings start (Zakon o pravobraniteljstvu čl. 26 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu",
+      "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+      "article": "čl. 26 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Pravobranitelj odnosno njegov zamjenik bit će udaljen od obavljanja službe ako je protiv njega pokrenut kazneni postupak ili postupak smjenjivanja od obavljanja dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the Prime Minister of the canton (for the cantonal attorney) and the mayor (for the city or municipal one). Witness: the indictment of the cantonal attorney for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention, no judgment and no procedure of dismissal. The cantonal law orders the removal from the service ('bit će udaljen') whatever the offence. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end (čl. 26 st. 5). The words 'pokrenut kazneni postupak' are those of čl. 19 itself. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the attorney's office is a cantonal body, and the canton's power to organise it may be raised against the reach of the federal law. The full pay is kept (čl. 26 st. 5), so the limitation is of the exercise of the office alone. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+  "found_in": "MH-1592",
+  "found_at": "2026-12-25"
+}

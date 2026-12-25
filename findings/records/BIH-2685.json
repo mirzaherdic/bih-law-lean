@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2685",
+  "title": "Civil servant in Županija Zapadnohercegovačka charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Zakon o državnim službenicima čl. 65 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "Ako se pokrene kazneni postupak sukladno članku 64. ovog Zakona, rukovoditelj tijela državne službe, dužan je državnog službenika odmah suspendirati u slučaju:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65 st. 1 tač. a",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "ako je protiv njega pokrenut kazneni postupak za kazneno djelo počinjeno u vršenju službene dužnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It leaves 70 % of the pay (čl. 65 st. 3 tač. a). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. 'Sukladno članku 64.' limits the duty to criminal proceedings on the facts considered in disciplinary proceedings, so in the witness disciplinary proceedings on the same facts are open too. Čl. 65a then allows a suspension because of them, where the breach may end the employment; a suspension on that ground could honour both laws, so the witness concerns a breach that cannot. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+  "found_in": "MH-1592",
+  "found_at": "2026-12-25"
+}

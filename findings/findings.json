@@ -141097,5 +141097,928 @@
     "explanation": "Addressee: the Assembly of the canton. Witness: a member of the independent board who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The member no longer meets the condition of čl. 26 tač. f ('da nije osuđivan za krivično djelo') and the Assembly dismisses them before the end of the mandate. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here the Assembly takes the decision, but the law leaves it no choice ('Skupština Kantona razrješava dužnosti'), as with the licence of BIH-2216, and KZ čl. 118 st. 1 tač. c itself counts a measure that a body has to carry out. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. (4) 'Prestane ispunjavati' is read to cover a conviction during the mandate: the condition was met on appointment and is no longer. A conviction that existed on appointment is the bar on becoming a member (BIH-1804). Members of the office for public complaints are dismissed on the same ground (čl. 59 st. 1 tač. a, čl. 56). KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
     "found_in": "MH-1594",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2674",
+    "title": "School or preschool worker or head in Unsko-sanski kanton charged with an offence punishable by three months to five years: must be suspended when the indictment is confirmed (Zakon o osnovnom odgoju i obrazovanju čl. 122 st. 5, čl. 147 st. 1, Zakon o predškolskom odgoju i obrazovanju čl. 71 st. 2, Zakon o srednjem obrazovanju čl. 135 st. 5, čl. 154 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o osnovnom odgoju i obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+        "article": "čl. 122 st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+        "quote": "U slučaju kada je protiv lica iz stava (1) ovog člana potvrđena optužnica za krivična djela za koja se odredbama važećeg Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica iz nastavnog procesa do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o osnovnom odgoju i obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+        "article": "čl. 147 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+        "quote": "U slučaju kada je protiv direktora potvrđena optužnica za krivična djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+        "article": "čl. 71 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+        "quote": "U slučaju kada je protiv lica iz stava (1) ovog člana potvrđena optužnica za krivična djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više, predškolska ustanova je obavezna donijeti odluku o suspenziji do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+        "article": "čl. 135 st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+        "quote": "U slučaju kada je protiv lica iz stava (1) ovog člana potvrđena optužnica za krivična djela za koja se odredbama važećeg Krivičnog zakona Federacije Bosne i Hercegovine, a posebno za krivična djela protiv braka, porodice i mladeži te sve vidove teških krivičnih djela, kao i djela za koje se može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+        "article": "čl. 154 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+        "quote": "U slučaju kada je protiv direktora potvrđena optužnica za krivična djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school or preschool institution, which must decide on the suspension. Witness: the indictment of the person for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention and no judgment. All three laws oblige it to suspend until the criminal proceedings end wherever the offence may be punished by three months of prison or more, so also in this case. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end and takes away the work and, for the staff, part of the pay (80 % is left in schools: čl. 122 st. 6, čl. 135 st. 6; 50 % in preschools: čl. 71 st. 4). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. Čl. 122 st. 5 suspends 'iz nastavnog procesa', a narrower measure than the others. The three laws carry one rule in nearly the same words, so they are one finding. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2675",
+    "title": "Civil servant in Unsko-sanski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Zakon o državnoj službi čl. 62 st. 1 tač. a, b) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+        "article": "čl. 62 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+        "quote": "Rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima kad se:"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+        "article": "čl. 62 st. 1 tač. a",
+        "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+        "quote": "protiv državnog službenika pokrene krivični postupak ili postupak zbog teške povrede službene dužnosti koja sadrži obilježja bića krivičnog djela počinjena u obavljanju službene dužnosti"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+        "article": "čl. 62 st. 1 tač. b",
+        "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+        "quote": "protiv državnog službenika pokrene krivični postupak ili postupak zbog teške povrede službene dužnosti zbog djela s obilježjima korupcije"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+        "article": "čl. 62 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+        "quote": "Suspenzija traje do okončanja krivičnog postupka ili postupka zbog teške povrede službene dužnosti, odnosno do isteka pritvora ili mjere zabrane."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end and leaves 50 % of the pay (čl. 63 st. 1). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. Tač. a and b also order a suspension when internal proceedings for a serious breach are started; the witness has none. Tač. a can be read so that 'počinjena u obavljanju službene dužnosti' limits both alternatives; the witness meets it. Tač. c (offences punishable by at least five years) meets čl. 19 only for a maximum of exactly five years or before the indictment, and is not claimed. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2676",
+    "title": "School worker or office holder in Kanton Sarajevo charged with an offence punishable by six months to five years: must be suspended from teaching when the indictment is confirmed (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 105 st. 3) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 105 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "U slučaju kada je protiv lica iz stava (1) ovog člana potvrđena optužnica za krivična djela za koja se odredbama Krivičnog zakona Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 36/03, 37/03 –Ispravka, 21/04 - Ispravka, 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17 i 31/23) može izreći kazna zatvora u trajanju od šest mjeseci i više, škola je obavezna donijeti odluku o suspenziji tih lica iz nastavnog procesa do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school. Witness: the indictment of the person for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention and no judgment. The cantonal law obliges the school to suspend the person wherever the offence may be punished by six months of prison or more. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end and takes away the teaching work; the act leaves the procedure and the pay to a rulebook and the collective agreements (čl. 105 st. 2). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. The suspension is 'iz nastavnog procesa', so for staff who do not teach its content is unclear. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2677",
+    "title": "Civil servant in Kanton Sarajevo charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Zakon o državnoj službi u Kantonu Sarajevo čl. 61 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+        "article": "čl. 61 st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
+        "quote": "Ako se protiv državnog službenika pokrene krivični postupak rukovodilac organa državne službe dužan je državnog službenika odmah suspendovati u slučaju kad se:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+        "article": "čl. 61 st. 1 tač. a",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
+        "quote": "protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u obavljanju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It takes away the work. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. The full pay is kept (čl. 61 st. 3), so the limitation is of the right to work in the post alone. Čl. 61 st. 2 allows a suspension where evidence points to the offence (tač. c); a head who uses it could be said to honour both laws, though it depends on the same suspicion. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2678",
+    "title": "Worker or head of a school or preschool institution in Tuzlanski kanton charged with a listed offence punishable by up to five years: must be suspended when the indictment is confirmed (Закон о основном одгоју и образовању čl. 88 st. 1, čl. 115 st. 1, Закон о предшколском одгоју и образовању čl. 57b st. 1, čl. 72a st. 1, Закон о средњем образовању и одгоју čl. 106 st. 1, čl. 136 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 88 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "U slučaju kada je protiv zaposlenika škole potvrđena optužnica za krivična djela podmićivanja i protiv službene i druge odgovorne dužnosti, krivična djela protiv spolne slobode i morala ili za druga krivična djela za koja se može izreći kazna zatvora veća od pet godina direktor škole obavezan je donijeti odluku o suspenziji tog zaposlenika, kao i za krivična djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u porodici, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zloupotrebom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, u kojim slučajevima je direktor škole dužan donijeti odluku o suspenziji zaposlenika bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 115 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "U slučaju kada je protiv direktora škole potvrđena optužnica za krivična djela podmićivanja i protiv službene i druge odgovorne dužnosti, krivična djela protiv spolne slobode i morala ili za druga krivična djela za koja se može izreći kazna zatvora veća od pet godina školski odbor obavezan je donijeti odluku o suspenziji direktora škole, kao i za krivična djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u porodici, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zloupotrebom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, u kojim slučajevima je školski odbor dužan donijeti odluku o suspenziji direktora bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о предшколском одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+        "article": "čl. 57b st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbennovineTKBR5-2022.pdf",
+        "quote": "U slučaju kada je protiv zaposlenika predškolske ustanove potvrđena optužnica za kaznena djela podmićivanja i protiv službene i druge odgovorne dužnosti, kaznena djela protiv spolne slobode i morala ili za druga kaznena djela za koja se može izreći kazna zatvora veća od pet godina, ravnatelj predškolske ustanove obvezan je donijeti odluku o suspenziji tog zaposlenika, kao i za kaznena djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u obitelji, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zlouporabom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i posebni slučajevi krivotvorenja isprave, ravnatelj predškolske ustanove dužan je donijeti odluku o suspenziji zaposlenika predškolske ustanove, bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о предшколском одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+        "article": "čl. 72a st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbennovineTKBR5-2022.pdf",
+        "quote": "U slučaju kada je protiv ravnatelja predškolske ustanove potvrđena optužnica za kaznena djela podmićivanja i protiv službene i druge odgovorne dužnosti, kaznena djela protiv spolne slobode i morala ili za druga kaznena djela za koja se može izreći kazna zatvora veća od pet godina, upravni odbor obvezan je donijeti odluku o suspenziji ravnatelja predškolske ustanove, kao i za kaznena djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u obitelji, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zlouporabom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, upravni odbor dužan je donijeti odluku o suspenziji ravnatelja bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 106 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "U slučaju kada je protiv zaposlenika škole potvrđena optužnica za krivična djela podmićivanja i protiv službene i druge odgovorne dužnosti, krivična djela protiv spolne slobode i morala ili za druga krivična djela za koja se može izreći kazna zatvora veća od pet godina direktor škole obavezan je donijeti odluku o suspenziji tog zaposlenika, kao i za krivična djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u porodici, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zloupotrebom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, u kojim slučajevima je direktor škole dužan donijeti odluku o suspenziji zaposlenika bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 136 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKbroj22-2021.pdf",
+        "quote": "U slučaju kada je protiv direktora škole potvrđena optužnica za krivična djela podmićivanja i protiv službene i druge odgovorne dužnosti, krivična djela protiv spolne slobode i morala ili za druga krivična djela za koja se može izreći kazna zatvora veća od pet godina školski odbor obavezan je donijeti odluku o suspenziji direktora škole, kao i za krivična djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u porodici, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zloupotrebom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, u kojim slučajevima je školski odbor dužan donijeti odluku o suspenziji direktora bez obzira na visinu zaprijećene kazne."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the school or institution (for staff) and the school or management board (for the head). Witness: the indictment of the person for forging a document (Krivični zakon FBiH čl. 373 st. 1, a fine or up to three years) is confirmed; there is no detention and no judgment. The three laws name this offence and order the suspension 'bez obzira na visinu zaprijećene kazne'. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end finally (st. 3 of each article) and leaves 70 % of the basic pay. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. For the offences not named and punishable by more than five years the two laws agree once the indictment is confirmed; the pair is limited to the named offences and groups punishable by up to five years. St. 2 of each article (suspension after an order for an investigation) only allows it and is not claimed. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2679",
+    "title": "Acting head of a school or preschool institution in Tuzlanski kanton: must be dismissed as soon as an investigation is ordered or an indictment confirmed for a listed offence (Закон о основном одгоју и образовању čl. 115 st. 11, Закон о предшколском одгоју и образовању čl. 72a st. 11, Закон о средњем образовању и одгоју čl. 136 st. 11) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о основном одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 8/21, 11/21, 22/21, 5/22, 6/22 – presuda Ustavnog suda FBiH U-31/21, 10/22, 11/22, 9/23 – presuda Ustavnog suda FBiH U-25/22, 12/23, 5/25",
+        "article": "čl. 115 st. 11",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Ако је за неко од кривичних дјела из члана 87. став (1) овог закона потврђена оптужница или донесена наредба о спровођењу истраге против вршиоца дужности директора, школски одбор дужан је истог првог наредног дана разријешити са функције вршиоца дужности директора и на ту функцију именовати друго лице."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о предшколском одгоју и образовању",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+        "article": "čl. 72a st. 11",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbennovineTKBR5-2022.pdf",
+        "quote": "Ako je za neko od kaznenih djela iz stavka (1) ovog članka potvrđena optužnica, određen pritvor ili donesena naredba o sprovođenju istrage protiv vršitelja dužnosti ravnatelja, upravni odbor dužan je istog prvog narednog dana razriješiti sa funkcije vršitelja dužnosti ravnatelja i na tu funkciju imenovati drugu osobu."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+        "article": "čl. 136 st. 11",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+        "quote": "Ако је за неко од кривичних дјела из члана 105. став (1) овог закона потврђена оптужница или донесена наредба о спровођењу истраге против вршиоца дужности директора, школски одбор дужан је истог неодложно разријешити са функције вршиоца дужности директора и на ту функцију именовати друго лице."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board or management board. Witness: the prosecutor orders an investigation against the acting head of a school for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year; an offence against life and body, listed in čl. 87 st. 1 and čl. 105 st. 1); there is no indictment, no detention and no judgment. The school laws order the dismissal the next day or without delay. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The dismissal is final: nothing in these provisions returns the post after an acquittal. The rule is harder than the suspension of a head with a full mandate, which starts with the indictment. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. Čl. 87 st. 1 and čl. 105 st. 1 are read as naming the kinds of offence, not the final conviction they also speak of. The preschool law names the offences of its čl. 72a st. 1 instead, so its witness is an investigation for forging a document (čl. 373 st. 1). For offences punishable by more than five years the pair collides too, but only between the order for the investigation and the confirmation of the indictment (čl. 19, first sentence). It may be argued that an acting head has no right to the post that could be limited, and that an investigation is not yet 'pokretanje krivičnog postupka'; in the second case čl. 2 st. 2 of the ZKP would still speak against a limitation of rights that early. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2680",
+    "title": "Employee, office holder or contractor of a higher education institution in Tuzlanski kanton charged with a listed offence punishable by up to five years: must be suspended, or the contract ended, when the indictment is confirmed (Zakon o visokom obrazovanju čl. 59 st. 3, 7, 10) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+        "article": "čl. 59 st. 3",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+        "quote": "U slučaju kada je protiv zaposlenika visokoškolske ustanove potvrđena optužnica za krivična djela podmićivanja i protiv službene i druge odgovorne dužnosti, krivična djela protiv spolne slobode i morala, krivično djelo izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, čedomorstvo, teška tjelesna povreda, vanbračna zajednica sa mlađim maloljetnikom, oduzimanje djeteta ili maloljetnika, zapuštanje ili zlostavljanje djeteta ili maloljetnika, napuštanje djeteta, nasilje u porodici, posjedovanje i omogućavanje uživanja opojnih droga, krivotvorenje isprave, posebni slučajevi krivotvorenja isprave ili za druga krivična djela za koja se može izreći kazna zatvora veća od pet godina rektor univerziteta, odnosno direktor visoke škole kao visokoškolske ustanove obavezan je donijeti odluku o suspenziji tog zaposlenika do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+        "article": "čl. 59 st. 7",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+        "quote": "Odredba stava (3) ovog člana shodno se primjenjuje i na nosioce funkcija u visokoškolskoj ustanovi, u kojem slučaju organ nadležan za njegovo imenovanje i razrješenje donosi odluku o suspenziji (najduže do isteka mandata)"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+        "article": "čl. 59 st. 10",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+        "quote": "U slučaju iz stavova (2), (3) i (4) ovog člana, sa licima koja na visokoškolskoj ustanovi nisu u radnom odnosu, ali su angažovana po osnovu nekog drugog ugovora, visokoškolska ustanova je obavezna po saznanju postojanja takvog slučaja, bez odlaganja, ugovor jednostrano raskinuti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the rector or director, and the appointing body. Witness: the indictment of a lecturer for forging a document (Krivični zakon FBiH čl. 373 st. 1, a fine or up to three years) is confirmed; there is no detention and no judgment. The cantonal law names this offence and obliges the rector or director to suspend an employee, the appointing body to suspend an office holder, and the institution to end at once the contract of a person engaged otherwise (st. 10). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The suspension lasts until the proceedings end and leaves 50 % of the basic pay (čl. 59 st. 8); the end of the contract under st. 10 is final. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. The pair is limited to the named offences and groups punishable by up to five years; for heavier ones the laws agree once the indictment is confirmed. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2681",
+    "title": "Civil servant in Tuzlanski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Закон о државној служби у Тузланском кантону čl. 65 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о државној служби у Тузланском кантону",
+        "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+        "article": "čl. 65 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+        "quote": "Руководилац органа државне службе дужан је државног службеника одмах суспендовати ако се: … против државног службеника покрене кривични поступак за кривично дјело почињено у обављању службене дужности"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end (čl. 65 st. 4) and leaves half of the basic pay (čl. 67 st. 1). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. Čl. 65 st. 2 also allows a suspension on wide other grounds (serious reasons that point to an offence, tač. d; other justified reasons, tač. e). A head who uses them could honour both laws, which narrows the pair; the witness assumes that none is given besides the proceedings. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2682",
+    "title": "School worker in Zeničko-dobojski kanton prosecuted for a listed offence punishable by up to five years: must be suspended while the criminal proceedings run (Zakon o osnovnoj školi čl. 77 st. 1, Zakon o srednjoj školi čl. 121 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+        "article": "čl. 77 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+        "quote": "Radnik škole privremeno se suspenduje sa poslova i radnih zadataka koje vrši ako je protiv njega pokrenut krivični postupak za djela iz člana 76. stav (1) ovog zakona, do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+        "article": "čl. 76 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+        "quote": "Za rad sa djecom osnovnoškolskog uzrasta nepodoban je radnik škole koji je pravosnažnom presudom osuđen na kaznu zatvora za krivično djelo protiv ustavnog poretka, protiv čovječnosti i međunarodnog prava, protiv života i tijela"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+        "article": "čl. 121 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+        "quote": "Radnik škole privremeno se suspenduje sa poslova i radnih zadataka koje vrši ako je protiv njega pokrenut krivični postupak za djela iz člana 120. stav (1) ovog Zakona, do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+        "article": "čl. 120 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+        "quote": "Za rad sa učenicima nepodoban je radnik škole koji je pravosnažnom presudom osuđen na kaznu zatvora za krivično djelo protiv ustavnog poretka, protiv čovječnosti i međunarodnog prava, protiv života i tijela"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the school. Witness: the indictment of the person for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention and no judgment. An offence against life and body is among those of čl. 76 st. 1 and čl. 120 st. 1, and both laws order the suspension once proceedings are started for it. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end; the difference in pay is returned only after an acquittal or a discontinuance (st. 5 of both articles). The words 'pokrenut krivični postupak' are those of čl. 19 itself. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. Čl. 76 st. 1 and čl. 120 st. 1 are read as naming the kinds of offence, not the final prison sentence they also speak of (on the other reading the suspension would have no case). St. 2 of both articles allows a suspension on suspicion of the same offence; it follows from the same suspicion, but a head who uses it could be said to honour both laws, which is a doubt for certification. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2683",
+    "title": "Police commissioner of Zeničko-dobojski kanton charged with an offence punishable by up to five years: must be suspended when the indictment is confirmed (Zakon o unutrašnjim poslovima čl. 53 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+        "article": "čl. 53 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+        "quote": "Policijski komesar se privremeno suspenduje sa rada ako je protiv njega potvrđena optužnica za krivično djelo do okončanja krivičnog postupka."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+        "article": "čl. 53 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+        "quote": "Vlada Kantona na prijedlog ministra donosi odluku o privremenoj suspenziji u skladu sa stavom (1) ovog člana i odluka o suspenziji je konačna."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the Government of the canton, on the minister's proposal. Witness: the indictment of the commissioner for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension whatever the offence. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end, takes away the weapon and badge (čl. 53 st. 3) and leaves 85 % of the pay (čl. 53 st. 4). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2684",
+    "title": "School employee in Županija Zapadnohercegovačka charged with a listed offence punishable by up to five years: the school board decides on suspension when the indictment is filed (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 77 st. 10, u srednjoj školi čl. 86 st. 10) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "article": "čl. 77 st. 10",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+        "quote": "Ukoliko protiv zaposlenika škole bude podignuta optužnica za kaznena djela protiv života i tijela, kaznena djela protiv spolne slobode i ćudoređa i kaznena djela protiv zdravlja ljudi i imovine iz Kaznenog zakona Federacije BiH, (“Službene novine FBiH”, broj: 36/03, 21/04, 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17 i 31/23 )školski odbor donosi odluku o suspenziji zaposlenika."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+        "article": "čl. 86 st. 10",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+        "quote": "Ukoliko protiv zaposlenika škole bude podignuta optužnica za kaznena djela protiv života i tijela, kaznena djela protiv spolne slobode i ćudoređa i kaznena djela protiv zdravlja ljudi i imovine iz Kaznenog zakona Federacije BiH(,,Službene novine Federacije BiH”,broj: 36/03, 21/04, 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17 i 31/23), školski odbor donosi odluku o suspenziji zaposlenika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board. Witness: an indictment of a teacher for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year; an offence against life and body) is filed and confirmed; there is no detention and no judgment. Both laws say that the board 'donosi odluku o suspenziji' where an indictment is filed for an offence of the listed groups. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until a final judgment and leaves 80 % of the pay (st. 11 of both articles). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. 'Donosi odluku o suspenziji' is read as a duty, as st. 11 takes the suspension for granted and nothing speaks of an assessment; if it only gives the power to decide, the board can wait and nothing collides. 'Podignuta' is filed, not confirmed: for the listed offences punishable by more than five years the pair collides too, between the filing and the confirmation (čl. 19, first sentence). Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2685",
+    "title": "Civil servant in Županija Zapadnohercegovačka charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Zakon o državnim službenicima čl. 65 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+        "article": "čl. 65 st. 1",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+        "quote": "Ako se pokrene kazneni postupak sukladno članku 64. ovog Zakona, rukovoditelj tijela državne službe, dužan je državnog službenika odmah suspendirati u slučaju:"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+        "article": "čl. 65 st. 1 tač. a",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+        "quote": "ako je protiv njega pokrenut kazneni postupak za kazneno djelo počinjeno u vršenju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It leaves 70 % of the pay (čl. 65 st. 3 tač. a). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. 'Sukladno članku 64.' limits the duty to criminal proceedings on the facts considered in disciplinary proceedings, so in the witness disciplinary proceedings on the same facts are open too. Čl. 65a then allows a suspension because of them, where the breach may end the employment; a suspension on that ground could honour both laws, so the witness concerns a breach that cannot. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2686",
+    "title": "Civil servant in Kanton 10 charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Zakon o državnim službenicima i namještenicima čl. 75 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 75 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Ako se pokrene kazneni postupak rukovoditelj tijela državne službe dužan je državnog službenika odmah suspendirati u slučajevima ako se:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 75 st. 1 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "protiv državnog službenika pokrene kazneni postupak za kazneno djelo počinjeno u obavljanju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It takes away the work. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. The full pay is kept (čl. 75 st. 3 tač. a), so the limitation is of the right to work in the post alone. Čl. 75 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings ('ako se pokrene kazneni postupak'). Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2687",
+    "title": "Public attorney of Županija Posavska or a deputy charged with an offence punishable by up to five years: must be removed from the service when criminal proceedings start (Zakon o pravobraniteljstvu čl. 26 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o pravobraniteljstvu",
+        "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+        "article": "čl. 26 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Pravobranitelj odnosno njegov zamjenik bit će udaljen od obavljanja službe ako je protiv njega pokrenut kazneni postupak ili postupak smjenjivanja od obavljanja dužnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the Prime Minister of the canton (for the cantonal attorney) and the mayor (for the city or municipal one). Witness: the indictment of the cantonal attorney for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention, no judgment and no procedure of dismissal. The cantonal law orders the removal from the service ('bit će udaljen') whatever the offence. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts until the proceedings end (čl. 26 st. 5). The words 'pokrenut kazneni postupak' are those of čl. 19 itself. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the attorney's office is a cantonal body, and the canton's power to organise it may be raised against the reach of the federal law. The full pay is kept (čl. 26 st. 5), so the limitation is of the exercise of the office alone. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2688",
+    "title": "Civil servant in Bosansko-podrinjski kanton Goražde charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Закон о државној служби čl. 61 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о државној служби у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/18, 6/20, 5/24",
+        "article": "čl. 61 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-3-18.pdf",
+        "quote": "Ако се против државног службеника покрене кривични поступак, руководилац органа државне службе дужан је државног службеника одмах суспендовати у случају кад се: … против државног службеника покрене кривични поступак за кривично дјело почињено у обављању службене дужности"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It takes away the work. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. The full pay is kept (čl. 61 st. 3), so the limitation is of the right to work in the post alone. Čl. 61 st. 2 allows a suspension where evidence points to the offence (tač. c); a head who uses it could be said to honour both laws, though it depends on the same suspicion. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2689",
+    "title": "Head of a secondary school in Bosansko-podrinjski kanton Goražde prosecuted for a listed offence punishable by up to five years: must be suspended at once when proceedings start (Закон о средњем образовању и одгоју čl. 144 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+        "article": "čl. 144 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+        "quote": "Ако се покрене поступак против директора за кривична дјела из члана 117. став (1), овог Закона или се налази у притвору или је затечен у извршењу кривичног дјела за које се може изрећи казна затвора у трајању од најмање пет година, школски одбор је обавезан одмах да суспендира директора школе."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о средњем образовању и одгоју",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+        "article": "čl. 117 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+        "quote": "Неподобно је за рад са дјецом лице које је правоснажном пресудом осуђено на казну затвора за кривично дјело против уставног поретка, против живота и тијела"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board. Witness: the indictment of the person for a light bodily injury (Krivični zakon FBiH čl. 173 st. 1, a fine or up to one year) is confirmed; there is no detention and no judgment. An offence against life and body is among those of čl. 117 st. 1, and the board is obliged to suspend the head at once when proceedings are started for it. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It lasts, by the rule on the acting head, until the proceedings end (čl. 144 st. 3). Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. Čl. 117 st. 1 is read as naming the kinds of offence, not the final prison sentence it also speaks of. 'Поступак' is read as the criminal proceedings, since it is brought 'за кривична дјела'. The full pay is kept (čl. 144 st. 2). The rule for the other workers, čl. 117a st. 1, refers to an article that names no offence and applies to nothing (BIH-0730); read as meaning čl. 117 st. 1 it would collide in the same way. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2690",
+    "title": "Employee, office holder or contractor of a higher education institution in Bosansko-podrinjski kanton Goražde charged with a listed offence punishable by up to five years: must be suspended, or the contract ended, when the indictment is confirmed (Закон о високом образовању čl. 59 st. 3, 7, 10) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о високом образовању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+        "article": "čl. 59 st. 3",
+        "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+        "quote": "У случају када је против запосленика високошколске установе потврђена оптужница за кривична дјела подмићивања и против службене и друге одговорне дужности, кривична дјела против сполне слободе и морала, кривично дјело изазивање националне, расне и вјерске мржње, раздора или нетрпељивости, чедоморство, тешка тјелесна повреда, ванбрачна заједница са млађим малољетником, одузимање дјетета или малољетника, запуштање или злостављање дјетета или малољетника, напуштање дјетета, насиље у породици, посједовање и омогућавање уживања опојних дрога, кривотворење исправе, посебни случајеви кривотворења исправе или за друга кривична дјела за која се може изрећи казна затвора већа од пет година, ректор универзитета, односно директор високе школе као високошколске установе обавезан је донијети одлуку о суспензији тог запосленика до окончања кривичног поступка."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о високом образовању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+        "article": "čl. 59 st. 7",
+        "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+        "quote": "Одредба става (3) овог члана сходно се примјењује и на носиоце функција у високошколској установи, у којем случају орган надлежан за његово именовање и разрјешење доноси одлуку о суспензији (најдуже до истека мандата)"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о високом образовању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+        "article": "čl. 59 st. 10",
+        "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+        "quote": "У случају из ставова (2), (3) и (4) овог члана, са лицима која на високошколској установи нису у радном односу, али су ангажована по основу неког другог уговора, високошколска установа је обавезна по сазнању постојања таквог случаја, без одлагања, уговор једнострано раскинути."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the rector or director, and the appointing body. Witness: the indictment of a lecturer for forging a document (Krivični zakon FBiH čl. 373 st. 1, a fine or up to three years) is confirmed; there is no detention and no judgment. The cantonal law names this offence and obliges the rector or director to suspend an employee, the appointing body to suspend an office holder, and the institution to end at once the contract of a person engaged otherwise (st. 10). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The suspension lasts until the proceedings end and leaves 50 % of the basic pay (čl. 59 st. 8); the end of the contract under st. 10 is final. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. The pair is limited to the named offences and groups punishable by up to five years; for heavier ones the laws agree once the indictment is confirmed. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+    "found_in": "MH-1592",
+    "found_at": "2026-12-25"
   }
 ]

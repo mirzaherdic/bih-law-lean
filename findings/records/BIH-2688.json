@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2688",
+  "title": "Civil servant in Bosansko-podrinjski kanton Goražde charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (Закон о државној служби čl. 61 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о државној служби у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/18, 6/20, 5/24",
+      "article": "čl. 61 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-3-18.pdf",
+      "quote": "Ако се против државног службеника покрене кривични поступак, руководилац органа државне службе дужан је државног службеника одмах суспендовати у случају кад се: … против државног службеника покрене кривични поступак за кривично дјело почињено у обављању службене дужности"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed; there is no detention and no judgment. The cantonal law orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. It takes away the work. Doubts: (1) the measure may be seen as one of the employer or service, outside čl. 19; then nothing collides and the finding must be rejected; (2) where the act also allows a suspension on another ground that is given in the case, a suspension on it honours both laws, so the witness has none; (3) the FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a orders the same suspension for the federal civil servants, which suggests that the legislature saw it as a measure of the service; that law does not bind this canton of itself (4/12, after U-27/09), so it does not settle the pair. The full pay is kept (čl. 61 st. 3), so the limitation is of the right to work in the post alone. Čl. 61 st. 2 allows a suspension where evidence points to the offence (tač. c); a head who uses it could be said to honour both laws, though it depends on the same suspicion. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1592-suspension-on-indictment.md.",
+  "found_in": "MH-1592",
+  "found_at": "2026-12-25"
+}

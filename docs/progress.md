@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1592 · Suspension or removal because of an indictment or started proceedings in cantonal education, civil service, attorney and internal affairs laws vs the FBiH Zakon o krivičnom postupku čl. 19: 17 candidates (BIH-2674 to 2690), the rest dropped with reasons, record mh-1592.json; appointment bars and the civil service law čl. 59 left to MH-1947
 - 2026-12-25 · MH-1607 · Juvenile law 7/14 (batch 2): BIH-2159 (home, 23rd birthday before six months) and BIH-2161 (withdrawn visits) proved; BIH-2160, 2163, 2164 rejected with proofs
 - 2026-12-25 · MH-1602 · BIH-2213, 2183, 2200, 2214 (convicted candidates for the police in ZDK, HNK, TK, Kanton 10) and BIH-2215 (Kanton 10 civil service after a suspended sentence) proved against the FBiH Krivični zakon čl. 117, 119, 121; await the cross-check
 - 2026-12-25 · MH-1605 · FBiH Krivični zakon against the Zakon o krivičnom postupku: BIH-2170 (procedure law for companies, lex specialis), BIH-2171 (objects taken without a conviction) and BIH-2172 (deletion of a suspended sentence; both lex posterior, no collision on the other reading) rejected with Lean proofs; no cross-check needed
