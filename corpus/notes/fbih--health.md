@@ -134,3 +134,19 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
 - **Searched in MH-1178** (`documentation/leads/mh-1178-specialisations.md`): the leads above became BIH-2051, BIH-2052, BIH-2059, BIH-2060 or were
   dropped with reasons there; further candidates BIH-2053 to 2058 and 2061.
+
+## Rulebook on the conditions for private practice (MH-1844)
+
+Act: `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse`
+
+- **Addressees.** `private practice (privatna praksa, grupna privatna praksa)` for the general conditions, `private practice (<surgery or laboratory as printed>)` for rooms and
+  equipment, `health worker (holder of the approval …)`, `health worker (joining in a group private practice; …)`, `health worker (applicant; …)`, and the profession where the text names
+  one. 'Ministarstvo' is the `cantonal ministry of health`, 'kantonalni ministar' the `cantonal minister of health`.
+- **Norms.** A room list is one norm naming every item, with a `covered` record; an equipment inventory is one norm per item with the condition 'inventory of equipment'; the documents
+  of čl. 58 and 59 are one norm per item. Dashes are "(item k) …".
+- **Amended.** Čl. 12 (ban on advertising) deleted by 16/14; the ban of the law, čl. 180, stays. Čl. 4, 55 and 59 carry 66/15, čl. 19a carries 1/26.
+- **References to the rulebook on health care institutions.** Čl. 9 cites 26/12, 23/13 and 90/13, repealed by 5/20. Čl. 27 and 28 of 5/20 still hold the rooms and equipment of family
+  medicine (čl. 18 st. 5, 36 st. 1); čl. 149, cited by čl. 28 for radiotherapy, is there the definition of the general hospital.
+- **Leads, not findings.** Čl. 4 st. 2 and 55 (66/15) let health workers without an approval found a group practice; the law, čl. 169 st. 1, speaks of those 'koji obavljaju privatnu praksu'.
+  Čl. 5 st. 1 opens contracts with institutions to every approved health worker; the law, čl. 170 st. 1, to those with high education. Čl. 61 st. 1 gives the decision to the ministry, the
+  law, čl. 165 st. 1, to the cantonal minister. Čl. 13 st. 4 (a second and third dentist) stands beside čl. 168 st. 3 of the law and čl. 30 of the law on dentistry. Čl. 28 (above).

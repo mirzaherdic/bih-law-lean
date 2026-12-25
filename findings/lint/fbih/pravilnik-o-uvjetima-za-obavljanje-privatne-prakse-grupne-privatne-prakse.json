@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00257",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse",
+  "article": "čl. 58",
+  "quote": "privatna privatna",
+  "target": "'privatna' twice",
+  "word": "privatna",
+  "paragraph": 2,
+  "offset": 2064,
+  "evidence": "'privatna privatna' in čl. 58 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOUvjetimaZaObavljanjePrivatnePrakseGrupnePrivat.lint_00257",
+  "found_in": "MH-1844"
+ }
+]

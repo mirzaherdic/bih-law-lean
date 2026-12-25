@@ -201,6 +201,22 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 - The Ministry's regulations are the pages `https://mz.ks.gov.ba/node/<n>`, n about 7640–7720, one act each (the title is in `<title>`): a quick
   way to look for a federal health bylaw.
 
+## FBiH rulebook on the conditions for private practice (MH-1844)
+
+`corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse`, built by `scripts/corpus/fbih_private_practice.py`. Probed on 2026-12-25.
+
+| Issue | Text used | SHA-256 |
+|---|---|---|
+| 104/13 (30. 12. 2013) | `https://mz.ks.gov.ba/node/7554`, `…/files/2023-08/grupna%2520praksa.pdf`: gazette pages, text layer, the whole Bosnian text | `bcc578914463…` |
+| 104/13, Croatian (compared) | vladahbz.com `Pravilnik o privatnoj praksi 104-13.pdf`, Wayback capture 20210927163747 | `2ca45150affb…` |
+| 16/14 (28. 2. 2014) | vladahbz.com `broj 16-14.pdf`, Wayback capture 20210927153135, text layer; node 7554 has the page as vector outlines | `2ad6be479681…` |
+| 66/15 (28. 8. 2015) | node 7554, `broj-izmjene_66.pdf.pdf`: gazette pp. 14–15 as vector outlines, rendered and transcribed | `201e5125c7b3…` |
+| 1/26 (9. 1. 2026) | the dental chamber's typed copy, `stomatoloskakomora.ba/wp-content/uploads/2026/01/Pravilnik-privatna-praksa-izmjena-2026-3.pdf` | `f8b6f3556465…` |
+
+- **Not used**: uip-zzh.com has 66/15 but answered 503 (`retry-after: 86400`). vladahbz.com, ljkzedo.ba and kdzifbih.ba answered with a bot check, which was
+  not passed; the Wayback captures of the first were used. The Ministry's list page `mz.ks.gov.ba/propisi/propisi-ministarstva?page=3` shows each act's files.
+- **Amendments**: none other in the act lists 2010–2026 (`--match 'PRIVATNE PRAKSE' --match 'PRIVATNU PRAKSU'`; the six usual issues not conclusive).
+
 ## The law on the basics of social protection, civilian victims of war and families with children (MH-1536)
 
 `corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`, built by `scripts/corpus/fbih_social_protection.py`. Probed on 2026-12-24.

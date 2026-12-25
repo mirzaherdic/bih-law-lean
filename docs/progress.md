@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1844 · FBiH rulebook on the conditions for private practice (104/13 with 16/14, 66/15, 1/26) ingested: 70 articles, 220 norms; BIH-2091 read again, its doubt on the rulebook settled, stays a candidate
 - 2026-12-25 · MH-1523 · Cross-checked BIH-1711, BIH-1712 and BIH-1713: second formalizations written blind prove all three; certified, with the differences in their explanations
 - 2026-12-25 · MH-1526 · Cross-check: BIH-1265 certified (Tuzlanski kanton research register: only proof of full-time employment vs contracts or statements of intent in the state instruction 17/15)
 - 2026-12-25 · MH-1509 · Cross-check: BIH-1685 and BIH-1686 (two fines for one traffic offence) certified; BIH-1687 stays a candidate, since čl. 232 may prevail as the special rule for public roads

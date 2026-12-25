@@ -1,0 +1,32 @@
+{
+  "title": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+    "https://web.archive.org/web/20210927163747id_/http://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Pravilnik%20o%20privatnoj%20praksi%20104-13.pdf",
+    "https://web.archive.org/web/20210927153135id_/http://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/broj%2016-14.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj-izmjene_66.pdf.pdf",
+    "https://stomatoloskakomora.ba/wp-content/uploads/2026/01/Pravilnik-privatna-praksa-izmjena-2026-3.pdf",
+    "https://mz.ks.gov.ba/node/7554"
+  ],
+  "fetched_at": "2026-12-25T11:58:18Z",
+  "consolidated": false,
+  "articles": 70,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 165 st. 2, 169 st. 2 and 170 st. 2 with čl. 236 st. 1 alineja 35 of the Zakon o zdravstvenoj zaštiti (46/10, 75/13), no. 01-37-7850/13 of 27. 12. 2013, Službene novine Federacije BiH 104/13 of 30. 12. 2013, in force on the eighth day after publication (čl. 69), 7. 1. 2014. It is the rulebook to which čl. 135 of that law refers for the rooms and equipment of a unit let by a health care institution.",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7554), split by scripts/corpus/fbih_private_practice.py. The Bosnian text is taken; every run compares it with the whole Croatian text (gazette pages posted by the Government of Kanton 10, read in a Wayback capture of 27. 9. 2021): the same articles, paragraphs, list items and numbers, but for čl. 13 st. 1, where the Croatian text leaves out the '(2)' of 'stav (2)'. The Serbian text was not compared.",
+    "Amendments applied by amend.py (scripts/corpus/amendments/fbih-<slug>.json): 16/14 (28. 2. 2014, in force 8. 3. 2014) čl. 1 deletes čl. 12 (the ban on advertising); 66/15 (28. 8. 2015, in force 5. 9. 2015) čl. 1 and 3 replace čl. 4 and 59, its čl. 2 deletes words of čl. 55; 1/26 (9. 1. 2026, in force 17. 1. 2026) čl. 1 inserts čl. 19a. No official consolidated text was found.",
+    "Texts of the amending acts: 16/14 from the gazette page (text layer); 66/15 from gazette pp. 14–15 on mz.ks.gov.ba, drawn as vector outlines, read from a rendering and transcribed (scripts/corpus/transcribed/), its Bosnian text compared by eye with the Serbian one on the same pages; 1/26 from a typed copy posted by the dental chamber (Komora doktora stomatologije FBiH), not the gazette page. 66/15 čl. 4 (procedures begun before 5. 9. 2015 end under the earlier rules) is in amending_acts.jsonl.",
+    "Later amendments: none in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match 'PRIVATNE PRAKSE' --match 'PRIVATNU PRAKSU'; read 2026-12-25, MH-1844; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005).",
+    "Čl. 9, 18 st. 5, 28 and 36 cite the rulebook on space, equipment and staff of health care institutions; čl. 9 by its numbers 26/12, 23/13 and 90/13, which 5/20 čl. 221 repealed from 30. 1. 2020. Its successor of the same title is 5/20 (1/26), in the corpus; the article numbers cited here were written for 26/12 and may not fit it.",
+    "Corrected: hyphens of compounds printed at a line end ('medicinsko-biohemijski', čl. 13, 38, 39; 'mikrobiološko-parazitološkog', čl. 24; 'test-tablete', čl. 47; 'fizioterapeut-tehničar', čl. 48; 'medicinsko-tehničke', čl. 68). Kept as printed: 'notofikaciju' (čl. 7), 'utvrđivanje' for 'utvrđivanju' (čl. 7 st. 2), 'grupa praksa' (čl. 8 st. 2), 'intervencija' (čl. 18), 'ortoreter' (čl. 38), 'suzi sterilizator' and other slips in the lists of čl. 39 and 40, 'moraju imaju imati' (čl. 45), '+40C', '-200C', '+440C' for degrees Celsius (čl. 42), 'Ugovor iz tačke (1) ovog člana' (čl. 57 st. 5, st. 1 meant), 'privatna privatna praksa' (čl. 58).",
+    "Paragraphs are numbered '(1)'; items are '1)', in 66/15 'a)', or dashes. The unnumbered titles over single articles are 'heading'. Čl. 35 st. 1 has the item 1) only."
+  ],
+  "published": {
+    "issue": "104/13",
+    "date": "2013-12-30",
+    "source": "act list of Službene novine FBiH 104/13 on sluzbenilist.ba (gazette_toc.py, MH-1844)"
+  }
+}
