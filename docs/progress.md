@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1544 · Cross-check of BIH-1753, BIH-1754, BIH-1755 (release of police officers from secrecy in Unsko-sanski, Tuzlanski and Zeničko-dobojski kanton against the state law on secret data): all three proved a second time and certified
 - 2026-12-25 · MH-1543 · Cross-check of the release of police officers from secrecy in three cantonal laws against the state law on secret data: BIH-1756, BIH-1757, BIH-1758 certified
 - 2026-12-25 · MH-1868 · FBiH rulebook on documents for the child allowance ingested: 71/24 with 4/25 (31 articles, 98 norms) and the repealed 69/22 (28 articles, 85 norms). None sets a time limit for proof of continued conditions, so BIH-2508 stands.
 - 2026-12-25 · MH-1854 · ZDK and SBK laws on the execution of the budget for 2026 read whole: 542 norms, 8 candidates (BIH-2491 to 2498); the laws for 2024 and 2025 are MH-1863
