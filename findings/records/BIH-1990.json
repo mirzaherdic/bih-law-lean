@@ -3,7 +3,7 @@
   "title": "Government's opinion on a draft law required only 'ako Vlada nije predlagač zakona' (FBiH budget law čl. 42 st. 1), in a rule that covers only acts the Government itself passes or proposes",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -23,5 +23,10 @@
   },
   "explanation": "Found in MH-1082. The first half of the sentence names its subject: proposals of laws, decrees, regulations and other acts 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. A law is never passed by the Government, so a proposal of a law is within the rule only when the Government proposes it. The second half asks for the Government's opinion when it is not the proposer of the law. No proposal meets both, and draft laws of members of Parliament, for which the words were plainly meant, are left without the duty. Doubts: (1) the clause 'koje Vlada donosi ili predlaže' may belong only to 'drugih akata', and then every draft law is within the rule and the condition is live; (2) the text may be applied by its evident purpose.",
   "found_in": "MH-1082",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1990",
+    "theorem": "BihLaw.Findings.Bih1990.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-1429): BihLaw.Findings.Bih1990.not_dead. The clause 'koje Vlada donosi ili predlaže na donošenje Parlamentu' stands after 'drugih akata' and can qualify those words alone. Then every proposal of a law is covered, and one that someone other than the Government proposes meets the condition 'ako Vlada nije predlagač zakona' and needs the Government's opinion. Only if the clause qualifies the whole list, laws included, can the condition never hold (dead_if_clause_covers_all). The grammar allows both; the sentence itself reckons with laws the Government does not propose, and only the first reading gives its closing words a use. What remains is a loosely placed clause."
 }

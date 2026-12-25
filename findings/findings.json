@@ -106193,7 +106193,7 @@
     "title": "Budget revision in FBiH: the Government must propose it 15 days before the temporary suspension of expenditure ends (FBiH budget law čl. 37 st. 2), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -106231,7 +106231,12 @@
     },
     "explanation": "Found in MH-1082. The duty arises when, while the suspension runs, the budget cannot be balanced (čl. 37 st. 1). Its time limit is counted back from the end of the suspension, and čl. 36 st. 1 sets only a maximum length. In a suspension of ten days the limit is five days before the suspension began. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. The Zapadnohercegovački kanton twin is BIH-1581, whose text has 'najkasnije'. Doubts: (1) 'u roku 15 dana prije isteka' has no 'najkasnije' and can be read as 'within the last 15 days before the end'; then the duty can be met; (2) the Government chooses the length and can avoid the situation; (3) čl. 37 st. 4 lets it extend the suspension, but only during the revision procedure.",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1985",
+      "theorem": "BihLaw.Findings.Bih1985.not_defect"
+    },
+    "rejected_reason": "The duty can be met on the reading the text suggests, proved in Lean (MH-1429): BihLaw.Findings.Bih1985.not_defect (¬ ImpossibleDuty). 'U roku 15 dana prije isteka roka' names a term of 15 days and places it before the end: the proposal is made within the last 15 days of the suspension, and a proposal on its last day always complies. The candidate read it as a last day, 15 days before the end; only then is the duty impossible in a short suspension (impossible_as_last_day). Reasons for the first reading: čl. 37 st. 2 has no 'najkasnije', the word on which the last-day reading of the Zapadnohercegovački kanton twin rests (BIH-1581); st. 1 ties the duty to an imbalance found at any time during the suspension, and st. 4 lets the Government extend the suspension while Parliament deals with the revision; and of two possible readings the one that can be complied with is preferred. Against it: the Banking Agency's decision on consents for the management of banks (90/17, čl. 7 st. 17, čl. 8 st. 6) uses 'u roku od 45 dana prije isteka mandata' for what looks like a last day, so the phrase alone does not decide."
   },
   {
     "id": "BIH-1986",
@@ -106296,9 +106301,13 @@
         "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Found in MH-1082. The director of a federal extra-budgetary user signs a loan contract without the written consent of the Federal Ministry of Finance. That breaches the conditions of the debt law, to which čl. 67 st. 2 of the budget law ties such borrowing, so čl. 103 tač. 4 prescribes 5.000 to 20.000 KM and the debt law čl. 89 st. 2 prescribes 1.500 to 3.000 KM. No amount lies in both ranges and neither law refers to the other's fine. The federal twin of BIH-1586. Priority is open: the debt law (45/25) is later than čl. 103 and special for borrowing; the budget law claims priority (čl. 105), and čl. 67 was given its present text by 6/26, after the debt law. Doubts: (1) čl. 103 names the responsible persons of budget users and of extra-budgetary funds, and an extra-budgetary user's only as 'drugo odgovorno lice'; (2) 'postupak zaduženja' can be read as the procedure of the Federation, cantons, cities and municipalities only.",
+    "explanation": "Formalized and proved in MH-1429 (BihLaw.Findings.Bih1986.conflict : GenuineConflict); awaits the cross-check. Found in MH-1082. Addressees: the court or body that sets the fine, and the responsible person. The director of a federal extra-budgetary user signs a loan contract without the written consent of the Federal Ministry of Finance (debt law čl. 15 st. 1 b). That breaches the conditions of the debt law, to which čl. 67 st. 2 of the budget law ties such borrowing, so čl. 103 tač. 4 prescribes 5.000 to 20.000 KM and the debt law čl. 89 st. 2 prescribes 1.500 to 3.000 KM. No amount lies in both ranges and neither law refers to the other's fine. The federal twin of BIH-1586. One misdemeanour: both laws are the Federation's, and čl. 67 st. 2 has here no content but the debt law's condition, so the same rule is stated twice (docs/method/conflicts.md, 'Two fine ranges for one act'); as two misdemeanours each range would bound its own fine (no_collision_if_two). Priority is open: the debt law (45/25) is later and its norm narrower; the budget law claims priority over contrary laws (čl. 105), without limiting this to earlier ones, and Parliament rewrote its čl. 67 by 6/26, after the debt law, leaving čl. 103 and 105 as they were. Debt law čl. 91 st. 1 orders other regulations to be aligned within 180 days but does not say which applies. If čl. 105 did not reach later laws, the debt law would prevail and there would be no defect (settled_if_clause_not_prospective). Doubts: (1) čl. 103 names the responsible persons of budget users and of extra-budgetary funds, and an extra-budgetary user's only as 'drugo odgovorno lice'; it was read as reaching them because tač. 4 fines breaches of čl. 67 to 70, and čl. 67 st. 2 and 68 st. 2 bind these users; if it does not, nothing collides (apart_if_not_covered). (2) 'Postupak zaduženja' can be read as the procedure of the Federation, cantons, cities and municipalities only, with the same result. (3) Under čl. 19 of the Zakon o prekršajima a fine may go below the minimum in mitigating circumstances; then 3.000 KM honours both (meet_if_mitigated). The witness has none. Text: the budget law with its amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1986",
+      "theorem": "BihLaw.Findings.Bih1986.conflict"
+    }
   },
   {
     "id": "BIH-1987",
@@ -106345,9 +106354,13 @@
         "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
       }
     ],
-    "explanation": "Found in MH-1082. The Government of FBiH, on the Ministry of Finance's proposal, moves 100.000 KM from the Supreme Court's appropriations to a ministry. Čl. 59 st. 3 allows it between any budget users and excepts no court; under čl. 71 st. 2 of the courts law only the legislature may decide a change that lowers the courts' budget. For cantonal and municipal courts the same follows through čl. 66 ('shodno'). Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law); the courts law is the special one for courts. Doubts: (1) 'izmjena budžeta' may mean only a revision passed by the legislature (budget law čl. 37), and a reallocation 'u okviru odobrenog budžeta' may not be one; čl. 71 st. 2 then says nothing about it, though its st. 4 to 6 regulate reallocation only inside a court's budget; (2) the courts law, special and with its own priority clause, may simply prevail.",
+    "explanation": "Formalized and proved in MH-1429 (BihLaw.Findings.Bih1987.conflict : GenuineConflict); awaits the cross-check. Found in MH-1082. The Government of FBiH, on the Ministry of Finance's proposal, moves 100.000 KM from the Supreme Court's appropriations to a ministry. Čl. 59 st. 3 of the budget law allows it between any budget users and excepts no court; under čl. 71 st. 2 of the courts law only the legislature may decide a change that lowers the courts' budget. For cantonal and municipal courts the same follows through čl. 66 of the budget law ('shodno'). Reading the result rests on: a reallocation that lowers a court's amount is an 'izmjena budžeta kojim se smanjuje iznos budžeta sudova'. It was taken because st. 2 looks at the amount for the courts, and because read as speaking only of the formal revision it would say nothing: that is always passed by the legislature (budget law čl. 37 st. 3), so 'samo' has a use only against a decision of the executive. Priority is open: the budget law is later and claims priority over contrary laws (čl. 105); the courts law claims it over other laws in the Federation (čl. 80 st. 2) and speaks only of courts. Čl. 80 st. 3, inserted by 52/14 after the budget law, excepts only the Supreme Court's special jurisdiction and leaves st. 2 standing. Without čl. 80 st. 2 the budget law would prevail (settled_without_clause_of_courts_law). Doubts: (1) 'izmjena budžeta' may mean only a revision passed by the legislature, and a reallocation 'u okviru odobrenog budžeta' may not be one; then nothing collides (apart_if_formal_revision_only); (2) a court may let the courts law prevail as the special law with its own clause. Text: both laws with their amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1987",
+      "theorem": "BihLaw.Findings.Bih1987.conflict"
+    }
   },
   {
     "id": "BIH-1988",
@@ -106412,16 +106425,20 @@
         "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
       }
     ],
-    "explanation": "Found in MH-1082. A court asks to move 5 % of one position of its budget to another; the minister of finance has made no decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law); the courts law is the special one for courts. Doubts: (1) the Ministry of Justice might meet both by first obtaining the finance minister's decision, but the courts law makes the grant a duty and informs the finance ministry only of the request and afterwards; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; none of the Federation is in the corpus.",
+    "explanation": "Formalized and proved in MH-1429 (BihLaw.Findings.Bih1988.conflict : GenuineConflict); awaits the cross-check. Found in MH-1082. The Supreme Court of the Federation asks to move 5 % of one position of its budget to another, and the minister of finance refuses the decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law, the special one for courts, claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law). Doubts: (1) if the finance minister gives the decision both are honoured (meet_if_minister_decides); the conflict is the case in which the minister does not, which the budget law leaves open to the minister ('može se izvršiti … na osnovu rješenja') and the courts law does not reckon with; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; none of the Federation is in the corpus, so the conflict holds for a year whose law has no such terms for courts (apart_if_execution_law_allows). Text: both laws with their amendments applied in the corpus (no official consolidated text).",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1988",
+      "theorem": "BihLaw.Findings.Bih1988.conflict"
+    }
   },
   {
     "id": "BIH-1989",
     "title": "'Namjenski prihodi' defined twice in the FBiH budget law: revenue whose use is set by special regulations (čl. 2 tač. 40) vs that revenue and also donations, proceeds of selling Federation property and earmarked receipts from borrowing (čl. 47 st. 1)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -106464,14 +106481,19 @@
     },
     "explanation": "Found in MH-1082. A donation whose purpose is set only by the donor's contract, or money from selling a building of the Federation whose use no regulation fixes, is earmarked revenue under čl. 47 st. 1 and not under čl. 2 tač. 40. The term decides the base of the reserve (čl. 26 st. 4, 60 st. 2), what is carried over to the next year (čl. 48) and how it is spent (čl. 49). Čl. 2 tač. 15 also calls a donation 'namjenski prihod'. Doubts: (1) čl. 47 st. 1 may be a wider rule for its own chapter that prevails over the general definition; (2) čl. 2 tač. 12 counts inflows from non-financial property and borrowing as receipts ('primici'), which čl. 60 st. 2 leaves out anyway, so for the reserve only donations matter.",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1989",
+      "theorem": "BihLaw.Findings.Bih1989.together_satisfiable"
+    },
+    "rejected_reason": "The act reads the two provisions together, proved in Lean (MH-1429): BihLaw.Findings.Bih1989.together_satisfiable (and together_determined). Only if each is a closed definition has the term no meaning (exclusive_unsatisfiable: a donation whose purpose only the donor's contract sets). The act does not treat čl. 2 tač. 40 as closed: tač. 15 of the same glossary calls every donation 'namjenski prihod'; čl. 47 st. 1 repeats the content of tač. 40 and adds further revenue with 'kao i', the form of an extension; and one amending law, 25a/22 (čl. 1 and 27), wrote both in their present words. The term covers what either provision names. That čl. 49 st. 2 lists 'donacije' beside 'namjenski prihodi' does not change this: the list has other overlapping items."
   },
   {
     "id": "BIH-1990",
     "title": "Government's opinion on a draft law required only 'ako Vlada nije predlagač zakona' (FBiH budget law čl. 42 st. 1), in a rule that covers only acts the Government itself passes or proposes",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -106491,7 +106513,12 @@
     },
     "explanation": "Found in MH-1082. The first half of the sentence names its subject: proposals of laws, decrees, regulations and other acts 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. A law is never passed by the Government, so a proposal of a law is within the rule only when the Government proposes it. The second half asks for the Government's opinion when it is not the proposer of the law. No proposal meets both, and draft laws of members of Parliament, for which the words were plainly meant, are left without the duty. Doubts: (1) the clause 'koje Vlada donosi ili predlaže' may belong only to 'drugih akata', and then every draft law is within the rule and the condition is live; (2) the text may be applied by its evident purpose.",
     "found_in": "MH-1082",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1990",
+      "theorem": "BihLaw.Findings.Bih1990.not_dead"
+    },
+    "rejected_reason": "Not a dead rule, proved in Lean (MH-1429): BihLaw.Findings.Bih1990.not_dead. The clause 'koje Vlada donosi ili predlaže na donošenje Parlamentu' stands after 'drugih akata' and can qualify those words alone. Then every proposal of a law is covered, and one that someone other than the Government proposes meets the condition 'ako Vlada nije predlagač zakona' and needs the Government's opinion. Only if the clause qualifies the whole list, laws included, can the condition never hold (dead_if_clause_covers_all). The grammar allows both; the sentence itself reckons with laws the Government does not propose, and only the first reading gives its closing words a use. What remains is a loosely placed clause."
   },
   {
     "id": "BIH-1991",

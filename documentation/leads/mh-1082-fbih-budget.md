@@ -21,6 +21,8 @@ Act, read whole: Zakon o budžetima u Federaciji BiH (`corpus/fbih/zakon-o-budze
 | BIH-1989 | B čl. 2 tač. 40 vs čl. 47 st. 1 | definition_defect | "namjenski prihodi", two extents |
 | BIH-1990 | B čl. 42 st. 1 | dead_rule | the Government's opinion on laws it does not propose; doubtful |
 
+Outcome (MH-1429): BIH-1986, 1987 and 1988 proved (cross-check to follow); BIH-1985, 1989 and 1990 rejected, each with a theorem that the text has a reading without the defect.
+
 Priority: B čl. 105 claims priority over every law that contradicts it. It settles a pair with an earlier federal law that makes no rival claim. The courts law
 does make one (čl. 80 st. 2), so BIH-1987 and 1988 stay open; so does a pair with a later federal law (D, BIH-1986).
 

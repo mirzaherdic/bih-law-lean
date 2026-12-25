@@ -3,7 +3,7 @@
   "title": "Budget revision in FBiH: the Government must propose it 15 days before the temporary suspension of expenditure ends (FBiH budget law čl. 37 st. 2), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
   },
   "explanation": "Found in MH-1082. The duty arises when, while the suspension runs, the budget cannot be balanced (čl. 37 st. 1). Its time limit is counted back from the end of the suspension, and čl. 36 st. 1 sets only a maximum length. In a suspension of ten days the limit is five days before the suspension began. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. The Zapadnohercegovački kanton twin is BIH-1581, whose text has 'najkasnije'. Doubts: (1) 'u roku 15 dana prije isteka' has no 'najkasnije' and can be read as 'within the last 15 days before the end'; then the duty can be met; (2) the Government chooses the length and can avoid the situation; (3) čl. 37 st. 4 lets it extend the suspension, but only during the revision procedure.",
   "found_in": "MH-1082",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1985",
+    "theorem": "BihLaw.Findings.Bih1985.not_defect"
+  },
+  "rejected_reason": "The duty can be met on the reading the text suggests, proved in Lean (MH-1429): BihLaw.Findings.Bih1985.not_defect (¬ ImpossibleDuty). 'U roku 15 dana prije isteka roka' names a term of 15 days and places it before the end: the proposal is made within the last 15 days of the suspension, and a proposal on its last day always complies. The candidate read it as a last day, 15 days before the end; only then is the duty impossible in a short suspension (impossible_as_last_day). Reasons for the first reading: čl. 37 st. 2 has no 'najkasnije', the word on which the last-day reading of the Zapadnohercegovački kanton twin rests (BIH-1581); st. 1 ties the duty to an imbalance found at any time during the suspension, and st. 4 lets the Government extend the suspension while Parliament deals with the revision; and of two possible readings the one that can be complied with is preferred. Against it: the Banking Agency's decision on consents for the management of banks (90/17, čl. 7 st. 17, čl. 8 st. 6) uses 'u roku od 45 dana prije isteka mandata' for what looks like a last day, so the phrase alone does not decide."
 }
