@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1372 · Cross-check of BIH-1455 (classification codes of case files in Zapadnohercegovački kanton, federal 01 to 45 vs cantonal 01 to 49): second formalization proves it; certified
 - 2026-12-25 · MH-1370 · BIH-1866 and BIH-1867 proved (candidate, awaiting cross-check): the cantonal laws on institutions of Posavina and Kanton 10 give the court register to the cantonal court, the FBiH law on courts čl. 24 to the municipal courts in Orašje and Livno; the pharmacy rulebook is no longer the opposing norm.
 - 2026-12-25 · MH-1369 · Certify (MH-1200 batch 1): BIH-1870, 1871 proved (name of a public institution only in the Latin script, Posavina and Kanton 10); BIH-1865, 1868, 1869 rejected (private founder; dispute against the Government's ruling annulling a statute)
 - 2026-12-25 · MH-1364 · Cross-check: BIH-1482, BIH-1483, BIH-1485, BIH-1487 (SBK interior law vs the civil service law taken over by 7/11) certified. The blind modules were built before the first ones were opened, but committed only after (a failed git add); unchanged in between

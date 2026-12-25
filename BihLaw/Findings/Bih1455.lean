@@ -18,6 +18,8 @@ Modelling choices.
   st. (5), cantonal čl. 23 st. (3)); the witness is not mixed. Six of the groups are modelled, two of them with equal codes.
 * Exception on each side: papers for which a special record is kept go into that record (federal čl. 29 st. (6), the former st. (5);
   cantonal čl. 48 st. (8)).
+* Items that are no official correspondence (returned slips, internal papers, journals) are not entered at all (federal čl. 29 st. (5), cantonal
+  čl. 48 st. (7)); they are not case files of the situation type (noted in the cross-check, MH-1372).
 * Cantonal čl. 108 ends the application of the earlier cantonal acts 'kao i drugih propisa o obavljanju uredskog poslovanja koji se
   primjenjuju na području Županije'. It is given as `overrides` on its widest reading; a cantonal minister cannot end a federal
   regulation's application, so it decides nothing across the two legal orders.
