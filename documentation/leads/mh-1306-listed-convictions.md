@@ -80,7 +80,10 @@ What sets some apart:
 - **TK school heads** (BIH-2197 to 2199): another item of the same article leads to a rule that excepts rehabilitated persons; the cited item does not repeat it.
 - **Police commissioners** (BIH-2184, 2196, 2210): conviction **and** disciplinary punishment are joined by 'i'; the witness has both. A candidate is a serving officer, and
   a long sentence ends the service, so certify them on the fined officer (as MH-1307 did), not on the ten years.
-- **USK licence** (BIH-2216): taken away 'bez obzira na izrečenu krivičnu sankciju'. KZ čl. 118 st. 1 tač. c names this very measure.
+- **USK licence** (BIH-2216): taken away 'bez obzira na izrečenu krivičnu sankciju'. KZ čl. 118 st. 1 tač. c names this very measure. Proved in MH-1600 as a
+  duty against a duty, on the reading that the measure is a legal consequence.
+- **Higher education** (BIH-2178, 2189, 2201, 2205), proved in MH-1600: a bar that asks for a prison sentence gives the case after prison only, on either
+  reading of the legal consequence; a suspended sentence is left out. The USK bars for rector and dean give both cases, also if 'i' joins the offences strictly.
 - **Prison bars for police candidates** are rated low: the age limits for candidates make the witness rare.
 - **HNK police law čl. 127** (extraordinary ranks, 'da nije kažnjavan') is a transitional rule; it is only named in BIH-2183.
 

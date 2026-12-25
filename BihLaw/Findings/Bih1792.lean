@@ -87,6 +87,14 @@ inductive Sanction where
 inductive Post where
   | studentUnionPresident
   | studentParliamentPresident
+  /-- Work at an institution of higher education under an employment or any other contract (BIH-2178, 2201). -/
+  | higherEducationWork
+  /-- Rector of a university or director of a college (BIH-2205). -/
+  | rectorOrDirector
+  /-- Dean of a unit of a university or director of an institute (BIH-2205). -/
+  | deanOrInstituteDirector
+  /-- No post sought: a teacher's licence already held (BIH-2216). -/
+  | licenceHeld
   /-- The independent board that selects the head of the police. -/
   | independentBoard
   /-- The police commissioner or director. -/
@@ -103,7 +111,7 @@ inductive Post where
   /-- Any employee of a primary or secondary school (BIH-2206, 2207). -/
   | schoolEmployee
   | schoolBoard
-  /-- Founder of a school, a preschool institution or a playroom. -/
+  /-- Founder of a school, a preschool institution, a playroom or an institution of higher education. -/
   | founder
   /-- Teacher or professional associate ('učitelj', 'nastavnik', 'stručni suradnik') of a primary school (BIH-2174 on). -/
   | primaryTeaching
