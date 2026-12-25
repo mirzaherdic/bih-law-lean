@@ -264,6 +264,20 @@ Acts: `state/zakon-o-prekrsajima`
   72 hours (čl. 6 st. 4; FBiH 24); limitation one and two years, by law up to three in some fields (čl. 22; FBiH two, three and five);
   order left on a parked vehicle still allowed (čl. 29 st. 2).
 
+## Zakon o komunikacijama (MH-1659)
+
+Acts: `state/zakon-o-komunikacijama`
+
+- **Norms**: all 51 articles, every paragraph and list item; unnumbered further lines (čl. 30 st. 2, 40 st. 2, 44 st. 5, 45) are norms on the
+  paragraph they follow.
+- **Deadlines from 'stupanja na snagu ovog zakona' in inserted text**: čl. 4 st. 4 (one month) and čl. 39 st. 4 (15 days) were inserted by 75/06 and
+  98/12; the norms read them as running from the amending law, since 31/03 had long been in force. `deadline_from` says so.
+- **Spent provisions**: čl. 49 (Implementation Board, until 31. 12. 2004) and the power to suspend duties for up to three years from entry into force
+  (čl. 21 st. 5, čl. 22 st. 2) are extracted with those limits in `conditions` or `values`.
+- **'može biti ovlašten(a)'** (čl. 15 st. 6, čl. 35 st. 5): the act does not say who gives the authorisation; the norms keep it as a condition.
+- **čl. 46 st. 3 d)**: the fines have a maximum only (150.000 KM; 300.000 KM when breaches are repeated), and the item does not say whom they may be
+  imposed on: its norms name `any person`.
+
 ## Zakon o državnoj službi u institucijama BiH (MH-1516)
 
 Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`

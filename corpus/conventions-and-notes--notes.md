@@ -20,6 +20,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | State rulebooks on evidence, records and persons of special benefit (MH-1415) | `notes/state.md` |
 | Uputstvo on the central record of naturalised citizens (MH-1428) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
+| Zakon o komunikacijama (MH-1659) | `notes/state.md` |
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
 | Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
