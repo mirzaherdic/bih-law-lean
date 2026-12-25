@@ -3,7 +3,7 @@
   "title": "Price of travel documents: set by the Council of Ministers on the Agency's proposal (state Zakon o putnim ispravama čl. 28 st. 4) vs defined by the Ministry of Civil Affairs in its own act (čl. 28 st. 5)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Ministarstvo civilnih poslova BiH će posebnim aktom definirati cijene putnih isprava."
     }
   ],
-  "explanation": "Formalized and proved in MH-1269 (BihLaw.Findings.Bih1725.conflict : GenuineConflict); awaits the cross-check. The price of the passport is to be changed. Under st. 4 the Council of Ministers sets it, on the proposal of the Agency for identification documents; under st. 5 the Ministry of Civil Affairs defines the prices in an act of its own. Both are read as rules on who sets the same prices (as in BIH-0266): one price has one setter, so a decision of either leaves the other paragraph unmet. The cause is the amending law 60/13 (čl. 12), which gave the power to the Council by replacing another paragraph of čl. 28 and left the Ministry's paragraph of 33/08 standing. Same scope, one act, no clause: neither specialis nor posterior decides. Practice follows st. 4: the rulebook on the price of travel documents (Službeni glasnik BiH 86/14) was issued by the Council of Ministers under čl. 28 st. 4 (an earlier version of this text named the Ministry by mistake). Decision on the doubt: st. 5 would be met beside st. 4 if an act of the Ministry that only repeats the Council's prices were enough (apart_if_ministry_repeats), but 'posebnim aktom definirati' does not say so. The price of a document issued within a shorter time (čl. 19 st. 5) is another price and is not modelled. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
+  "explanation": "The price of the passport is to be changed. Under st. 4 the Council of Ministers sets it, on the proposal of the Agency for identification documents; under st. 5 the Ministry of Civil Affairs defines the prices in an act of its own. Both are read as rules on who sets the same prices (as in BIH-0266): one price has one setter, so a decision of either leaves the other paragraph unmet. The cause is the amending law 60/13 (čl. 12), which gave the power to the Council by replacing another paragraph of čl. 28 and left the Ministry's paragraph of 33/08 standing. Same scope, one act, no clause: neither specialis nor posterior decides. Practice follows st. 4: the rulebook on the price of travel documents (Službeni glasnik BiH 86/14) was issued by the Council of Ministers under čl. 28 st. 4 (an earlier version of this text named the Ministry by mistake). Decision on the doubt: st. 5 would be met beside st. 4 if an act of the Ministry that only repeats the Council's prices were enough (apart_if_ministry_repeats), but 'posebnim aktom definirati' does not say so. The price of a document issued within a shorter time (čl. 19 st. 5) is another price and is not modelled. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269. Cross-check (MH-1532): a second formalization written before this module was opened (BihLaw.Findings.Bih1725CrossCheck) proves the same conflict on the same conditions: the price of a travel document of the law, set by the Council of Ministers on the Agency's proposal or by the Ministry; one act, one scope, no clause. Differences, none of which changes the result: (1) the cross-check writes the price of issuing within a shorter time (čl. 19 st. 5) as an exception to st. 4 and proves there is no conflict there (no_conflict_shorter_time); here that price is left out of the model. The ordinary price is in the collision in both. (2) The reading by which the Ministry only repeats the Council's prices is a control of this module; the cross-check rejects it in prose for the same reason, that st. 5 mentions no decision of the Council. (3) The cross-check also read the law on the Agency (Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH, Službeni glasnik BiH 56/08, čl. 4 st. 3), which gives the price of identification documents to the Council of Ministers on the Agency's proposal: it supports st. 4 but neither names nor repeals st. 5, so the two paragraphs still collide.",
   "found_in": "MH-971",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1725",
-    "theorem": "BihLaw.Findings.Bih1725.conflict"
+    "theorem": "BihLaw.Findings.Bih1725.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1725CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1725CrossCheck.conflict",
+      "issue": "MH-1532"
+    }
   }
 }

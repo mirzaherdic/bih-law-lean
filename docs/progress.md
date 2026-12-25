@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1532 · Cross-check: BIH-1725, BIH-1726, BIH-1727 and BIH-1732 certified (four second formalizations, no difference that changes a result)
 - 2026-12-25 · MH-1527 · Cross-check: BIH-1722, BIH-1723 and BIH-1724 (Tuzlanski kanton: the rulebook on the register of research organisations asks centres and associations for four or five full-time researchers, and institutes for a library, which the law does not) certified; second proofs in Bih1722CrossCheck, Bih1723CrossCheck and Bih1724CrossCheck.
 - 2026-12-25 · MH-1825 · BPK police collective agreement (2/26, page images) transcribed and ingested: 73 articles, annex, 261 norms; 13 candidates against the police officials law, the FBiH police pay law and itself (BIH-2441 to 2453); certify batches MH-1838, MH-1839. Norms can cite `Kriteriji`
 - 2026-12-25 · MH-1524 · BIH-1714, BIH-1715 and BIH-1716 cross-checked and certified (periods counted from the entry into force of 'ovog zakona' in text inserted into the state residence and identity card laws)

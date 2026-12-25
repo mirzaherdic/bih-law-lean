@@ -3,7 +3,7 @@
   "title": "Form and content of the travel certificate (putni list): prescribed by the Ministry of Civil Affairs (state Zakon o putnim ispravama čl. 12 st. 2) vs by the Ministry of Foreign Affairs (čl. 12 st. 4)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Oblik i sadržaj putnog lista će propisati Ministarstvo inostranih poslova Bosne i Hercegovine."
     }
   ],
-  "explanation": "Formalized and proved in MH-1269 (BihLaw.Findings.Bih1726.conflict : GenuineConflict); awaits the cross-check. The form of the travel certificate for citizens abroad has to be prescribed or changed. St. 2 gives this to the Ministry of Civil Affairs, st. 4 in the same words to the Ministry of Foreign Affairs. One form has one author, so an act of either ministry leaves the other paragraph unmet. The cause is 47/04 čl. 6, which wrote st. 2 in place of a sentence on another matter and left the last paragraph standing. Same scope, one act, no clause: no priority rule decides. Practice follows st. 2: the Ministry of Civil Affairs issued the rulebook on the form and content of the certificate (Službeni glasnik BiH 55/09, 9/15). Decision on the doubt: an act both ministries adopt together would meet both paragraphs only if each were read as leaving room for a joint act (apart_if_joint); neither gives a joint power. Čl. 16 st. 2, which gives the foreign ministry the application form for the certificate, concerns another form. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269.",
+  "explanation": "The form of the travel certificate for citizens abroad has to be prescribed or changed. St. 2 gives this to the Ministry of Civil Affairs, st. 4 in the same words to the Ministry of Foreign Affairs. One form has one author, so an act of either ministry leaves the other paragraph unmet. The cause is 47/04 čl. 6, which wrote st. 2 in place of a sentence on another matter and left the last paragraph standing. Same scope, one act, no clause: no priority rule decides. Practice follows st. 2: the Ministry of Civil Affairs issued the rulebook on the form and content of the certificate (Službeni glasnik BiH 55/09, 9/15). Decision on the doubt: an act both ministries adopt together would meet both paragraphs only if each were read as leaving room for a joint act (apart_if_joint); neither gives a joint power. Čl. 16 st. 2, which gives the foreign ministry the application form for the certificate, concerns another form. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md); formalized in MH-1269. Cross-check (MH-1532): a second formalization written before this module was opened (BihLaw.Findings.Bih1726CrossCheck) proves the same conflict on the same condition: the form and content of the certificate of čl. 12 are being prescribed. Differences, none of which changes the result: (1) the cross-check separates in the situation the certificate of čl. 12, its application form (čl. 16 st. 2) and the certificate for foreigners (čl. 4 st. 3), and only the first is governed by both paragraphs; here the situation is that certificate alone. (2) The reading by which a joint act would meet both paragraphs is a control of this module; the cross-check rejects it in prose, since the law provides neither for a joint act nor for consent.",
   "found_in": "MH-971",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1726",
-    "theorem": "BihLaw.Findings.Bih1726.conflict"
+    "theorem": "BihLaw.Findings.Bih1726.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1726CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1726CrossCheck.conflict",
+      "issue": "MH-1532"
+    }
   }
 }
