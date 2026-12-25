@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1689 · Norms of the Kanton 10 law on local self-government (4/98, 13/00, 10/05): 194 norms on all 52 articles, every paragraph linked; doubts (Župan or president of the Assembly in čl. 44, election of the mayor by the council, two-year term) in the conditions; leads in documentation/leads/mh-1689-canton-10-local-self-government.md for the candidate search MH-1690
 - 2026-12-25 · MH-1333 · Hercegovačko-neretvanski kanton Constitution, judges: BIH-1814, 1815, 1816, 1817 proved once (cross-check filed); BIH-1818 changed to competence, stays a candidate
 - 2026-12-25 · MH-1332 · Hercegovačko-neretvanski kanton, Constitution, publication and elections: BIH-1824, 1825 (open terms 'po pravilu', 'u pravilu') and BIH-1826 proved once; BIH-1827 rejected (the state range of councillors is a limit, not a permission of every number in it)
 - 2026-12-25 · MH-1670 · Norms of the Kanton Sarajevo weapons law (18/26): 729, all 92 articles, every paragraph and item covered; conventions, note, leads for MH-1673
