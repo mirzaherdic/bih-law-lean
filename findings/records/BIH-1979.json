@@ -1,6 +1,6 @@
 {
   "id": "BIH-1979",
-  "title": "Application for the registrars' exam: the candidate must enclose a certificate from the register of births (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 3 tač. 3) vs the body obtains register data ex officio (Zakon o matičnim knjigama čl. 6 st. 3)",
+  "title": "Application for the registrars' exam: the candidate must enclose a certificate from the register of births (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 3 tač. 3) vs a party may not be asked for documents on facts in official records, and the body obtains register data ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, Zakon o matičnim knjigama čl. 6 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -18,23 +18,27 @@
     {
       "jurisdiction": "fbih",
       "rank": "law",
-      "act": "Zakon o matičnim knjigama",
-      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
-      "article": "čl. 6 st. 3",
-      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
-      "quote": "Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
-    },
-    {
-      "jurisdiction": "fbih",
-      "rank": "law",
       "act": "Zakon o upravnom postupku",
       "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
       "article": "čl. 158 st. 4",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
     }
   ],
-  "explanation": "A candidate asks the Federal Ministry to be admitted to the exam and does not enclose the birth certificate. The rulebook makes the enclosure the candidate's duty; the law on registers makes the Ministry get the proof itself, and the procedure law forbids asking the party for it. The same pattern as BIH-1837, BIH-1701 and BIH-1941. Doubts: (1) both can be met if the candidate encloses the certificate and the Ministry also obtains it, so the clash lies in whether an application can be treated as incomplete for lack of it; against the procedure law it is direct, because that law forbids the demand; (2) a person born outside the Federation is in no register of a Federation body. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1422 (BihLaw.Findings.Bih1979.conflict : GenuineConflict, against the procedure law; conflict_registers_law, against the registers law); awaits the cross-check. Who: a candidate for the exam and the Federal Ministry of the Interior, whose minister admits or refuses the candidate by a decision (čl. 6 st. 4). Witness: a candidate whose birth is entered in Zenica applies without the certificate and has none. The rulebook obliges the candidate to enclose it. The procedure law forbids asking a party to obtain public documents on facts of which administrative bodies keep official records and has the data obtained ex officio; the registers are such records (registers law čl. 2 st. 1, čl. 3 st. 1). The registers law makes the body that decides obtain the proof itself. A bylaw against a law is not settled; the laws are the norms to apply. The same pattern as BIH-1837, BIH-1701 and BIH-1941. Decisions on the doubts: (1) against the procedure law the clash is direct, since it forbids the demand; so that law carries the finding. Against the registers law it needs the reading of BIH-1837, that obtaining the proof ex officio takes its burden off the citizen (apart_if_both_may_be_done on the other reading). (2) The secretary of the commission 'kompletira potrebnu dokumentaciju' (rulebook čl. 7 st. 2); if that meant obtaining what the candidate left out, nothing would collide (apart_if_secretary_obtains). Not taken: it is one of the secretary's tasks and does not lift the candidate's duty in čl. 6 st. 3. (3) A birth entered in no register of the Federation is outside both laws (apart_without_register), and a candidate who already holds the certificate is left outside the procedure law's norm. Text: the rulebook is 83/14 with 101/14 and 32/17, the registers law 37/12 with 80/14, both applied in the corpus; the procedure law is an unofficial consolidated text (see its corpus notes). Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
   "found_in": "MH-1072",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1979",
+    "theorem": "BihLaw.Findings.Bih1979.conflict"
+  }
 }

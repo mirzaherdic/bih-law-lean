@@ -1,6 +1,6 @@
 {
   "id": "BIH-1981",
-  "title": "Minister's decision on admission to the registrars' exam: a rulebook gives an appeal and names the Appeals Board (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 6) vs the right of appeal and the body deciding on it are set by a federal law (Zakon o upravnom postupku čl. 222 st. 1, 4, čl. 224 st. 7)",
+  "title": "Minister's decision on admission to the registrars' exam: a rulebook gives an appeal to the Appeals Board (FBiH Pravilnik o posebnom stručnom ispitu za matičara čl. 6 st. 6) vs without a second-instance body an appeal may be lodged only when a law provides it, and that law names the body (FBiH Zakon o upravnom postupku čl. 11 st. 2, čl. 222 st. 1, 4, čl. 224 st. 7)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -14,6 +14,15 @@
       "article": "čl. 6 st. 6",
       "url": "https://www.fmup.gov.ba/files/83%2014Pravilnik%20o%20postupku%20polaganja%20i%20sadr%C5%BEaju%20posebnog%20stru%C4%8Dnog%20ispita%20za%20mati%C4%8Dara.pdf",
       "quote": "Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Odboru državne službe za žalbe Federacije Bosne i Hercegovine u roku od 15 dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako nema organa uprave drugog stupnja, žalba protiv prvostepenog rješenja može se izjaviti samo kad je to zakonom predviđeno. Tim zakonom odredit će se i organ koji će rješavati po žalbi."
     },
     {
       "jurisdiction": "fbih",
@@ -43,7 +52,11 @@
       "quote": "(7) O žalbi protiv prvostepenih rješenja federalnih organa uprave i federalne ustanove rješava federalni organ određen federalnim zakonom."
     }
   ],
-  "explanation": "A person not yet employed in a public body (čl. 2 st. 3 lets the exam be taken before employment) is refused admission and appeals to the Appeals Board, as the rulebook says. The procedure law leaves the right of appeal against a federal body's decision, and the choice of the deciding body, to a federal law. The law on registers names no appeal against first-instance decisions of the Federal Ministry (čl. 71 is about the municipal and cantonal bodies), and the law on the civil service (čl. 65 st. 7) opens the Board to a civil servant, a body or the Agency, not to an outside candidate. If there is no appeal, an administrative dispute is open at once (čl. 222 st. 6), so the choice of remedy decides whether the time limit for the court is kept. Doubts: (1) the candidate who is already a civil servant may come under the civil service law; the finding is limited to one who is not; (2) this is a question of who may make a rule as much as of its content; the clash in content is that the Board must decide the appeal under the rulebook and has no jurisdiction under the laws; (3) other laws were searched only for the Board, not read whole. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1422 (BihLaw.Findings.Bih1981.conflict : GenuineConflict); awaits the cross-check. Who: a person not employed in a public body who takes the exam before employment (rulebook čl. 2 st. 3), and the Appeals Board. Witness: the minister refuses such a person admission, and the person appeals to the Board within 15 days, as the rulebook allows. The procedure law allows an appeal where there is no second-instance administrative body only when a law provides it, and that law names the body (čl. 11 st. 2). MH-1422 added this norm: it carries the clash, because čl. 222 st. 1 and 4 and čl. 224 st. 7, cited by the candidate, tell the legislature what to regulate (as decided in BIH-0017 and BIH-1859); they show that no body above a federal ministry is given without a federal law. No law found provides the appeal: the registers law čl. 71 covers municipal, city, cantonal and guardianship bodies and has the Federal Ministry decide; the law on the civil service čl. 65 st. 7 opens the Board to the civil servant concerned, the servant's body and the Agency; the law on employees gives appeals to an employee (čl. 16) and to a candidate for a job (čl. 26). No other law in the FBiH corpus names the Board's jurisdiction (searched by its name). The registers law čl. 10 st. 4 lets the minister prescribe the procedure of the exam and gives no appeal. A bylaw against a law is not settled; the law is the norm to apply. Effect: without an appeal an administrative dispute is open at once (čl. 222 st. 6), so a candidate who follows the rulebook may miss the time limit for the court. Decisions on the doubts: (1) a candidate who is a civil servant or employee may have the appeal by law; no clash is claimed there (apart_if_law_provides). (2) If a rulebook issued under a law were enough for 'zakonom predviđeno', nothing would collide (apart_if_bylaw_suffices); not taken, since the same article says that this law names the body. (3) Admission to the exam is taken to be an administrative matter: the minister decides on it by a 'rješenje' with an appeal. Text: the rulebook is 83/14 with 101/14 and 32/17 applied in the corpus; the procedure law is an unofficial consolidated text (see its corpus notes). Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
   "found_in": "MH-1072",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1981",
+    "theorem": "BihLaw.Findings.Bih1981.conflict"
+  }
 }
