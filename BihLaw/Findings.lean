@@ -1989,8 +1989,11 @@ import BihLaw.Findings.Bih1669CrossCheck
 import BihLaw.Findings.Bih1672
 import BihLaw.Findings.Bih1673
 import BihLaw.Findings.Bih1674
+import BihLaw.Findings.Bih1674CrossCheck
 import BihLaw.Findings.Bih1677
+import BihLaw.Findings.Bih1677CrossCheck
 import BihLaw.Findings.Bih1678
+import BihLaw.Findings.Bih1678CrossCheck
 import BihLaw.Findings.Bih1679
 import BihLaw.Findings.Bih1680
 import BihLaw.Findings.Bih1681
