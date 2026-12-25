@@ -151,7 +151,7 @@ ACTS = [
         "published": {"issue": "41/04", "date": "2004-07-31", "source": "act list of Službene novine FBiH 41/04 on sluzbenilist.ba (gazette_toc.py, MH-1571)"},
         "notes": [
             "Rulebook of the Federal Minister for veterans and disabled veterans under čl. 55 st. 1 of the Zakon o pravima branilaca i članova njihovih "
-            "porodica (33/04; not in corpus/), Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after publication (čl. 7), applied from "
+            "porodica (33/04, fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica), Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after publication (čl. 7), applied from "
             "the start of application of that law (čl. 5).",
             "**Not a gazette page**: the text is the Ministry's own copy (a PDF made from Word, without number and date), as the Wayback Machine keeps "
             "it, since fmbi.gov.ba answers scripts with a browser check. The gazette's act list and later acts name it '… od drugog lica …' or '… od druge osobe …', "
@@ -175,7 +175,7 @@ ACTS = [
         "published": {"issue": "41/04", "date": "2004-07-31", "source": "act list of Službene novine FBiH 41/04 on sluzbenilist.ba (gazette_toc.py, MH-1571)"},
         "notes": [
             "Rulebook of the Federal Minister for veterans and disabled veterans under čl. 55 st. 1 of the Zakon o pravima branilaca i članova njihovih "
-            "porodica (33/04; not in corpus/), no. 01-02-1134/04 of 20. 7. 2004, Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after "
+            "porodica (33/04, fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica), no. 01-02-1134/04 of 20. 7. 2004, Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after "
             "publication (čl. 4), applied from the start of application of that law (čl. 2).",
             "**Not the text in force since 2013**: 'Pravilnik o izmjeni Pravilnika o ortopedskom dodatku vojnih invalida', Službene novine Federacije BiH "
             "15/13 (22. 2. 2013), was found by title only (not among the files of fmbi.gov.ba the Wayback Machine lists nor by web search, "

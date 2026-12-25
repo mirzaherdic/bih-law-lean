@@ -26019,7 +26019,7 @@ Addressee: the police body hiring candidates. Witness: a person sentenced to six
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **129** · reference to a deleted provision: **33** · repeated word: **46**
+Total: broken reference to another act: **3** · broken internal reference: **129** · reference to a deleted provision: **35** · repeated word: **46**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26593,6 +26593,13 @@ broken internal reference: 3 · reference to a deleted provision: 1
 - LINT-00167 (probable, broken internal reference) čl. 74: “člana 75. stav 2. tačke 2. i 3. ovog Zakona” → čl. 75 st. 2 tač. 3. fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine čl. 75 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 3. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHercegovine.lint_00167`
 - LINT-00168 (probable, broken internal reference) čl. 76: “člana 75. stav 2. tačka 1. ovog Zakona” → čl. 75 st. 2 tač. 1. fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine čl. 75 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHercegovine.lint_00168`
 - LINT-00169 (probable, reference to a deleted provision) čl. 130: “(član 95.)” → čl. 95. fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine čl. 95 reads only '(brisano)'. Deleted by 44/11 čl. 6 (Službene novine Federacije BiH 27/05, 70/08, 44/11, 13/18). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHercegovine.lint_00169`
+
+### corpus/fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica
+
+reference to a deleted provision: 2
+
+- LINT-00208 (probable, reference to a deleted provision) čl. 30: “člana 7. ovog Zakona” → čl. 7. fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica čl. 7 was repealed by 29/22 čl. 2, which reads 'Naziv poglavlja "II - PRAVA DEMOBILIZIRANIH BRANILACA" i član 7. brišu se.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPravimaBranilacaIClanovaNjihovihPorodica.lint_00208`
+- LINT-00209 (probable, reference to a deleted provision) čl. 55b: “člana 7. i čl. 26. do 31. ovog zakona” → čl. 7. fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica čl. 7 was repealed by 29/22 čl. 2, which reads 'Naziv poglavlja "II - PRAVA DEMOBILIZIRANIH BRANILACA" i član 7. brišu se.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPravimaBranilacaIClanovaNjihovihPorodica.lint_00209`
 
 ### corpus/fbih/zakon-o-prekrsajima
 

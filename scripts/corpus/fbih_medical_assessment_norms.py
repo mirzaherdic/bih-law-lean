@@ -33,7 +33,7 @@ CARE = "degree of the allowance for care and help of another person (stepen doda
 ORTHO = "war invalid (vojni invalid)"
 FO = "finding, assessment and opinion (Nalaz, ocjena i mišljenje)"
 OLD_LIST = "Lista procenta vojnog invaliditeta (41/04, fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta Prilog)"
-VET_LAW = "Zakon o pravima branilaca i članova njihovih porodica (33/04, not in corpus/)"
+VET_LAW = "Zakon o pravima branilaca i članova njihovih porodica (33/04, fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica)"
 
 
 class Norms:

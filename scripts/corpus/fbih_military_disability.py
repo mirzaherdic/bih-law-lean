@@ -126,7 +126,7 @@ ACT = {
     "published": {"issue": "41/04", "date": "2004-07-31", "source": "act list of Službene novine FBiH 41/04 on sluzbenilist.ba (gazette_toc.py, MH-1571)"},
     "notes": [
         "Rulebook of the Federal Minister for veterans and disabled veterans under čl. 55 st. 1 of the Zakon o pravima branilaca i članova njihovih "
-        "porodica (33/04; not in corpus/), Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after publication (čl. 19), applied "
+        "porodica (33/04, fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica), Službene novine Federacije BiH 41/04 (31. 7. 2004); in force on the day after publication (čl. 19), applied "
         "from the start of application of that law (čl. 17).",
         "**Not the text in force**: 'Pravilnik o dopunama Pravilnika o utvrđivanju procenta vojnog invaliditeta' 17/13 (4. 3. 2013) and 'Pravilnik o izmjeni Pravilnika o utvrđivanju procenta vojnog "
         "invaliditeta' 34/18 (4. 5. 2018) were found by title only (2026-12-24, MH-1586; corpus/sources/fbih--social-protection.md). Which articles or "

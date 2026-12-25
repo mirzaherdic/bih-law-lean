@@ -74,6 +74,18 @@ Act: `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`
 - **Who assesses** is not said in the rulebook: the addressee is `body assessing military disability (not named in the rulebook)`.
 - **Leads, not findings**: `documentation/leads/mh-1586-military-disability.md`.
 
+## Zakon o pravima branilaca i članova njihovih porodica, 33/04 to 6/26 (MH-1589)
+
+Act: `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica`
+
+- **Consolidated here**, not by an authority: quote an amended provision with its amending act. Paragraphs are not numbered and are cited by position; čl. 21a, 28 and 28a print their numbers.
+- **The base is not 910,00 KM today.** Čl. 12 st. 2 gives the amount of 15. 4. 2022; the Government's decisions under čl. 57 st. 3 adjust it. Čl. 57 st. 5 allows a coefficient on top.
+- **Čl. 3 st. 5 and 6.** Since 90/17 the peacetime military invalid is st. 6. Čl. 32 st. 3 and 35 st. 2 still name st. 5, čl. 46 and 21 st. 6 name čl. 21 st. 5 and 6 for st. 4 and 5.
+- **Deleted**: čl. 7, 8a, 19a (`repealed` in `meta.json`). The rights of demobilised veterans are in the law 54/19, not ingested.
+- **Earlier wording.** Čl. 14 paid 100, 70 and 50 % of the base before 15. 4. 2022; čl. 20 st. 1 item 2 asked for incapacity before 15 or 25 before 60/24. A finding on earlier years needs the older text: replay the edit list up to the act wanted.
+- **6/26** was read in the Parliament's adopted text, not on the gazette page.
+- **Leads, not findings**: `documentation/leads/mh-1589-veterans-law.md`.
+
 ## Zakon o ustanovama socijalne zaštite Federacije BiH (MH-1549)
 
 Acts: `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine`

@@ -20,7 +20,7 @@ RB = "this Rulebook"
 PERCENT = "percentage of military disability (procenat vojnog invaliditeta)"
 BODY = "body assessing military disability (not named in the rulebook)"
 INVALID = "war invalid (vojni invalid)"
-LAW = "Zakon o pravima branilaca i članova njihovih porodica (33/04, not in corpus/)"
+LAW = "Zakon o pravima branilaca i članova njihovih porodica (33/04, fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica)"
 UP = "raise the percentage"
 CHAPTERS = {"I": "arm", "II": "leg", "III": "head", "IV": "spine and spinal cord", "V": "larynx", "VI": "pharynx", "VII": "chest", "VIII": "pelvis", "IX": "neuroses and psychoses",
             "X": "tuberculosis", "XI": "heart diseases", "XII": "abdomen", "XIII": "urinary organs", "XIV": "genital organs", "XV": "other injuries and diseases"}

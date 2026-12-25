@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00208",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica",
+  "article": "čl. 30",
+  "quote": "člana 7. ovog Zakona",
+  "target": "čl. 7",
+  "target_act": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica",
+  "target_article": "čl. 7",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica čl. 7 was repealed by 29/22 čl. 2, which reads 'Naziv poglavlja \"II - PRAVA DEMOBILIZIRANIH BRANILACA\" i član 7. brišu se.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOPravimaBranilacaIClanovaNjihovihPorodica.lint_00208",
+  "found_in": "MH-1589"
+ },
+ {
+  "id": "LINT-00209",
+  "category": "ref_to_deleted",
+  "act": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica",
+  "article": "čl. 55b",
+  "quote": "člana 7. i čl. 26. do 31. ovog zakona",
+  "target": "čl. 7",
+  "target_act": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica",
+  "target_article": "čl. 7",
+  "target_paragraph": null,
+  "evidence": "fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica čl. 7 was repealed by 29/22 čl. 2, which reads 'Naziv poglavlja \"II - PRAVA DEMOBILIZIRANIH BRANILACA\" i član 7. brišu se.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOPravimaBranilacaIClanovaNjihovihPorodica.lint_00209",
+  "found_in": "MH-1589"
+ }
+]
