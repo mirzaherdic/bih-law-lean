@@ -29,6 +29,14 @@ twice, the conditions cross, and one band allows what the other forbids. Otherwi
 
 čl. 293 st. 2 / 321 st. 1 (a monument in a public place) and čl. 284 / 351 st. 3 are candidates of MH-1312, not added again.
 
+## Outcome of the certify sessions
+
+- **BIH-2251** proved (MH-1621), if the court finds the violation grave: both paragraphs use the same words. The damage alone is graded and settled.
+- **BIH-2252** proved (MH-1621). Two readings of 'i' in st. 4 would each reconcile the paragraphs, in opposite ways; the text chooses neither. The doubt stays in the finding.
+- **BIH-2258** proved (MH-1621). Even judged by side, a go-between who works for both sides is in both articles.
+- **BIH-2260** proved (MH-1621). Čl. 382b st. 5 is not narrower than čl. 383, not even than its st. 1. Open: whether a bribe is a benefit obtained by the abuse.
+- **BIH-2261** rejected (MH-1621). Čl. 392 lies within čl. 383 st. 1, and st. 2 and 3 only grade that offence, so čl. 392 displaces the article at every amount.
+
 ## Leads of MH-1304 that were dropped
 
 - **čl. 359a st. 1 / 358 st. 1, 3**: čl. 358 st. 3 (a judge, an official act, force or the threat to use it directly) is the narrower case of čl. 359a st. 1 (a judge, any act): *lex specialis*, though the graver. St. 2 is a candidate.
