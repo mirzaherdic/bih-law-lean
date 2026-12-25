@@ -4,7 +4,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-1861: detention of a deputy of the Assembly of Hercegovačko-neretvanski kanton: allowed on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs never without the Assembly's approval (Ustav HNK čl. 34 st. 2)
 
-Formalized in MH-1706.
+Formalized in MH-1706. The cross-check (MH-1717) split the reasons of čl. 146 st. 1 b) to d) and added the sentence thresholds of c) and d).
 
 FBiH Zakon o krivičnom postupku (ZKP):
 * čl. 153 st. 1: 'Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako
@@ -56,6 +56,8 @@ structure Case where
   motion : Bool
   /-- The court has heard the suspect on the reasons (čl. 145 st. 2). -/
   heard : Bool
+  /-- The heaviest prison sentence for the offence, in years (čl. 146 st. 1 c, d). -/
+  maxSentence : Nat
   deriving Repr
 
 /-- What is done with the person's liberty. -/
@@ -102,9 +104,21 @@ def riskOfFlight : OpenTerm Case :=
     decidedBy := "the police body for an arrest, the court for detention",
     why := "a prognosis from the circumstances of the case" }
 
-/-- Points b) to d): tampering with evidence, repetition, a threat to public order in extraordinary circumstances. -/
-def otherReasons : OpenTerm Case :=
-  { term := "osnovana bojazan … naročite okolnosti … u vanrednim okolnostima", source := procedureSource "čl. 146 st. 1 tač. b, c, d",
+/-- Point b): tampering with evidence or influence on witnesses. -/
+def obstruction : OpenTerm Case :=
+  { term := "osnovana bojazan … ili ako naročite okolnosti ukazuju da će ometati krivični postupak", source := procedureSource "čl. 146 st. 1 tač. b",
+    decidedBy := "the police body for an arrest, the court for detention",
+    why := "a prognosis from the circumstances of the case" }
+
+/-- Point c): repetition, completion or a threatened offence. -/
+def repetition : OpenTerm Case :=
+  { term := "naročite okolnosti opravdavaju bojazan da će ponoviti krivično djelo", source := procedureSource "čl. 146 st. 1 tač. c",
+    decidedBy := "the police body for an arrest, the court for detention",
+    why := "a prognosis from the circumstances of the case" }
+
+/-- Point d): a real threat to public order in extraordinary circumstances, for a particularly grave offence. -/
+def publicOrder : OpenTerm Case :=
+  { term := "u vanrednim okolnostima … stvarnom prijetnjom narušavanja javnog reda", source := procedureSource "čl. 146 st. 1 tač. d",
     decidedBy := "the police body for an arrest, the court for detention",
     why := "a prognosis from the circumstances of the case" }
 
@@ -118,8 +132,9 @@ def necessity : OpenTerm Case :=
 /-- The reason of čl. 146 st. 1 a). -/
 def reasonA (s : Case) : Prop := s.inHiding = true ∨ riskOfFlight.Holds s
 
-/-- 'bilo koji razlog predviđen u članu 146.' -/
-def anyReason (s : Case) : Prop := reasonA s ∨ otherReasons.Holds s
+/-- 'bilo koji razlog predviđen u članu 146.': c) only for offences with three years or more, d) only with ten years or more. -/
+def anyReason (s : Case) : Prop :=
+  reasonA s ∨ obstruction.Holds s ∨ (repetition.Holds s ∧ 3 ≤ s.maxSentence) ∨ (publicOrder.Holds s ∧ 10 ≤ s.maxSentence)
 
 /-- ZKP čl. 153 st. 1 (quoted above). Conditions encoded: grounds for suspicion and any reason of čl. 146. No approval is among them.
 The duty to bring the person before the prosecutor within 24 hours binds what follows and is not a condition of the arrest. -/
@@ -152,7 +167,7 @@ def approvalNeeded : Norm Case Measure :=
 /-- A deputy is suspected of taking a bribe that has nothing to do with the work of the Assembly and is in hiding. The prosecutor moves for
 detention, the court has heard the deputy; the Assembly has decided nothing. -/
 def witness : Case :=
-  { deputy := true, approved := false, inHiding := true, motion := true, heard := true }
+  { deputy := true, approved := false, inHiding := true, motion := true, heard := true, maxSentence := 5 }
 
 theorem unsettled_arrest : ¬ Settled policeArrest approvalNeeded ∧ ¬ Settled approvalNeeded policeArrest :=
   unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)
