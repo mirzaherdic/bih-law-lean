@@ -1843,9 +1843,11 @@ import BihLaw.Findings.Bih1573
 import BihLaw.Findings.Bih1574
 import BihLaw.Findings.Bih1574CrossCheck
 import BihLaw.Findings.Bih1575
+import BihLaw.Findings.Bih1575CrossCheck
 import BihLaw.Findings.Bih1576
 import BihLaw.Findings.Bih1577
 import BihLaw.Findings.Bih1578
+import BihLaw.Findings.Bih1578CrossCheck
 import BihLaw.Findings.Bih1579
 import BihLaw.Findings.Bih1580
 import BihLaw.Findings.Bih1581

@@ -66,6 +66,9 @@ structure Application where
   proof : Proof
   /-- 'ukoliko se zahtjev odnosi na člana obitelji'. -/
   forFamilyMember : Bool
+  /-- čl. 5: 'Ukoliko se na temelju prethodnog intervjua utvrdi da bi se moglo raditi o osobi kojoj Zavod pruža besplatnu pravnu pomoć'
+  (added in MH-1436, after the cross-check). -/
+  interviewPositive : Bool
   /-- čl. 5: a judge appoints the counsel of a suspect or an accused. -/
   courtAppointed : Bool
   /-- The proof is not enclosed. -/
@@ -100,12 +103,13 @@ def enclosure : Norm Application Handling :=
 def appointedByCourt : Exception Application :=
   { source := rulebookSource "čl. 5", holds := fun q => q.courtAppointed = true }
 
-/-- P14 čl. 5 with čl. 6 st. 1 (quoted above). Conditions: a person of poor means; the tax certificate is missing. Exception: counsel appointed
+/-- P14 čl. 5 with čl. 6 st. 1 (quoted above). Conditions: a person of poor means, whom the interview shows as
+possibly entitled; the tax certificate is missing. Exception: counsel appointed
 by a judge. Compliant: the institute requires it of the person. -/
 def proofOfMeans : Norm Application Handling :=
   { source := rulebookSource "čl. 6 st. 1"
     enacted := 20081004
-    scope := fun q => q.user = .poorMeans ∧ q.proof = .taxCertificate ∧ q.missing = true
+    scope := fun q => q.user = .poorMeans ∧ q.interviewPositive = true ∧ q.proof = .taxCertificate ∧ q.missing = true
     exceptions := [appointedByCourt]
     deontic := .duty fun _ h => h.requiresOfApplicant = true }
 
@@ -123,7 +127,7 @@ def exOfficio : Norm Application Handling :=
 /-- The widow of a veteran from Posušje applies as a member of the family. The marriage is entered in the municipality's register; the
 application holds no extract from it, and the widow has none. -/
 def witness : Application :=
-  { user := .veteranCategory, proof := .kinship, forFamilyMember := true, courtAppointed := false, missing := true,
+  { user := .veteranCategory, proof := .kinship, forFamilyMember := true, interviewPositive := false, courtAppointed := false, missing := true,
     officialRecord := true, held := false }
 
 /-- For the witness čl. 7a has the institute take the extract from the applicant; ZUP čl. 158 st. 4 forbids it to require the extract and has
@@ -135,12 +139,12 @@ theorem conflict : GenuineConflict enclosure exOfficio :=
 
 /-- A person of poor means who asks for help in a dispute on maintenance and has no certificate of the Tax Administration. -/
 def witnessMeans : Application :=
-  { user := .poorMeans, proof := .taxCertificate, forFamilyMember := false, courtAppointed := false, missing := true,
+  { user := .poorMeans, proof := .taxCertificate, forFamilyMember := false, interviewPositive := true, courtAppointed := false, missing := true,
     officialRecord := true, held := false }
 
 /-- The same collision for the proof of means, where the rulebook itself says 'zahtijevat će se'. -/
 theorem conflict_means : GenuineConflict proofOfMeans exOfficio := by
-  refine ⟨witnessMeans, ⟨⟨⟨rfl, rfl, rfl⟩, ?_⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+  refine ⟨witnessMeans, ⟨⟨⟨rfl, rfl, rfl, rfl⟩, ?_⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
       fun _ ⟨h1, h2⟩ => Bool.noConfusion (h2.1.symm.trans h1)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => Jurisdiction.noConfusion h.1)⟩
   intro e he
