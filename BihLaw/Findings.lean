@@ -2282,7 +2282,9 @@ import BihLaw.Findings.Bih1863CrossCheck
 import BihLaw.Findings.Bih1864
 import BihLaw.Findings.Bih1865
 import BihLaw.Findings.Bih1866
+import BihLaw.Findings.Bih1866CrossCheck
 import BihLaw.Findings.Bih1867
+import BihLaw.Findings.Bih1867CrossCheck
 import BihLaw.Findings.Bih1868
 import BihLaw.Findings.Bih1869
 import BihLaw.Findings.Bih1870

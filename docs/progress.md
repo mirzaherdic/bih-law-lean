@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1708 · Cross-check: BIH-1866 and BIH-1867 (court register of institutions in Županija Posavska and Kanton 10: cantonal vs municipal court) certified; no new follow-up
 - 2026-12-25 · MH-1707 · Cross-check: BIH-1870 and BIH-1871 (Latin-only names of institutions in Županija Posavska and Kanton 10 vs Ustav FBiH čl. I.6) proved a second time, blind; both certified
 - 2026-12-25 · MH-1705 · Cross-check of BIH-1863 (language and script of kindergartens in Hercegovačko-neretvanski kanton against the canton's Constitution): a blind second module proves the conflict; certified
 - 2026-12-25 · MH-1703 · Cross-checked BIH-1850 and BIH-1853: both certified; end of the 30-day period on a non-working day added to the first module of BIH-1850
