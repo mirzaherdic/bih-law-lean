@@ -77,6 +77,40 @@ Acts: `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine`
   čl. 47; čl. 86g tač. d cites čl. 86d st. 7 where the other bodies are in st. 8; čl. 87 (immunity for opinions and decisions) with cantonal
   constitutions that free judges from liability for any act done in office.
 
+## Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795)
+
+Act: `state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima`
+
+- **Whose text.** Consolidated by the project; the Council posts no consolidated text. Čl. 20 is deleted and the articles after it keep their numbers. 14/26 cites
+  čl. 21 to 27a one number too low; its correction 20/26 is applied. Čl. 25 has no st. 5.
+- **Versions.** Čl. 6 to 8 (who chooses the experts) stand in the wording of 86/26 (published 1. 12. 2026); from 33/26 to 86/26 the Council chose them itself. Čl. 21 st. 1 is of 86/26,
+  čl. 19, 19a, 23, 26 and 29 of 14/26. An event before those dates needs the earlier text, in the gazette. 86/26 čl. 10 (reports for 2024 and 2025 are published within eight days of
+  entry in the register; experts already engaged keep the earlier rules) is only in `meta.json`.
+- **'Zakon' is the law on the Council**, except where another is named. 'Odjel' is the department for the procedure on reports, but čl. 29 st. 2 (appointment and promotion) and čl. 32 st. 3 (legal
+  affairs) name other departments. 'Rukovodilac Odjela' (čl. 15, 32) is the 'šef Odjela'. 'Stručnjaci' are the independent external experts throughout.
+- **The form** is the entry `Prilog`, cited `Prilog tač. 4.5.1`; its rows are field names, its norms duties of the submitter. The Council also posts instructions for filling it in (March 2026) that
+  no gazette printed: not in `corpus/`, do not build a finding on them.
+- **Norms**: 253, every paragraph, item and point. Addressees as for the law (MH-1431), with `external monitoring experts (stručnjaci za vanjsko praćenje)`,
+  `international partner (međunarodni partner)`, `head of the Department (šef Odjela)`, `person submitting the report (podnosilac izvještaja)`.
+- **Leads, not findings** (read at extraction, not searched; MH-1800 takes them):
+  - čl. 19 st. 6 asks a report for the year the term ended and the next one; čl. 86 st. 9 of the law only 'za prvu narednu godinu nakon prestanka mandata';
+  - čl. 19 st. 4 (a late initial report goes to the Council to annul the appointment) with čl. 44 and 86d st. 6 of the law, where annulment follows a negative check;
+  - čl. 19 st. 2 and 26 st. 4: at a promotion the last annual report is taken; čl. 19a st. 5 still asks those promoted for a form with all annexes;
+  - čl. 21 st. 1 and 22 st. 8 with čl. 86a st. 2 and 86b st. 7 of the law (results and criteria are published; the check is closed to the public; čl. 86b st. 5 calls the criteria confidential);
+  - čl. 23 st. 2 has the Department adopt the risk criteria 'samostalno'; čl. 86b st. 5 of the law has the Council adopt them through the Department, čl. 86g st. 1 tač. b the Department;
+  - čl. 5 st. 1 presents the work report to the President and the Council before it is published; čl. 86f st. 1 and 86g st. 2 of the law (independence, at least one report a year);
+  - čl. 26 st. 2 item b takes a sample of 10% of the submitters; čl. 86c st. 3 of the law at least 10% of the reports of a calendar year;
+  - čl. 6 and 7 leave the choice of experts to an international partner that may replace them at any time (čl. 7 st. 14); čl. 86h st. 1 of the law has the Council engage them for four years;
+  - čl. 17a st. 2 gives the international staff immunity from legal process, citing čl. 91 st. 7 of the law: read that paragraph for whether it reaches these persons;
+  - čl. 29 st. 3 informs the Disciplinary Counsel of irregularities found by the additional check; čl. 86d st. 3 of the law also of those the regular check suggests;
+  - čl. 24 st. 2 (8 days to correct), čl. 33 st. 2 (formal check within 60 days of receipt), čl. 21 st. 1 (publication on submission), čl. 25 st. 2 (regular check within 75 days of publication): the
+    regular check may be due before the formal one ends;
+  - čl. 27 st. 5 (90 days for the additional check at an appointment) with čl. 86d st. 6 (taking office waits for the check);
+  - čl. 18 st. 3 leaves the way of submission and the circle of persons to another act of the Council, though čl. 19a and čl. 86 st. 1 of the law settle them;
+  - form points 6.1 and 6.2 ask for gifts only, čl. 86 st. 2 tač. i and j of the law for gifts and donations; every page of the form is marked 'JAVNO' though it holds the JMB and address that
+    čl. 86a st. 2 tač. b of the law keeps from the public;
+  - čl. 19a st. 2 lets reports be sent on paper 'najkasnije do izvještajne 2026. godine': the year of the report or the year reported on.
+
 ## Zakon o prekršajima BiH (MH-1466)
 
 Acts: `state/zakon-o-prekrsajima`

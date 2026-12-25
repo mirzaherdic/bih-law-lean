@@ -28,6 +28,21 @@ Part of `corpus/sources/state.md`, which names the other parts; moved here word 
   this law; the Council's bylaws.
 - **FBiH law on courts**, the other act of this issue, was already in the corpus (MH-1368); nothing was changed in it.
 
+## Council rulebook on reports on property and interests (MH-1795)
+
+| Act | Gazette (`https://www.sluzbenilist.ba/page/akt/…`) | Use |
+|---|---|---|
+| Pravilnik … u vezi s izvještavanjem o imovini i interesima | 20/24 (22. 3. 2024), `EuDaTJz30ohz4nh78h77g=` | **Ingested**, `scripts/corpus/state_judicial_council_reports.py` |
+| Amendments | 57/24 `Ll2FE9VzSFA=`; 37/25 `RLQ1Pohz4nh78h776PFzE=`; 14/26 `gztz5k76kjn45hPpk9UjTohz4nh78h77MM=`; 33/26 `3pWuN8XKvz8=`; 86/26 `FnFROtlhNRo=` | Applied by `amend.py` |
+| Correction of 14/26 | 20/26 `2fAsVvnebTA=` | Applied through the article numbers of the edits |
+| Form of the report (Prilog) | 14/26, 11 pictures | Transcribed by hand, `scripts/corpus/transcribed/` |
+
+- **No consolidated text**: the Council's site (vstv.pravosudje.ba, 'Propisi', 'Ostali propisi', 'Pravilnici o radu' (first 10 of 14 entries), 'Izvještaji o imovini i interesima') posts single acts
+  only, read on 2026-12-25.
+- **Also on the Council's site**, `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/<id>`: the Excel form 160073 (its field names were compared with the transcription), instructions for
+  filling in the form 160071 (not in a gazette, not ingested, not read), copies of 57/24 (136835) and, in Croatian, of 37/25 (149511).
+- **Amendment check**: act lists 2024–2026 (`gazette_toc.py --gazette bih`, body VISOKO); the issues not conclusive are in `meta.json`.
+
 ## Misdemeanour law (MH-1466)
 
 `corpus/state/zakon-o-prekrsajima`, built by `scripts/corpus/state_misdemeanours.py`. Read on 2026-12-24.

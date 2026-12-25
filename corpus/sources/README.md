@@ -19,7 +19,7 @@ Every section of the source records in this directory and the files that hold it
 | Pension and disability insurance bylaws (MH-130) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `several` |
 | Property and inheritance laws (MH-135) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
 | Property and inheritance bylaws (MH-136) | `state`, `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
-| Education bylaws (MH-143) | `state`, `fbih`, `rs`, `brcko`, `several` |
+| Education bylaws (MH-143) | `state--education`, `fbih`, `rs`, `brcko`, `several` |
 | Unsko-sanski kanton: health care laws (MH-150) | `canton-unsko-sanski` |
 | Unsko-sanski kanton: internal affairs laws (MH-152) | `canton-unsko-sanski` |
 | Unsko-sanski kanton: spatial planning and construction (MH-154) | `fbih--property-and-planning`, `canton-unsko-sanski` |
@@ -46,9 +46,9 @@ Every section of the source records in this directory and the files that hold it
 | Health insurance bylaws, part 2 (MH-395) | `fbih--health-and-pensions`, `rs--health-and-pensions`, `brcko`, `several` |
 | Asylum law (MH-415) | `state--registers-and-travel` |
 | Health insurance bylaws, part 3 (MH-416) | `rs--health-and-pensions` |
-| Preschool and adult education laws (MH-418) | `state`, `rs`, `brcko`, `several` |
+| Preschool and adult education laws (MH-418) | `state--education`, `rs`, `brcko`, `several` |
 | Property and inheritance bylaws, part 2 (MH-419) | `fbih--property-and-planning`, `rs--property-and-planning`, `brcko`, `several` |
-| Education bylaws, part 2 (MH-420) | `state`, `rs`, `brcko`, `several` |
+| Education bylaws, part 2 (MH-420) | `state--education`, `rs`, `brcko`, `several` |
 | Education bylaws, part 3 (MH-427) | `rs` |
 | Property and inheritance bylaws, part 3 (MH-430) | `rs--property-and-planning` |
 | Sports law (MH-433) | `rs` |
@@ -80,7 +80,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH Zakon o igrama na sreću (MH-703) | `fbih--finance` |
 | FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih--forests-and-veterinary` |
 | FBiH veterinary charge rulebooks (MH-707) | `fbih--forests-and-veterinary` |
-| State framework law on scientific research (MH-730) | `state`, `fbih` |
+| State framework law on scientific research (MH-730) | `state--education`, `fbih` |
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
 | Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
@@ -240,3 +240,4 @@ Every section of the source records in this directory and the files that hold it
 | Conflict of interest law (MH-1779) | `state--courts-and-officials` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state--courts-and-officials` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794) | `state--courts-and-officials` |
+| Council rulebook on reports on property and interests (MH-1795) | `state--courts-and-officials` |

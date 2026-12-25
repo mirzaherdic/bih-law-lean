@@ -9,6 +9,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state.md` |
+| Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
 | Zakon o komunikacijama (MH-1659) | `notes/state.md` |
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
