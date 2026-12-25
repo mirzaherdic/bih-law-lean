@@ -31,7 +31,7 @@ proposes the grade where there is no supervision report and gives it where there
   the director decides, fits the law (`no_collision_proposes`).
 
 Modelling choices.
-* Situation: the grade for the work of one member of staff. Conduct: who puts the grade forward and who gives it; one grade has one giver.
+* Situation: the grade for the work of one member of staff, and whether čl. 4 of the rulebook lets it be given. Conduct: who puts the grade forward and who gives it; one grade has one giver.
 * Priority: a bylaw against its law. Čl. 90 st. 3 leaves the procedure to the Ministry's regulation 'bliže', with no clause that lets it depart
   from the law, so neither norm yields.
 -/
@@ -56,6 +56,10 @@ structure Grading where
   person : Person
   /-- There is a report on the expert supervision on which the grade is based. -/
   supervisionReport : Bool
+  /-- The rulebook lets the person be assessed: čl. 4 st. 1 (permanent, or engaged for more than six months in a school year; the
+  prescribed profile and qualification; the professional examination) is met and st. 2 (less than six months' work in a teaching
+  year: 'ne ocjenjuje se') does not apply. Added in MH-1499. -/
+  assessable : Bool
   deriving Repr, DecidableEq
 
 inductive Body where
@@ -100,31 +104,32 @@ def directorAssesses : Norm Grading Grade :=
     deontic := .duty fun _ c => c.givenBy = .director }
 
 /-- Rulebook čl. 16 st. 2 (quoted above). Conditions encoded: a primary or secondary school (all of `School`, čl. 1); a teacher or
-professional associate. Compliant: the director gives the grade. In force 10 June 2021 (čl. 41). -/
+professional associate; one whom čl. 4 st. 1 and 2 let be assessed. Compliant: the director gives the grade. In force 10 June 2021
+(čl. 41). -/
 def directorGrades : Norm Grading Grade :=
   { source :=
       { jurisdiction := .canton "Srednjobosanski", rank := .bylaw,
         act := "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
         gazette := "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25", article := "čl. 16 st. 2" }
     enacted := 20210610
-    scope := fun g => g.person = .teacher ∨ g.person = .professionalAssociate
+    scope := fun g => (g.person = .teacher ∨ g.person = .professionalAssociate) ∧ g.assessable = true
     deontic := .duty fun _ c => c.givenBy = .director }
 
 /-- Within the law čl. 98 st. 2 prevails over čl. 103 as the special rule, so čl. 103 is no ground in the law for the director's grade
 after supervision. -/
 theorem within_law_settled : Settled (councilGrades .gives) directorAssesses :=
   settled_specialis_within_act rfl rfl rfl
-    ⟨fun _ h => h.1, ⟨.secondary, .otherWorker, true⟩, rfl, fun h => h.2.1 rfl⟩
+    ⟨fun _ h => h.1, ⟨.secondary, .otherWorker, true, true⟩, rfl, fun h => h.2.1 rfl⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
-def witness : Grading := { school := .secondary, person := .teacher, supervisionReport := true }
+def witness : Grading := { school := .secondary, person := .teacher, supervisionReport := true, assessable := true }
 
 theorem collide : Collide (councilGrades .gives) directorGrades witness :=
   ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, fun h => Person.noConfusion h, rfl⟩,
-    Norm.applies_of_no_exceptions rfl (Or.inl rfl),
+    Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, rfl⟩,
     fun _ ⟨h1, h2⟩ => Body.noConfusion (h1.symm.trans h2)⟩
 
-/-- The witness in words: a secondary-school teacher is due for the two-yearly grade, and the supervisor's report on his or her teaching has
+/-- The witness in words: a permanently employed, qualified secondary-school teacher who worked the whole period is due for the two-yearly grade, and the supervisor's report on his or her teaching has
 come to the school. If the director gives the grade by decision, čl. 98 st. 2 of the law is broken; if the teachers' council gives it,
 čl. 16 st. 2 of the rulebook is. -/
 theorem conflict : GenuineConflict (councilGrades .gives) directorGrades :=
