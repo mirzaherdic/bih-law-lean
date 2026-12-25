@@ -2061,6 +2061,10 @@ import BihLaw.Findings.Bih1868
 import BihLaw.Findings.Bih1869
 import BihLaw.Findings.Bih1870
 import BihLaw.Findings.Bih1871
+import BihLaw.Findings.Bih1872
+import BihLaw.Findings.Bih1873
+import BihLaw.Findings.Bih1874
+import BihLaw.Findings.Bih1875
 import BihLaw.Findings.Bih1876
 import BihLaw.Findings.Bih1877
 import BihLaw.Findings.Bih1878

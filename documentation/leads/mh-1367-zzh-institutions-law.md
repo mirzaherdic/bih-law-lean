@@ -23,6 +23,10 @@ No candidate rests on a word that `meta.json` lists as doubtful.
 | BIH-1874 | ZU čl. 57 st. 3 vs Zakon o upravnim sporovima čl. 4, 8, 25 | Dispute against the Government's ruling; as BIH-1855 to 1858, 1868, 1869 |
 | BIH-1875 | ZU čl. 22 st. 1 vs Constitution čl. I.6 | Name only in the Latin script; as BIH-1140, 1557, 1870, 1871 |
 
+**Decided in MH-1374:** BIH-1873 proved once (earlier special law against later general law). BIH-1875 proved once, for publicly founded institutions. BIH-1872 rejected: the
+bracket '(članak 30.)' ties item 4 to čl. 30, so it asks for a decision only where a special law or regulation does. BIH-1874 rejected with BIH-1868 and 1869 (MH-1369). The
+readings not followed are proved in the modules.
+
 ## 3. The leads of MH-1199 and MH-212
 
 | Lead | Disposition |

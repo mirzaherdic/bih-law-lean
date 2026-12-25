@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1374 · Certify (MH-1367 batch): BIH-1873 (acting director of a kindergarten, a year vs six months) and BIH-1875 (name only in the Latin script) proved for Zapadnohercegovački kanton; BIH-1872 (start of work) and BIH-1874 (dispute against the Government's ruling) rejected
 - 2026-12-25 · MH-1383 · Biometric data and uncollected travel documents: BIH-1882, 1883 (open term, window closed by 12. 11. 2014), 1884 and 1885 (narrowed to consulates) proved; BIH-1880 rejected (the later rule prevails). Ingested the state law on the Agency for identification documents (56/08, 26 articles, norms not extracted).
 - 2026-12-25 · MH-1387 · Srednjobosanski kanton, organisation of the administration: BIH-1889 proved (Kantonalni arhiv against 35/05 čl. 47 st. 2); BIH-1886, 1887, 1888 rejected with Lean theorems (tasks 'utvrđene zakonom'). Cross-check and the ingestion of the fire protection laws filed.
 - 2026-12-25 · MH-1366 · Hercegovačko-neretvanski kanton Constitution batch: BIH-1863 proved once (kindergarten languages); BIH-1864 rejected with a theorem (ombudsman and secrecy); BIH-1861 left an unproved candidate until the FBiH law on immunity is ingested
