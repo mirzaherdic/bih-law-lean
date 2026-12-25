@@ -3,7 +3,7 @@
   "title": "Request to a state institution for an opinion, an analysis or new information: no decision is made, only a written notice within eight days (state Zakon o slobodi pristupa informacijama čl. 26 st. 2 tač. e, st. 3, with čl. 23 st. 6) vs the request is refused by a decision (čl. 26 st. 6 tač. c, with čl. 5 tač. c)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -70,7 +70,12 @@
       "quote": "najkasnije u roku od osam dana od dana prijema zahtjeva obavijestiti podnosioca zahtjeva pisanim putem i omogućiti pravo na žalbu Žalbenom vijeću"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the state institution that receives the submission. Situation: a citizen asks a ministry to draw up an analysis that nobody has made. Čl. 23 st. 6 says that creating new information and making an analysis is not a request, so čl. 26 st. 2 tač. e says that the institution 'ne donosi rješenje' and st. 3 orders a written notice within eight days. The same analysis is not content recorded and held by an institution, so it is not information within čl. 5 tač. c, and čl. 26 st. 6 tač. c says that the institution 'će rješenjem odbiti zahtjev'. The two forms exclude each other. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) a submission that is not a request may never reach st. 6, which speaks of refusing a 'zahtjev'; but st. 2 tač. e itself stands among the cases of a 'zahtjev', and then tač. c would be left with little beyond requests for content no institution holds, which st. 5 rejects by a conclusion (a separate finding); (2) čl. 26 st. 6 tač. c cites 'član 5. stav (1)', though čl. 5 has one unnumbered paragraph; the meaning is plain.",
+  "explanation": "Found in MH-1278. Addressee: the state institution that receives the submission. Situation: a citizen asks a ministry to draw up an analysis that nobody has made. Čl. 23 st. 6 says that creating new information and making an analysis is not a request, so čl. 26 st. 2 tač. e says that the institution 'ne donosi rješenje' and st. 3 orders a written notice within eight days. The same analysis is not content recorded and held by an institution, so it is not information within čl. 5 tač. c, and čl. 26 st. 6 tač. c says that the institution 'će rješenjem odbiti zahtjev'. The two forms exclude each other. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) a submission that is not a request may never reach st. 6, which speaks of refusing a 'zahtjev'; but st. 2 tač. e itself stands among the cases of a 'zahtjev', and then tač. c would be left with little beyond requests for content no institution holds, which st. 5 rejects by a conclusion (a separate finding); (2) čl. 26 st. 6 tač. c cites 'član 5. stav (1)', though čl. 5 has one unnumbered paragraph; the meaning is plain. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "The act itself says which one applies, proved in Lean (MH-1556): BihLaw.Findings.Bih2107.not_genuine (refusal_defeated). Čl. 26 st. 6 refuses a 'zahtjev'. By čl. 23 st. 6 a submission that asks for an opinion, an analysis or new information is not a request, and čl. 26 st. 2 tač. e, which calls it a 'podnesak', says what is done with it: a notice. The same follows without that definition: what has yet to be created is never content held and recorded, so tač. e is, in this case, the narrower rule of the same act (settled, not_genuine_creation). Tač. c keeps requests for content that is not held or not recorded (refusal_has_cases). Only if čl. 23 st. 6 did not reach čl. 26 st. 6, and tač. e were compared together with the incomplete electronic submissions of čl. 23 st. 4, would the conflict be genuine (conflict_if_neither).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2107",
+    "theorem": "BihLaw.Findings.Bih2107.not_genuine"
+  }
 }

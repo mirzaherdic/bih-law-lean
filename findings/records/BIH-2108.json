@@ -3,7 +3,7 @@
   "title": "Request for information that no state institution holds: rejected by a conclusion (state Zakon o slobodi pristupa informacijama čl. 26 st. 5, čl. 23 st. 8) vs refused by a decision (čl. 26 st. 6 tač. c, with čl. 5 tač. c)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "o zahtjevu će u roku od osam dana donijeti zaključak kojim će odbaciti zahtjev zbog nenadležnosti"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the state institution that receives the request. Situation: the request seeks a report that no state institution ever made or received. The institution does not hold it and cannot find an institution that does, so čl. 26 st. 5 (and čl. 23 st. 8) orders a conclusion (zaključak) that rejects the request. Content no institution holds is not information within čl. 5 tač. c ('sadržaj u posjedu institucija BiH'), so čl. 26 st. 6 tač. c orders a decision (rješenje) that refuses it. A rejection for lack of competence and a refusal on the merits are different acts. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) st. 5 may be the special rule for the case where possession is unknown and tač. c may be meant only for content that is not recorded; the definition makes possession part of the notion all the same; (2) an institution that cannot find the holder does not always know that no institution holds the information; the finding concerns the case where it does. The practical effect is small, because both acts can be appealed to the Appeals Council.",
+  "explanation": "Found in MH-1278. Addressee: the state institution that receives the request. Situation: the request seeks a report that no state institution ever made or received. The institution does not hold it and cannot find an institution that does, so čl. 26 st. 5 (and čl. 23 st. 8) orders a conclusion (zaključak) that rejects the request. Content no institution holds is not information within čl. 5 tač. c ('sadržaj u posjedu institucija BiH'), so čl. 26 st. 6 tač. c orders a decision (rješenje) that refuses it. A rejection for lack of competence and a refusal on the merits are different acts. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) st. 5 may be the special rule for the case where possession is unknown and tač. c may be meant only for content that is not recorded; the definition makes possession part of the notion all the same; (2) an institution that cannot find the holder does not always know that no institution holds the information; the finding concerns the case where it does. The practical effect is small, because both acts can be appealed to the Appeals Council. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "No common case, proved in Lean (MH-1556): BihLaw.Findings.Bih2108.not_genuine. By čl. 5 tač. c only content held by an institution of BiH is an 'informacija' in this act. Čl. 26 st. 5 uses the word in that sense: it asks which institution holds the information and where it is, and čl. 23 st. 8 rejects for lack of competence, which supposes that another institution is competent. So st. 5 is for information some institution holds and nobody can locate; content the institution knows nobody holds is no information and falls under st. 6 tač. c. Each keeps its cases (both_have_cases). The rejection rests on the defined sense: with the word in its ordinary sense in st. 5 the conflict would be genuine (conflict_if_ordinary_sense).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2108",
+    "theorem": "BihLaw.Findings.Bih2108.not_genuine"
+  }
 }

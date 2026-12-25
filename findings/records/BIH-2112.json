@@ -3,7 +3,7 @@
   "title": "Tax data of a taxpayer held by the Indirect Taxation Authority: may be published despite the tax secret when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 7 tač. a) vs may not be ceded or published to any other party outside the listed cases (state Zakon o postupku indirektnog oporezivanja čl. 52 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,20 @@
       "quote": "ne smatra se posebno povjerljivim podatak o dospjelom a neplaćenom dugu obveznika indirektnih poreza"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: a journalist asks for data from a company's tax control that point to an abuse of office; the public interest outweighs the harm, and the data are not a due and unpaid debt. The tax secret is an exception of the freedom of information law (čl. 19 st. 7 tač. a), and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak'. Čl. 52 st. 1 of the tax procedure law forbids ceding or publishing the data to any party outside a closed list of bodies, with no public interest test. Priority: same rank; the freedom of information law is later (2023) and general, the tax law special (2005, 2013). Doubts: (1) lex specialis may decide for the tax law; but the later law names the tax secret itself as an exception that čl. 20 can override; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the permission of čl. 20 is a discretion, so an institution that refuses breaches neither law.",
+  "explanation": "Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: a journalist asks for data from a company's tax control that point to an abuse of office; the public interest outweighs the harm, and the data are not a due and unpaid debt. The tax secret is an exception of the freedom of information law (čl. 19 st. 7 tač. a), and čl. 20 st. 1 lets the institution publish 'bez obzira na utvrđeni izuzetak'. Čl. 52 st. 1 of the tax procedure law forbids ceding or publishing the data to any party outside a closed list of bodies, with no public interest test. Priority: same rank; the freedom of information law is later (2023) and general, the tax law special (2005, 2013). Doubts: (1) lex specialis may decide for the tax law; but the later law names the tax secret itself as an exception that čl. 20 can override; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the permission of čl. 20 is a discretion, so an institution that refuses breaches neither law. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1556): BihLaw.Findings.Bih2112.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the tax secret is not the narrower rule: it also forbids a disclosure that nobody requested and one that no public interest justifies, while čl. 20 st. 1 needs a request, an established exception and a prevailing public interest. The later law also names the tax secret itself among its exceptions (čl. 19 st. 7 tač. a), so its text meets this very case. If čl. 20 st. 1 sets aside only an exception 'propisan ovim zakonom', it gives no permission where another law forbids the disclosure, and nothing collides (not_genuine_if_own_exceptions_only). Which of these readings is right decides whether the information may be published; that is a question of interpretation. Only if the secrecy rule is taken as special for its subject and compared only among the requests čl. 20 st. 1 reaches would the conflict be genuine (conflict_if_compared_by_subject); that writes conditions of čl. 20 st. 1 into the other law. The line is that of BIH-1764.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2112",
+    "theorem": "BihLaw.Findings.Bih2112.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ako je to opravdano javnim interesom",
+      "article": "čl. 20 st. 1",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+    }
+  ]
 }

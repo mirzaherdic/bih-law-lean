@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1556 · State law on freedom of access to information (61/23), certify batch 1: BIH-2109 proved (cross-check filed); BIH-2107, 2108, 2110 to 2114 rejected, each with a Lean theorem
 - 2026-12-25 · MH-1552 · Cross-check of BIH-1759, BIH-1760: both proved a second time; BIH-1760 certified; BIH-1759 stays a candidate, since čl. 97 st. 2 of the USK police law with the collective agreement 13/24 may take the officer out of the ground (open reading, as BIH-2415)
 - 2026-12-25 · MH-1863 · Budget execution laws of ZDK and SBK (2024, 2025) and Kanton 10 (2024) read whole (1,152 norms, `norms_partial` gone); 4 candidates on Kanton 10 (BIH-2510 to 2513); the earlier years named in BIH-2491 to 2498
 - 2026-12-25 · MH-1871 · Collective agreement of the ŽZH interior ministry's employees (20/24) ingested (67 articles, 331 norms) and compared with the police laws: 12 candidates (BIH-2521 to 2532); the canton's Zakon o radu is missing (MH-1884)

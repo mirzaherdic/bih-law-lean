@@ -3,7 +3,7 @@
   "title": "Steps on a complaint against a judge or prosecutor before the formal disciplinary action: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 5) vs are confidential unless the judge or prosecutor waives it (state Zakon o Visokom sudskom i tužilačkom vijeću čl. 70 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,20 @@
       "quote": "Ured disciplinskog tužioca može dati izjavu kako bi potvrdio da je istraga u toku"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the High Judicial and Prosecutorial Council and its Office of the Disciplinary Counsel, a state institution founded by a special law. Situation: a complaint against a judge is being examined, no formal action has been filed and the judge has not waived confidentiality; the public does not know of it; a journalist asks for the file, and the public interest prevails. Preliminary disciplinary proceedings are an exception of the freedom of information law (čl. 19 st. 5), and čl. 20 st. 1 lets the institution publish despite it. Čl. 70 st. 1 of the law on the Council makes all these steps confidential; st. 2 allows only a statement, and only once the public has learnt of the investigation. Priority: same rank; the freedom of information law is later (2023) than čl. 70 and general, the law on the Council special. Doubts: (1) lex specialis may decide for the law on the Council; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 19 st. 5 itself yields where a special law provides otherwise, though its words join that to a second condition; (4) 'povjerljive su prirode' states a quality, not a prohibition in so many words; čl. 56 to 57a make the disclosure of confidential information a disciplinary offence.",
+  "explanation": "Found in MH-1278. Addressee: the High Judicial and Prosecutorial Council and its Office of the Disciplinary Counsel, a state institution founded by a special law. Situation: a complaint against a judge is being examined, no formal action has been filed and the judge has not waived confidentiality; the public does not know of it; a journalist asks for the file, and the public interest prevails. Preliminary disciplinary proceedings are an exception of the freedom of information law (čl. 19 st. 5), and čl. 20 st. 1 lets the institution publish despite it. Čl. 70 st. 1 of the law on the Council makes all these steps confidential; st. 2 allows only a statement, and only once the public has learnt of the investigation. Priority: same rank; the freedom of information law is later (2023) than čl. 70 and general, the law on the Council special. Doubts: (1) lex specialis may decide for the law on the Council; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 19 st. 5 itself yields where a special law provides otherwise, though its words join that to a second condition; (4) 'povjerljive su prirode' states a quality, not a prohibition in so many words; čl. 56 to 57a make the disclosure of confidential information a disciplinary offence. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1556): BihLaw.Findings.Bih2114.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the confidentiality of čl. 70 is not the narrower rule: it also forbids a disclosure that nobody requested and one that no public interest justifies, while čl. 20 st. 1 needs a request, an established exception and a prevailing public interest. Čl. 70 st. 1 is of 2004, and no amending act changed it. The same holds for čl. 71 st. 1 of the law on the Council, which makes the complaint and the information collected a secret and which the candidate did not name. If čl. 20 st. 1 sets aside only an exception 'propisan ovim zakonom', it gives no permission where another law forbids the disclosure, and nothing collides (not_genuine_if_own_exceptions_only). Which of these readings is right decides whether the information may be published; that is a question of interpretation. Only if the secrecy rule is taken as special for its subject and compared only among the requests čl. 20 st. 1 reaches would the conflict be genuine (conflict_if_compared_by_subject); that writes conditions of čl. 20 st. 1 into the other law. The line is that of BIH-1764.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2114",
+    "theorem": "BihLaw.Findings.Bih2114.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ako je to opravdano javnim interesom",
+      "article": "čl. 20 st. 1",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+    }
+  ]
 }

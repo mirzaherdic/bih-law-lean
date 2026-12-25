@@ -43,7 +43,19 @@
       "quote": "Institucija BiH će rješenjem odbiti zahtjev ako"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the state institution that receives the request. Situation: an applicant who has received a document asks for the same document again every day for a month, and the requests burden the institution. The same information was already received and 90 days have not passed, so čl. 26 st. 2 tač. a says that the institution 'ne donosi rješenje' and only informs the user. The requests are plainly an abuse through frequent requests for the same information, so čl. 26 st. 6 tač. d says that it 'će rješenjem odbiti zahtjev'. Both cannot be done. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) tač. d may be read as the special rule for abuse, or tač. a as the special rule for the same information; each has a condition the other lacks, so neither is contained in the other; (2) 'obavještava' in tač. a may leave the institution the choice of informing or deciding, but the paragraph says 'ne donosi rješenje' without a choice; (3) čl. 26 st. 3 sets no time limit and no form for the notice of tač. a. The same overlap exists between tač. b (information publicly published) and tač. d.",
+  "explanation": "Formalized and proved in MH-1556 (BihLaw.Findings.Bih2109.conflict : GenuineConflict); awaits the cross-check. Found in MH-1278. Addressee: the state institution that receives the request. Situation: an applicant who has received a document asks for the same document again every day for a month, and the requests burden the institution. The same information was already received and 90 days have not passed, so čl. 26 st. 2 tač. a says that the institution 'ne donosi rješenje' and only informs the user. The requests are plainly an abuse through frequent requests for the same information, so čl. 26 st. 6 tač. d says that it 'će rješenjem odbiti zahtjev'. Both cannot be done. Priority: one act, one article, no clause between the paragraphs. Doubts: (1) tač. d may be read as the special rule for abuse, or tač. a as the special rule for the same information; each has a condition the other lacks, so neither is contained in the other; (2) 'obavještava' in tač. a may leave the institution the choice of informing or deciding, but the paragraph says 'ne donosi rješenje' without a choice; (3) čl. 26 st. 3 sets no time limit and no form for the notice of tač. a. The same overlap exists between tač. b (information publicly published) and tač. d. Decisions on the doubts (MH-1556): (1) the conditions cross: one repetition within 90 days is no abuse, and an abuse by requests for masses of information never received does not fall under tač. a, so neither is special. (2) 'Kad obavještava' is read as a ground on which no decision is made, because st. 3 calls the points of st. 2 'razlozi' and čl. 28 st. 3 gives an appeal where the institution 'ne donosi rješenje iz člana 26. stav (2)'. Against it, st. 3 makes the notice a duty for tač. b to e only; if the institution may choose under tač. a, it can refuse by a decision and nothing collides (no_collision_if_choice). The theorem takes as hypotheses that the daily requests and requests for masses of information are an abuse and that a single repetition is none.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2109",
+    "theorem": "BihLaw.Findings.Bih2109.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "očito zloupotrebljava pravo na pristup informacijama",
+      "article": "čl. 26 st. 6 tač. d",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "the act gives examples ('a posebno kad'), no measure of frequency or burden"
+    }
+  ]
 }

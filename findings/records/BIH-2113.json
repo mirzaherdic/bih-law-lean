@@ -3,7 +3,7 @@
   "title": "Information from an asylum procedure: may be published despite the protection of privacy when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 2) vs is confidential and not disclosed to third parties without the consent of the person (state Zakon o azilu čl. 17 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,20 @@
       "quote": "Pristup informacijama može se ograničiti s ciljem zaštite privatnosti fizičkih lica, zaštite ličnih podataka korisnika i trećih lica"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Ministry of Security, which conducts the asylum procedure. Situation: a journalist asks for information from the procedure of one asylum seeker, who does not consent; the case points to neglect of duty, and the ministry finds that the public interest prevails. Privacy is an exception of the freedom of information law (čl. 19 st. 2), and čl. 20 st. 1 lets the institution publish despite it. Čl. 17 st. 1 of the asylum law makes the information confidential and forbids its disclosure to a third party without the person's consent. Priority: same rank; the freedom of information law is later (2023) and general, the asylum law special (2016). Doubts: (1) lex specialis may decide for the asylum law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 6 st. 4 and čl. 19 st. 2 of the freedom of information law bind the institution to the law on personal data, which is not in the corpus and may forbid the publication by itself; (4) čl. 2 st. 1 excludes only the parties to the procedure, not a journalist.",
+  "explanation": "Found in MH-1278. Addressee: the Ministry of Security, which conducts the asylum procedure. Situation: a journalist asks for information from the procedure of one asylum seeker, who does not consent; the case points to neglect of duty, and the ministry finds that the public interest prevails. Privacy is an exception of the freedom of information law (čl. 19 st. 2), and čl. 20 st. 1 lets the institution publish despite it. Čl. 17 st. 1 of the asylum law makes the information confidential and forbids its disclosure to a third party without the person's consent. Priority: same rank; the freedom of information law is later (2023) and general, the asylum law special (2016). Doubts: (1) lex specialis may decide for the asylum law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) čl. 6 st. 4 and čl. 19 st. 2 of the freedom of information law bind the institution to the law on personal data, which is not in the corpus and may forbid the publication by itself; (4) čl. 2 st. 1 excludes only the parties to the procedure, not a journalist. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1556): BihLaw.Findings.Bih2113.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the confidentiality of the asylum law is not the narrower rule: it also forbids a disclosure that nobody requested and one that no public interest justifies, while čl. 20 st. 1 needs a request, an established exception and a prevailing public interest. The law on the protection of personal data, to which both laws refer (čl. 19 st. 2; čl. 17 st. 3 of the asylum law), is not in the corpus and may forbid the publication by itself; that would be another pair. If čl. 20 st. 1 sets aside only an exception 'propisan ovim zakonom', it gives no permission where another law forbids the disclosure, and nothing collides (not_genuine_if_own_exceptions_only). Which of these readings is right decides whether the information may be published; that is a question of interpretation. Only if the secrecy rule is taken as special for its subject and compared only among the requests čl. 20 st. 1 reaches would the conflict be genuine (conflict_if_compared_by_subject); that writes conditions of čl. 20 st. 1 into the other law. The line is that of BIH-1764.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2113",
+    "theorem": "BihLaw.Findings.Bih2113.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ako je to opravdano javnim interesom",
+      "article": "čl. 20 st. 1",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+    }
+  ]
 }

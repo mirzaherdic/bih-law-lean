@@ -3,7 +3,7 @@
   "title": "Material costs of the re-use of documents: every state institution may charge them (state Zakon o slobodi pristupa informacijama čl. 34 st. 3) vs only exceptionally, when the institution is financed mainly from its own revenue or the information secures revenue that covers its costs (čl. 34 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "korisnik zahtijeva informacije kojima institucija BiH osigurava odgovarajuće prihode kojim pokriva troškove njihovog prikupljanja, izrade, reprodukcije i objave"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: a state institution financed from the budget, and the person who asks to re-use its documents. Situation: the institution copies and sends documents for re-use, is not financed mainly from its own revenue and secures no revenue from the information. Čl. 34 st. 3 lets it charge the material costs of reproduction and delivery without a condition. St. 4 says that it may charge 'troškove iz stava (3)', the same costs, 'iznimno', if one of two conditions is met; read a contrario, it may not charge them here. An exception that allows what the rule already allows has no meaning unless the rule is a prohibition. Priority: one act, one article; st. 4 cites st. 3 but narrows it instead of departing from it. Doubts: (1) the a contrario reading of 'iznimno … ako je ispunjen jedan od sljedećih uslova' is the main one; (2) st. 5 and 6 (a fee by criteria, with 'razuman povrat') suggest that st. 4 was meant to allow more than the material costs, but its words name only the costs of st. 3; (3) st. 4 may be read as the special rule that limits st. 3, and then st. 3 has no effect of its own.",
+  "explanation": "Found in MH-1278. Addressee: a state institution financed from the budget, and the person who asks to re-use its documents. Situation: the institution copies and sends documents for re-use, is not financed mainly from its own revenue and secures no revenue from the information. Čl. 34 st. 3 lets it charge the material costs of reproduction and delivery without a condition. St. 4 says that it may charge 'troškove iz stava (3)', the same costs, 'iznimno', if one of two conditions is met; read a contrario, it may not charge them here. An exception that allows what the rule already allows has no meaning unless the rule is a prohibition. Priority: one act, one article; st. 4 cites st. 3 but narrows it instead of departing from it. Doubts: (1) the a contrario reading of 'iznimno … ako je ispunjen jedan od sljedećih uslova' is the main one; (2) st. 5 and 6 (a fee by criteria, with 'razuman povrat') suggest that st. 4 was meant to allow more than the material costs, but its words name only the costs of st. 3; (3) st. 4 may be read as the special rule that limits st. 3, and then st. 3 has no effect of its own. Decided in MH-1556: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Two permissions do not clash, proved in Lean (MH-1556): BihLaw.Findings.Bih2110.not_genuine. Čl. 34 st. 3 and st. 4 both allow a charge and neither forbids one; the finding rested on reading st. 4 a contrario. Čl. 34 st. 7 speaks against that reading: it names two sets of criteria side by side, those of čl. 24 st. 4, which only st. 3 uses, and those of st. 4; if every charge fell under st. 4, the first set would never be used. St. 4 to 6 are a second, wider fee for two cases, poorly drafted. If the a contrario reading were right, the ban would be narrower than st. 3 and prevail as the special rule of the same act (ban_settled, not_genuine_a_contrario), so there is no genuine conflict on either reading.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2110",
+    "theorem": "BihLaw.Findings.Bih2110.not_genuine"
+  }
 }
