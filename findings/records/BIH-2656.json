@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2656",
+  "title": "Dean in Bosansko-podrinjski kanton convicted of any criminal offence: dismissed (Zakon o visokom obrazovanju čl. 72 st. 2 tač. a) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "article": "čl. 72 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "quote": "Научно-наставно, односно умјетничко-наставно вијеће доноси одлуку о разрјешењу декана и прије истека периода на који је изабран односно именован: … ако буде правоснажно осуђен за кривично дјело"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+    }
+  ],
+  "explanation": "Addressee: the scientific-teaching or artistic-teaching council of the unit. Witness: a dean who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The council decides on the dismissal of a dean finally convicted of a criminal offence. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here it is the weak point: the council decides on a proposal that others 'may' file (čl. 72 st. 3). 'Доноси одлуку' is read as a duty because the same law says 'може донијети одлуку' for the rector on the same ground (čl. 60 st. 2 tač. b, no collision). Read as a power, a council that keeps the dean honours both laws and the candidate falls. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
+  "found_in": "MH-1594",
+  "found_at": "2026-12-25"
+}

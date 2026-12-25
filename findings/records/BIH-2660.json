@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2660",
+  "title": "Head of a preschool institution in Unsko-sanski kanton convicted of an offence punishable by three months of prison: must be dismissed (Zakon o predškolskom odgoju i obrazovanju čl. 70 st. 1 tač. e) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 70 st. 1 tač. e",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Upravni odbor je obavezan razriješiti direktora prije isteka mandata ako: … je izrečena pravosnažna presuda ili mjera zbog počinjenog jednog ili više krivičnih djela"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+    }
+  ],
+  "explanation": "Addressee: the management board. Witness: a head who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The board must dismiss a head after a final judgment 'ili mjera' for an offence for which three months of prison or more can be imposed: it looks at the punishment the offence may bring, not at the one imposed. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here the board takes the decision, but the law leaves it no choice ('obavezan razriješiti'; čl. 70 st. 2 and 3 let the minister order or carry out the dismissal), as with the licence of BIH-2216, and KZ čl. 118 st. 1 tač. c itself counts a measure that a body has to carry out. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. (4) For all staff čl. 71 st. 5 orders the end of employment only when a prison sentence of three months or more was imposed. That is no collision, and it shows that the legislator knew the difference; whether st. 5 is the special rule for a head too (st. 1 names holders of leading posts) is a question inside the cantonal law: employment and mandate are two things, so čl. 70 is read as standing beside it. Board members (čl. 62 st. 15): only a notice to the founder, not claimed. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
+  "found_in": "MH-1594",
+  "found_at": "2026-12-25"
+}

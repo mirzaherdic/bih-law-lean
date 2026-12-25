@@ -129,7 +129,9 @@ whole table.
 | Zakon o državljanstvu FBiH | čl. 8 | eight years, only after more than three years of prison |
 | Zakon o ličnom imenu | čl. 16 | 'dok traju pravne posljedice osude': follows KZ by itself |
 
-## Left for later (MH-1594)
+## Left for later (done in MH-1594)
+
+Each of these is a candidate or dropped with a reason in `mh-1594-loss-after-conviction.md`.
 
 The **end or loss** of a post, mandate or licence after a judgment that may be a fine or a suspended sentence, against KZ čl. 117 st. 2 and čl. 118 st. 1. Noted while
 reading, not compared:

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2664",
+  "title": "Police officer of Županija Posavska found guilty of giving a bribe: the disciplinary penalty of dismissal is mandatory (Zakon o policijskim službenicima Županije Posavske čl. 119 st. 10) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "high",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "article": "čl. 119 st. 10",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "quote": "Obvezna stegovna kazna prestanak radnog odnosa izriče se ako je policijskom službeniku pravomoćnom sudskom presudom utvrđena krivnja za slijedeća kaznena djela"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak zaposlenja ili prestanak vršenja određenog zvanja, poziva ili zanimanja"
+    }
+  ],
+  "explanation": "Addressee: the disciplinary body of the police. Witness: an officer fined for giving a bribe to an official so that the official does what they must do anyway (KZ čl. 381 st. 2: a fine or prison up to three years). The penalty of dismissal must be imposed when a final judgment established guilt for one of four listed offences of bribery and trading in influence, whatever the sentence; for all other offences st. 11 asks for a prison sentence of three months or more. KZ čl. 118 st. 1 tač. b lists the end of employment as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here the disciplinary body takes the decision, but the law leaves it no choice ('Obvezna stegovna kazna … izriče se'), as with the licence of BIH-2216, and KZ čl. 118 st. 1 tač. c itself counts a measure that a body has to carry out. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. (4) The measure is a disciplinary penalty and one may say that it answers a breach of duty and not the conviction; but the only ground of st. 10 is the final judgment, no breach of duty and no degree of fault is examined (unlike st. 8), and KZ names the measure by its content. (5) An officer convicted of such an offence may also be dismissed for a serious breach of duty in ordinary proceedings (čl. 114, čl. 119 st. 2 and 8); that way is not touched. A remitted punishment (čl. 381 st. 3) is covered too. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
+  "found_in": "MH-1594",
+  "found_at": "2026-12-25"
+}

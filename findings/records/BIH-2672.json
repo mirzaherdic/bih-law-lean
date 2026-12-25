@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2672",
+  "title": "Member of the independent board for the police director in Unsko-sanski kanton fined for a criminal offence: must be dismissed (Zakon o unutrašnjim poslovima Unsko-sanskog kantona čl. 34 st. 1 tač. a, čl. 30 st. 1 tač. f) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 34 st. 1 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Skupština Kantona će razriješiti člana Nezavisnog odbora ako: … prestane ispunjavati bilo koji od uslova na osnovu kojih je imenovan"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 30 st. 1 tač. f",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "nije osuđivano za krivično djelo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+    }
+  ],
+  "explanation": "Addressee: the Assembly of the canton. Witness: a member of the independent board who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The member no longer meets the condition of čl. 30 st. 1 tač. f ('nije osuđivano za krivično djelo') and the Assembly dismisses them before the end of the mandate. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here the Assembly takes the decision, but the law leaves it no choice ('Skupština Kantona će razriješiti'), as with the licence of BIH-2216, and KZ čl. 118 st. 1 tač. c itself counts a measure that a body has to carry out. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. (4) 'Prestane ispunjavati' is read to cover a conviction during the mandate: the condition was met on appointment and is no longer. A conviction that existed on appointment is the bar on becoming a member (BIH-1801). KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
+  "found_in": "MH-1594",
+  "found_at": "2026-12-25"
+}

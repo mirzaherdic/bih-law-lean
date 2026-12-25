@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2663",
+  "title": "Director of the police or member of the police board of Unsko-sanski kanton fined for a criminal offence: must be dismissed (Zakon o policijskim službenicima Unsko-sanskog kantona čl. 62 tač. e, čl. 125b st. 4 tač. a) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 62 tač. e",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Nadležni organ koji imenuje direktora Uprave policije razriješit će ga sa dužnosti prije isteka mandata: … ukoliko je njemu izrečena pravomoćna kazna za krivično djelo"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 125b st. 4 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Vlada Kantona će na prijedlog ministra razriješiti policijski odbor ili člana policijskog odbora ako: … prestane ispunjavati neki od uvjeta iz člana 125. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 125 st. 4 tač. f",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "nije osuđivano za krivično djelo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+    }
+  ],
+  "explanation": "Addressee: the body that appoints the director; for the police board, the Government of the canton. Witness: a director, or a member of the police board, who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The appointing body 'razriješit će' the director when a final 'kazna za krivično djelo' was imposed. A fine is a 'kazna' (KZ čl. 41 tač. c); the item does not ask for prison, while čl. 122 st. 1 tač. g of the same law does for the officer's employment. A board member who was convicted no longer meets čl. 125 st. 4 tač. f and the Government dismisses them. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here the body takes the decision, but the law leaves it no choice ('razriješit će ga', 'Vlada … će … razriješiti'), as with the licence of BIH-2216, and KZ čl. 118 st. 1 tač. c itself counts a measure that a body has to carry out. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. (4) For the director a suspended sentence is not claimed: the punishment is then fixed but not imposed (KZ čl. 62 st. 1); for the board member it counts, 'osuđivano' covers it. The canton's internal affairs law lets the independent board propose the dismissal only after a prison sentence (čl. 51 tač. g). The bar on becoming a board member is BIH-1800. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
+  "found_in": "MH-1594",
+  "found_at": "2026-12-25"
+}

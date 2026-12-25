@@ -13,8 +13,8 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 14 | 25 | 159 | 235 | 0 | 0 | 0 | 327 | 433 |
-| finite_case | 9 | 25 | 199 | 158 | 5 | 35 | 303 | 26 | 391 |
-| threshold_grid | 20 | 25 | 217 | 152 | 42 | 110 | 185 | 9 | 414 |
+| finite_case | 9 | 25 | 198 | 159 | 5 | 35 | 303 | 26 | 391 |
+| threshold_grid | 20 | 25 | 216 | 153 | 42 | 110 | 185 | 9 | 414 |
 | dead_rule | 15 | 25 | 89 | 280 | 0 | 0 | 11 | 340 | 409 |
 | impossible_duty | 15 | 25 | 89 | 287 | 0 | 0 | 11 | 333 | 416 |
 | definition_defect | 13 | 0 | 108 | 82 | 0 | 0 | 69 | 488 | 203 |
@@ -38,7 +38,7 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 | labour | 9 | 24 | 60 | 76 | 0 | 7 | 12 | 32 | 169 |
 | other | 49 | 40 | 840 | 649 | 13 | 129 | 726 | 1094 | 1578 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
-| procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
+| procurement | 0 | 0 | 96 | 140 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 56 | 99 | 163 | 1 | 16 | 19 | 64 | 320 |
@@ -58,7 +58,7 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 90 | 2 | 24 | 98 | 138 | 158 |
 | canton-zenicko-dobojski | 3 | 0 | 34 | 37 | 3 | 8 | 36 | 89 | 74 |
-| fbih | 49 | 88 | 451 | 492 | 11 | 78 | 341 | 510 | 1080 |
+| fbih | 49 | 88 | 449 | 494 | 11 | 78 | 341 | 510 | 1080 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 377 | 434 | 1 | 63 | 345 | 533 | 838 |
 
@@ -419,7 +419,7 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 | `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa` | searched | unsupported | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-koncesijama` | partial | pending | pending | partial | partial | searched | partial | partial | not_applicable | searched |
+| `fbih/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
 | `fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-licnom-imenu` | partial | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -838,6 +838,7 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 - `documentation/screening/mh-1574.json (MH-1574)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-1587.json (MH-1587)`
+- `documentation/screening/mh-1594.json (MH-1594)`
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-162.json (MH-162)`
 - `documentation/screening/mh-164.json (MH-164)`
@@ -1005,4 +1006,4 @@ Acts: 760 (735 with extracted norms). Techniques: 10. Pairs: 7600.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1986.
+Findings named by `searched` entries (new or related): 2006.
