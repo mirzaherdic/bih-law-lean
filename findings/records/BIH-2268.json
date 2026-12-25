@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2268",
+  "title": "Convicted addict released when the prison sentence ends before the treatment is finished: fined for not continuing the obligatory treatment (FBiH Zakon o izvršenju krivičnih sankcija čl. 228 st. 1, čl. 183 st. 2) vs the measure of obligatory treatment lasts at most until the end of the sentence (FBiH Krivični zakon čl. 75 st. 2 with čl. 74 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 228 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "kao i osuđena osoba koja po otpuštanju iz određene ustanove za izvršenje kazne zatvora ne nastavi sa obaveznim liječenjem, koje je po ocjeni ustanove potrebno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 183 st. 2",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Ako do isteka kazne zatvora nije dovršeno obavezno liječenje osuđene osobe iz stava 1. ovog člana, ustanova iz koje se otpušta takva osoba obavijestit će o tome sud"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 74 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Sigurnosna mjera obaveznog psihijatrijskog liječenja traje dok ne prestanu razlozi zbog kojih je izrečena, ali najduže do isteka izdržavanja kazne zatvora"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 75 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "može izreći uz istu krivičnopravnu sankciju, u istom trajanju i na isti način kako je ovim zakonom propisano za sigurnosnu mjeru obaveznog psihijatrijskog liječenja"
+    }
+  ],
+  "explanation": "Who: a person sentenced to prison with the security measure of obligatory treatment of addiction, whose sentence has run out with the treatment unfinished. Čl. 228 st. 1 of the law on the execution of sanctions fines the person (50 to 200 KM) for not continuing the obligatory treatment after release, if the prison finds it necessary; čl. 183 st. 2, which it cites, speaks of exactly this case ('do isteka kazne zatvora'). Under the Krivični zakon the measure of čl. 75 lasts as long as that of čl. 74, at most until the sentence of prison has been served: after that day no sanction obliges the person to any treatment, so the person may leave it. Witness: the sentence ends on 1 March, the prison finds further treatment necessary, the person does not go. Priority: the Krivični zakon (36/03) is later, the rule of 1998 is narrower (treatment unfinished at the end of the sentence), so the two criteria point opposite ways. Reading: the freedom to stop is read a contrario from the longest duration of the measure. Doubts, for the certifying session: (1) čl. 228 may be read as a duty of its own, outside the security measure, although it speaks of 'obavezno liječenje' and rests it on an assessment by the prison, not on a court; (2) if the Krivični zakon is taken to regulate the duration of the measure whole, the later law settles the pair and it is to be rejected; (3) for a person released on conditional release the treatment may go on (Krivični zakon čl. 75 st. 4), so that case is no conflict. The measure is 'obavezno liječenje narkomana i alkoholičara' in the law of 1998 and 'obavezno liječenje od ovisnosti' in the Krivični zakon; they are taken as one measure. Text: the Kanton Sarajevo ministry's copy of 44/98 with the later acts applied in corpus/, not an official consolidated text. Record: documentation/leads/mh-1317-execution-of-sanctions.md.",
+  "status": "candidate",
+  "found_in": "MH-1317",
+  "found_at": "2026-12-24"
+}

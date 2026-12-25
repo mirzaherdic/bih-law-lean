@@ -1,0 +1,157 @@
+{
+ "act_dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+ "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+ "version": "44/98 with 42/99, 12/09, 42/11 and 39/24 applied here (no official consolidated text)",
+ "id": "fbih-ziks-90",
+ "module": "FbihZiks90",
+ "title": "FBiH law on the execution of sanctions čl. 90 st. 1 and 2: part of the sentence to be served before benefits outside the prison, by the sentence, the offence and the person",
+ "situation": {
+  "name": "OutsideBenefit",
+  "doc": "A prisoner who asks for a benefit used outside the prison (not čl. 89 tač. d), by the length of the sentence in years, the offence and the person."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 90 st. 2",
+    "quote": "(2) Osobama osuđenim na kaznu zatvora od pet do deset godina, koje nisu počinile krivična djela iz stava (1), tačaka a) i b) ovog člana i koje nisu višestruki povratnici, alkoholičari ili ovisnici o drogama, može se odobriti pogodnost koja se koristi van kruga ustanove, nakon izdržane jedne trećine zatvorske kazne."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "listed",
+   "kind": "bool",
+   "name": "krivično djelo iz stava (1) tačka a)",
+   "evidence": {
+    "article": "čl. 90 st. 1 tač. a",
+    "quote": "za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+   }
+  },
+  {
+   "field": "risk",
+   "kind": "bool",
+   "name": "alkoholičar, ovisnik o drogama ili višestruki povratnik",
+   "evidence": {
+    "article": "čl. 90 st. 1 tač. c",
+    "quote": "alkoholičarima, ovisnicima o drogama ili višestrukim povratnicima"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Part",
+  "doc": "the part of the sentence before which no benefit is granted",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "jedne polovine"
+   },
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "čl. 90 st. 3 is a residual rule ('Drugim osuđenicima', after a quarter) and takes every case the first two paragraphs leave",
+ "rules": [
+  {
+   "cite": "čl. 90 st. 1 tač. a",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-90-1-ta",
+   "given": [
+    [
+     "listed",
+     true,
+     "za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+    ]
+   ],
+   "when": [
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "osobama osuđenim na kaznu zatvora u trajanju do deset godina za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+  },
+  {
+   "cite": "čl. 90 st. 1 tač. b",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-90-1-tb",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "svim osobama osuđenim na kaznu zatvora dužu od deset godina, bez obzira na vrstu krivičnog djela"
+  },
+  {
+   "cite": "čl. 90 st. 1 tač. c",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-90-1-tc",
+   "given": [
+    [
+     "risk",
+     true,
+     "alkoholičarima, ovisnicima o drogama ili višestrukim povratnicima"
+    ]
+   ],
+   "when": [],
+   "out": "half",
+   "evidence": "alkoholičarima, ovisnicima o drogama ili višestrukim povratnicima"
+  },
+  {
+   "cite": "čl. 90 st. 2",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-90-2",
+   "given": [
+    [
+     "listed",
+     false,
+     "koje nisu počinile krivična djela iz stava (1), tačaka a) i b) ovog člana"
+    ],
+    [
+     "risk",
+     false,
+     "koje nisu višestruki povratnici, alkoholičari ili ovisnici o drogama"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "length",
+     5
+    ],
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "third",
+   "evidence": "(2) Osobama osuđenim na kaznu zatvora od pet do deset godina, koje nisu počinile krivična djela iz stava (1), tačaka a) i b) ovog člana i koje nisu višestruki povratnici, alkoholičari ili ovisnici o drogama, može se odobriti pogodnost koja se koristi van kruga ustanove, nakon izdržane jedne trećine zatvorske kazne."
+  }
+ ],
+ "readings": [
+  "'od pet do deset godina' includes both ends; st. 1 tač. a) says 'do deset', tač. b) 'dužu od deset'.",
+  "'krivična djela iz stava (1), tačaka a) i b)': tač. b) names a length and no offence, so only the offences of tač. a) are meant."
+ ],
+ "outside": [
+  {
+   "article": "čl. 90 st. 3",
+   "quote": "Drugim osuđenicima može se odobriti pogodnost koja se koristi van kruga ustanove nakon izdržane jedne četvrtine zatvorske kazne.",
+   "status": "unsupported",
+   "why": "'Drugim osuđenicima': a residual rule without a condition of its own"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

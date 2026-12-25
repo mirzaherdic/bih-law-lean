@@ -515,7 +515,7 @@ def counted_endpoint(before: str) -> str | None:
     """The endpoint the words just before a count give (MH-525): 'najmanje', 'najkraće', 'ne manje od' (ge); 'najviše', 'najduže', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
     'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); 'navršio'/'napunio' (ge, and lt after 'nije', MH-971); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
-    mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
+    mjeseca', MH-167) and the accusative 'dužu od'/'kraću od' ('kaznu zatvora dužu od deset godina', MH-1317) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
     so does 'ne može biti'/'ne smije biti' before 'duže od'/'dulje od' ('ne može biti duže od' is le, MH-1004)."""
     w = norm_ws(before.lower())
     if re.search(r"(^|\s)sa navršenih$", w):  # MH-1054: 'sa navršenih 14 godina' is from the completed 14th year on
@@ -530,8 +530,8 @@ def counted_endpoint(before: str) -> str | None:
     pats = [("ge", r"(^|\s)(najmanje|najkraće)$"),
             ("le", r"(^|\s)(najviše|najduže|najdulje)$"),  # MH-732: 'najduže 30 dana'
            
-            ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg|em|im)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
-            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg|em|im)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("gt", r"(^|\s)(duž(?:[iaeu]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg|em|im)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać(?:[iaeu]|em)|mlađ(?:[iaeu]|eg|em|im)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             # MH-971: a reached age: 'nije navršio tri godine starosti' is below three (inverted by 'nije' below)
             ("ge", r"(^|\s)(navrši|napuni)(o|la|lo|li)$"),

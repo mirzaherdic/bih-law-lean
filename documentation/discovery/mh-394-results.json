@@ -11999,6 +11999,100 @@
       "known": []
     },
     {
+      "id": "fbih-ziks-23",
+      "title": "FBiH law on the execution of sanctions čl. 23 st. 8: who decides on an absence from house arrest, by its length",
+      "module": "BihLaw.Discovery.FbihZiks23",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-ziks-32",
+      "title": "FBiH law on the execution of sanctions čl. 32 st. 3: longest stay in the reception department, by the length of the sentence",
+      "module": "BihLaw.Discovery.FbihZiks32",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-ziks-90",
+      "title": "FBiH law on the execution of sanctions čl. 90 st. 1 and 2: part of the sentence to be served before benefits outside the prison, by the sentence, the offence and the person",
+      "module": "BihLaw.Discovery.FbihZiks90",
+      "rules": 4,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 90 st. 1 tač. a"
+        },
+        {
+          "field": "risk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 90 st. 1 tač. c"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 90 st. 3",
+          "status": "unsupported",
+          "why": "'Drugim osuđenicima': a residual rule without a condition of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zkp-151",
       "title": "FBiH Zakon o krivičnom postupku čl. 151 st. 2: longest detention between the confirmed indictment and the first-instance judgment, by the prescribed sentence",
       "module": "BihLaw.Discovery.FbihZkp151",

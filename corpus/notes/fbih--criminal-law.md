@@ -58,7 +58,8 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
 | Preparing the return | institution informs the guardianship body 'in time' (222 st. 2) | 90 days before release (181 st. 2) |
 | Travel and basic outfit on release | paid (220 st. 2) | no rule |
 
-- **Open, for the candidate search.** (1) 7/14 čl. 160 and 161 allow more than ZIKS čl. 27 st. 2 for illness and for the other grounds; čl. 160 st. 2 is a rule of its own, so ZIKS periods seem not to apply, but 'iz razloga predviđenih'
+- **Searched** (MH-1317): BIH-2266 to 2268; every pair dropped, the open points and leads below included, has its reason in `documentation/leads/mh-1317-execution-of-sanctions.md`.
+- **Open points, answered there.** (1) 7/14 čl. 160 and 161 allow more than ZIKS čl. 27 st. 2 for illness and for the other grounds; čl. 160 st. 2 is a rule of its own, so ZIKS periods seem not to apply, but 'iz razloga predviđenih'
   ZIKS could be read as bringing them in. (2) 7/14 čl. 160 st. 1 lets the juvenile ask for postponement and st. 3 gives the appeal to parents, adoptive parent or guardian only; čl. 161 st. 3 gives it to all persons named in its st. 1.
   (3) čl. 179 st. 1 applies čl. 150–157 and 159–161 to juvenile imprisonment and leaves out čl. 158 and 162; čl. 179 st. 2 fills the gap with ZIKS. (4) ZIKS čl. 106, 105 and 209 are better for the juvenile than 7/14; whether they survive
   beside čl. 152 and 153 depends on whether those lists are complete. (5) ZIKS čl. 118 lets the director release a convicted person up to three months early after four fifths: whether it reaches juvenile prisoners through 7/14

@@ -1,0 +1,189 @@
+{
+ "issue": "MH-1317",
+ "kind": "sweep",
+ "title": "FBiH law on the execution of criminal sanctions (44/98 to 39/24) within itself and against the juvenile law 7/14 čl. 53, 124–184 and the Krivični zakon",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1079bd52d7c294809493164fc93759a1d6e9600536c09d311d772f980a3db5ff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "2387499b65212e495e95bbb756edd69197c2cbfd50df0b37c4d79874961cb491",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "a8e6bbf688d7b8b3fc2c55cd82adb61c2b94e84311e88d0d8d4a8b29a96d507b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZIKS čl. 1–239",
+     "7/14 čl. 11, 53, 124–184",
+     "Krivični zakon čl. 41–56, 62–78b, 110–113"
+    ],
+    "note": "All articles read against each other, the table and the six open points of MH-1310 included. What 7/14 čl. 11, 162 and 179 settle is dropped with its reason. BIH-1859, 2164 and 2165 were recorded before.",
+    "evidence": [
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ],
+    "findings": [
+     "BIH-2266",
+     "BIH-2267",
+     "BIH-2268"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZIKS čl. 123, 124, 133, 146, 162, 163 against the criminal procedure, civil service and profit tax laws"
+    ],
+    "note": "Not compared here.",
+    "issue": "MH-1336"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 90 st. 1, 2"
+    ],
+    "note": "The kind of offence and of person as yes/no features beside the length of the sentence: no overlap.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-ziks-90.json",
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-ziks-23 fbih-ziks-32 fbih-ziks-90"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZIKS čl. 27 st. 2 (length of a postponement by its ground)",
+     "ZIKS čl. 57 st. 2 with čl. 29 (rules taken over by reference)"
+    ],
+    "note": "Several rules in one sentence cannot be cited apart, and a rule applied 'shodno' has no words of its own. Read by hand: every ground of čl. 27 st. 1 has one length; the reference gave BIH-2267."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 23 st. 8",
+     "ZIKS čl. 32 st. 3",
+     "ZIKS čl. 90 st. 1, 2"
+    ],
+    "note": "Hours of absence, length of the sentence (reception, benefits): no overlap; no gap in čl. 23 and 32. Gaps of čl. 90 not searched: st. 3 is residual.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-ziks-23.json",
+     "scripts/discovery/schedules/fbih-ziks-32.json",
+     "scripts/discovery/schedules/fbih-ziks-90.json",
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-ziks-23 fbih-ziks-32 fbih-ziks-90"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZIKS čl. 61, 99, 112, 118 and Krivični zakon čl. 45 (parts of a sentence)",
+     "ZIKS čl. 72, 96 st. 3, 211 (shares of pay)"
+    ],
+    "note": "Fractions of a sentence and shares of an average are computed values; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 1–239"
+    ],
+    "note": "Read. čl. 114 st. 4 has cases (the ruling may come after release); chapter X executes measures the Krivični zakon no longer has, but its own conditions can hold for older or foreign decisions; stale references are mechanical.",
+    "evidence": [
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 1–239"
+    ],
+    "note": "Read. čl. 112 st. 1 is a window and can be met for a short sentence. For čl. 165 st. 2 (account with the Zavod za platni promet) no act in the corpus shows whether the body exists: not recorded.",
+    "evidence": [
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 10, 108, 151, 152 and the short names"
+    ],
+    "note": "Two definitions, no term defined twice. The one circle, 'službena tajna' in čl. 151 st. 3, names what other regulations call an official secret and is harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 1 (domain)",
+     "ZIKS čl. 1–239"
+    ],
+    "note": "Read. Help after release keeps čl. 20; what is not regulated here goes to cantonal law (čl. 1 st. 2).",
+    "evidence": [
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 1–239",
+     "7/14 čl. 201, 202",
+     "Krivični zakon čl. 56"
+    ],
+    "note": "7/14 is later than every rule of the law compared (39/24 changed only čl. 8 and 137). The duty of 7/14 čl. 201 to align the law was not carried out, which repeals nothing. The Krivični zakon čl. 56 st. 3 was deleted by 42/10 (BIH-2266).",
+    "evidence": [
+     "documentation/leads/mh-1317-execution-of-sanctions.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole; the Commission (čl. 110 st. 2) has one composition rule that adds up to seven."
+   }
+  ]
+ }
+}

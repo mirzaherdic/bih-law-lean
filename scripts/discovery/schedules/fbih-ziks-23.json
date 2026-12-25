@@ -1,0 +1,81 @@
+{
+ "act_dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+ "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+ "version": "44/98 with 42/99, 12/09, 42/11 and 39/24 applied here (no official consolidated text)",
+ "id": "fbih-ziks-23",
+ "module": "FbihZiks23",
+ "title": "FBiH law on the execution of sanctions čl. 23 st. 8: who decides on an absence from house arrest, by its length",
+ "situation": {
+  "name": "HouseArrestAbsence",
+  "doc": "A request of a person in house arrest with electronic monitoring to be absent, by the length of the absence in hours."
+ },
+ "measures": [
+  {
+   "field": "hours",
+   "name": "trajanje odsustvovanja",
+   "unit": "sat",
+   "evidence": {
+    "article": "čl. 23 st. 8",
+    "quote": "O zahtjevu za odsustvovanje u trajanju do 24 sata odlučuje direktor ustanove na čijem teritoriju osuđenik izdržava kućni zatvor sa elektronskim nadzorom, a o odsustvovanju u trajanju dužem od 24 sata odlučuje nadležni sud na zahtjev osuđene osobe."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Decider",
+  "doc": "who decides on the request",
+  "values": [
+   {
+    "ctor": "director",
+    "label": "direktor ustanove"
+   },
+   {
+    "ctor": "court",
+    "label": "nadležni sud"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every request for absence",
+  "evidence": {
+   "article": "čl. 23 st. 7",
+   "quote": "Na zahtjev osuđene osobe posebnom odlukom može joj se odobriti odsustvovanje iz prostorija u kojima stanuje za određeni vremenski period u opravdanim slučajevima."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 23 st. 8 clause 1",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-23-8",
+   "when": [
+    [
+     "le",
+     "hours",
+     24
+    ]
+   ],
+   "out": "director",
+   "evidence": "O zahtjevu za odsustvovanje u trajanju do 24 sata odlučuje direktor ustanove"
+  },
+  {
+   "cite": "čl. 23 st. 8 clause 2",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-23-8.2",
+   "when": [
+    [
+     "gt",
+     "hours",
+     24
+    ]
+   ],
+   "out": "court",
+   "evidence": "o odsustvovanju u trajanju dužem od 24 sata odlučuje nadležni sud"
+  }
+ ],
+ "readings": [],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

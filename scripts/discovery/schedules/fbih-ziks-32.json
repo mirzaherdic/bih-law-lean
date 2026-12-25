@@ -1,0 +1,83 @@
+{
+ "act_dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+ "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+ "version": "44/98 with 42/99, 12/09, 42/11 and 39/24 applied here (no official consolidated text)",
+ "id": "fbih-ziks-32",
+ "module": "FbihZiks32",
+ "title": "FBiH law on the execution of sanctions čl. 32 st. 3: longest stay in the reception department, by the length of the sentence",
+ "situation": {
+  "name": "Reception",
+  "doc": "A person received into a prison, by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 32 st. 3",
+    "quote": "Osoba osuđena na kaznu zatvora do jedne godine zadržat će se u prijemnom odjeljenju do 15 dana, a osobe osuđene preko jedne godine zatvora, najduže 30 dana."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Stay",
+  "doc": "longest stay in the reception department",
+  "values": [
+   {
+    "ctor": "d15",
+    "label": "do 15 dana"
+   },
+   {
+    "ctor": "d30",
+    "label": "najduže 30 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every prison sentence",
+  "evidence": {
+   "article": "čl. 32 st. 1",
+   "quote": "Osuđena osoba prima se u ustanovu na osnovu uputnog akta suda."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 32 st. 3 clause 1",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-32-3",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "out": "d15",
+   "evidence": "Osoba osuđena na kaznu zatvora do jedne godine zadržat će se u prijemnom odjeljenju do 15 dana"
+  },
+  {
+   "cite": "čl. 32 st. 3 clause 2",
+   "norm": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine#cl-32-3.2",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "out": "d30",
+   "evidence": "osobe osuđene preko jedne godine zatvora, najduže 30 dana"
+  }
+ ],
+ "readings": [
+  "Lengths are counted in whole years; a sentence of a year and some months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}
