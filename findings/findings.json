@@ -110283,9 +110283,13 @@
         "quote": "uslove za zdravstvene ustanove i fakultete zdravstvenog usmjerenja u kojima se obavlja specijalizantski, odnosno subspecijalizantski staž, kao i postupak njihove verifikacije"
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a master of pharmacy specialising in pharmaceutical technology does a part of the programme in a drug factory the federal minister has authorised (čl. 9 st. 4 of the rulebook). The rulebook allows it; the law names two places, faculties and authorised health institutions, and lets the rulebook set conditions for these two only (čl. 155 st. 2). A factory or an agency's laboratory is neither. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) the bar is read a contrario from 'mogu se obavljati na …'; the law does not say 'samo', and the training abroad (čl. 155 st. 2) shows that the list is not complete in every respect. (2) The rulebook allows only a part of the programme there, which may be seen as the manner of the training (st. 2 'način obavljanja'), with the institution that runs the whole programme still a faculty or health institution.",
+    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a master of pharmacy specialising in pharmaceutical technology does a part of the programme in a drug factory the federal minister has authorised (čl. 9 st. 4 of the rulebook). The rulebook allows it; the law names two places, faculties and authorised health institutions, and lets the rulebook set conditions for these two only (čl. 155 st. 2). A factory or an agency's laboratory is neither. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Proved once in MH-1487 (BihLaw.Findings.Bih2056.conflict). The law does not say 'samo'; its list is read as complete because it admits health institutions only when authorised, which would mean nothing if training could be done in places it does not name; because čl. 155 st. 2 speaks of the institutions and faculties 'u kojima se obavlja' the training and lets the minister set conditions and verify those only; and because the law itself says where training elsewhere counts (abroad, čl. 155 st. 2 and 158; postgraduate study, čl. 156). Training abroad is encoded as an exception. The rulebook's 'Izuzetno' makes an exception from its own st. 1, not from the law. Remaining doubt: the rulebook allows only a part of the programme there; if the law named only the places of the whole programme and left the place of a part to the 'način obavljanja' (st. 2), nothing would collide (no_collision_wholeOnly). Against that: the law speaks of the training, not of its greater part, and the rulebook has institutions for a part authorised like those for the whole (čl. 3 st. 2, 9 st. 1).",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2056",
+      "theorem": "BihLaw.Findings.Bih2056.conflict"
+    }
   },
   {
     "id": "BIH-2057",
@@ -110323,9 +110327,13 @@
         "quote": "koji ima najmanje godinu dana radnog iskustva u struci nakon položenog stručnog ispita"
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a psychologist employed at a hospital for fourteen months passes the professional examination the hospital organises, and a month later the hospital applies for a specialisation in clinical psychology. Rulebook čl. 12 st. 2 asks for a year of work and a passed examination, in no order: approval is allowed. The law asks, for health associates by name, for a year of work after the examination: it is not. That the difference is not a slip of silence is shown by st. 1, which repeats the law's words 'nakon položenog stručnog ispita' for health workers and leaves them out for associates. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) the rulebook's conditions may be read together with the law's, so that the minister refuses under the law; the permission of st. 2 then goes further than it can. (2) The bar of the law is read a contrario from its list of conditions. (3) The change that 99/21 čl. 1 makes to the rulebook was not available; it may touch čl. 12.",
+    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a psychologist employed at a hospital for fourteen months passes the professional examination the hospital organises, and a month later the hospital applies for a specialisation in clinical psychology. Rulebook čl. 12 st. 2 asks for a year of work and a passed examination, in no order: approval is allowed. The law asks, for health associates by name, for a year of work after the examination: it is not. That the difference is not a slip of silence is shown by st. 1, which repeats the law's words 'nakon položenog stručnog ispita' for health workers and leaves them out for associates. Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Proved once in MH-1487 (BihLaw.Findings.Bih2057.conflict), for a person employed by the institution or practice that applies. The law's 'može se odobriti … koji ima' is read as stating who may be granted a specialisation, so that whoever lacks the year after the examination may not. Remaining doubt: if čl. 12 st. 2 is read as silent on the order, with the law's condition added to it, nothing collides (no_collision_cumulative); against that, st. 2 regulates the same two conditions in full and st. 1 shows how the rulebook states the order when it means it. For health workers rulebook and law agree (no_collision_workers). Outside the claim: the licence the law also asks for, on which the rulebook is silent; a citizen who applies at own cost (law čl. 160 st. 2, which states no order and has a rulebook of its own); applicants not employed in health care (čl. 154 st. 2). Text: čl. 1 of the amendment 99/21 has not been found (MH-1186); whether it changes čl. 12 is not known.",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2057",
+      "theorem": "BihLaw.Findings.Bih2057.conflict"
+    }
   },
   {
     "id": "BIH-2058",
@@ -110363,16 +110371,20 @@
         "quote": "Federalni ministar može specijalizantski, odnosno subspecijalizantski staž obavljen u inostranstvu, priznati u cijelosti ili djelimično"
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: an engineer of physics with eight years of work in medical physics at a clinical centre in the Federation and the decisions of the state regulator on his or her qualification applies for recognition. Čl. 45b lets the minister recognise the specialisation; no training under a programme and no examination is asked. The law gives the right to the title only after the training and the examination before a commission, and lets the minister recognise only what was done abroad. An exception 'od odredbi ovog pravilnika' cannot make an exception from the law, and čl. 153 st. 2 and 155 st. 2, under which the rulebook is issued, name no recognition of work in place of training (the postgraduate study of čl. 155 st. 2 and 156 is another case). Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Doubts: (1) čl. 45b recognises 'специјализација', not in words the title of specialist; it may mean recognition only for work under the state radiation rules (čl. 45c st. 1 speaks of rights and duties from employment). (2) Of 99/21 only the Serbian text of čl. 45b, 45c and 3 was read; its čl. 1 and čl. 45a, which may explain the recognition, were not available. (3) The law does not say expressly that a specialisation is acquired in no other way; the bar is read from čl. 157 and 158 together.",
+    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: an engineer of physics with eight years of work in medical physics at a clinical centre in the Federation and the decisions of the state regulator on his or her qualification applies for recognition. Čl. 45b lets the minister recognise the specialisation; no training under a programme and no examination is asked. The law gives the right to the title only after the training and the examination before a commission, and lets the minister recognise only what was done abroad. An exception 'od odredbi ovog pravilnika' cannot make an exception from the law, and čl. 153 st. 2 and 155 st. 2, under which the rulebook is issued, name no recognition of work in place of training (the postgraduate study of čl. 155 st. 2 and 156 is another case). Priority: only lex superior orders a rulebook and its law, and that names the law without settling the collision (subordinate illegality). Proved once in MH-1487 (BihLaw.Findings.Bih2058.conflict), on the reading that the recognition gives the standing of a specialist. For it: čl. 45c st. 1 keeps the older decisions on qualification valid for employment rights, yet st. 2 obliges their holders to apply for the recognition too, so it gives more than those rights; čl. 43 st. 2 tač. b speaks of a 'specijalista medicinske fizike kojem je priznata specijalizacija' with experience 'u zvanju specijaliste' (there of earlier recognitions); and čl. 45b is an exception from the rulebook's provisions on training, examination and title (čl. 36). If it gave only employment rights, nothing would collide (no_collision_employmentOnly). Training and examination abroad, recognised under čl. 158, are encoded as an exception to the law's rule. The law does not say in words that there is no other way to the title; the bar is read from čl. 157 with čl. 156 and 158, which list what may be recognised. Text: of 99/21 only the Serbian text of čl. 45b, 45c and 3 was read; its čl. 1 and čl. 45a have not been found (MH-1186). The state regulator's rulebook on medical exposure (Službeni glasnik BiH 13/11) is not in the corpus; the claim uses only that čl. 45b asks for the regulator's decisions.",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2058",
+      "theorem": "BihLaw.Findings.Bih2058.conflict"
+    }
   },
   {
     "id": "BIH-2059",
     "title": "Electrical engineers as health associates: may specialise (Pravilnik 75/20 čl. 1 st. 3 tač. c, čl. 2 st. 2) vs the one technical specialisation for associates, medical physics, only for graduates in physics (Prilog 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -110403,16 +110415,21 @@
         "quote": "Trajanje specijalizacije 48 mjeseci (4 godine) | Uvjeti za kandidate Prirodno-matematički fakultet; Odsjek fizika, 240 ETC bodova"
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: an electrical engineer with a second-cycle degree, employed in the radiotherapy department of a hospital, with a year of work and the professional examination. Čl. 1 st. 3 names electrical engineers as one of three professions of health associates, and čl. 2 st. 2 lets them specialise. Prilog 3, a part of the rulebook (čl. 2 st. 6), has two specialisations for associates: medical physics, whose candidates must be graduates of the department of physics, and clinical psychology, which has no use for an engineer. The permission of the articles and the condition of the annex collide for this engineer, and the articles' express mention of the profession has no case left. Same act and rank; the annex's condition is narrower, but a specialis reading would leave čl. 1 st. 3 c) without effect. Doubts: (1) 'mogu se' may be read as a general statement that yields to the conditions of each programme, in which case nothing collides and the point is idle. (2) Čl. 45b (99/21) recognises a specialisation in medical physics to electrical engineers too, which shows whom the rulebook has in mind; 99/21 čl. 1, not available, may have changed the condition. (3) The annex's table for clinical psychology prints no condition for candidates.",
+    "explanation": "Rejected in MH-1487 (see rejected_reason). Candidate notes follow. Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: an electrical engineer with a second-cycle degree, employed in the radiotherapy department of a hospital, with a year of work and the professional examination. Čl. 1 st. 3 names electrical engineers as one of three professions of health associates, and čl. 2 st. 2 lets them specialise. Prilog 3, a part of the rulebook (čl. 2 st. 6), has two specialisations for associates: medical physics, whose candidates must be graduates of the department of physics, and clinical psychology, which has no use for an engineer. The permission of the articles and the condition of the annex collide for this engineer, and the articles' express mention of the profession has no case left. Same act and rank; the annex's condition is narrower, but a specialis reading would leave čl. 1 st. 3 c) without effect. Doubts: (1) 'mogu se' may be read as a general statement that yields to the conditions of each programme, in which case nothing collides and the point is idle. (2) Čl. 45b (99/21) recognises a specialisation in medical physics to electrical engineers too, which shows whom the rulebook has in mind; 99/21 čl. 1, not available, may have changed the condition. (3) The annex's table for clinical psychology prints no condition for candidates.",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2059",
+      "theorem": "BihLaw.Findings.Bih2059.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-1487): BihLaw.Findings.Bih2059.not_genuine. Čl. 2 st. 2 says in which form health associates may train (specialisation; st. 1 gives health workers subspecialisation too); it grants nobody a given branch. St. 3 and 6 send to the programme in Prilog 3, whose table states who may be a candidate, as čl. 11 and 12 add the annual plan and the year of work. The permission reaches only branches whose conditions the person meets, so it does not collide with the condition of a degree in physics (no_collision). Read as unconditional it would collide (collide_if_unconditional), but the row on one branch is then strictly narrower than the paragraph on all branches of the same act and prevails (settled_if_unconditional). Only if tač. c were taken alone, as a rule of its own, would the conditions cross and the pair be genuine (genuine_if_by_profession); čl. 2 st. 2 speaks of the associates as one class. Tač. c keeps an effect: it makes the electrical engineer a health associate, and čl. 45b (99/21) lets this profession have the specialisation in medical physics recognised. What is left is that the annex has no programme for electrical engineers, a gap and not a contradiction. Čl. 1 of 99/21 has not been found (MH-1186); a change that opened the programme to them or removed tač. c would also leave no pair."
   },
   {
     "id": "BIH-2060",
     "title": "Subspecialisation of radiologists in interventional neuroradiology: 26 months under 'Interventna radiologija' (75/20) vs 24 months under 'Intervencijska neuroradiologija' added by 53/26 (Pravilnik o specijalizacijama Prilog 2)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -110434,9 +110451,14 @@
         "quote": "INTERVENCIJSKA NEURORADIOLOGIJA | Vrsta specijalizacije: SUBSPECIJALIZACIJA | Trajanje specijalizacije: 2 godine (24 mjeseca)"
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a specialist of clinical radiology is approved a subspecialisation in interventional neuroradiology in October 2026. The row of 75/20 gives a radiologist, under the name 'Interventna radiologija', the title 'Subspecijalist interventne neuroradiologije' after 26 months; the row of 53/26 (in force 23. 7. 2026) the title 'Subspecijalist intervencijske neuroradiologije' after 24. 'Interventna' (Bosnian) and 'intervencijska' (Croatian; 53/26 prints its annex only in that version) are one word. The training lasts either 24 or 26 months. 53/26 added its rows after the dermatological subspecialisations and left the older one, which still serves neurosurgeons too. Doubts: (1) lex posterior: 53/26 is later, of the same rank, and its row is for radiologists only, so it may settle the pair for them; against it, 53/26 only adds words and rows and repeals nothing, and since then both rows are parts of one annex. (2) The approval names one of the two programmes, so they may be two offers and not two rules for one; the teaching programmes, which would show whether the content is the same, are not in corpus/.",
+    "explanation": "Rejected in MH-1487 (see rejected_reason). Candidate notes follow. Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a specialist of clinical radiology is approved a subspecialisation in interventional neuroradiology in October 2026. The row of 75/20 gives a radiologist, under the name 'Interventna radiologija', the title 'Subspecijalist interventne neuroradiologije' after 26 months; the row of 53/26 (in force 23. 7. 2026) the title 'Subspecijalist intervencijske neuroradiologije' after 24. 'Interventna' (Bosnian) and 'intervencijska' (Croatian; 53/26 prints its annex only in that version) are one word. The training lasts either 24 or 26 months. 53/26 added its rows after the dermatological subspecialisations and left the older one, which still serves neurosurgeons too. Doubts: (1) lex posterior: 53/26 is later, of the same rank, and its row is for radiologists only, so it may settle the pair for them; against it, 53/26 only adds words and rows and repeals nothing, and since then both rows are parts of one annex. (2) The approval names one of the two programmes, so they may be two offers and not two rules for one; the teaching programmes, which would show whether the content is the same, are not in corpus/.",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2060",
+      "theorem": "BihLaw.Findings.Bih2060.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-1487): BihLaw.Findings.Bih2060.not_genuine. Each row of Prilog 2 fixes the duration of its own branch (čl. 2 st. 5), and approval and programme belong to a named branch (čl. 10 st. 2 'iz određene grane', čl. 25 st. 1 'utvrđenog za tu vrstu specijalizacije, odnosno subspecijalizacije'). A radiologist approved for 'Interventna radiologija' trains 26 months, one approved for 'Intervencijska neuroradiologija' 24; no approval falls under both rows (no_common_case). 53/26 added its rows, among them another branch 'Intervencijska radiologija', and left the row of 75/20, which also serves neurosurgeons. The titles for radiologists mean the same in two language versions: a duplicate offer, not two durations for one training. Lex posterior does not settle the pair (53/26 repeals nothing and both rows are parts of one annex), and need not. The rejection rests on the two rows being two branches: as one branch, with the limb for radiologists compared alone, the pair would be genuine (genuine_if_one_branch). The teaching programmes are not in the corpus."
   },
   {
     "id": "BIH-2061",
@@ -110474,9 +110496,21 @@
         "quote": "Nakon obavljenog programa specijalizantskog, odnosno subspecijalizantskog staža specijalizant, odnosno subspecijalizant polaže specijalistički, odnosno subspecijalistički ispit."
       }
     ],
-    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a candidate failed twice and, on the third date, 10 March 2026, gives up the examination without a justified reason. By st. 5 this counts as a failure 'taj put', so it is the failure after the repeated time limit of st. 2 and st. 3 sends the candidate to at least 90 days of training first; the same st. 5 has the candidate sit the examination again within at most 90 days. The examination comes after the training (čl. 26 st. 1), and after it the application with the completed booklet (čl. 27) that the minister has 30 days to decide (čl. 28 st. 1). Found on the grid: scripts/discovery/schedules/fbih-spec-35.json, whose only collision is this one; neither paragraph's conditions contain the other's (st. 3 also covers a candidate who sat and failed, st. 5 also the first and second date), so specialis does not order them, and it is one act. Doubts: (1) if both limits are set at exactly 90 days, the examination on the last day of the training would come within both; for that the training would have to begin on the day of the failed examination and no time be left for the application. (2) St. 5 may be meant only for the first two dates, where a further attempt is still due; its words ('taj put') cover each.",
+    "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a candidate failed twice and, on the third date, 10 March 2026, gives up the examination without a justified reason. By st. 5 this counts as a failure 'taj put', so it is the failure after the repeated time limit of st. 2 and st. 3 sends the candidate to at least 90 days of training first; the same st. 5 has the candidate sit the examination again within at most 90 days. The examination comes after the training (čl. 26 st. 1), and after it the application with the completed booklet (čl. 27) that the minister has 30 days to decide (čl. 28 st. 1). Found on the grid: scripts/discovery/schedules/fbih-spec-35.json, whose only collision is this one; neither paragraph's conditions contain the other's (st. 3 also covers a candidate who sat and failed, st. 5 also the first and second date), so specialis does not order them, and it is one act. Proved once in MH-1487 (BihLaw.Findings.Bih2061.conflict), if the reason was not justified (open term). Days are counted from the examination, as st. 1 counts them. The training takes up the full working hours (čl. 18 st. 2) and starts on the day after the failed examination at the earliest, so 90 days end on day 90 and the examination falls on day 91 at the earliest, without the new application and the decision on it. Doubts: (1) if the training could begin on the day of the failed examination itself, one course would be left, 90 days without a break and the examination exactly on day 90 (same_day_start_leaves_day_90). (2) If the 90 days of st. 5 ran only from the end of the training, both could be met; st. 5 does not say so. (3) If st. 5 were meant for the first two dates only, nothing would collide (no_collision_firstTwoOnly); its words 'taj put' cover each date and it has no reservation for st. 3. Text: čl. 1 of the amendment 99/21 has not been found (MH-1186); whether it changes čl. 35 is not known.",
     "found_in": "MH-1178",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2061",
+      "theorem": "BihLaw.Findings.Bih2061.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "bez opravdanog razloga",
+        "article": "čl. 35 st. 5",
+        "decided_by": "the examination commission, under review of the minister and the court in an administrative dispute",
+        "why": "the rulebook gives no criteria for a justified reason; the conflict holds only if the candidate had none"
+      }
+    ]
   },
   {
     "id": "BIH-2062",

@@ -34,7 +34,19 @@
       "quote": "Nakon obavljenog programa specijalizantskog, odnosno subspecijalizantskog staža specijalizant, odnosno subspecijalizant polaže specijalistički, odnosno subspecijalistički ispit."
     }
   ],
-  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a candidate failed twice and, on the third date, 10 March 2026, gives up the examination without a justified reason. By st. 5 this counts as a failure 'taj put', so it is the failure after the repeated time limit of st. 2 and st. 3 sends the candidate to at least 90 days of training first; the same st. 5 has the candidate sit the examination again within at most 90 days. The examination comes after the training (čl. 26 st. 1), and after it the application with the completed booklet (čl. 27) that the minister has 30 days to decide (čl. 28 st. 1). Found on the grid: scripts/discovery/schedules/fbih-spec-35.json, whose only collision is this one; neither paragraph's conditions contain the other's (st. 3 also covers a candidate who sat and failed, st. 5 also the first and second date), so specialis does not order them, and it is one act. Doubts: (1) if both limits are set at exactly 90 days, the examination on the last day of the training would come within both; for that the training would have to begin on the day of the failed examination and no time be left for the application. (2) St. 5 may be meant only for the first two dates, where a further attempt is still due; its words ('taj put') cover each.",
+  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a candidate failed twice and, on the third date, 10 March 2026, gives up the examination without a justified reason. By st. 5 this counts as a failure 'taj put', so it is the failure after the repeated time limit of st. 2 and st. 3 sends the candidate to at least 90 days of training first; the same st. 5 has the candidate sit the examination again within at most 90 days. The examination comes after the training (čl. 26 st. 1), and after it the application with the completed booklet (čl. 27) that the minister has 30 days to decide (čl. 28 st. 1). Found on the grid: scripts/discovery/schedules/fbih-spec-35.json, whose only collision is this one; neither paragraph's conditions contain the other's (st. 3 also covers a candidate who sat and failed, st. 5 also the first and second date), so specialis does not order them, and it is one act. Proved once in MH-1487 (BihLaw.Findings.Bih2061.conflict), if the reason was not justified (open term). Days are counted from the examination, as st. 1 counts them. The training takes up the full working hours (čl. 18 st. 2) and starts on the day after the failed examination at the earliest, so 90 days end on day 90 and the examination falls on day 91 at the earliest, without the new application and the decision on it. Doubts: (1) if the training could begin on the day of the failed examination itself, one course would be left, 90 days without a break and the examination exactly on day 90 (same_day_start_leaves_day_90). (2) If the 90 days of st. 5 ran only from the end of the training, both could be met; st. 5 does not say so. (3) If st. 5 were meant for the first two dates only, nothing would collide (no_collision_firstTwoOnly); its words 'taj put' cover each date and it has no reservation for st. 3. Text: čl. 1 of the amendment 99/21 has not been found (MH-1186); whether it changes čl. 35 is not known.",
   "found_in": "MH-1178",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2061",
+    "theorem": "BihLaw.Findings.Bih2061.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "bez opravdanog razloga",
+      "article": "čl. 35 st. 5",
+      "decided_by": "the examination commission, under review of the minister and the court in an administrative dispute",
+      "why": "the rulebook gives no criteria for a justified reason; the conflict holds only if the candidate had none"
+    }
+  ]
 }

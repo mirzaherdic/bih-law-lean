@@ -3,7 +3,7 @@
   "title": "Subspecialisation of radiologists in interventional neuroradiology: 26 months under 'Interventna radiologija' (75/20) vs 24 months under 'Intervencijska neuroradiologija' added by 53/26 (Pravilnik o specijalizacijama Prilog 2)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "INTERVENCIJSKA NEURORADIOLOGIJA | Vrsta specijalizacije: SUBSPECIJALIZACIJA | Trajanje specijalizacije: 2 godine (24 mjeseca)"
     }
   ],
-  "explanation": "Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a specialist of clinical radiology is approved a subspecialisation in interventional neuroradiology in October 2026. The row of 75/20 gives a radiologist, under the name 'Interventna radiologija', the title 'Subspecijalist interventne neuroradiologije' after 26 months; the row of 53/26 (in force 23. 7. 2026) the title 'Subspecijalist intervencijske neuroradiologije' after 24. 'Interventna' (Bosnian) and 'intervencijska' (Croatian; 53/26 prints its annex only in that version) are one word. The training lasts either 24 or 26 months. 53/26 added its rows after the dermatological subspecialisations and left the older one, which still serves neurosurgeons too. Doubts: (1) lex posterior: 53/26 is later, of the same rank, and its row is for radiologists only, so it may settle the pair for them; against it, 53/26 only adds words and rows and repeals nothing, and since then both rows are parts of one annex. (2) The approval names one of the two programmes, so they may be two offers and not two rules for one; the teaching programmes, which would show whether the content is the same, are not in corpus/.",
+  "explanation": "Rejected in MH-1487 (see rejected_reason). Candidate notes follow. Found in MH-1178 (documentation/leads/mh-1178-specialisations.md). Witness: a specialist of clinical radiology is approved a subspecialisation in interventional neuroradiology in October 2026. The row of 75/20 gives a radiologist, under the name 'Interventna radiologija', the title 'Subspecijalist interventne neuroradiologije' after 26 months; the row of 53/26 (in force 23. 7. 2026) the title 'Subspecijalist intervencijske neuroradiologije' after 24. 'Interventna' (Bosnian) and 'intervencijska' (Croatian; 53/26 prints its annex only in that version) are one word. The training lasts either 24 or 26 months. 53/26 added its rows after the dermatological subspecialisations and left the older one, which still serves neurosurgeons too. Doubts: (1) lex posterior: 53/26 is later, of the same rank, and its row is for radiologists only, so it may settle the pair for them; against it, 53/26 only adds words and rows and repeals nothing, and since then both rows are parts of one annex. (2) The approval names one of the two programmes, so they may be two offers and not two rules for one; the teaching programmes, which would show whether the content is the same, are not in corpus/.",
   "found_in": "MH-1178",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2060",
+    "theorem": "BihLaw.Findings.Bih2060.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1487): BihLaw.Findings.Bih2060.not_genuine. Each row of Prilog 2 fixes the duration of its own branch (čl. 2 st. 5), and approval and programme belong to a named branch (čl. 10 st. 2 'iz određene grane', čl. 25 st. 1 'utvrđenog za tu vrstu specijalizacije, odnosno subspecijalizacije'). A radiologist approved for 'Interventna radiologija' trains 26 months, one approved for 'Intervencijska neuroradiologija' 24; no approval falls under both rows (no_common_case). 53/26 added its rows, among them another branch 'Intervencijska radiologija', and left the row of 75/20, which also serves neurosurgeons. The titles for radiologists mean the same in two language versions: a duplicate offer, not two durations for one training. Lex posterior does not settle the pair (53/26 repeals nothing and both rows are parts of one annex), and need not. The rejection rests on the two rows being two branches: as one branch, with the limb for radiologists compared alone, the pair would be genuine (genuine_if_one_branch). The teaching programmes are not in the corpus."
 }
