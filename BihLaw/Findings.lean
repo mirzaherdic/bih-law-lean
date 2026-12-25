@@ -2299,10 +2299,13 @@ import BihLaw.Findings.Bih1875
 import BihLaw.Findings.Bih1875CrossCheck
 import BihLaw.Findings.Bih1876
 import BihLaw.Findings.Bih1877
+import BihLaw.Findings.Bih1877CrossCheck
 import BihLaw.Findings.Bih1878
+import BihLaw.Findings.Bih1878CrossCheck
 import BihLaw.Findings.Bih1879
 import BihLaw.Findings.Bih1880
 import BihLaw.Findings.Bih1881
+import BihLaw.Findings.Bih1881CrossCheck
 import BihLaw.Findings.Bih1882
 import BihLaw.Findings.Bih1882CrossCheck
 import BihLaw.Findings.Bih1883

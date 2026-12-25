@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1709 · Cross-check of the state travel document law against its bylaws: BIH-1877, BIH-1878 and BIH-1881 certified
 - 2026-12-25 · MH-1713 · Cross-check of BIH-1882 to BIH-1885 (biometric data for travel documents, Agency instruction 83/13): all four certified; exceptions added to the first modules of BIH-1882 (best finger of a poor hand, stored data) and BIH-1885 (consent)
 - 2026-12-25 · MH-1704 · BIH-2278 (narrowed to čl. 20), 2281, 2282, 2283 proved once; BIH-2279 rejected (budget law 102/13 čl. 105 displaced 49/06 čl. 18 st. 3); BIH-2280 left a candidate, both readings proved
 - 2026-12-25 · MH-1715 · Cross-check: BIH-1889 certified (Kantonalni arhiv of Srednjobosanski kanton outside the federal list of cantonal administrative organisations); the federal law on archival material read as a lead, its ingest filed
