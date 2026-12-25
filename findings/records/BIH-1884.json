@@ -25,7 +25,11 @@
       "quote": "ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći."
     }
   ],
-  "explanation": "A person who applied for an identity card two years ago applies for a passport. The law obliges every applicant to give a photograph, two fingerprints and a signature with the application; the instruction frees those who applied for either document in the last 36 months and has the stored data used. Doubts: (1) 'dati' may be met by data given earlier and drawn on again; (2) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail. The use of the identity card's data is a separate candidate of this search. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "explanation": "A man of 30 applies for a passport in place of a stolen one, for which he applied two years ago. The law obliges every applicant for an electronic travel document to give a photograph, two prints and a signature with the application; its exceptions are for children under twelve and for data that cannot be taken. The instruction frees those who applied for a travel document or identity card in the last 36 months and has the stored data used. Proved in MH-1383 (BihLaw.Findings.Bih1884.conflict). Priority: a bylaw against its law; čl. 19c st. 5 lets the Agency prescribe the manner of taking the data in more detail, and taking none is not a manner of taking them. Doubt: 'dati' may be met by data given with an earlier application, and then nothing collides (no_collision_if_earlier_counts); against it stand the words 'uz zahtjev', and the instruction's own čl. 2 st. 1, to which st. 2 is the exception. The use of the identity card's data is BIH-1885. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
   "found_in": "MH-1052",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1884",
+    "theorem": "BihLaw.Findings.Bih1884.conflict"
+  }
 }

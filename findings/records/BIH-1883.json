@@ -34,7 +34,19 @@
       "quote": "Odredba iz stava (1) primjenjuje se po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave."
     }
   ],
-  "explanation": "A passport is applied for in November 2013 for a child of ten. The law, since 60/13, forbids taking fingerprints and a signature from a child under twelve, without a condition. The instruction repeats the exemption in čl. 7 st. 1 but postpones it, so until then its general rule (čl. 2 st. 1) has them taken. A bylaw cannot postpone a prohibition of the law. Doubts: (1) time: the clash lasts only until the new booklet is introduced; the rulebook 73/13 was amended for a new form by 59/14 and the clause is probably spent, but no act stating when the condition was met was read, so the window has to be dated before a proof; (2) the general rule of čl. 2 st. 1 is applied to children by inference from the postponement. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "explanation": "On 20 November 2013 a parent applies for a first passport for a child of ten. The law, since 7. 8. 2013 (60/13, with no later day of application), forbids taking fingerprints and a signature from a child under twelve. The instruction, in force 5. 11. 2013, repeats the exemption in čl. 7 st. 1 but postpones it until technical conditions are met or a new booklet is introduced; until then its general rule (čl. 2 st. 1) has the prints taken. A bylaw cannot postpone a prohibition of the law. Proved in MH-1383 (BihLaw.Findings.Bih1883.conflict) on the hypothesis that the conditions were not yet met on that day (open term). The window is closed: the price rulebook 86/14 čl. 6 st. 2 speaks of passports 'nove generacije' issued before it took effect on 12. 11. 2014, so the new booklet was in use by then and today nothing collides (no_collision_once_met). Low severity for that reason. Doubts: (1) no act read gives the day on which the booklet was introduced; the Agency's site announced it for October 2014; (2) that the general rule covers children meanwhile follows from čl. 1 and from čl. 7 being headed an exception to the rule. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
   "found_in": "MH-1052",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1883",
+    "theorem": "BihLaw.Findings.Bih1883.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave",
+      "article": "Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava čl. 7 st. 2",
+      "decided_by": "the Agency for Identification Documents, Registers and Data Exchange and the Ministry of Civil Affairs, which introduce the booklet",
+      "why": "the instruction names no day, and no act read says when the conditions were met"
+    }
+  ]
 }

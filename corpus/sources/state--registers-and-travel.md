@@ -194,3 +194,14 @@ every line was found in the free PDF of the whole issue.
 - **Amendments**: act lists 2000–2026 (`gazette_toc.py --gazette bih --match DRZAVLJA --match NATURALIZ --match "CENTRALN.*EVIDENC"`, 2026-12-24) show no act that
   amends or repeals it. The instructions on the central record of travel documents (6/01, 21/03) and the decision on fees for data 'iz centralne evidencije podataka
   državljana' (82/05) have other subjects by their titles; their texts were not read. Issues not checked: those the section on citizenship (MH-1405) lists.
+
+## Agency for identification documents (MH-1383)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine | 56/08 | IDDEEA's PDF, linked from `https://www.iddeea.gov.ba/bs/zakonodavsvo/` (not from its page of laws): `wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf` | **Ingested** (26 articles), norms not extracted |
+| state | Pravilnik o načinu pristupa evidencijama i razmjeni podataka (the Agency's director; čl. 23 st. 2 tač. b) | 35/09, amended 55/15 | IDDEEA's PDFs (`…/WEB/POCETNA/Razmjena%20podataka/`) | Not ingested; 35/09 opened |
+| state | Pravilnik o sadržaju i načinu vođenja evidencija (Council of Ministers; čl. 21, 23 st. 1 tač. b) | 55/15 amends it | found by a web search only | Not ingested, not opened |
+
+- **Amendments**: the act lists 2008–2026 (`gazette_toc.py --gazette bih --match "AGENCIJI ZA IDENTIFIKACION"`) show none; the issues that were not
+  conclusive are in the act's `meta.json`. One year per process, eight at a time with one `--cache`, reads the lists in a few minutes.

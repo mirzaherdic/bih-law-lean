@@ -25,7 +25,11 @@
       "quote": "Za svaku ruku, ukoliko je kažiprst povrijeđen ili nedostaje, ili ima ISO/IEC 1979-4 rezultat od 0 do 25, uzima se otisak srednjeg prsta, prstenjaka ili palca iste ruke"
     }
   ],
-  "explanation": "An applicant has both index fingers, uninjured, but the print of one scores 20. The law orders the prints of the left and right index fingers and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a low quality score, and has the middle finger, ring finger or thumb taken. Two prints are taken in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Doubts: (1) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail, which may cover quality; (2) worn ridges may count as an injured fingertip. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+  "explanation": "A woman of 40 applies for a passport. Her right index finger is sound, but its print scores 20. The law has the prints of the left and right index fingers taken and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a score of 0 to 25, and has the middle finger, ring finger or thumb of that hand taken. Two prints are given in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Proved in MH-1383 (BihLaw.Findings.Bih1882.conflict). Priority: a bylaw against its law; čl. 19c st. 5 lets the Agency prescribe the manner of taking the data in more detail, but st. 2 itself fixes the finger. Doubts: (1) if the law did not limit the number of prints, both fingers could be taken and nothing would collide (no_collision_if_more_allowed); (2) a worn fingertip may count as injured, and then the law itself allows another finger (no_collision_if_injured); the witness has only dry skin. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
   "found_in": "MH-1052",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1882",
+    "theorem": "BihLaw.Findings.Bih1882.conflict"
+  }
 }

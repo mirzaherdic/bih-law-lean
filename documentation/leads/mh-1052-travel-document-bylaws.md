@@ -82,3 +82,9 @@ Result of MH-1382: BIH-1877, 1878 and 1881 proved; BIH-1876 rejected (the later 
 
 The Agency's law (56/08), the state criminal procedure code, the state citizenship law (ingested since; MH-1382 read its čl. 18–24 for BIH-1879) and the personal data law (MH-108) are not in the corpus or not
 compared; BIH-1885 and BIH-1879 may turn on the first and third. The bylaws of MH-1024 are left to MH-1054.
+
+## Decided in MH-1383
+
+BIH-1880 rejected: the 90 days (103/13) are the later rule. BIH-1882, 1883, 1884 and 1885 proved. BIH-1883 rests on an open term and its window closed by 12. 11. 2014.
+BIH-1885 was narrowed after the Agency's law (56/08) was ingested: čl. 9 st. 3 of that law and čl. 24 of the identity card law may allow the use where one authority
+issues both documents, so the proof is about consulates.

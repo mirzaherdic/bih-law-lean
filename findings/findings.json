@@ -101223,7 +101223,7 @@
     "title": "Travel document returned by the post and collected late: may be collected afterwards at the issuing authority (state instruction 79/13 čl. 4 st. 6) vs annulled when not collected within 90 days of the end of the time limit for issue (state instruction 55/09, 103/13 čl. 6 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -101247,7 +101247,12 @@
     ],
     "explanation": "A passport sent by post could not be served and went back to the authority. The applicant comes for it on the 100th day after the time limit for issue ran out. The instruction on collection lets them collect it afterwards and sets no limit; the instruction on annulment has the authority annul, by destroying and stamping it, every document not collected within 90 days. Both are instructions of the Ministry of Civil Affairs. The general one is the later (the 90 days were added by 103/13, in force 7. 1. 2014; 79/13 in force 22. 10. 2013), so the special and the later rule point apart. Doubt: the two can be read together, 'naknadno' meaning within the 90 days, and then there is no clash. The instruction of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; the words on 90 days come from 103/13, compared with the gazette. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
     "found_in": "MH-1052",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1880",
+      "theorem": "BihLaw.Findings.Bih1880.not_genuine"
+    },
+    "rejected_reason": "The later rule prevails, proved in Lean (MH-1383): BihLaw.Findings.Bih1880.settled, with not_genuine. Both rules are in instructions of the Ministry of Civil Affairs, and neither was issued under the other. The 90 days were written by 103/13, in force 7. 1. 2014, after the instruction 79/13 (22. 10. 2013), so lex posterior points to the annulment. Lex specialis points to neither: the rule on collection also covers a returned document before the 90 days are over, the rule on annulment also one that was never posted (not_narrower). No clause orders them. On the milder reading, that 'naknadno' means while the document still exists, nothing collides at all (no_collision_if_within). The text of 55/09 was read in the Agency's copy; the words on 90 days were compared with the gazette."
   },
   {
     "id": "BIH-1881",
@@ -101311,9 +101316,13 @@
         "quote": "Za svaku ruku, ukoliko je kažiprst povrijeđen ili nedostaje, ili ima ISO/IEC 1979-4 rezultat od 0 do 25, uzima se otisak srednjeg prsta, prstenjaka ili palca iste ruke"
       }
     ],
-    "explanation": "An applicant has both index fingers, uninjured, but the print of one scores 20. The law orders the prints of the left and right index fingers and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a low quality score, and has the middle finger, ring finger or thumb taken. Two prints are taken in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Doubts: (1) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail, which may cover quality; (2) worn ridges may count as an injured fingertip. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+    "explanation": "A woman of 40 applies for a passport. Her right index finger is sound, but its print scores 20. The law has the prints of the left and right index fingers taken and turns to another finger only if the index finger is missing or its tip injured. The instruction adds a third case, a score of 0 to 25, and has the middle finger, ring finger or thumb of that hand taken. Two prints are given in all (law čl. 19c st. 1), one of each hand, so the other finger replaces the index finger. Proved in MH-1383 (BihLaw.Findings.Bih1882.conflict). Priority: a bylaw against its law; čl. 19c st. 5 lets the Agency prescribe the manner of taking the data in more detail, but st. 2 itself fixes the finger. Doubts: (1) if the law did not limit the number of prints, both fingers could be taken and nothing would collide (no_collision_if_more_allowed); (2) a worn fingertip may count as injured, and then the law itself allows another finger (no_collision_if_injured); the witness has only dry skin. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
     "found_in": "MH-1052",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1882",
+      "theorem": "BihLaw.Findings.Bih1882.conflict"
+    }
   },
   {
     "id": "BIH-1883",
@@ -101351,9 +101360,21 @@
         "quote": "Odredba iz stava (1) primjenjuje se po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave."
       }
     ],
-    "explanation": "A passport is applied for in November 2013 for a child of ten. The law, since 60/13, forbids taking fingerprints and a signature from a child under twelve, without a condition. The instruction repeats the exemption in čl. 7 st. 1 but postpones it, so until then its general rule (čl. 2 st. 1) has them taken. A bylaw cannot postpone a prohibition of the law. Doubts: (1) time: the clash lasts only until the new booklet is introduced; the rulebook 73/13 was amended for a new form by 59/14 and the clause is probably spent, but no act stating when the condition was met was read, so the window has to be dated before a proof; (2) the general rule of čl. 2 st. 1 is applied to children by inference from the postponement. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+    "explanation": "On 20 November 2013 a parent applies for a first passport for a child of ten. The law, since 7. 8. 2013 (60/13, with no later day of application), forbids taking fingerprints and a signature from a child under twelve. The instruction, in force 5. 11. 2013, repeats the exemption in čl. 7 st. 1 but postpones it until technical conditions are met or a new booklet is introduced; until then its general rule (čl. 2 st. 1) has the prints taken. A bylaw cannot postpone a prohibition of the law. Proved in MH-1383 (BihLaw.Findings.Bih1883.conflict) on the hypothesis that the conditions were not yet met on that day (open term). The window is closed: the price rulebook 86/14 čl. 6 st. 2 speaks of passports 'nove generacije' issued before it took effect on 12. 11. 2014, so the new booklet was in use by then and today nothing collides (no_collision_once_met). Low severity for that reason. Doubts: (1) no act read gives the day on which the booklet was introduced; the Agency's site announced it for October 2014; (2) that the general rule covers children meanwhile follows from čl. 1 and from čl. 7 being headed an exception to the rule. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
     "found_in": "MH-1052",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1883",
+      "theorem": "BihLaw.Findings.Bih1883.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "po sticanju tehničkih uslova, odnosno po uvođenju novog obrasca knjižice putne isprave",
+        "article": "Uputstvo o načinu uzimanja biometrijskih podataka u postupku izdavanja putnih isprava čl. 7 st. 2",
+        "decided_by": "the Agency for Identification Documents, Registers and Data Exchange and the Ministry of Civil Affairs, which introduce the booklet",
+        "why": "the instruction names no day, and no act read says when the conditions were met"
+      }
+    ]
   },
   {
     "id": "BIH-1884",
@@ -101382,13 +101403,17 @@
         "quote": "ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći."
       }
     ],
-    "explanation": "A person who applied for an identity card two years ago applies for a passport. The law obliges every applicant to give a photograph, two fingerprints and a signature with the application; the instruction frees those who applied for either document in the last 36 months and has the stored data used. Doubts: (1) 'dati' may be met by data given earlier and drawn on again; (2) čl. 19c st. 5 lets the Agency prescribe the manner of taking biometric data in more detail. The use of the identity card's data is a separate candidate of this search. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+    "explanation": "A man of 30 applies for a passport in place of a stolen one, for which he applied two years ago. The law obliges every applicant for an electronic travel document to give a photograph, two prints and a signature with the application; its exceptions are for children under twelve and for data that cannot be taken. The instruction frees those who applied for a travel document or identity card in the last 36 months and has the stored data used. Proved in MH-1383 (BihLaw.Findings.Bih1884.conflict). Priority: a bylaw against its law; čl. 19c st. 5 lets the Agency prescribe the manner of taking the data in more detail, and taking none is not a manner of taking them. Doubt: 'dati' may be met by data given with an earlier application, and then nothing collides (no_collision_if_earlier_counts); against it stand the words 'uz zahtjev', and the instruction's own čl. 2 st. 1, to which st. 2 is the exception. The use of the identity card's data is BIH-1885. Text of the law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1052.",
     "found_in": "MH-1052",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1884",
+      "theorem": "BihLaw.Findings.Bih1884.conflict"
+    }
   },
   {
     "id": "BIH-1885",
-    "title": "Biometric data given for an identity card: used only to carry out the identity card law unless a law says otherwise (state Zakon o ličnoj karti čl. 25 st. 1) vs used for a travel document (Agency instruction 83/13 čl. 2 st. 2)",
+    "title": "Biometric data given for an identity card, passport applied for at a consulate: used only to carry out the identity card law unless a law says otherwise (state Zakon o ličnoj karti čl. 25 st. 1) vs used for the travel document (Agency instruction 83/13 čl. 2 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
@@ -101411,11 +101436,33 @@
         "article": "čl. 2 st. 2",
         "url": "https://www.sluzbenilist.ba/page/akt/oUReveBweac=",
         "quote": "Ukoliko je podnosilac zahtjeva za putnu ispravu u proteklih 36 mjeseci od dana podnošenja istog podnio zahtjev za putnu ispravu ili ličnu kartu Bosne i Hercegovine ne treba ponovo akvizirati biometrijske podatke, već se koriste postojeći."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 56/08",
+        "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf",
+        "article": "čl. 9 st. 3 tač. b",
+        "quote": "ukoliko zahtjev podnosi prijemni organ koji je izričito zakonski ovlašten da pristupa takvim podacima ili ih prenosi"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 56/08",
+        "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf",
+        "article": "čl. 9 st. 3 tač. c",
+        "quote": "ukoliko zahtjev podnosi prijemni organ koji nije u mogućnosti izvršavati svoje zakonske obaveze bez pristupa traženim podacima"
       }
     ],
-    "explanation": "A person applied for an identity card a year ago and now applies for a first passport. The photograph, signature and fingerprints given then are data of the identity card registers (čl. 6 st. 1 and 23 st. 1 tač. a of that law), which the bodies keeping them may use only to carry out that law unless a law provides otherwise. The instruction, a bylaw, has the same bodies use them for the passport. Doubts: (1) the exception: the Agency's own law (Službeni glasnik BiH 56/08) is not in the corpus and may allow data to be shared between the registers; if so there is no clash; the travel documents law, read whole, has no such rule; (2) the person may consent, but the identity card law does not name consent. The personal data law was not compared. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
+    "explanation": "A woman applied for an identity card a year ago. She now lives abroad and applies at the consulate for her first passport. Her photograph, signature and fingerprints are data of the identity card registers (čl. 6 st. 1 and 23 st. 1 tač. a of the identity card law), which the bodies keeping them, among them the Agency, may use only to carry out that law unless a law provides otherwise. The instruction, a bylaw, has them used for the passport. Proved in MH-1383 (BihLaw.Findings.Bih1885.conflict), after the Agency's law (56/08) was read. What it and the identity card law provide otherwise are exceptions in the proof, read widely: čl. 24 st. 1 of the identity card law (data for the authority that issues identity cards, for its duties) and čl. 9 st. 3 of the Agency's law (transfer to the source authority of the data, to an authority a law expressly authorises, or to one that cannot do its duty without them). So nothing is claimed where one authority issues both documents, as the cantonal ministries of the interior do (no_collision_for_card_authority). A consulate issues no identity cards, no law read authorises it, and it can take the prints itself. Priority: a bylaw against a law; the clause of čl. 25 yields to laws only. Doubts: (1) čl. 9 st. 1 of the Agency's law orders unhindered exchange between the competent authorities; read without st. 3 it would end the clash (no_collision_if_free_exchange); (2) the state law on personal data is not in the corpus and was not compared; the applicant may consent, which the identity card law does not mention. The Agency's law was read in the Agency's own copy. Found in MH-1052.",
     "found_in": "MH-1052",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1885",
+      "theorem": "BihLaw.Findings.Bih1885.conflict"
+    }
   },
   {
     "id": "BIH-1886",

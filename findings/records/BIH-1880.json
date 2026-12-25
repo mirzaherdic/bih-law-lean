@@ -3,7 +3,7 @@
   "title": "Travel document returned by the post and collected late: may be collected afterwards at the issuing authority (state instruction 79/13 čl. 4 st. 6) vs annulled when not collected within 90 days of the end of the time limit for issue (state instruction 55/09, 103/13 čl. 6 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A passport sent by post could not be served and went back to the authority. The applicant comes for it on the 100th day after the time limit for issue ran out. The instruction on collection lets them collect it afterwards and sets no limit; the instruction on annulment has the authority annul, by destroying and stamping it, every document not collected within 90 days. Both are instructions of the Ministry of Civil Affairs. The general one is the later (the 90 days were added by 103/13, in force 7. 1. 2014; 79/13 in force 22. 10. 2013), so the special and the later rule point apart. Doubt: the two can be read together, 'naknadno' meaning within the 90 days, and then there is no clash. The instruction of 55/09 was read in IDDEEA's copy, which could not be compared with the gazette's page; the words on 90 days come from 103/13, compared with the gazette. Found in MH-1052 (documentation/leads/mh-1052-travel-document-bylaws.md).",
   "found_in": "MH-1052",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1880",
+    "theorem": "BihLaw.Findings.Bih1880.not_genuine"
+  },
+  "rejected_reason": "The later rule prevails, proved in Lean (MH-1383): BihLaw.Findings.Bih1880.settled, with not_genuine. Both rules are in instructions of the Ministry of Civil Affairs, and neither was issued under the other. The 90 days were written by 103/13, in force 7. 1. 2014, after the instruction 79/13 (22. 10. 2013), so lex posterior points to the annulment. Lex specialis points to neither: the rule on collection also covers a returned document before the 90 days are over, the rule on annulment also one that was never posted (not_narrower). No clause orders them. On the milder reading, that 'naknadno' means while the document still exists, nothing collides at all (no_collision_if_within). The text of 55/09 was read in the Agency's copy; the words on 90 days were compared with the gazette."
 }
