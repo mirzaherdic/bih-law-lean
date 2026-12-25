@@ -83,7 +83,7 @@ inductive Sanction where
   | remitted
   deriving Repr, DecidableEq
 
-/-- The posts and rights the cantonal laws of this group close to a convicted person. -/
+/-- The posts and rights the provisions of this group close to a convicted person. -/
 inductive Post where
   | studentUnionPresident
   | studentParliamentPresident
@@ -113,6 +113,12 @@ inductive Post where
   | schoolBoard
   /-- Founder of a school, a preschool institution, a playroom or an institution of higher education. -/
   | founder
+  /-- Permanent member of the Concession Commission of the Federation (BIH-2217, a federal law). -/
+  | concessionCommission
+  /-- Member of that Commission from a municipal council's list (BIH-2217). -/
+  | concessionLocalMember
+  /-- Founder of a bank (BIH-2218, a federal decision). -/
+  | bankFounder
   /-- Teacher or professional associate ('učitelj', 'nastavnik', 'stručni suradnik') of a primary school (BIH-2174 on). -/
   | primaryTeaching
   /-- The same of a secondary school. -/

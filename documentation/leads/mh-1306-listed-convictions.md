@@ -30,7 +30,7 @@ bar is a legal consequence, it ends with the deletion, and the general part spea
 | BIH-2181 | HNK | Convicted person as teacher or professional associate of a secondary school or pupils’ home, or its manager | čl. 94 st. 1 | ten years and fine | MH-1597 |
 | BIH-2182 | HNK | Convicted person as preschool teacher, professional associate or manager | čl. 29 st. 1 | ten years and fine | MH-1597 |
 | BIH-2183 | HNK | Convicted person as candidate for the police (unworthy) | čl. 47, čl. 46 tač. f | ten years and fine | MH-1602 |
-| BIH-2184 | HNK | Convicted person as police commissioner | čl. 19c | ten years and fine | MH-1603 |
+| BIH-2184 | HNK | Convicted person as police commissioner | čl. 19c | fine or suspended sentence | MH-1603 |
 | BIH-2185 | Posavina | Convicted person as teacher or professional associate of a primary school | čl. 68 | ten years and fine | MH-1595 |
 | BIH-2186 | Posavina | Convicted person as teacher of a secondary school | čl. 73 st. 1 | ten years and fine | MH-1595 |
 | BIH-2187 | Posavina | Convicted person as preschool teacher or professional associate | čl. 50 st. 1 | ten years and fine | MH-1596 |
@@ -42,7 +42,7 @@ bar is a legal consequence, it ends with the deletion, and the general part spea
 | BIH-2193 | SBK | Convicted person as teacher or professional associate of a secondary school | čl. 95 st. 1 | ten years and fine | MH-1598 |
 | BIH-2194 | SBK | Convicted person as preschool teacher or professional associate | čl. 46 st. 6 | ten years and fine | MH-1596 |
 | BIH-2195 | SBK | Person once sentenced to prison as candidate for the police | čl. 46 tač. f | ten years only | MH-1601 |
-| BIH-2196 | SBK | Convicted person as police commissioner | čl. 19c st. 3 | ten years and fine | MH-1603 |
+| BIH-2196 | SBK | Convicted person as police commissioner | čl. 19c st. 3 | fine or suspended sentence | MH-1603 |
 | BIH-2197 | TK | Convicted person as head of a primary school | čl. 107 | ten years and fine | MH-1598 |
 | BIH-2198 | TK | Convicted person as head of a secondary school | čl. 128 | ten years and fine | MH-1598 |
 | BIH-2199 | TK | Convicted person as head of a preschool institution or preschool teacher | čl. 68 st. 2 tač. f, čl. 48 st. 5 | ten years and fine | MH-1598 |
@@ -56,7 +56,7 @@ bar is a legal consequence, it ends with the deletion, and the general part spea
 | BIH-2207 | ŽZH | Convicted person as employee of a secondary school | čl. 83 st. 2 tač. g | ten years and fine | MH-1596 |
 | BIH-2208 | ŽZH | Convicted person as preschool teacher or professional associate | čl. 24 | ten years and fine | MH-1596 |
 | BIH-2209 | ŽZH | Person once sentenced to prison as candidate for the police | čl. 46 tač. f | ten years only | MH-1601 |
-| BIH-2210 | ŽZH | Convicted person as police commissioner | čl. 24 st. 3 | ten years and fine | MH-1603 |
+| BIH-2210 | ŽZH | Convicted person as police commissioner | čl. 24 st. 3 | fine or suspended sentence | MH-1603 |
 | BIH-2211 | ZDK | Convicted person as head of a primary school | čl. 98 st. 10 tač. b | ten years and fine | MH-1599 |
 | BIH-2212 | ZDK | Convicted person as head of a secondary school or employee of a pupils’ home | čl. 141 st. 12 tač. b, čl. 161 st. 2 | ten years and fine | MH-1599 |
 | BIH-2213 | ZDK | Person once sentenced to prison as candidate for the police | čl. 46 tač. h | ten years only | MH-1602 |
@@ -104,6 +104,11 @@ What sets some apart:
   tač. e); čl. 149 allows neither. Light bodily injury (čl. 173 st. 1) allows a fine.
 - **A school body that judges the unworthiness** (Posavina preschool law čl. 50 st. 2): an open term in the main theorem, with the bar by itself as a second
   theorem. The case after prison stands on every reading.
+- **MH-1603** (BIH-2184, 2196, 2210, 2217, 2218): all proved. The three commissioner bars are narrowed to the fine or suspended sentence (`Bih2184.lean`:
+  `commissionerBar`, `commissioner_genuine`, and `pullback`, which reads a norm on richer situations). BIH-2217 covers the permanent members only: čl. 9 st. 4,
+  the bar for the two municipal members, dates from 2006 and is later and special (`settled_local_members`). BIH-2218 covers founders below a qualifying holding;
+  above it the Zakon o bankama may itself be the basis.
+- Tax evasion (KZ čl. 273) allows no fine (least measure six months); a false tax return (čl. 276) does.
 
 ## Dropped: cantonal laws
 
