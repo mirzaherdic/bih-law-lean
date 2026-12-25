@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 35/98, 109/12, 15/16",
+  "source_urls": [
+    "https://web.archive.org/web/20151005043815id_/https://fbihvlada.gov.ba/bosanski/zakoni/1998/zakoni/42%20b%20zakon.htm",
+    "https://web.archive.org/web/20171015232041id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/29.html",
+    "https://web.archive.org/web/20191025092815id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/3.html",
+    "https://web.archive.org/web/20091202143518id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/1998/zakoni/42%20h%20zakon.htm"
+  ],
+  "fetched_at": "2026-12-25T01:03:29Z",
+  "consolidated": false,
+  "articles": 18,
+  "notes": [
+    "Text of 35/98 from the Government of FBiH's old register of laws, Bosnian page (Internet Archive copy; the register's own link for it opens another law, its Croatian page was compared). Not a gazette page; no other official copy was found.",
+    "The page has no diacritics, no hyphens inside compounds ('tehnickotehnoloskim', 'kantonazupanije') and runs the paragraphs of an article together. They were restored by hand (MH-1639); the recipe checks that the letters are the page's. Paragraphs were divided where the law or 109/12 cites them (čl. 1, 2, 5, 7, 8, 10, 14); in čl. 6 and 17 by sentence. čl. 2: 109/12 čl. 2 finds the standards institute in st. 2, so the sentence on hazardous waste is kept in st. 1.",
+    "109/12 and 15/16 are the register's Bosnian pages. How 109/12 was read where its words are not the law's: čl. 13 'pravne'/'i fizičke' is 'Pravna'/'i fizička'; čl. 14 st. 1 'privredni prestup' is printed 'privredni prijestup'; the hyphen before the deleted 'županije' and 'županijski' went with it. Its čl. 10 changes 'preduzeće' in st. 1 of čl. 14 only, so st. 2 keeps 'preduzeću'; čl. 16 keeps 'kantonalni-županijski'. The fines of 109/12, printed '3.000.00', '1.50000', were all replaced by 15/16.",
+    "Čl. 59 of the Zakon o upravljanju otpadom (33/03, in the corpus) ends the provisions of special laws on waste management. Which provisions of this law it ended is not said; 109/12 and 15/16 amended the law later, čl. 6, 7, 8 and 10 or their fines included.",
+    "čl. 1 st. 3 cites čl. 40 of the Zakon o zaštiti okoliša 33/03, a law that 15/21 ended.",
+    "Later amendments and a repeal were looked for by title in the act lists of Službene novine FBiH on sluzbenilist.ba, 1998 to 2026 (gazette_toc.py, 2026-12-25; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 15/16, and no law that repeals it by title.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala.json; every inserted text was found in the amending act's page): 109/12 čl. 1: replace_paragraph čl. 1; 109/12 čl. 1: insert_paragraph čl. 1; 109/12 čl. 2: replace čl. 2; 109/12 čl. 3: replace čl. 4; 109/12 čl. 4: replace čl. 6; 109/12 čl. 5: replace čl. 7; 109/12 čl. 5: replace čl. 8; 109/12 čl. 6: replace čl. 8; 109/12 čl. 7: replace čl. 9; 109/12 čl. 8: replace čl. 12; 109/12 čl. 9: replace čl. 13; 109/12 čl. 9: replace čl. 13; 109/12 čl. 9: replace čl. 13; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: replace čl. 14; 109/12 čl. 10: insert_paragraph čl. 14; 15/16 čl. 1: replace čl. 14; 15/16 čl. 1: replace čl. 14; 15/16 čl. 1: replace čl. 14."
+  ],
+  "published": {
+    "issue": "35/98",
+    "date": "1998-09-03",
+    "source": "act list of Službene novine FBiH 35/98 on sluzbenilist.ba (gazette_toc.py, MH-1639)"
+  }
+}

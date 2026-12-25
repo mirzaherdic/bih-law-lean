@@ -29,12 +29,35 @@ few seconds).
 | fbih | Zakon o advokaturi Federacije BiH | 1/25 (10. 1. 2025) | P `Usvojeni materijali_2025/` | **Ingested**; ends 40/02, 29/03, 18/05, 68/05, 42/11 |
 | fbih | Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika | 2/02 (21. 1. 2002), 27/02 (28. 6. 2002), 6/04 (30. 1. 2004), 51/07 (1. 8. 2007) | R 2002, 2004, 2007 | **Ingested**, amendments applied; 8/02 (High Representative, confirmed by 27/02) not read |
 | fbih | Zakon o zaštiti prirode | 66/13 (28. 8. 2013), 10/25 (12. 2. 2025) | R `2013/zakoni/27bos.html` (`web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html`); P `Usvojeni materijali_2025/Zakon o izmjenama i dopunama Zakona o zaštiti prirode.pdf` | **Ingested** (MH-1636), 10/25 applied; ends 33/03 |
-| fbih | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu | 15/98, 70/08 (5. 11. 2008) | M `2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf`, `vet-zakonlijek7008.pdf`; R 1998 | **Found, not ingested**: MH-1639 |
+| fbih | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu | 15/98, 70/08 (5. 11. 2008) | M `2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf`, `vet-zakonlijek7008.pdf`; R 1998 | **Ingested** in MH-1639, next section |
 | fbih | Zakon o Fondu za zaštitu okoliša FBiH | 33/03 | R `2003/zakoni/43bos.htm` | **Found, not ingested**: financing, no duty the penal provisions name |
-| fbih | Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala | 35/98, 109/12, 15/16 | act lists | **Lead**, not read; MH-1639 |
+| fbih | Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala | 35/98, 109/12, 15/16 | next section | **Ingested** in MH-1639 |
 | fbih | Animal protection; plant health; pesticides | – | no FBiH law in the act lists (49/12 names a commission for a plant health bill). State laws: dobrobit životinja 25/09, veterinarstvo 34/02, zaštita zdravlja bilja 23/03, fitofarmaceutska sredstva 49/04 (M has copies of the first three) | **State laws, not ingested**: MH-1637; numbers to be checked there |
 | fbih | Transport of dangerous goods | – | no FBiH law in the act lists; a bill was withdrawn in 2023. The taken-over SRBiH and SFRJ laws were not looked for | **Lead**: MH-1638 |
 | fbih | General protection of cultural property (SRBiH law of 1985, taken over) | – | not looked for | **Lead** |
 
 The state Zakon o komunikacijama (KZ čl. 363 st. 1) was not found on the Parliamentary Assembly's list of consolidated laws in this session;
 MH-1638. Norms: MH-1629 to MH-1635, MH-1652 (nature); candidate searches: MH-1640 to MH-1642, MH-1653 (nature).
+
+## Veterinary medicines and secondary raw materials (MH-1639)
+
+Recipe: `scripts/corpus/fbih_raw_materials.py` (notes in it; edits `scripts/corpus/amendments/fbih-zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu.json`
+and `fbih-zakon-o-prikupljanju-…-otpadnih-materijala.json`). M and R as above; act lists of Službene novine FBiH 1998 to 2026 read on
+2026-12-25 for both titles (same six inconclusive issues): no later amendment and no repeal by title.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu | 15/98 (28. 4. 1998), 70/08 (5. 11. 2008) | M `vet-zakonlijek1598.pdf` (gazette pages, Latin YU font that draws ž as '‘'); 70/08: R `2008/zakoni/25bos.htm` (Bosnian; M `vet-zakonlijek7008.pdf` is the Croatian gazette page). R `1998/zakoni/22 zakon bos …` compared word by word: the same text | **Ingested**, 70/08 applied |
+| fbih | Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala | 35/98 (3. 9. 1998), 109/12 (19. 12. 2012), 15/16 (26. 2. 2016) | R `1998/zakoni/42 b zakon.htm` (the register's link says 43 b, which is the law on chambers of commerce), `2012/zakoni/29.html`, `2016/zakoni/3.html` | **Ingested**, amendments applied; 35/98 has no diacritics, hyphens or paragraph breaks there, restored in `scripts/corpus/transcribed/` |
+
+No gazette page of 35/98 was found (one web search, MH-1639). Compared for the leads of MH-1624, first reading only, no search made:
+
+- Secondary raw materials against waste (33/03): the waste law's čl. 59 ends the waste provisions of special laws, but 109/12 and 15/16 amended this law
+  afterwards. 'Otpadni materijali' (čl. 2) and 'otpad' (waste law čl. 4) are defined differently; čl. 5 and 9 ask for registration and technical
+  conditions, the waste law čl. 12 for a permit; čl. 10 bans export and import outside the 'bilans', the waste law čl. 38, 39 asks for
+  consent; the fines differ (čl. 14; waste law čl. 53). The duty to report harm within 12 hours is the same (čl. 1 st. 3; waste law čl. 48 st. 3).
+- Veterinary medicines: the state Zakon o lijekovima i medicinskim sredstvima covers medicines for human use only (čl. 1), so the two do not overlap by
+  subject. The veterinary law 46/00 refers to this law for trade and import (čl. 91 t. 15, čl. 94 st. 2). Inside the law, čl. 58 t. 8 still punishes
+  import without the Ministry's consent, while čl. 44 since 70/08 requires a permit of the state Veterinary Office.
+
+Norms: MH-1657; candidate search: MH-1658.

@@ -1,0 +1,40 @@
+{
+  "title": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+  "source_urls": [
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+    "https://web.archive.org/web/20230622142125id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2008/zakoni/25bos.htm",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek7008.pdf"
+  ],
+  "fetched_at": "2026-12-25T01:03:29Z",
+  "consolidated": false,
+  "articles": 66,
+  "notes": [
+    "Text from the gazette pages posted by the Federal Ministry of Agriculture, Water Management and Forestry (fmpvs.gov.ba), set in a Latin YU font and decoded (yu_font.py); of the two language versions they print, the Bosnian one. Running headers and the masthead inside the text were removed, and the hyphen of 'veterinarsko-medicinski', which the text layer loses at line ends, was put back.",
+    "70/08 is read from the Government's register (Bosnian page, Internet Archive copy); the Ministry posts the Croatian gazette page, used to check it. Slips of the register page corrected after it: 'proizvodača', 'pretkIinička', 'ako,' (čl. 58) for 'ako:'.",
+    "How 70/08 was read where its words are not the law's: čl. 37 'i fizičke' is 'i fizička'; čl. 38 and čl. 59 t. 6 delete 'i veterinarsko-medicinsko sredstvo', which the provisions have only in other cases, so every case form in them was deleted; čl. 58 t. 9 has 'ili veterinarsko-medicinsko sredstvo'.",
+    "Left by 70/08: čl. 56 st. 1 still names 'pravno i fizičko lice'; čl. 58 t. 8 still punishes import without the consent of the Ministry, although čl. 44 now requires a state permit; čl. 26 still names the 'ovlašteni zastupnik'; čl. 30 and 60 are deleted.",
+    "Later amendments and a repeal were looked for by title in the act lists of Službene novine FBiH on sluzbenilist.ba, 1998 to 2026 (gazette_toc.py, 2026-12-25; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 show no list and were not conclusive): none after 70/08.",
+    "15/98 is dated 28. 4. 1998 on its gazette page; the act list gives 23. 4. 1998.",
+    "As printed: 'vaterinarski', 'vetarinarsko-medicinski', 'ljekovote', 'ovlašćeno' beside 'ovlašteno', 'Novačnom' (čl. 59).",
+    "Lines the register's page breaks inside a sentence joined (2×): 'redstva za šivenje rana i' / 'sprečavanje krvarenja koj'; ' DEM ili protuvrijednosti' / 'valuta, koje se koriste u'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu.json; every inserted text was found in the amending act's page): 70/08 čl. 1: replace čl. 4; 70/08 čl. 2: replace_paragraph čl. 8; 70/08 čl. 3: insert_paragraph čl. 15; 70/08 čl. 4: replace_paragraph čl. 16; 70/08 čl. 5: replace čl. 18; 70/08 čl. 5: insert_paragraph čl. 18; 70/08 čl. 6: replace čl. 24; 70/08 čl. 7: repeal čl. 30; 70/08 čl. 8: replace čl. 31; 70/08 čl. 8: replace čl. 31; 70/08 čl. 9: replace čl. 32; 70/08 čl. 9: replace čl. 32; 70/08 čl. 9: replace čl. 32; 70/08 čl. 9: replace_paragraph čl. 32; 70/08 čl. 10: replace čl. 36; 70/08 čl. 10: replace čl. 36; 70/08 čl. 10: replace čl. 36; 70/08 čl. 11: replace čl. 37; 70/08 čl. 11: replace čl. 37; 70/08 čl. 12: replace čl. 38; 70/08 čl. 12: replace čl. 38; 70/08 čl. 12: replace čl. 38; 70/08 čl. 12: replace čl. 38; 70/08 čl. 12: replace čl. 38; 70/08 čl. 12: replace čl. 38; 70/08 čl. 13: replace_article čl. 39; 70/08 čl. 14: insert_article čl. 40a; 70/08 čl. 15: replace čl. 41; 70/08 čl. 15: replace čl. 41; 70/08 čl. 16: replace_paragraph čl. 44; 70/08 čl. 16: delete_paragraph čl. 44; 70/08 čl. 17: replace_article čl. 45; 70/08 čl. 18: replace čl. 56; 70/08 čl. 18: replace čl. 56; 70/08 čl. 19: replace čl. 58; 70/08 čl. 19: replace čl. 58; 70/08 čl. 19: replace čl. 58; 70/08 čl. 19: replace_paragraph čl. 58; 70/08 čl. 20: replace čl. 59; 70/08 čl. 20: replace čl. 59; 70/08 čl. 20: replace čl. 59; 70/08 čl. 20: replace_paragraph čl. 59; 70/08 čl. 21: repeal čl. 60; 70/08 čl. 22: replace čl. 61."
+  ],
+  "published": {
+    "issue": "15/98",
+    "date": "1998-04-28",
+    "source": "masthead of the gazette page posted by fmpvs.gov.ba (MH-1639)"
+  },
+  "repealed": {
+    "čl. 30": {
+      "by": "70/08 čl. 7",
+      "footnote": "Član 30. briše se."
+    },
+    "čl. 60": {
+      "by": "70/08 čl. 21",
+      "footnote": "Član 60. briše se."
+    }
+  }
+}
