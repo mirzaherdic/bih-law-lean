@@ -189,6 +189,7 @@ ACTS = {
         "join": [
             "(3) Odluka Upravnog odbora o specifičnoj akcizi iz stava (2) ovog člana",
             "(1) Uz novčanu kaznu pravnom licu i poduzetniku izreći će se zaštitna mjera",
+            "(2) U slučaju utvrđivanja nepravilnosti, postupak obračuna i naplate akcize je u nadležnosti",   # "UIO." (MH-1808)
         ],
         "replace": [
             ("(1) Osnovica akcize određena je:", ""),

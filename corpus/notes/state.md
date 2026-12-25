@@ -322,3 +322,27 @@ Acts: `state/zakon-o-upravnim-sporovima-bosne-i-hercegovine`
   - single judge: čl. 7 st. 2 against the articles that speak only of the panel (čl. 24, 30, 36, 39);
   - fine: čl. 83 st. 1 tač. 1 names 'zahtjev stranke' and cites čl. 18 st. 2 (three days to decide on suspension); its st. 1 fines the institution itself, compare the Zakon o prekršajima BiH;
   - time limits: 60 days (čl. 19 st. 2) against special laws, among them the civil service law čl. 63 st. 5 (15 days) and the laws on aliens and asylum (čl. 19 st. 4 and 5).
+
+## State indirect tax laws: VAT, excise, procedure, enforced collection, system (MH-1808)
+
+Acts: `state/zakon-o-porezu-na-dodatu-vrijednost`, `state/zakon-o-akcizama-u-bosni-i-hercegovini`, `state/zakon-o-postupku-indirektnog-oporezivanja`,
+`state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza`, `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini`
+
+- **Norms**: every article, paragraph and list item, from the drafts of MH-75, each read again against the present text. Conventions: `corpus/conventions/tax.md`.
+- **Split paragraphs in the VAT law.** The source breaks some paragraphs, and `st.` counts the pieces: čl. 79 (points a and c break at '31.12.2005.'), čl. 68 (the last
+  cases), čl. 26. The norm sits on the piece with the rule; `coverage.jsonl` says so for the other.
+- **Text.** Excise čl. 34 st. 2 lost its last word ('UIO.') in extraction; put back from the Assembly's PDF through `scripts/corpus/tax.py`.
+- **References that do not fit**, kept as printed:
+  - excise: čl. 23 st. 1 names st. (2) to (6), there are five; čl. 23 and 41 cite 'član 22. stav (1)', čl. 35 cites čl. 4 st. (1) tač. g and čl. 5 st. (1), čl. 45 cites čl. 1 st. (1) tač. b and c;
+    none exists as cited;
+  - enforced collection: čl. 16 st. 2 and čl. 22 st. 2 cite čl. 14 st. 5, the grounds are in st. 6; čl. 16 st. 2 cites čl. 66 st. (6) of the procedure law, which has two paragraphs;
+  - system: čl. 34 st. 4, and the VAT law čl. 2, cite čl. 21 st. 3 (i), now st. 4;
+  - procedure: čl. 126 st. 3 cites čl. 105 for security measures (they are in čl. 46 and 95).
+- **Leads, not findings** (read at extraction, not searched):
+  - fines, limitation and the course of misdemeanour procedure: MH-1809;
+  - system law: director's term of five years in čl. 26 st. 2, four in čl. 11;
+  - procedure law čl. 46 st. 4 tač. b asks for a justified suspicion that the debtor 'će … ispuniti' the obligation, the reverse of the sense;
+  - VAT law čl. 68 has a review by the Authority within 60 days, then an appeal to a 'Osnovni sud za prekršaje' and the 'Vrhovni sud'; the procedure law has its own appeal (čl. 137 and on);
+  - VAT law čl. 52 st. 7 pays interest after 30 days, although st. 4 allows 60 days for the refund, and st. 5 sends to st. 3 (six months) for its time limit;
+  - VAT law čl. 57 st. 8 (apply eight days before taxable business starts) with st. 9 (by the 20th of the month after the threshold is passed);
+  - enforced collection čl. 3 st. 2: no starting day where the Authority made an estimate instead of a return.

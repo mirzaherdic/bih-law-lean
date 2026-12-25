@@ -36,3 +36,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   are `competence`. 'Failure results in disciplinary liability' is a `definition`. Passive provisions carry 'the text names no actor (passive)'. Value
   keys: `validity_months`, `interval_months_max`, `interval_months_below`, `months`, `months_below`, `extension_months`, `period_months`,
   `period_months_max`, `period_years_max`, `absence_days_above`, `percent_min` / `percent_max` (of a monthly salary), `deadline_months_max`.
+- State indirect tax laws (MH-1808: VAT, excise, indirect tax procedure, enforced collection, the indirect taxation system) follow the words above. A
+  passive provision whose actor the law names elsewhere has that addressee; otherwise `other authority`; the condition says 'the text names no actor (passive)'.
+  Misdemeanours are `prohibition` norms, one per point: `fine_km`, `fine_min_km`, `fine_max_km`, and for a fine set as a share of the tax `fine_percent`,
+  `fine_min_percent`, `fine_max_percent`; an increase or reduction of a fine is `percent`. Limitation is `limitation_years`, working days
+  `deadline_working_days`, the longest deferral `period_years_max`, a further period `extension_months`, a small brewery's output `production_hl_below`.
+  'Nije nadležna za' is a `definition`. VAT law lists are printed '1.' and have no `tač.` form: norms sit on the paragraph.
