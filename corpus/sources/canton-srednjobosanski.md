@@ -317,3 +317,15 @@ Recipe: `scripts/corpus/sbk_budget_execution.py`. Files: whole issues on `https:
 
 - **Amendment check**: later acts cite the laws as '1/24 i 8/24', '1/25, 7/25 i 9/25' and '1/26, 2/26-ispravka i 9/26'.
 - No agreement with the police union on the base was found; police pay law čl. 8 st. 1 has this law set the base.
+
+## Srednjobosanski kanton: laws on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: `https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf` (whole issue 10/24, text layer, Bosnian edition used).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o mirnom okupljanju | 10/24 (5. 9. 2024, item 1012) | **Ingested**, as published |
+| Zakon o javnim priredbama | 10/24 (item 1014) | **Ingested**, as published |
+| Zakon o javnim skupovima | 15/2000, 4/05 | Not ingested: its provisions on the right to and manner of public gathering ended by the two laws of 10/24 (čl. 33 and čl. 24); whether anything else of it is left was not checked |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly and public events. Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 11/24, 12/24, 1/25 to 4/25, 7/25, 9/25 to 13/25 and 1/26 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2031).

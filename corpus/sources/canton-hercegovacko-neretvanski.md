@@ -336,3 +336,13 @@ Recipe: `scripts/corpus/hnk_weapons.py`, edits in `scripts/corpus/amendments/`. 
 - Amendment check (2026-12-25): the Ministry's list alone; the gazette is not free online.
 
 The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1675-hnk-weapons.md`. Norms: MH-1679 (`corpus/notes/canton-hercegovacko-neretvanski.md`).
+
+## Hercegovačko-neretvanski kanton: law on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: scans that the Ministry of Interior's list of laws links; addresses in `meta.json`. Transcribed in `scripts/corpus/transcribed/` from the Bosnian edition.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o javnom okupljanju | 4/00 (24. 7. 2000, item 54), 13/08 (item 462) | **Ingested**, amendment applied |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the Ministry's list names these two acts only; the gazette is not free online and was not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).

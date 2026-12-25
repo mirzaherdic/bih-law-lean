@@ -1,0 +1,36 @@
+{
+  "title": "Zakon o javnom okupljanju",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+  "source_urls": [
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520izmj.%2520zakona%2520o%2520jav.%2520okup.%2520ks%252011.11.pdf"
+  ],
+  "fetched_at": "2026-12-25T19:04:06Z",
+  "consolidated": false,
+  "articles": 41,
+  "published": {
+    "issue": "32/09",
+    "date": "2009-11-23",
+    "source": "the act list of Službene novine Kantona Sarajevo on sluzbenilist.ba ('32/09 [23.11.2009.]')"
+  },
+  "source_files": {
+    "32/09": {
+      "name": "sn-ks-32-09.pdf",
+      "sha256": "844746c438ff0a7797ea89277769e1307407badeae8439c79c80e5b9957994fc"
+    },
+    "11/11": {
+      "name": "sn-ks-11-11.pdf",
+      "sha256": "f7e5cbae38a8a5b229fe27b0eca7c495d5822173e50637f8dc5541254115db9a"
+    }
+  },
+  "notes": [
+    "No consolidated text: the law as published in 32/09 (Broj 01-02-28071/09, adopted 23. 11. 2009; in force on the eighth day after publication, čl. 41) with the Zakon o izmjenama 11/11 (Broj 01-02-15571/11, 27. 4. 2011; in force the day after publication, čl. 3) applied. It ended the law 17/01 (čl. 40).",
+    "Source: the cantonal Ministry of Interior (mup.ks.gov.ba) posts 32/09 as a typed copy, not as gazette pages, and 11/11 as a picture of the printed act, transcribed by hand. Amendment check (2026-12-25): the act lists of Službene novine KS on sluzbenilist.ba for 1996 to 2026 name 17/01, 32/09 and 11/11 and no other act on public gatherings. Some lists show no act and prove nothing; of the time after 32/09 these are 31/10, 14/13, 26/14 to 53/14, 5/15, 27/15, 36/15 to 43/15, 45/15, 46/15, 49/15, 28/16, 29/16, 20/17, 28/17, 40/17, 28/18, 43/18, 8/19 and 3/21. The date of 32/09 comes from the list and is also the day of adoption.",
+    "11/11 removes the limits 'izvan svoje redovne djelatnosti' (čl. 30 st. (1)) and 'van redovnog vršenja policijskih poslova' (čl. 33 st. (1)): the organiser pays for additional security measures and announces other gatherings without that condition.",
+    "Correction: 'Član l.' is written 'Član 1.'. As in the copy: 'iz člana člana 22.' (čl. 29 b); 'Odredbe od člana 17. od člana 24.' (čl. 34); 'ako:,' (čl. 35 st. (3)); an unclosed bracket in čl. 35 st. (1) i). čl. 11 st. (4) and čl. 27 st. (6) cite the road traffic law as 'Službene novine Federacije BiH', br. 56/06 i 47/07.",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (2): each is in the recipe's \"joins\" and \"fixes\".",
+    "Edits applied: 11/11 čl. 1: replace čl. 30; 11/11 čl. 2: replace čl. 33."
+  ]
+}

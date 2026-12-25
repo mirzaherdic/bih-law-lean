@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o mirnom okupljanju",
+  "jurisdiction": "canton-10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 5/24",
+  "source_urls": [
+    "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139"
+  ],
+  "fetched_at": "2026-12-25T19:06:00Z",
+  "consolidated": false,
+  "articles": 34,
+  "published": {
+    "issue": "5/24",
+    "date": "2024-07-09",
+    "source": "the running header of the gazette pages ('9. srpnja 2024. … Broj 5')"
+  },
+  "source_files": {
+    "5/24": {
+      "name": "nn-hbz-5-24-mirno-okupljanje.pdf",
+      "sha256": "b127e10859f55e2a732bfb2a79870d0889031fff8ce03a8db5c81a4eb406c36e"
+    }
+  },
+  "notes": [
+    "As published in 5/24 of 9. 7. 2024 (pp. 349 to 357; Broj: 01-02-9.2/24, adopted 16. 4. 2024; in force on the eighth day after publication, čl. 34). It ended the Zakon o javnom okupljanju 8/14 (čl. 33).",
+    "Source: the gazette pages that the Cantonal Court in Livno posts in its list of cantonal laws (portalfo1.pravosudje.ba, text layer). Amendment check (2026-12-25): the court's list, which has laws up to issue 12/26, names no later act on the subject. The gazette's own issues were not searched, since they are not free online.",
+    "As printed: čl. 11 st. (2) sets the term of five days and st. (4) cites 'stavka 1.' for it; čl. 13 st. (3) and čl. 14 st. (1) cite čl. 11 st. 2 for the contents of the notice, which stand in st. (3); čl. 19 has no full stop after its number; 'ne postojanja' (čl. 10), 'e- mail' (čl. 11). 'javno okupljanje' stands beside 'mirno okupljanje' in čl. 11 to 14. čl. 16 st. (5) sends the dispute to the 'nadležni općinski sud'.",
+    "Prilog 1, the form of the notice (čl. 11 st. (2)), is a picture in the gazette and was transcribed by hand.",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (8): each is in the recipe's \"joins\" and \"fixes\"."
+  ]
+}

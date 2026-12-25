@@ -320,6 +320,11 @@ Gap found in MH-1651: ZDK public order law čl. 1 announces the conditions for p
 | Zeničko-dobojski | 18/23: mirno okupljanje, javne priredbe | **Ingested** (`canton-zenicko-dobojski.md`) |
 | Tuzlanski | 1/12, 11/15: javno okupljanje | **Ingested** (`canton-tuzlanski.md`) |
 | Federation | No law of its own found: the act lists of Službene novine FBiH 1996 to 2026 (issues to 100/26; `gazette_toc.py`, 'okuplj', 'skupov', 'skupu') name only a rulebook on the registrars' yearly meeting (55/15) and the appointment of a group to prepare a preliminary draft of a law on public gatherings (11/17). Not conclusive for 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22, whose lists show no act | Nothing to ingest |
-| Republic law taken over | Zakon o javnim skupovima, Službene novine SR BiH 41/90, Službeni list RBiH 13/93, 13/94 | Not ingested, no free official text found. ZDK 10/16 čl. 46 ended its application in that canton; whether it still applies in a canton without a law of its own is open |
-| Bosansko-podrinjski, Hercegovačko-neretvanski, Srednjobosanski, Zapadnohercegovački | 5/03, 11/15; 4/00, 13/08; 10/24 and a law on public events; 17/24 (two laws) | Not ingested (numbers from earlier records, not checked in the issues): MH-2000 |
-| Sarajevo, Posavski, Kanton 10 | not searched | MH-2000 |
+| Republic law taken over | Zakon o javnim skupovima, Službene novine SR BiH 41/90, Službeni list RBiH 13/93, 13/94 | Not ingested, no free official text found. ZDK 10/16 čl. 46 ended its application in that canton. **No canton is left without a law of its own** (MH-2000: a law was found and read for each of the ten), so whether it still applies in such a canton does not arise. Only HNK čl. 20 (čl. 21 before 13/08) ends earlier law on the subject without naming it. Whether anything of it remains beside the cantonal laws was not examined, since its text was not found |
+| Srednjobosanski | 10/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-srednjobosanski.md`) |
+| Zapadnohercegovački | 17/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-zapadnohercegovacki--police.md`) |
+| Posavski | 13/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-posavski.md`) |
+| Kanton 10 | 5/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-10--police-and-weapons.md`) |
+| Sarajevo | 32/09, 11/11: javno okupljanje | **Ingested** in MH-2000 (`canton-sarajevo--police-and-pay.md`) |
+| Bosansko-podrinjski | 11/15: javno okupljanje | **Ingested** in MH-2000 (`canton-bosansko-podrinjski--police-and-pay.md`) |
+| Hercegovačko-neretvanski | 4/00, 13/08: javno okupljanje | **Ingested** in MH-2000 (`canton-hercegovacko-neretvanski.md`) |

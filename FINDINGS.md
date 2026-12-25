@@ -34056,7 +34056,7 @@ Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-sea
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **151** · reference to a deleted provision: **43** · repeated word: **60**
+Total: broken reference to another act: **3** · broken internal reference: **152** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -34271,6 +34271,12 @@ repeated word: 1
 
 - LINT-00165 (probable, repeated word) čl. 52: “postupak postupak”. 'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonODrzavnimSluzbenicimaINamjestenicimaUTije.lint_00165`
 
+### corpus/canton-posavski/zakon-o-mirnom-okupljanju
+
+broken internal reference: 1
+
+- LINT-00302 (certain, broken internal reference) čl. 33: “članku 22. stavak (2) i (3) i članku 26. ovog Zakona” → čl. 22 st. 3. canton-posavski/zakon-o-mirnom-okupljanju čl. 22 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOMirnomOkupljanju.lint_00302`
+
 ### corpus/canton-posavski/zakon-o-obrazovanju-odraslih
 
 broken internal reference: 1
@@ -34325,6 +34331,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00151 (probable, repeated word) čl. 38: “pred pred”. 'pred pred' in čl. 38 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonODrzavnojSluzbiUKantonuSarajevo.lint_00151`
+
+### corpus/canton-sarajevo/zakon-o-javnom-okupljanju
+
+repeated word: 1
+
+- LINT-00303 (probable, repeated word) čl. 29: “člana člana”. 'člana člana' in čl. 29, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOJavnomOkupljanju.lint_00303`
 
 ### corpus/canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije
 

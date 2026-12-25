@@ -251,3 +251,14 @@ gave nothing for issues 28/18, 43/18, 8/19 and 3/21.
 - That the police base was 385 KM in 2024 rests on the ministry's news page (`mup.ks.gov.ba/node/311458`), which is no legal text: no finding was recorded.
 - **Tried without a text**: `mup.ks.gov.ba`, the police union's site (`sindikatpolicijeks.co.ba`), web searches.
 - **To obtain**: the agreements themselves (2024, 2025, 2026), from the Government of the Canton, the interior ministry or the police union.
+
+## Kanton Sarajevo: law on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: `https://mup.ks.gov.ba/sites/default/files/2023-05/`, "Zakon o javnom okupljanju ks 32.09.pdf" (a typed copy, not gazette pages) and "Zakon o izmj. zakona o jav. okup. ks 11.11.pdf" (a scan, transcribed in `scripts/corpus/transcribed/`).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o javnom okupljanju | 32/09 (23. 11. 2009), 11/11 | **Ingested**, amendment applied |
+| Zakon o javnom okupljanju | 17/01 | Not ingested: ended by 32/09 čl. 40 |
+
+It covers peaceful assembly, public events and other gatherings in one law. Amendment check (2026-12-25): the act lists of Službene novine KS for 1996 to 2026 on sluzbenilist.ba name only these three acts; the lists that show no act, and so prove nothing, are named in the act's `meta.json`. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).

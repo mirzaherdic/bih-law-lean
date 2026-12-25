@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o javnim priredbama",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf"
+  ],
+  "fetched_at": "2026-12-25T19:04:07Z",
+  "consolidated": false,
+  "articles": 25,
+  "published": {
+    "issue": "10/24",
+    "date": "2024-09-05",
+    "source": "the issue's masthead ('5. septembra 2024.')"
+  },
+  "source_files": {
+    "10/24": {
+      "name": "sn-sbk-10-24.pdf",
+      "sha256": "dee64928eab0eec5b456f7d1a99297aa53219f6739ff680821800efd70254d18"
+    }
+  },
+  "notes": [
+    "As published in 10/24 of 5. 9. 2024 (item 1014; Broj: 01-02-831/24, adopted 31. 7. 2024; in force on the eighth day after publication, čl. 25). With the Zakon o mirnom okupljanju of the same issue it ended the provisions of the Zakon o javnim skupovima (15/2000 and 4/05) on the right to and the manner of public gathering (čl. 24).",
+    "Source: the canton's gazette on sbk-ksb.gov.ba, whole issue in three editions with a text layer; the Bosnian one is used. Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 11/24, 12/24, 1/25 to 4/25, 7/25, 9/25 to 13/25 and 1/26 to 15/26 (24. 12. 2026) were searched for 'mirnom okuplj', 'javnom okuplj' and 'javnim priredb'; no act amends the law.",
+    "As printed: čl. 11 has two paragraphs (2), so the second is the third by position; čl. 17 cites čl. 5 for the objects and places that čl. 6 describes; čl. 19 st. (1) d) punishes a legal person for breaking čl. 12 st. (2), the duties of the manager, while the organiser's duties are in čl. 11 st. (2); čl. 20 has one paragraph, numbered (1); 'člana 8 ovog Zakona' without a full stop (čl. 9). 'naročito opravdani razlozi' (čl. 2 d) is defined and not used.",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (3): each is in the recipe's \"joins\" and \"fixes\"."
+  ]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00302",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/zakon-o-mirnom-okupljanju",
+  "article": "čl. 33",
+  "quote": "članku 22. stavak (2) i (3) i članku 26. ovog Zakona",
+  "target": "čl. 22 st. 3",
+  "target_act": "canton-posavski/zakon-o-mirnom-okupljanju",
+  "target_article": "čl. 22",
+  "target_paragraph": 3,
+  "evidence": "canton-posavski/zakon-o-mirnom-okupljanju čl. 22 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOMirnomOkupljanju.lint_00302",
+  "found_in": "MH-2000"
+ }
+]

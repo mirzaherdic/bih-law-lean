@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00303",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-javnom-okupljanju",
+  "article": "čl. 29",
+  "quote": "člana člana",
+  "target": "'člana' twice",
+  "word": "člana",
+  "paragraph": 1,
+  "offset": 163,
+  "evidence": "'člana člana' in čl. 29, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOJavnomOkupljanju.lint_00303",
+  "found_in": "MH-2000"
+ }
+]

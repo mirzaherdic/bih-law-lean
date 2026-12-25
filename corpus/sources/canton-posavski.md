@@ -247,3 +247,16 @@ Recipe: `scripts/corpus/zp_pay_base.py`. Files: issues in the Government's gazet
 | 185 KM from 1. 1. 2026 | 4/26 | **Applied**, the current amount |
 
 - **Amendment check**: issues of 2023 to 15/26; no other conclusion on the base.
+
+## Posavski kanton: laws on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: whole issue 13/24 in the Government's Proton Drive share of the gazette (text layer; address in `meta.json`).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o mirnom okupljanju | 13/24 (16. 10. 2024) | **Ingested**, as published |
+| Zakon o javnim priredbama | 13/24 | **Ingested**, as published |
+| Zakon o javnom okupljanju | 2/16 | Not ingested: ended by the two laws of 13/24 (čl. 35 and čl. 23) |
+| Rulebook on the costs of additional security measures (Zakon o javnim priredbama čl. 17 st. 3) | 17/24 | Not ingested |
+
+Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 14/24 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).

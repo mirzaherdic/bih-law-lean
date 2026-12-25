@@ -1,0 +1,37 @@
+{
+  "title": "Zakon o javnom okupljanju",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "rank": "law",
+  "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+  "source_urls": [
+    "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+    "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951570128.pdf"
+  ],
+  "fetched_at": "2026-12-25T19:05:59Z",
+  "consolidated": false,
+  "articles": 21,
+  "published": {
+    "issue": "4/00",
+    "date": "2000-07-24",
+    "source": "the running header of the gazette pages ('Ponedjeljak, 24. juli 2000. … Broj 4')"
+  },
+  "source_files": {
+    "4/00": {
+      "name": "sn-hnk-4-00.pdf",
+      "sha256": "d22a4e6cb486bf221fd6cedcd9359ef8008d5f94606cee42dff30ec2c8d2a878"
+    },
+    "13/08": {
+      "name": "sn-hnk-13-08.pdf",
+      "sha256": "8929cf065f608a9ac3f5eb4ed0d4e3d76919dc5cf9b029927451efc94ced7cdb"
+    }
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "No consolidated text: the law as published in 4/00 of 24. 7. 2000 (item 54, pp. 25 to 29; Broj: 02-01-XI-089/00, adopted 27. 6. 2000; in force on the eighth day after publication) with the Zakon o izmjenama 13/08 (31. 12. 2008, item 462, p. 8; Broj: 02-01-XVI-198/08) applied. 13/08 deletes čl. 20 and renumbers čl. 21 and 22. On the canton's territory it ended 'zakoni koji su regulisali ovu oblast rada' (čl. 20, čl. 21 before 13/08) and names none.",
+    "Source: the cantonal Ministry of Interior (mup.hnzk.ba, list of laws) posts scans of the gazette pages in a Bosnian and a Croatian edition; the Bosnian one was transcribed. Amendment check (2026-12-25): the Ministry's list names 4/00 and 13/08 alone. The gazette's issues were not searched, since they are not free online.",
+    "Decisions: paragraphs carry no number and are cited by position. 13/08 čl. 1 replaces 'djelatnici preduzeća za pružanje zaštitarskih usluga' in čl. 7 st. 3, where the Bosnian edition has 'radnici preduzeća …' and the Croatian 'djelatnici poduzeća …'; the words of the Bosnian text were replaced, since the paragraph has no others. In čl. 17 st. 1 the comma before the deleted 'ili kaznom zatvora do 60 dana' stays, as 13/08 does not name it. No article has a title.",
+    "As printed: 'slijedeća' (čl. 3), 'tekstu:Kanton' and 'samourave' (čl. 6), 'organozovati' and 'predhodnom' (čl. 12), 'oranizovati' and 'organizaciji' (čl. 13), 'ošteæivanje' (čl. 14), 'organizje' and '(član. 2. stav 2.)' (čl. 17), a comma at the end of čl. 18. čl. 17 item 6 cites čl. 11 for a gathering held against the notice.",
+    "Transcribed by hand from the scans (scripts/corpus/transcribed/); the recipe is scripts/corpus/cantonal_gatherings_2.py.",
+    "Edits applied: 13/08 čl. 1: replace čl. 7; 13/08 čl. 1: replace čl. 7; 13/08 čl. 2: replace čl. 17; 13/08 čl. 2: replace_paragraph čl. 17; 13/08 čl. 2: replace čl. 17; 13/08 čl. 3: delete_article čl. 20; 13/08 čl. 4: renumber_article čl. 21; 13/08 čl. 4: renumber_article čl. 22."
+  ]
+}

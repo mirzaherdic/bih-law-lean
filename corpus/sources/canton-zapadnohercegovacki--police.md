@@ -217,3 +217,15 @@ Recipe: `scripts/corpus/zzh_pay_base.py`. Searched on 2026-12-25.
 - **Amendments**: 21/24 to 27/24 and 1/25 to 27/25 were searched for the agreement's title. None amends it. 4/25 (item 277) names the Government's members of its interpretation commission.
 - **Not reached**: 28/25 and the issues of 2026. A change of May 2026 is known from the press only; look for it when the issues are 365 days old.
 - **Not in `corpus/`**: the canton's Zakon o radu (11/17, 23/25), which ZPS čl. 97 names: MH-1884.
+
+## Zapadnohercegovački kanton: laws on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: issue 17/24 in the Assembly's gazette archive, `https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx` (guest access, text layer).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o mirnom okupljanju | 17/24 (31. 7. 2024, item 525) | **Ingested**, as published |
+| Zakon o javnim priredbama | 17/24 (item 524) | **Ingested**, as published |
+| Zakon o javnom okupljanju | 5/15 | Not ingested: ended by Zakon o mirnom okupljanju čl. 34 |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of events and assembly. Amendment check (2026-12-25): the text of 18/24 to 27/25; nothing amends them. 28/25 and the issues of 2026 are for subscribers and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2031).

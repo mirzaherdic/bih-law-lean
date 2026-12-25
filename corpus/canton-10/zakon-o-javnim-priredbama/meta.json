@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o javnim priredbama",
+  "jurisdiction": "canton-10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 5/24",
+  "source_urls": [
+    "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137"
+  ],
+  "fetched_at": "2026-12-25T19:05:59Z",
+  "consolidated": false,
+  "articles": 22,
+  "published": {
+    "issue": "5/24",
+    "date": "2024-07-09",
+    "source": "the running header of the gazette pages ('9. srpnja 2024. … Broj 5')"
+  },
+  "source_files": {
+    "5/24": {
+      "name": "nn-hbz-5-24-javne-priredbe.pdf",
+      "sha256": "749e1fcef5d23bd635a26e482bff310767751c4ae1ea27598308b7ddd8d9eeff"
+    }
+  },
+  "notes": [
+    "As published in 5/24 of 9. 7. 2024 (pp. 358 to 364; Broj: 01-02-8.2/24, adopted 16. 4. 2024; in force on the eighth day after publication, čl. 22). The Zakon o javnom okupljanju 8/14, which covered public events too, was ended by čl. 33 of the Zakon o mirnom okupljanju of the same issue; this law only sends pending procedures to it (čl. 21).",
+    "Source: the gazette pages that the Cantonal Court in Livno posts in its list of cantonal laws (portalfo1.pravosudje.ba, text layer). Amendment check (2026-12-25): the court's list, which has laws up to issue 12/26, names no later act on the subject. The gazette's own issues were not searched, since they are not free online.",
+    "As printed: 'petdana' (čl. 6 st. (2)); 'odgovora' (čl. 16); 'naročito opravdani razlozi' (čl. 2 d) is defined and not used. čl. 5 st. (2) needs the consent of the Uprava policije for the council's decision on places.",
+    "Prilog 1, the form of the notice (čl. 6 st. (1)), is a picture in the gazette and was transcribed by hand; it is numbered there without a space after the number ('1.Naziv').",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (6): each is in the recipe's \"joins\" and \"fixes\"."
+  ]
+}

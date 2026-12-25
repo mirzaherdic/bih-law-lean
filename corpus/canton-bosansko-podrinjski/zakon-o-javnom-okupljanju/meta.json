@@ -1,0 +1,30 @@
+{
+  "title": "Закон о јавном окупљању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+  ],
+  "fetched_at": "2026-12-25T19:04:06Z",
+  "consolidated": false,
+  "articles": 36,
+  "published": {
+    "issue": "11/15",
+    "date": "2015-12-10",
+    "source": "the issue's masthead ('Година XVIII– Брoj 11 10.децембар/просинац 2015.')"
+  },
+  "source_files": {
+    "11/15": {
+      "name": "sn-bpk-11-15.pdf",
+      "sha256": "bfb2d50d5c7bc512eb2d901e28127e85fc428d9b76a588f46c32963ae5c5797e"
+    }
+  },
+  "notes": [
+    "As published in 11/15 of 10. 12. 2015 (item 857, promulgated by item 856, Broj: 02-02-506/15; adopted 30. 11. 2015; in force on the eighth day after publication, čl. 36), in Serbian and Cyrillic script, the only edition. It is a new law, not an amendment: it ended the law 5/03 with its amendment 9/14 (čl. 35).",
+    "Source: the canton's gazette on bpkg.gov.ba, whole issue with a text layer. Amendment check (2026-12-25): the text of 12/15 to 15/26 was searched for 'јавном окупљ', 'мирном окупљ', 'javnom okuplj' and 'mirnom okuplj'; no act amends the law. 4/16 and 7/16 are mostly scans without text and were not read. Work programmes from 2019 to 2026 plan a new law, which had not been published to 15/26.",
+    "Corrections: paragraph numbers printed twice ('(2) (2)' in čl. 8, '(5) (5)' in čl. 13) are written once, '1)' of čl. 30 st. (1) is written '(1)', and the title of čl. 16 is closed with a bracket. As printed: the first item of each list has a Latin 'a)'; 'општТина' (čl. 9), 'несматано' (čl. 10), 'одржавња' (čl. 14), 'надзорим', 'постору', 'штитити' (čl. 20, 21); 'људи имовине' (čl. 31 b).",
+    "As printed: čl. 29 applies 'члана 9. став (1), (10) и (11)' to other gatherings, and čl. 9 has four paragraphs: articles 10 and 11 seem meant. čl. 25 applies čl. 10 to 12 and 14 to 23 to public events.",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (17): each is in the recipe's \"joins\" and \"fixes\"."
+  ]
+}

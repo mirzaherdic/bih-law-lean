@@ -288,3 +288,10 @@ Every section of the source records in this directory and the files that hold it
 | Zeničko-dobojski kanton: laws on public gatherings (MH-1977) | `canton-zenicko-dobojski` |
 | Civil procedure and notaries (MH-1981) | `fbih--environment` |
 | Law on obligations (MH-1994) | `fbih--business` |
+| Bosansko-podrinjski kanton: law on public gatherings (MH-2000) | `canton-bosansko-podrinjski--police-and-pay` |
+| Hercegovačko-neretvanski kanton: law on public gatherings (MH-2000) | `canton-hercegovacko-neretvanski` |
+| Kanton 10: laws on public gatherings (MH-2000) | `canton-10--police-and-weapons` |
+| Kanton Sarajevo: law on public gatherings (MH-2000) | `canton-sarajevo--police-and-pay` |
+| Posavski kanton: laws on public gatherings (MH-2000) | `canton-posavski` |
+| Srednjobosanski kanton: laws on public gatherings (MH-2000) | `canton-srednjobosanski` |
+| Zapadnohercegovački kanton: laws on public gatherings (MH-2000) | `canton-zapadnohercegovacki--police` |

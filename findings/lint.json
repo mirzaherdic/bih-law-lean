@@ -4117,5 +4117,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOJavnimPriredbamaUnskoSanskogKantona.lint_00301",
   "found_in": "MH-1977"
+ },
+ {
+  "id": "LINT-00302",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/zakon-o-mirnom-okupljanju",
+  "article": "čl. 33",
+  "quote": "članku 22. stavak (2) i (3) i članku 26. ovog Zakona",
+  "target": "čl. 22 st. 3",
+  "target_act": "canton-posavski/zakon-o-mirnom-okupljanju",
+  "target_article": "čl. 22",
+  "target_paragraph": 3,
+  "evidence": "canton-posavski/zakon-o-mirnom-okupljanju čl. 22 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOMirnomOkupljanju.lint_00302",
+  "found_in": "MH-2000"
+ },
+ {
+  "id": "LINT-00303",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-javnom-okupljanju",
+  "article": "čl. 29",
+  "quote": "člana člana",
+  "target": "'člana' twice",
+  "word": "člana",
+  "paragraph": 1,
+  "offset": 163,
+  "evidence": "'člana člana' in čl. 29, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOJavnomOkupljanju.lint_00303",
+  "found_in": "MH-2000"
  }
 ]

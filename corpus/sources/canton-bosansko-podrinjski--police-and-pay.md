@@ -163,3 +163,14 @@ printed as images only; issues after 15/26.
   '13/25 i 1/26' only. No amending law. Pages that are images were not searched.
 - **Collective acts for the police**: decree 6/22 (MH-1816) and agreement 2/26 (MH-1825). No agreement on the base with the police union was found in the issues.
 - The site answers 406 to the bare User-Agent 'Mozilla/5.0'; the project's fetcher is served.
+
+## Bosansko-podrinjski kanton: law on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: `https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf` (whole issue, text layer).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Закон о јавном окупљању | 11/15 (10. 12. 2015, item 857) | **Ingested**, as published (Serbian, Cyrillic script: the only edition) |
+| Zakon o javnom okupljanju | 5/03, 9/14 | Not ingested: ended by 11/15 čl. 35 |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly: 11/15 is a new law, not an amendment of 5/03. Amendment check (2026-12-25): the text of 12/15 to 15/26; nothing amends it. 4/16 and 7/16 are mostly scans and were not read. The work programmes of 2019 to 2026 plan a new law; none was published to 15/26. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2032).

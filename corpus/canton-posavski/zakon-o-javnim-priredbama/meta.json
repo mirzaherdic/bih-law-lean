@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o javnim priredbama",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 13/24",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx"
+  ],
+  "fetched_at": "2026-12-25T19:04:08Z",
+  "consolidated": false,
+  "articles": 24,
+  "published": {
+    "issue": "13/24",
+    "date": "2024-10-16",
+    "source": "the issue's masthead ('Godina 29 Broj 13 / Orašje, 16. listopada 2024. godine')"
+  },
+  "source_files": {
+    "13/24": {
+      "name": "nn-zp-2024-13.pdf",
+      "sha256": "dc6c5b8ac992136fe82b1dd54d217285ebaedc0a0b0a53696d887272781f66d1"
+    }
+  },
+  "notes": [
+    "As published in 13/24 of 16. 10. 2024 (Broj: 01-02-87/24, adopted 10. 10. 2024; in force on the eighth day after publication, čl. 24). It ended čl. 25 to 31 of the Zakon o javnom okupljanju 2/16 (čl. 23), which the Zakon o mirnom okupljanju of the same issue ended whole.",
+    "Source: the Government's Proton Drive share of the gazette, whole issue 13/24 with a text layer. Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 14/24 to 15/26 were searched for 'okupljanj' and 'javnim priredb'; no act amends the law.",
+    "As printed, compared with the page: čl. 17 st. (2) begins 'troškovima iz stavka' without 'O'; čl. 19 b) cites čl. 14 st. (3) for the duty that stands in st. (4); čl. 18 st. (1) sets one fine for a legal and a natural person. 'osobito opravdani razlozi' (čl. 2 c) is defined and not used. 'o p a s n e' (čl. 20) is written without the spaces.",
+    "The rulebook on the costs of additional security measures that čl. 17 st. (3) calls for was published in 17/24 and is not ingested.",
+    "Text as extracted (scripts/corpus/cantonal_gatherings_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines and labels that the text layer broke, put right by hand (4): each is in the recipe's \"joins\" and \"fixes\"."
+  ]
+}

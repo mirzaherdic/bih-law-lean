@@ -1,0 +1,16 @@
+[
+ {"op": "replace", "by": "13/08 čl. 1", "article": "čl. 7", "paragraph": 3, "expect": "Ako redarsku službu obavljaju",
+  "old": "radnici preduzeća za pružanje zaštitarskih usluga", "new": "čuvari agencija za zaštitu ljudi i imovine"},
+ {"op": "replace", "by": "13/08 čl. 1", "article": "čl. 7", "paragraph": 3, "expect": "Ako redarsku službu obavljaju",
+  "old": "uniformu preduzeća", "new": "uniformu agencije za zaštitu ljudi i imovine", "added": "agencije za zaštitu ljudi i imovine"},
+ {"op": "replace", "by": "13/08 čl. 2", "article": "čl. 17", "paragraph": 1, "expect": "Novčanom kaznom od 100 KM do 500 KM",
+  "old": "KM, ili kaznom zatvora do 60 dana kaznit", "new": "KM, kaznit", "added": ""},
+ {"op": "replace_paragraph", "by": "13/08 čl. 2", "article": "čl. 17", "paragraph": 2, "expect": "Pravno lice za prekršaje iz tačke 1, 2",
+  "text": "Pravno lice za prekršaje iz tačke 1., 2., 3., 4., 6. i 9. kaznit će se novčanom kaznom od 500,00 do 10.000,00 KM, a odgovorno lice u pravnom licu novčanom kaznom od 300,00 do 2.000,00 KM.",
+  "added": "Pravno lice za prekršaje iz tačke 1., 2., 3., 4., 6. i 9. kaznit će se novčanom kaznom od 500,00 do 10.000,00 KM, a odgovorno lice u pravnom licu novčanom kaznom od 300,00 do 2.000,00 KM"},
+ {"op": "replace", "by": "13/08 čl. 2", "article": "čl. 17", "paragraph": 5, "expect": "Novčanom kaznom od 2000 KM kaznit",
+  "old": "od 500 KM ili kaznom zatvora do 60 dana (član.", "new": "od 500 KM (član.", "added": ""},
+ {"op": "delete_article", "by": "13/08 čl. 3", "article": "čl. 20", "expect": "Za prekršaje navedene u članu 17."},
+ {"op": "renumber_article", "by": "13/08 čl. 4", "article": "čl. 21", "to": "čl. 20"},
+ {"op": "renumber_article", "by": "13/08 čl. 4", "article": "čl. 22", "to": "čl. 21"}
+]

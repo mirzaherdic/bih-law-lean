@@ -115,3 +115,15 @@ had downloaded from the Government's free archive (to 10/25).
 - **vladahbz.com**: a bot check again ('One moment, please...'), not worked around.
 - **Internet Archive**, list of the site's PDF files captured since January 2025 (585): no issue of 2025 or 2026. A new folder, `sadrzaj/dokumenti/narodne-novine/<year>/`, was captured in October 2026 with issues of 1996 to 2020 only. The archive answers now and then.
 - **To obtain**: 3/25 (item 89) and the issue with the agreement for 2025, 2/26, and the one with the agreement on 490 KM (August 2026 or later).
+
+## Kanton 10: laws on public gatherings (MH-2000)
+
+Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: the gazette pages that the Cantonal Court in Livno posts in its list of cantonal laws, `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139` (mirno okupljanje) and `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137` (javne priredbe), with a text layer; the forms in the annexes are pictures, transcribed in `scripts/corpus/transcribed/`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o mirnom okupljanju | 5/24 (9. 7. 2024, pp. 349–357) | **Ingested**, as published |
+| Zakon o javnim priredbama | 5/24 (pp. 358–364) | **Ingested**, as published |
+| Zakon o javnom okupljanju | 8/14 | Not ingested: ended by Zakon o mirnom okupljanju čl. 33 |
+
+Amendment check (2026-12-25): the court's list, which has laws up to 12/26, names no later act. The gazette's issues are not free online and were not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-2031).
