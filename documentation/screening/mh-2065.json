@@ -1,0 +1,121 @@
+{
+ "issue": "MH-2065",
+ "kind": "sweep",
+ "title": "Find candidates: Srednjobosanski kanton decision on the commission for appeals in administrative matters (7/26), within itself, against the FBiH laws on administrative procedure and on administrative bodies, and against the canton's laws on appeals",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje",
+   "fingerprint": "6836d1013ff58c6ff2199a3ed619f125b2640fec96241ab3f2179bac4cb1d136",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–11 (all)"
+    ],
+    "note": "Read whole, within itself, against the ZUP (čl. 78, 200, 209, 221 to 240), the ZOOU (čl. 16, 47 to 55, 112, 126), the FBiH civil service law čl. 19, the budget execution law for 2026 and every provision with 'žalb' or 'priziv' in the canton's acts in corpus/. Pairs dropped with reasons in the leads file. Not concluded: whether a Government decision may name the appeal body where ZUP čl. 224 st. 1 wants a cantonal law; that depends on the Zakon o Vladi (5/03, 14/03), which has no official text online.",
+    "evidence": [
+     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 8 st. 2–4"
+    ],
+    "note": "Fees and their payer against the Uredba on working bodies (4/26), not in corpus/; also čl. 21 st. 10 of the budget execution law for 2026, which refers to the Government's rules on such fees.",
+    "issue": "MH-2073",
+    "evidence": [
+     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 11"
+    ],
+    "note": "Entry into force on the day of adoption, before publication, against čl. 34 of the canton's Constitution, not in corpus/.",
+    "issue": "MH-2074",
+    "evidence": [
+     "documentation/leads/mh-2065-sbk-appeals-commission.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "One rule sorts cases (čl. 1: which body decided, under whose law); no second rule of the act sorts the same ones. The rules of other acts on the appeal body were compared by reading, under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The numbers (three members, four years, more than five years of experience, 100 and 45 KM a case, 30 days) each stand alone: no two provisions of the act measure the same thing. The fees against the Uredba 4/26 are deferred under semantic (MH-2073)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–11 (all)"
+    ],
+    "note": "Conditions read for čl. 1, 2 st. 3 and 4, 7 and 8: each can be met; those of čl. 2 st. 4 hold together."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 3",
+     "čl. 5–9"
+    ],
+    "note": "The one time limit, čl. 9 (rules of procedure within 30 days of adoption), can be met: the Commission can be appointed on the day of adoption."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No definitions; definitions.py finds three short names ('u daljnjem tekstu') and no definition."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1",
+     "čl. 7",
+     "čl. 8 st. 4"
+    ],
+    "note": "The express domain is čl. 1, appeals against cantonal first-instance decisions under cantonal law: the Commission decides them. No payer is named for the secretary or for a member from outside the cantonal bodies, and no deputy where the president chose none; the act does not say that it governs those matters, so this is no gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 9–11"
+    ],
+    "note": "One version. The 2003 decision ends when this one enters into force (čl. 10), so the two do not overlap. No transitional clause for pending appeals; both decisions set up the same Commission. The date of entry into force against the canton's Constitution: semantic, MH-2074."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -317,3 +317,6 @@ Act: `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno
 - **Not for decisions under federal law**: those go to the federal body (FBiH law on administrative procedure čl. 224 st. 4).
 - **Before 21 May 2026** the decision of 2003 set up the same Commission (čl. 10).
 - **It is a Government decision.** The FBiH law (čl. 224 st. 1) wants the body 'određen zakonom kantona'; the cantonal law it rests on, Zakon o Vladi čl. 17 st. 1 tač. g), was not read.
+- **Norms (MH-2065)**: 22, every paragraph linked. Fees per completed case are `fee_km_per_case`. Unnumbered paragraphs are further norms on the article (`#cl-7`, `#cl-7.2`).
+- **Inspectors of the Kantonalna uprava za inspekcijske poslove** have no minister, so ZOOU čl. 126 st. 2 tač. 2 names nobody for them; where no special law does, the Commission hears the appeal.
+- **What was compared, and what waits** for the Uredba 4/26 (MH-2073) and the canton's Constitution (MH-2074): `documentation/leads/mh-2065-sbk-appeals-commission.md`.
