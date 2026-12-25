@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2532",
+  "title": "Annual leave of a ŽZH police officer who asks to use it in three parts: a right to 'više dijelova' (ŽZH police collective agreement 20/24 čl. 18 st. 3) vs whole or in two parts (ŽZH Zakon o policijskim službenicima čl. 101 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 18 st. 3",
+      "quote": "Djelatnik ima pravo na korištenje godišnjeg odmora u pravilu jednokratno ili u više dijelova"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 101 st. 4",
+      "quote": "Policijski službenik može iskoristiti svoj godišnji odmor u cjelini ili u dva dijela."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 97",
+      "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1871. Addressee: the police body, which makes the plan of leave. The two texts share the rest: the first part of at least 12 working days in the calendar year, the remainder by 30 June of the next. Witness: an officer with 24 days asks for 12 in July, six in November and six in February: the agreement gives a right to it, the law knows two parts only. FBiH Zakon o radu čl. 50 st. 1 also has two parts, and st. 4 one single day at the worker's choice, which the agreement repeats in čl. 18 st. (4). Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) 'može … u dva dijela' may give the officer a choice and not forbid the employer to agree to more parts, the main doubt; (2) 'više dijelova' may be read as 'two' in the light of the words that follow ('prvi dio', 'a ostatak').",
+  "found_in": "MH-1871",
+  "found_at": "2026-12-25"
+}

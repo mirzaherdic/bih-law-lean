@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2527",
+  "title": "Transfer of a ŽZH police officer to a place more than 60 km from home without consent: forbidden (ŽZH police collective agreement 20/24 čl. 47 st. 1) vs allowed by the commissioner's order for up to a year (ŽZH Zakon o policijskim službenicima čl. 64 st. 2 item b, 3, 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 47 st. 1",
+      "quote": "Djelatnik može biti premješten na mjesto rada udaljeno više od 60 km od mjesta stanovanja samo uz dragovoljni pristanak."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 64 st. 2",
+      "quote": "Premještaj na drugu lokaciju iz stavka 1. ovoga članka koji je 60 ili više kilometara udaljen od njegovog sadašnjeg radnog mjesta može se izvršiti:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 64 st. 3",
+      "quote": "Zapovijed o internom premještaju može donijeti samo policijski komesar kada je to u interesu policijskog tijela"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 64 st. 6",
+      "quote": "Policijski službenik dužan je postupiti sukladno zapovijedi o internom premještaju."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "article": "čl. 97",
+      "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1871. Addressee: the police commissioner. The law regulates the transfer to a distant location by itself: first a volunteer from the internal vacancy notice, and if there is none, an order that the officer must obey, for at most one year, once. The agreement forbids such a transfer without the officer's consent. The two measure from different points: the law from the present workplace, the agreement from the home. Witness: an officer who lives where they work is ordered to a location 65 km away after nobody answered the notice, and refuses: the law makes the order lawful and binding, the agreement forbids the transfer. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) the employer may bind itself not to use a power, and then the commissioner who asks for consent meets both; the clash is between a permission and a prohibition, not two duties; but čl. 64 st. 6 binds the officer to the order; (2) the canton is small, and a distance above 60 km between two of its posts may be rare; the law itself provides for 60 km or more, and čl. 18 of the pay law 14/26 pays for it; (3) from less than 60 km from the present workplace the law has no special rule and st. 1 alone applies.",
+  "found_in": "MH-1871",
+  "found_at": "2026-12-25"
+}

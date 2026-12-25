@@ -132850,5 +132850,575 @@
       ],
       "not_discretion": "the law promises a severance pay set by law; nothing lets the employer set the amount"
     }
+  },
+  {
+    "id": "BIH-2521",
+    "title": "Seniority increase of a ŽZH police officer's salary before 1 June 2026: 0,5% for each started year, increased-duration service included (ŽZH police collective agreement 20/24 čl. 30) vs 0,5% for each full year of service (ŽZH Zakon o policijskim službenicima čl. 86 item 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 30 st. 1",
+        "quote": "za 0,5% za svaku započetu godinu radnog staža djelatnika, do maksimalno 20%."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 30 st. 2",
+        "quote": "Djelatnicima ministarstva u minuli rad uračunava se i ostvareni beneficirani radni staž."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 86 st. 1 tač. 2",
+        "quote": "plaća se uvećava za 0,5% za svaku punu godinu radnoga staža, s tim da ukupno povećanje ne može biti veće od 20%."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-1543 (Kanton Sarajevo, certified) and BIH-2441 (BPK). Addressee: the ministry and its police body, which calculate and pay the salary. The rate and the ceiling are the same; the years counted differ twice: started against full years, and increased-duration service, which the agreement counts and the law's item 2 does not mention (12 months on duty are 16 months of insurance service, čl. 104 of the law). Witness: an officer with exactly ten years and three months of work, none of it on police duty before and none counted with increase: 11 started years, 5,5%, against 10 full years, 5%. With ten years on police duty the difference grows: 13 years and 4 months, 14 started years, 7% against 5%. One salary is paid. They agree when both reach 20%. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. The pay articles of the police officials law ended for the police on 1. 6. 2026 where 14/26 regulates them otherwise (its čl. 35 item a), 37), so this pair concerns pay earned from 11. 9. 2024 to 31. 5. 2026. Doubts: (1) the law's 0,5% may be read as a minimum, but it is written as the amount and with a ceiling; (2) 'radni staž' in the law may itself take in increased duration; the first witness does not depend on it.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2522",
+    "title": "Seniority increase of a ŽZH police officer's salary: 0,5% for each started year, increased-duration service included (ŽZH police collective agreement 20/24 čl. 30) vs 0,5% for each full year of service, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 7 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 30 st. 1",
+        "quote": "za 0,5% za svaku započetu godinu radnog staža djelatnika, do maksimalno 20%."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 30 st. 2",
+        "quote": "Djelatnicima ministarstva u minuli rad uračunava se i ostvareni beneficirani radni staž."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+        "article": "čl. 31 st. 1",
+        "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+        "article": "čl. 7 st. 3",
+        "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-1542 (Kanton Sarajevo), BIH-2413 (USK) and BIH-2442 (BPK); BIH-1744 is the same clash of the canton's own pay law from 1. 6. 2026. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, as the act's corpus notes report it: a frame of principles). Addressee: the canton, whose Government signed the agreement and pays the increase. Witness: an officer with ten years and three months of ordinary service: 5,5% against 5%; with exactly ten years on police duty, counted 16 months for 12 (čl. 104 of the canton's police officials law), 7% against 5%. One salary is paid. Priority: the agreement is younger (2024) but a lower act of the canton; no clause of either decides. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) 'kantonalni propis' may not take in a collective agreement; (2) 'usklađen' may ask only for the same elements and leave the way of counting to the canton; (3) the 0,5% may be read as a minimum.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2523",
+    "title": "One hour of daytime overtime of a ŽZH police officer before 1 June 2026: an increase of 40% (ŽZH police collective agreement 20/24 čl. 33 st. 1 item f) vs 30% between 7 and 22 hours (ŽZH Zakon o policijskim službenicima čl. 90 item b)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 33 st. 1 tač. f",
+        "quote": "40% za prekovremeni rad"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 90 tač. b",
+        "quote": "30% ukoliko je prekovremeni rad bio u razdoblju između 7,00 sati i 22,00 sata."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-1546 (Kanton Sarajevo, certified). Addressee: the ministry, which calculates and pays overtime. Both raise the same 'osnovna plaća'. Witness: one hour of overtime from 15 to 16 on a working day, with no other ground of increase: 40% against 30%. Between 22 and 7 the two rates are the same (40%, čl. 90 item a). Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. The pay articles of the police officials law ended for the police on 1. 6. 2026 where 14/26 regulates them otherwise (its čl. 35 item a), 37), so this pair concerns pay earned from 11. 9. 2024 to 31. 5. 2026. From 1. 6. 2026 the pay law 14/26 čl. 17 st. (1) leaves the rate to a decree or the collective agreement, so there is no clash after that day. Doubt: the law's rate may be read as a minimum; it is written as a fixed amount for each of two parts of the day.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2524",
+    "title": "Overtime of a ŽZH police officer beyond 16 hours in a month: free time instead of pay (ŽZH police collective agreement 20/24 čl. 35 st. 4) vs an increased basic salary for overtime (ŽZH Zakon o policijskim službenicima čl. 90)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 35 st. 4",
+        "quote": "a preko 16 sati djelatniku se daje slobodno vrijeme sukladno stavku (2) ovog članka u roku od 14 dana."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 35 st. 2",
+        "quote": "Umjesto uvećanja osnovne plaće po osnovi prekovremenog rada, djelatnik može koristiti slobodno vrijeme"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 90",
+        "quote": "Osnovna plaća policijskoga službenika koji radi prekovremeno uvećat će se za:"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Addressee: the ministry. The law raises the salary of an officer who works overtime, without a limit of hours; the agreement pays the first 16 hours of a month and gives free time (1:1,5, within 14 days) for the rest, whatever the officer wishes. Witness: an officer who works 20 hours of overtime in a month (allowed: up to 20 a week, čl. 100 st. 2 of the law) and asks to be paid for all: the law gives pay for 20 hours, the agreement for 16 and free time for four. Here the agreement gives less money than the law, so its most favourable clause does not support it either. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. The pay articles of the police officials law ended for the police on 1. 6. 2026 where 14/26 regulates them otherwise (its čl. 35 item a), 37), so this pair concerns pay earned from 11. 9. 2024 to 31. 5. 2026. From 1. 6. 2026 the pay law 14/26 čl. 17 st. (1) gives 'pravo na naknadu osnovne plaće … uvećanu' for overtime and leaves only the percentage to the agreement, so the clash goes on in other words. Doubts: (1) both can be met by paying the increase and giving free time as well, but čl. 35 st. (2) says 'umjesto'; (2) čl. 99 st. 5 of the law allows free hours instead of money for work in special conditions, which its st. 2 lists without overtime; (3) 'daje se slobodno vrijeme' may be read as at the officer's choice, by the reference to st. (2) ('može koristiti').",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2525",
+    "title": "Paid leave of a ŽZH police officer on the death of a member of the immediate family: up to seven working days, seven in a calendar year in all (ŽZH police collective agreement 20/24 čl. 22 st. 1, 7) vs up to three, five in a year in all (ŽZH Zakon o policijskim službenicima čl. 102 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 22 st. 1 tač. a",
+        "quote": "Smrt člana uže obitelji ili člana kućanstva, do 7 radnih dana"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 22 st. 7",
+        "quote": "u jednoj kalendarskoj godini ne može preći 7 (sedam) dana, osim iz slučaja iz stavka (5)."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 102 st. 1",
+        "quote": "Policijski službenik ima pravo na plaćeni dopust do pet radnih dana u jednoj kalendarskoj godini u sljedećim slučajevima:"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 102 st. 1",
+        "quote": "smrt člana uže obitelji: do tri radna dana;"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-2445 (BPK). Addressee: the police commissioner, who approves paid leave (čl. 102 st. 3 of the law). Witness: an officer whose parent dies, who has used no paid leave that year and asks for seven working days: the agreement gives a right to them, the law to three. The other cases differ the same way: birth of a child five days against three, death of another relative two against one. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Paid leave is not among the pay provisions 14/26 replaces, so čl. 102 applies after 1. 6. 2026 too. Doubts: (1) 'do' may measure what the officer can demand by law and not forbid giving more; the figures are worded as upper limits for the calendar year; (2) FBiH Zakon o radu čl. 53 st. 1 has up to seven days for the same event, and the agreement follows it; by čl. 97 that law too gives way to the police law.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2526",
+    "title": "Paid leave of an employee of the ŽZH interior ministry who has used seven days in the year and then gives blood: approved 'neovisno od stavka (1)' (ŽZH police collective agreement 20/24 čl. 22 st. 4) vs at most seven days a year under all the previous paragraphs (ŽZH police collective agreement 20/24 čl. 22 st. 7)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 22 st. 4",
+        "quote": "plaćeni dopust u sljedećim slučajevima neovisno od stavka (1) ovog članka:"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 22 st. 4 tač. b",
+        "quote": "po svakom darivanju krvi 2 slijedeća radna dana"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 22 st. 7",
+        "quote": "Ukupan zbroj dana plaćenog dopusta iz prethodnih stavaka, u jednoj kalendarskoj godini ne može preći 7 (sedam) dana, osim iz slučaja iz stavka (5)."
+      }
+    ],
+    "explanation": "Found in MH-1871. Compare BIH-2431 (Posavski kanton). Addressee: the ministry, which decides on the request. Witness: an employee who used seven days on the death of a parent (st. (1) item a) gives blood in the autumn and asks in writing for two days: st. (4) says the leave will be approved, whatever was used under st. (1), and for every donation; st. (7) counts st. (4) among the 'prethodni stavci' and excepts only st. (5). The same holds for the five days for a professional examination and for the leave of st. (6) for school examinations. Priority: one act, one date; st. (7) names the only exception, so it can be read as the closing rule that limits all the others, and then 'neovisno od stavka (1)' says only that the ground is another one. That reading is the main doubt. Against it: st. (1) item a) alone reaches seven days, and three donations with six days after a professional examination pass the limit without st. (1), so 'po svakom' would often be empty. FBiH Zakon o radu čl. 53 st. 4 gives at least one day for every donation without a yearly limit, so for that day the law helps the employee whichever paragraph wins. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. ",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2527",
+    "title": "Transfer of a ŽZH police officer to a place more than 60 km from home without consent: forbidden (ŽZH police collective agreement 20/24 čl. 47 st. 1) vs allowed by the commissioner's order for up to a year (ŽZH Zakon o policijskim službenicima čl. 64 st. 2 item b, 3, 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 47 st. 1",
+        "quote": "Djelatnik može biti premješten na mjesto rada udaljeno više od 60 km od mjesta stanovanja samo uz dragovoljni pristanak."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 64 st. 2",
+        "quote": "Premještaj na drugu lokaciju iz stavka 1. ovoga članka koji je 60 ili više kilometara udaljen od njegovog sadašnjeg radnog mjesta može se izvršiti:"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 64 st. 3",
+        "quote": "Zapovijed o internom premještaju može donijeti samo policijski komesar kada je to u interesu policijskog tijela"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 64 st. 6",
+        "quote": "Policijski službenik dužan je postupiti sukladno zapovijedi o internom premještaju."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Addressee: the police commissioner. The law regulates the transfer to a distant location by itself: first a volunteer from the internal vacancy notice, and if there is none, an order that the officer must obey, for at most one year, once. The agreement forbids such a transfer without the officer's consent. The two measure from different points: the law from the present workplace, the agreement from the home. Witness: an officer who lives where they work is ordered to a location 65 km away after nobody answered the notice, and refuses: the law makes the order lawful and binding, the agreement forbids the transfer. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) the employer may bind itself not to use a power, and then the commissioner who asks for consent meets both; the clash is between a permission and a prohibition, not two duties; but čl. 64 st. 6 binds the officer to the order; (2) the canton is small, and a distance above 60 km between two of its posts may be rare; the law itself provides for 60 km or more, and čl. 18 of the pay law 14/26 pays for it; (3) from less than 60 km from the present workplace the law has no special rule and st. 1 alone applies.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2528",
+    "title": "Transfer of a ŽZH police officer who holds a union office to another post during the mandate: only at the officer's own request (ŽZH police collective agreement 20/24 čl. 55 st. 4, 56 items b, d) vs allowed without consent (ŽZH Zakon o policijskim službenicima čl. 64 st. 1, 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 55 st. 4",
+        "quote": "niti mu se tijekom mandata može mijenjati pozicija i radno mjesto te mjesto obavljanja službe prije preuzimanja mandata u Sindikatu, osim na vlastiti zahtjev."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 56 tač. b",
+        "quote": "Izvršiti premještaj na druge poslove bez njegove suglasnosti"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 64 st. 1",
+        "quote": "Policijski službenik može biti premješten na drugo radno mjesto za koje je predviđen isti čin unutar policijskog tijela."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 64 st. 6",
+        "quote": "Policijski službenik dužan je postupiti sukladno zapovijedi o internom premještaju."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-2449 (BPK). Addressee: the police commissioner. Witness: an officer who presides over the union branch is needed at a vacant post of the same rank in the same building and refuses: the law allows the transfer, the agreement forbids it during the mandate and, without the consent of the officer and the union, for two years after it. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) the law speaks of all police officers and does not mention union officers, so their protection may be a matter it does not regulate, for which čl. 97 lets the agreement in; this is the main doubt; (2) 'zbog obavljanja sindikalne aktivnosti' in both articles may limit the ban to transfers made because of union work, and then a transfer for the needs of the service is free; in čl. 55 st. (4) the words stand before the first part of the sentence only; (3) the employer may bind itself not to use a power.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2529",
+    "title": "Probation of a ŽZH police officer who was absent with good reason: prolonged by the days of absence (ŽZH police collective agreement 20/24 čl. 8 st. 2) vs six months in all, unless the law itself provides otherwise (ŽZH Zakon o policijskim službenicima čl. 63 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 8 st. 2",
+        "quote": "trajanje probnog rada se produžuje na onoliko dana koliko je bio opravdano odsutan."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 63 st. 1",
+        "quote": "koje ukupno traje 6 mjeseci, osim ako nije drugačije određeno ovim Zakonom."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Twin of BIH-2451 (BPK). Addressee: the police body, which at the end of probation confirms or dismisses the officer on the assessment (čl. 63 st. 3). Witness: an officer who takes up duty on 1 March 2025 and is on sick leave for 30 days in May: by the law probation ends after six months, at the end of August, and the assessment is due; by the agreement it goes on for 30 days, in which the officer can still be dismissed for 'ne zadovoljava'. The law keeps the exceptions for itself ('ovim Zakonom'), and no other article of it prolongs probation. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) 'radno razdoblje' may be read as time worked, so that absence does not run; 'ukupno traje 6 mjeseci' speaks for calendar time; (2) čl. 8 st. (1) of the agreement leaves probation to the law, so st. (2) may be meant for the civil servants and employees; its words are 'djelatnik', which čl. 1 defines with police officers.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2530",
+    "title": "Daily rest of an employee of the ŽZH interior ministry in turns or shifts: may be shortened below 12 hours with the union's consent (ŽZH police collective agreement 20/24 čl. 13 st. 3) vs at least 12 hours without a break, which cannot be denied (FBiH Zakon o radu čl. 45 st. 1, 46 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 13 st. 3",
+        "quote": "Iznimno, ustrojbene jedinice ovo vrijeme mogu skratiti ako im to omogućuje bolju efikasnost u radu uz suglasnost Sindikata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 45 st. 1",
+        "quote": "Radnik ima pravo na odmor između dva uzastopna radna dana (dnevni odmor) u trajanju od najmanje 12 sati neprekidno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 46 st. 3",
+        "quote": "Radniku se ne može uskratiti pravo na odmor u toku rada, dnevni odmor i sedmični odmor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 19 st. 1",
+        "quote": "Kolektivnim ugovorom, pravilnikom o radu ili ugovorom o radu ne mogu se utvrditi nepovoljnija prava od prava utvrđenih ovim zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Addressee: the ministry's units, which set the schedule. Witness: a unit in shifts, with the union's consent, sets 10 hours between the end of one shift and the start of the next for all its employees, because it makes work more efficient: the agreement allows it, the Zakon o radu gives each of them 12 hours without a break. The law's only shorter rest is for seasonal work (čl. 45 st. 2: 10 hours). Priority: an agreement may not set less than the law (čl. 19 st. 1) and must accord with it (čl. 141 st. 1), so the law prevails; the lower rule stays in the gazette. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) the police officials law has no rule on daily rest and by čl. 97 applies the canton's own Zakon o radu (11/17, 23/25), which is not in corpus/; it may have an exception for such services; a certify session should read it first; (2) čl. 99 of the police officials law allows work by an extraordinary schedule in special conditions, which may shorten the rest of a police officer in need; but the agreement's ground is efficiency, and it covers civil servants and employees too; (3) 'ovo vrijeme' may be read as the rule 'u pravilu' only, but nothing sets another minimum.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2531",
+    "title": "Severance of a ŽZH police officer dismissed as surplus from 1 June 2026 with up to 15 years of pension service: six average salaries (ŽZH police collective agreement 20/24 čl. 11 st. 1) vs five monthly salaries (ŽZH Zakon o plaćama i naknadama policijskih službenika čl. 19 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 11 st. 1",
+        "quote": "pripada pravo na otpremninu u neto iznosu od šest prosječnih plaća isplaćenih djelatniku u zadnja 3 mjeseca prije prestanka radnog odnosa"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+        "url": "https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf",
+        "article": "čl. 19 st. 1",
+        "quote": "otpušteni policijski službenik koji ima do 15 godina mirovinskog staža ima pravo na otpremninu koja odgovara iznosu plaće što je primio u vrijeme kada je proglašen viškom, obračunate za razdoblje od pet mjeseci."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Addressee: the ministry, which pays one severance. Witness: an officer with ten years of pension service and a steady salary, declared surplus and dismissed in July 2026 without fault: six of the officer's own average salaries by the agreement, and more if six average salaries of the Federation are higher; five by the pay law. Above 15 years as a police officer the law gives ten (čl. 19 st. 2), more than the agreement, and before 1. 6. 2026 the police officials law gave six, nine or twelve (čl. 92), so there is no clash there. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the pay law, which is also later and is about police officers alone; čl. 97 of the police officials law lets agreements in only where that law does not provide otherwise and does not name the pay law. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act, and its čl. 64 st. (3) tells the parties to bring it into line with a new pay law, without changing it by itself. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) čl. 11 speaks of the end of a 'status djelatnika na raspolaganju' and a notice period of three months, which the surplus of police officers (čl. 68 of the police officials law) does not have, so it may be meant for civil servants and employees only; its word is 'djelatnik', which čl. 1 defines with police officers; (2) the text of čl. 19 is the Government's bill; the gazette pages with it were not found (MH-946); (3) the five salaries may be read as a minimum.",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2532",
+    "title": "Annual leave of a ŽZH police officer who asks to use it in three parts: a right to 'više dijelova' (ŽZH police collective agreement 20/24 čl. 18 st. 3) vs whole or in two parts (ŽZH Zakon o policijskim službenicima čl. 101 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor za djelatnike u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 20/24",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 18 st. 3",
+        "quote": "Djelatnik ima pravo na korištenje godišnjeg odmora u pravilu jednokratno ili u više dijelova"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 101 st. 4",
+        "quote": "Policijski službenik može iskoristiti svoj godišnji odmor u cjelini ili u dva dijela."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "article": "čl. 97",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1871. Addressee: the police body, which makes the plan of leave. The two texts share the rest: the first part of at least 12 working days in the calendar year, the remainder by 30 June of the next. Witness: an officer with 24 days asks for 12 in July, six in November and six in February: the agreement gives a right to it, the law knows two parts only. FBiH Zakon o radu čl. 50 st. 1 also has two parts, and st. 4 one single day at the worker's choice, which the agreement repeats in čl. 18 st. (4). Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 97 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. (3) (the most favourable right) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) 'može … u dva dijela' may give the officer a choice and not forbid the employer to agree to more parts, the main doubt; (2) 'više dijelova' may be read as 'two' in the light of the words that follow ('prvi dio', 'a ostatak').",
+    "found_in": "MH-1871",
+    "found_at": "2026-12-25"
   }
 ]

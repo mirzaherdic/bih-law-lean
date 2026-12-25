@@ -208,5 +208,12 @@ Recipe: `scripts/corpus/zzh_pay_base.py`. Searched on 2026-12-25.
 | Uredba o plaćama i drugim oblicima naknada policijskih službenika | 7/08 (item 197) | coefficients 3,8 to 10,0 |
 
 - All four are **ingested**. The amendments of 23/23, 15/24, 24/24 and 6/25 change the bases of schools only.
-- **Read, not ingested**: the decisions 6/10, 10/14, 11/14 and 15/15 (police 256,75 KM from 1. 8. 2010; 248,02 KM from 1. 1. 2014), older than the years compared; the collective agreement of the ministry's employees in 20/24 (item 586): MH-1871.
+- **Read, not ingested**: the decisions 6/10, 10/14, 11/14 and 15/15 (police 256,75 KM from 1. 8. 2010; 248,02 KM from 1. 1. 2014), older than the years compared; the collective agreement of the ministry's employees in 20/24 (item 586) is ingested by MH-1871 (below).
 - **Not reached**: 28/25 and the issues of 2026 (subscribers only). The base from 1. 6. 2026 is in the budget execution law for 2026.
+
+### Collective agreement of the ministry's employees (MH-1871, 2026-12-25)
+
+- **Ingested**: Narodne novine ŽZH 20/24, item 586, pp. 14–25 of the issue's PDF, from the gazette's guest archive with `scripts/corpus/zzh_police_agreement.py` (SHA-256 in `meta.json`).
+- **Amendments**: 21/24 to 27/24 and 1/25 to 27/25 were searched for the agreement's title. None amends it. 4/25 (item 277) names the Government's members of its interpretation commission.
+- **Not reached**: 28/25 and the issues of 2026. A change of May 2026 is known from the press only; look for it when the issues are 365 days old.
+- **Not in `corpus/`**: the canton's Zakon o radu (11/17, 23/25), which ZPS čl. 97 names: MH-1884.

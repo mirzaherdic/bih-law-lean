@@ -205,3 +205,6 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `extension_days_max`, `interval_years`, `interval_years_max`, `report_interval_months`, `report_interval_years`, `validity_years`,
   `period_years`, `period_months_max`, `imprisonment_months_min`, `fine_min_km`, `fine_max_km`.
 
+- Collective agreements of an interior ministry (MH-1871, ŽZH 20/24): the addressee 'djelatnik' is `worker (djelatnik)`, police officers included. Value keys beside the pay keys above: `percent_min_of_average_salary`,
+  `increase_percent_per_year`, `per_service_years`, `overtime_hours_max` and `overtime_hours_above` (hours in a month), `free_minutes_per_overtime_hour`, `amount_km_per_hour`, `amount_max_km_per_week`, `hours_divisor` (meal
+  allowance of turns), `distance_km_above`, `protection_years` (union officers after the mandate).

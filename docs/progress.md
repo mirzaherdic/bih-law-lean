@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1871 · Collective agreement of the ŽZH interior ministry's employees (20/24) ingested (67 articles, 331 norms) and compared with the police laws: 12 candidates (BIH-2521 to 2532); the canton's Zakon o radu is missing (MH-1884)
 - 2026-12-25 · MH-1877 · FBiH Banking Agency's decision on exchange offices ingested (95/13, 103/18 applied; 32 articles, 77 norms); its reports rule found in 89/24 čl. 6 (MH-1882), candidate search filed (MH-1883)
 - 2026-12-25 · MH-1875 · Implementing acts of the FBiH law on foreign exchange (Uredba 91/26, two rulebooks 56/10, rulebook and Odluka 92/26): 455 norms of all 104 articles, every paragraph and item read; candidate search is MH-1876
 - 2026-12-25 · MH-1550 · Duplicate of MH-1551 (same body, filed seconds apart): the Kanton Sarajevo law against 36/99 is already searched, every lead a candidate (BIH-2125 to 2132) or dropped with its reason; nothing searched again, no finding added

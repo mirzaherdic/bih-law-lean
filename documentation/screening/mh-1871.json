@@ -1,0 +1,365 @@
+{
+ "issue": "MH-1871",
+ "kind": "sweep",
+ "title": "Ingest the collective agreement of the ŽZH interior ministry's employees and compare it with the canton's police laws, pay decree and base decisions, the FBiH police pay law and the labour law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+   "fingerprint": "3656645e97b9afc60735c21c83c6458cb04dbed5776ee8c7675f3e26ea7a2c92",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+   "fingerprint": "27ee7e851569bdbe20fa6bc2298cc3b524967402d63dca1338d13c4a6ebc2886",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+   "fingerprint": "0fab27bc084c9fda3c71b8355a53da7bff548387465ee87b67f70bad099f9bd3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+   "fingerprint": "b2fa20e64e73e83ba5bcd2de79f944d1ad3a3dd8df5158fcbbef4c82c19e89e8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+   "fingerprint": "0ec971b89b8f11e9a4def3ce3b589f64e31f7bc72d857813034082944b9a3452",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-strajku",
+   "fingerprint": "26011b9eb2878987e1c418156834090f434410af9b6948edd3bf48cf660b3dcb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 63–71, 84–104, 124 against it",
+     "ŽZH police pay law čl. 1–37 against it",
+     "ŽZH pay decree 7/08 and base decisions 20/24, 11/25 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 1, 19, 36–53, 76, 111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "The agreement read whole against the eight acts. Twelve pairs, one of them within the agreement: seniority against each police law, overtime rate and overtime above 16 hours, paid leave twice, transfer, union officers, probation, daily rest, severance, leave in parts. The rest read and not added, with reasons in the leads file.",
+    "findings": [
+     "BIH-2521",
+     "BIH-2522",
+     "BIH-2523",
+     "BIH-2524",
+     "BIH-2525",
+     "BIH-2526",
+     "BIH-2527",
+     "BIH-2528",
+     "BIH-2529",
+     "BIH-2530",
+     "BIH-2531",
+     "BIH-2532"
+    ],
+    "related": [
+     "BIH-0910",
+     "BIH-1411",
+     "BIH-1542",
+     "BIH-1543",
+     "BIH-1546",
+     "BIH-1547",
+     "BIH-1744",
+     "BIH-2413",
+     "BIH-2414",
+     "BIH-2431",
+     "BIH-2441",
+     "BIH-2442",
+     "BIH-2445",
+     "BIH-2449",
+     "BIH-2451"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "The agreement's rules for civil servants and employees against the canton's laws on them, and the agreement against the canton's Zakon o radu, which is not in corpus/.",
+    "issue": "MH-1884"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH police agreement čl. 28"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "No table by categories: the ranks and coefficients are left to the pay rules (čl. 28)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽZH police agreement čl. 11, 28, 30, 33, 35, 37, 44, 46"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "No table by years. Čl. 35 st. (4) gives two outcomes under one citation, which run.py does not take; read by hand, 'do 16' and 'preko 16' share no hour and leave none out. Čl. 46 names completed years, and item d) stops a second award. Percentages times years, shares of the average salary and hours divided by eight are computed values; those that collide are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 63–71, 84–104, 124 against it",
+     "ŽZH police pay law čl. 1–37 against it",
+     "ŽZH pay decree 7/08 and base decisions 20/24, 11/25 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 1, 19, 36–53, 76, 111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "Every exception, floor and ceiling of the agreement has cases; the weekly ceiling of 105 KM (čl. 37) is reached only at the 88th hour, but reached."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 63–71, 84–104, 124 against it",
+     "ŽZH police pay law čl. 1–37 against it",
+     "ŽZH pay decree 7/08 and base decisions 20/24, 11/25 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 1, 19, 36–53, 76, 111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "No duty that cannot be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 105, 106",
+     "ŽZH police pay law čl. 2"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "Ten definitions in the agreement and the two police laws, none in the agreement; no term twice in one legal order. 'Radno mjesto' (pay law čl. 2 st. 1 b) uses the word itself and is readable.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke corpus/canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke corpus/canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "Paid leave, overtime, on-call duty, increases and awards leave no case of the agreement's own domain without an outcome; what it does not regulate goes to other rules (čl. 3 st. (3))."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 63–71, 84–104, 124 against it",
+     "ŽZH police pay law čl. 1–37 against it",
+     "ŽZH pay decree 7/08 and base decisions 20/24, 11/25 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 1, 19, 36–53, 76, 111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "The agreement runs from 11. 9. 2024 for 24 months and at most 90 days, as Zakon o radu čl. 140 allows; the police law's pay articles ended on 1. 6. 2026 where 14/26 differs. The dates limit BIH-2521, 2523 and 2531 and make no finding. The gazette after 27/25 was not open, so an extension or a new agreement in 2026 is not known."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH police agreement čl. 1–67",
+     "ŽZH police law čl. 63–71, 84–104, 124 against it",
+     "ŽZH police pay law čl. 1–37 against it",
+     "ŽZH pay decree 7/08 and base decisions 20/24, 11/25 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 1, 19, 36–53, 76, 111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1871-zzh-police-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -311,3 +311,12 @@ Acts: `canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-brut
 - **The decree's coefficients are its own** (policajac 3,8, generalni inspektor 10,0): compare base times coefficient, after contributions and tax.
 - **All four have ended for the police** on 1. 6. 2026. A finding on them is about pay of earlier months.
 - **Leads**: `documentation/leads/mh-1862-zzh-police-pay-base.md`.
+
+## Police collective agreement (MH-1871)
+
+Acts: `canton-zapadnohercegovacki/kolektivni-ugovor-za-djelatnike-u-ministarstvu-unutarnjih-poslova-zupanije-zapadnohercegovacke`
+
+- **Who**: 'djelatnik' is every employee of the ministry: police officers, civil servants and employees (čl. 1). The police laws reach the first only.
+- **Until when**: 24 months from 11. 9. 2024 and at most 90 days more, so to about 10. 12. 2026. Look for an extension or a new agreement before citing it for a later day.
+- **Two norms for one paragraph** with two rules (`#cl-35-4` and `.2`: overtime to 16 hours, and above).
+- **Leads**: `documentation/leads/mh-1871-zzh-police-agreement.md`.

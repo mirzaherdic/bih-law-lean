@@ -110,6 +110,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on the police supplement and agreements on the police pay base (MH-1827, Unsko-sanski kanton) | `conventions/internal-affairs.md` |
 | The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) | `conventions/internal-affairs.md` |
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) | `conventions/internal-affairs.md` |
+| Collective agreements of an interior ministry (MH-1871, ŽZH 20/24) | `conventions/internal-affairs.md` |
 | Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o policijskim službenicima Kantona Središnja Bosna 12/06, 1/08, 12/09 with 9/18 and 7/24; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Hercegovačko-neretvanski kanton internal affairs law (MH-206 …) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |

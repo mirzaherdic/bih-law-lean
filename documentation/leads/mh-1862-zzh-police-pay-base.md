@@ -32,7 +32,7 @@ An officer who owes no tax at all would be above it; for a viši inspektor that 
 ## Against the floor (PPL čl. 31 st. 1 with 6 st. 3 and 4)
 
 A policajac: 853,71, 911,39 and 973,09 KM after tax, under 70% of the average net salary in every month of 2024 to 2026 (the lowest is 920,50 KM, February 2024). Neither the decree nor the decisions have a floor. Not a finding, as BIH-1411 was rejected
-on the same pair in Kanton Sarajevo: an act that gives only the multiplication is silent on a floor and forbids nobody to pay more. From 11. 9. 2024 the ministry's collective agreement (20/24 čl. 28 st. (3), not in `corpus/`; MH-1871) has
+on the same pair in Kanton Sarajevo: an act that gives only the multiplication is silent on a floor and forbids nobody to pay more. From 11. 9. 2024 the ministry's collective agreement (20/24 čl. 28 st. (3); `mh-1871-zzh-police-agreement.md`) has
 70% as the lowest pay, and the police pay law 14/26 čl. 6 st. (3) and (4) from 1. 6. 2026.
 
 ## Read and not added
