@@ -24,8 +24,20 @@
       "quote": "Kad organ poštom dobije podnesak za čiji prijem nije nadležan, a poznato mu je koji je organ nadležan za prijem, poslat će podnesak bez odgađanja nadležnom organu, odnosno sudu i o tome će obavijestiti stranku."
     }
   ],
-  "explanation": "Who: a body that opens a letter and finds a submission addressed to another body. The rulebook has it returned to the sender, or sent to the addressee if that costs little; the law has it sent to the competent body at once and the party told. Witness: a municipality receives by post a voluminous appeal addressed to a cantonal ministry, and sending it on would cost considerably: the rulebook then leaves only the return to the sender, the law the sending on. Where the cost is small, sending on meets both. Priority: a cantonal rulebook against a federal law. Doubts: (1) the case needs 'značajni troškovi', an open term, which will seldom be met by one letter; read as a free choice between return and sending on, the rulebook would allow the return in every case, and the pair would be a permission conflict; (2) the law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person: they meet where both are true. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: a body of the canton, a city or a municipality that finds in its post a submission in an administrative matter addressed to another body. The rulebook has it marked and returned to the sender, or sent to the addressee if that does not cost considerably; the law has it sent to the competent body at once, where that body is known, and the party told. Witness: a municipality receives by post an appeal with boxes of plans addressed to the competent cantonal ministry. If the costs of sending it on are considerable, the rulebook leaves only the return, the law only the sending on. Priority: a cantonal rulebook against a federal law; no clause settles the pair. Open term: whether the costs are 'značajni' is for the body to say; a single letter will seldom reach that. Where they are not, sending on to a competent addressee honours both (theorem no_collision_when_cheap). Reading: 'vratiti će se … ili ako to ne iziskuje značajne troškove … dostavit će se' can also be read as a free choice of the return; the rulebook then collides with the law at any cost and without the open term, as a permission against a duty (theorem choice_conflict). The law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person; a submission addressed to the competent body and delivered to a third is both. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1918",
+    "theorem": "BihLaw.Findings.Bih1918.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "značajne troškove",
+      "article": "čl. 43 st. 1",
+      "decided_by": "the body that received the item, under the supervision of the cantonal administrative inspection",
+      "why": "the rulebook gives no amount and no criteria"
+    }
+  ]
 }

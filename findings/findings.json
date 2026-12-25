@@ -102919,18 +102919,40 @@
         "quote": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
       }
     ],
-    "explanation": "Who: a party who hands a submission in an administrative matter to a registry clerk. The rulebook forbids refusal except where the fee is unpaid or too low, and so allows it there; the law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it; under the law it had to be received and the time limit was kept. Priority: law above rulebook, which names the norm to apply but does not settle the pair. Doubts: (1) the permission is read from 'osim ako'; the next sentence has the clerk explain how to put the defect right and make a note, which can be read as not refusing for good; (2) čl. 20 st. 2 of the rulebook sends unpaid submissions to the rules on fees. The federal law on them (Zakon o federalnim upravnim pristojbama i Tarifi federalnih upravnih pristojbi, 6/98, 8/00, 45/10, 43/13, 98/17; read in MH-1395) has no provision that refuses such a submission: the fee is due when it is handed in (čl. 3 st. 1, čl. 4 st. 1 and 3), it is collected by force if the act was done without it (čl. 11), and not paying is a tax misdemeanour (čl. 17a). So for federal bodies the rulebook alone is the source of the refusal. That law covers federal bodies only (čl. 1), while the rulebook also binds cantonal and local ones: of the cantonal fee laws only that of Zapadnohercegovački kanton was read (BIH-1916), and it does refuse (čl. 15 st. 1). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: a party who hands a submission in an administrative matter to a registry clerk. The rulebook forbids refusal except where the fee is unpaid or too low, and so allows it there; the law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards (čl. 67 st. 1). Witness: on the last day for an appeal a party hands it in at a federal body without the fee and the clerk explains the defect, makes a note and refuses it; under the law it had to be received. Priority: law above rulebook, which names the norm to apply but does not settle the pair. Reading (MH-1397): 'ne smije odbiti …, osim ako' is read as leave to refuse. Čl. 12 st. 1 of the rulebook supports this: for every other formal defect the submission is received if the party insists, and čl. 11 st. 7 has no such sentence. If the clause only ended the rulebook's own ban and allowed nothing, nothing would collide (theorem no_collision_if_silent). Čl. 20 st. 2 sends unpaid submissions to the rules on fees. The federal law on them (Zakon o federalnim upravnim pristojbama i Tarifi federalnih upravnih pristojbi, 6/98, 8/00, 45/10, 43/13, 98/17) refuses no submission: the fee is due when it is handed in (čl. 3 st. 1, čl. 4 st. 1 and 3), is collected by force if the act was done without it (čl. 11), and not paying is a tax misdemeanour (čl. 17a). So for federal bodies the rulebook alone is the source of the refusal. That law covers federal bodies only (čl. 1), while the rulebook also binds cantonal and local ones; of the cantonal fee laws only that of Zapadnohercegovački kanton was read (BIH-1916), and it does refuse (čl. 15 st. 1). Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1915",
+      "theorem": "BihLaw.Findings.Bih1915.conflict"
+    }
   },
   {
     "id": "BIH-1916",
-    "title": "Submission handed in without the administrative fee in Zapadnohercegovački kanton: may be refused (Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)",
-    "kind": "permission_conflict",
+    "title": "Submission handed in without the administrative fee in Zapadnohercegovački kanton: not received from the party (Zakon o upravnim pristojbama čl. 15 st. 1; Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)",
+    "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "severity": "high",
     "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o upravnim pristojbama s Tarifom upravnih pristojbi Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/14, 25/19, 29/21, 23/25",
+        "article": "čl. 15 st. 1",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-upr.prist.-8-14_25-19_29-21_23-25.pdf",
+        "quote": "Podnesci i drugi spisi za koje nije plaćena pristojba, ili nije plaćena u dostatnom iznosu, ne primaju se neposredno od stranke, dok stranka ne podnese podnesak za koji je plaćena dostatna pristojba."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 65 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
+      },
       {
         "jurisdiction": "canton:Zapadnohercegovački",
         "rank": "bylaw",
@@ -102945,24 +102967,19 @@
         "rank": "law",
         "act": "Zakon o upravnom postupku",
         "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
-        "article": "čl. 65 st. 1",
-        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
-        "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "law",
-        "act": "Zakon o upravnom postupku",
-        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
         "article": "čl. 67 st. 1",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
       }
     ],
-    "explanation": "Who: a party who hands a submission in an administrative matter to a body of the canton, a city or a municipality, which decides under the federal Zakon o upravnom postupku. The cantonal rulebook allows refusal where the fee is not paid; the law has the competent body receive the submission, without an exception for the fee. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it. Priority: a cantonal rulebook against a federal law. Doubts: (1) the permission is read from 'osim ako', and st. 2 has the clerk act under čl. 36 st. 2, which speaks of explaining the defect; (2) for cantonal bodies the source of the refusal is a cantonal law: Zakon o upravnim pristojbama s Tarifom (Narodne novine ŽZH 8/14, 25/19, 29/21, 23/25; read in MH-1395) čl. 15 st. 1: submissions without a sufficient fee are not received directly from the party until it files one with the fee. One that comes by post is received, with a reminder to pay in five days (st. 2), and the payment counts from the start (st. 3). The certify session should consider citing čl. 15 st. 1 as a norm: the pair is then a cantonal law against a federal law, and čl. 2 of the Zakon o upravnom postupku lets only a special federal law depart from it. Čl. 5 st. 2 of the fee law applies chapter IV of that law to the moment of receipt unless the fee law or a bylaw prescribes otherwise. Čl. 15 does not reach cities and municipalities, which charge under their own rules (čl. 8); for them the rulebook alone was found. The federal law on fees has no refusal. The same pair for the federal rulebook is a separate candidate of this issue. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: a party who hands a submission in an administrative matter to a cantonal body, which decides under the federal Zakon o upravnom postupku. The cantonal law on fees says that a submission without a sufficient fee is not received directly from the party until one with the fee is filed; the federal law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards (čl. 67 st. 1). Witness: on the last day for an appeal a party hands it in at the competent cantonal ministry without the fee; the cantonal law forbids receiving it, the federal law commands it. Priority: a cantonal law against a federal law that binds cantonal bodies (čl. 1 st. 1); a canton may only add rules in accordance with it (čl. 1 st. 2), and only a special federal law may depart from it (čl. 2), so the collision is a defect of the cantonal law and not a special rule. MH-1397 put čl. 15 st. 1 of the fee law first (the candidate cited only the rulebook), which makes the pair one of two duties. The rulebook čl. 29 st. 1 ('ne smije odbiti prijam …, osim ako') allows the same refusal and collides too (theorem rulebook_conflict); it also binds cities and municipalities, which charge under their own rules (fee law čl. 8), not in the corpus. A submission sent by post is received, with a reminder to pay in five days (fee law čl. 15 st. 2), so nothing collides there. Čl. 5 st. 2 of the fee law applies chapter IV of the federal law only to the moment of receipt and only unless the fee law says otherwise; it is not read as giving way in čl. 15. Text: the fee law is 8/14 with 25/19 and 23/25 applied in this project (29/21 changes the tariff only). The same question for the federal rulebook is BIH-1915. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1916",
+      "theorem": "BihLaw.Findings.Bih1916.conflict"
+    }
   },
   {
     "id": "BIH-1917",
@@ -102991,9 +103008,14 @@
       }
     ],
     "explanation": "Who: a body of the canton that receives an electronic submission in an administrative matter. The rulebook takes the moment of the record on the server, the law (61/22) the moment the body sent the confirmation. Witness: a submission signed and sent under the special rules is recorded at 22:00 on 31 March and confirmed on 1 April: handed in on 31 March under the rulebook, on 1 April under the law, and the time for deciding (čl. 216) runs from a different day. The rulebook (1/21) is older than 61/22 and was not adapted. Priority: a cantonal rulebook against a federal law; the law is the later one, but of another order. The federal rulebook čl. 14 st. 1 has both moments, and its last sentence keeps the law's for submissions sent under special rules. Doubts: (1) the rulebook says 'podnijetim' and the law 'dostavljenim', which can be read as two facts, handing in and delivery; (2) for keeping a time limit čl. 64 st. 6 of the law itself takes the moment of receipt in the system, so the difference is in the times that bind the body; (3) an e-mail sent outside the special rules falls only under the rulebook. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1917",
+      "theorem": "BihLaw.Findings.Bih1917.no_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1397): BihLaw.Findings.Bih1917.no_genuine (and compatible). The rulebook fixes when an electronic item is handed in ('smatra se podnijetim': recorded on the server), the law when it is delivered ('smatra se dostavljenim': the confirmation was sent). They are two facts. The law itself keeps them apart: under čl. 64 st. 6 electronic submissions can be handed in ('predati se') at any hour and are in time if the system received them before the period ended, whenever the confirmation goes out, which is the rulebook's moment. The federal rulebook on office work (96/19, 91/23) čl. 14 st. 1 states both moments side by side with the same two words. So a body can record both and honour both. If 'dostavljen' in čl. 64 st. 2 were read as handed in, the two would conflict (one_fact_genuine); the text of čl. 64 st. 6 supports the harmless reading."
   },
   {
     "id": "BIH-1918",
@@ -103021,10 +103043,22 @@
         "quote": "Kad organ poštom dobije podnesak za čiji prijem nije nadležan, a poznato mu je koji je organ nadležan za prijem, poslat će podnesak bez odgađanja nadležnom organu, odnosno sudu i o tome će obavijestiti stranku."
       }
     ],
-    "explanation": "Who: a body that opens a letter and finds a submission addressed to another body. The rulebook has it returned to the sender, or sent to the addressee if that costs little; the law has it sent to the competent body at once and the party told. Witness: a municipality receives by post a voluminous appeal addressed to a cantonal ministry, and sending it on would cost considerably: the rulebook then leaves only the return to the sender, the law the sending on. Where the cost is small, sending on meets both. Priority: a cantonal rulebook against a federal law. Doubts: (1) the case needs 'značajni troškovi', an open term, which will seldom be met by one letter; read as a free choice between return and sending on, the rulebook would allow the return in every case, and the pair would be a permission conflict; (2) the law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person: they meet where both are true. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+    "explanation": "Who: a body of the canton, a city or a municipality that finds in its post a submission in an administrative matter addressed to another body. The rulebook has it marked and returned to the sender, or sent to the addressee if that does not cost considerably; the law has it sent to the competent body at once, where that body is known, and the party told. Witness: a municipality receives by post an appeal with boxes of plans addressed to the competent cantonal ministry. If the costs of sending it on are considerable, the rulebook leaves only the return, the law only the sending on. Priority: a cantonal rulebook against a federal law; no clause settles the pair. Open term: whether the costs are 'značajni' is for the body to say; a single letter will seldom reach that. Where they are not, sending on to a competent addressee honours both (theorem no_collision_when_cheap). Reading: 'vratiti će se … ili ako to ne iziskuje značajne troškove … dostavit će se' can also be read as a free choice of the return; the rulebook then collides with the law at any cost and without the open term, as a permission against a duty (theorem choice_conflict). The law speaks of a submission the body is not competent to receive, the rulebook of one addressed to another person; a submission addressed to the competent body and delivered to a third is both. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
     "status": "candidate",
     "found_in": "MH-1385",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1918",
+      "theorem": "BihLaw.Findings.Bih1918.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "značajne troškove",
+        "article": "čl. 43 st. 1",
+        "decided_by": "the body that received the item, under the supervision of the cantonal administrative inspection",
+        "why": "the rulebook gives no amount and no criteria"
+      }
+    ]
   },
   {
     "id": "BIH-1919",

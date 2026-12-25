@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1397 · BIH-1915, BIH-1916 and BIH-1918 proved (unpaid submissions refused; misdelivered submissions returned), BIH-1917 rejected (handing in and delivery are two facts); cross-check filed
 - 2026-12-25 · MH-1719 · FBiH law on immunity (19/03) searched for candidates: BIH-2288 (the ministry sets the procedure and the court, competence); the rulebook of 1/03 not found on an official site; MH-1723 filed (law on the Constitutional Court of the Federation)
 - 2026-12-25 · MH-1394 · FBiH law on municipal mayors (19/08) searched within itself and against the Izborni zakon BiH, the Constitution, the pay law and the cantonal laws on local self-government; 6 candidates (BIH-2294 to 2299)
 - 2026-12-25 · MH-1396 · BIH-1910 (head's own use of the facsimile: recorded or not) and BIH-1914 (form 15 in two formats) proved; BIH-1911, 1912, 1913 rejected with theorems on the reading followed (electronic books, citizenship codes)

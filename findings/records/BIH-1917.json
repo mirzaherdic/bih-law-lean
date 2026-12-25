@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Who: a body of the canton that receives an electronic submission in an administrative matter. The rulebook takes the moment of the record on the server, the law (61/22) the moment the body sent the confirmation. Witness: a submission signed and sent under the special rules is recorded at 22:00 on 31 March and confirmed on 1 April: handed in on 31 March under the rulebook, on 1 April under the law, and the time for deciding (čl. 216) runs from a different day. The rulebook (1/21) is older than 61/22 and was not adapted. Priority: a cantonal rulebook against a federal law; the law is the later one, but of another order. The federal rulebook čl. 14 st. 1 has both moments, and its last sentence keeps the law's for submissions sent under special rules. Doubts: (1) the rulebook says 'podnijetim' and the law 'dostavljenim', which can be read as two facts, handing in and delivery; (2) for keeping a time limit čl. 64 st. 6 of the law itself takes the moment of receipt in the system, so the difference is in the times that bind the body; (3) an e-mail sent outside the special rules falls only under the rulebook. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1917",
+    "theorem": "BihLaw.Findings.Bih1917.no_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1397): BihLaw.Findings.Bih1917.no_genuine (and compatible). The rulebook fixes when an electronic item is handed in ('smatra se podnijetim': recorded on the server), the law when it is delivered ('smatra se dostavljenim': the confirmation was sent). They are two facts. The law itself keeps them apart: under čl. 64 st. 6 electronic submissions can be handed in ('predati se') at any hour and are in time if the system received them before the period ended, whenever the confirmation goes out, which is the rulebook's moment. The federal rulebook on office work (96/19, 91/23) čl. 14 st. 1 states both moments side by side with the same two words. So a body can record both and honour both. If 'dostavljen' in čl. 64 st. 2 were read as handed in, the two would conflict (one_fact_genuine); the text of čl. 64 st. 6 supports the harmless reading."
 }

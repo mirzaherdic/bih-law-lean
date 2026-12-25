@@ -1,10 +1,28 @@
 {
   "id": "BIH-1916",
-  "title": "Submission handed in without the administrative fee in Zapadnohercegovački kanton: may be refused (Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)",
-  "kind": "permission_conflict",
+  "title": "Submission handed in without the administrative fee in Zapadnohercegovački kanton: not received from the party (Zakon o upravnim pristojbama čl. 15 st. 1; Pravilnik o uredskom poslovanju čl. 29 st. 1) vs the competent body must receive a submission handed to it (FBiH Zakon o upravnom postupku čl. 65 st. 1)",
+  "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "severity": "high",
   "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o upravnim pristojbama s Tarifom upravnih pristojbi Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/14, 25/19, 29/21, 23/25",
+      "article": "čl. 15 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-upr.prist.-8-14_25-19_29-21_23-25.pdf",
+      "quote": "Podnesci i drugi spisi za koje nije plaćena pristojba, ili nije plaćena u dostatnom iznosu, ne primaju se neposredno od stranke, dok stranka ne podnese podnesak za koji je plaćena dostatna pristojba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 65 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
+    },
     {
       "jurisdiction": "canton:Zapadnohercegovački",
       "rank": "bylaw",
@@ -19,22 +37,17 @@
       "rank": "law",
       "act": "Zakon o upravnom postupku",
       "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
-      "article": "čl. 65 st. 1",
-      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
-      "quote": "Organ koji je nadležan za prijem podneska, odnosno usmenog priopćenja, dužan je primiti podnesak koji mu se predaje"
-    },
-    {
-      "jurisdiction": "fbih",
-      "rank": "law",
-      "act": "Zakon o upravnom postupku",
-      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
       "article": "čl. 67 st. 1",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
     }
   ],
-  "explanation": "Who: a party who hands a submission in an administrative matter to a body of the canton, a city or a municipality, which decides under the federal Zakon o upravnom postupku. The cantonal rulebook allows refusal where the fee is not paid; the law has the competent body receive the submission, without an exception for the fee. Witness: on the last day for an appeal a party hands it in without the fee and the clerk refuses it. Priority: a cantonal rulebook against a federal law. Doubts: (1) the permission is read from 'osim ako', and st. 2 has the clerk act under čl. 36 st. 2, which speaks of explaining the defect; (2) for cantonal bodies the source of the refusal is a cantonal law: Zakon o upravnim pristojbama s Tarifom (Narodne novine ŽZH 8/14, 25/19, 29/21, 23/25; read in MH-1395) čl. 15 st. 1: submissions without a sufficient fee are not received directly from the party until it files one with the fee. One that comes by post is received, with a reminder to pay in five days (st. 2), and the payment counts from the start (st. 3). The certify session should consider citing čl. 15 st. 1 as a norm: the pair is then a cantonal law against a federal law, and čl. 2 of the Zakon o upravnom postupku lets only a special federal law depart from it. Čl. 5 st. 2 of the fee law applies chapter IV of that law to the moment of receipt unless the fee law or a bylaw prescribes otherwise. Čl. 15 does not reach cities and municipalities, which charge under their own rules (čl. 8); for them the rulebook alone was found. The federal law on fees has no refusal. The same pair for the federal rulebook is a separate candidate of this issue. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: a party who hands a submission in an administrative matter to a cantonal body, which decides under the federal Zakon o upravnom postupku. The cantonal law on fees says that a submission without a sufficient fee is not received directly from the party until one with the fee is filed; the federal law has the competent body receive the submission, without an exception for the fee, and has defects put right afterwards (čl. 67 st. 1). Witness: on the last day for an appeal a party hands it in at the competent cantonal ministry without the fee; the cantonal law forbids receiving it, the federal law commands it. Priority: a cantonal law against a federal law that binds cantonal bodies (čl. 1 st. 1); a canton may only add rules in accordance with it (čl. 1 st. 2), and only a special federal law may depart from it (čl. 2), so the collision is a defect of the cantonal law and not a special rule. MH-1397 put čl. 15 st. 1 of the fee law first (the candidate cited only the rulebook), which makes the pair one of two duties. The rulebook čl. 29 st. 1 ('ne smije odbiti prijam …, osim ako') allows the same refusal and collides too (theorem rulebook_conflict); it also binds cities and municipalities, which charge under their own rules (fee law čl. 8), not in the corpus. A submission sent by post is received, with a reminder to pay in five days (fee law čl. 15 st. 2), so nothing collides there. Čl. 5 st. 2 of the fee law applies chapter IV of the federal law only to the moment of receipt and only unless the fee law says otherwise; it is not read as giving way in čl. 15. Text: the fee law is 8/14 with 25/19 and 23/25 applied in this project (29/21 changes the tariff only). The same question for the federal rulebook is BIH-1915. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1916",
+    "theorem": "BihLaw.Findings.Bih1916.conflict"
+  }
 }

@@ -18,9 +18,9 @@ Acts: `corpus/fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-he
 | BIH-1911 | F čl. 7 st. 6 vs 39 st. 1 | Electronic books: 'vode se i' against 'mogu se voditi', both from 91/23 |
 | BIH-1912, 1913 | F čl. 9 st. 3 vs st. 7; Z čl. 24 st. 1 vs 25 st. 2 | Citizenship: its own code against the example of a subgroup of internal affairs |
 | BIH-1914 | Z čl. 98 st. 1 d) vs e) | Form 15 in two formats (schedule `zzh-pup-98`) |
-| BIH-1915, 1916 | F čl. 11 st. 7; Z čl. 29 st. 1 vs ZUP čl. 65 st. 1 | Submission without the fee refused; needs the laws on fees |
-| BIH-1917 | Z čl. 34 st. 3 vs ZUP čl. 64 st. 2 | Moment an electronic submission counts as handed in |
-| BIH-1918 | Z čl. 43 st. 1 vs ZUP čl. 65 st. 4 | Submission sent to the wrong body: returned or sent on |
+| BIH-1915, 1916 | F čl. 11 st. 7; Z čl. 29 st. 1 vs ZUP čl. 65 st. 1 | Submission without the fee refused. MH-1397: both proved; for ŽZH with the canton's fee law čl. 15 st. 1 as the first norm |
+| BIH-1917 | Z čl. 34 st. 3 vs ZUP čl. 64 st. 2 | Moment an electronic submission counts as handed in. MH-1397: rejected, handing in and delivery are two facts (ZUP čl. 64 st. 6) |
+| BIH-1918 | Z čl. 43 st. 1 vs ZUP čl. 65 st. 4 | Submission sent to the wrong body: returned or sent on. MH-1397: proved, if the costs of sending on are 'značajni' |
 | BIH-1919 | F čl. 51 st. 7 vs Z čl. 65 st. 2 | Seal and the name of the function |
 | BIH-1920, 1921 | F čl. 26 st. 3 vs Z čl. 43 | Wrongly delivered item: where it goes; whether it is entered in the dispatch books |
 | BIH-1922 | F čl. 40 st. 3 e) vs Z čl. 53 st. 6 | Colour of the cover of a secret file |
