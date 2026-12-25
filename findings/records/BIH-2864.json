@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2864",
+  "title": "Compensation for a slaughtered animal whose meat is still usable: the full market price (FBiH Zakon o veterinarstvu čl. 46 st. 1), or the market value less the usable part (state Zakon o veterinarstvu u BiH čl. 47 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 46 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "držalac životinje, odnosno vlasnik predmeta, ima pravo na naknadu u visini tržišne cijene na dan izvršenja mjere"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 47 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Ako je ubijena, odnosno zaklana životinja ili uništeni, odnosno oštećeni predmet, odnosno sirovina u cijelosti ili djelimično još upotrebljiva, nadoknada se smanjuje za vrijednost još upotrebljivog dijela."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a cow worth 3.000 KM is slaughtered by order to stop an infectious disease and its meat, worth 1.000 KM, may be used. The keeper has a right to 3.000 KM by the FBiH law and to 2.000 KM by the state law; the body that decides cannot award both. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. The state law leaves only the procedure and papers to the entities (čl. 47 st. 6), not the amount. Doubts: (1) a keeper who keeps the meat may be said to have received its value already, so that the loss is the same under both; the FBiH law ties the amount to the market price of the animal, not to the loss; (2) the state law covers diseases of list A and specially dangerous ones (čl. 46 st. 1), which the case must be.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2851",
+  "title": "Killing rodents to protect plants: a task of the public plant health service (Zakon o zaštiti zdravlja bilja čl. 60 st. 4 tač. f, čl. 61 st. 1), or of registered veterinary organisations (Zakon o zaštiti i dobrobiti životinja čl. 15 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti zdravlja bilja",
+      "gazette": "Službeni glasnik BiH 23/03",
+      "article": "čl. 60 st. 4 tač. f",
+      "url": "https://web.archive.org/web/20191113065228id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/Zakon-o-za%C5%A1titi-zdravlja-bilja.pdf",
+      "quote": "vršenje dezinfekcije i deratizacije radi zaštite zdravlja bilja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti zdravlja bilja",
+      "gazette": "Službeni glasnik BiH 23/03",
+      "article": "čl. 61 st. 1",
+      "url": "https://web.archive.org/web/20191113065228id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/Zakon-o-za%C5%A1titi-zdravlja-bilja.pdf",
+      "quote": "Aktivnosti javne službe iz oblasti zdravlja bilja vrše javne institucije i druga pravna i fizička lica koja zadovoljavaju propisane uslove"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Uništavanje glodara (deratizaciju) obavljaju za te poslove registrirane i osposobljene veterinarske organizacije"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a plant protection institute that meets the conditions of čl. 61, but is no veterinary organisation, kills rodents in a store of seed. The plant health law gives it that task; the animal welfare law gives rodent control to registered veterinary organisations, and čl. 15 st. 3 treats killing contrary to that article as cruelty, fined under čl. 42 st. 1 tač. g. Priority: one rank; the later law (25/09) is general on rodent control, the earlier (23/03) special on plant health: later general against earlier special, which no rule settles. Doubt: čl. 15 st. 2 does not say 'samo'; read as naming who may do it, not who alone may, it leaves the plant health service its task.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

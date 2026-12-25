@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2845",
+  "title": "Two ranges of fines on a legal person that keeps an animal for the same conduct (state Zakon o zaštiti i dobrobiti životinja): 30 to 10.000 KM (čl. 41) and 200 to 200.000 KM (čl. 42 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 41 tač. b",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 30,00 KM do 10.000,00 KM kaznit će se za prekršaj imalac životinje ako: … obavlja radnje u suprotnosti s članom 4. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 42 st. 1 tač. b",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 200,00 KM do 200.000,00 KM kaznit će se za prekršaj pravno lice ako: … obavlja radnje u suprotnosti s članom 4. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 2 st. 1 tač. e",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "imalac ili vlasnik životinje je fizičko ili pravno lice koje je vlasnik životinje"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a company that owns dogs stages dog fights with them (čl. 4 tač. f). It is an 'imalac životinje' by čl. 2 st. 1 tač. e and a legal person, so both articles fit. A fine of 50.000 KM is allowed by čl. 42 and barred by čl. 41; 100 KM the other way round. The ranges meet from 200 to 10.000 KM. The same double fine is laid down for čl. 3 (tač. a of both articles) and čl. 7 (čl. 41 tač. n, čl. 42 st. 1 tač. s). Priority: neither article sends to the other. Doubt: čl. 42 may be read as the special rule for legal persons (its heading is 'Prekršaj pravnih i fizičkih lica'), which leaves čl. 41 to individuals; against that stands the definition, which names legal persons, and the points that both articles share. BIH-2399 is about the lowest amounts against the Zakon o prekršajima, a different question.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

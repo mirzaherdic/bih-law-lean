@@ -1,0 +1,59 @@
+{
+  "id": "BIH-2854",
+  "title": "'Životinja' and 'životinje' in the state Zakon o veterinarstvu u BiH (čl. 3 tač. 63, 66): the singular leaves out birds, the plural includes them",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 3 tač. 63",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "životinja označava:\na) svako četveronožno biće koje nije sisar;\nb) svakog sisara, osim čovjeka;\nc) ribe, reptile i ljuskare;\nd) ostala hladnokrvna bića bilo koje vrste i pčele koje prave med"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 3 tač. 66",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "životinje označavaju životinje za gajenje, proizvodnju i klanje, i kućne životinje, divljač, gajenu divljač"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 3 tač. 17",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "kućne životinje su psi, domaće mačke, domaće ptice"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 3 tač. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Za divljač se smatraju i divlji sisari i ptice"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). A hen, a parrot or a pheasant has two legs, is no mammal, fish, reptile or crustacean and is not cold-blooded: by tač. 63 it is not a 'životinja'. By tač. 66 with tač. 17 and tač. 5 domestic birds and game birds are 'životinje'. What hangs on it: the duty to report a disease speaks of 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), and so do the certificate (čl. 16 st. 6) and the duties fined by čl. 93 and 94; avian influenza is the plain case. Doubt: singular and plural can be read as one term, defined by tač. 66, with tač. 63 a badly translated list ('četveronožno' for vertebrate); a court would reach birds in that way, but by leaving tač. 63 aside.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "životinja",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Čl. 3 fixes both terms for the whole law ('Pojedinačni termini u ovom zakonu imaju sljedeća značenja'). For a domestic hen tač. 63 says no (two legs, warm-blooded, no mammal, fish, reptile or crustacean) and tač. 66 with tač. 17 says yes; no meaning of the term agrees with both.",
+    "reading": "'Životinja' and 'životinje' are read as the singular and plural of one term, and the list of tač. 63 as complete ('označava', with a closed list a to d). If they are two terms, or tač. 66 completes tač. 63, there is no defect."
+  }
+}

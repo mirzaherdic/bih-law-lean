@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2874",
+  "title": "Fine on a legal person for not reporting an infectious animal disease: 8.000 to 40.000 KM (FBiH Zakon o veterinarstvu čl. 143 st. 1 tač. 14), or 4.350 to 87.000 KM (state Zakon o veterinarstvu u BiH čl. 93 st. 1 tač. 6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 143 st. 1 tač. 14",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Novčanom kaznom u iznosu od 8.000 do 40.000 KM kaznit će se za prekršaj pravno lice ako: … ne prijavi pojavu zarazne bolesti ili pojavu znakova po kojima se može posumnjati da je životinja oboljela ili uginula od zarazne bolesti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 93 st. 1 tač. 6",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 4.350 KM do 87.000 KM kažnjava se za prekršaj pravno lice: … ako postupa u suprotnosti sa članom 12. st. 1. i 2."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "imalac životinje mora o tome odmah, i na propisan način, obavijestiti najbližu veterinarsku organizaciju i nadležni organ na nivou entiteta"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a farm, a legal person, tells nobody of a dead cow with signs of anthrax. One silence breaks čl. 36 st. 1 of the FBiH law and čl. 12 st. 1 of the state law. A fine of 60.000 KM, or of 5.000 KM, is allowed by the state law and barred by the FBiH law; the ranges meet from 8.000 to 40.000 KM. The responsible person: 2.000 to 5.000 KM (čl. 143 st. 2) against 1.740 to 43.000 KM (čl. 93 st. 2). The same holds for other shared duties (carcasses: čl. 144 st. 1 tač. 12, 3.000 to 15.000 KM). Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the two are misdemeanours of two legal orders with their own procedure; no rule says that only one applies, and a court fining within the common part honours both; (2) the state duty is wider (the entity body must be told too), so a keeper who told only the veterinary station breaks the state law alone.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

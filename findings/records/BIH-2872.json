@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2872",
+  "title": "Costs of a repeated examination that turns out in the party's favour: the party (FBiH Zakon o veterinarstvu čl. 131 st. 5), or the authority (state Zakon o veterinarstvu u BiH čl. 32 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 131 st. 5",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Troškove analize i superanalize, nastale u postupku obavljanja veterinarsko - zdravstvenog nadzora, snosi stranka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 32 st. 6",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Troškove ponovnog pregleda snosi nadležni organ entiteta i Brčko Distrikta, ako je rezultat u korist klijenta. U suprotnom, troškove snosi klijent."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an inspector's sample of cheese is found unfit, the producer asks for a second analysis and it shows the cheese is sound. By the FBiH law the producer still pays for it (refusal is an offence, čl. 144 st. 1 tač. 35), by the state law the competent entity body does. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the 'superanaliza' of a laboratory sample and the 'ponovni pregled (superkontrola)' by a commission may be told apart; both are the party's remedy against a finding that food is unfit, and the state finding rests on 'kontrolnih pregleda i drugih ispitivanja' (čl. 32 st. 3), which includes laboratory tests; (2) čl. 32 st. 4 gives no second examination where pathogens were found.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

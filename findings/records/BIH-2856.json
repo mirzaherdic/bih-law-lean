@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2856",
+  "title": "Animal injured in a road accident, curable but unfit to travel on: must be killed at once (Zakon o veterinarstvu u BiH čl. 23 st. 5), euthanasia only when it cannot be cured (Zakon o zaštiti i dobrobiti životinja čl. 14 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 23 st. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Povrijeđene životinje, koje nisu sposobne za daljnji prijevoz, potrebno je odmah usmrtiti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 14 st. 1 tač. a",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Eutanazija životinja može se provesti ako:\na) se životinja ne može izliječiti, a ostanak u životu će joj uzrokovati nepotrebne bolove i patnju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Zabranjeno je životinju bez opravdanog razloga ubiti"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a horse breaks no vital function in an accident but cannot be carried further; it can be cured where it is or in a stable near by. Čl. 23 st. 5 orders it killed at once. Čl. 14 st. 1 of the later law allows euthanasia only in five cases (incurable and suffering, old age, incurable or infectious disease, danger, agony), none of which holds; čl. 3 bans killing without a justified reason, and killing contrary to čl. 14 is fined (čl. 41 tač. i, čl. 42 st. 1 tač. g). Priority: later general against earlier special, which no rule settles. Doubts: (1) the order of čl. 23 st. 5 may itself be the 'justified reason' of čl. 3, but čl. 14 lists its cases; (2) 'nije sposobna za daljnji prijevoz' may be meant only for injuries past cure; the words do not say so, and st. 3 of the same article orders first aid.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

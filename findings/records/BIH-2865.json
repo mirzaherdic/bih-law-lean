@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2865",
+  "title": "Costs of preventive vaccination and diagnostic tests of animals: the keeper shares them (FBiH Zakon o veterinarstvu čl. 120, čl. 12 st. 3), the keeper does not bear them (state Zakon o veterinarstvu u BiH čl. 49 st. 3 with čl. 45)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 120 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Držalac životinja učestvuje u podmirenju troškova preventivnih cijepljenja, dijagnostičkih i drugih ispitivanja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 49 st. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "dužan je platiti troškove svih drugih radova za izvođenje mjera, koje su mu naložene, osim troškova iz čl. 45. i 46."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 45 st. 1 tač. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "sistematično praćenje stanja zaraznih bolesti (dijagnostička terenska i laboratorijska, kao i patoanatomska ispitivanja) i vakcinisanja životinja, koje svake godine propisuje Ured"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a yearly prescribed vaccination of cattle. By the FBiH law the keeper pays a share, unless the minister's order says otherwise; by the state law the work of čl. 45, vaccination and tests in tač. 1 among it, is taken out of what the keeper has to pay. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) čl. 49 st. 3 goes on '(osim propisanih, koje garantira Ured, nadležni organi entiteta i Brčko Distrikta', a bracket never closed; it may bring back prescribed costs, and its sense is unclear; (2) čl. 45 tač. 1 may cover the monitoring of vaccination ('praćenje … vakcinisanja') and not the vaccination itself; (3) the minister can, by the order of čl. 12 st. 2, put the cost on the budget and honour both.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

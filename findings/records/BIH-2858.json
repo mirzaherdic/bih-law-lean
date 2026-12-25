@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2858",
+  "title": "Slaughter without a veterinary examination: allowed for sheep, goats and poultry for the own household and in an emergency (FBiH Zakon o veterinarstvu čl. 73 st. 1, čl. 72 st. 1), forbidden (state Zakon o zaštiti i dobrobiti životinja čl. 17 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 73 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Veterinarsko-zdravstvenom pregledu iz člana 72. ovog zakona ne podliježe klanje ovaca, koza, peradi, kunića i uzgojene divljači kada te životinje ne pokazuju znakove poremećenog zdravlja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 72 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Životinje za klanje podliježu obaveznom veterinarskozdravstvenom pregledu prije klanja, osim u slučaju klanja iz nužde."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 17 st. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a household slaughters a healthy sheep for its own use, or a keeper slaughters an injured cow in an emergency, with no veterinary examination before. The FBiH law exempts both from the examination; čl. 17 st. 5 of the state law forbids slaughter without it, without an exception. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) čl. 17 st. 1 speaks of the slaughterhouse, and st. 5 may share that limit, though it does not repeat it; then only emergency slaughter in a slaughterhouse is left (čl. 75 st. 2 allows it outside only when it cannot be done there); (2) 'ako nije … i ako nije' may ban slaughter only when both examination and stunning are missing.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2855",
+  "title": "Sick animal suspected of an infectious disease sent to a slaughterhouse: allowed with a veterinary referral (Zakon o veterinarstvu u BiH čl. 18), forbidden to transport (Zakon o zaštiti i dobrobiti životinja čl. 19 st. 1 tač. i)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Bolesne i povrijeđene životinje, i životinje, kod kojih su ugrožene osnovne životne funkcije, mogu se prevoziti u klaonicu samo pod propisanim uslovima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 18 st. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Imalac životinje mora imati propisanu veterinarsku uputu i za životinje koje šalje u klaonicu iz štala s neprovjerenim ili sumnjivim epizootiološkim prilikama."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 19 st. 1 tač. i",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Zabranjeno je prevoziti životinje ako bi se prijevozom izazvale patnje, bol, mučenja, oboljenja, uginuća životinja kao: … prijevoz životinja za koje postoji sumnja da boluju od zaraznih bolesti"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sick cow, suspected of an infectious disease for which slaughter is not banned, is to go to the nearest slaughterhouse under a referral that states the suspicion (čl. 18 st. 2). The veterinary law lets it be carried under the prescribed conditions; the animal welfare law forbids the transport and st. 2 calls it cruelty; čl. 42 st. 1 tač. h fines it. Priority: one rank; the later law (25/09) is general on transport, the earlier (34/02) special on transport to slaughter: later general against earlier special, which no rule settles. Doubts: (1) the opening words of čl. 19 st. 1 may limit the ban to transport that would cause suffering or disease; st. 2 treats each listed way as cruelty; (2) the 'prescribed conditions' of čl. 18 could exclude suspected infectious disease; st. 5 points the other way.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

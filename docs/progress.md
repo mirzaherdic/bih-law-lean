@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1664 · State laws on animal welfare, veterinary matters, plant health and plant protection products searched within themselves, against each other and against FBiH law; 35 candidates (BIH-2844 to 2878), 8 certify batches
 - 2026-12-25 · MH-1656 · Searched the FBiH laws on demobilised veterans (54/19) and on the control of legality (82/09): 8 candidates (BIH-2816 to BIH-2823), leads of MH-1609 settled in documentation/leads/mh-1656-veterans-laws.md; schedule fbih-zdb-31; filed MH-2002 (certify).
 - 2026-12-25 · MH-1650 · Weapons laws of USK, ZDK and TK searched within themselves and against FBiH law: 15 candidates (BIH-2776 to 2790: hand-in without prosecution, penalty bands beside KZ čl. 371, a weapon in two categories, double fines, a dead rule); certify issues MH-1985, MH-1986, MH-1987, MH-1988
 - 2026-12-25 · MH-1977 · Five laws on public gatherings and public events ingested: USK 4/24 (two), ZDK 18/23 (two), TK 1/12 with 11/15 applied (165 articles; no norms yet). Follow-ups: MH-1998 (norms), MH-1999 (candidates, and whether ZDK public order law čl. 1 is a gap), MH-2000 (other seven cantons).

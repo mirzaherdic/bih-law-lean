@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2862",
+  "title": "Hunting with trained birds of prey and with dogs (FBiH Zakon o lovstvu čl. 57 st. 6, čl. 14 st. 1) vs ban on setting one animal on another (state Zakon o zaštiti i dobrobiti životinja čl. 4 tač. f)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 57 st. 6",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "licu koje ima položen sokolarski ispit dopušten je lov divljači pticama grabljivicama koje su za to posebno školovane"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 4 tač. f",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "provjeravati oštrinu životinje na drugoj životinji, huškati jednu životinju na drugu, te priređivati borbe životinja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 14 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "korištenje određenih pasmina radno ispitanih lovačkih pasa"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a licensed falconer releases a goshawk at a hare. The hunting law allows it; to release a trained predator so that it attacks another animal is, taken by the words, to set one animal on another, which čl. 4 tač. f forbids without an exception, although tač. g of the same article makes one for police and army dogs set on people. Driving boar with dogs (čl. 54 st. 4) is the same case. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) čl. 22 of the state law leaves the manner of hunting to special regulations, and čl. 13 tač. a names the hunting law, which may take hunting out of čl. 4; the first is about regulations of a ministry, the second about killing for natural balance only; (2) 'huškati' may be read with the fights named after it.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

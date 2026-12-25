@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2871",
+  "title": "Artificial insemination and disinfection by a veterinary technician: allowed on a veterinarian's order (FBiH Zakon o veterinarstvu čl. 111 st. 3), only a veterinarian may do it (state Zakon o veterinarstvu u BiH čl. 52 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 111 st. 3",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Poslove tehničke prirode, umjetno osjemenjivanje, dezinfekciju, dezinsekciju i deratizaciju … obavljaju veterinarski tehničari, prema nalogu doktora veterinarske medicine i prema pravilima struke."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 52 st. 4",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Veterinarske djelatnosti iz člana 51. može obavljati jedino veterinar, osim pružanja hitne veterinarske pomoći."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 51 st. 1 tač. 35",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "izvođenje dezinfekcije, dezinsekcije i deratizacije"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 51 st. 1 tač. 7",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "izvođenje mjera za sprečavanje i uklanjanje neplodnosti i osjemenjivanje"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a technician inseminates a cow on a veterinarian's order. The FBiH law gives that work to technicians; the state law lists insemination and disinfection among the activities of čl. 51, which only ('jedino') a veterinarian may perform, emergency help apart. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the state law knows the 'veterinarski asistent', who does single veterinary tasks under a veterinarian's control (čl. 3 tač. 57); a technician may be one, and 'obavljati djelatnost' may mean carrying on the activity, not each manual step; čl. 52 st. 4 makes no exception for him; (2) čl. 52 st. 3 lets persons with a permit for supplying medicines carry out disinfection, which is another exception st. 4 does not mention.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

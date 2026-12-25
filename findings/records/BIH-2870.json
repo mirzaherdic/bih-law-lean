@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2870",
+  "title": "Who prescribes the form of the animal passport: the federal minister (FBiH Zakon o veterinarstvu čl. 52 st. 4), or the Council of Ministers (state Zakon o veterinarstvu u BiH čl. 16 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 52 st. 4",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Obrazac pasoša, način postupanja sa izdatim pasošima, te sadržaj, oblik i način vođenja registra i ostale dokumentacije o izdatim pasošima, kao i visinu naknada za izdate pasoše propisuje federalni ministar."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 16 st. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Vijeće ministara, na prijedlog Ureda, propisuje detaljne uslove identifikacije životinja, izgled i sadržaj pasoša za životinje, kontrole kretanja"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a passport for a calf is issued on a form that differs from the one of the other authority. The keeper must have one passport per animal; the FBiH law sends to the minister's form, the state law to the look and content laid down by the Council of Ministers. The same split holds for the mark: čl. 16 st. 5 of the FBiH law (the minister) against čl. 16 st. 3 and 5 of the state law, which bans any other way of identification without the Office's approval once the system works. Within the FBiH law a third body is named (čl. 54 st. 6, the Chamber: BIH-2773). Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the minister can copy the state form, and then both are honoured; (2) the state passport starts with cattle (čl. 16 st. 1), so for other species it applies only as the system is extended.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

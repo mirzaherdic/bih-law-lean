@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2860",
+  "title": "Dogs and cats loose in a hunting ground: the user must remove them (FBiH Zakon o lovstvu čl. 22 st. 2, čl. 23 st. 3) vs collection by the hygiene service for a shelter and killing only in listed cases (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 14 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 22 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "Korisnik lovišta dužan je uklanjati pse i mačke koji se kreću bez kontrole po lovištu na udaljenosti većoj od 300 m od naseljenih objekata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 23 st. 3",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "Korisnik lovišta ima pravo i dužnost u lovištu ukloniti pse i mačke koji se kreću lovištem protivno odredbi stava 2. ovog člana bez nadoknade vlasniku psa ili mačke."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 29 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Napuštene i izgubljene životinje skupljaju zaposleni u higijenskom servisu tako da životinji nanose najmanje bola i patnji i predaju ih u skloništa za životinje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Eutanazija životinja može se provesti ako:"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a healthy lost dog roams a hunting ground 500 m from the nearest house. The user must remove it, on pain of a fine (čl. 83 st. 1 tač. 1); 'bez nadoknade vlasniku' shows that removal means the loss of the animal. By the state law a lost animal is collected by the staff of a hygiene service and handed to a shelter, and killing a healthy dog fits none of the cases of čl. 14 (nor čl. 15 st. 1, which leaves killing to a veterinarian). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) 'ukloniti' can be met by catching the dog and calling the service; then both are honoured; (2) čl. 13 tač. a of the state law allows killing a vertebrate needed for the natural balance in a hunting ground 'u skladu sa Zakonom o lovstvu' and names 4/06; it may be read to cover dogs and cats, though a pet is not kept or shot for natural balance.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

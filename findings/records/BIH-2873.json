@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2873",
+  "title": "Emergency slaughter outside a slaughterhouse: allowed when it cannot be done there (FBiH Zakon o veterinarstvu čl. 75 st. 2), allowed only in cases prescribed by the Council of Ministers (state Zakon o veterinarstvu u BiH čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 75 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "klanje životinja dopušteno je i izvan klaonice samo u slučaju klanja iz nužde koje nije moguće obaviti u klaonici"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Klanje životinja i proizvodnja prehrambenih proizvoda i stočne hrane izvan registriranih objekata bit će dozvoljeni jedino u izuzetnim slučajevima koje propisuje Vijeće ministara, na prijedlog Ureda."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an injured cow that cannot reach a slaughterhouse is slaughtered on the farm, and the Council of Ministers has not named that case. The FBiH law allows it by itself; the state law allows slaughter outside registered premises only in the cases the Council prescribes ('jedino'), and fines the rest (čl. 93 st. 1 tač. 22). Slaughter for the own household, which the FBiH law lets go on outside a slaughterhouse (čl. 75 st. 1 speaks only of public consumption), stands the same way. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) it depends on what the Council prescribed; a decision that covers emergency slaughter closes the case, and no such act is in the corpus; (2) until it is adopted, čl. 98 st. 2 keeps bylaws, not the FBiH law's own permission. Inside the FBiH law: BIH-2774.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

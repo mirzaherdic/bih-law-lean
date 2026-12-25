@@ -1,0 +1,345 @@
+{
+ "issue": "MH-1664",
+ "kind": "sweep",
+ "title": "State laws on animal welfare, veterinary matters, plant health and plant protection products, within themselves, against each other and against the FBiH laws on veterinary matters, hunting, fishing, veterinary medicines and the Krivični zakon",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+   "fingerprint": "027e5ab884a8cd41717f0c06085cd98766cf0f31ec323f5b170d7f5dfac2b1d3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+   "fingerprint": "2298e2187a9922241c9c2325e5722ab6e9a87e412ffa37af749f440a64d17450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-zastiti-zdravlja-bilja",
+   "fingerprint": "a79358938b5e06f28d28b1df7df611eb5083c020ce5beb2a45fcb91674d1e6e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine",
+   "fingerprint": "b646acbcbd8535b8bdc6dade05c0b1eb23ebb2892f51c97bd484f3095762f7c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDŽ čl. 14-19, 20, 23, 25, 28, 29, 31, 40-42; čl. 4 tač. f, cc",
+     "ZVS čl. 9, 12, 16, 18, 23, 28, 32, 43, 45-49, 51, 52, 57, 60, 63, 75, 83, 87, 89, 93, 94",
+     "ZZZB čl. 6, 8, 22, 39, 40, 60, 61, 84, 85",
+     "ZFFS čl. 17",
+     "with ZVF, ZL, ZSR, ZLV"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Conflicts within the state laws, between them, and with the FBiH laws.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2844",
+     "BIH-2845",
+     "BIH-2846",
+     "BIH-2847",
+     "BIH-2848",
+     "BIH-2849",
+     "BIH-2850",
+     "BIH-2851",
+     "BIH-2852",
+     "BIH-2853",
+     "BIH-2855",
+     "BIH-2856",
+     "BIH-2857",
+     "BIH-2858",
+     "BIH-2859",
+     "BIH-2860",
+     "BIH-2861",
+     "BIH-2862",
+     "BIH-2863",
+     "BIH-2864",
+     "BIH-2865",
+     "BIH-2866",
+     "BIH-2867",
+     "BIH-2868",
+     "BIH-2869",
+     "BIH-2870",
+     "BIH-2871",
+     "BIH-2872",
+     "BIH-2873",
+     "BIH-2874",
+     "BIH-2875",
+     "BIH-2876",
+     "BIH-2877",
+     "BIH-2878"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDŽ čl. 1-44",
+     "ZVS čl. 1-103 with Prilog 1",
+     "ZZZB čl. 1-94",
+     "ZFFS čl. 1-67",
+     "against ZVF, ZL, ZSR, ZLV all articles",
+     "against KZ čl. 57, 307-313, 318-320, 327"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Each law read whole. The other leads are settled by a special or later rule, or both norms can be met; reasons in the leads file. Fines against the state Zakon o prekršajima are BIH-2396 to 2399 and 2405 to 2407 (MH-1478).",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDŽ čl. 4 tač. jj, 6 st. 3, 18 st. 1, 20 tač. b, c, 23 tač. b, 24 tač. a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Clauses scripts/bulk/triage.py proposes: the word 'vrsta' (species) in bans and duties, not categories with one outcome value. Not searched by the tool; read by hand.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZVS čl. 1-103 with Prilog 1",
+     "ZZZB čl. 1-94",
+     "ZFFS čl. 1-67"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "The triage proposes no finite case group; the lists of plants and diseases sort objects, not outcomes.",
+    "acts": [
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZFFS čl. 2 tač. g, h; čl. 18 tač. c, d",
+     "ZDŽ čl. 2 tač. e, t; čl. 41, 42",
+     "ZVS čl. 93-96",
+     "ZZZB čl. 84, 85"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Groups of scripts/bulk/triage.py and the fines: one date in two definitions, protection periods for different data, ages and days in definitions, ranges of fines chosen by the conduct and not by an amount. None is one measure against constant thresholds with one outcome. Not searched by the tool; read by hand (double fines under semantic).",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDŽ čl. 1-44",
+     "ZVS čl. 1-103 with Prilog 1",
+     "ZZZB čl. 1-94",
+     "ZFFS čl. 1-67"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Read for conditions that exclude each other. ZDŽ čl. 17 st. 5 ('i' for 'ili') narrows a ban but leaves it a case; references to paragraphs that do not exist are mechanical.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDŽ čl. 1-44",
+     "ZVS čl. 1-103 with Prilog 1",
+     "ZZZB čl. 1-94",
+     "ZFFS čl. 1-67"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Read for duties that cannot be met: the time limits of ZVS čl. 8, 32 st. 4, 90 and ZDŽ čl. 28 can be; ZDŽ čl. 43 st. 4 bridges the time before shelters exist.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZVS čl. 3 tač. 5, 17, 63, 66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "definitions.py lists 142 definitions with ZVF; its circles ('veterinar', 'identifikacija') name the word by itself and are harmless. The pair on 'životinja' was found by reading the list.",
+    "acts": [
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini"
+    ],
+    "findings": [
+     "BIH-2854"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zastiti-i-dobrobiti-zivotinja corpus/state/zakon-o-veterinarstvu-u-bosni-i-hercegovini corpus/state/zakon-o-zastiti-zdravlja-bilja corpus/state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine corpus/fbih/zakon-o-veterinarstvu"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every definition of the four laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "The other terms are defined once in their scope, or as different terms (identification, amateur breeding, dangerous diseases); ZVS tač. 30 is one definition with a slip.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zastiti-i-dobrobiti-zivotinja corpus/state/zakon-o-veterinarstvu-u-bosni-i-hercegovini corpus/state/zakon-o-zastiti-zdravlja-bilja corpus/state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine corpus/fbih/zakon-o-veterinarstvu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDŽ čl. 1-44",
+     "ZVS čl. 1-103 with Prilog 1",
+     "ZZZB čl. 1-94",
+     "ZFFS čl. 1-67"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Read for express domains left without an outcome. ZFFS čl. 2 tač. g and h leave out the day 31.12.1991, but the ordinary registration covers a substance of that day; what the lists of fines leave out is not a gap, as they do not claim to be complete.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDŽ as changed by 9/18, čl. 43, 44",
+     "ZVS čl. 98-102",
+     "ZZZB and ZFFS final provisions",
+     "ZL čl. 34a (81/14)",
+     "ZLV as changed by 70/08"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "The paired norms of every candidate are in force together. ZVS does not repeal ZVF (čl. 102) and orders it into line (čl. 99). The fur ban of ZDŽ čl. 4 tač. bb starts in 2028 (čl. 43 st. 5) and is in no candidate.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZVS čl. 26 st. 3, 31 st. 2, 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "Composition of commissions (one and one each; at least three): read by hand, the members add up. No tool run.",
+    "acts": [
+     "state/zakon-o-veterinarstvu-u-bosni-i-hercegovini"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDŽ, ZZZB, ZFFS all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1664-animal-veterinary-plant-health-search.md"
+    ],
+    "note": "No quotas or shares of one whole.",
+    "acts": [
+     "state/zakon-o-zastiti-i-dobrobiti-zivotinja",
+     "state/zakon-o-zastiti-zdravlja-bilja",
+     "state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2878",
+  "title": "Special control of veterinary medicines: legal persons chosen by the Federal Ministry (FBiH Zakon o lijekovima koji se upotrebljavaju u veterinarstvu čl. 33 st. 2), or only the state Office and the competent bodies (state Zakon o veterinarstvu u BiH čl. 52 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lijekovima koji se upotrebljavaju u veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 15/98, 70/08",
+      "article": "čl. 33 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonlijek1598.pdf",
+      "quote": "Posebnu kontrolu iz člana 32. st. 2. i 3. ovog zakona i vanrednu kontrolu iz stava 1. ovog člana obavljaju pravna lica koje odredi Ministarstvo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 52 st. 2",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Veterinarske djelatnosti, koje obavlja isključivo Ured, nadležni organi entiteta i Brčko Distrikta i za njih se koncesija prema ovom zakonu ne može dodijeliti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 51 st. 1 tač. 15",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "kontrola efikasnosti i štetnosti lijekova"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a laboratory chosen by the Federal Ministry checks the first batch of a new veterinary vaccine. The FBiH law gives it that control; the state law reserves the control of the efficacy and harmfulness of medicines (čl. 51 tač. 15) exclusively for the Office and the competent bodies. Priority: the FBiH law is of 1998, changed in 2008 (70/08), after the state law, and was to be brought into line with a state law on medicines (čl. 64); the state veterinary law does not mention it. Which yields has to be argued; the texts differ. Doubts: (1) the quality control of a batch may be something else than control of efficacy and harm; čl. 1 of the FBiH law puts 'kvaliteta, djelovanja i neškodljivosti' together; (2) the body may be said to perform the control through the laboratory it chooses; (3) čl. 57 st. 1 of the state law itself lets the institutes do tač. 15 (the candidate within that law).",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

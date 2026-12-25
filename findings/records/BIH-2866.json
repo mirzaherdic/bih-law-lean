@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2866",
+  "title": "Time limit for an appeal against a decision of the Veterinary Chamber: 15 days (FBiH Zakon o veterinarstvu čl. 117), or eight days (state Zakon o veterinarstvu u BiH čl. 89 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 117 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "može se izjaviti žalba federalnom ministru u roku od 15 dana od dana prijema rješenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 89 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Protiv odluke službenog veterinara, veterinarskog inspektora i veterinarske komore dozvoljena je žalba nadležnom drugostepenom organu, u roku od osam dana od dana dostavljanja odluke."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the Chamber of the Federation takes away a licence, an act within its public powers (state law čl. 58 st. 3 tač. a). The veterinarian appeals on the tenth day. By the FBiH law the appeal is in time and must be decided, by the state law it is late and must be rejected. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) čl. 117 covers the acts under čl. 115 st. 1 tač. 8 and 14 only, čl. 89 all decisions; within that part they meet; (2) a veterinarian can honour both by appealing within eight days; the body that decides on an appeal of the ninth to fifteenth day cannot.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

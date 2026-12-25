@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2869",
+  "title": "Who finds that nothing stands against an import of animals or animal products: the Federal Ministry (FBiH Zakon o veterinarstvu čl. 67 st. 1), or the veterinary inspector at the border under the state Office (state Zakon o veterinarstvu u BiH čl. 87 tač. 1, čl. 83 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 67 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "mogu se uvoziti i provoziti na osnovu rješenja Federalnog ministarstva kojim se utvrđuje da ne postoje veterinarsko-zdravstvene smetnje za uvoz i provoz tih pošiljki"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 62 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Veterinarsko-zdravstvene preglede i kontrolu na graničnim veterinarskim prijelazima obavlja federalni granični veterinarski inspektor"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 87 st. 1 tač. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "odobriti uvoz i tranzit životinja, sirovina, prehrambenih proizvoda, proizvoda, lijekova i medicinskih pomagala, stočne hrane i otpadaka, odlukom kojom za svaki slučaj posebno ustanovljava da, na osnovu propisanih uslova, nema veterinarskih smetnji za njihov uvoz i tranzit"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 83 st. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Ured će preko svog odjeljenja za inspekcijske poslove ostvarivati inspekcijsku kontrolu u međunarodnoj trgovini"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a consignment of meat comes to a border crossing in the Federation. The FBiH law wants the finding 'no veterinary obstacle' from the Federal Ministry and the examination from a federal border inspector (also čl. 126, 136); the state law gives the same finding, for each consignment, to the inspector at the border and the control in international trade to the Office. A consignment the border inspector approved is lawful by the state law and, without the Ministry's decision, an offence by čl. 144 st. 1 tač. 21 of the FBiH law. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Foreign trade is a matter of the institutions of BiH (Ustav BiH čl. III st. 1), which speaks for the state law. Doubts: (1) the importer may obtain both decisions; (2) which inspector works 'na graničnom prijelazu' čl. 87 does not say in so many words; čl. 83 st. 3 does.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

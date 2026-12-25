@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2861",
+  "title": "Raising game for meat, restocking and hunting: allowed in a game farm (FBiH Zakon o lovstvu čl. 34a), forbidden outside zoos and rescue of species (state Zakon o zaštiti i dobrobiti životinja čl. 23)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 34a st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "na kojima se mogu uzgajati pojedine vrste divljači za proizvodnju većeg broja kvalitetne i zdrave divljači namijenjene za reprodukciju, potrebe naseljavanja i povećanja brojnosti u lovištima, lov i proizvodnju mesa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 23",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Zabranjeno je uzgajati divlje životinje, osim u slučaju:\na) uzgoja u zoološkim vrtovima;\nb) radi spašavanja pojedinih životinjskih vrsta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 2 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/Zakon-lovstvo-preciscena-verzija.pdf",
+      "quote": "Divljač, u pogledu ovoga zakona su određene vrste životinja koje slobodno žive u prirodi"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the user of a hunting ground raises pheasants or boar in an uzgajalište for shooting and meat, with the permit čl. 34a asks for. The hunting law allows it; the state law forbids raising wild animals except in zoos and to save a species, and fines it (čl. 42 st. 1 tač. k: up to 200.000 KM). The FBiH Zakon o veterinarstvu čl. 18 st. 1 (46/00) likewise provides for 'farme za uzgoj divljači'. Priority: čl. 34a was put in by 81/14 (čl. 16), after the state law; it is later and special, but a law of another legislator, and an entity law does not repeal a state one. Which yields has to be argued; the two do not agree. Doubts: (1) čl. 22 of the state law leaves hunting and 'druge aktivnosti' to special regulations of the environment ministry, which may be read to cover raising game; (2) animals born in a farm may no longer be 'divlje životinje'; the state law does not define the term.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

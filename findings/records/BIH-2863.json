@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2863",
+  "title": "Putting a new species of fish into fishing waters: allowed with the federal minister's approval (FBiH Zakon o slatkovodnom ribarstvu čl. 34 st. 3), forbidden for foreign species (state Zakon o zaštiti i dobrobiti životinja čl. 20 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "article": "čl. 34 st. 3",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "quote": "Unošenje novih vrsta ribe u ribolovnu vodu, nakon pribavljenog mišljenja naučno-stručne institucije iz člana 48. ovog zakona odobrava federalni ministar."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 20 tač. c",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Zabranjuju se radnje kojima se divlje životinje u prirodi, kao populacija ili jedinke, izvrgavaju mučenju ili se trajnije onemogućavaju u obavljanju fizioloških funkcija (hranjenja, napajanja, razmnožavanja) raznim zahvatima poput: … unošenja stranih životinjskih vrsta u stanište"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: with the minister's approval a user puts a fish species foreign to the river into it. The fishing law allows it (without approval it is an offence, čl. 53 st. 1); the state law names bringing foreign species into a habitat among the forbidden acts, with no exception for a permit (fine: čl. 42 st. 1 tač. j). The hunting law has the like rule for new game species (čl. 26), under the plans and the nature protection law. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) the ban covers acts that expose wild animals to torment or hinder them for long, 'poput' the listed ones; if that has to be shown case by case, an approved harmless species is outside it; (2) a 'new' species need not be a foreign one, so the minister may approve only native ones and honour both.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

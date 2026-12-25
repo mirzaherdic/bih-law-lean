@@ -41,7 +41,7 @@ Act: `state/zakon-o-zastiti-zdravlja-bilja`
 - **References that do not fit, kept as printed, with a condition**: čl. 10 st. 2 cites čl. 67 st. 1 and čl. 70 tač. 5 (public authorisation is in čl. 68, laboratory tests in
   čl. 76 and 77 tač. 5); čl. 84 st. 1 t) cites čl. 55 st. 3, which does not exist (LINT-00241); čl. 84 st. 1 b) fines publishing data 'contrary to' čl. 11 st. 3, which only
   empowers the Administration; čl. 85 st. 1 a) cites čl. 6 st. 4, a duty of the inspector, and not st. 3, the owner's duty to carry out ordered measures.
-- **Leads, not findings** (read at extraction, not searched; MH-1664 takes them):
+- **Leads, not findings** (read at extraction; MH-1664 searched them, outcomes in `documentation/leads/mh-1664-animal-veterinary-plant-health-search.md`):
   - on-the-spot fines: čl. 85 fines the natural person 1.700 KM and the responsible person 850 KM, while čl. 84 has the higher range for the responsible person;
   - fines of čl. 84 and 85 and the proceedings before the bodies of the Entities and Brčko District (čl. 84 st. 4) against the state Zakon o prekršajima;
   - the plant passport: čl. 42 st. 1 requires it for all goods of List V. A, čl. 40 lets small producers move them without it, 'nezavisno od člana 38. stav 1.' only;

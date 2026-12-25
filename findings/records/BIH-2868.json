@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2868",
+  "title": "Who consents to the statute of the Veterinary Chamber of the Federation: the federal minister (FBiH Zakon o veterinarstvu čl. 114 st. 4), or the Government of the Federation (state Zakon o veterinarstvu u BiH čl. 60 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 114 st. 4",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Na statut Veterinarske komore saglasnost daje federalni ministar."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 60 st. 2",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Vlada Republike Srpske i Vlada Federacije Bosne i Hercegovine daju saglasnost na statut veterinarske komore koja im administrativno pripada u onom dijelu koji se odnosi na javno ovlaštenje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 75 st. 1 tač. b",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "daju saglasnost na statut Veterinarske komore u dijelu koji se odnosi na javna ovlaštenja"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the Chamber changes the part of its statute on licences, a public power. The FBiH law asks for the minister's consent, the state law for the Government's. A statute the minister approved and the Government did not is valid by the one and not by the other. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) both consents can be obtained, so read as two conditions the laws agree; (2) for the parts outside the public powers only the FBiH rule speaks.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

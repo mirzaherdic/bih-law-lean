@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2877",
+  "title": "Fine on a legal person for cruelty to an animal: 3.000 to 15.000 KM (FBiH Zakon o veterinarstvu čl. 144 st. 1 tač. 30), or 200 to 200.000 KM (state Zakon o zaštiti i dobrobiti životinja čl. 42 st. 1 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 144 st. 1 tač. 30",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Novčanom kaznom u iznosu od 3.000 do 15.000 KM kaznit će se za prekršaj pravno lice ako: … čini bilo koju radnju suprotno članu 78. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 78 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Zabranjeno je zlostavljati i mučiti životinje tokom uzgoja, držanja, korištenja, radne upotrebe, ili posebnih oblika školovanja (dresure)."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 42 st. 1 tač. a",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 200,00 KM do 200.000,00 KM kaznit će se za prekršaj pravno lice ako:\na) obavlja radnje iz člana 3. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Zabranjeno je životinju bez opravdanog razloga ubiti, nanositi joj bol, patnju i štetu, mučiti je"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a riding school beats its horses during training. A fine of 1.000 KM, or of 50.000 KM, is allowed by the state law and barred by the FBiH law; the ranges meet from 3.000 to 15.000 KM. The responsible person: 1.000 to 4.000 KM (čl. 144 st. 2) against 200 to 20.000 KM (čl. 42 st. 2). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts: (1) two misdemeanours of two legal orders; a fine within the common part honours both; (2) the later state law regulates animal welfare whole, which speaks for its fines alone. The criminal offence of Krivični zakon FBiH čl. 318 is a separate matter: a sentence and a fine for one conduct are no contradiction in themselves.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

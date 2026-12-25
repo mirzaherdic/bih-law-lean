@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2844",
+  "title": "Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1), forbidden without exception (čl. 17 st. 1 tač. d, st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 16 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Životinja se smije klati samo ako je prije iskrvarenja bila omamljena, osim ako se radi o posebnom postupku klanja određenim vjerskim obredom ili ako je životinja u agoniji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 17 st. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Životinja se ne može zaklati ako nije izvršen veterinarski pregled prije klanja i ako nije omamljena na propisan i stručan način."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 17 st. 1 tač. d",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "životinje moraju biti omamljene odgovarajućim postupcima neposredno prije klanja, kojim se moraju dovesti u stanje neosjetljivosti i u tom stanju usmrtiti"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a sheep is slaughtered in a slaughterhouse by a prescribed religious rite, without stunning. Čl. 16 st. 1 takes that procedure out of the duty to stun and čl. 16 st. 4 has its conditions prescribed; čl. 17 st. 1 tač. d ('U klaonici') requires stunning of every animal and st. 5 says that an animal that was not stunned may not be slaughtered. A legal person is fined for breach of either article (čl. 42 st. 1 tač. i). Priority: one act, one date. Čl. 16 is special as to the rite, čl. 17 as to the place, so speciality points both ways. Doubts: (1) the exception of čl. 16 may be read into čl. 17, whose st. 5 speaks of stunning 'na propisan i stručan način', that is where stunning is prescribed; the act does not say so; (2) 'ako nije … i ako nije' in st. 5 can be read as banning slaughter only when both the examination and the stunning are missing; čl. 17 st. 1 tač. d stands without that doubt.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

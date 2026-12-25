@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2867",
+  "title": "Who decides that a veterinary organisation meets the conditions for work: the cantonal or federal minister (FBiH Zakon o veterinarstvu čl. 82 st. 2, 3), or the Veterinary Chamber (state Zakon o veterinarstvu u BiH čl. 63 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 82 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "ne može početi sa radom dok organ nadležan za poslove veterinarstva, utvrđen ovim zakonom, ne donese rješenje o ispunjavanju propisanih uvjeta u pogledu prostora, kadra i veterinarsko-tehničke opreme"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 82 st. 3",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "donosi federalni ministar, a za veterinarske ustanove i veterinarske organizacije iz st. 3., 5., 6. i 7. istog člana kantonalni ministar"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Veterinarska organizacija može obavljati veterinarske djelatnosti kada veterinarska komora odlukom utvrdi da veterinarska organizacija ispunjava propisane uslove za određeni organizacioni oblik."
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a new veterinary station asks for the decision that it meets the conditions. The FBiH law has a minister adopt it (likewise čl. 92 st. 2 and, for a practice, čl. 102 st. 1), the state law the Chamber, whose FBiH role is only a prior opinion (čl. 82 st. 1). A station with the Chamber's decision alone may work by the state law and may not by čl. 82 (fine: čl. 143 st. 1 tač. 26); one with the minister's decision alone the other way round (state law čl. 93 st. 1 tač. 45). Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubt: the founder can obtain both decisions, so read as two conditions the laws agree; the conflict is in which body decides the one question.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

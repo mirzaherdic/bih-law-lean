@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2857",
+  "title": "Circus with animals (FBiH Zakon o veterinarstvu čl. 29: may be held with the canton's consent) vs ban on keeping and using animals in circuses (state Zakon o zaštiti i dobrobiti životinja čl. 4 tač. cc)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 29 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Izložbe, sportska natjecanja i druge priredbe sa životinjama (putujući zoološki vrtovi, cirkusi i sl.) … može se održavati samo na osnovu prethodne veterinarsko-zdravstvene saglasnosti kantonalnog ministarstva."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 4 tač. cc",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "držanje životinja u cirkusima, te njihovo korištenje u cirkusnim predstavama s drugim životinjama"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a circus with animals has the consent of the cantonal ministry. By čl. 29 the show may be held; by čl. 4 tač. cc of the state law ('Posebno je zabranjeno') keeping and using animals in it is forbidden, with a fine up to 200.000 KM (čl. 42 st. 1 tač. b). Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. The state veterinary law has the same permission (34/02 čl. 22), settled within the state order by the later and special ban. Doubts: (1) čl. 29 may be read as one condition among others, not as a permission against other bans; its words are 'može se održavati samo na osnovu', a permission under a condition; (2) 's drugim životinjama' may limit the second half of tač. cc; the first half bans keeping as such.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2859",
+  "title": "Stray dogs and cats when there is a danger of infectious disease: removal (FBiH Zakon o veterinarstvu čl. 40 st. 1 tač. 16) vs collection for a shelter and eight days for the owner (state Zakon o zaštiti i dobrobiti životinja čl. 29 st. 1, čl. 28 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 40 st. 1 tač. 16",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "kontumaciju i neškodljivo uklanjanje pasa i mačaka lutalica"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 29 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Napuštene i izgubljene životinje skupljaju zaposleni u higijenskom servisu tako da životinji nanose najmanje bola i patnji i predaju ih u skloništa za životinje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 28 st. 2",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Imalac životinje ima pravo zahtijevati povrat životinje koja je nađena i smještena u sklonište osam dana od dana smještanja u sklonište"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an inspector orders the removal of strays in an area threatened by rabies, and a healthy stray is caught. By čl. 40 it is removed ('neškodljivo uklanjanje', which čl. 2 tač. 15 defines only for carcasses and waste: burial, burning, processing); by the state law it goes to a shelter, where the owner may reclaim it for eight days, and killing it needs a case of čl. 14. Priority: the state law 25/09 is later than the FBiH rule and does not mention it. Rank and date speak for the state law, but they say which text yields, not that the two agree; the FBiH law was not brought into line. Doubts, serious ones: (1) 'uklanjanje' of a live animal may mean only taking it off the street, and then both can be met; čl. 119 st. 1 tač. 3 sets a price for it and čl. 2 tač. 20 names it as a task of the hygiene service, neither says what happens to the dog; (2) in an outbreak čl. 14 st. 1 tač. c allows euthanasia of an animal with an infectious disease, though not of a healthy one.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

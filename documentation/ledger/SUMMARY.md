@@ -12,15 +12,15 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 33 | 133 | 254 | 0 | 0 | 0 | 341 | 434 |
-| finite_case | 9 | 33 | 179 | 177 | 10 | 51 | 295 | 21 | 398 |
-| threshold_grid | 20 | 33 | 195 | 170 | 45 | 118 | 188 | 6 | 418 |
-| dead_rule | 15 | 33 | 65 | 283 | 0 | 0 | 11 | 368 | 396 |
-| impossible_duty | 15 | 33 | 65 | 292 | 0 | 0 | 11 | 359 | 405 |
-| definition_defect | 13 | 0 | 90 | 84 | 0 | 0 | 74 | 514 | 187 |
-| gap | 15 | 33 | 65 | 364 | 0 | 0 | 11 | 287 | 477 |
-| temporal_scope | 14 | 33 | 62 | 406 | 0 | 0 | 35 | 225 | 515 |
-| joint_compliance | 7 | 33 | 193 | 127 | 0 | 34 | 380 | 1 | 360 |
+| semantic | 14 | 33 | 129 | 254 | 0 | 0 | 0 | 345 | 430 |
+| finite_case | 9 | 33 | 175 | 178 | 10 | 51 | 298 | 21 | 395 |
+| threshold_grid | 20 | 33 | 191 | 174 | 45 | 118 | 188 | 6 | 418 |
+| dead_rule | 15 | 33 | 61 | 283 | 0 | 0 | 11 | 372 | 392 |
+| impossible_duty | 15 | 33 | 61 | 292 | 0 | 0 | 11 | 363 | 401 |
+| definition_defect | 13 | 0 | 86 | 84 | 0 | 0 | 74 | 518 | 183 |
+| gap | 15 | 33 | 61 | 364 | 0 | 0 | 11 | 291 | 473 |
+| temporal_scope | 14 | 33 | 58 | 406 | 0 | 0 | 35 | 229 | 511 |
+| joint_compliance | 7 | 33 | 189 | 128 | 0 | 34 | 383 | 1 | 357 |
 | amendment_regression | 3 | 0 | 270 | 2 | 0 | 116 | 352 | 32 | 275 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 49 | 104 | 650 | 722 | 14 | 143 | 754 | 1224 | 1525 |
+| other | 49 | 104 | 614 | 728 | 14 | 143 | 760 | 1248 | 1495 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 87 | 140 | 0 | 9 | 30 | 54 | 227 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -60,7 +60,7 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 | canton-zenicko-dobojski | 3 | 16 | 18 | 40 | 5 | 13 | 39 | 96 | 77 |
 | fbih | 49 | 112 | 288 | 541 | 11 | 82 | 357 | 620 | 990 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
-| state | 26 | 0 | 388 | 457 | 1 | 65 | 361 | 542 | 871 |
+| state | 26 | 0 | 352 | 463 | 1 | 65 | 367 | 566 | 841 |
 
 ## Acts with recorded analysis
 
@@ -723,6 +723,7 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-drzavljanstvu-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine` | partial | not_applicable | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `state/zakon-o-fitofarmaceutskim-sredstvima-bosne-i-hercegovine` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/zakon-o-granicnoj-kontroli` | searched | partial | not_applicable | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-javnim-nabavkama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -750,9 +751,12 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 | `state/zakon-o-upravi-za-indirektno-oporezivanje` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-upravnim-sporovima-bosne-i-hercegovine` | partial | pending | pending | pending | pending | pending | pending | pending | pending | pending |
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
+| `state/zakon-o-veterinarstvu-u-bosni-i-hercegovini` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | unsupported | unsupported |
+| `state/zakon-o-zastiti-i-dobrobiti-zivotinja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/zakon-o-zastiti-licnih-podataka` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
+| `state/zakon-o-zastiti-zdravlja-bilja` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 
 ## Sources
 
@@ -887,6 +891,7 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 - `documentation/screening/mh-1656.json (MH-1656)`
 - `documentation/screening/mh-1658.json (MH-1658)`
 - `documentation/screening/mh-1660.json (MH-1660)`
+- `documentation/screening/mh-1664.json (MH-1664)`
 - `documentation/screening/mh-167.json (MH-167)`
 - `documentation/screening/mh-1686.json (MH-1686)`
 - `documentation/screening/mh-169.json (MH-169)`
@@ -1054,4 +1059,4 @@ Acts: 775 (742 with extracted norms). Techniques: 10. Pairs: 7750.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2166.
+Findings named by `searched` entries (new or related): 2201.

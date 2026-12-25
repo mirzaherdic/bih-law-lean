@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2848",
+  "title": "Whose permit an experiment on animals for a plant protection product needs: the Veterinary Office (Zakon o fitofarmaceutskim sredstvima BiH čl. 17 st. 6), or the ministry (Zakon o zaštiti i dobrobiti životinja čl. 31 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o fitofarmaceutskim sredstvima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/04",
+      "article": "čl. 17 st. 6",
+      "url": "https://web.archive.org/web/20191113051436id_/http://uzzb.gov.ba:80/wp-content/uploads/2018/04/Zakon-o-fitofarmaceutskim-sredstvima-BiH.pdf",
+      "quote": "Za obavljanje eksperimenata na životinjama treba prethodno dobiti dozvolu Ureda za veterinarstvo Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 31 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "Oglede na životinjama mogu obavljati pravna lica, koja su registrirana za izvođenje ogleda i imaju dozvolu nadležnog ministarstva za obavljanje ogleda na životinjama."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti i dobrobiti životinja",
+      "gazette": "Službeni glasnik BiH 25/09, 9/18",
+      "article": "čl. 2 st. 1 tač. i",
+      "url": "https://www.vet.gov.ba/public/data/documents/348/zastita-dobrobit-%2025-Bos.pdf",
+      "quote": "nadležni organ za provođenje ovog zakona je Ministarstvo vanjske trgovine i ekonomskih odnosa BiH (u daljnjem tekstu: nadležno ministarstvo)"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: an applicant for registration of a plant protection product is to test it on vertebrates. The law of 2004 names the Office as the body that gives the permit, the law of 2009 the ministry. Priority: one rank; the later law is general (all experiments), the earlier special (experiments for plant protection products), and neither mentions the other: later general against earlier special, which no rule settles. Doubts: (1) an applicant can obtain both permits, so read as two conditions the laws agree; read as naming the body that decides on the one permit, they do not; (2) the Office is a body within the ministry, which may lead a court to treat the two as one.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2853",
+  "title": "Fine on a legal person for untreated carcasses and waste (state Zakon o veterinarstvu u BiH): 4.350 to 87.000 KM (čl. 93 st. 1 tač. 34), or 2.600 KM on the spot (čl. 94 st. 1 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 93 st. 1 tač. 34",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 4.350 KM do 87.000 KM kažnjava se za prekršaj pravno lice: … ako postupa u suprotnosti sa članom 43. stav 1."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 94 st. 1 tač. c",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Novčanom kaznom od 2.600 KM, koja se naplaćuje odmah na licu mjesta, za prekršaj će se kazniti pravno lice: … ako se ponaša u suprotnosti sa članom 9."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 43 st. 1",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Trupove uginulih životinja i otpatke potrebno je preraditi, obraditi ili uništiti u objektima za preradu, obradu ili uništenje otpadaka životinjskog porijekla."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 9 st. 1 tač. h",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "tretiranje životinjskih trupova i drugih otpadaka, otpadnih voda, životinjskog izmeta i urina na propisan način"
+    }
+  ],
+  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a farm, a legal person, throws carcasses into a pit instead of having them processed. It breaks čl. 43 st. 1 and, since the prescribed way of treating carcasses is that of čl. 43, čl. 9 tač. h too. The fine is at least 4.350 KM by čl. 93 and exactly 2.600 KM by čl. 94: no amount meets both. Čl. 9 also overlaps with čl. 11 (tač. e and čl. 11 st. 1 tač. d, food safety; čl. 93 st. 1 tač. 5). Priority: one act, no rule for choosing. Doubts: (1) čl. 43 may be the special rule and čl. 9 the general duty of prevention; (2) the fine on the spot may be only a simpler way of collecting, but čl. 94 says 'će se kazniti', not that the inspector may choose, and čl. 94 st. 4 ties it to the kind of offence.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}
