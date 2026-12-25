@@ -94,7 +94,7 @@ Conditions encoded: a cantonal, city or municipal body; an employee. Compliant: 
 tač. 4 (a closed list). -/
 def federal : Norm Employee Decision :=
   { source := znSource "čl. 70 st. 1 tač. 4"
-    enacted := 20050816
+    enacted := 20211230
     scope := fun e => e.inCanton = true ∧ e.employee = true
     deontic := .duty fun e d => d = .ends ↔ federalGround e }
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1325 · Cross-check of the Posavina employees rules vs the FBiH employees law: BIH-1377, 1383, 1386, 1390 certified; BIH-1382 (pay during suspension) proved twice but stays a candidate until MH-1683 settles whether 45/10 čl. 69 ended federal čl. 67
 - 2026-12-25 · MH-1323 · BIH-1360 proved (Unsko-sanski kanton, end of an employee's employment for loss of citizenship: the appeal delays only under the federal law); the reverse case, disciplinary dismissal, recorded as BIH-2269
 - 2026-12-25 · MH-1678 · Norms of the public order laws of Srednjobosanski kanton (3/10; 109), Kanton 10 (6/23, 7/23; 190) and Hercegovačko-neretvanski kanton (9/09; 158): 457 norms, every paragraph and list item linked; conventions in misdemeanours.md, 13 leads added for MH-1681
 - 2026-12-25 · MH-1676 · Norms of the Srednjobosanski kanton weapons law (12/14, 9/15, 10/22): 562 norms, every paragraph and list item linked; leads for MH-1680

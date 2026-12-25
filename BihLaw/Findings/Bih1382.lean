@@ -95,7 +95,7 @@ Conditions encoded: a body of the canton; an employee; criminal proceedings; sus
 of the last pay paid. -/
 def cantonal : Norm Month Payment :=
   { source := zpSource "čl. 56 st. 3, čl. 72"
-    enacted := 20131128
+    enacted := 20170726
     scope := fun m => m.inCanton = true ∧ m.employee = true ∧ m.suspended = true ∧ m.criminalProceedings = true ∧
       (m.offenceInDuty = true ∨ m.inDetention = true ∨ m.optionalGround = true)
     deontic := .duty fun m p => 100 * p.paid = 85 * m.lastPay }

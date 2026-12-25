@@ -90,7 +90,7 @@ Conditions encoded: a cantonal, city or municipal body; an employee; a sentence 
 than three months. Compliant: employment ends. -/
 def federal : Norm Sentence Decision :=
   { source := znSource "čl. 70 st. 1 tač. 9"
-    enacted := 20050816
+    enacted := 20211230
     scope := fun s => s.inCanton = true ∧ s.employee = true ∧ s.begins = true ∧ 3 * month < s.absenceDays
     deontic := .duty fun _ d => d = .ends }
 
