@@ -116792,9 +116792,13 @@
       "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
       "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
     },
-    "explanation": "Who: a court that sentences one person for several offences at once (čl. 54 st. 1), or that adds a new sentence to an earlier one (čl. 56 st. 1, čl. 64 st. 3). Item b) binds it to three bounds: more than each sentence determined, less than their sum, at most 20 years. Witness 1: 20 years (the longest prison sentence, čl. 43 st. 1) for one offence and two years for another. More than 20 years is needed and more than 20 is forbidden. Item c) (long-term imprisonment, since 42/10) is open only where two or more sentences exceed ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but over six months prison is imposed only in full months (čl. 43 st. 2). Doubts: (1) a court will probably impose 20 years, or absorb the smaller sentence, but the text says 'mora biti veća'; (2) in witness 2 the court could determine the second sentence in days or at another length, but item b) applies to the sentences once determined; (3) witness 1 needs no reading of čl. 43 st. 2 and is the safer one to formalize. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "explanation": "Who: a court that sentences one person for several offences at once (čl. 54 st. 1), or that adds a new sentence to an earlier one (čl. 56 st. 1, čl. 64 st. 3). Item b) binds it to three bounds: more than each sentence determined, less than their sum, at most 20 years. Witness 1: 20 years (the longest prison sentence, čl. 43 st. 1) for one offence and two years for another. More than 20 years is needed and more than 20 is forbidden. Item c) (long-term imprisonment, since 42/10) is open only where two or more sentences exceed ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but over six months prison is imposed only in full months (čl. 43 st. 2). Proved (MH-1604): `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 43 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 55), an independent sentence (čl. 56 st. 2) and the cases of item c). Doubts: (1) a court will probably impose 20 years, that is, absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 the court could determine the second sentence at another length, but item b) applies to the sentences once determined. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2166",
+      "theorem": "BihLaw.Findings.Bih2166.defect"
+    }
   },
   {
     "id": "BIH-2167",
@@ -116828,9 +116832,13 @@
       "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
       "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
     },
-    "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Same shape as the finding on item b). Doubts: (1) a court will impose 45 years; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Below 45 years one year more always does beside five years of prison (`below_max_possible`). Same shape as BIH-2166 on item b). Proved in MH-1604; a continued offence (čl. 55) and an independent sentence for an offence committed while serving one (čl. 56 st. 2) are left out of the duty. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years where it is laid down, as for čl. 166 st. 2. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2167",
+      "theorem": "BihLaw.Findings.Bih2167.defect"
+    }
   },
   {
     "id": "BIH-2168",
@@ -116877,9 +116885,13 @@
         "quote": "Za krivična djela s propisanom kaznom zatvora preko tri godine, pravna će se osoba kazniti novčanom kaznom najmanje 2.500.000 KM ili do dvadeseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
       }
     ],
-    "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine up to ten times the gain, 10,000,000 KM. Čl. 136 forbids it on either of its paragraphs: more than 5,000,000 KM (st. 1) and more than twice the gain, 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. For offences with more than three years čl. 148 st. 2 goes up to twenty times. Both articles are in the wording of 36/03. Doubts, for the certifying session: (1) each paragraph of čl. 148 names a kind of offence and čl. 136 none, so either paragraph alone looks like the special rule; but st. 1 and 2 together cover every offence, and if they prevailed the multiple of čl. 136 st. 2 would never apply; (2) čl. 136 could be read as the general bounds within which čl. 148 sets the penalties, which also makes the ten- and twentyfold limits idle above twice the amount; (3) whether st. 2 raises the ceiling of st. 1 or lowers it: the witness exceeds both. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine up to ten times the gain, 10,000,000 KM. Čl. 136 forbids it on either of its paragraphs: more than 5,000,000 KM (st. 1) and more than twice the gain, 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. For offences with more than three years čl. 148 st. 2 goes up to twenty times. Both articles are in the wording of 36/03. Is either the special rule? Read as neither (MH-1604): every offence is punishable by at most three years (or a fine) or by more, so čl. 148 st. 1 and 2 divide all offences of legal persons into two parts, and a class stated in parts is compared whole (docs/method/conflicts.md, MH-1247). Compared whole, the two articles govern the same fines (`same_scope`) and the conflict is genuine (`conflict`). The other reading: one paragraph of čl. 148 alone is narrower than čl. 136 and prevails (`settled_if_paragraph_alone`). Against it: the same holds of the other paragraph, and the limit of čl. 136 st. 2 would then never matter (`twofold_limit_idle`). If instead čl. 136 were the outer limit, the multiples of čl. 148 would be idle above twice the gain (`multiples_idle`). The cross-check session should settle this choice; if it finds each paragraph to be a special rule of its own, the finding stays a candidate. Whether čl. 136 st. 2 raises, replaces or adds to the ceiling of st. 1 does not matter: `conflict` holds on all three. Left out of the permission: a fine beside confiscation of property (čl. 139 st. 2) and one in a suspended sentence (čl. 140 st. 2). Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2168",
+      "theorem": "BihLaw.Findings.Bih2168.conflict"
+    }
   },
   {
     "id": "BIH-2169",
@@ -116920,11 +116932,15 @@
     "defect": {
       "rule_norm": 1,
       "condition": "za krivična djela protiv oružanih snaga Federacije",
-      "why_unsatisfiable": "no law read here lays down an offence against the armed forces of the Federation since 42/10 čl. 69 deleted chapter XXXIII (čl. 399 to 418), and only an act laid down by law is an offence (čl. 21)"
+      "why_unsatisfiable": "the words name chapter XXXIII ('Krivična djela protiv oružanih snaga Federacije', čl. 399 to 418), whose articles 42/10 čl. 69 deleted, and only an act laid down by law is an offence (čl. 21)"
     },
-    "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), and no provision of the Krivični zakon now lays down one against the armed forces of the Federation; the word search over the act finds only offences of the chapters on the constitutional order and on public order. So the ban has no case left. Doubts: (1) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (2) čl. 14 st. 1 extends the general part to offences in other laws of the Federation: none against its armed forces is in corpus/, but not every law is; (3) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+    "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, the exact name of chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), so the ban has no case left. Proved in MH-1604 on this reading: 'krivična djela protiv …' names a chapter, as in čl. 13 st. 1 item a) ('iz glave XV (Krivična djela protiv ustavnog poretka Federacije)'), 43a st. 4 and 49 st. 2; before 42/10 the rule had cases (`live_in_2003`). Doubts: (1) if the words meant any offence whose object is the armed forces, čl. 155 (handing troops to the enemy) could count, and the conditions could be met (`live_by_object`); the ban would still change nothing there, since čl. 155 is punished by at least three, or one to ten years, and an admonition is open only up to one year, or three (čl. 61 st. 1 and 2); (2) on that same reading an offence in another law of the Federation (čl. 14 st. 1) would count: none is in corpus/, but not every law is; (3) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (4) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
     "found_in": "MH-1305",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2169",
+      "theorem": "BihLaw.Findings.Bih2169.defect"
+    }
   },
   {
     "id": "BIH-2170",

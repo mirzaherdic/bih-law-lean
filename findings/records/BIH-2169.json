@@ -37,9 +37,13 @@
   "defect": {
     "rule_norm": 1,
     "condition": "za krivična djela protiv oružanih snaga Federacije",
-    "why_unsatisfiable": "no law read here lays down an offence against the armed forces of the Federation since 42/10 čl. 69 deleted chapter XXXIII (čl. 399 to 418), and only an act laid down by law is an offence (čl. 21)"
+    "why_unsatisfiable": "the words name chapter XXXIII ('Krivična djela protiv oružanih snaga Federacije', čl. 399 to 418), whose articles 42/10 čl. 69 deleted, and only an act laid down by law is an offence (čl. 21)"
   },
-  "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), and no provision of the Krivični zakon now lays down one against the armed forces of the Federation; the word search over the act finds only offences of the chapters on the constitutional order and on public order. So the ban has no case left. Doubts: (1) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (2) čl. 14 st. 1 extends the general part to offences in other laws of the Federation: none against its armed forces is in corpus/, but not every law is; (3) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "explanation": "Čl. 61 st. 5 excludes the court admonition for one group of offences: those against the armed forces of the Federation, the exact name of chapter XXXIII of this law (čl. 399 to 418). 42/10 čl. 69 deleted that chapter, and čl. 1 of the same law made a 'vojna osoba' a member of the Armed Forces of BiH. An offence must be laid down by law (čl. 21), so the ban has no case left. Proved in MH-1604 on this reading: 'krivična djela protiv …' names a chapter, as in čl. 13 st. 1 item a) ('iz glave XV (Krivična djela protiv ustavnog poretka Federacije)'), 43a st. 4 and 49 st. 2; before 42/10 the rule had cases (`live_in_2003`). Doubts: (1) if the words meant any offence whose object is the armed forces, čl. 155 (handing troops to the enemy) could count, and the conditions could be met (`live_by_object`); the ban would still change nothing there, since čl. 155 is punished by at least three, or one to ten years, and an admonition is open only up to one year, or three (čl. 61 st. 1 and 2); (2) on that same reading an offence in another law of the Federation (čl. 14 st. 1) would count: none is in corpus/, but not every law is; (3) an offence committed before 42/10 is judged by the law of that time unless the later one is milder (čl. 5), so the ban may still matter as part of the old law, not of this one; (4) the practical effect is nil. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
   "found_in": "MH-1305",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2169",
+    "theorem": "BihLaw.Findings.Bih2169.defect"
+  }
 }

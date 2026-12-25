@@ -30,7 +30,11 @@
     "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
     "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
   },
-  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Same shape as the finding on item b). Doubts: (1) a court will impose 45 years; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Since 42/10 the single sentence must exceed each sentence determined and may not exceed 45 years; before, the long-term sentence alone was imposed. Where 45 years is determined for one offence and any sentence for another, nothing is both above 45 and at most 45. The case is rare: it needs the longest sentence of all. Below 45 years one year more always does beside five years of prison (`below_max_possible`). Same shape as BIH-2166 on item b). Proved in MH-1604; a continued offence (čl. 55) and an independent sentence for an offence committed while serving one (čl. 56 st. 2) are left out of the duty. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment may be laid down only beside another punishment (čl. 43b st. 2), but nothing stops a court from determining 45 years where it is laid down, as for čl. 166 st. 2. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
   "found_in": "MH-1305",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2167",
+    "theorem": "BihLaw.Findings.Bih2167.defect"
+  }
 }
