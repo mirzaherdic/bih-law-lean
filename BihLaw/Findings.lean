@@ -1570,6 +1570,7 @@ import BihLaw.Findings.Bih1342CrossCheck
 import BihLaw.Findings.Bih1343
 import BihLaw.Findings.Bih1343CrossCheck
 import BihLaw.Findings.Bih1344
+import BihLaw.Findings.Bih1344CrossCheck
 import BihLaw.Findings.Bih1345
 import BihLaw.Findings.Bih1346
 import BihLaw.Findings.Bih1346CrossCheck
@@ -1577,6 +1578,7 @@ import BihLaw.Findings.Bih1347
 import BihLaw.Findings.Bih1348
 import BihLaw.Findings.Bih1348CrossCheck
 import BihLaw.Findings.Bih1349
+import BihLaw.Findings.Bih1349CrossCheck
 import BihLaw.Findings.Bih1350
 import BihLaw.Findings.Bih1350CrossCheck
 import BihLaw.Findings.Bih1351
@@ -1599,6 +1601,7 @@ import BihLaw.Findings.Bih1360
 import BihLaw.Findings.Bih1361
 import BihLaw.Findings.Bih1361CrossCheck
 import BihLaw.Findings.Bih1362
+import BihLaw.Findings.Bih1362CrossCheck
 import BihLaw.Findings.Bih1363
 import BihLaw.Findings.Bih1363CrossCheck
 import BihLaw.Findings.Bih1364
@@ -1607,6 +1610,7 @@ import BihLaw.Findings.Bih1365CrossCheck
 import BihLaw.Findings.Bih1366
 import BihLaw.Findings.Bih1366CrossCheck
 import BihLaw.Findings.Bih1367
+import BihLaw.Findings.Bih1367CrossCheck
 import BihLaw.Findings.Bih1368
 import BihLaw.Findings.Bih1369
 import BihLaw.Findings.Bih1370
@@ -1614,6 +1618,7 @@ import BihLaw.Findings.Bih1370CrossCheck
 import BihLaw.Findings.Bih1371
 import BihLaw.Findings.Bih1371CrossCheck
 import BihLaw.Findings.Bih1372
+import BihLaw.Findings.Bih1372CrossCheck
 import BihLaw.Findings.Bih1373
 import BihLaw.Findings.Bih1374
 import BihLaw.Findings.Bih1375

@@ -37,6 +37,8 @@ Modelling choices.
 * The consent of the Government is a condition for cantonal bodies only, as čl. 62 st. 3 words it.
 * ZN fills some posts with no advertisement at all (a trainee, čl. 38; a redundant employee, čl. 39 st. 3). They are filled by no public
   competition either, so they are no exception for the conduct modelled here.
+* Fixed-term posts are outside ZN čl. 21: čl. 30 st. 7 sends them to 'čl. od 23. do 26.' only (condition `openEnded`, added in the cross-check,
+  MH-1327; `no_collision_fixed_term`).
 * Bodies: the cantonal and municipal administration bodies (Posavina čl. 1 st. 2, ZN čl. 1), in both norms. The services of Posavina čl. 81
   (the Assembly's staff, attorneys, courts, prosecutors) are left out: there the law applies only 'ako posebnim zakonom nije drugačije
   propisano', which may give way to ZN.
@@ -75,6 +77,8 @@ structure Vacancy where
   filledInternally : Bool
   /-- 'prethodna suglasnost Vlade za popunu' (Posavina čl. 62 st. 3) -/
   governmentConsent : Bool
+  /-- The post is filled for an indefinite term, not a fixed one (ZN čl. 30 st. 7). -/
+  openEnded : Bool
   deriving DecidableEq, Repr
 
 /-- How the head goes about filling the post. -/
@@ -98,38 +102,43 @@ def cantonal : Norm Vacancy Procedure :=
 
 /-- ZN čl. 21 st. 1 and 23 st. 1 with čl. 1 and 19 (quoted above).
 
-Conditions encoded: a cantonal or municipal body; a vacant employee post; not filled by a move inside the body. Compliant: a public
-competition only after an internal advertisement that did not fill the post. -/
+Conditions encoded: a cantonal or municipal body; a vacant employee post; not filled by a move inside the body; filled for an
+indefinite term (čl. 30 st. 7). Compliant: a public competition only after an internal advertisement that did not fill the post. -/
 def federal : Norm Vacancy Procedure :=
   { source := znSource "čl. 21 st. 1, čl. 23 st. 1"
     enacted := 20050816
-    scope := fun v => v.level ≠ .other ∧ v.vacantEmployeePost = true ∧ v.filledInternally = false
+    scope := fun v => v.level ≠ .other ∧ v.vacantEmployeePost = true ∧ v.filledInternally = false ∧ v.openEnded = true
     deontic := .duty fun _ p => p.publicCompetition = true → p.internalAdvertisementFirst = true }
 
-/-- Every vacancy the cantonal article reaches is a collision. -/
-theorem collide (v : Vacancy) (h : cantonal.scope v) : Collide cantonal federal v :=
-  ⟨Norm.applies_of_no_exceptions rfl h, Norm.applies_of_no_exceptions rfl ⟨h.1, h.2.1, h.2.2.1⟩,
+/-- Every vacancy for an indefinite term the cantonal article reaches is a collision. -/
+theorem collide (v : Vacancy) (h : cantonal.scope v) (ho : v.openEnded = true) : Collide cantonal federal v :=
+  ⟨Norm.applies_of_no_exceptions rfl h, Norm.applies_of_no_exceptions rfl ⟨h.1, h.2.1, h.2.2.1, ho⟩,
     ⟨true, false⟩, rfl, fun hf => Bool.noConfusion (hf rfl)⟩
 
 /-- Witness: a post of an employee in a cantonal ministry is vacant, nobody in the ministry can be moved to it, and the Government has
 consented to filling it. -/
 def witness : Vacancy :=
-  { level := .cantonal, vacantEmployeePost := true, filledInternally := false, governmentConsent := true }
+  { level := .cantonal, vacantEmployeePost := true, filledInternally := false, governmentConsent := true,
+    openEnded := true }
 
 /-- In the witness čl. 62 has the head announce the public competition at once; ZN wants the internal advertisement, open to the employees
 of all bodies in the Federation, first. -/
 theorem conflict : GenuineConflict cantonal federal :=
-  ⟨witness, collide witness ⟨by decide, rfl, rfl, fun _ => rfl⟩,
+  ⟨witness, collide witness ⟨by decide, rfl, rfl, fun _ => rfl⟩ rfl,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Control: a head who advertises internally first, without success, and then holds the competition uses the cantonal permission and
 meets ZN. -/
-theorem both_can_be_met (v : Vacancy) (hv : cantonal.scope v) : ∃ p : Procedure, p.publicCompetition = true ∧
+theorem both_can_be_met (v : Vacancy) (hv : cantonal.scope v) (ho : v.openEnded = true) : ∃ p : Procedure, p.publicCompetition = true ∧
     federal.scope v ∧ (p.publicCompetition = true → p.internalAdvertisementFirst = true) :=
-  ⟨⟨true, true⟩, rfl, ⟨hv.1, hv.2.1, hv.2.2.1⟩, fun _ => rfl⟩
+  ⟨⟨true, true⟩, rfl, ⟨hv.1, hv.2.1, hv.2.2.1, ho⟩, fun _ => rfl⟩
 
 /-- Control: a post filled by a move inside the body is outside both articles. -/
 theorem no_collision_filled (v : Vacancy) (h : v.filledInternally = true) : ¬ Collide cantonal federal v :=
   fun hc => Bool.noConfusion (h.symm.trans hc.1.1.2.2.1)
+
+/-- Control: a fixed-term post is outside ZN čl. 21 (čl. 30 st. 7). -/
+theorem no_collision_fixed_term (v : Vacancy) (h : v.openEnded = false) : ¬ Collide cantonal federal v :=
+  fun hc => Bool.noConfusion (h.symm.trans hc.2.1.1.2.2.2)
 
 end BihLaw.Findings.Bih1344
