@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **140** · reference to a deleted provision: **35** · repeated word: **51**
+Total: broken reference to another act: **3** · broken internal reference: **141** · reference to a deleted provision: **35** · repeated word: **52**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26787,6 +26787,12 @@ broken internal reference: 1
 
 - LINT-00115 (probable, broken internal reference) čl. 76: “tačka f) stava (6) člana 21.” → čl. 21 st. 6 tač. f. canton-srednjobosanski/zakon-o-gradjenju čl. 21 st. 6 lists 5 lettered points (a, b, c, d, e) and no point f. The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOGradjenju.lint_00115`
 
+### corpus/canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije
+
+broken internal reference: 1
+
+- LINT-00247 (probable, broken internal reference) čl. 74: “stav (5) člana 26. ovoga zakona” → čl. 26 st. 5. canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije čl. 26 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonONabavciDrzanjuINosenjuOruzjaIMuni.lint_00247`
+
 ### corpus/canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna
 
 broken internal reference: 1
@@ -26801,6 +26807,12 @@ broken internal reference: 4
 - LINT-00135 (certain, broken internal reference) čl. 75: “stava (2) člana 56. ovoga zakona” → čl. 56 st. 2. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 56 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00135`
 - LINT-00136 (certain, broken internal reference) čl. 77: “stav (9) člana 54. ovoga zakona” → čl. 54 st. 9. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 54 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00136`
 - LINT-00137 (certain, broken internal reference) čl. 77: “stav (3) člana 62. ovoga zakona” → čl. 62 st. 3. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 62 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00137`
+
+### corpus/canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira
+
+repeated word: 1
+
+- LINT-00248 (probable, repeated word) čl. 15: “se se”. 'se se' in čl. 15, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00248`
 
 ### corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca
 

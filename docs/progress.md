@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1649 · Ingested the weapons law (12/14, 9/15, 10/22) and the public order law (3/10) of Srednjobosanski kanton and the public order laws of Kanton 10 (6/23, 7/23) and Hercegovačko-neretvanski kanton (9/09, transcribed from a scan): 175 articles, 38 edits; 2 lint entries (LINT-00247, 00248); Kanton 10 has a new weapons law of 2026, not found as published (MH-1677); the HNK weapons law is MH-1675; norms MH-1676, 1678, 1679, candidate searches MH-1680, 1681; leads in documentation/leads/mh-1649-weapons-public-order.md
 - 2026-12-25 · MH-1672 · Norms of the public order laws of Kanton Sarajevo (130) and Bosansko-podrinjski kanton (133): 263 norms, each listed conduct with its fine, legal persons per item; coverage complete; leads added for MH-1674
 - 2026-12-25 · MH-1666 · Norms of the ŽZH weapons law (5/17, 16/18, 9/19, 2/21): 562 norms for all 97 articles, every paragraph and item linked; the new law is still a draft; leads added for MH-1668
 - 2026-12-25 · MH-1657 · Norms of the FBiH laws on veterinary medicines (15/98, 70/08; 186) and on secondary raw materials (35/98, 109/12, 15/16; 40), all paragraphs linked; leads for MH-1658

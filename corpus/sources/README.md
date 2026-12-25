@@ -216,5 +216,8 @@ Every section of the source records in this directory and the files that hold it
 | Kanton Sarajevo: weapons and public order laws (MH-1647) | `canton-sarajevo` |
 | ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |
+| Hercegovačko-neretvanski kanton: weapons and public order laws (MH-1649) | `canton-hercegovacko-neretvanski` |
+| Kanton 10: weapons and public order laws (MH-1649) | `canton-10` |
+| Srednjobosanski kanton: weapons and public order laws (MH-1649) | `canton-srednjobosanski` |
 | The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654) | `fbih--social-protection` |
 | Early retirement of veterans (41/13 to 6/26) and holders of war honours (70/05 to 6/26) (MH-1655) | `fbih--social-protection` |

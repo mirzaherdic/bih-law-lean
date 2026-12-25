@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o nabavci, držanju i nošenju oružja i municije",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+  "source_urls": [
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+    "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2015/bosanski_jezik_sluzbene_novine_9_2015.pdf",
+    "https://web.archive.org/web/20250402232523id_/http://www.mupsbk-ksb.gov.ba/images/ZAKON/Slu%C5%BEbene_novine_SBK_br._10-2022.pdf"
+  ],
+  "fetched_at": "2026-12-25T02:18:29Z",
+  "consolidated": false,
+  "articles": 87,
+  "repealed": {
+    "čl. 4": {
+      "by": "10/22 čl. 2",
+      "footnote": "Član 4. Zakona briše se."
+    }
+  },
+  "notes": [
+    "No consolidated text: the law as published in 12/14 (item 426, Broj: 01-02-326/14; in force on the eighth day after publication, applied from six months later, čl. 86) with the Zakon o izmjenama 9/15 (item 351, Broj: 01-02-352/15) and the Zakon o izmjenama i dopunama 10/22 of 28. 10. 2022 (item 792, Broj: 01-02-989/22) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where a note here says otherwise. The masthead of 12/14 gives 'oktobra 2014.' with no day, so `published` is left out.",
+    "Source: 12/14 and 9/15 are whole issues, Bosnian edition, on the Government's site (sbk-ksb.gov.ba); 10/22 is the Ministry of Interior's file, read from the Wayback Machine because the Ministry's site (mupsbk-ksb.gov.ba) answers with a challenge page. The file of 10/14 on the Government's site also holds a text of this law, with no item number and other wording; the amending laws cite 12/14, so 10/14 was not used. Amendment check (2026-12-25): the canton's registers of acts for 2016 and 2020 to 2025, and the text of 104 issue files of 2013 to 2019 and of 2026 (to 13/26), were searched for the law's title. No later amendment was found.",
+    "10/22 has provisions of its own that are not part of this text: čl. 18 (amnesty: whoever holds an unregistered category B weapon hands it in and applies for registration, without proof of its origin), čl. 19 (pending proceedings end under the earlier text).",
+    "References that 10/22 did not adjust: it replaced čl. 3 and 7 and deleted čl. 4, but čl. 8 st. (1), 27 st. (9) and (10), 69 and others still cite the earlier st. and tačke of čl. 7; it deleted čl. 5 st. (3) on the register of sniper sights, and čl. 73 st. (2) still names the 'snajper'. čl. 65: 10/22 adds st. (2); the first paragraph has no printed number.",
+    "It ended the law 11/02, 8/05 (čl. 85).",
+    "One letter corrected: in 10/22 čl. 12 the text layer has a Cyrillic 'о' in 'o onesposobljavanju vatrenog oružja' (here čl. 29 st. (11)).",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph (1): 'niciju za to oružje [stav' / '(5) člana 27. ovoga zakon'.",
+    "Edits applied: 9/15 čl. 1: replace čl. 44; 9/15 čl. 2: replace čl. 50; 9/15 čl. 3: replace čl. 64; 9/15 čl. 4: replace čl. 79; 10/22 čl. 1: replace_article čl. 3; 10/22 čl. 2: repeal čl. 4; 10/22 čl. 3: replace_paragraph čl. 5; 10/22 čl. 3: delete_paragraph čl. 5; 10/22 čl. 4: replace_article čl. 7; 10/22 čl. 5: insert_paragraph čl. 8; 10/22 čl. 5: insert_paragraph čl. 8; 10/22 čl. 6: replace čl. 11; 10/22 čl. 6: insert_paragraph čl. 11; 10/22 čl. 6: insert_paragraph čl. 11; 10/22 čl. 7: replace_paragraph čl. 12; 10/22 čl. 8: replace čl. 16; 10/22 čl. 9: insert_paragraph čl. 17; 10/22 čl. 9: replace čl. 17; 10/22 čl. 9: replace čl. 17; 10/22 čl. 9: replace čl. 17; 10/22 čl. 9: replace čl. 17; 10/22 čl. 10: replace čl. 24; 10/22 čl. 10: replace čl. 24; 10/22 čl. 10: replace čl. 24; 10/22 čl. 11: replace_article čl. 26; 10/22 čl. 11: set_title čl. 26; 10/22 čl. 12: replace čl. 29; 10/22 čl. 12: replace čl. 29; 10/22 čl. 12: replace čl. 29; 10/22 čl. 12: insert_paragraph čl. 29; 10/22 čl. 13: replace_article čl. 58; 10/22 čl. 14: insert_paragraph čl. 65; 10/22 čl. 15: replace čl. 67; 10/22 čl. 16: replace čl. 73; 10/22 čl. 17: insert_article čl. 78a."
+  ]
+}

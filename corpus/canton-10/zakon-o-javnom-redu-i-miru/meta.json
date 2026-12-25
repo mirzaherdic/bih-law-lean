@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o javnom redu i miru",
+  "jurisdiction": "canton-10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+  "source_urls": [
+    "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+    "https://web.archive.org/web/20250403185344id_/https://www.mupk10.gov.ba/public/zakonski_propisi/narodne-novine-7.pdf%20Ispravak%20tiskarske%20gre%C5%A1ke%20Zakon%20o%20ojavnom%20redu%20i%20miru%20HB%C5%BD.pdf"
+  ],
+  "fetched_at": "2026-12-25T02:18:36Z",
+  "consolidated": false,
+  "articles": 49,
+  "published": {
+    "issue": "6/23",
+    "date": "2023-07-25",
+    "source": "the issue's masthead ('Str. 471 - Broj 6 25. srpnja 2023.')"
+  },
+  "notes": [
+    "No consolidated text: the law as published in 6/23 (item 217, pp. 469–479; Broj: 01-02-39.2/22, adopted 12. 6. 2023; in force on the eighth day after publication, čl. 49) with the correction 7/23 of 25. 8. 2023 (item 301, pp. 672–674), which prints čl. 2, 31 and 40 anew: 6/23 had left out čl. 2 st. (1) c) to p) and had put čl. 31 st. (3) into čl. 40.",
+    "Source: the Ministry of Interior's files of the gazette pages, from the Wayback Machine (captures of 3. 4. 2025; the Ministry's and the gazette's sites answer with a challenge page): 6/23 as page images (SHA-256 dfeace13ca5e9239aa8204cbafac18864851ef5ff2c3833bba5f909497cc0f60), 7/23 as the issue with a text layer (SHA-256 5855713f3b9068656c531929ac5e3beabf9ab4c1aa391ac1b951baba2bd526c1). The text of both in scripts/corpus/transcribed/ is the text layer of the gazette's own files; it was read against the 11 page images of 6/23 and found line by line in 7/23, with no difference. Amendment check (2026-12-25): the text of the free issues of 2017 to 10/25 was searched for the law's title, and a web search and the Assembly's archived papers of 2026 named no amendment. Not searched: the issues of 2026 (subscription). Later issues cite the law as '6/23'.",
+    "It ended the law 4/07 (čl. 48).",
+    "As printed in the gazette, not corrected (the issue seems to have been set from a scanned draft): čl. 3 st. (1) d) 'zabrana vršenja noziva HieHfnncti ili dužnosti' (read: poziva, djelatnosti ili dužnosti); čl. 6 st. (2) 'iznosu od 6’ .00 do 1.200,00 KM' (the lower limit is misprinted, so not known); čl. 11 st. (2) '1.000,000 do 2.000,00 KM'; čl. 13 st. (2) 'od 1.000.000 do 2.000.00 KM'; čl. 33 st. (8) '(3) _ čianka'; čl. 42 st. (2) 'najmanje 3 Odana' (read: 30 dana, as čl. 44 'trideset dana'); čl. 44 st. (1) a run of words without spaces; čl. 35 has two paragraphs numbered (2).",
+    "Paragraph numbers written '(l)' or '2)' in the text layer are read as '(1)' and '(2)', and a space is put after a paragraph's number or an item's letter where it is missing.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order_2.py): running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph (1): 'estu materijale iz stavka' / '(1) ovog članka ističe il'. 74 words divided at a line end were rejoined.",
+    "Edits applied: 7/23 ispravak: replace_article čl. 2; 7/23 ispravak: replace_article čl. 31; 7/23 ispravak: replace_article čl. 40."
+  ]
+}

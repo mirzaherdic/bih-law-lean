@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00248",
+  "category": "repeated_word",
+  "act": "canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+  "article": "čl. 15",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 1,
+  "offset": 127,
+  "evidence": "'se se' in čl. 15, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00248",
+  "found_in": "MH-1649"
+ }
+]

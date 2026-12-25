@@ -304,3 +304,21 @@ lists under `scripts/corpus/amendments/`. Searched on 2026-12-24.
 
 Zakon o lokalnoj samoupravi, Službene novine HNK 4/00 (item 52, from p. 1; adopted 27. 6. 2000). **Gap** (2026-12-24): the gazette's text is not free, and no official copy was found. The Assembly's lists of adopted acts 1998 to 2024 show no
 amendment; its programme of 2015 planned one 'po presudi Ustavnog suda F BiH'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## Hercegovačko-neretvanski kanton: weapons and public order laws (MH-1649)
+
+Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`no`). Replaces what the 'Not ingested' row of the internal affairs record above says of these two laws.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o javnom redu i miru | 9/09 (31. 12. 2009, item 460, pp. 27–33) | **Ingested**, transcribed by hand from the scan; ended 2/05 |
+| Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu | 5/17 (7. 6. 2017, item 193), 5/20 | Not ingested: 21 and 2 scanned pages to transcribe, an issue of its own (MH-1675) |
+
+- Files: the Ministry's list of laws (mup.hnzk.ba), scans without a text layer, one per edition of the site, under
+  `https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`:
+  - 9/09: `20260409_11_31-asset-639113311140395051.pdf`
+  - 5/17: `20260409_11_31-asset-639113310680257610.pdf` (Croatian), `20260409_11_51-asset-639113322951581065.pdf` (Bosnian)
+  - 5/20: `20260409_11_31-asset-639113310680254513.pdf` (Croatian), `20260409_11_51-asset-639113322951579275.pdf` (Bosnian)
+- Amendment check (2026-12-25): the Ministry's list alone; the gazette is not free online.
+
+The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**

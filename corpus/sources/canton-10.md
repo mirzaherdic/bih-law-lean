@@ -335,3 +335,20 @@ Zakon o lokalnoj samoupravi, Narodne novine HBŽ 4/98 (27. 3. 1998, items 49 and
 
 Needed: pp. 241–242 of 13/00, from the Assembly or the Government. The base text is then ready to ingest from the Ministry's copy, checked against the scan of 4/98 (`/1998/NN_04_1998.pdf`, CCITT images, `scripts/corpus/g4.py`). Later issues with a text layer show no other amendment or repeal
 (MH-1360; 16 or 17 files, among them 13 to 15/99 and 1 to 3/01, have none). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## Kanton 10: weapons and public order laws (MH-1649)
+
+Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`ho`). The public order law is no longer 'outside', as the internal affairs record above says.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o javnom redu i miru | 6/23 (item 217), 7/23 (ispravak, item 301) | **Ingested**, the correction applied; ended 4/07 |
+| Zakon o oružju i streljivu Hercegbosanske županije (2026) | number not found; adopted 27. 4. 2026, in force since 19. 5. 2026 by the press (hercegovina.info 255540, 266800) | Not ingested: the text as published was not found (MH-1677) |
+| Zakon o oružju i streljivu | 6/13, 8/13, 7/18, 6/21 | Not ingested: replaced by the law of 2026 |
+
+- vladahbz.com, mupk10.gov.ba and skupstinahbz.com answer with a challenge page; all files come from the Wayback Machine. The Ministry's files of 6/23 (page images) and 7/23 are under `mupk10.gov.ba/public/zakonski_propisi/`.
+- The new weapons law: the gazette's issues of 2026 need a subscription. Archived are the draft (`mupk10.gov.ba/public/javna-rasprava-oruzje-25/`, capture 20251211054240) and the proposal sent to the Assembly, in three parts
+  (`skupstinahbz.com/wp-content/uploads/2026/04/`: `Prijedlog-Zakona-o-oruzju-i-streljivu-HBZ.pdf`, `Prijedlog-zakona-o-oruzju-II.d-dio.pdf`, `Prijedlog-Zakona-o-oruzju-III.-dio.pdf`). Drafts do not enter `corpus/`.
+- Amendment check (2026-12-25) of the public order law: the free issues of 2017 to 10/25, a web search and the Assembly's archived papers of 2026.
+
+The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**

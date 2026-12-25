@@ -265,3 +265,19 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
   of laws of 2023 to 2026 show none either.
 - **Not ingested, leads**: the municipal decisions on water supply (čl. 14, 32, 59), which set the conditions of a connection; the cantonal Zakon o vodama (11/09
   with later amendments, one of 2025).
+
+## Srednjobosanski kanton: weapons and public order laws (MH-1649)
+
+Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`sw`, `so`). Replaces what the 'Not ingested' row of the internal affairs record above says of these two laws.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o nabavci, držanju i nošenju oružja i municije | 12/14 (item 426, 01-02-326/14), 9/15 (item 351), 10/22 (28. 10. 2022, item 792) | **Ingested**, both amending laws applied; ended 11/02, 8/05 |
+| Zakon o prekršajima protiv javnog reda i mira | 3/10 (Broj 01-02-77/2010 of 9. 2. 2010; the number as a paper on the courts' site cites it) | **Ingested** as published; ended 7/00, 8/05 |
+
+- Files: 12/14 and 9/15 are whole issues (Bosnian edition) on the Government's site (`sbk-ksb.gov.ba/media/documents/sluzbene/`). 10/22 and the law of 2010 (`images/zakoni/jrm.pdf`) come from the Wayback Machine, since the
+  Ministry's site (mupsbk-ksb.gov.ba) answers with a challenge page.
+- The file of 10/14 on the Government's site holds another text of the weapons law, without an item number. The amending laws cite 12/14, so 10/14 was not used.
+- Amendment check (2026-12-25): the registers of 2016 and 2020 to 2025 and 104 issue files (2013 to 2019, and 2026 to 13/26). Not searched: 2010 to 2012, not online.
+
+The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**

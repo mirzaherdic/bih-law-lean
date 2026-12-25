@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00247",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije",
+  "article": "čl. 74",
+  "quote": "stav (5) člana 26. ovoga zakona",
+  "target": "čl. 26 st. 5",
+  "target_act": "canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije",
+  "target_article": "čl. 26",
+  "target_paragraph": 5,
+  "evidence": "canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije čl. 26 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonONabavciDrzanjuINosenjuOruzjaIMuni.lint_00247",
+  "found_in": "MH-1649"
+ }
+]
