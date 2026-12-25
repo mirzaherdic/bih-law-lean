@@ -160,6 +160,7 @@ import BihLaw.Discovery.KsKup12
 import BihLaw.Discovery.KsKup36
 import BihLaw.Discovery.KsKup68
 import BihLaw.Discovery.KsLs25
+import BihLaw.Discovery.KsMinInsp
 import BihLaw.Discovery.KsPou69
 import BihLaw.Discovery.KsSzz149
 import BihLaw.Discovery.KsVo97

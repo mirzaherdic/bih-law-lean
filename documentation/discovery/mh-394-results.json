@@ -19523,6 +19523,63 @@
       "known": []
     },
     {
+      "id": "ks-min-insp",
+      "title": "Kanton Sarajevo law on the ministries and other administrative bodies čl. 7, 12, 17, 20, 21: which body carries out an inspection",
+      "module": "BihLaw.Discovery.KsMinInsp",
+      "rules": 6,
+      "features": [
+        {
+          "field": "inspectionField",
+          "kind": "enum",
+          "values": [
+            "fire",
+            "administrative",
+            "budget",
+            "education",
+            "water"
+          ],
+          "article": "čl. 12 st. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1",
+                "čl. 21 st. 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "inspectionField": "fire"
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-pou-69",
       "title": "KS Zakon o predškolskom odgoju i obrazovanju čl. 69 st. 1–2: how long an educator with secondary or post-secondary education found in the post may stay, by years of service",
       "module": "BihLaw.Discovery.KsPou69",

@@ -15366,6 +15366,58 @@
       }
     },
     {
+      "schedule": "ks-min-insp",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 21 st. 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "inspectionField": "fire"
+        },
+        "point": []
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.KsMinInsp",
+        "theorem": "BihLaw.Discovery.KsMinInsp.settled_c12_1_c21_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton Sarajevo law on the ministries and other administrative bodies čl. 7, 12, 17, 20, 21: čl. 12 st. 1 and čl. 21 st. 1 both apply at  (inspectionField = fire)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o ministarstvima i drugim organima uprave Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 40/22",
+            "article": "čl. 12 st. 1",
+            "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_ministarstvima_i_drugim_organima_uprave_kantona_sarajevo_0.pdf",
+            "quote": "Ministarstvo unutrašnjih poslova vrši upravne i stručne poslove utvrđene ustavom, zakonom i drugim propisima, koji se odnose na ostvarivanje nadležnosti Kantona u oblasti unutrašnjih poslova i poslove inspekcijskog nadzora nad radom agencija za zaštitu ljudi i imovine i unutrašnjih zaštitarskih službi, poslove inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara i poslove inspekcijskog nadzora nad radom općinskih organa uprave nadležnih za vođenje matičnih knjiga i organa starateljstva i civilnim registrom, u skladu sa zakonom i odgovarajućim provedbenim propisima."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o ministarstvima i drugim organima uprave Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 40/22",
+            "article": "čl. 21 st. 1",
+            "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_ministarstvima_i_drugim_organima_uprave_kantona_sarajevo_0.pdf",
+            "quote": "Kantonalna uprava civilne zaštite vrši upravne i stručne poslove utvrđene zakonom i drugim propisima, koje se odnose na ostvarivanje nadležnosti Kantona u oblasti zaštite i spašavanja, zaštite od požara i vatrogastvo i poslove inspekcije civilne zaštite, inspekcije za zaštitu od požara i inspekcije za vatrogastvo, u skladu sa zakonom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-min-insp: at  (inspectionField = fire) both čl. 12 st. 1 and čl. 21 st. 1 apply and fix different outcomes. Priority: the two rules have the same conditions: review by hand. Readings taken as input: Each inspection is read as given to the one body named, so two bodies exclude each other (Outcomes.exact). That is a reading: the act does not say 'only', and čl. 12 st. 1 and čl. 21 st. 1 both add 'u skladu sa zakonom', which leaves the division to the FBiH law on fire protection (čl. 148, 150, 151). 'sprovođenje mjera zaštite od požara' (čl. 12) and 'zaštita od požara' (čl. 21) are put in one field 'fire', the widest overlap the words allow. Of the sixteen inspections of čl. 20 st. 2 only the education and the water inspection are in the grid, those a lead named; the other fourteen, and the inspections that only čl. 12 or only čl. 21 names (guard agencies, registers, guardianship, civil protection, firefighting), are named once in the act and were compared by reading. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-zps-97",
       "pair": [
         "čl. 97 st. 2 tač. b",

@@ -1,0 +1,151 @@
+{
+ "issue": "MH-2053",
+ "kind": "sweep",
+ "title": "Find candidates: the Kanton Sarajevo law on the ministries and other administrative bodies (40/22) within itself, against the FBiH 35/05 and against the laws on who has which task",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo",
+   "fingerprint": "1063cf64b715b7a45ee93b9cf7dfe734f9b9286d7c934da84602d0ee2d861da4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 1–31 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "Every article read and compared within the act, with 35/05 and with the cantonal and FBiH laws named in the leads file (by search for the bodies and tasks, not whole). All leads dropped with reasons, among them the fire inspection (as BIH-1886) and the water inspection. Compared with BIH-0451 and BIH-1889.",
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 7, 12, 17, 20, 21 (fire, administrative, budget, education and water inspection)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md",
+     "scripts/discovery/schedules/ks-min-insp.json"
+    ],
+    "note": "The field of an inspection against the body that has it: one overlap, fire protection (čl. 12 st. 1, 21 st. 1). No defect: both articles say 'u skladu sa zakonom' and the FBiH fire protection law čl. 148, 150, 151 divides the task, as in BIH-1886 (rejected).",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-min-insp"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZMOU čl. 1–6, 8–11, 13–16, 18, 19, 22–31, and the other inspections of čl. 12, 20, 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "Each is named by one provision of the act; no second provision sorts the same case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZMOU čl. 1–31 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "The only number that sorts cases is the 50% of čl. 24 tač. d, in one provision.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 1–31 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "Every condition and in-text reference read; no conditions are joined that exclude each other.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 1–31 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "The act sets no time limits; the transitional articles (čl. 28–31) take effect on one day and can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "definitions.py: 0 definitions, 2 aliases that only shorten names, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 1, 2, 7, 20, 28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "The express domain (čl. 1, 2: the bodies and their scope) read against its outcomes: administrative tasks in no other body's scope go to the Ministry of Justice and Administration (čl. 7, last clause; decided in MH-2042)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZMOU čl. 28–31"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "One version, in force 7. 10. 2022; it replaced 36/21 on the same day (čl. 30) and the bodies and their heads continue (čl. 28, 29). The FBiH law on waters čl. 198 st. 1 is limited in time by its čl. 216 st. 2."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZMOU čl. 1–31 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2053-ks-ministries-law.md"
+    ],
+    "note": "No quota or share on parts of one whole with numbers; čl. 5 asks for proportional representation without them.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -12,15 +12,15 @@ Acts: 802 (771 with extracted norms). Techniques: 10. Pairs: 8020.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 31 | 136 | 260 | 0 | 0 | 0 | 361 | 441 |
-| finite_case | 9 | 31 | 186 | 188 | 10 | 58 | 299 | 21 | 414 |
-| threshold_grid | 20 | 31 | 202 | 184 | 45 | 125 | 189 | 6 | 437 |
-| dead_rule | 15 | 31 | 72 | 285 | 0 | 0 | 11 | 388 | 403 |
-| impossible_duty | 15 | 31 | 72 | 294 | 0 | 0 | 11 | 379 | 412 |
-| definition_defect | 13 | 0 | 95 | 85 | 0 | 0 | 75 | 534 | 193 |
-| gap | 15 | 31 | 72 | 370 | 0 | 0 | 11 | 303 | 488 |
-| temporal_scope | 14 | 31 | 66 | 412 | 0 | 0 | 35 | 244 | 523 |
-| joint_compliance | 7 | 31 | 200 | 129 | 0 | 34 | 400 | 1 | 367 |
+| semantic | 14 | 31 | 135 | 260 | 0 | 0 | 0 | 362 | 440 |
+| finite_case | 9 | 31 | 185 | 188 | 10 | 58 | 299 | 22 | 413 |
+| threshold_grid | 20 | 31 | 201 | 184 | 45 | 125 | 190 | 6 | 436 |
+| dead_rule | 15 | 31 | 71 | 285 | 0 | 0 | 11 | 389 | 402 |
+| impossible_duty | 15 | 31 | 71 | 294 | 0 | 0 | 11 | 380 | 411 |
+| definition_defect | 13 | 0 | 94 | 85 | 0 | 0 | 75 | 535 | 192 |
+| gap | 15 | 31 | 71 | 371 | 0 | 0 | 11 | 303 | 488 |
+| temporal_scope | 14 | 31 | 65 | 413 | 0 | 0 | 35 | 244 | 523 |
+| joint_compliance | 7 | 31 | 199 | 129 | 0 | 34 | 401 | 1 | 366 |
 | amendment_regression | 3 | 0 | 278 | 2 | 0 | 116 | 371 | 32 | 283 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 802 (771 with extracted norms). Techniques: 10. Pairs: 8020.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 49 | 48 | 717 | 770 | 14 | 151 | 790 | 1321 | 1584 |
+| other | 49 | 48 | 708 | 772 | 14 | 151 | 792 | 1326 | 1577 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -52,7 +52,7 @@ Acts: 802 (771 with extracted norms). Techniques: 10. Pairs: 8020.
 | canton-bosansko-podrinjski | 3 | 0 | 22 | 56 | 7 | 7 | 46 | 69 | 81 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 20 | 35 | 0 | 15 | 52 | 58 | 55 |
 | canton-posavski | 0 | 0 | 34 | 45 | 3 | 8 | 57 | 123 | 79 |
-| canton-sarajevo | 0 | 32 | 55 | 62 | 5 | 17 | 48 | 81 | 149 |
+| canton-sarajevo | 0 | 32 | 46 | 64 | 5 | 17 | 50 | 86 | 142 |
 | canton-srednjobosanski | 3 | 0 | 42 | 41 | 3 | 8 | 55 | 88 | 86 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
 | canton-unsko-sanski | 0 | 0 | 29 | 158 | 1 | 11 | 52 | 39 | 187 |
@@ -178,6 +178,7 @@ Acts: 802 (771 with extracted norms). Techniques: 10. Pairs: 8020.
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
+| `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
@@ -970,6 +971,7 @@ Acts: 802 (771 with extracted norms). Techniques: 10. Pairs: 8020.
 - `documentation/screening/mh-200.json (MH-200)`
 - `documentation/screening/mh-203.json (MH-203)`
 - `documentation/screening/mh-2030.json (MH-2030)`
+- `documentation/screening/mh-2053.json (MH-2053)`
 - `documentation/screening/mh-2059.json (MH-2059)`
 - `documentation/screening/mh-2065.json (MH-2065)`
 - `documentation/screening/mh-207.json (MH-207)`

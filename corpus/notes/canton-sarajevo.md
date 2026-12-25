@@ -155,8 +155,9 @@ Act: `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sa
 
 - **Appeals.** It names no body for appeals against a ministry's decisions. Čl. 7, last clause: the Ministry of Justice and Administration does the administrative tasks that fall in no other body's scope. What follows for the public
   order law čl. 6: `documentation/leads/mh-1674-public-order-ks-bpk.md`, "Appeal against the Ministry's own ban".
-- **Lead, not a finding**: fire protection inspection is in čl. 12 st. 1 (Ministry of Interior) and čl. 21 st. 1 (Civil Protection Administration).
-- **Norms** (MH-2052, 180): all 31 articles; one per area of a body's scope (conventions: `corpus/conventions/internal-affairs--civil-service.md`). Candidate search: MH-2053.
+- **Fire protection inspection** is in čl. 12 st. 1 (Ministry of Interior) and čl. 21 st. 1 (Civil Protection Administration), both 'u skladu sa zakonom': no contradiction, the FBiH fire protection law
+  čl. 148, 150, 151 divides it (MH-2053, as BIH-1886). Candidate search: no candidate, `documentation/leads/mh-2053-ks-ministries-law.md`.
+- **Norms** (MH-2052, 180): all 31 articles; one per area of a body's scope (conventions: `corpus/conventions/internal-affairs--civil-service.md`).
 - **The residual clause** is `#cl-7.7`. It covers 'upravni poslovi' only, not 'stručni', and excludes tasks of another 'organ uprave': the law's Chapter II uses that term for the ministries and
   administrations and puts the independent administrative organisations (čl. 22) in Chapter III, so whether their tasks are excluded too is a matter of reading.
 - **Readings noted in the norms**: čl. 12 st. (1) 'i organa starateljstva i civilnim registrom' (which bodies, and the case of the last word); čl. 18 'održavanju manifestacija' (a task of its own, or an object of 'aktivnosti

@@ -1,0 +1,196 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo",
+  "act": "Zakon o ministarstvima i drugim organima uprave Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 40/22",
+  "version": "40/22 as published; no amendment found",
+  "id": "ks-min-insp",
+  "module": "KsMinInsp",
+  "title": "Kanton Sarajevo law on the ministries and other administrative bodies čl. 7, 12, 17, 20, 21: which body carries out an inspection",
+  "situation": {
+    "name": "CantonalInspection",
+    "doc": "One inspection within the competence of Kanton Sarajevo that čl. 7, 12, 17, 20 or 21 names, by its field."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "inspectionField",
+      "kind": "enum",
+      "type": "InspectionField",
+      "name": "oblast inspekcijskog nadzora",
+      "values": [
+        {
+          "ctor": "fire",
+          "label": "inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara",
+          "evidence": {
+            "article": "čl. 12 st. 1",
+            "quote": "inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara"
+          }
+        },
+        {
+          "ctor": "administrative",
+          "label": "poslove upravne inspekcije",
+          "evidence": {
+            "article": "čl. 7",
+            "quote": "poslove upravne inspekcije"
+          }
+        },
+        {
+          "ctor": "budget",
+          "label": "poslove budžetske inspekcije",
+          "evidence": {
+            "article": "čl. 17",
+            "quote": "poslove budžetske inspekcije"
+          }
+        },
+        {
+          "ctor": "education",
+          "label": "prosvjetna inspekcija",
+          "evidence": {
+            "article": "čl. 20 st. 2 tač. o",
+            "quote": "prosvjetna inspekcija"
+          }
+        },
+        {
+          "ctor": "water",
+          "label": "vodna inspekcija",
+          "evidence": {
+            "article": "čl. 20 st. 2 tač. k",
+            "quote": "vodna inspekcija"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 12 st. 1",
+        "quote": "inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "InspectingBody",
+    "doc": "the body whose tasks the inspection is",
+    "values": [
+      {
+        "ctor": "mup",
+        "label": "Ministarstvo unutrašnjih poslova"
+      },
+      {
+        "ctor": "civilProtection",
+        "label": "Kantonalna uprava civilne zaštite"
+      },
+      {
+        "ctor": "justice",
+        "label": "Ministarstvo pravde i uprave"
+      },
+      {
+        "ctor": "finance",
+        "label": "Ministarstvo finansija"
+      },
+      {
+        "ctor": "inspections",
+        "label": "Kantonalna uprava za inspekcijske poslove",
+        "spellings": [
+          "Kantonalne uprave za inspekcijske poslove"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "the act nowhere says that it lists all inspections of the canton: čl. 20 st. 2 lists those within the inspection administration, čl. 7, 12, 17 and 21 name single ones, so a domain would assume what is in question",
+  "rules": [
+    {
+      "cite": "čl. 12 st. 1",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-12-1.4",
+      "given": [
+        [
+          "inspectionField",
+          "fire",
+          "inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara"
+        ]
+      ],
+      "when": [],
+      "out": "mup",
+      "evidence": "Ministarstvo unutrašnjih poslova vrši upravne i stručne poslove utvrđene ustavom, zakonom i drugim propisima, koji se odnose na ostvarivanje nadležnosti Kantona u oblasti unutrašnjih poslova i poslove inspekcijskog nadzora nad radom agencija za zaštitu ljudi i imovine i unutrašnjih zaštitarskih službi, poslove inspekcijskog nadzora nad sprovođenjem mjera zaštite od požara i poslove inspekcijskog nadzora nad radom općinskih organa uprave nadležnih za vođenje matičnih knjiga i organa starateljstva i civilnim registrom, u skladu sa zakonom i odgovarajućim provedbenim propisima."
+    },
+    {
+      "cite": "čl. 21 st. 1",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-21-1.5",
+      "given": [
+        [
+          "inspectionField",
+          "fire",
+          "inspekcije za zaštitu od požara"
+        ]
+      ],
+      "when": [],
+      "out": "civilProtection",
+      "evidence": "Kantonalna uprava civilne zaštite vrši upravne i stručne poslove utvrđene zakonom i drugim propisima, koje se odnose na ostvarivanje nadležnosti Kantona u oblasti zaštite i spašavanja, zaštite od požara i vatrogastvo i poslove inspekcije civilne zaštite, inspekcije za zaštitu od požara i inspekcije za vatrogastvo, u skladu sa zakonom."
+    },
+    {
+      "cite": "čl. 7",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-7.5",
+      "given": [
+        [
+          "inspectionField",
+          "administrative",
+          "poslove upravne inspekcije"
+        ]
+      ],
+      "when": [],
+      "out": "justice",
+      "evidence": "Ministarstvo pravde i uprave vrši upravne i stručne poslove utvrđene ustavom, zakonom i drugim propisima, koji se odnose na ostvarivanje nadležnosti Kantona u oblasti pravosuđa, pravobranilaštva, uprave i lokalne samouprave, poslove upravne inspekcije, poslove davanja mišljenja o usklađenosti zakona i drugih propisa koje donosi Skupština Kantona, Vlada Kantona i rukovodioci kantonalnih organa uprave, sa Evropskom konvencijom o zaštiti ljudskih prava i osnovnih sloboda i drugim instrumentima za zaštitu ljudskih prava, koji imaju pravnu snagu ustavnih odredaba, kao i druge upravne poslove koji ne spadaju u djelokrug drugog organa uprave Kantona."
+    },
+    {
+      "cite": "čl. 17",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-17.2",
+      "given": [
+        [
+          "inspectionField",
+          "budget",
+          "poslove budžetske inspekcije"
+        ]
+      ],
+      "when": [],
+      "out": "finance",
+      "evidence": "Ministarstvo finansija vrši upravne i stručne poslove utvrđene ustavom, zakonom i drugim propisima, koji se odnose na ostvarivanje nadležnosti Kantona u oblasti finansija i poslove budžetske inspekcije."
+    },
+    {
+      "cite": "čl. 20 st. 2 tač. o",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-20-2-to",
+      "given": [
+        [
+          "inspectionField",
+          "education",
+          "prosvjetna inspekcija"
+        ]
+      ],
+      "when": [],
+      "out": "inspections",
+      "evidence": "prosvjetna inspekcija"
+    },
+    {
+      "cite": "čl. 20 st. 2 tač. k",
+      "norm": "canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo#cl-20-2-tk",
+      "given": [
+        [
+          "inspectionField",
+          "water",
+          "vodna inspekcija"
+        ]
+      ],
+      "when": [],
+      "out": "inspections",
+      "evidence": "vodna inspekcija"
+    }
+  ],
+  "readings": [
+    "Each inspection is read as given to the one body named, so two bodies exclude each other (Outcomes.exact). That is a reading: the act does not say 'only', and čl. 12 st. 1 and čl. 21 st. 1 both add 'u skladu sa zakonom', which leaves the division to the FBiH law on fire protection (čl. 148, 150, 151).",
+    "'sprovođenje mjera zaštite od požara' (čl. 12) and 'zaštita od požara' (čl. 21) are put in one field 'fire', the widest overlap the words allow.",
+    "Of the sixteen inspections of čl. 20 st. 2 only the education and the water inspection are in the grid, those a lead named; the other fourteen, and the inspections that only čl. 12 or only čl. 21 names (guard agencies, registers, guardianship, civil protection, firefighting), are named once in the act and were compared by reading."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}
