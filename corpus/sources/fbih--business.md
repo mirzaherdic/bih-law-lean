@@ -192,3 +192,18 @@ Read on 2026-12-25; built by `scripts/corpus/fbih_obligations.py`. No text of th
   requests; not tried further. Its search listing names SRJ 31/93 and RS 18/2020 too. `ujn.gov.rs` has a DOCX behind a browser check.
 - **Not found**: a scan of Službeni list SFRJ 29/78 (HathiTrust and Google Books: search only) and the texts of Službeni list RBiH 2/92, 13/93, 13/94.
 - **Amendment check**: the act lists of Službene novine FBiH 1996 to 100/26, read for MH-1964, show only 29/03 and 42/11; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+
+## Law on protection against defamation (MH-2030)
+
+Recipe: `scripts/corpus/fbih_defamation.py`.
+
+| Text | Where | Use |
+|---|---|---|
+| 19/03 (13. 5. 2003) | Government register, `http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/13bos.htm`, Internet Archive's copy of 8. 9. 2019 | The base text. Croatian page `13hrv.htm`: the same numbers throughout |
+| 73/05 (28. 12. 2005) | the same register, `…/2005/zakoni/46bos.htm`, copy of 28. 1. 2023 | Applied: čl. 13, 16. Croatian page `46hrv.htm`: the same provisions |
+| 59/02 (28. 11. 2002), Decision of the High Representative of 1. 11. 2002 | `https://www.ohr.int/odluka-kojom-se-proglasava-zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine/` | Compared word by word with 19/03: the same words but for a capital letter and two abbreviations. Replaced by 19/03; not ingested. The Parliamentary Assembly's PDF (`web.parlament.ba/data/dokumenti/press-kutak/zakon_o_zastiti_od_klevete_federacije_bih_bs.pdf`) is this text too, without 73/05 |
+
+- **Access.** On 2026-12-25 `fbihvlada.gov.ba` answered with a bot check ('One moment, please...'), not worked around; the Internet Archive has the register's pages.
+- **Amendment check**: act lists of Službene novine FBiH 1999–2026 (`gazette_toc.py --gazette fbih --match KLEVET`): 37/99 (the High Representative's decision on freedom of information and criminal penalties for insult
+  and defamation, not read), 59/02, 19/03, 73/05. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Not read**: the gazette pages (subscription).

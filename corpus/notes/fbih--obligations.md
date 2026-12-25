@@ -14,3 +14,13 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   leaves further requirements to a special law; čl. 257 and 258 deal with tickets, vouchers and tokens.
 - **Federal words left over**: 'savezni zakon' and the like stand as in the SFRJ text; RBiH 2/92 čl. 25 (as a comparison text quotes it) kept the federal implementing rules in force as republican ones.
 - **Not known**: the texts of RBiH 2/92, 13/93, 13/94, and what 13/94 changed.
+
+## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
+
+`corpus/fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine` (19/03, 73/05), norms extracted (47).
+
+- **Civil liability only** (čl. 1, 5). Čl. 7 ends liability 'za klevetu'; it does not allow the statement. An insult that states no fact is outside the law (čl. 4 d)).
+- **Whose 'ovaj Zakon'.** In čl. 16 st. 5 and 6 the day of entry into force is that of 73/05 (the day after its publication on 28. 12. 2005), not of 19/03: the words were inserted by it.
+- **Competent court**: čl. 13 names the municipal court (73/05; before, the cantonal court) for defamation in the media only.
+- **Unlabelled lists** in čl. 4 b), 7 st. 2 and 10 st. 1: one norm each. The third item of čl. 7 st. 1 is printed '(c)' and has no `tač.` form: it is on `čl. 7 st. 1`, `(item c)` in `action`.
+- **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. The rest is searched in MH-2040.

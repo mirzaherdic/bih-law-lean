@@ -31,6 +31,18 @@ class OffenceListTest(unittest.TestCase):
     def test_own_article_beside_the_words_criminal_offence(self):
         self.assertEqual(hits("Ako je krivično djelo učinjeno, sud odlučuje (član 210.)."), ["čl. 210"])
 
+    def test_criminal_code_named_after_the_parenthesis(self):
+        self.assertEqual(hits("Obustavljaju se postupci prema Glavi XX, Krivična djela protiv časti (čl. od 213. do 220.) Krivičnog "
+                              "zakona Federacije."), [])
+        self.assertEqual(hits("Obustavljaju se postupci (čl. od 213. do 220.) i izvršenje kazni."), ["čl. 213", "čl. 220"])
+
+    def test_one_item_printed_with_two_parentheses(self):
+        text = "Nema odgovornosti:\na) za mišljenje;\nb) po zakonu;\n(c) ako je razumno. Sud cijeni razloge iz tačke %s) stava 1. ovog člana."
+        self.assertEqual(hits(text % "c"), [])
+        self.assertEqual(hits(text % "d"), ["čl. 1 st. 1 tač. d"])
+        items = run.items_of("Lista:\na) jedno:\n(a) prvo\n(b) drugo\nb) dva")   # sub-items stay sub-items
+        self.assertEqual((items.labels, items.nested), (["a", "b"], True))
+
     def test_list_of_another_laws_provisions(self):
         self.assertEqual(hits("Na ček se primjenjuju sljedeće odredbe Zakona o mjenici (\"Službene novine\", broj 32/00):\n"
                               "1) o razlikama o svoti (član 8.)\n2) o protestu (čl. 71. do 78. i član 79. stav 2.),"), [])

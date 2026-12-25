@@ -1,0 +1,150 @@
+{
+ "issue": "MH-2030",
+ "kind": "sweep",
+ "title": "FBiH law on protection against defamation (19/03, 73/05) against the fines for insults and false news in the ten cantonal public order laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine",
+   "fingerprint": "812a5a359934ca13b1242fae8a55fd7dbf72ffdb31b34b75c8dd1263e61082c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–7, 9, 10, 15, 16",
+     "Županija Posavska Zakon o prekršajima protiv javnog reda i mira čl. 4 st. 1, čl. 5, čl. 8 st. 1, 2, 3, 5, čl. 10",
+     "the items on insults and false news of the public order laws of the other nine cantons (table in the leads file)",
+     "FBiH Zakon o prekršajima čl. 2, 12, 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "Read pair by pair: civil liability for damages and a misdemeanour fine for one statement can both follow; čl. 7 excludes liability for defamation and allows nothing. The constitutional question (freedom of expression) is left open in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 within itself and against the laws on obligations, civil procedure and courts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "Not searched here.",
+    "issue": "MH-2040"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o zaštiti od klevete čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2030-defamation-public-order.md"
+    ],
+    "note": "This issue ingested the act and compared it with the cantonal public order laws only; the search of the act itself is MH-2040.",
+    "issue": "MH-2040"
+   }
+  ]
+ }
+}

@@ -295,3 +295,4 @@ Every section of the source records in this directory and the files that hold it
 | Posavski kanton: laws on public gatherings (MH-2000) | `canton-posavski` |
 | Srednjobosanski kanton: laws on public gatherings (MH-2000) | `canton-srednjobosanski` |
 | Zapadnohercegovački kanton: laws on public gatherings (MH-2000) | `canton-zapadnohercegovacki--police` |
+| Law on protection against defamation (MH-2030) | `fbih--business` |

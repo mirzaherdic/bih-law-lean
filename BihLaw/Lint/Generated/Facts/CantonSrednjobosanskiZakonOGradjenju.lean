@@ -132,7 +132,7 @@ def act : ActFacts where
     ⟨"čl. 63", 4, .letter, ["a", "b", "c"]⟩,
     ⟨"čl. 68", 1, .letter, ["a", "b", "c", "d", "e", "f", "g"]⟩,
     ⟨"čl. 70", 1, .letter, ["a", "b", "c", "d", "e"]⟩,
-    ⟨"čl. 73", 1, .letter, ["a", "b"]⟩,
+    ⟨"čl. 73", 1, .letter, ["a", "b", "c"]⟩,
     ⟨"čl. 74", 1, .letter, ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n"]⟩,
     ⟨"čl. 76", 1, .letter, ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]⟩,
     ⟨"čl. 77", 1, .letter, ["a", "b", "c", "d"]⟩,

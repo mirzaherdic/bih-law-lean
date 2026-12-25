@@ -26,6 +26,8 @@ errors, and all of them to the generated `findings/lint.json` (`documentation/fi
   another corpus act, or a parenthesis holding nothing but the chain ("(član 49. stav 2.)", as penal provisions
   cite; read as this act and marked `probable`; not in a list introduced by "primjenjuju se … odredbe Zakona o X:", whose
   articles are X's, MH-1964). Everything else is counted as unresolved and never reported.
+- A parenthesis right before "Krivičnog zakona" or "Kaznenog zakona" ("(čl. od 213. do 220.) Krivičnog zakona Federacije …") cites that code, not this act (MH-2030).
+  One item printed "(c)" in a list "a)", "b)" that it continues exactly is item c) of that list; "(a)" and "(i)" can open sub-items and are left alone.
 - Anchor rules for chains with none (MH-263), each read as this act and marked `probable`; `--show rules` lists every
   chain so resolved:
   - `penal`: in an article that sets a fine, a chain that ends its clause (";", ")", "]", end of line, ", u vezi s")

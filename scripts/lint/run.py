@@ -209,6 +209,15 @@ def label_kinds(paragraph: str, own_number: bool, closing: bool = False) -> froz
     return frozenset(kinds)
 
 
+def one_list(found: list[tuple[str, str, str]]) -> list[tuple[str, str, str]]:
+    """The items of a list "a)", "b)", with a single item printed "(c)" read as "c)" when it continues the run exactly (MH-2030, FBiH
+    Zakon o zaštiti od klevete čl. 7, which cites it as "tačka c)"). "(a)" and "(i)" can open a list of sub-items: left alone."""
+    odd = [x for x in found if x[0] == "(let)"]
+    if len(odd) != 1 or odd[0][1] in ("a", "i") or not consecutive([x[1] for x in found if x[0] in ("let)", "(let)")]):
+        return found
+    return [("let)", *x[1:]) if x is odd[0] else x for x in found]
+
+
 def items_of(paragraph: str, own_number: bool = True, closing: bool = False) -> Items:
     """The list items of a paragraph, when they are labelled regularly (1, 2, 3, … or a, b, c, … in alphabet order);
     otherwise none, with the reason. A list with sub-items in other styles is read by its top level (MH-269). With
@@ -225,6 +234,8 @@ def items_of(paragraph: str, own_number: bool = True, closing: bool = False) -> 
     if first and first[0] not in own_styles(closing and own_number):  # "(2) …" / "2. …" is the paragraph's own number
         return Items(None, [], "the paragraph itself is an item", True, kinds=kinds)
     top = found[0][0]
+    if top == "let)":
+        found = one_list(found)
     nested = any(st != top for st, _, _ in found)
     found = [x for x in found if x[0] == top]
     kind = STYLE_KIND[top]
@@ -238,7 +249,7 @@ def items_of(paragraph: str, own_number: bool = True, closing: bool = False) -> 
     if kind == "letter" and not consecutive(labels):
         return Items(None, [], "irregular numbering", True, kinds=kinds)
     if kind == "letter":
-        last = max(k for k, ln in enumerate(lines) if (st := item_style(ln)) and st[0] == top)
+        last = max(k for k, ln in enumerate(lines) if (st := item_style(ln)) and (st[0] == top or st[1:] == found[-1][1:]))
         labels = labels + inline_items("\n".join(lines[last:]), labels)
     if kind == "indent":
         labels = [str(k) for k in range(1, len(labels) + 1)]
@@ -631,6 +642,8 @@ class Linter:
             return self.skip(act, citing, para, ch, "citation of the draft text")
         if anchor == "paren" and offence_list(lat[:ch.start]):
             return self.skip(act, citing, para, ch, "article of the criminal code in a list of offences")
+        if anchor == "paren" and CODE_AFTER.match(lat[ch.end:]):
+            return self.skip(act, citing, para, ch, "article of the criminal code named after the parenthesis")
         if anchor == "paren" and applied_provisions(lat[:ch.start]):
             return self.skip(act, citing, para, ch, "article of another law in a list of its provisions that apply")
         if anchor == "paren":
@@ -930,6 +943,11 @@ ACT_NAME = re.compile(r"\b(?:Zakon|Pravilnik|Uredb|Odluk|Statut|Ustav|Konvencij|
 # code and that code's article, so the parenthesis is not this act's (MH-1289, FBiH Zakon o krivičnom postupku čl. 98, 131).
 OFFENCES = re.compile(r"(?:krivičn|kaznen)\w*[ \t]+dj?el\w*", re.I)
 OFFENCE_TITLE = re.compile(r"(?:[:)]|\n[a-z]\))[ \t]*,?[ \t\n]*[A-ZČĆŽŠĐ][^():;\n]*\([ \t]*$")
+
+
+# "Glavi XX, Krivična djela protiv časti i ugleda (čl. od 213. do 220.) Krivičnog zakona Federacije …": the act is named right after
+# the parenthesis (MH-2030, FBiH Zakon o zaštiti od klevete čl. 16).
+CODE_AFTER = re.compile(r"[ \t]*\)[ \t]*(?:Krivičnog|Kaznenog)[ \t]+zakon(?:a|ika)\b", re.I)
 
 
 def offence_list(before: str) -> bool:
