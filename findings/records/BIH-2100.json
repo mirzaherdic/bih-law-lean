@@ -34,7 +34,19 @@
       "quote": "Ako je dijete maloljetno ili mu je oduzeta poslovna sposobnost, u njegovo ime tužbu radi utvrđivanja materinstva može podnijeti staratelj, uz saglasnost organa starateljstva, a tužbu radi utvrđivanja očinstva može podnijeti njegova majka ako ostvaruje roditeljsko staranje, odnosno njegov staratelj, uz saglasnost organa starateljstva."
     }
   ],
-  "explanation": "A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 271 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts by himself as a party, and filing the action is the first of them. Čl. 72 st. 2 gives the action of a minor to the mother or guardian, and st. 3 lets the minor file it only if he acquired legal capacity early (marriage or parenthood, čl. 157), which he has not. Neither rule contains the other: čl. 271 covers all proceedings but only children of 14 and more, čl. 72 covers only these actions but children of any age. Doubts: (1) the bar is read a contrario from 'može … ako'; (2) čl. 271 st. 3 has the representative act until the child declares that he takes over the case, which suggests that čl. 271 is on acts in a case already begun and čl. 72 on who begins it; (3) čl. 72 can be held the special rule for these actions. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "explanation": "A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 271 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts by himself as a party, and filing the action is the first of them (čl. 295 st. 1: the proceedings are started by an action). Čl. 72 st. 2 gives the action of a minor to the mother or guardian, and st. 3 lets the minor file it only if he acquired legal capacity early (marriage, or the court's decision for a parent over 16, čl. 157), which he has not. Neither rule contains the other: čl. 271 covers all proceedings but only children of 14 and more, čl. 72 covers only these actions but minors of any age. Proved in Lean in MH-1519 (Bih2100.conflict), if the court finds the boy able to understand (open term). It rests on two readings: (1) 'može … ako' in čl. 72 st. 3 bars the minors who do not meet the condition; after st. 2 has given their action to a representative, st. 3 would otherwise say nothing. (2) Filing is one of the 'parnične radnje' of čl. 271 st. 1, which excepts no act. Čl. 271 st. 3 (the representative acts until the child declares that he takes over the case) and the finding the court must first make suggest that čl. 271 may be meant only for cases already begun; then the two never collide (Bih2100.no_collision_samoUToku). Čl. 72 may also be held special by its subject, but its conditions are not narrower than those of čl. 271. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
   "found_in": "MH-1254",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2100",
+    "theorem": "BihLaw.Findings.Bih2100.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "za koje sud utvrdi da su sposobni shvatiti značenje i pravne posljedice svojih radnji",
+      "article": "čl. 271 st. 1",
+      "decided_by": "the court conducting the proceedings",
+      "why": "the law gives no criteria for the person's understanding; the court determines it for each person"
+    }
+  ]
 }

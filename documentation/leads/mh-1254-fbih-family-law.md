@@ -17,10 +17,10 @@ postupku, Zakon o notarima, the laws on protection from domestic violence and on
 | BIH-2095 | PZ čl. 249 st. 2 vs 376 st. 1: interim maintenance, adult child unable to work | duty_conflict |
 | BIH-2096 | PZ čl. 249 st. 1 vs 376 st. 2: the mirror case | permission_conflict |
 | BIH-2097 | PZ čl. 192 st. 1 vs st. 2: legal capacity removed or limited | duty_conflict |
-| BIH-2098 | PZ čl. 264, 139 vs 156 st. 1, 157 st. 1: property of a married minor | duty_conflict |
-| BIH-2099 | PZ čl. 141 st. 3, 319 st. 1 vs 272 st. 2, 273 st. 3: procedure for a dispute on parental care | duty_conflict |
-| BIH-2100 | PZ čl. 271 st. 1 vs 72 st. 3: a minor of 14 suing to establish parentage | permission_conflict |
-| BIH-2101 | PZ čl. 3: 'vanbračna zajednica' | definition_defect |
+| BIH-2098 | PZ čl. 264, 139 vs 156 st. 1, 157 st. 1: property of a married minor; **rejected** (MH-1519): the management is part of the care čl. 156 ends | duty_conflict |
+| BIH-2099 | PZ čl. 141 st. 3, 319 st. 1 vs 272 st. 2, 273 st. 3: procedure for a dispute on parental care; **rejected** (MH-1519): čl. 141 st. 3 is the special rule | duty_conflict |
+| BIH-2100 | PZ čl. 271 st. 1 vs 72 st. 3: a minor of 14 suing to establish parentage; proved once (MH-1519), if filing is a 'parnična radnja' | permission_conflict |
+| BIH-2101 | PZ čl. 3: 'vanbračna zajednica'; proved once (MH-1519), with the inner words in the defined sense | definition_defect |
 | BIH-2102 | PZ čl. 387, 388: June to December 2005; **rests on čl. 387, correction 41/05 not read** | gap (candidate only) |
 
 **Outcome of batch 1 (MH-1518).** BIH-2095 and BIH-2096 proved once. Rejected with a theorem: BIH-2093 (if the two laws collide, the inheritance law is the later one, and its čl. 275 st. 2 ends contrary special rules; read together nothing collides), BIH-2094

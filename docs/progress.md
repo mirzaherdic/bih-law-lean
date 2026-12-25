@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1519 · FBiH Family Law batch 2: BIH-2100 (minor of 14 suing to establish parentage) and BIH-2101 (definition of vanbračna zajednica) proved once; BIH-2098 and BIH-2099 rejected with theorems (the management of property ends with parental care; čl. 141 st. 3 is lex specialis)
 - 2026-12-25 · MH-1518 · FBiH Family Law batch 1: BIH-2095 and BIH-2096 (interim maintenance, čl. 249 against 376) proved once; BIH-2093, BIH-2094 and BIH-2097 rejected with theorems
 - 2026-12-25 · MH-1522 · Cross-check: BIH-1704, 1705 and 1709 certified; 'viša sila' in BIH-1704 made an open term in both modules
 - 2026-12-25 · MH-1511 · Blind second formalizations of BIH-1695 (third appeal on an identity card) and BIH-1697, 1698, 1699 (copies of the identity card asked for by bylaws): all four prove the conflict on the same conditions; certified.

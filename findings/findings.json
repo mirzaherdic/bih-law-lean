@@ -112709,7 +112709,7 @@
     "title": "Property of a minor who is married or was given legal capacity as a parent: managed by the parents until the age of 18 (FBiH Porodični zakon čl. 264, 139) vs parental care ended when the child acquired legal capacity (čl. 156 st. 1, 157 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -112769,14 +112769,19 @@
     ],
     "explanation": "A girl of 17 marries with the court's permission and owns an inherited flat. By čl. 157 st. 1 she has legal capacity from the marriage, and by čl. 156 st. 1 parental care, which covers the protection of property rights (čl. 129 st. 1), has ended: she manages the flat herself. Čl. 264 and 139 have the parents manage a minor child's property until 'punoljetnost', which čl. 157 st. 2 fixes at 18; the only exception is property earned by work. The same holds for a parent of 16 or 17 to whom the court gave capacity (čl. 157 st. 3). Doubts: (1) management of property is one part of parental care, so its end may be taken to end the management too, and čl. 156 then prevails by systematic reading, but čl. 139 and 264 name another end date; (2) 'maloljetno dijete' in čl. 264 may be meant as a child without capacity, against the wording of čl. 157, which keeps the two apart. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
     "found_in": "MH-1254",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2098",
+      "theorem": "BihLaw.Findings.Bih2098.not_genuine"
+    },
+    "rejected_reason": "No conflict, proved in Lean (MH-1519): BihLaw.Findings.Bih2098.not_genuine (no_collision) and not_genuine_139 (settled_139). Managing the child's property is part of parental care: čl. 129 st. 1 defines the care by the protection of property rights too, čl. 139 lists the management among the parents' duties and rights, and čl. 142 st. 3 treats it as a part of the care the court can assign. Čl. 156 st. 1 ends that whole when the child acquires legal capacity, so it is an exception to čl. 264. Čl. 139 states the same duty with the same end 'u skladu sa odredbama ovog Zakona' and yields expressly. Weak point: čl. 264 does not mention čl. 156 and names majority as the end; read alone it would collide (conflict_if_alone). Read alone it would also keep the former parents managing the property of a child adopted by others (alone_after_adoption), which čl. 156 st. 1 ends by the same words, so that reading is not taken."
   },
   {
     "id": "BIH-2099",
     "title": "Dispute between parents about the exercise of parental care: decided in non-contentious proceedings, by a ruling (FBiH Porodični zakon čl. 141 st. 3, 319 st. 1) vs a dispute on parental care is a contentious case decided by a judgment (čl. 272 st. 2, 273 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -112818,7 +112823,20 @@
     ],
     "explanation": "Two parents cannot agree on how to exercise parental care and one of them goes to court. Čl. 141 st. 3 sends the 'spor između roditelja o ostvarivanju roditeljskog staranja' to non-contentious proceedings, where the court decides by a ruling (čl. 319 st. 1), may do without a hearing (čl. 315 st. 1), and the appeal is due in eight days (čl. 320). Čl. 272 st. 2 counts 'sporovi … o roditeljskom staranju', also when decided on their own, among the disputes of the special contentious procedure, for which čl. 273 orders a main hearing within 15 days and a judgment, and čl. 286 excludes a revision. One case cannot be decided both ways. Doubts: (1) čl. 141 st. 3 may be meant only for single disagreements of parents who exercise care together, and čl. 272 st. 2 for who exercises it (čl. 142 st. 2, 304); then the scopes part, but both use the same words and draw no such line; (2) if čl. 141 st. 3 is the special rule on one kind of such dispute it prevails; (3) čl. 318 lets the court move a case to the right procedure, but does not say which that is; (4) the procedure laws of the Federation are not in the corpus. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
     "found_in": "MH-1254",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2099",
+      "theorem": "BihLaw.Findings.Bih2099.not_genuine"
+    },
+    "open_terms": [
+      {
+        "term": "djeteta koje je sposobno shvatiti značenje i pravne posljedice svojih radnji",
+        "article": "čl. 141 st. 3",
+        "decided_by": "the court conducting the proceedings",
+        "why": "the law gives no criteria for the child's understanding; the result does not depend on it"
+      }
+    ],
+    "rejected_reason": "Settled for the special rule, proved in Lean (MH-1519): BihLaw.Findings.Bih2099.not_genuine (settled). Every dispute between parents on exercising parental care (čl. 141 st. 3) is a dispute on parental care (čl. 272 st. 2), but not the reverse: čl. 272 st. 2 also covers disputes with a third person who keeps the child (čl. 144 st. 2, 'po tužbi'), a new decision asked for by the guardianship authority (čl. 143, 'po tužbi') and its other matters. Both are in one act and no clause points the other way, so čl. 141 st. 3 applies: non-contentious proceedings and a ruling. The law sends other single questions of the care there by name too (čl. 142 st. 4, 148, 153, 154); who the child lives with and the other parent's part in the care after separation stay contentious (čl. 142 st. 2, 304). Weak point: were 'o roditeljskom staranju' in čl. 272 st. 2 to mean exactly the cases of čl. 141 st. 3, nothing would order the two (conflict_if_same_cases); its words are wider. The procedure laws of the Federation are not in the corpus and were not read."
   },
   {
     "id": "BIH-2100",
@@ -112856,9 +112874,21 @@
         "quote": "Ako je dijete maloljetno ili mu je oduzeta poslovna sposobnost, u njegovo ime tužbu radi utvrđivanja materinstva može podnijeti staratelj, uz saglasnost organa starateljstva, a tužbu radi utvrđivanja očinstva može podnijeti njegova majka ako ostvaruje roditeljsko staranje, odnosno njegov staratelj, uz saglasnost organa starateljstva."
       }
     ],
-    "explanation": "A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 271 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts by himself as a party, and filing the action is the first of them. Čl. 72 st. 2 gives the action of a minor to the mother or guardian, and st. 3 lets the minor file it only if he acquired legal capacity early (marriage or parenthood, čl. 157), which he has not. Neither rule contains the other: čl. 271 covers all proceedings but only children of 14 and more, čl. 72 covers only these actions but children of any age. Doubts: (1) the bar is read a contrario from 'može … ako'; (2) čl. 271 st. 3 has the representative act until the child declares that he takes over the case, which suggests that čl. 271 is on acts in a case already begun and čl. 72 on who begins it; (3) čl. 72 can be held the special rule for these actions. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+    "explanation": "A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 271 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts by himself as a party, and filing the action is the first of them (čl. 295 st. 1: the proceedings are started by an action). Čl. 72 st. 2 gives the action of a minor to the mother or guardian, and st. 3 lets the minor file it only if he acquired legal capacity early (marriage, or the court's decision for a parent over 16, čl. 157), which he has not. Neither rule contains the other: čl. 271 covers all proceedings but only children of 14 and more, čl. 72 covers only these actions but minors of any age. Proved in Lean in MH-1519 (Bih2100.conflict), if the court finds the boy able to understand (open term). It rests on two readings: (1) 'može … ako' in čl. 72 st. 3 bars the minors who do not meet the condition; after st. 2 has given their action to a representative, st. 3 would otherwise say nothing. (2) Filing is one of the 'parnične radnje' of čl. 271 st. 1, which excepts no act. Čl. 271 st. 3 (the representative acts until the child declares that he takes over the case) and the finding the court must first make suggest that čl. 271 may be meant only for cases already begun; then the two never collide (Bih2100.no_collision_samoUToku). Čl. 72 may also be held special by its subject, but its conditions are not narrower than those of čl. 271. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
     "found_in": "MH-1254",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2100",
+      "theorem": "BihLaw.Findings.Bih2100.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "za koje sud utvrdi da su sposobni shvatiti značenje i pravne posljedice svojih radnji",
+        "article": "čl. 271 st. 1",
+        "decided_by": "the court conducting the proceedings",
+        "why": "the law gives no criteria for the person's understanding; the court determines it for each person"
+      }
+    ]
   },
   {
     "id": "BIH-2101",
@@ -112896,7 +112926,7 @@
         "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uvjete iz člana 3. ovog Zakona smatra se njihovom vanbračnom stečevinom."
       }
     ],
-    "explanation": "A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. definitions.py does not list the definition ('Vanbračna zajednica, u smislu ovog Zakona, jeste'); it was found by reading. Doubts: (1) a court may hold that two such relations at once are no 'zajednica života' at all, or that the one that reached three years first counts; the text says neither; (2) the inner use may be meant in the ordinary sense, any factual union: then neither qualifies and the definition is determined. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+    "explanation": "A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. Proved in Lean in MH-1519 (Bih2101.defect; no_least: no least meaning) on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 3 defines 'u smislu ovog Zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (fakticka_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 10. This is a natural way out and čl. 233 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 3 does not state it; it would decide every case except two unions that met the conditions on the same day (ranija_decides, ranija_tie). (3) A court may hold that two such relations at once are no 'zajednica života' at all; the text does not say so. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
     "found_in": "MH-1254",
     "found_at": "2026-12-24",
     "defect": {
@@ -112907,6 +112937,10 @@
       "failure": "indeterminate",
       "why": "With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 3; no rule of the act chooses between them.",
       "reading": "'Vanbračnoj zajednici sa drugom osobom' inside čl. 3 is taken in the sense čl. 3 itself defines ('u smislu ovog Zakona'). The definition refers to itself through a negation, so there is no least meaning to fall back on: making neither union one fails, because each then meets every condition."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2101",
+      "theorem": "BihLaw.Findings.Bih2101.defect"
     }
   },
   {

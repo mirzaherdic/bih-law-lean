@@ -3,7 +3,7 @@
   "title": "Property of a minor who is married or was given legal capacity as a parent: managed by the parents until the age of 18 (FBiH Porodični zakon čl. 264, 139) vs parental care ended when the child acquired legal capacity (čl. 156 st. 1, 157 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "A girl of 17 marries with the court's permission and owns an inherited flat. By čl. 157 st. 1 she has legal capacity from the marriage, and by čl. 156 st. 1 parental care, which covers the protection of property rights (čl. 129 st. 1), has ended: she manages the flat herself. Čl. 264 and 139 have the parents manage a minor child's property until 'punoljetnost', which čl. 157 st. 2 fixes at 18; the only exception is property earned by work. The same holds for a parent of 16 or 17 to whom the court gave capacity (čl. 157 st. 3). Doubts: (1) management of property is one part of parental care, so its end may be taken to end the management too, and čl. 156 then prevails by systematic reading, but čl. 139 and 264 name another end date; (2) 'maloljetno dijete' in čl. 264 may be meant as a child without capacity, against the wording of čl. 157, which keeps the two apart. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
   "found_in": "MH-1254",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2098",
+    "theorem": "BihLaw.Findings.Bih2098.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-1519): BihLaw.Findings.Bih2098.not_genuine (no_collision) and not_genuine_139 (settled_139). Managing the child's property is part of parental care: čl. 129 st. 1 defines the care by the protection of property rights too, čl. 139 lists the management among the parents' duties and rights, and čl. 142 st. 3 treats it as a part of the care the court can assign. Čl. 156 st. 1 ends that whole when the child acquires legal capacity, so it is an exception to čl. 264. Čl. 139 states the same duty with the same end 'u skladu sa odredbama ovog Zakona' and yields expressly. Weak point: čl. 264 does not mention čl. 156 and names majority as the end; read alone it would collide (conflict_if_alone). Read alone it would also keep the former parents managing the property of a child adopted by others (alone_after_adoption), which čl. 156 st. 1 ends by the same words, so that reading is not taken."
 }
