@@ -1905,8 +1905,11 @@ import BihLaw.Findings.Bih1610
 import BihLaw.Findings.Bih1611
 import BihLaw.Findings.Bih1612
 import BihLaw.Findings.Bih1613
+import BihLaw.Findings.Bih1613CrossCheck
 import BihLaw.Findings.Bih1614
+import BihLaw.Findings.Bih1614CrossCheck
 import BihLaw.Findings.Bih1615
+import BihLaw.Findings.Bih1615CrossCheck
 import BihLaw.Findings.Bih1616
 import BihLaw.Findings.Bih1617
 import BihLaw.Findings.Bih1625
