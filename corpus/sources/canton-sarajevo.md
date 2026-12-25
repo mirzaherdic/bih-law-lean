@@ -296,3 +296,18 @@ Gap found in MH-1520. Recipe: `scripts/corpus/ks_social_protection.py` (notes in
 - **Where.** All seven files on `https://mrsri.ks.gov.ba/propisi` (page 0); URLs and SHA-256 in `meta.json`.
 - **Kinds of file.** 38/14, 44/17, 28/18: YU fonts. 38/16: the same with every code mirrored (0x120 − b). 52/21, 40/22: Type 3 fonts (two bold drawings added to the MH-808 table). 13/25: Unicode.
 - **Amendment check.** Act lists 2014 to 50/26; the issues whose list shows no act are named in `meta.json` (28/18 falls in one of them and is known from the Ministry's list and from 13/25).
+
+## Kanton Sarajevo: weapons and public order laws (MH-1647)
+
+Recipe: `scripts/corpus/cantonal_weapons_order.py` (sources and readers: `cantonal_weapons_order_ks_bpk.py`, with the SHA-256 of each file). Files: the Ministry of Interior's list (`https://mup.ks.gov.ba/propisi_svi?page=2`).
+
+| Act | Gazette (Službene novine KS) | Status |
+|---|---|---|
+| Zakon o nabavljanju, držanju i nošenju oružja i municije | 18/26 (7. 5. 2026) | **Ingested**; ended 1/18, 13/18 (ispravka), 30/19. The Ministry's link answers with a web page; read from the Wayback Machine's copy (20261028142047): gazette pages |
+| Zakon o prekršajima protiv javnog reda i mira | 18/07 (24. 5. 2007), 7/08 (28. 2. 2008), 34/20 (31. 8. 2020) | **Ingested**, both amending laws applied; ended the Zakon o javnom redu i miru 9/99, 16/02. 34/20 is a gazette page; 18/07 and 7/08 are the Ministry's typed copies, **not gazette pages** |
+| Draft of a new public order law | 2023 (Ministry's site) | Not found published |
+
+This section replaces what the 'Not ingested' row of the internal affairs record (`canton-sarajevo--police-and-pay.md`) says of weapons and public order; its 'Zakon o javnom redu i miru (18/07, 34/20)' misses 7/08.
+
+Amendment check (2026-12-25): the act lists 1996 to 50/26 (`gazette_toc.py --gazette ks`); 41/25 and 44/26 print municipal decisions only. Issues with an empty list and no readable PDF: 6/00, 25/01, 9/03, 21/03, 12/05, 15/06, 9/07,
+18/08, 14/09, 15/09, 17/09, 31/10, 14/13, 26/14 to 53/14, 5/15, 27/15, 36/15 to 43/15, 45/15, 46/15, 49/15, 28/16, 29/16, 20/17, 28/17, 40/17, 28/18, 43/18, 8/19, 3/21. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. **No norms yet.**

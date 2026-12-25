@@ -1,4 +1,4 @@
-"""Notes of the acts that cantonal_weapons_order.py ingests (MH-1625); the recipe adds the notes on the text."""
+"""Notes of the acts that cantonal_weapons_order.py ingests (MH-1625, MH-1647); the recipe adds the notes on the text."""
 
 EDIT_NOTE = ("Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was "
              "found word for word in it, except where the edit's note says otherwise.")
@@ -12,6 +12,12 @@ TK_SOURCE = ("Source: the cantonal Ministry of Interior (muptk.ba) posts each ac
              "inserted text keeps the language and script of the issue that printed it, so one article may mix them.")
 ZDK_BASE = ("Not an official consolidated text as a whole: the base is the consolidated text (prečišćeni tekst) that the "
             "Assembly's Legislative Commission established, ")
+KS_SOURCE = ("Amendment check (2026-12-25): the act lists of Službene novine Kantona Sarajevo on sluzbenilist.ba were read from "
+             "1996 to 50/26. Not readable there: some issues, above all 26/14 to 53/14, 36/15 to 43/15, 45/15, 46/15 and 49/15.")
+BPK_SOURCE = ("Source: the canton's gazette (Službene novine Bosansko-podrinjskog kantona Goražde, whole issues with a text "
+              "layer on bpkg.gov.ba); each issue is in one of the three official languages. Amendment check (2026-12-25): "
+              "the text of the issues to 15/26 was searched for the law's title. Not searched: 4/16 and 7/16 (mostly "
+              "scans).")
 
 NOTES = {
     "uw": [
@@ -75,5 +81,40 @@ NOTES = {
         "ours (marked 'inflected'). 5/21 čl. 2 deletes 'za prekršaje' in čl. 3 st. 2: both occurrences.",
         "The law numbers no paragraphs and cites them by position. As printed: items 28, 30 and 33 of čl. 3 end with a "
         "full stop though items follow; čl. 12 still names the 'sud za prekršaje'.",
+    ],
+    "sw": [
+        "As published in 18/26; in force on the eighth day after publication (čl. 92). It ended the law 1/18, 13/18 "
+        "(Ispravka) and 30/19 (čl. 90).",
+        "Source: the PDF of the gazette pages on the Ministry of Interior's site (mup.ks.gov.ba), read from an archived "
+        "copy of the Wayback Machine because the address no longer gives it. " + KS_SOURCE + " No amendment was found.",
+    ],
+    "so": [
+        "No consolidated text: the law as published in 18/07 with the Zakon o dopuni 7/08 and the Zakon o izmjenama i "
+        "dopunama 34/20 applied. " + EDIT_NOTE,
+        "Source: the Ministry of Interior's site (mup.ks.gov.ba). 34/20 is a PDF of the gazette page; 18/07 and 7/08 are "
+        "the Ministry's typed copies, not gazette pages: a slip in them may be the copy's. The copy of 18/07 draws 'đ' "
+        "as 'ñ' and spaces some words apart; both are corrected. " + KS_SOURCE + " No other amendment was found; a draft "
+        "of a new law (2023) was not found published.",
+        "As printed: 7/08 adds items to čl. 8 without changing the punctuation of the items before them; "
+        "'javi red' in čl. 8; 'može se se' in čl. 10; the fine of čl. 8 st. (5) has '1.500,00' without 'KM'.",
+    ],
+    "gw": [
+        "No consolidated text: the law as published in 10/17 (item 769, Cyrillic) with the amending laws 13/19 (item 609), "
+        "11/21 (item 871, Cyrillic) and 16/23 (item 1312, Croatian edition) applied. " + EDIT_NOTE + " Inserted text keeps "
+        "the language and script of its issue, so čl. 81 mixes them.",
+        BPK_SOURCE + " Later issues cite the law as '10/17, 13/19, 11/21 i 16/23'; no later amendment was found. A draft of "
+        "a new law was in public debate in June 2026 (mup.bpkg.gov.ba); it was not published to 15/26. It ended the law "
+        "9/13, 8/15 and 8/16.",
+        "Decision on 16/23: its čl. 1 deletes 'kao i u vezi sa legalizacijom oružja' from čl. 78 st. (1), quoted in "
+        "Croatian; the Cyrillic words of 10/17 are deleted and the comma before them stays.",
+        "As printed: 11/21 gives 'шест године' in čl. 81 st. (2); čl. 54 has an unnumbered opening paragraph before "
+        "st. (1).",
+    ],
+    "go": [
+        "As published in 11/14 (item 471, Cyrillic). It ended the law 10/00, 8/08 and its Ispravka 9/08 (čl. 14).",
+        BPK_SOURCE + " No amendment was found; amendments planned in the work programmes of 2020 to 2023 were not found "
+        "published.",
+        "As printed: the first paragraph of čl. 9 is numbered '1.'; čl. 6 st. (11) refers to st. (6); 'јави ред' in "
+        "čl. 7, 'Прравно' in čl. 6, 'може се се изрећи' in čl. 9.",
     ],
 }

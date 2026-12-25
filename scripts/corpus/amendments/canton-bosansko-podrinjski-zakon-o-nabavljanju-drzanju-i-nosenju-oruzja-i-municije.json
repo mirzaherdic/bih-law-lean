@@ -1,0 +1,60 @@
+[
+ {
+  "op": "replace",
+  "by": "13/19 čl. 1",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "expect": "(2) Лица која у тренутку",
+  "old": "у року од двије године од дана",
+  "new": "у року од četiri године од дана",
+  "added": "četiri"
+ },
+ {
+  "op": "replace",
+  "by": "11/21 čl. 1",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "expect": "(2) Лица која у тренутку",
+  "old": "у року од četiri године од дана",
+  "new": "у року од шест године од дана",
+  "added": "шест"
+ },
+ {
+  "op": "replace",
+  "by": "16/23 čl. 1",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "expect": "(1) У року од шест мјесеци",
+  "old": "минско-експлозивних средстава и оружја, као и у вези са легализацијом оружја (члан 84.",
+  "new": "минско-експлозивних средстава и оружја, (члан 84.",
+  "added": ""
+ },
+ {
+  "op": "replace",
+  "by": "16/23 čl. 2",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "expect": "(2) Лица која у тренутку",
+  "old": "у року од шест године од дана",
+  "new": "у року од sedam godina од дана",
+  "added": "sedam godina"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/23 čl. 3",
+  "article": "čl. 84",
+  "expect": "(1) Лице које на дан",
+  "paragraphs": [
+   "(1) Osoba koja posjeduje ili pronađe oružje, bitne dijelove oružja, municiju i minsko-eksplozivna sredstava čije je nabavljanje, držanje i nošenje ovim Zakonom zabranjeno ili je za isto potrebno odobrenje za nabavku, obvezno je isto bez odgađanja prijaviti najbližoj policijskoj stanici radi njegove predaje.",
+   "(2) Osoba koja najkasnije do 1. 1. 2025. godine postupi sukladno stavku (1) ovog članka, a prije poduzimanja policijskih istražnih radnji ili prije započinjanja istrage krivičnog djela ili primjene drugih policijskih ovlaštenja, protiv te osobe se neće pokretati prekršajni niti krivični postupak.",
+   "(3) Mjere i radnje koje poduzima Uprava policije na provođenju amnestije za nedopušteno držanje oružja, bitnih dijelova oružja, municije i minsko-eksplozivnih sredstava iz stavka (1) ovog članka, na prijedlog policijskog komesara, propisuje ministar."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "16/23 čl. 3",
+  "article": "čl. 84",
+  "field": "heading",
+  "text": "(Amnestija)"
+ }
+]

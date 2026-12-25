@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the cantonal laws on weapons and on public order of three cantons (MH-1625).
+"""Ingests the cantonal laws on weapons and on public order of five cantons (MH-1625, MH-1647).
 
   python3 scripts/corpus/cantonal_weapons_order.py [--offline] [--only KEY] [--dump]
 
@@ -10,6 +10,7 @@
   * zo  Zeničko-dobojski: Zakon o javnom redu i miru – prečišćeni tekst, 12/16, with 6/17 and 10/21
   * tw  Tuzlanski: Zakon o oružju i municiji, 3/25, with 10/26
   * to  Tuzlanski: Zakon o javnom redu i miru, 9/01, with the correction 11/01 and 11/07, 14/11, 5/21
+  * sw, so, gw, go  Kanton Sarajevo and Bosansko-podrinjski: cantonal_weapons_order_ks_bpk.py
 
 Each canton's issues are read with the functions of its earlier recipe (usk_education, zdk_internal_affairs,
 tk_internal_affairs); the amending laws are applied by amend.py from amendments/<jurisdiction>-<slug>.json and every
@@ -43,7 +44,9 @@ BROKEN["canton-tuzlanski"] = tk_education.broken
 usk.broken = BROKEN["canton-unsko-sanski"]
 import zdk_education  # noqa: E402
 
-BROKEN["canton-zenicko-dobojski"] = zdk_education.broken
+BROKEN["canton-zenicko-dobojski"] = BROKEN["canton-sarajevo"] = zdk_education.broken
+BROKEN["canton-bosansko-podrinjski"] = tk_education.broken   # reads Cyrillic lines, as bpk_education.py does
+import cantonal_weapons_order_ks_bpk as east  # noqa: E402
 import tk_internal_affairs as tki  # noqa: E402
 import zdk_internal_affairs as zdi  # noqa: E402
 
@@ -51,7 +54,8 @@ tk, zed = tki.tk, zdi.zed
 split_articles, count_articles = fetch_act.split_articles, fetch_act.count_articles
 
 USK, ZDK, TK = "canton-unsko-sanski", "canton-zenicko-dobojski", "canton-tuzlanski"
-GAZETTES = {USK: "Službeni glasnik Unsko-sanskog kantona", ZDK: zed.GAZETTE_NAME, TK: tk.GAZETTE_NAME}
+GAZETTES = {USK: "Službeni glasnik Unsko-sanskog kantona", ZDK: zed.GAZETTE_NAME, TK: tk.GAZETTE_NAME,
+            east.KS: east.ks.GAZETTE_NAME, east.BPK: east.edu.GAZETTE_NAME}
 MUP = tki.MUP + "Zakoni-i-propisi-Uprava-policije/"
 ORDER = MUP + "Zakon-javni-red-mir-TK/Zakon o javnom redu i miru "
 
@@ -113,8 +117,13 @@ ACTS = {
            "divided": ("istak-nute", "učestv-ovanjem", "podra-zumijevaju")},
 }
 
+ISSUES |= {key: source[0] for key, source in east.ISSUES.items()}
+ACTS |= east.ACTS
+
 
 def url(canton: str, number: str) -> str:
+    if (canton, number) in east.ISSUES:
+        return ISSUES[canton, number]   # already an encoded address
     source = ISSUES[canton, number]
     return zed.LISTING.split("/preuzimanja")[0] + f"/component/advlisting/?view=download&format=raw&fileId={source}" \
         if isinstance(source, int) else urllib.parse.quote(source, safe=":/?=&%")
@@ -180,6 +189,8 @@ def rejoin_citations(lines: list[str]) -> list[str]:
 
 def base_articles(act: dict, raw: bytes) -> tuple[list[dict], dict]:
     usk.broken = BROKEN[act["canton"]]
+    if act["canton"] in (east.KS, east.BPK):
+        return east.base_articles(act, raw)
     lines, hyphens = lines_of(act, act["issue"], raw)
     first = lines.index(act["item"])
     start = next(i for i in range(first, len(lines)) if lines[i].strip() == act["start"])
@@ -204,6 +215,8 @@ def amending_text(act: dict, key: str, number: str, item: str, raw: bytes) -> st
     """The amending act from its item number to its signature, whitespace collapsed; line-end hyphens resolved like the
     act's own (compounds kept)."""
     usk.broken = BROKEN[act["canton"]]
+    if act["canton"] in (east.KS, east.BPK):
+        return east.amending_text(act, number, item, raw)
     lines, hyphens = lines_of(act, number, raw)
     upper = [tk.latin(line).upper() for line in lines]
     first = next(i for i, line in enumerate(lines) if line == item and
@@ -230,11 +243,15 @@ def build(key: str, offline: bool, dump: bool) -> None:
     log = []
     if act["amendments"]:
         edits = json.loads((HERE / "amendments" / f"{canton}-{slug}.json").read_text(encoding="utf8"))
-        usk.check_inserted(edits, texts)
+        (east.edu if canton in (east.KS, east.BPK) else usk).check_inserted(edits, texts)
         log = amend.apply(articles, edits)
     if count_articles(articles) != act["expected"]:
         raise SystemExit(f"{key}: {count_articles(articles)} articles, expected {act['expected']}")
-    date, masthead = PUBLISHED[key]
+    if key in east.PUBLISHED:
+        date, source = east.PUBLISHED[key]
+    else:
+        date, masthead = PUBLISHED[key]
+        source = f"the issue's masthead ('{masthead}')"
     consolidated = " – prečišćeni tekst" if act.get("consolidated_base") else ""
     hyphens = "; ".join(f"{name}: {', '.join(words)}" for name, words in report["hyphens"].items() if words)
     meta = {
@@ -243,7 +260,7 @@ def build(key: str, offline: bool, dump: bool) -> None:
         "source_urls": [url(canton, n) for n in [base] + [n for n, _ in act["amendments"]]],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles),
-        "published": {"issue": base, "date": date, "source": f"the issue's masthead ('{masthead}')"},
+        "published": {"issue": base, "date": date, "source": source},
     }
     if act.get("by_position"):
         meta["paragraphs_by_position"] = True

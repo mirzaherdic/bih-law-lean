@@ -1,0 +1,28 @@
+{
+  "title": "Закон о набављању, држању и ношењу оружја и муниције",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf",
+    "https://www.bpkg.gov.ba/media/images/2024/01/Broj-16.pdf"
+  ],
+  "fetched_at": "2026-12-25T01:32:47Z",
+  "consolidated": false,
+  "articles": 91,
+  "published": {
+    "issue": "10/17",
+    "date": "2017-10-18",
+    "source": "the issue's masthead ('Година XX– Брoj 10 18.октобар/листопад 2017.')"
+  },
+  "notes": [
+    "No consolidated text: the law as published in 10/17 (item 769, Cyrillic) with the amending laws 13/19 (item 609), 11/21 (item 871, Cyrillic) and 16/23 (item 1312, Croatian edition) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise. Inserted text keeps the language and script of its issue, so čl. 81 mixes them.",
+    "Source: the canton's gazette (Službene novine Bosansko-podrinjskog kantona Goražde, whole issues with a text layer on bpkg.gov.ba); each issue is in one of the three official languages. Amendment check (2026-12-25): the text of the issues to 15/26 was searched for the law's title. Not searched: 4/16 and 7/16 (mostly scans). Later issues cite the law as '10/17, 13/19, 11/21 i 16/23'; no later amendment was found. A draft of a new law was in public debate in June 2026 (mup.bpkg.gov.ba); it was not published to 15/26. It ended the law 9/13, 8/15 and 8/16.",
+    "Decision on 16/23: its čl. 1 deletes 'kao i u vezi sa legalizacijom oružja' from čl. 78 st. (1), quoted in Croatian; the Cyrillic words of 10/17 are deleted and the comma before them stays.",
+    "As printed: 11/21 gives 'шест године' in čl. 81 st. (2); čl. 54 has an unnumbered opening paragraph before st. (1).",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (44): 'О НАБАВЉАЊУ, ДРЖАЊУ' / 'И НОШЕЊУ ОРУЖЈА'; 'ужја и муниције и исправа' / 'о оружју и муницији, начи'; 'збуњивање, сигнализирање,' / 'спашавање живота, хумано '; 'у вањским изгледом слични' / 'или једнаки оружју, али и'; 'е које на основу посебних' / 'прописа обавља регистрова'; ' оружју у смислу овог За-' / 'кона су:'; 'за исти прекршај у држави' / 'чији је држављанин или у '; ' услови за издавање првог' / 'одобрења за набављање ору'; 'је чији је члан и чланск-' / 'ом књижицом.'; 'а држање и ношење оружја,' / 'може изјавити жалбу друго'; 'а комисија Управе полици-' / 'је именована од стране по'; 'одити поступак за утврђи-' / 'вање општих и посебних ус'; ' разлог из става (1) тач-' / 'ка а) овог члана за набав'; 'исмени захтјев за регист-' / 'рацију оружја и издавање '; 'му је оштећен или уништен' / 'фабрички број или које ни'; 'ежна полицијска управа ће' / 'издати одобрење за сакупљ'; 'оружја категорије Б дужан' / 'је на захтјев полицијских'; 'ве прописане посебним пр-' / 'описом о спорту.'; 'адлежну полицијску управу' / 'која ће провјерити испуња'; ' лица и подузетници, који' / 'држе оружје на основу чла'; 'ку из члана 26. став (1),' / 'односно став (2) овог Зак'; 'иштво Министарства уз из-' / 'јаву дату на записник да '; 'ицијски службеници Управе' / 'полиције ће од лица за ко'; 'редбама члана 28. ставови' / '(2), (4) и (5) овог Закон'; 'ДИО ПЕТИ - ПОПРАВЉАЊЕ' / 'И ПРЕПРАВЉАЊЕ ОРУЖЈА'; 'сару у року од 15 дана од' / 'дана пријема рјешења.'; ' услова из члана 59. овог' / 'Закона утврђује комисија '; 'о да су у таквом стању да' / 'нису у могућности схватит'; 'у водити евиденцију о са-' / 'купљеном старом оружју.'; 'т (члан 40. ставови (1) и' / '(2) овог Закона),'; 'стања имаоца оружја, која' / 'може утицати на способнос'; ' ставови (8), (9), (10) и' / '(11) овог Закона,'; 'оступе противно одредбама' / 'члана 42. став (6) овог З'; 'рганизација (члан 11. ст-' / 'ав (7) овог Закона) који '; 'ужје (члан 40. став (5) и' / '(6) овог Закона),'; ' донијети прописе о посе-' / 'бном регистру који ће се '; 'је, поправљања и преправ-' / 'љања оружја или вођење ци'; 'убјекти који на било који' / 'начин примјењују одредбе '; 'љања и посједовања оружја' / '(СЛ Л 179, 08.07.2008.).'; čl. 50: 'д), е),' / 'ф) и г) и став'; čl. 74: 'до 3.' / '000,00 КМ'; čl. 76: 'дд), ее),' / 'фф) и овог члана'; čl. 76: 'дд), ее),' / 'фф) и изрећи ће се'; čl. 73: 'издати одобрење' / '- категорија А'. Line-end hyphens, compounds kept: Босанско-подрињског, минско-експлозивних.",
+    "Edits applied: 13/19 čl. 1: replace čl. 81; 11/21 čl. 1: replace čl. 81; 16/23 čl. 1: replace čl. 78; 16/23 čl. 2: replace čl. 81; 16/23 čl. 3: replace_article čl. 84; 16/23 čl. 3: set_title čl. 84."
+  ]
+}

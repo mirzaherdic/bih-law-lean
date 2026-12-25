@@ -367,3 +367,16 @@ Zakon o lokalnoj samoupravi, Službene novine BPK 8/97 (pp. 336–341), amended 
 
 A search of the site and the web found no other copy. Needed: pp. 336–341 of 8/97 and the amending law in 17/00, from the Assembly or the gazette's publisher. The text of the issues 1997 to 2026 (495 files, MH-1360) shows no other amendment, repeal or new law: programmes
 of 2008 to 2017 plan a new law or a repeal, and an act of 2012 still cites '8/97 i 17/00'. All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+
+## BPK Goražde: weapons and public order laws (MH-1647)
+
+Recipe: `scripts/corpus/cantonal_weapons_order.py` (sources and readers: `cantonal_weapons_order_ks_bpk.py`, with the SHA-256 of each file). Files: the canton's gazette archive on bpkg.gov.ba, whole issues with a text layer.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o nabavljanju, držanju i nošenju oružja i municije | 10/17 (18. 10. 2017, item 769, Cyrillic), 13/19 (item 609), 11/21 (item 871, Cyrillic), 16/23 (item 1312, Croatian) | **Ingested**, the three amending laws applied; ended 9/13, 8/15, 8/16. A draft of a new law (June 2026) is not published to 15/26 |
+| Zakon o prekršajima protiv javnog reda i mira | 11/14 (1. 8. 2014, item 471, Cyrillic) | **Ingested**; ended the Zakon o javnom redu i miru 10/00, 8/08, 9/08 (ispravka), so those are not the law in force |
+
+This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons.
+
+Amendment check (2026-12-25): the text of the issues to 15/26. The work programmes of 2020 to 2023 plan an amendment of 11/14: not found published. Not searched: 4/16, 7/16 (mostly scans). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`. **No norms yet.**

@@ -3617,5 +3617,50 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOOruzjuIStreljivu.lint_00243",
   "found_in": "MH-1648"
+ },
+ {
+  "id": "LINT-00244",
+  "category": "repeated_word",
+  "act": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+  "article": "čl. 9",
+  "quote": "се се",
+  "target": "'се' twice",
+  "word": "се",
+  "paragraph": 1,
+  "offset": 109,
+  "evidence": "'се се' in čl. 9, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPrekrsajimaProtivJavnogRedaIMi.lint_00244",
+  "found_in": "MH-1647"
+ },
+ {
+  "id": "LINT-00245",
+  "category": "broken_internal_ref",
+  "act": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+  "article": "čl. 37",
+  "quote": "članom 2. stav (4) ovog zakona",
+  "target": "čl. 2 st. 4",
+  "target_act": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+  "target_article": "čl. 2",
+  "target_paragraph": 4,
+  "evidence": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 2 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonONabavljanjuDrzanjuINosenjuOruzjaIMunicij.lint_00245",
+  "found_in": "MH-1647"
+ },
+ {
+  "id": "LINT-00246",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+  "article": "čl. 10",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 1,
+  "offset": 129,
+  "evidence": "'se se' in čl. 10, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00246",
+  "found_in": "MH-1647"
  }
 ]

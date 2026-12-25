@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00244",
+  "category": "repeated_word",
+  "act": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+  "article": "čl. 9",
+  "quote": "се се",
+  "target": "'се' twice",
+  "word": "се",
+  "paragraph": 1,
+  "offset": 109,
+  "evidence": "'се се' in čl. 9, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPrekrsajimaProtivJavnogRedaIMi.lint_00244",
+  "found_in": "MH-1647"
+ }
+]

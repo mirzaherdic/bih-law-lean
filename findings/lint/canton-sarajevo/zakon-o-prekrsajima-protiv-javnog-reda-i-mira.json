@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00246",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+  "article": "čl. 10",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 1,
+  "offset": 129,
+  "evidence": "'se se' in čl. 10, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00246",
+  "found_in": "MH-1647"
+ }
+]

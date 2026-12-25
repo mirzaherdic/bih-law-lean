@@ -1,0 +1,72 @@
+[
+ {
+  "op": "replace",
+  "by": "7/08 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "expect": "(2) Novčanom kaznom od 200,00",
+  "old": "tijela pogledu drugih.",
+  "new": "tijela pogledu drugih.\nf) roditelj, usvojilac, odnosno staralac starijeg maloljetnika (od 16 do 18 godina starosti) koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja, usvojioca odnosno staraoca.",
+  "added": "f) roditelj, usvojilac, odnosno staralac starijeg maloljetnika (od 16 do 18 godina starosti) koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja, usvojioca odnosno staraoca."
+ },
+ {
+  "op": "replace",
+  "by": "7/08 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 3,
+  "expect": "(3) Novčanom kaznom od 300,00",
+  "old": "stavi ili izbaci na ulicu.",
+  "new": "stavi ili izbaci na ulicu.\nl) roditelj, usvojilac, odnosno staralac maloljetnika mlađeg od 16 godina starosti koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja, usvojioca odnosno staraoca.",
+  "added": "l) roditelj, usvojilac, odnosno staralac maloljetnika mlađeg od 16 godina starosti koji je od strane policijskog službenika zatečen na javnom mjestu u periodu od 23,00 do 05,00 sati bez nadzora roditelja, usvojioca odnosno staraoca."
+ },
+ {
+  "op": "replace",
+  "by": "34/20 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "expect": "Prekršaji protiv javnog reda",
+  "old": "ometa vršenje zakonitih mjera državnih organa i službenih lica",
+  "new": "ometa vršenje ili ne postupa po zakonitim mjerama državnih ili drugih nadležnih organa",
+  "added": "ometa vršenje ili ne postupa po zakonitim mjerama državnih ili drugih nadležnih organa"
+ },
+ {
+  "op": "replace",
+  "by": "34/20 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 5,
+  "expect": "(5) Novčanom kaznom od 500,00",
+  "old": "surovo postupa i\nl)",
+  "new": "surovo postupa,\nl)"
+ },
+ {
+  "op": "replace",
+  "by": "34/20 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 5,
+  "expect": "(5) Novčanom kaznom od 500,00",
+  "old": "a u mogućnosti je da takav nadzor vrši.",
+  "new": "a u mogućnosti je da takav nadzor vrši i\nm) ko ne postupi po naredbi nadležnog organa kojim se propisuju mjere za zaštitu stanovništva od zaraznih bolesti.",
+  "added": "m) ko ne postupi po naredbi nadležnog organa kojim se propisuju mjere za zaštitu stanovništva od zaraznih bolesti."
+ },
+ {
+  "op": "replace",
+  "by": "34/20 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "expect": "(2) Preduzeću ili drugom",
+  "old": "stav (5) tač. a), d) i i)",
+  "new": "stav (5) tač. a), d), i) i m)",
+  "added": ", i) i m)"
+ },
+ {
+  "op": "insert_article",
+  "by": "34/20 čl. 4",
+  "after": "čl. 13",
+  "article": {
+   "article": "čl. 13a",
+   "paragraphs": [
+    "Policijski službenici ovlaštenog organa vrše kontrolu postupanja ili provođenja naredbi iz člana 8. stav (5) tač. d) i m) ovog zakona i preduzimaju mjere i radnje iz svoje nadležnosti, samo ukoliko je to izričito navedeno u naredbi."
+   ]
+  }
+ }
+]

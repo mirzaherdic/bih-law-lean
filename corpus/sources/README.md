@@ -212,6 +212,8 @@ Every section of the source records in this directory and the files that hold it
 | Communications law (MH-1638) | `state` |
 | Transport of dangerous goods: search (MH-1638) | `fbih--environment` |
 | Veterinary medicines and secondary raw materials (MH-1639) | `fbih--environment` |
+| BPK Goražde: weapons and public order laws (MH-1647) | `canton-bosansko-podrinjski` |
+| Kanton Sarajevo: weapons and public order laws (MH-1647) | `canton-sarajevo` |
 | ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |
 | The work of the medical commissions (41/04; 62/23, 21/24, 14/11 not found) (MH-1654) | `fbih--social-protection` |

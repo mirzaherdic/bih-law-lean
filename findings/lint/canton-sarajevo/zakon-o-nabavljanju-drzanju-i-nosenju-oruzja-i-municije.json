@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00245",
+  "category": "broken_internal_ref",
+  "act": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+  "article": "čl. 37",
+  "quote": "članom 2. stav (4) ovog zakona",
+  "target": "čl. 2 st. 4",
+  "target_act": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije",
+  "target_article": "čl. 2",
+  "target_paragraph": 4,
+  "evidence": "canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 2 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonONabavljanjuDrzanjuINosenjuOruzjaIMunicij.lint_00245",
+  "found_in": "MH-1647"
+ }
+]

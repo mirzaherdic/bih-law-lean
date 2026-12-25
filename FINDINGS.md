@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **138** · reference to a deleted provision: **35** · repeated word: **49**
+Total: broken reference to another act: **3** · broken internal reference: **139** · reference to a deleted provision: **35** · repeated word: **51**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26626,6 +26626,12 @@ repeated word: 1
 
 - LINT-00111 (probable, repeated word) čl. 127: “od od”. 'od od' in čl. 127 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPolicijskimSluzbenicimaBosansk.lint_00111`
 
+### corpus/canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira
+
+repeated word: 1
+
+- LINT-00244 (probable, repeated word) čl. 9: “се се”. 'се се' in čl. 9, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPrekrsajimaProtivJavnogRedaIMi.lint_00244`
+
 ### corpus/canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju
 
 reference to a deleted provision: 1
@@ -26743,6 +26749,18 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00151 (probable, repeated word) čl. 38: “pred pred”. 'pred pred' in čl. 38 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonODrzavnojSluzbiUKantonuSarajevo.lint_00151`
+
+### corpus/canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije
+
+broken internal reference: 1
+
+- LINT-00245 (certain, broken internal reference) čl. 37: “članom 2. stav (4) ovog zakona” → čl. 2 st. 4. canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije čl. 2 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonONabavljanjuDrzanjuINosenjuOruzjaIMunicij.lint_00245`
+
+### corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira
+
+repeated word: 1
+
+- LINT-00246 (probable, repeated word) čl. 10: “se se”. 'se se' in čl. 10, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00246`
 
 ### corpus/canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo
 

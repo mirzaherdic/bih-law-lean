@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o prekršajima protiv javnog reda i mira",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+  "source_urls": [
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520prekrs.%2520ks.%25207.08.pdf",
+    "https://mup.ks.gov.ba/sites/default/files/2023-05/jrim_izmjene_0.pdf"
+  ],
+  "fetched_at": "2026-12-25T01:32:44Z",
+  "consolidated": false,
+  "articles": 17,
+  "published": {
+    "issue": "18/07",
+    "date": "2007-05-24",
+    "source": "the act list of Službene novine Kantona Sarajevo on sluzbenilist.ba ('18/07 [24.5.2007.]')"
+  },
+  "notes": [
+    "No consolidated text: the law as published in 18/07 with the Zakon o dopuni 7/08 and the Zakon o izmjenama i dopunama 34/20 applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it, except where the edit's note says otherwise.",
+    "Source: the Ministry of Interior's site (mup.ks.gov.ba). 34/20 is a PDF of the gazette page; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages: a slip in them may be the copy's. The copy of 18/07 draws 'đ' as 'ñ' and spaces some words apart; both are corrected. Amendment check (2026-12-25): the act lists of Službene novine Kantona Sarajevo on sluzbenilist.ba were read from 1996 to 50/26. Not readable there: some issues, above all 26/14 to 53/14, 36/15 to 43/15, 45/15, 46/15 and 49/15. No other amendment was found; a draft of a new law (2023) was not found published.",
+    "As printed: 7/08 adds items to čl. 8 without changing the punctuation of the items before them; 'javi red' in čl. 8; 'može se se' in čl. 10; the fine of čl. 8 st. (5) has '1.500,00' without 'KM'.",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (2): ' droga, učini prekršaj iz' / 'člana 8. ovog zakona može'; 'rugih organa za donošenje' / 'podzakonskih propisa)'.",
+    "Edits applied: 7/08 čl. 1: replace čl. 8; 7/08 čl. 1: replace čl. 8; 34/20 čl. 1: replace čl. 2; 34/20 čl. 2: replace čl. 8; 34/20 čl. 2: replace čl. 8; 34/20 čl. 3: replace čl. 10; 34/20 čl. 4: insert_article čl. 13a."
+  ]
+}
