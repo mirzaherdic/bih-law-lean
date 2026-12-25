@@ -73,6 +73,25 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 - **Not ingested**: the Zakon o plaćama i drugim naknadama sudija i tužilaca u FBiH (72/05 and
   amendments); the Zakon o sudskoj policiji (19/96, 37/04); the Zakon o pravima izabranih dužnosnika (59/06, 84/08, 9/10).
 
+### Pay of suspended civil servants and employees after 45/10 (MH-1683)
+
+Evidence on whether 45/10 čl. 69 ended the full pay during suspension (Zakon o namještenicima čl. 67, Zakon o državnoj službi čl. 59 st. 3). Read on 2026-12-25; nothing ingested.
+PARL = `parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/El_materijali/`.
+
+| Source | Address | What it says |
+|---|---|---|
+| Izmjene i dopune of the Zakon o državnoj službi, 4/12 čl. 9 | `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html` | Deletes the chapter title 'Plaće i naknade' and čl. 38 to 46; čl. 59 is not touched |
+| Audit Office of the FBiH institutions, report on the Federal Administration of Civil Protection for 2020 | `https://www.vrifbih.ba/wp-content/uploads/2021/08/FR_2020_Federalna_uprava_civilne-zastite_20210805-1.pdf` (SHA-256 `81de81ff2789f8a3300faac47601e6ef98bfe97fe73c4dada843b0b9ddebd867`), PDF pp. 10, 23 | Director suspended by the Government on 12. 5. 2020 (30/20), pay went on; only the 20 % supplement for special conditions is questioned |
+| Kantonalni sud u Zenici, 43 0 Rs 199721 23 Rsž, 8. 6. 2023 | `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/149584` (SHA-256 `f8d11efad2a07ebd30e07935897af4b2e211feefa1074105293cc5cf4b9c3cf9`), p. 2 | Finds as a fact that a ministry's suspension decision of 19. 7. 2017 gave 'puni iznos svoje osnovne plaće'; the dispute is about dismissal, not that pay |
+| Government drafts of a law on civil servants and employees (file dates 2012, 2013) | PARL`Zakon%20o%20drzavnoj%20sluzbi%20i%20namjestenicima.pdf`, `Zakon%20o%20drzavnim%20sluzbenicima%20i%20namjestenicima.pdf`, `Nacrt%20Zakona%20o%20drzavnoj%20sluzbi.pdf` | Pay by a separate law; 'puni iznos plaće' in suspension kept in the part on discipline |
+| Press, on the Government's decision and the Agency's statement | `https://avaz.ba/vijesti/bih/569505/sta-pise-u-rjesenju-solak-ce-pod-suspenzijom-primati-punu-placu`; `https://www.faktor.ba/vijest/preventivna-suspenzija-drzavni-sluzbenici-ne-dolaze-na-posao-a-primaju-punu-placu-/12317` (24. 11. 2018) | The decision: 'za vrijeme preventivne suspenzije prima puni iznos plaće'; the Agency: no duty to return the pay after a conviction |
+
+- **Read, no answer**: the bill of 111/12 with its explanation (PARL`Zakon%20o%20placama%20i%20naknadama%20u%20organima%20vlasti.pdf`: čl. 59 and 60 only); the pay rulebook of the Federal Geodetic Administration (fgu.com.ba)
+  and one of a Kanton Sarajevo body (vlada.ks.gov.ba), silent on suspension; the Agency's training slides on discipline (18. 5. 2023, hrmis.adsfbih.gov.ba), silent on pay; the pay rulebook of the Prosecutor's Office of Kanton 10
+  (`https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/14060`), čl. 10 full pay in suspension, but made under the laws before 45/10; seven audit reports of federal bodies for 2021 to 2025, no suspended employee.
+- **Not found**: a judgment of the Vrhovni sud FBiH, the Ustavni sud FBiH or a cantonal court, or a ministry's opinion, that reads čl. 69 on this point; the explanation of the bill of 45/10; anything on a suspended
+  namještenik. Only web searches were made: the courts' own decision databases were not searched. **Not read**: the Government's decision in 30/20 itself; a second pay rulebook of the Geodetic Administration (a scan); rec.ba, advokat-prnjavorac.com and sanskimost.gov.ba refuse scripts.
+
 ### FBiH law on pay and allowances of police officers (MH-896)
 
 `corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine`, built by

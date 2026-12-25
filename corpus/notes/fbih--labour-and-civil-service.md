@@ -21,8 +21,10 @@ Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
   provision on pay or allowances, also where 45/10 has no counterpart (pay rises by rating čl. 42, education costs and jubilee
   awards čl. 45 tač. 5 and 6). The severance pay of čl. 39 st. 4 carries it too: it only points to the severance of čl. 46 (printed
   '47'), and 45/10 čl. 40 now sets the 'naknada u slučaju prekobrojnosti'; the unemployment benefit in the same paragraph
-  (`#cl-39-4.2`) is no pay provision and stays. Left without it, as readings to settle in a search: čl. 67 tač. 1 (full pay
-  during suspension) and čl. 54 tač. 2 (a fine measured in pay, and suspension of the rise of čl. 42).
+  (`#cl-39-4.2`) is no pay provision and stays. Left without it: čl. 67 tač. 1 (full pay
+  during suspension), settled in MH-1683 as still in force: 4/12 čl. 9 deleted the pay chapter of the Zakon o državnoj službi (čl. 38–46) and left the same rule in its čl. 59 st. 3,
+  which practice after 45/10 applies; an inference from the parallel law, no judgment on employees was found (BIH-1380, 1381, 1382). Čl. 44, in the pay chapter, also names
+  'za vrijeme suspenzije' and has ended. Still to settle in a search: čl. 54 tač. 2 (a fine measured in pay, and suspension of the rise of čl. 42).
 - čl. 73 (employees) and čl. 74 (civil servants) do not reach the Constitutional Court of the Federation (U-31/18, 22/19).
 - Addressees where they fit: `civil servant (državni službenik)`, `employee (namještenik)`, `head of civil service body (rukovodilac
   organa državne službe)`, `civil service body (organ državne službe)`, `Agency (Agencija za državnu službu)`, `Appeals Board (Odbor
