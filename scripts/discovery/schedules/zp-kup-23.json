@@ -1,0 +1,227 @@
+{
+  "act_dir": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske",
+  "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 7/25",
+  "version": "the corpus text of 7/25 as published (no amendment to 15/26)",
+  "id": "zp-kup-23",
+  "module": "ZpKup23",
+  "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: the increase of annual leave by years of work experience",
+  "situation": {
+    "name": "LeaveIncreaseKup",
+    "doc": "A police officer's annual leave for a year (čl. 19), by the officer's work experience (radno iskustvo) in completed years, for the increase of čl. 23 st. 1."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radno iskustvo (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 23 st. 1",
+        "quote": "uposleniku se uvećava, ovisno od dužine radnog iskustva"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the number of working days by which čl. 23 st. 1 increases the base annual leave for work experience",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "2 radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "4 radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "5 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "6 radnih dana"
+      },
+      {
+        "ctor": "d8",
+        "label": "8 radnih dana"
+      },
+      {
+        "ctor": "d10",
+        "label": "10 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of work experience: the bands begin at 3 years; below that the list gives no increase, which is an outcome (the base of čl. 19), not a gap",
+    "evidence": {
+      "article": "čl. 23 st. 1",
+      "quote": "Polazni temelj godišnjeg odmora iz članka 19. ovog Ugovora uposleniku se uvećava, ovisno od dužine radnog iskustva, i to:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 23 st. 1 row 1",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "od 3 do 5 godina = 2 radna dana"
+    },
+    {
+      "cite": "čl. 23 st. 1 row 2",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d4",
+      "evidence": "od 5 do 10 godina = 4 radna dana"
+    },
+    {
+      "cite": "čl. 23 st. 1 row 3",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d5",
+      "evidence": "od 10 do 15 godina = 5 radnih dana"
+    },
+    {
+      "cite": "čl. 23 st. 1 row 4",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d6",
+      "evidence": "od 15 do 20 godina = 6 radnih dana"
+    },
+    {
+      "cite": "čl. 23 st. 1 row 5",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d8",
+      "evidence": "od 20 do 25 godina = 8 radnih dana"
+    },
+    {
+      "cite": "čl. 23 st. 1 row 6",
+      "norm": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske#cl-23-1.7",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d10",
+      "evidence": "više od 25 godina = 10 radnih dana"
+    }
+  ],
+  "readings": [
+    "Work experience in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means.",
+    "'više od 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only.",
+    "Two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives, not increases that add up.",
+    "The bands are those of the police law, čl. 108 st. 2 (schedule zp-zps-108), which measures insurance service of effective duration instead of work experience."
+  ],
+  "outside": [
+    {
+      "article": "čl. 23 st. 1",
+      "quote": "3 radna dana za ratne vojne invalide, invalide rada i sudionike domovinskog rata",
+      "status": "unsupported",
+      "why": "an increase by another ground, which adds to the band"
+    },
+    {
+      "article": "čl. 23 st. 1",
+      "quote": "3 radna dana za loše zdravstveno stanje i fizičku iscrpljenost",
+      "status": "unsupported",
+      "why": "an increase by another ground, which adds to the band"
+    },
+    {
+      "article": "čl. 23 st. 1",
+      "quote": "3 radna dana za roditelje djece do 7 godina starosti",
+      "status": "unsupported",
+      "why": "an increase by another ground, which adds to the band"
+    },
+    {
+      "article": "čl. 23 st. 2",
+      "quote": "Godišnji odmor može trajati najduže 36 radnih dana.",
+      "status": "unsupported",
+      "why": "a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band"
+    }
+  ],
+  "known": [],
+  "table_rows": [
+    {
+      "article": "čl. 23 st. 1",
+      "header": "(1) Polazni temelj godišnjeg odmora iz članka 19. ovog Ugovora uposleniku se uvećava, ovisno od dužine radnog iskustva, i to:",
+      "rows": [
+        "− od 3 do 5 godina = 2 radna dana",
+        "− od 5 do 10 godina = 4 radna dana",
+        "− od 10 do 15 godina = 5 radnih dana",
+        "− od 15 do 20 godina = 6 radnih dana",
+        "− od 20 do 25 godina = 8 radnih dana",
+        "− više od 25 godina = 10 radnih dana,",
+        "− 3 radna dana za ratne vojne invalide, invalide rada i sudionike domovinskog rata,",
+        "− 3 radna dana za loše zdravstveno stanje i fizičku iscrpljenost (obuhvaća one bolesti za koje medicinske institucije moraju voditi evidencije-zdravstveni karton i u skladu sa zakonom o zdravstvenoj zaštiti),",
+        "− 3 radna dana za roditelje djece do 7 godina starosti."
+      ]
+    }
+  ]
+}

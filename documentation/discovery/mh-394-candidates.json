@@ -21688,6 +21688,242 @@
       }
     },
     {
+      "schedule": "zp-kup-23",
+      "pair": [
+        "čl. 23 st. 1 row 1",
+        "čl. 23 st. 1 row 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpKup23",
+        "theorem": "BihLaw.Discovery.ZpKup23.genuine_c23_1_r1_c23_1_r2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2430",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: čl. 23 st. 1 row 1 and čl. 23 st. 1 row 2 both apply at radno iskustvo (godina) = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 3 do 5 godina = 2 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 2",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 5 do 10 godina = 4 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-kup-23: at radno iskustvo (godina) = 5 godina both čl. 23 st. 1 row 1 and čl. 23 st. 1 row 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Work experience in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means. 'više od 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only. Two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives, not increases that add up. The bands are those of the police law, čl. 108 st. 2 (schedule zp-zps-108), which measures insurance service of effective duration instead of work experience. Not modelled: čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 2 (a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-kup-23",
+      "pair": [
+        "čl. 23 st. 1 row 2",
+        "čl. 23 st. 1 row 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpKup23",
+        "theorem": "BihLaw.Discovery.ZpKup23.genuine_c23_1_r2_c23_1_r3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2430",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: čl. 23 st. 1 row 2 and čl. 23 st. 1 row 3 both apply at radno iskustvo (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 2",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 5 do 10 godina = 4 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 10 do 15 godina = 5 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-kup-23: at radno iskustvo (godina) = 10 godina both čl. 23 st. 1 row 2 and čl. 23 st. 1 row 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Work experience in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means. 'više od 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only. Two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives, not increases that add up. The bands are those of the police law, čl. 108 st. 2 (schedule zp-zps-108), which measures insurance service of effective duration instead of work experience. Not modelled: čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 2 (a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-kup-23",
+      "pair": [
+        "čl. 23 st. 1 row 3",
+        "čl. 23 st. 1 row 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpKup23",
+        "theorem": "BihLaw.Discovery.ZpKup23.genuine_c23_1_r3_c23_1_r4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2430",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: čl. 23 st. 1 row 3 and čl. 23 st. 1 row 4 both apply at radno iskustvo (godina) = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 10 do 15 godina = 5 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 4",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 15 do 20 godina = 6 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-kup-23: at radno iskustvo (godina) = 15 godina both čl. 23 st. 1 row 3 and čl. 23 st. 1 row 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Work experience in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means. 'više od 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only. Two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives, not increases that add up. The bands are those of the police law, čl. 108 st. 2 (schedule zp-zps-108), which measures insurance service of effective duration instead of work experience. Not modelled: čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 2 (a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-kup-23",
+      "pair": [
+        "čl. 23 st. 1 row 4",
+        "čl. 23 st. 1 row 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpKup23",
+        "theorem": "BihLaw.Discovery.ZpKup23.genuine_c23_1_r4_c23_1_r5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2430",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Županija Posavska collective agreement for the police (7/25) čl. 23 st. 1: čl. 23 st. 1 row 4 and čl. 23 st. 1 row 5 both apply at radno iskustvo (godina) = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 4",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 15 do 20 godina = 6 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 7/25",
+            "article": "čl. 23 st. 1 row 5",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "od 20 do 25 godina = 8 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-kup-23: at radno iskustvo (godina) = 20 godina both čl. 23 st. 1 row 4 and čl. 23 st. 1 row 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Work experience in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means. 'više od 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only. Two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives, not increases that add up. The bands are those of the police law, čl. 108 st. 2 (schedule zp-zps-108), which measures insurance service of effective duration instead of work experience. Not modelled: čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 1 (an increase by another ground, which adds to the band); čl. 23 st. 2 (a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zp-zop-16",
       "pair": [
         "čl. 16 st. 2",

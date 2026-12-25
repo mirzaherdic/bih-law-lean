@@ -3790,5 +3790,39 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StatePoslovnikVisokogSudskogITuzilackogVijecaBosneIHercegovi.lint_00254",
   "found_in": "MH-1790"
+ },
+ {
+  "id": "LINT-00255",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+  "article": "čl. 11",
+  "quote": "članka 14. (2) ove Uredbe",
+  "target": "čl. 14 st. 2",
+  "target_act": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+  "target_article": "čl. 14",
+  "target_paragraph": 2,
+  "evidence": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske čl. 14 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiUredbaOPlacamaDodacimaINaknadamaPolicijskihSlu.lint_00255",
+  "found_in": "MH-1818"
+ },
+ {
+  "id": "LINT-00256",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+  "article": "čl. 14",
+  "quote": "točke (2) ovog članka",
+  "target": "čl. 14 st. 1 tač. 2",
+  "target_act": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+  "target_article": "čl. 14",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske čl. 14 st. 1 (čl. 14 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 5 lettered points (a, b, c, d, e). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiUredbaOPlacamaDodacimaINaknadamaPolicijskihSlu.lint_00256",
+  "found_in": "MH-1818"
  }
 ]

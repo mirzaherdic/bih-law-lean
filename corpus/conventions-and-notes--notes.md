@@ -187,6 +187,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o ustanovama (MH-1190) | `notes/canton-posavski.md` |
 | Zakon o lokalnoj samoupravi (MH-1376) | `notes/canton-posavski.md` |
 | Zakon o oružju i streljivu (MH-1665) | `notes/canton-posavski.md` |
+| Police pay decree and police collective agreement (MH-1818) | `notes/canton-posavski.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25, canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo) | `notes/canton-sarajevo.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881 …) | `notes/canton-sarajevo.md` |
 | The KS collective agreement for the police (MH-1053; 13/26, canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo) | `notes/canton-sarajevo.md` |

@@ -1,0 +1,262 @@
+{
+ "issue": "MH-1818",
+ "kind": "sweep",
+ "title": "Županija Posavska decree on police pay (11/14 to 8/23) and police collective agreement (7/25) against the police officials law (17/25), the FBiH police pay law (45/10) and the FBiH Zakon o radu",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+   "fingerprint": "62ac60eb602028d41cc0a702fe2d2682bcaf2ace488a9890f8c359d0d2048f0e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske",
+   "fingerprint": "c14b5e309396822b68f49a1423c4a2bc0b0853c6fe203caa9005210f61799383",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+   "fingerprint": "ea06ce528afaedbe08218113fb6b1f213bc5f16389c55e405740681b8b74c428",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽP police pay decree čl. 1–5, 7–21",
+     "ŽP police agreement 7/25 čl. 1–78",
+     "ŽP police law 17/25 čl. 71, 76, 77, 93–112, 136–139",
+     "FBiH police pay law čl. 6, 7, 9, 16, 31, 33, 34",
+     "FBiH Zakon o radu čl. 19, 36, 44–46, 53, 137–141"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "Both acts read article by article against the laws and each other. The agreement gives more than the decree the law points to in five places and lets the director pass the law's limit of paid leave. Provisions of the decree ended by 17/25 čl. 139 st. 1 and the dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-2425",
+     "BIH-2426",
+     "BIH-2427",
+     "BIH-2428",
+     "BIH-2429",
+     "BIH-2431"
+    ],
+    "related": [
+     "BIH-0601",
+     "BIH-1742",
+     "BIH-2048"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP police pay decree čl. 3",
+     "ŽP police agreement 7/25 čl. 31, 33, 34"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "No schedule was written: ten fixed values, one per rank, and additions that do not exclude each other. Read by hand: each rank has one coefficient in each act; the clash of the two acts is under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ŽP police agreement 7/25 čl. 23 st. 1"
+    ],
+    "acts": [
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zp-kup-23.json",
+     "BihLaw/Discovery/ZpKup23.lean",
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "Fresh Lean search: the leave bands overlap at 5, 10, 15 and 20 years; no gap from 3 years.",
+    "findings": [
+     "BIH-2430"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only zp-kup-23"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽP police pay decree čl. 2, 4, 5, 7, 8, 11, 12, 16–18",
+     "ŽP police agreement 7/25 čl. 31–34, 38–43, 45, 46, 48"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "Computed amounts: percentages, multiples of salaries and averages with ceilings. No tool takes them; read by hand. The severance bands of decree čl. 17 meet at 15 years, but 17/25 čl. 99 ended them."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP police pay decree čl. 1–5, 7–21",
+     "ŽP police agreement 7/25 čl. 1–78",
+     "ŽP police law 17/25 čl. 93–110"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "Read whether one act empties a rule of the other or of itself: none beyond the decree's provisions ended by 17/25 čl. 139 st. 1."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP police pay decree čl. 1–5, 7–21",
+     "ŽP police agreement 7/25 čl. 1–78"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "No duty that cannot be performed. The deadlines of the agreement's čl. 50, 69, 73, 75 and 77 and the order of the strike's announcement (čl. 58, 59) can be kept."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP police agreement 7/25 čl. 6, 9 st. 2, 43 st. 2, 47",
+     "ŽP police pay decree čl. 12 st. 2, 14"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "definitions.py: 14 definitions, no pair of one term; its one question (standby names itself) is a word repeated in its own text, no circle. The two lists of the close family serve each its own act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske corpus/canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP police pay decree čl. 1–5, 7–21",
+     "ŽP police agreement 7/25 čl. 1–78"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "Every rank has a coefficient, every payment an amount or an act that sets it. The decree prints no čl. 6 and nothing refers to it. After the agreement expires the law and the decree apply."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP police law 17/25 čl. 139",
+     "ŽP police agreement 7/25 čl. 31 st. 5, 38 st. 3, 74, 78",
+     "ŽP police pay decree čl. 21"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske",
+     "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "The decree applies as far as it is not contrary to 17/25; the agreement to 1. 6. 2028 and 90 days, within the Zakon o radu čl. 140. No two versions apply at once."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽP police pay decree čl. 1–5, 7–21",
+     "ŽP police agreement 7/25 čl. 1–78"
+    ],
+    "acts": [
+     "canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske",
+     "canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1818-zp-police-pay-decree-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

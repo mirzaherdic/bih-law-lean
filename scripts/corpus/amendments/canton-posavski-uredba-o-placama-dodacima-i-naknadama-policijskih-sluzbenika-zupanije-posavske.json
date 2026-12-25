@@ -1,0 +1,16 @@
+[
+  {"op": "delete_paragraph", "by": "7/15 čl. 1", "article": "čl. 16", "paragraph": 2, "expect": "(2) Pravo na otpremninu ostvaruje i policijski službenik kojem sporazumno prestane"},
+  {"op": "replace", "by": "8/15 correction", "article": "čl. 18", "paragraph": 1, "old": "– 20 godina –", "new": "– 30 godina –"},
+  {"op": "replace", "by": "8/15 correction", "article": "čl. 18", "paragraph": 1, "old": "– 15 godina –", "new": "– 20 godina –"},
+  {"op": "replace_article", "by": "16/19 čl. 1", "article": "čl. 7", "expect": "(1) Policijskom službeniku kojem nije organiziran", "paragraphs": [
+    "1) Policijskom službeniku kojemu nije organiziran prijevoz na posao i sa posla, a čije je mjesto stanovanja udaljeno od mjesta rada najmanje dva kilometra, pripada naknada za troškove prijevoza u iznosu od 0,35 KM po kilometru udaljenosti od mjesta stanovanja do mjesta rada, s tim što naknada po radnom danu ne može iznositi više od 20 KM.",
+    "2) Udaljenost mjesto stanovanja – mjesto rada policijskog službenika je udaljenost iskazana u kilometrima od središta naseljenog mjesta u kojem policijski službenik stanuje do središta naseljenog mjesta u kojem se nalazi mjesto rada.",
+    "3) Ministarstvo financija Županije Posavske će imenovati posebno Povjerenstvo, na čiji prijedlog će utvrditi udaljenosti iz stavka (2) ovog članka.",
+    "4) Povjerenstvo će računati udaljenosti na temelju kartografske podloge Google Maps, kao najkraća automobilska putanja.",
+    "5) Uz zahtjev za ostvarivanje prava na naknadu troškova prijevoza prilaže se potvrda o prebivalištu, koja ne smije biti starija od 6 mjeseci i pismena izjava policijskog službenika u kojoj navodi adresu stanovanja u mjestu prebivališta."]},
+  {"op": "replace", "by": "4/22 čl. 1", "article": "čl. 7", "paragraph": 1, "old": "0,35", "new": "0,40"},
+  {"op": "replace", "by": "4/22 čl. 1", "article": "čl. 7", "paragraph": 1, "old": "više od 20 KM", "new": "više od 22,86 KM"},
+  {"op": "replace", "by": "4/22 čl. 2", "article": "čl. 8", "paragraph": 1, "old": "u iznosu od najmanje 1%", "new": "u iznosu od 1%"},
+  {"op": "replace", "by": "4/22 čl. 2", "article": "čl. 8", "paragraph": 1, "old": ", u skladu sa odlukom Vlade Županije Posavske.", "new": "."},
+  {"op": "replace_paragraph", "by": "8/23 čl. 1", "article": "čl. 8", "paragraph": 3, "expect": "(3) Pravo na naknadu iz stavka (1)", "text": "(3) Pravo na naknadu iz stavka (1) ovog članka ne ostvaruje se u slučaju odsustva s posla po bilo kom opravdanom ili neopravdanom temelju (plaćeno odsustvo, rad na terenu, odsustvo zbog bolesti i slično), izuzev u slučaju službenog putovanja."}
+]

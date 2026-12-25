@@ -157,3 +157,15 @@ Acts: `canton-posavski/zakon-o-oruzju-i-streljivu`
 - **Amendments** are named in `conditions` where they matter to the reading (ranges, time limits, new bans), not on every amended provision; the full list is in `meta.json` `notes`.
 - **Open**: from which law's entry into force the year of čl. 64 st. (1) and čl. 66 runs, and with it čl. 65 st. (7).
 - **Leads** for MH-1668: `documentation/leads/mh-1648-weapons-public-order-zp-zzh.md`, "Noticed while extracting the ŽP weapons norms".
+
+## Police pay decree and police collective agreement (MH-1818)
+
+Acts: `canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske`, `canton-posavski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutarnjih-poslova-zupanije-posavske`
+
+76 and 245 norms, every paragraph and list item linked; no review record. Conventions: `corpus/conventions/internal-affairs.md`.
+
+- **Decree provisions read as ended** on 28. 12. 2025 by 17/25 čl. 139 st. (1): čl. 2 st. (2), čl. 4 st. (1) and (3), čl. 5 st. (1) and (2), čl. 11 st. (2), čl. 17, and the 'policijski komesar'
+  wherever named. They have norms like the rest; do not rest a finding on them.
+- **Silent text.** Where no actor is named the norm gives the Ministry as payer, or the minister and the police director, and says so in `conditions`.
+- **Agreement čl. 23 st. (1)**: a dash list, one norm per line on the paragraph (`#cl-23-1.2` to `.10`). Čl. 31 st. (5) 'uvećani za 0,5 za svaki platni razred' is read as 0,5 added in every grade.
+- **Candidate search**: `documentation/leads/mh-1818-zp-police-pay-decree-agreement.md`.

@@ -212,7 +212,25 @@ of 2010–2014 have no register read here; a law of 2016 or 2018 cannot be amend
 ## Police pay decrees and collective agreements (MH-1485)
 
 Found on 25 December 2026 by a search of the extracted text of the gazette (the issues MH-161 read, to 15/26) for pay, base, coefficient or collective agreement next to
-'policijskih službenika'. The canton has no police pay law there. Not ingested: MH-1818. Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
+'policijskih službenika'. The canton has no police pay law there. Ingested by MH-1818, next section (the agreement in force is 7/25, not 10/19). Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
 
 - Uredba o plaćama, dodacima i naknadama policijskih službenika Županije Posavske, Narodne novine ŽP 11/14, 7/15, 8/15, 16/19, 4/22, 8/23 (so cited in 9/26); an earlier one in 2/08.
 - Kolektivni ugovor za policijske službenike u Ministarstvu unutarnjih poslova Županije Posavske, 10/19.
+
+## Županija Posavska: police pay decree and police collective agreement (MH-1818)
+
+Recipe: `scripts/corpus/zp_police_pay.py` (layout functions of `zp_education.py`, notes `zp_police_pay_notes.py`); edit list
+`scripts/corpus/amendments/canton-posavski-uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske.json`. Folder, name, pages and
+SHA-256 of each issue are in the recipe; all from the Government's share.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o plaćama, dodacima i naknadama policijskih službenika (Broj 01-02-736/14) | 11/14, 7/15, 8/15 (correction), 16/19, 4/22, 8/23 | **Ingested**, 9 edits; no consolidated text |
+| Kolektivni ugovor za policijske službenike u MUP-u (Broj 01-02-370-1/25) | 7/25 | **Ingested**, as published |
+| The agreements before it | 13/17, 10/19, 4/22 (extended by twelve months from 1. 6. 2024 in 8/24) | Not ingested: no longer applied |
+
+Searched (2026-12-25): the text of the issues 2018 to 15/26 for both acts. For 2015 to 2017 the decree's amendments rest on later citations: '11/14, 7/15,
+8/15, 16/19, 4/22 i 8/23' (7/25 čl. 26). The salary base of users of the canton's budget is a Conclusion of the Government: 10/23, 11/24, 2/25, and 4/26 (185 KM
+for 170 KM); not ingested. Not checked: issues after 15/26. The Government's
+bylaw on coefficients, pay and allowances that 17/25 čl. 102 and 136 e) order by 28. 12. 2026 is not in the issues of 2026 to 15/26; 13/26 appoints a commission to
+draft the minister's rulebook on the supplement (čl. 95). Rulebooks of the minister under čl. 137 did appear (6/26, 10/26, 11/26); they are not on pay.
