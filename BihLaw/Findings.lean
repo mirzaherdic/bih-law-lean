@@ -2164,9 +2164,13 @@ import BihLaw.Findings.Bih1785
 import BihLaw.Findings.Bih1785CrossCheck
 import BihLaw.Findings.Bih1787
 import BihLaw.Findings.Bih1788
+import BihLaw.Findings.Bih1788CrossCheck
 import BihLaw.Findings.Bih1789
+import BihLaw.Findings.Bih1789CrossCheck
 import BihLaw.Findings.Bih1790
+import BihLaw.Findings.Bih1790CrossCheck
 import BihLaw.Findings.Bih1791
+import BihLaw.Findings.Bih1791CrossCheck
 import BihLaw.Findings.Bih1792
 import BihLaw.Findings.Bih1793
 import BihLaw.Findings.Bih1794
