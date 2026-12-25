@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1433 · BIH-1568 (Ustav ŽZH čl. 79a vs Ustav BiH čl. III st. 3 tač. b) proved once, with the reach of the protective measures an open term and controls for the narrow reading
 - 2026-12-25 · MH-1432 · BIH-1563 to BIH-1567 (constitution of Zapadnohercegovački kanton against the FBiH Constitution, the criminal procedure law and the state election law) cross-checked and certified; replacements of deputies (čl. 21 st. 5 vs čl. 13.6 st. 1) proved too
 - 2026-12-25 · MH-1430 · Cross-check: BIH-1559, 1560, 1561 certified (judges' dismissal, court president, disciplinary pay cut in Zapadnohercegovački kanton; the state law on the Council read); BIH-1557, 1558 stay rejected (čl. 10 st. 1 not applied since U-48/17), no second module
 - 2026-12-25 · MH-1429 · FBiH budget law batch: BIH-1986, 1987, 1988 proved (await the cross-check); BIH-1985, 1989, 1990 rejected with a theorem
