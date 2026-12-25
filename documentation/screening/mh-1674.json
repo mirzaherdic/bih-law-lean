@@ -1,0 +1,173 @@
+{
+ "issue": "MH-1674",
+ "kind": "sweep",
+ "title": "Find candidates: public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton, within themselves and against the FBiH misdemeanour law and Krivični zakon",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "dc9da7ef24ba4c62b8955fd678dc286d621a99bc2f2dceba5be254f06ca913d1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "4f69a58ae3460a6f4afb8ea42b1df48180b2ea0064fe59e1344153c57dd9e28e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS čl. 1–16 (all)",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "Both acts read whole, each within itself, against the FBiH misdemeanour law, the KZ offences for the same conduct, the weapons law of the same canton and the KS police law. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2908",
+     "BIH-2909",
+     "BIH-2910",
+     "BIH-2911",
+     "BIH-2912",
+     "BIH-2913"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 1–16 (all)",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "Who is fined for which item is finite, but the pairs turn on facts of the act (public place, drunkenness, weapon, age of the child) and on ranges of fines. No finite type was written. Not searched by the tool; read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 8–10",
+     "BPK čl. 7–9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "Ranges of fines and the length of the ban bound the sanction itself; their limits stand in another act, where a schedule takes one act. triage.py names one eligible group (KS), the ages and hours of minors, whose bands were compared by hand: under 16, and 16 to 18. Not searched by the tool."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 1–16 (all)",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "Every condition and in-text reference read. The shifted item letters of BPK čl. 8 st. 2 and čl. 9 st. 2, 3 point to items that exist and can be met; the bans of KS čl. 10 st. 2 reach the owner and the staff as natural persons.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 1–16 (all)",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "The duties with time limits: report of an event (KS 72 hours, BPK 5 days), service of a ban (24 hours), decisions on requests and appeals (BPK 24 hours, 3 days). Each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 4, 5, 14",
+     "BPK čl. 3, 4, 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "definitions.py: 18 definitions, two circles, no two definitions of one term. Both circles are 'oružje', explained by listing kinds of weapons ('vatreno oružje, …'): a list, harmless. Items it did not list (KS čl. 5 e); BPK čl. 4 c), i)) were read by hand.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira corpus/canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 1–5, čl. 6 st. 1, 2, 5, 6, čl. 7–16",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "The subjects named in čl. 1 (offences, fireworks, voluntary contributions) read against the articles. Appeals and time limits left out are supplied by the FBiH law on administrative procedure. No fine for a legal person that collects contributions (BPK) is an outcome, not a gap."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 6 st. 3, 7, 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "Who decides an appeal against a ban by the Ministry itself is left to cantonal law; the KS law on the organisation of the administration is not in corpus/. Not decided."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 13, 15, 16",
+     "BPK čl. 12, 14, 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "One version each, with one set of dates; the earlier laws ended. Both govern beside the FBiH misdemeanour law of 2014. The weapons laws (KS 18/26, BPK 10/17) are later than the public order laws and prevail on weapons shown in public; KS čl. 13a (34/20) is later than the police law's duty in čl. 41 st. 8 (38/18).",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS čl. 1–16 (all)",
+     "BPK čl. 1–15 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1674-public-order-ks-bpk.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

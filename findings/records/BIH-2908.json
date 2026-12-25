@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2908",
+  "title": "Parent whose child under 14 quarrels loudly in public for want of supervision: fined 400–1.200 KM (KS Zakon o prekršajima protiv javnog reda i mira čl. 8 st. 4 tač. f) vs punished as if they had committed the offence themselves, that is 100 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with KS čl. 8 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira",
+      "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+      "article": "čl. 8 st. 4 tač. f",
+      "quote": "Novčanom kaznom od 400,00 do 1.200,00 KM će se kazniti za prekršaj: … roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njegovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti je da takav nadzor vrši"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira",
+      "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+      "article": "čl. 8 st. 1 tač. a",
+      "quote": "Novčanom kaznom od 100,00 KM će se kazniti za prekršaj: … ko na javnom mjestu narušava javni red i mir svađom, vikom, nepristojnim ili drskim ponašanjem"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision in the afternoon by a parent who could have watched him, shouts and quarrels in a park (čl. 8 st. 1 tač. a). The cantonal law fines the parent 400 to 1.200 KM; for the child's offence the canton sets a fixed fine of 100 KM. No amount satisfies both. Between 23 and 6 o'clock čl. 8 st. 5 tač. l fines the parent of a minor under 16 from 500 to 1.500 KM, further away still. 'Od 100,00 KM' is read as a fixed amount. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Same question for other cantons: BIH-2797, BIH-2798. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 18/07 with 7/08 and 34/20 applied in corpus/; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages; no official consolidated text. Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+  "found_in": "MH-1674",
+  "found_at": "2026-12-25"
+}

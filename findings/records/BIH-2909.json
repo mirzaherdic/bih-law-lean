@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2909",
+  "title": "Parent whose child under 14 quarrels loudly in public at night for want of supervision: fined 300–1.500 KM (BPK Zakon o prekršajima protiv javnog reda i mira čl. 7 st. 5 tač. k) vs punished as if they had committed the offence themselves, that is 100 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with BPK čl. 7 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+      "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+      "article": "čl. 7 st. 5",
+      "quote": "Новчаном казном од 300,00 до 1.500,00 КМ ће се казнити за прекршај: … родитељ, усвојилац и старалац малољетника млађег од 16 година, који је у периоду од 23,00 до 06,00 сати учинио прекршај против јавног реда и мира прописан овим Законом, ако је извршење прекршаја посљедица његовог пропуштања дужног старања о малољетнику, а у могућности је да такав надзор врши"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+      "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "Новчаном казном од 100,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир свађом, виком, непристојним или дрским понашањем"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park at 23:30 (čl. 7 st. 1 tač. a). The cantonal law fines the parent 300 to 1.500 KM; for the child's offence the canton sets a fixed fine of 100 KM. No amount satisfies both. By day čl. 7 st. 4 tač. g fines the parent 250 to 1.000 KM, but it adds the words 'mlađi maloljetnik' in brackets, which in the federal law (čl. 41 st. 1) means 14 to 16 years, so whether it reaches a child under 14 is open; the night item has no such words, and the witness rests on it. 'Od 100,00 KM' is read as a fixed amount. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Same question for other cantons: BIH-2797, BIH-2798. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+  "found_in": "MH-1674",
+  "found_at": "2026-12-25"
+}

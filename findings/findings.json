@@ -151664,5 +151664,308 @@
     "explanation": "Who: a parent or guardian. Witness: a parent persuades a son of 15 to beg in the street, and the court fines the parent 1.200 KM. Čl. 12 tač. e allows that; begging is an offence of this act (čl. 10 tač. c), so čl. 13 tač. b covers the same persuading and allows at most 800 KM. The ranges meet only from 700 to 800 KM. Neither item is narrower: čl. 13 tač. b covers every offence of the act but only parents and guardians, čl. 12 tač. e covers everyone but only begging and vagrancy, so lex specialis does not decide. The odd result is that a parent may pay less than a stranger. The son is over 14, so that he can commit a misdemeanour (FBiH Zakon o prekršajima čl. 40 st. 2). One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same parent, the same persuading ('potiče', 'navodi'), the same begging. Second objection: čl. 13 may protect the minor and čl. 12 public order. The Krivični zakon FBiH čl. 219 st. 2 (forcing a child to beg) is another matter: here nobody is forced. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 4/09, transcribed from the gazette's scan; no amendment found on the Ministry's page, the gazette's own issues were not read. Found in MH-1669 (documentation/leads/mh-1669-public-order-zp-zzh.md).",
     "found_in": "MH-1669",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2908",
+    "title": "Parent whose child under 14 quarrels loudly in public for want of supervision: fined 400–1.200 KM (KS Zakon o prekršajima protiv javnog reda i mira čl. 8 st. 4 tač. f) vs punished as if they had committed the offence themselves, that is 100 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with KS čl. 8 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prekršajima protiv javnog reda i mira",
+        "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+        "article": "čl. 8 st. 4 tač. f",
+        "quote": "Novčanom kaznom od 400,00 do 1.200,00 KM će se kazniti za prekršaj: … roditelj, usvojilac, odnosno staralac maloljetnika koji je učinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je izvršenje prekršaja posljedica njegovog propuštanja dužnog staranja o maloljetniku, a u mogućnosti je da takav nadzor vrši"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prekršajima protiv javnog reda i mira",
+        "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+        "article": "čl. 8 st. 1 tač. a",
+        "quote": "Novčanom kaznom od 100,00 KM će se kazniti za prekršaj: … ko na javnom mjestu narušava javni red i mir svađom, vikom, nepristojnim ili drskim ponašanjem"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 40 st. 7",
+        "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision in the afternoon by a parent who could have watched him, shouts and quarrels in a park (čl. 8 st. 1 tač. a). The cantonal law fines the parent 400 to 1.200 KM; for the child's offence the canton sets a fixed fine of 100 KM. No amount satisfies both. Between 23 and 6 o'clock čl. 8 st. 5 tač. l fines the parent of a minor under 16 from 500 to 1.500 KM, further away still. 'Od 100,00 KM' is read as a fixed amount. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Same question for other cantons: BIH-2797, BIH-2798. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 18/07 with 7/08 and 34/20 applied in corpus/; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages; no official consolidated text. Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2909",
+    "title": "Parent whose child under 14 quarrels loudly in public at night for want of supervision: fined 300–1.500 KM (BPK Zakon o prekršajima protiv javnog reda i mira čl. 7 st. 5 tač. k) vs punished as if they had committed the offence themselves, that is 100 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with BPK čl. 7 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 5",
+        "quote": "Новчаном казном од 300,00 до 1.500,00 КМ ће се казнити за прекршај: … родитељ, усвојилац и старалац малољетника млађег од 16 година, који је у периоду од 23,00 до 06,00 сати учинио прекршај против јавног реда и мира прописан овим Законом, ако је извршење прекршаја посљедица његовог пропуштања дужног старања о малољетнику, а у могућности је да такав надзор врши"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 1",
+        "quote": "Новчаном казном од 100,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир свађом, виком, непристојним или дрским понашањем"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 40 st. 7",
+        "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park at 23:30 (čl. 7 st. 1 tač. a). The cantonal law fines the parent 300 to 1.500 KM; for the child's offence the canton sets a fixed fine of 100 KM. No amount satisfies both. By day čl. 7 st. 4 tač. g fines the parent 250 to 1.000 KM, but it adds the words 'mlađi maloljetnik' in brackets, which in the federal law (čl. 41 st. 1) means 14 to 16 years, so whether it reaches a child under 14 is open; the night item has no such words, and the witness rests on it. 'Od 100,00 KM' is read as a fixed amount. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission, the same consequence and the same condition ('u mogućnosti'), described by both articles. Same question for other cantons: BIH-2797, BIH-2798. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Mitigation (čl. 19) could lower a minimum, so the witness has no mitigating circumstances. Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2910",
+    "title": "Ban on catering for a café owner or company punished within two years for a public order offence of the same list: must be imposed (KS Zakon o prekršajima protiv javnog reda i mira čl. 10 st. 3) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3–4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prekršajima protiv javnog reda i mira",
+        "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+        "article": "čl. 10 st. 3",
+        "quote": "tom licu će se obavezno izreći zaštitna mjera iz stava (2) ovog člana"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prekršajima protiv javnog reda i mira",
+        "gazette": "Službene novine Kantona Sarajevo 18/07, 7/08, 34/20",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520jrm.pdf",
+        "article": "čl. 10 st. 2",
+        "quote": "može se izreći zaštitna mjera zabrane vršenja ugostiteljske djelatnosti u periodu do šest mjeseci"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 3",
+        "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 4",
+        "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 12 st. 2",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the misdemeanour court and a café owner ('imalac radnje') or a catering company. Witness: a café owner is fined for serving alcohol to a minor (čl. 8 st. 4 tač. a), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600, BIH-1779 and BIH-2795. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 18/07 with 7/08 and 34/20 applied in corpus/; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages; no official consolidated text. Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2911",
+    "title": "Ban on catering for a café owner or company punished within two years for a public order offence of the same list: must be imposed (BPK Zakon o prekršajima protiv javnog reda i mira čl. 9 st. 3) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3–4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 9 st. 3",
+        "quote": "том лицу ће се обавезно изрећи заштитна мјера из става (2) овог члана"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 9 st. 2",
+        "quote": "може се изрећи заштитна мјера забране вршења угоститељске дјелатности у периоду до шест мјесеци"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 3",
+        "quote": "Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 32 st. 4",
+        "quote": "Sud može zabraniti okrivljenom pravnom licu vršenje određene djelatnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 12 st. 2",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 113 st. 2",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the misdemeanour court and a café owner ('ималац радње') or a catering company. Witness: a café owner is fined for serving alcohol to a minor (čl. 7 st. 4 tač. a), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The item letters of čl. 9 st. 2 and 3 seem not to follow the new item b) of čl. 7 st. 4 (they name begging, not noise); item a) is untouched by that, so the witness does not depend on it. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600, BIH-1779 and BIH-2795. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2912",
+    "title": "Person who uses brass knuckles in a street fight: at most 600 KM for especially insolent behaviour (BPK Zakon o prekršajima protiv javnog reda i mira čl. 4 tač. c, čl. 7 st. 2 tač. a) vs up to 1.500 KM for taking part in a fight (čl. 7 st. 5 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 4",
+        "quote": "безобзирно понашање гдје извршилац у вршењу прекршаја користи и средства која представљају посебну опасност за нападнути објекат или околину, као што је употреба у тучи: боксера"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 2",
+        "quote": "Новчаном казном од 150,00 до 600,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир нарочито дрским понашањем"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 5",
+        "quote": "Новчаном казном од 300,00 до 1.500,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир учествовањем у тучи"
+      }
+    ],
+    "explanation": "Who: a person who fights in a public place with a weapon such as brass knuckles. Witness: the court fines them 1.000 KM. The item on fights allows that; the act's own definition (čl. 4 tač. c, number 2) puts the use of brass knuckles in a fight under 'naročito drsko ponašanje', fined at most 600 KM. The minimum fines differ too (150 and 300 KM). Neither item is narrower: the first also covers insolence without a fight, the second also fights with bare hands, so lex specialis does not decide. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same blows, the same disturbance of public order; the definition names the fight itself. Second objection: the item on fights may be meant as the special one for every fight; the definition speaks against it, and that reading would leave its words on fights without effect. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2913",
+    "title": "Drunk person who shouts and quarrels in a public place: a fixed fine of 100 KM (BPK Zakon o prekršajima protiv javnog reda i mira čl. 7 st. 1 tač. a) vs 250–1.000 KM for whoever drinks so much that public order is disturbed (čl. 7 st. 4 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 1",
+        "quote": "Новчаном казном од 100,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир свађом, виком, непристојним или дрским понашањем"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+        "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+        "article": "čl. 7 st. 4",
+        "quote": "Новчаном казном од 250,00 до 1.000,00 КМ ће се казнити за прекршај: … ко конзумира алкохол у већим количинама усљед чега долази до нарушавања јавног реда и мира"
+      }
+    ],
+    "explanation": "Who: a person who has drunk too much. Witness: they shout and quarrel in front of a café because they are drunk. St. 1 tač. a punishes the quarrel with exactly 100 KM ('od 100,00 KM' is read as a fixed amount); st. 4 tač. b punishes the drinking that led to the disturbance with at least 250 KM. No amount satisfies both. Neither item is narrower: the first needs a public place and certain ways of disturbing and covers sober people; the second needs heavy drinking and covers any disturbance anywhere. One act, so no lex posterior. Main objection: two misdemeanours, drinking to excess and quarrelling, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one: both items punish the same disturbance of the peace by the same person, and drinking alone is not punished. A second objection: st. 4 tač. b may be meant as the graver form for drunk people; its words do not refer to st. 1. Same question for Tuzlanski kanton: BIH-2801. Mitigation (čl. 19 of that law) could lower the 250 KM, so the witness has no mitigating circumstances. Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+    "found_in": "MH-1674",
+    "found_at": "2026-12-25"
   }
 ]

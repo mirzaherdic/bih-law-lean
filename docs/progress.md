@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1674 · Public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton searched within themselves and against the FBiH misdemeanour law and Krivični zakon: 6 candidates (BIH-2908 to 2913; fines of parents, mandatory ban on catering, fight with brass knuckles, drunk quarrel); none against the Krivični zakon; the item letters of the BPK law are a slip, no finding; certify issue MH-2041
 - 2026-12-25 · MH-2030 · FBiH law on protection against defamation (19/03, 73/05) ingested: 17 articles, 47 norms, every unit linked; compared with the fines for insults and false news of the ten cantonal public order laws: no candidate (civil damages and a fine can both follow); two linter rules narrowed (criminal code named after a parenthesis, one item printed '(c)'); MH-2040 filed
 - 2026-12-25 · MH-2019 · Norms of the FBiH Zakon o parničnom postupku, part 1 (čl. 1–121): 342 norms, every paragraph and list item linked; conventions for civil procedure set (`corpus/conventions/civil-procedure.md`)
 - 2026-12-25 · MH-2020 · Extract norms, FBiH Zakon o notarima (45/02): 533 norms on all 133 articles with text (čl. 27 and 73 have none, čl. 6 st. 2 does not apply), every paragraph linked; conventions for laws on notaries; leads for MH-2025 in documentation/leads/mh-2020-notaries.md.

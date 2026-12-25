@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2912",
+  "title": "Person who uses brass knuckles in a street fight: at most 600 KM for especially insolent behaviour (BPK Zakon o prekršajima protiv javnog reda i mira čl. 4 tač. c, čl. 7 st. 2 tač. a) vs up to 1.500 KM for taking part in a fight (čl. 7 st. 5 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+      "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+      "article": "čl. 4",
+      "quote": "безобзирно понашање гдје извршилац у вршењу прекршаја користи и средства која представљају посебну опасност за нападнути објекат или околину, као што је употреба у тучи: боксера"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+      "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+      "article": "čl. 7 st. 2",
+      "quote": "Новчаном казном од 150,00 до 600,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир нарочито дрским понашањем"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о прекршајима против јавног реда и мира у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/14",
+      "url": "https://www.bpkg.gov.ba/media/images/2014/08/novine-11-14.pdf",
+      "article": "čl. 7 st. 5",
+      "quote": "Новчаном казном од 300,00 до 1.500,00 КМ ће се казнити за прекршај: … ко на јавном мјесту нарушава јавни ред и мир учествовањем у тучи"
+    }
+  ],
+  "explanation": "Who: a person who fights in a public place with a weapon such as brass knuckles. Witness: the court fines them 1.000 KM. The item on fights allows that; the act's own definition (čl. 4 tač. c, number 2) puts the use of brass knuckles in a fight under 'naročito drsko ponašanje', fined at most 600 KM. The minimum fines differ too (150 and 300 KM). Neither item is narrower: the first also covers insolence without a fight, the second also fights with bare hands, so lex specialis does not decide. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same blows, the same disturbance of public order; the definition names the fight itself. Second objection: the item on fights may be meant as the special one for every fight; the definition speaks against it, and that reading would leave its words on fights without effect. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 11/14, no amendment found (two scanned issues of 2016 were not searched). Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+  "found_in": "MH-1674",
+  "found_at": "2026-12-25"
+}
