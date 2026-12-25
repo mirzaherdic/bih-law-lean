@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2587",
+  "title": "Records of the disability benefits kept by the Federal Ministry, with names, personal numbers and health data: available to the public (FBiH law 13/25 čl. 46 st. 5 with st. 3) vs processing of health data is forbidden and statistics must do without identification where they can (state Zakon o zaštiti ličnih podataka čl. 11 st. 1, čl. 56 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf",
+      "article": "čl. 46 st. 5",
+      "quote": "Podaci u evidencijama iz stava (3) ovog člana razvrstavaju se po spolu i kao dio statističke evidencije dostupni su javnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 46 st. 3",
+      "quote": "vodi evidencije o ličnim podacima podnosioca zahtjeva i korisnika prava koji su neophodni za ostvarivanje nadležnosti utvrđenih ovim zakonom, uključujući i njihov jedinstveni matični broj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 11 st. 1",
+      "quote": "podataka o zdravlju ili podataka o spolnom životu ili seksualnoj orijentaciji lica je zabranjena"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 56 st. 3",
+      "quote": "Ako se svrhe iz stava (1) ovog člana mogu postići daljnjom obradom koja ne omogućava ili više ne omogućava identifikaciju nosioca podataka, te svrhe se ostvaruju na taj način."
+    }
+  ],
+  "explanation": "Who: the Federal Ministry of Labour and Social Policy, asked for the data in its records of applicants and beneficiaries. The records of st. 3 are records of personal data, with the personal number; that a named person has a benefit of this law tells that the person has 90 or 100 % damage to the organism, which is a datum on health (state law čl. 4 s). St. 5, added by 36/26, makes 'podaci u evidencijama iz stava (3)' available to the public as part of the statistical records. Making data available is processing (state law čl. 4 c). The state law forbids processing health data (čl. 11 st. 1) outside its exceptions, and where the statistical purpose can be reached without identifying anyone it must be reached so (čl. 56 st. 3); numbers by sex can. Priority: a state law on a matter it governs for the bodies of the entities ('javni organ' on all levels, čl. 4 i), against a later entity law; that shows which norm to apply and settles nothing between the orders. The state law applies since October 2025, 36/26 since 23. 5. 2026; the two years for aligning other laws (čl. 116 st. 1) run to 8. 3. 2027. Main doubt: 'razvrstavaju se po spolu i kao dio statističke evidencije' very probably means aggregate figures; read so, no personal datum is published and nothing collides. The literal subject of the sentence is, however, the data in the records of st. 3. Second doubt: čl. 11 st. 2 j) allows processing for statistics on the basis of a special law with suitable safeguards; čl. 46 names none. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
+  "found_in": "MH-1559",
+  "found_at": "2026-12-25"
+}

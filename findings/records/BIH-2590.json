@@ -1,0 +1,61 @@
+{
+  "id": "BIH-2590",
+  "title": "Person whose damage to the organism is assessed at 95 %: the FBiH law on persons with disabilities (13/25 čl. 7, 16, 17, 18) knows only 90 % and 100 %, while the Lista invaliditeta allows a total in between (čl. 6)",
+  "kind": "gap",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 1",
+      "quote": "materijalna podrška licima sa invaliditetom- osnovna prava, obim i uslovi pod kojima se ostvaruju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 16",
+      "quote": "lica sa invaliditetom se razvrstavaju prema utvrđenom procentu oštećenja organizma u dvije grupe i to: a) I grupa - lica sa invaliditetom sa 100% oštećenja organizma, b) II grupa - lica sa invaliditetom sa 90% oštećenja organizma."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 17 st. 1",
+      "quote": "ukoliko je utvrđeno oštećenje organizma u procentu od 90% i 100%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "article": "čl. 6",
+      "quote": "najveći utvrđeni procenat invaliditeta biti uvećan do 20 procenata u zavisnosti koliko su ostala oštećenja uticala na opšte stanje organizma"
+    }
+  ],
+  "defect": {
+    "domain": "materijalna podrška licima sa invaliditetom- osnovna prava, obim i uslovi pod kojima se ostvaruju",
+    "domain_norm": 1,
+    "situation": "a total damage to the organism of 95 %: 80 % raised by 15 under čl. 6 of the Lista invaliditeta",
+    "searched": [
+      "13/25 with 36/26 (whole): čl. 7 a), 16, 17 and 18 name only 90 % and 100 %; čl. 32 st. 2 sends to the rulebook and the List",
+      "Lista invaliditeta 63/21 čl. 1 to 14: no rule on rounding or on steps",
+      "Pravilnik 63/21 čl. 1 to 36: čl. 18 on the total percentage, no rounding",
+      "Zakon o upravnom postupku: procedure only"
+    ],
+    "not_discretion": "the group and the amount are fixed by the law; no body is given a choice, and the assessor decides only the percentage"
+  },
+  "explanation": "Who: a person with a main damage of 80 % and others that weigh for 15 more. The law classes persons with disability in two groups, 100 % and 90 %, and sets the monthly amount per group (čl. 18 st. 2: 40 and 30 % of the base). The total is found by raising the greatest damage 'do 20 procenata' (Lista čl. 6; the rulebook 63/21 čl. 18 st. 4 likewise), with no step prescribed, so 95 % is a possible total. Such a person is in neither group: read literally less damage (90 %) gives a benefit and more (95 %) none, or no amount is fixed. Doubts: (1) the Institute may assess in tens only: nearly all percentages printed in the List are, but no provision says so; (2) '90% i 100%' may mean 90 % and above, group II running from 90 to 99; that is the sensible reading and would close the gap; (3) falling outside the condition may itself be the outcome (no right). The rulebook 41/25 the leads name was not read (not in corpus/). Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
+  "found_in": "MH-1559",
+  "found_at": "2026-12-25"
+}

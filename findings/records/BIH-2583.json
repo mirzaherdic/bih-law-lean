@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2583",
+  "title": "Disability benefits of a person serving a sentence for a crime of čl. 22: withheld 'while serving' from the 'beneficiary' (FBiH law 13/25 čl. 23 st. 1 after 36/26), but whoever is convicted of such a crime is no longer a beneficiary (čl. 22 st. 1 to 3)",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf",
+      "article": "čl. 23 st. 1",
+      "quote": "Korisniku prava, osuđenom pravosnažnom sudskom presudom na kaznu zatvora u trajanju od šest mjeseci i duže za djela iz člana 22. ovog zakona, ne pripadaju ta prava za vrijeme dok se nalazi na izdržavanju kazne."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 22 st. 1",
+      "quote": "Prava utvrđena ovim zakonom ne može ostvarivati lice koje je pravosnažnom sudskom presudom osuđeno za krivično djelo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 22 st. 2",
+      "quote": "Lice iz stava (1) ovog člana gubi pravo koje mu je u skladu sa odredbama ovog zakona, priznato prije donošenja presude."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 22 st. 3",
+      "quote": "Prestanak prava iz stava (2) ovog člana, utvrdit će prvostepeni organ posebnim rješenjem, zaključno sa danom pravosnažnosti presude."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Korisniku prava, osuđenom pravosnažnom sudskom presudom",
+    "why_unsatisfiable": "The rule needs one person who is a beneficiary and is finally convicted of a crime of čl. 22. By čl. 22 st. 1 to 3 a person so convicted cannot have the rights, and a right recognised before ends with the day the judgment becomes final."
+  },
+  "explanation": "Who: a person with disability convicted by a final judgment of a crime of čl. 22 (attack on the constitutional order, crimes against humanity, war crimes) and sentenced to six months or more. Čl. 22 takes the right away for good: such a person cannot have the rights of the law (st. 1), loses the right recognised before (st. 2), and the right ends with the day the judgment becomes final (st. 3). Čl. 23 st. 1 withholds the rights of a 'korisnik prava' with the same conviction, only while the sentence is served. From the day of the final judgment there is no such beneficiary, so the rule has no case. Before 36/26 (in force 23. 5. 2026) čl. 23 st. 1 spoke of a sentence for any crime and had its own field; 36/26 čl. 7 limited it to 'djela iz člana 22.' and emptied it. Side effect: prisoners for other crimes now keep the benefits. Main doubt for the certify session: 'korisnik prava' may mean whoever was a beneficiary. Then the rule has cases, but says the same as čl. 22 for the time in prison, and read a contrario (the rights come back after prison) it clashes with čl. 22 st. 2; recorded once, as the dead rule. Second doubt: a right recognised by mistake after the final judgment, until the decision is set aside; čl. 22 st. 1 says such a person cannot have it. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
+  "found_in": "MH-1559",
+  "found_at": "2026-12-25"
+}

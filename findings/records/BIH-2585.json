@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2585",
+  "title": "Money for the care allowance of a person with disability who had it before 65 and is now older: from the cantonal budget (FBiH law on the basics of social protection 36/99 čl. 26 st. 4, with st. 2) vs wholly from the federal budget (FBiH law 13/25 čl. 43 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "article": "čl. 26 st. 4",
+      "quote": "Sredstva za ostvarivanje prava iz ovog člana osiguravaju se u budžetu kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "url": "https://centar.ba/upload/modules/documents/2023/921353dd00a761bbca5aa293e5054ae3.pdf",
+      "article": "čl. 26 st. 2",
+      "quote": "Lica sa invaliditetom koja su pravo na dodatak za njegu i pomoć od drugog lica ostvarila u skladu sa ovim Zakonom a prije navršene 65. godine života, ne gube to pravo ni nakon navršene 65. godine života"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 43 st. 2",
+      "quote": "Novčana sredstva za isplatu za priznata prava licima sa invaliditetom se u potpunosti obezbjeđuju u federalnom budžetu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://api.fmrsp.gov.ba/files/15cd5886-d1e0-4075-a283-74f6f0d93d00",
+      "article": "čl. 50 st. 1",
+      "quote": "Svim korisnicima prava uvedenim u pravo po pravosnažnim rješenjima, koji su prava ostvarili i koriste ih po propisima koji su bili na snazi do dana stupanja na snagu ovog zakona, izvršit će se u skladu sa ovim zakonom korekcije mjesečnih novčanih naknada"
+    }
+  ],
+  "explanation": "Who: the budgets that must hold the money for a person with 100 % damage who was given the care allowance (dodatak za njegu i pomoć od drugog lica) at 50 under 36/99 and is 70 today. 36/99 čl. 26 st. 2 keeps that right after 65, and st. 4 puts the money for 'the rights of this article' in the budget of the canton. 13/25 took over the existing beneficiaries (čl. 50 st. 1) and secures the money for their rights 'u potpunosti' in the federal budget (čl. 43 st. 2). Čl. 53 of 13/25 ended čl. 18a to 18p of 36/99 but not čl. 26. Priority: 13/25 is later; čl. 26 is the closer rule on persons over 65 who had the right before, while čl. 43 st. 2 covers every beneficiary with disability: an earlier special against a later general rule. Doubts: (1) st. 4 may mean only the allowance of the old and infirm of st. 1, which the canton regulates (st. 3 names st. 1 alone, st. 4 does not); (2) čl. 26 st. 2 rests on a right 'prema ovom Zakonu' whose provisions no longer apply, so the right may live only in 13/25 and st. 4 with st. 2 may have no object; (3) čl. 50 st. 1 with čl. 43 may be read as a closed later regulation of all existing beneficiaries, which would settle the pair by lex posterior. In practice the federal ministry pays (čl. 43 st. 1); a canton is not asked to. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
+  "found_in": "MH-1559",
+  "found_at": "2026-12-25"
+}

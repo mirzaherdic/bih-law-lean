@@ -1,0 +1,158 @@
+{
+ "issue": "MH-1559",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH law on principles and material support of persons with disabilities (13/25 with 36/26) within itself and against 36/99, the Kanton Sarajevo social protection law, the ZUP, the misdemeanour law and the law on criminal sanctions",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "c11a25c316bc49fb2ee874c8c20509d6ab3cc9e188fbd0055f06b870c1d50fea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-2584",
+     "BIH-2585",
+     "BIH-2586",
+     "BIH-2587",
+     "BIH-2588",
+     "BIH-2589"
+    ],
+    "related": [
+     "BIH-2138",
+     "BIH-2139"
+    ],
+    "note": "The law read whole, each article against the others and against the acts and provisions the leads file lists. 36/99 and 14/09 were read for all provisions in force; the Kanton Sarajevo law, the ZUP and the law on criminal sanctions by word search and the articles found, not whole. Pairs dropped are in the leads file with reasons."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 4, 8, 18 st. 3, 19 st. 2, 20 st. 2–3, 21 st. 3, 22, 23, 36, 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "note": "Yes/no cases: charge or conviction for a crime of čl. 22, detention, placement and who pays for it, rights under other laws. The outcomes are a payment to different persons, a loss of the right or a budget, with no common list of values, and half of the pairs lie in two acts. Not searched by the tool; read by hand (see semantic and dead_rule)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 7, 8, 16–18, 20, 21, 33, 35, 36, 39, 42, 44, 45, 49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "triage.py finds no eligible group: each measure (50 % of the costs, 18 years, 6 months, 15, 30 and 60 days, the fines) stands in one rule only. The percentages of damage (90, 100) are exact values of a percentage that is no amount, count or share of an amount, which run.py does not take. Not searched by the tool; read by hand: the gap finding."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-2583"
+    ],
+    "note": "Every condition and in-text reference read, with the edits of 36/26. Čl. 7 a) with 21 st. 1 (90 % for the orthopaedic allowance) and čl. 20 st. 2 (prison-type institution) keep cases."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "related": [
+     "BIH-2140"
+    ],
+    "note": "Every duty read with its time limit and what it needs. Čl. 42 and 44 st. 2 count 15 days from the event and not from learning of it: the defect of BIH-2140, which names čl. 42; not added again. Documents of čl. 31 can be obtained; the time limits for bylaws (čl. 40, 48) have only passed."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-jedinstvenim-nacelima-i-okviru-materijalne-podrske-licima-sa-invaliditetom-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Six definitions, five short names, no circle, no term defined twice. The two definitions of čl. 19 st. 1 b) and d) are of different terms, read by hand."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-2590"
+    ],
+    "note": "Read against the domain of čl. 1; čl. 6 applies the ZUP to procedure the law leaves out. A total between 90 and 100 % has no group and no amount."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "whole_act": true,
+    "note": "Čl. 50 to 53 divide old and new cases expressly. 36/26 applies from 23. 5. 2026 without a transitional rule; the findings on its edits (čl. 23 st. 1, 46 st. 5) are about the text since then. 36/99 čl. 18a–18p ended on 1. 3. 2025, čl. 26 did not. The state personal data law applied before 36/26; its two years for aligning laws are named in the finding."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "evidence": [
+     "documentation/leads/mh-1559-fbih-disability-support.md"
+    ],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}
