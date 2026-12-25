@@ -50,6 +50,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
+| Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |

@@ -28,8 +28,10 @@ with civil protection. So each article names its own body's part of the inspecti
 `compatible` proves that then nothing collides; `both_have_content` that neither article is empty; `literal_genuine` records the reading not followed
 (each body inspects everything).
 
-Not in the corpus: the FBiH law on fire protection (64/09), which divides the inspection question by question. The division of single questions is
-therefore a field of the situation (`givenTo`), not a claim about that law.
+The law on the field (added in MH-1716): the FBiH Zakon o zaštiti od požara i vatrogastvu (64/09, 77/25) divides the inspection question by question.
+The cantonal civil protection administration inspects the questions of čl. 148; the cantonal ministries of the interior the rest, 'osim u pitanjima koja su u
+čl. 145. i 148. ovog zakona, stavljena u nadležnost inspekcije Federalne, odnosno kantonalne uprave civilne zaštite' (čl. 150 st. 1). Which body has a given
+question is a field of the situation (`givenTo`); the lists of čl. 145, 148 and 151 are not encoded.
 
 Modelling choices. Situation: one question of fire protection to be inspected. Conduct: for each of the two bodies, whether the canton has it inspect that question.
 -/

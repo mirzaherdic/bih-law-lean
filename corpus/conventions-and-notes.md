@@ -10,6 +10,10 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) | `conventions/border-and-residence.md` |
+| Fire protection laws (MH-1716, the FBiH Zakon o zaštiti od požara i vatrogastvu 64/09, 77/25) | `conventions/civil-protection.md` |
+| Inspectors (MH-1716) | `conventions/civil-protection.md` |
+| Lists (MH-1716) | `conventions/civil-protection.md` |
+| Value keys besides deadlines and fines (MH-1716) | `conventions/civil-protection.md` |
 | Communications laws (MH-1659, the state Zakon o komunikacijama 31/03 to 98/12) | `conventions/communications.md` |
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |

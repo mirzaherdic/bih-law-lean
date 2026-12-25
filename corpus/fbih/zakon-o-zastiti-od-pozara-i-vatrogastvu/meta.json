@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o zaštiti od požara i vatrogastvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+  "source_urls": [
+    "https://fucz.gov.ba/download/42100/"
+  ],
+  "fetched_at": "2026-12-25",
+  "published": {
+    "issue": "64/09",
+    "date": "2009-10-12",
+    "source": "running header of the gazette pages of 64/09 ('Ponedjeljak, 12.10.2009.')"
+  },
+  "consolidated": false,
+  "paragraphs_by_position": true,
+  "articles": 176,
+  "notes": [
+    "Not an official consolidated text: none was found on an official site, so the text is the original law (Službene novine Federacije BiH 64/09, 12. 10. 2009, in Bosnian) with the Zakon o izmjenama 77/25 (8. 10. 2025, in Croatian) applied (MH-1716; scripts/corpus/fbih_fire_protection.py, edit list scripts/corpus/amendments/fbih-zakon-o-zastiti-od-pozara-i-vatrogastvu.json). 77/25 čl. 1 and 2 replace čl. 112 and 114 whole; čl. 3 is its entry into force. The two articles keep the Croatian wording of 77/25 ('zapovjednik vatrogasne postrojbe', 'stavak', 'članak', 'proračun') and are the only ones that number their paragraphs '(1)'. Before 77/25, čl. 112 fixed the pay for passive duty at 15% for each hour and čl. 114 raised the pay 'za 30%', now 'do 30%', and also covered the Federal Administration's unit.",
+    "Source: the gazette pages of both issues in one PDF of the Federal Civil Protection Administration (Federalna uprava civilne zaštite, fucz.gov.ba), which administers the law. The 64/09 text layer in the copy on the site of the Srednjobosanski kanton administration (kucz.sbk-ksb.gov.ba, Zakon_pozar_vatrogastvo.pdf) is the same line for line; it lacks 77/25.",
+    "The 64/09 pages are set in 'CC-TimesRoman', a Latin YU font (scripts/corpus/yu_fonts.py), decoded by yu_font.py; words are separated at gaps of 0.12 em. The unit in čl. 151 st. 1 tač. 4 and st. 2 tač. 2 has the letter 'W' in the text layer ('35 MW'), a code point this font draws as 'NJ', so the decoded text reads '35 MNJ'; megawatts are meant. Letter-spaced words that the text layer splits ('or gan', 'pe riod', 'sta tus', 'pro gram') are joined. The promulgation decree, the law's title and the signatures are left out.",
+    "Paragraphs are not numbered in 64/09 and are cited by position; list items ('1)', '–') stand on their own lines inside their paragraph. 'part' is the chapter, 'section' the numbered title with its sub-title after ' / '. Articles have no titles.",
+    "Slips of 64/09 kept as printed: 'podjeljen' (čl. 2), 'preuzetom obavezom … zaštite od požara je;' (čl. 2 tač. 25), 'podzima' (čl. 13), 'propisinih' (čl. 35), 'isparavnosti', 'najmnje' (čl. 39), 'procuduri' (čl. 40), 'doborovoljnom' (čl. 78), 'stožera' (čl. 96), 'ministrastvo' in several articles, 'vatriogasna' (čl. 137), 'naftni glas' (čl. 161 tač. 4), 'kaznt iće se' (čl. 169), 'iz člana 148. stava 1. tačka 2) ovog člana' (čl. 149 st. 1). Čl. 127 ends without a full stop.",
+    "The act lists of Službene novine FBiH 2009 to 2026 (gazette_toc.py --gazette fbih --match VATROGAS --match POŽAR, 2026-12-25) show no other act amending the law than 77/25; the issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 have no conclusive list.",
+    "Constitutional Court of the FBiH: a series of judgments found that čl. 114 (and čl. 112) of 64/09 breached the right to local self-government of the municipalities that asked, as they put obligations on them without funds (U-9/16, U-2/17, U-14/17, U-17/17, U-20/17, U-21/17, U-27/17, U-6/18, U-24/18, U-35/18, U-5/19: 'u dijelovima koji glase: za 30%'); later requests were rejected as already decided (U-18/21, U-54/23). They concern the wording before 77/25, which replaced both articles. A request on čl. 113 (U-25/25, Ključ) was withdrawn, 17. 3. 2026. Read as listed in documentation/maintenance/mh-1152-judgments.tsv (operative parts, from the Internet Archive's copies of the Court's pages); the gazette texts were not read.",
+    "Words divided with a hyphen at a line end and joined: osposoblja-vanje, podje-ljen, eleme-nti, materijal-nih, autobus-ke, privred-nom, telekomunika-cijske, pre-ven, interven-cijom, zahva-ćenu, mate-rijala, profesional-ne."
+  ]
+}
