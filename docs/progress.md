@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1538 · Cross-check of BIH-1742 (floor of 70% of the average net salary against the cap of 90% of the federal salary, FBiH police pay law): second module proves the conflict only on the reading of 'usklađen' (čl. 31 st. 1) that the first keeps open; stays a candidate, as BIH-1432
 - 2026-12-25 · MH-1525 · Candidate search of the state civil service law (19/02 to 18/24) within itself and against the labour, ministries and administrative procedure laws: 8 candidates (BIH-2482 to BIH-2489), dropped pairs in documentation/leads/mh-1525-state-civil-service.md; certify MH-1857, MH-1858; the state pay law to ingest MH-1859
 - 2026-12-25 · MH-1843 · FBiH laws on the execution of the federal budget for 2026 (275 norms) and 2025 (253 norms) read whole and compared with the budgets, debt and pay laws; 6 candidates (BIH-2476 to 2481), certify MH-1860
 - 2026-12-25 · MH-1533 · Cross-check BIH-1730 (fines for crossing the border on an invalid travel document) and BIH-1733 (third-step appeal on the personal number): both certified; the first module of BIH-1730 now limits čl. 25a to travel documents of BiH
