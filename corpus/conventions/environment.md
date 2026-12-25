@@ -54,6 +54,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `cantonal legislature` ("kantonalnim propisom"), and `body adopting implementing regulations` where "provedbenim propisom" names nobody (čl. 58 says who).
   Value keys: `storage_years_max`, `storage_before_treatment_years_max_exclusive`, `storage_before_disposal_years_max_exclusive`, `use_years_min_exclusive`,
   `quantity_kg_max`, `plan_years`, `permit_months_max`, `cantons_min`, `times_per_year`, `times_per_year_min`, `deadline_date_annual`.
+- Secondary raw materials (MH-1657, the FBiH law 35/98 to 15/16): the general addressees, with `legal and natural persons`, `cantonal government`, `Federal Ministry (of Energy,
+  Mining and Industry)` and, as the act names it, `federal association competent for the economy`; `interval_years` for the yearly balance.
 - Fines for a repeated misdemeanour (MH-1632): a second norm on the same item with the higher range and the condition `repeated misdemeanour (ponovljeni prekršaj)`; read the
   conditions before comparing amounts. A criminal offence in such a law is a `prohibition` with the `prison_…` keys of `corpus/conventions/criminal-law.md`; a fine
   without an amount stands in `action`.

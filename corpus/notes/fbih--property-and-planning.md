@@ -307,4 +307,14 @@ Acts: `fbih/zakon-o-premjeru-i-katastru-zemljista`
 - "5.Veterinarske ustanove", the title over čl. 95, is printed on the last line of čl. 94 st. 2. Item 21 of čl. 95 stands on the line of item 20.
 - MH-1634 joined further words the gazette's setting breaks ("med i cine", "Mon i toring", "min i mum"); nothing but spaces and hyphens changed.
 - "Privredni prijestup" (čl. 142, 146) is an offence of the time of the act; the Zakon o prekršajima and the Krivični zakon do not name it.
-- The state Zakon o veterinarstvu u Bosni i Hercegovini (34/02) is not in the corpus (MH-1637), nor are the laws on veterinary medicines (MH-1639).
+- The state Zakon o veterinarstvu u Bosni i Hercegovini (34/02) is not in the corpus (MH-1637); the FBiH law on veterinary medicines is below (MH-1657).
+
+## Zakon o lijekovima koji se upotrebljavaju u veterinarstvu (MH-1657)
+
+`corpus/fbih/zakon-o-lijekovima-koji-se-upotrebljavaju-u-veterinarstvu` (15/98, 70/08): 186 norms on the 64 articles in force (čl. 30 and 60 are deleted); every paragraph linked, 12 lists with a `covered` record.
+
+- No paragraph is numbered; `st. P` is the P-th entry of `paragraphs`. Lists are printed "1." or with dashes and have no `tač.` form; only čl. 8 st. 1 prints "1)".
+- "Ministarstvo" is the Federal Ministry of Agriculture, Water Management and Forestry (čl. 2 st. 2 item 9), "ministar" its Minister (čl. 3 st. 3).
+- Čl. 32 st. 2 and 3 are passive; the addressee is taken from čl. 33 st. 2. Where a passive duty names nobody, a condition says so (čl. 5, 11, 27, 28, 39, 55, 64).
+- Čl. 40a st. 1 lists two documents with dashes, without "i" or "ili": the text does not say whether both are needed.
+- What 70/08 left unaligned (čl. 58 t. 8 against čl. 44) is quoted as printed, with a condition. Leads: `documentation/leads/mh-1657-veterinary-medicines-and-raw-materials.md`.

@@ -69,6 +69,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Noise laws (MH-1630, the FBiH Zakon o zaštiti od buke 110/12) | `conventions/environment.md` |
 | Limits printed in tables that are not entries of articles.jsonl (MH-1630) | `conventions/environment.md` |
 | Waste laws (MH-1632, the FBiH Zakon o upravljanju otpadom 33/03 to 72/24) | `conventions/environment.md` |
+| Secondary raw materials (MH-1657, the FBiH law 35/98 to 15/16) | `conventions/environment.md` |
 | Fines for a repeated misdemeanour (MH-1632) | `conventions/environment.md` |
 | Protection of national monuments (MH-1632, 2/02 to 51/07) | `conventions/environment.md` |
 | Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) | `conventions/environment.md` |
@@ -184,6 +185,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Veterinary laws (MH-1634, the FBiH Zakon o veterinarstvu 46/00) | `conventions/veterinary.md` |
 | Value keys besides deadlines and fines (MH-1634) | `conventions/veterinary.md` |
 | Lists (MH-1634) | `conventions/veterinary.md` |
+| Laws on veterinary medicines (MH-1657, the FBiH law 15/98, 70/08) | `conventions/veterinary.md` |
 | Animal welfare laws (MH-1661, the state law 25/09, 9/18) | `conventions/veterinary.md` |
 | Plant protection products laws (MH-1661, the state law 49/04) | `conventions/veterinary.md` |
 | Cantonal weapons laws (MH-1644, the ZDK Zakon o nabavljanju, držanju i nošenju oružja i municije 9/13, 1/14, 13/18) | `conventions/weapons.md` |

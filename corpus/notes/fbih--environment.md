@@ -68,6 +68,15 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/environmen
 - Čl. 60: published 19. 7. 2003, so in force on 27. 7. 2003 (`applies_from`). The bylaws are not in the corpus.
 - Leads for the candidate searches (MH-1640, MH-1641): `documentation/leads/mh-1632-waste-and-monuments.md`.
 
+## Zakon o prikupljanju, proizvodnji i prometu sekundarnih sirovina i otpadnih materijala (MH-1657)
+
+`corpus/fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala` (35/98, 109/12, 15/16): 40 norms on all 18 articles; every paragraph linked.
+
+- No paragraph is numbered; `st. P` is the P-th entry of `paragraphs`. The division was restored by hand (MH-1639): in čl. 6 and 17 it is by sentence, so cite their `st.` with care.
+- Čl. 10 st. 2 bans import and export of waste (otpaci) outside the regime of st. 1, which speaks only of secondary raw materials; čl. 11 names both.
+- Čl. 14 punishes no breach of čl. 6 (delivery, records), čl. 7 st. 1 or čl. 8 st. 2 (containers). Items are printed "1.", so they are norms on the paragraph.
+- The regulations of čl. 5 st. 2, 7 and 8 are not in the corpus. Leads: `documentation/leads/mh-1657-veterinary-medicines-and-raw-materials.md`.
+
 ## Zakon o provedbi odluka Komisije za zaštitu nacionalnih spomenika (MH-1632)
 
 `corpus/fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` (2/02 to 51/07): 29 norms on the 17 articles in force (čl. 6 is deleted).

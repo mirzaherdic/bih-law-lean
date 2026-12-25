@@ -19,6 +19,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Lists (MH-1634): tasks, powers and offences one norm per item; a list of measures of which "one or more" may be ordered, of grounds, of
   conditions, of aims or of contents is one norm that names every item by its number, with a `covered` record. Regulations a minister
   "propisuje" are `competence`. "Ima pravo i obavezu" of an inspector is `obligation`.
+- Laws on veterinary medicines (MH-1657, the FBiH law 15/98, 70/08) add the addressees `manufacturer` (proizvođač), `applicant` (podnosilac zahtjeva), `Commission for
+  Veterinary Medicines`, `legal person testing medicines`, `legal person carrying out regular and special control`, `legal person determined by the Ministry`, `State
+  Veterinary Office` and `whoever places the medicine on the market` (a passive duty that names nobody). "May be placed on the market only if" is a `prohibition`. Value keys:
+  `permit_years_max`, `retention_years` (counted from `deadline_from`), `deadline_months_before`, `term_years`, `copies`.
 - Animal welfare laws (MH-1661, the state law 25/09, 9/18) add `keeper of a pet`, `keeper of a dog or cat`, `pet shop`, `slaughterhouse`, `owner of an animal
   shelter`, `hygiene service`, `user of a hunting ground`, `keeper of animals in a zoo or at an exhibition`, `legal person carrying out animal experiments`,
   `official veterinarian`, `Ethics Commission`, `Expert Council`. "Smatra se mučenjem životinja" is a `definition`. Value keys: `age_days_max_exclusive`,

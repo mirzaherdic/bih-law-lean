@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1657 · Norms of the FBiH laws on veterinary medicines (15/98, 70/08; 186) and on secondary raw materials (35/98, 109/12, 15/16; 40), all paragraphs linked; leads for MH-1658
 - 2026-12-25 · MH-1659 · Norms of the state Zakon o komunikacijama (31/03, 75/06, 32/10, 98/12): 357 norms on all 51 articles, every paragraph and item read; conventions for communications laws; candidate search is MH-1660
 - 2026-12-25 · MH-1662 · Norms of the state Zakon o zaštiti zdravlja bilja (23/03): 465 norms, all 94 articles, every paragraph and list item; new conventions file plant-health.md; leads noted for MH-1664
 - 2026-12-25 · MH-1655 · FBiH laws on the early retirement of veterans (41/13 to 6/26) and on holders of war honours (70/05 to 6/26) ingested and consolidated, 158 and 80 norms; candidate search filed as MH-1682
