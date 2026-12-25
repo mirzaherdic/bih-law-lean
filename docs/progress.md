@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1451 · Cantonal higher education laws searched for works counted at re-election vs framework čl. 32: 1 candidate (BIH-2383, Tuzlanski kanton čl. 74 st. 4); the other eight cantons without the clause, reasons in documentation/leads/mh-1451-works-at-re-election.md
 - 2026-12-25 · MH-1449 · FBiH debt bylaws: BIH-2025, 2027 and 2028 proved (law 45/25 čl. 45, 52 against the guarantee rulebook 98/25); BIH-2026 (base rate is the class's own matrix rate) and BIH-2029 (lex specialis) rejected with a theorem. Cross-check filed.
 - 2026-12-25 · MH-1790 · The Council's rulebook on conflicts of interest of its members (61/14) was repealed in 2021 (35/21 čl. 53) and is not ingested; the rules that replaced it, čl. 32i to 32z of the Council's Poslovnik (35/21, 68/21, 27/24), are: 14 articles, 109 norms, full coverage, LINT-00254. The rest of the Poslovnik and the rulebook on property reports (20/24) filed
 - 2026-12-25 · MH-1448 · Cross-check: BIH-1582, 1584, 1587, 1588 certified (Zapadnohercegovački kanton budget laws; BIH-1582 conditional on the open term 'od posebnog značaja'; exception of čl. 46 added to its cross-check)

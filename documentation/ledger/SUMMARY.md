@@ -13,14 +13,14 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 13 | 30 | 165 | 216 | 0 | 0 | 0 | 255 | 424 |
-| finite_case | 8 | 30 | 202 | 139 | 5 | 33 | 237 | 25 | 379 |
+| finite_case | 8 | 30 | 202 | 139 | 5 | 34 | 236 | 25 | 379 |
 | threshold_grid | 9 | 30 | 220 | 116 | 42 | 86 | 167 | 9 | 375 |
 | dead_rule | 13 | 30 | 92 | 259 | 0 | 0 | 11 | 274 | 394 |
 | impossible_duty | 13 | 30 | 92 | 264 | 0 | 0 | 11 | 269 | 399 |
 | definition_defect | 12 | 0 | 117 | 52 | 0 | 0 | 63 | 435 | 181 |
 | gap | 13 | 30 | 90 | 336 | 0 | 0 | 11 | 199 | 469 |
 | temporal_scope | 12 | 30 | 92 | 331 | 0 | 0 | 37 | 177 | 465 |
-| joint_compliance | 8 | 30 | 219 | 129 | 0 | 37 | 255 | 1 | 386 |
+| joint_compliance | 8 | 30 | 219 | 129 | 0 | 38 | 254 | 1 | 386 |
 | amendment_regression | 3 | 0 | 234 | 2 | 0 | 113 | 295 | 32 | 239 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 | banking | 0 | 0 | 29 | 129 | 0 | 5 | 22 | 25 | 158 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 1 | 24 | 21 | 34 | 0 | 6 | 10 | 24 | 80 |
-| education | 10 | 0 | 121 | 283 | 12 | 55 | 146 | 393 | 414 |
+| education | 10 | 0 | 121 | 283 | 12 | 57 | 144 | 393 | 414 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
@@ -54,13 +54,13 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 | canton-posavski | 0 | 0 | 32 | 22 | 2 | 5 | 49 | 110 | 54 |
 | canton-sarajevo | 0 | 32 | 34 | 62 | 5 | 13 | 44 | 70 | 128 |
 | canton-srednjobosanski | 0 | 0 | 48 | 32 | 3 | 6 | 37 | 54 | 80 |
-| canton-tuzlanski | 0 | 0 | 37 | 30 | 7 | 11 | 43 | 112 | 67 |
+| canton-tuzlanski | 0 | 0 | 37 | 30 | 7 | 12 | 42 | 112 | 67 |
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 11 | 26 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
 | fbih | 34 | 88 | 525 | 439 | 12 | 75 | 290 | 397 | 1086 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
-| state | 29 | 40 | 321 | 374 | 0 | 37 | 244 | 375 | 764 |
+| state | 29 | 40 | 321 | 374 | 0 | 38 | 243 | 375 | 764 |
 
 ## Acts with recorded analysis
 
@@ -205,7 +205,7 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 | `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-visokom-obrazovanju` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | limited | limited | searched | searched | not_applicable | searched | not_applicable | not_applicable | pending |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | not_applicable | partial | partial | partial | not_applicable |
@@ -521,7 +521,7 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 | `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | searched |
+| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | searched |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-cijeni-putnih-isprava` | partial | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
@@ -718,6 +718,7 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 - `documentation/screening/mh-1437.json (MH-1437)`
 - `documentation/screening/mh-1445.json (MH-1445)`
 - `documentation/screening/mh-1446.json (MH-1446)`
+- `documentation/screening/mh-1451.json (MH-1451)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -875,4 +876,4 @@ Acts: 679 (649 with extracted norms). Techniques: 10. Pairs: 6790.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1726.
+Findings named by `searched` entries (new or related): 1727.

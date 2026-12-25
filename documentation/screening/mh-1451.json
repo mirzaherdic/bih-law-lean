@@ -1,0 +1,281 @@
+{
+ "issue": "MH-1451",
+ "kind": "sweep",
+ "title": "Works counted at re-election: the cantonal laws on higher education against framework čl. 32; nothing else of the acts was searched",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "090828da75b5683e90c0f8020dcde1da5d4682f23ef90c71762b25a80bf58583",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "f082627c9740056fe92004fd6adb3746af0438f1c081daa4a7d263b1af952e65",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
+   "fingerprint": "1531753bb3059b3a52335b333a49c8a9d596e27a73e253df503cfb131a86c4de",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "cf00891af04368039c4c4dd5e66b6cc64845b5cab91d0d2a130d28bbc5f019af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "3a1c6188de453ba553e75ceb0c94d4bae4c8ef64855138ab1b7d14cb594ba0b6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-visokom-obrazovanju",
+   "fingerprint": "5b42f31a40cf878caa20ab7ef90e43e1090c3b2952cd642e7e827789ad628506",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e6ddc486b6a2bd8cc59e3d7dca83aece2d8f2355331830c3a1aa8c25c149c2b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu",
+   "fingerprint": "aca87706992341cbb55dfc340f13b9d12725847f36564f08ebd4805342ebbe54",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju",
+   "fingerprint": "91b0a31876573315740a15a7bd4a02eb5fbd685213232dedfa54908d5ae28db5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-visokom-obrazovanju",
+   "fingerprint": "87eebf973eb753d5ea7ced5af94e17c8bef0f864c2e155faf8236a8e87360e52",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Okvirni zakon čl. 27–35, 57, 63, 65",
+     "Tuzlanski kanton čl. 72–84, 151, 154, 160",
+     "Bosansko-podrinjski čl. 75, 78, 81",
+     "Unsko-sanski čl. 91, 95, 96, 139",
+     "Posavski čl. 66–79, 154",
+     "Srednjobosanski čl. 78, 79, 84, 85, 88",
+     "Sarajevo čl. 112, 113, 116, 119, 127, 128, 176",
+     "Zeničko-dobojski čl. 78–86, 92",
+     "Hercegovačko-neretvanski čl. 62–77, 132, 134",
+     "Zapadnohercegovački čl. 70–86",
+     "Kanton 10 čl. 73–90"
+    ],
+    "findings": [
+     "BIH-2383"
+    ],
+    "related": [
+     "BIH-0737"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ],
+    "note": "Read for one question: which works count at an election to the same or a higher title. Every cantonal law was also searched by words in both scripts. Only the Tuzla and Goražde laws have the clause; the reasons for the others, and three neighbouring clauses not added, are in the notes. The rest of these acts was not compared again."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "The norms say from which time works count, in two legal orders; a schedule takes one act of one legal order. Not searched by a tool."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "The counts of papers (three, five, eight) are the same in both acts; what differs is which papers are counted, a quantity relative to the date of the last election and not a constant threshold. Not searched by a tool."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "Read: re-election exists for the docent and the associate professor (čl. 74 st. 1 tač. d, e), so čl. 74 st. 4 has cases; čl. 80 st. 3 has cases at promotion also if čl. 74 st. 4 is the special rule for re-election.",
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "Read: each of the provisions can be met on its own; the clash is between two of them and is recorded as BIH-2383.",
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3",
+     "Tuzlanski kanton čl. 2 st. 1 tač. ii, čl. 79 st. 1, čl. 80 st. 7"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "Run listed 13 definitions, one circle (akademske slobode, a heading, no defect) and no pair of one term. None defines 'uslovi', 'reizbor' or 'izbor'; those of a published book (čl. 2 st. 1 tač. ii), a publication (čl. 79 st. 1) and teaching ability (čl. 80 st. 7) say what a work or ability is, not from which time it counts.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-visokom-obrazovanju corpus/state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "Read: čl. 74 st. 4 and čl. 80 st. 2–3 name only science-teaching titles; for art-teaching and college titles framework čl. 32, which covers every title, gives the outcome.",
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3",
+     "Okvirni zakon čl. 57, 63",
+     "Tuzlanski kanton čl. 154, 165, 169"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "Read the transitional articles: both acts are in force; čl. 154 (elections begun before the law of 7/16) is a passed carry-over, written as an exception in BIH-2383. No act after 21/21 changed čl. 74 or čl. 80 st. 3 (meta.json).",
+    "evidence": [
+     "documentation/leads/mh-1451-works-at-re-election.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Okvirni zakon čl. 28, 32",
+     "Tuzlanski kanton čl. 74 st. 4, čl. 77 st. 1, čl. 80 st. 1–3"
+    ],
+    "acts": [
+     "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "note": "The provisions limit which works count by their time and ask for a number of them; they are not shares of one whole, the only shape the tool decides. The clash is already one of two norms (BIH-2383). Not searched by a tool; the rest of both acts was not looked at."
+   }
+  ]
+ }
+}
