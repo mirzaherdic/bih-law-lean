@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3048",
+  "title": "Fire service trainees: a person older than 25 may not be taken on (FBiH Zakon o zaštiti od požara i vatrogastvu čl. 108 st. 2) vs no different treatment by age in access to employment (state Zakon o zabrani diskriminacije čl. 2, 3, 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 108 st. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Za vatrogasca pripravnika može se primiti lice koje ispunjava uslove iz člana 105. stav 2. ovog zakona i koje nije starije od 25 godina života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 168 st. 1 tač. 16",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako za vatrogasca pripravnika primi lice koje ne ispunjava uslove iz člana 108. stav 2. ovog zakona;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica i onima koji su s njima u rodbinskoj ili drugoj vezi na osnovu njihove rase, boje kože, jezika, vjere, etničke pripadnosti, invaliditet, starosna dob"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Neposredna diskriminacija je svako različito postupanje po osnovama određenim članom 2. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 6 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A healthy person of 27 who meets every condition of čl. 105 st. 2 applies for a trainee post. The municipal body must refuse (čl. 108 st. 2; čl. 168 st. 1 tač. 16 fines the head who takes the person on), while the state law forbids treating the applicant worse because of age in access to employment and binds cantonal and municipal bodies (čl. 6 st. 1). Doubts: (1) čl. 5 of the state law excepts measures with an objective and reasonable justification, and under tač. b an age that by the nature of the work is a real and determining requirement; the fire law gives no reason for the limit, and whether physical demands justify 25 is for a court; (2) čl. 24 st. 1 of the state law then decides which law applies in proceedings under it, so if the exception fails the conflict is settled for the courts but not for the body that hires. Same shape as BIH-2380.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

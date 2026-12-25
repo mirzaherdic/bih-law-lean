@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3041",
+  "title": "Who pays a professional fire unit sent to another municipality or canton by order of the Federal civil protection staff (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality or canton that asked for help (čl. 123 st. 3) or the Federation (čl. 134 st. 1 tač. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 123 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Kada je profesionalna vatrogasna jedinica općine, grada ili kantona ili dobrovoljna vatrogasna jedinica vatrogasnog društva ili vatrogasna jedinica pravnog lica, po naredbi nadležnog organa uprave civilne zaštite ili nadležnog štaba civilne zaštite, učestvovala u gašenju požara na području druge općine ili grada, odnosno drugog kantona, ima pravo na naknadu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 123 st. 3",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Naknade i troškove iz stava 1. ovog člana, snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na njihovom području, a isplaćuje se u roku od 30 dana od završene vatrogasne intervencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 134 st. 1 tač. 6",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "naknade za učešće profesionalnih vatrogasnih jedinica kantona, općina i grada, kao i snaga i sredstava pravnih lica, državnih organa i građana čije angažiranje na gašenju požara na području Federacije naredi Federalni štab civilne zaštite;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Canton A asks for help with a fire; the Federal staff orders a professional unit of canton B to go. Čl. 123 st. 1 gives the unit compensation when it acts 'po naredbi … nadležnog štaba civilne zaštite', without leaving out the federal one, and st. 3 puts it on the canton that asked, within 30 days. Čl. 134 st. 1 tač. 6 makes the Federation finance the compensation for the participation of the same unit. The scopes cross: čl. 123 also covers orders of other bodies and volunteer units, čl. 134 also fires where nobody asked for help, and the resources of citizens. Doubts: (1) 'naknade za učešće' may be another payment than the damaged equipment and spent means of čl. 123; but the heading above čl. 122 to 126 is 'Naknade za učešće u vatrogasnoj intervenciji', the same words; (2) čl. 134 may name only the source in the budget, but čl. 126 lets the payer recover only from whoever set the fire on purpose, not from the Federation. The twin for the cantonal staff is the next finding.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

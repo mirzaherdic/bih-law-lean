@@ -1,0 +1,190 @@
+{
+ "issue": "MH-1727",
+ "kind": "sweep",
+ "title": "FBiH: find candidates in the law on fire protection and firefighting (64/09, 77/25), within itself and against the FBiH laws on inspection, administration, protection and rescue, pay and pensions, and the state law against discrimination",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu",
+   "fingerprint": "452bc80a11769bd36b32e71433e1867b51df909633b8a2d478d77cc2c3779334",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "Every article read and compared within the act and with the provisions of the other laws that the leads file names. Those laws were read in the named articles only, not whole.",
+    "findings": [
+     "BIH-3038",
+     "BIH-3039",
+     "BIH-3040",
+     "BIH-3041",
+     "BIH-3042",
+     "BIH-3043",
+     "BIH-3044",
+     "BIH-3045",
+     "BIH-3046",
+     "BIH-3047",
+     "BIH-3048"
+    ],
+    "related": [
+     "BIH-1886",
+     "BIH-0096",
+     "BIH-2773",
+     "BIH-2380"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 151 st. 1 tač. 7",
+     "čl. 151 st. 1 tač. 9",
+     "čl. 151 st. 2 tač. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md",
+     "scripts/discovery/schedules/fbih-zzpv-151.json"
+    ],
+    "note": "The bodies that inspect a store were searched by the trader feature of the schedule. The other lists of the act (fines, financing, regulations) were compared by reading.",
+    "findings": [
+     "BIH-3046"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zzpv-151"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 151 st. 1 tač. 7",
+     "čl. 151 st. 1 tač. 9",
+     "čl. 151 st. 2 tač. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md",
+     "scripts/discovery/schedules/fbih-zzpv-151.json"
+    ],
+    "note": "One schedule: capacity of a store of bottled gas against the federal and cantonal ministry; 5,000 kg divides without gap or overlap, the trader's store collides.",
+    "findings": [
+     "BIH-3046"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zzpv-151"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 151 st. 1 tač. 4",
+     "čl. 151 st. 1 tač. 5",
+     "čl. 151 st. 1 tač. 6",
+     "čl. 151 st. 2 tač. 2",
+     "čl. 151 st. 2 tač. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md",
+     "scripts/discovery/schedules/fbih-zzpv-151.json"
+    ],
+    "note": "Cubic metres and megawatts are no unit of the grid. Read by hand: 1,000 m³ and 35 MW divide without gap or overlap; stores of gas up to 30 m³ fall under st. 2 tač. 5 or 11."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "Conditions and in-text references read. No rule whose condition cannot occur was found.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "Time limits read with what starts them (čl. 99 st. 3, 106, 108, 123 st. 3 and the transitional rules). The exam before or after appointment is recorded as a conflict, BIH-3039.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "definitions.py: 36 definitions, 14 aliases, no pair of one term in one scope. Its one circle comes from the tool joining the lead-in of the list in čl. 2 to the first definition, not from the text.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "Objects of inspection, financing and appeals read against their outcomes. Stores of gas up to 30 m³ are not named in čl. 151 st. 2 but fall under its tač. 5 or 11.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–176 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "The act has two versions; 77/25 replaced čl. 112 and 114 only, and no candidate uses them. The norms of every candidate are in force together today.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 137 st. 2",
+     "čl. 137 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1727-fbih-fire-protection.md"
+    ],
+    "note": "No tool run. Read by hand: the shares of čl. 137 st. 2 (10, 20, 70 %) and st. 3 (5, 95 %) add up to 100."
+   }
+  ]
+ }
+}

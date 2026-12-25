@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3043",
+  "title": "Who pays for damage from the use of an owner's water supply when the leader of the action comes from another municipality (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality where the fire was (čl. 124 st. 3) or the one whose leader gave the order (čl. 125 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 99 st. 1 tač. 7",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "narediti korištenje vode iz obližnjeg bunara, cisterni, rezervoara i sl. koji pripadaju pravnim licima, državnim organima, samostalnim radnjama i pojedincima;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 124 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Pravnim licima, državnim organima, drugim institucijama i građanima pripada naknada štete koja nastane na njihovim materijalnim dobrima koja se koriste u gašenju požara na osnovu naredbi koje se donose na osnovu člana 99. stav 1. tač. 5), 7), 8), 9) i 11) ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 124 st. 3",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Naknadu štete iz stava 2. ovog člana plaća općina, grad, odnosno kanton na čijem je području gašen požar"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 101 st. 1 tač. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "upotrebu njihovih zaliha vode za gašenje požara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 125 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Vlasnici, odnosno korisnici materijalnih dobara imaju pravo na naknadu štete koja nastane na njihovim materijalnim dobrima koja su korištena prilikom izvođenja vatrogasne intervencije prema članu 101. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 125 st. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Stvarnu štetu prema mjesnim prilikama plaća općina, grad ili kanton čiji je rukovodilac akcije gašenja požara naredio korištenje tih sredstava"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A unit from municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order is one under čl. 99 st. 1 tač. 7 (water from wells, tanks and reservoirs of others), so by čl. 124 st. 3 municipality A pays, and also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so by čl. 125 st. 2 municipality B pays. The scopes cross: čl. 99 also covers demolition, vehicles and forced entry, čl. 101 also passage over land and use of buildings. Čl. 124 st. 4 moreover takes the right 'iz stava 1.' from an owner whose own property was on fire, while čl. 125 has no such limit. Doubts: (1) čl. 101 may be read as the owner's duty to tolerate and čl. 99 as the leader's power, with čl. 125 left only for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality; who leads such an action follows from other provisions of the law.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

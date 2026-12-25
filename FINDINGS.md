@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **946** (cross-checked: **946**) · Candidates: **1212** · Rejected: **616**
+Certified: **946** (cross-checked: **946**) · Candidates: **1223** · Rejected: **616**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -29449,6 +29449,119 @@ The content of the misdemeanour record is to be regulated. The law on misdemeano
 - **BiH (state)**, Zakon o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka Bosne i Hercegovine, čl. 20 st. 1 tač. g (Službeni glasnik BiH 56/08) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/O%20NAMA/Zakon%20o%20agenciji/zakon_o_agenciji_bos.pdf)
   > registru novčanih kazni i prekršajnoj evidenciji
 
+### BIH-3039 · May a person without the exam for leader of a firefighting action be appointed commander of a professional fire unit (FBiH Zakon o zaštiti od požara i vatrogastvu): no, the exam is a condition of the post (čl. 75 st. 1, 2), or yes, with three months to pass it (čl. 106 st. 2 tač. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A municipality appoints as commander a person who meets every other condition but has not yet passed the exam. Čl. 75 st. 1 lists 'položen ispit' among the conditions of the post (st. 2 extends them to the deputy) and čl. 168 st. 1 tač. 9 fines the head of the body who appoints a person without them. Čl. 106 st. 2 tač. 2 lets the exam be taken at the latest three months after the appointment, which presupposes an appointment without it. Doubts: (1) čl. 106 may be read as the special rule on the time of the exam, an exception to čl. 75; against that, čl. 75 and the fine contain no reservation, and čl. 106 itself first says 'prije postavljenja'; (2) the outer limit may serve only appointments made before the exam could be held. The clause on the five years concerns the officers who lead the unit during a fire, another group, and is not used here.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 75 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > tri godine radnog iskustva u vatrogasnim jedinicama, bez obzira u kojoj stručnoj spremi, te položen ispit za rukovodioca akcije gašenja požara.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 75 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Starješina vatrogasne jedinice ima zamjenika koji mora ispunjavati iste uslove u pogledu stručne spreme i druge uslove predviđene za starješinu jedinice iz stava 1. ovog člana.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 106 st. 2 tač. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > lica iz tačke 2. ispit polažu prije postavljenja na radno mjesto starješine jedinice ili zamjenika stariješine, a najkasnije u roku od tri mjeseca od dana postavljenja na to radno mjesto
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 168 st. 1 tač. 9 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako postavi za starješinu ili zamjenika starješine profesionalne vatrogasne jedinice lice koje ne ispunjava uslove iz člana 75. ovog zakona;
+
+### BIH-3040 · Who pays for the professional training of a municipal fire unit (FBiH Zakon o zaštiti od požara i vatrogastvu): the federal and cantonal civil protection administrations jointly (čl. 129 st. 5) or the municipality or city (čl. 136 st. 1 tač. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). The training a municipal unit holds for its own firefighters falls under čl. 129 st. 3 (st. 1 covers the units of cantons, municipalities and the city), so its costs are met by the federal and cantonal administrations jointly; čl. 136 st. 1 tač. 2 puts 'stručna obuka i osposobljavanje' of the same unit on the municipality or city, whose budget must plan it (čl. 136 st. 2), and čl. 17 st. 1 tač. 5 has the municipal service 'plan and secure' the training. For a cantonal unit čl. 135 st. 1 tač. 2 likewise names the canton alone. The scopes cross: čl. 129 covers cantonal units too, čl. 136 also equipment and work. Doubts: (1) 'osiguravaju' may mean only the part for programmes the two administrations run, since čl. 134 st. 1 tač. 3 speaks of federal 'material help' for training; the text of st. 5 names all costs of st. 2 and 3; (2) both can pay a share if neither rule is read as naming the only payer.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 129 st. 5 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Sredstva za troškove stručnog osposobljavanja i usavršavanja iz st. 2. i 3. ovog člana, osiguravaju zajednički Federalna i kantonalne uprave civilne zaštite.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 129 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Profesionalne vatrogasne jedinice iz stava 1. ovog člana dužne su da u okviru svoje redovne djelatnosti organiziraju i stalno provode stručno osposobljavanje, uvježbavanje i kondicioniranje vatrogasaca svoje jedinice
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 136 st. 1 tač. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > organiziranje, pripremanje, materijalno opremanje i stručna obuka i osposobljavanje profesionalne vatrogasne jedinice koju osniva općina, odnosno grad;
+
+### BIH-3041 · Who pays a professional fire unit sent to another municipality or canton by order of the Federal civil protection staff (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality or canton that asked for help (čl. 123 st. 3) or the Federation (čl. 134 st. 1 tač. 6)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Canton A asks for help with a fire; the Federal staff orders a professional unit of canton B to go. Čl. 123 st. 1 gives the unit compensation when it acts 'po naredbi … nadležnog štaba civilne zaštite', without leaving out the federal one, and st. 3 puts it on the canton that asked, within 30 days. Čl. 134 st. 1 tač. 6 makes the Federation finance the compensation for the participation of the same unit. The scopes cross: čl. 123 also covers orders of other bodies and volunteer units, čl. 134 also fires where nobody asked for help, and the resources of citizens. Doubts: (1) 'naknade za učešće' may be another payment than the damaged equipment and spent means of čl. 123; but the heading above čl. 122 to 126 is 'Naknade za učešće u vatrogasnoj intervenciji', the same words; (2) čl. 134 may name only the source in the budget, but čl. 126 lets the payer recover only from whoever set the fire on purpose, not from the Federation. The twin for the cantonal staff is the next finding.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 123 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Kada je profesionalna vatrogasna jedinica općine, grada ili kantona ili dobrovoljna vatrogasna jedinica vatrogasnog društva ili vatrogasna jedinica pravnog lica, po naredbi nadležnog organa uprave civilne zaštite ili nadležnog štaba civilne zaštite, učestvovala u gašenju požara na području druge općine ili grada, odnosno drugog kantona, ima pravo na naknadu
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 123 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Naknade i troškove iz stava 1. ovog člana, snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na njihovom području, a isplaćuje se u roku od 30 dana od završene vatrogasne intervencije.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 134 st. 1 tač. 6 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > naknade za učešće profesionalnih vatrogasnih jedinica kantona, općina i grada, kao i snaga i sredstava pravnih lica, državnih organa i građana čije angažiranje na gašenju požara na području Federacije naredi Federalni štab civilne zaštite;
+
+### BIH-3042 · Who pays a municipal fire unit sent to help another municipality by the cantonal civil protection staff (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality that asked for help (čl. 123 st. 3) or the canton (čl. 135 st. 1 tač. 6)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Municipality A asks for help; the cantonal staff engages the professional unit of municipality B. Čl. 123 st. 1 and 3 put the compensation on municipality A within 30 days; čl. 135 st. 1 tač. 6 makes the canton finance 'naknade za učešće' of that unit. Doubts: (1) čl. 135 st. 1 tač. 6 may be the narrower rule (professional municipal units, engaged by the cantonal staff) and then settle it as the special one; but it also reaches engagements that nobody asked for, which čl. 123 st. 3 does not, so the scopes cross; (2) 'naknade za učešće' may be another payment than that of čl. 123, although the heading above čl. 122 to 126 uses the same words; (3) čl. 135 may name only a budget source. The twin for the Federal staff is the finding before this one.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 123 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Kada je profesionalna vatrogasna jedinica općine, grada ili kantona ili dobrovoljna vatrogasna jedinica vatrogasnog društva ili vatrogasna jedinica pravnog lica, po naredbi nadležnog organa uprave civilne zaštite ili nadležnog štaba civilne zaštite, učestvovala u gašenju požara na području druge općine ili grada, odnosno drugog kantona, ima pravo na naknadu
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 123 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Naknade i troškove iz stava 1. ovog člana, snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na njihovom području, a isplaćuje se u roku od 30 dana od završene vatrogasne intervencije.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 135 st. 1 tač. 6 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > naknade za učešće profesionalnih vatrogasnih jedinica općina i grada u slučaju pružanja pomoći drugim općinama i gradu u gašenju požara koje angažira kantonalni štab civilne zaštite;
+
+### BIH-3044 · Fine for a legal person that does not check the built-in fire alarm and extinguishing system (FBiH Zakon o zaštiti od požara i vatrogastvu): 5,000 to 15,000 KM (čl. 166 st. 1 tač. 15) or 3,000 to 10,000 KM (čl. 167 st. 1 tač. 6)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company that owns a building with a built-in alarm and sprinkler system neither maintains nor checks it. By čl. 2 tač. 22 that system is a 'sistem aktivne zaštite od požara', so tač. 15 of čl. 166 (no constant technical control) and tač. 6 of čl. 167 (no control of the alarm and extinguishing devices) both describe the omission. A fine of 12,000 KM is allowed by the first and forbidden by the second, one of 4,000 KM the reverse; for the responsible person st. 2 has 1,000 to 2,500 KM against 600 to 1,500 KM. The scopes cross: čl. 47 also covers smoke extraction, gas detection and use without a certificate, čl. 48 also devices outside the system and 'druga institucija'. One act, so no posterior. Doubts: (1) 'stalna tehnička kontrola' (čl. 47) may be another act than the testing twice a year (čl. 48), and then there are two offences and no conflict; both must follow the same technical rules and makers' instructions; (2) a rule on concurrence of offences may choose one range; none is in this act. Same shape as BIH-0096.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 47 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Vlasnik ili korisnik građevine mora prije početka upotrebe ugrađenog sistema aktivne zaštite od požara pribaviti potvrdu o ispravnosti i funkcionalnosti sistema, kao i vršiti njegovu stalnu tehničku kontrolu
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 48 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > dužan je osigurati njihovo redovno ispitivanje ispravnosti i funkcionalnosti prema ovom zakonu, tehničkim propisima i uputstvima proizvođača, koji se odnose na ta pitanja, a najmanje dva puta godišnje
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 166 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Novčanom kaznom od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 166 st. 1 tač. 15 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako upotrebljava ugrađeni sistem aktivne zaštite od požara bez pribavljene potvrde o ispravnosti i funkcionalnosti sistema ili ne vrši njegovu stalnu tehničku kontrolu (član 47. stav 1.);
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 167 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Novčanom kaznom od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 167 st. 1 tač. 6 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako ne održava u ispravnom stanju niti vrše kontrolu ispravnosti uređaja za dojavu i gašenje požara (član 48.);
+
+### BIH-3045 · Fine for a legal person that does not maintain installations that can cause a fire (FBiH Zakon o zaštiti od požara i vatrogastvu): 5,000 to 15,000 KM for the general measures (čl. 166 st. 1 tač. 4) or 3,000 to 10,000 KM (čl. 167 st. 1 tač. 7)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company does not maintain the electrical installation of the building it owns and works in. That is a general measure left undone (čl. 27 st. 1 tač. 9, st. 2), fined from 5,000 to 15,000 KM, and a breach of čl. 50, fined from 3,000 to 10,000 KM. A fine of 12,000 KM is allowed by the first and forbidden by the second; 4,000 KM the reverse. The groups cross: čl. 27 st. 2 also binds users, čl. 50 also managers of residential buildings and owners who do not use the building in their work. Doubts: (1) čl. 167 st. 1 tač. 7 names one measure and čl. 166 st. 1 tač. 4 all ten, so čl. 167 may be the special rule for this omission and settle it; the crossing groups speak against a clean subset; (2) tač. 4 may mean only a failure to carry out the measures as a whole. The training of staff has the same pair (čl. 27 st. 1 tač. 10 with čl. 166 st. 1 tač. 4, against čl. 128 with čl. 167 st. 1 tač. 12).
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 27 st. 1 tač. 9 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > održavanje i kontrola ispravnosti uređaja i instalacija čija neispravnost može uticati na nastanak i širenje požara;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 27 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Opće mjere iz stava 1. ovog člana dužni su provoditi svi vlasnici i korisnici građevina i prostora koje koriste u svom radu.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 50 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Vlasnici građevina i prostora i upravitelji stambenih objekata dužni su održavati u ispravnom stanju postrojenja, uređaje, električne, gasne, ventilacijske i druge instalacije, dimnjake i ložišta koji mogu prouzrokovati nastajanje i širenje požara
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 166 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Novčanom kaznom od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 166 st. 1 tač. 4 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako ne provodi opće mjere za zaštitu od požara (član 27. stav 2.);
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 167 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Novčanom kaznom od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 167 st. 1 tač. 7 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako ne održava u ispravnom stanju instalacije iz člana 50. ovog zakona;
+
+### BIH-3048 · Fire service trainees: a person older than 25 may not be taken on (FBiH Zakon o zaštiti od požara i vatrogastvu čl. 108 st. 2) vs no different treatment by age in access to employment (state Zakon o zabrani diskriminacije čl. 2, 3, 6)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A healthy person of 27 who meets every condition of čl. 105 st. 2 applies for a trainee post. The municipal body must refuse (čl. 108 st. 2; čl. 168 st. 1 tač. 16 fines the head who takes the person on), while the state law forbids treating the applicant worse because of age in access to employment and binds cantonal and municipal bodies (čl. 6 st. 1). Doubts: (1) čl. 5 of the state law excepts measures with an objective and reasonable justification, and under tač. b an age that by the nature of the work is a real and determining requirement; the fire law gives no reason for the limit, and whether physical demands justify 25 is for a court; (2) čl. 24 st. 1 of the state law then decides which law applies in proceedings under it, so if the exception fails the conflict is settled for the courts but not for the body that hires. Same shape as BIH-2380.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 108 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Za vatrogasca pripravnika može se primiti lice koje ispunjava uslove iz člana 105. stav 2. ovog zakona i koje nije starije od 25 godina života.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 168 st. 1 tač. 16 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ako za vatrogasca pripravnika primi lice koje ne ispunjava uslove iz člana 108. stav 2. ovog zakona;
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 2 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica i onima koji su s njima u rodbinskoj ili drugoj vezi na osnovu njihove rase, boje kože, jezika, vjere, etničke pripadnosti, invaliditet, starosna dob
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 3 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > Neposredna diskriminacija je svako različito postupanje po osnovama određenim članom 2. ovog zakona
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 6 st. 1 tač. a (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 24 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -35381,6 +35494,68 @@ The data kept on each driver are to be prescribed. The law on road traffic, in t
   > Evidencija vozačkih dozvola sadrži sljedeće podatke u svakom pojedinačnom zapisu
 - **BiH (state)**, Pravilnik o sadržaju i načinu vođenja evidencija, čl. 33 (Službeni glasnik BiH 55/15) [source](https://www.sluzbenilist.ba/page/akt/jvBF745032c=)
   > sadrži sljedeće podatke u svakom pojedinačnom zapisu
+
+### BIH-3038 · Who prescribes the conditions for firms that service fire extinguishers and the exam of their workers (FBiH Zakon o zaštiti od požara i vatrogastvu): the ministry of energy, mining and industry (čl. 39 st. 6, čl. 161 tač. 19) or the ministry of the interior (čl. 164 tač. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Two federal ministries are each told to issue the regulation on the same two subjects: the conditions for legal persons that check, service and maintain extinguishers, and the exam for the persons who do the work. If each issues its own, a firm may be authorised under one and not under the other, and čl. 39 st. 5 makes an extinguisher defective only by the regulation of st. 6. One act, so no posterior; the scopes cross only slightly (čl. 164 also names natural persons, čl. 39 st. 6 the cooperation of the civil protection administration), so no clean specialis. Doubt: the duties fall on two bodies and both are met if the texts are the same or are issued jointly; the conflict rests on reading each rule as giving the power to one ministry alone (as in BIH-2773). Whether either regulation was issued was not checked.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 39 st. 6 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Federalno ministarstvo energije, rudarstva i industrije, u saradnji sa Federalnom upravom civilne zaštite, propisat će uslove koje moraju ispunjavati pravna lica koja obavljaju kontrolu ispravnosti, servisiranje i održavanje aparata, kao i sadržaj i način polaganja stručnog ispita za lica koja lično (neposredno) obavljaju poslove ispitivanja, servisiranja i održavanja aparata iz stava 1. ovog člana.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 161 st. 1 tač. 19 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > propis iz člana 39. stav 6. ovog zakona.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 164 st. 1 tač. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > propis o uslovima koje moraju ispunjavati fizička i pravna lica koja obavljaju kontrolu ispravnosti, servisiranje i održavanje aparata za gašenje početnog požara i o sadržaju programa i načinu polaganja stručnog ispita za obavljanje tih poslova;
+
+### BIH-3043 · Who pays for damage from the use of an owner's water supply when the leader of the action comes from another municipality (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality where the fire was (čl. 124 st. 3) or the one whose leader gave the order (čl. 125 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A unit from municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order is one under čl. 99 st. 1 tač. 7 (water from wells, tanks and reservoirs of others), so by čl. 124 st. 3 municipality A pays, and also a use of the owner's 'zalihe vode' under čl. 101 st. 1 tač. 2, so by čl. 125 st. 2 municipality B pays. The scopes cross: čl. 99 also covers demolition, vehicles and forced entry, čl. 101 also passage over land and use of buildings. Čl. 124 st. 4 moreover takes the right 'iz stava 1.' from an owner whose own property was on fire, while čl. 125 has no such limit. Doubts: (1) čl. 101 may be read as the owner's duty to tolerate and čl. 99 as the leader's power, with čl. 125 left only for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality; who leads such an action follows from other provisions of the law.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 99 st. 1 tač. 7 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > narediti korištenje vode iz obližnjeg bunara, cisterni, rezervoara i sl. koji pripadaju pravnim licima, državnim organima, samostalnim radnjama i pojedincima;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 124 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Pravnim licima, državnim organima, drugim institucijama i građanima pripada naknada štete koja nastane na njihovim materijalnim dobrima koja se koriste u gašenju požara na osnovu naredbi koje se donose na osnovu člana 99. stav 1. tač. 5), 7), 8), 9) i 11) ovog zakona.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 124 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Naknadu štete iz stava 2. ovog člana plaća općina, grad, odnosno kanton na čijem je području gašen požar
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 101 st. 1 tač. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > upotrebu njihovih zaliha vode za gašenje požara.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 125 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Vlasnici, odnosno korisnici materijalnih dobara imaju pravo na naknadu štete koja nastane na njihovim materijalnim dobrima koja su korištena prilikom izvođenja vatrogasne intervencije prema članu 101. ovog zakona.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 125 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Stvarnu štetu prema mjesnim prilikama plaća općina, grad ili kanton čiji je rukovodilac akcije gašenja požara naredio korištenje tih sredstava
+
+### BIH-3046 · Which ministry of the interior inspects a fuel or gas trader's store of up to 5,000 kg of bottled gas or 1,000 m³ of liquids (FBiH Zakon o zaštiti od požara i vatrogastvu): the federal one (čl. 151 st. 1 tač. 9) or the cantonal one (čl. 151 st. 2 tač. 3, 4)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company that sells bottled gas keeps 2,000 kg in its store. As a legal person trading in flammable gases it is inspected by the federal ministry (st. 1 tač. 9), and 'promet' includes keeping in stores and shops (čl. 2 tač. 29); its store is under 5,000 kg, so the cantonal ministry inspects it (st. 2 tač. 4). The same holds for liquids up to 1,000 m³ (st. 2 tač. 3) and for stores of explosives for industry (st. 2 tač. 1). St. 1 sorts by the person's business, st. 2 by the size of the store, so the scopes cross. Machine search: schedule fbih-zzpv-151 (BihLaw.Discovery.FbihZzpv151). Doubts: (1) both inspectorates can inspect one store, so there is a conflict only if each competence is read as exclusive, which the split at the same figures (st. 1 tač. 5, 7 and st. 2 tač. 3, 4) and st. 3 suggest; (2) st. 1 tač. 9 may mean the trader's business other than its stores, which are named separately in tač. 5 to 7.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 1 tač. 9 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > pravnim licima koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 2 st. 1 tač. 29 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Promet zapaljivih, eksplozivnih i drugih opasnih materija i opasnih proizvoda podrazumijeva nabavku, distribuciju, smještaj, prodaju i upotrebu u skladištima, priručnim skladištima i prodavnicama;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 2 tač. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > u skladištima zapaljivih tečnosti kapaciteta do 1000 m³;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 2 tač. 4 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > u skladištima zapaljivih gasova u bocama kapaciteta do 5000 kg;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Poslove inspekcijskog nadzora iz stava 1. ovog člana, iz oblasti zaštite od požara iz nadležnosti Federalnog ministarstva unutrašnjih poslova vrše federalni inspektori za zaštitu od požara, a iz nadležnosti kantonalnih ministastava unutrašnjih poslova vrše kantonalni inspektori
+
+### BIH-3047 · Who inspects fire protection in protected areas of natural and cultural heritage (FBiH Zakon o zaštiti od požara i vatrogastvu): the inspectors of that field (čl. 157 st. 1) or the ministries of the interior (čl. 151 st. 1 tač. 10, st. 2 tač. 7)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A public company manages a protected nature park. Čl. 157 st. 1 gives the supervision of fire measures in the park to the inspectors of nature or heritage protection; čl. 151 gives it to the federal or cantonal ministry of the interior, because the company manages the area. The scopes cross: čl. 157 also covers areas nobody manages, čl. 151 also the manager's other premises. The same doubling stands in the Srednjobosanski kanton law (documentation/leads/mh-1726-sbk-fire-protection.md). Doubts: (1) čl. 157 may cover the area and čl. 151 the manager as an institution (its buildings, plan, staff), and then nothing collides; (2) both can inspect unless each competence is read as exclusive; (3) čl. 157 may be the special rule, under its own heading for forests, farmland and environment.
+
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 157 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > za zaštićena područja prirodnog i kulturno - istorijskog nasljeđa nadzor vrše inspektori iz te oblasti po propisima kojima su uređene inspekcije u tim oblastima.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 1 tač. 10 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno - istorijskog naslijeđa od značaja za Federaciju;
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 2 tač. 7 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > u pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno-istorijskog naslijeđa od značaja za kanton, općinu i grad;
 
 ## Rejected candidates
 

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3046",
+  "title": "Which ministry of the interior inspects a fuel or gas trader's store of up to 5,000 kg of bottled gas or 1,000 m³ of liquids (FBiH Zakon o zaštiti od požara i vatrogastvu): the federal one (čl. 151 st. 1 tač. 9) or the cantonal one (čl. 151 st. 2 tač. 3, 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 1 tač. 9",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "pravnim licima koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 2 st. 1 tač. 29",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Promet zapaljivih, eksplozivnih i drugih opasnih materija i opasnih proizvoda podrazumijeva nabavku, distribuciju, smještaj, prodaju i upotrebu u skladištima, priručnim skladištima i prodavnicama;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 2 tač. 3",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "u skladištima zapaljivih tečnosti kapaciteta do 1000 m³;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 2 tač. 4",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "u skladištima zapaljivih gasova u bocama kapaciteta do 5000 kg;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 3",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Poslove inspekcijskog nadzora iz stava 1. ovog člana, iz oblasti zaštite od požara iz nadležnosti Federalnog ministarstva unutrašnjih poslova vrše federalni inspektori za zaštitu od požara, a iz nadležnosti kantonalnih ministastava unutrašnjih poslova vrše kantonalni inspektori"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company that sells bottled gas keeps 2,000 kg in its store. As a legal person trading in flammable gases it is inspected by the federal ministry (st. 1 tač. 9), and 'promet' includes keeping in stores and shops (čl. 2 tač. 29); its store is under 5,000 kg, so the cantonal ministry inspects it (st. 2 tač. 4). The same holds for liquids up to 1,000 m³ (st. 2 tač. 3) and for stores of explosives for industry (st. 2 tač. 1). St. 1 sorts by the person's business, st. 2 by the size of the store, so the scopes cross. Machine search: schedule fbih-zzpv-151 (BihLaw.Discovery.FbihZzpv151). Doubts: (1) both inspectorates can inspect one store, so there is a conflict only if each competence is read as exclusive, which the split at the same figures (st. 1 tač. 5, 7 and st. 2 tač. 3, 4) and st. 3 suggest; (2) st. 1 tač. 9 may mean the trader's business other than its stores, which are named separately in tač. 5 to 7.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

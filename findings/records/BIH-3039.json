@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3039",
+  "title": "May a person without the exam for leader of a firefighting action be appointed commander of a professional fire unit (FBiH Zakon o zaštiti od požara i vatrogastvu): no, the exam is a condition of the post (čl. 75 st. 1, 2), or yes, with three months to pass it (čl. 106 st. 2 tač. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 75 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "tri godine radnog iskustva u vatrogasnim jedinicama, bez obzira u kojoj stručnoj spremi, te položen ispit za rukovodioca akcije gašenja požara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 75 st. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Starješina vatrogasne jedinice ima zamjenika koji mora ispunjavati iste uslove u pogledu stručne spreme i druge uslove predviđene za starješinu jedinice iz stava 1. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 106 st. 2 tač. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "lica iz tačke 2. ispit polažu prije postavljenja na radno mjesto starješine jedinice ili zamjenika stariješine, a najkasnije u roku od tri mjeseca od dana postavljenja na to radno mjesto"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 168 st. 1 tač. 9",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako postavi za starješinu ili zamjenika starješine profesionalne vatrogasne jedinice lice koje ne ispunjava uslove iz člana 75. ovog zakona;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A municipality appoints as commander a person who meets every other condition but has not yet passed the exam. Čl. 75 st. 1 lists 'položen ispit' among the conditions of the post (st. 2 extends them to the deputy) and čl. 168 st. 1 tač. 9 fines the head of the body who appoints a person without them. Čl. 106 st. 2 tač. 2 lets the exam be taken at the latest three months after the appointment, which presupposes an appointment without it. Doubts: (1) čl. 106 may be read as the special rule on the time of the exam, an exception to čl. 75; against that, čl. 75 and the fine contain no reservation, and čl. 106 itself first says 'prije postavljenja'; (2) the outer limit may serve only appointments made before the exam could be held. The clause on the five years concerns the officers who lead the unit during a fire, another group, and is not used here.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

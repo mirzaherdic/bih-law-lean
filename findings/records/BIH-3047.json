@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3047",
+  "title": "Who inspects fire protection in protected areas of natural and cultural heritage (FBiH Zakon o zaštiti od požara i vatrogastvu): the inspectors of that field (čl. 157 st. 1) or the ministries of the interior (čl. 151 st. 1 tač. 10, st. 2 tač. 7)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 157 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "za zaštićena područja prirodnog i kulturno - istorijskog nasljeđa nadzor vrše inspektori iz te oblasti po propisima kojima su uređene inspekcije u tim oblastima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 1 tač. 10",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno - istorijskog naslijeđa od značaja za Federaciju;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 151 st. 2 tač. 7",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "u pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno-istorijskog naslijeđa od značaja za kanton, općinu i grad;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A public company manages a protected nature park. Čl. 157 st. 1 gives the supervision of fire measures in the park to the inspectors of nature or heritage protection; čl. 151 gives it to the federal or cantonal ministry of the interior, because the company manages the area. The scopes cross: čl. 157 also covers areas nobody manages, čl. 151 also the manager's other premises. The same doubling stands in the Srednjobosanski kanton law (documentation/leads/mh-1726-sbk-fire-protection.md). Doubts: (1) čl. 157 may cover the area and čl. 151 the manager as an institution (its buildings, plan, staff), and then nothing collides; (2) both can inspect unless each competence is read as exclusive; (3) čl. 157 may be the special rule, under its own heading for forests, farmland and environment.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3038",
+  "title": "Who prescribes the conditions for firms that service fire extinguishers and the exam of their workers (FBiH Zakon o zaštiti od požara i vatrogastvu): the ministry of energy, mining and industry (čl. 39 st. 6, čl. 161 tač. 19) or the ministry of the interior (čl. 164 tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 39 st. 6",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Federalno ministarstvo energije, rudarstva i industrije, u saradnji sa Federalnom upravom civilne zaštite, propisat će uslove koje moraju ispunjavati pravna lica koja obavljaju kontrolu ispravnosti, servisiranje i održavanje aparata, kao i sadržaj i način polaganja stručnog ispita za lica koja lično (neposredno) obavljaju poslove ispitivanja, servisiranja i održavanja aparata iz stava 1. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 161 st. 1 tač. 19",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "propis iz člana 39. stav 6. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 164 st. 1 tač. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "propis o uslovima koje moraju ispunjavati fizička i pravna lica koja obavljaju kontrolu ispravnosti, servisiranje i održavanje aparata za gašenje početnog požara i o sadržaju programa i načinu polaganja stručnog ispita za obavljanje tih poslova;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Two federal ministries are each told to issue the regulation on the same two subjects: the conditions for legal persons that check, service and maintain extinguishers, and the exam for the persons who do the work. If each issues its own, a firm may be authorised under one and not under the other, and čl. 39 st. 5 makes an extinguisher defective only by the regulation of st. 6. One act, so no posterior; the scopes cross only slightly (čl. 164 also names natural persons, čl. 39 st. 6 the cooperation of the civil protection administration), so no clean specialis. Doubt: the duties fall on two bodies and both are met if the texts are the same or are issued jointly; the conflict rests on reading each rule as giving the power to one ministry alone (as in BIH-2773). Whether either regulation was issued was not checked.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

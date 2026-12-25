@@ -302202,5 +302202,182 @@
         }
       ]
     }
+  },
+  "fbih-zzpv-151": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 151 st. 1 tač. 9",
+              "čl. 151 st. 2 tač. 4"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 151 st. 2 tač. 4",
+              "čl. 151 st. 1 tač. 9"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c151_1_7": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c151_1_9": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c151_1_7 c151_1_9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c151_1_7 c151_2_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c151_1_9 c151_1_7": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_1_9 c151_2_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c151_2_4 c151_1_7": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c151_2_4 c151_1_9": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

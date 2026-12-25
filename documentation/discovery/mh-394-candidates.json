@@ -13492,6 +13492,67 @@
       }
     },
     {
+      "schedule": "fbih-zzpv-151",
+      "pair": [
+        "čl. 151 st. 1 tač. 9",
+        "čl. 151 st. 2 tač. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "trades": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZzpv151",
+        "theorem": "BihLaw.Discovery.FbihZzpv151.genuine_c151_1_9_c151_2_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3046",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o zaštiti od požara i vatrogastvu čl. 151 st. 1 tač. 7 and 9, st. 2 tač. 4: čl. 151 st. 1 tač. 9 and čl. 151 st. 2 tač. 4 both apply at kapacitet skladišta zapaljivih gasova u bocama (kg) = 0 kg (trades = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti od požara i vatrogastvu",
+            "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+            "article": "čl. 151 st. 1 tač. 9",
+            "url": "https://fucz.gov.ba/download/42100/",
+            "quote": "pravnim licima koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o zaštiti od požara i vatrogastvu",
+            "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+            "article": "čl. 151 st. 2 tač. 4",
+            "url": "https://fucz.gov.ba/download/42100/",
+            "quote": "u skladištima zapaljivih gasova u bocama kapaciteta do 5000 kg"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zzpv-151: at kapacitet skladišta zapaljivih gasova u bocama (kg) = 0 kg (trades = true) both čl. 151 st. 1 tač. 9 and čl. 151 st. 2 tač. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'iznad 5000 kg' leaves the end out (gt), 'do 5000 kg' takes it in (le): st. 1 and st. 2 of the article divide the stores at that figure. A legal person that trades in flammable gases is inspected as such under st. 1 tač. 9 also in its stores: čl. 2 tač. 29 has 'promet' include 'smještaj … u skladištima, priručnim skladištima i prodavnicama'. Each supervision is read as given to one ministry: st. 1 and st. 2 share out the objects, and čl. 151 st. 3 gives the federal cases to federal and the cantonal cases to cantonal inspectors. Not modelled: čl. 151 st. 1 tač. 5 (cubic metres are no unit of the grid; the same shape as the bottled gas, read by hand with st. 2 tač. 3); čl. 151 st. 1 tač. 6 (cubic metres; stores up to 30 m³ are not named in st. 2 but fall under its tač. 5 (industrial objects) or tač. 11 (the others), read by hand); čl. 151 st. 2 tač. 2 (megawatts are no unit of the grid; with st. 1 tač. 4 it divides all plants at 35 MW without gap or overlap); čl. 151 st. 2 tač. 11 (a residual item; whether it steps back before the special items of st. 1 is a question of reading).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fpio-140",
       "pair": [
         "čl. 140 st. 2",

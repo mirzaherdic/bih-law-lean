@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3044",
+  "title": "Fine for a legal person that does not check the built-in fire alarm and extinguishing system (FBiH Zakon o zaštiti od požara i vatrogastvu): 5,000 to 15,000 KM (čl. 166 st. 1 tač. 15) or 3,000 to 10,000 KM (čl. 167 st. 1 tač. 6)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 47 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Vlasnik ili korisnik građevine mora prije početka upotrebe ugrađenog sistema aktivne zaštite od požara pribaviti potvrdu o ispravnosti i funkcionalnosti sistema, kao i vršiti njegovu stalnu tehničku kontrolu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 48 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "dužan je osigurati njihovo redovno ispitivanje ispravnosti i funkcionalnosti prema ovom zakonu, tehničkim propisima i uputstvima proizvođača, koji se odnose na ta pitanja, a najmanje dva puta godišnje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 166 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Novčanom kaznom od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 166 st. 1 tač. 15",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako upotrebljava ugrađeni sistem aktivne zaštite od požara bez pribavljene potvrde o ispravnosti i funkcionalnosti sistema ili ne vrši njegovu stalnu tehničku kontrolu (član 47. stav 1.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 167 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Novčanom kaznom od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 167 st. 1 tač. 6",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako ne održava u ispravnom stanju niti vrše kontrolu ispravnosti uređaja za dojavu i gašenje požara (član 48.);"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company that owns a building with a built-in alarm and sprinkler system neither maintains nor checks it. By čl. 2 tač. 22 that system is a 'sistem aktivne zaštite od požara', so tač. 15 of čl. 166 (no constant technical control) and tač. 6 of čl. 167 (no control of the alarm and extinguishing devices) both describe the omission. A fine of 12,000 KM is allowed by the first and forbidden by the second, one of 4,000 KM the reverse; for the responsible person st. 2 has 1,000 to 2,500 KM against 600 to 1,500 KM. The scopes cross: čl. 47 also covers smoke extraction, gas detection and use without a certificate, čl. 48 also devices outside the system and 'druga institucija'. One act, so no posterior. Doubts: (1) 'stalna tehnička kontrola' (čl. 47) may be another act than the testing twice a year (čl. 48), and then there are two offences and no conflict; both must follow the same technical rules and makers' instructions; (2) a rule on concurrence of offences may choose one range; none is in this act. Same shape as BIH-0096.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

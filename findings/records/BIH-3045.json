@@ -1,0 +1,76 @@
+{
+  "id": "BIH-3045",
+  "title": "Fine for a legal person that does not maintain installations that can cause a fire (FBiH Zakon o zaštiti od požara i vatrogastvu): 5,000 to 15,000 KM for the general measures (čl. 166 st. 1 tač. 4) or 3,000 to 10,000 KM (čl. 167 st. 1 tač. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 27 st. 1 tač. 9",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "održavanje i kontrola ispravnosti uređaja i instalacija čija neispravnost može uticati na nastanak i širenje požara;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 27 st. 2",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Opće mjere iz stava 1. ovog člana dužni su provoditi svi vlasnici i korisnici građevina i prostora koje koriste u svom radu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 50 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Vlasnici građevina i prostora i upravitelji stambenih objekata dužni su održavati u ispravnom stanju postrojenja, uređaje, električne, gasne, ventilacijske i druge instalacije, dimnjake i ložišta koji mogu prouzrokovati nastajanje i širenje požara"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 166 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Novčanom kaznom od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 166 st. 1 tač. 4",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako ne provodi opće mjere za zaštitu od požara (član 27. stav 2.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 167 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Novčanom kaznom od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 167 st. 1 tač. 7",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "ako ne održava u ispravnom stanju instalacije iz člana 50. ovog zakona;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A company does not maintain the electrical installation of the building it owns and works in. That is a general measure left undone (čl. 27 st. 1 tač. 9, st. 2), fined from 5,000 to 15,000 KM, and a breach of čl. 50, fined from 3,000 to 10,000 KM. A fine of 12,000 KM is allowed by the first and forbidden by the second; 4,000 KM the reverse. The groups cross: čl. 27 st. 2 also binds users, čl. 50 also managers of residential buildings and owners who do not use the building in their work. Doubts: (1) čl. 167 st. 1 tač. 7 names one measure and čl. 166 st. 1 tač. 4 all ten, so čl. 167 may be the special rule for this omission and settle it; the crossing groups speak against a clean subset; (2) tač. 4 may mean only a failure to carry out the measures as a whole. The training of staff has the same pair (čl. 27 st. 1 tač. 10 with čl. 166 st. 1 tač. 4, against čl. 128 with čl. 167 st. 1 tač. 12).",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

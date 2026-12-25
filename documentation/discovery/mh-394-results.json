@@ -16943,6 +16943,106 @@
       "known": []
     },
     {
+      "id": "fbih-zzpv-151",
+      "title": "FBiH Zakon o zaštiti od požara i vatrogastvu čl. 151 st. 1 tač. 7 and 9, st. 2 tač. 4: which ministry of the interior inspects a store of flammable gas in bottles",
+      "module": "BihLaw.Discovery.FbihZzpv151",
+      "rules": 3,
+      "features": [
+        {
+          "field": "trades",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 151 st. 1 tač. 9"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 151 st. 1 tač. 5",
+          "status": "unsupported",
+          "why": "cubic metres are no unit of the grid; the same shape as the bottled gas, read by hand with st. 2 tač. 3"
+        },
+        {
+          "article": "čl. 151 st. 1 tač. 6",
+          "status": "unsupported",
+          "why": "cubic metres; stores up to 30 m³ are not named in st. 2 but fall under its tač. 5 (industrial objects) or tač. 11 (the others), read by hand"
+        },
+        {
+          "article": "čl. 151 st. 2 tač. 2",
+          "status": "unsupported",
+          "why": "megawatts are no unit of the grid; with st. 1 tač. 4 it divides all plants at 35 MW without gap or overlap"
+        },
+        {
+          "article": "čl. 151 st. 2 tač. 11",
+          "status": "unsupported",
+          "why": "a residual item; whether it steps back before the special items of st. 1 is a question of reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 151 st. 1 tač. 9",
+                "čl. 151 st. 2 tač. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "trades": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "trades": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "trades": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3046",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fpio-140",
       "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
       "module": "BihLaw.Discovery.Fpio140",

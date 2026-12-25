@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3042",
+  "title": "Who pays a municipal fire unit sent to help another municipality by the cantonal civil protection staff (FBiH Zakon o zaštiti od požara i vatrogastvu): the municipality that asked for help (čl. 123 st. 3) or the canton (čl. 135 st. 1 tač. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 123 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Kada je profesionalna vatrogasna jedinica općine, grada ili kantona ili dobrovoljna vatrogasna jedinica vatrogasnog društva ili vatrogasna jedinica pravnog lica, po naredbi nadležnog organa uprave civilne zaštite ili nadležnog štaba civilne zaštite, učestvovala u gašenju požara na području druge općine ili grada, odnosno drugog kantona, ima pravo na naknadu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 123 st. 3",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Naknade i troškove iz stava 1. ovog člana, snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na njihovom području, a isplaćuje se u roku od 30 dana od završene vatrogasne intervencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 135 st. 1 tač. 6",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "naknade za učešće profesionalnih vatrogasnih jedinica općina i grada u slučaju pružanja pomoći drugim općinama i gradu u gašenju požara koje angažira kantonalni štab civilne zaštite;"
+    }
+  ],
+  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). Municipality A asks for help; the cantonal staff engages the professional unit of municipality B. Čl. 123 st. 1 and 3 put the compensation on municipality A within 30 days; čl. 135 st. 1 tač. 6 makes the canton finance 'naknade za učešće' of that unit. Doubts: (1) čl. 135 st. 1 tač. 6 may be the narrower rule (professional municipal units, engaged by the cantonal staff) and then settle it as the special one; but it also reaches engagements that nobody asked for, which čl. 123 st. 3 does not, so the scopes cross; (2) 'naknade za učešće' may be another payment than that of čl. 123, although the heading above čl. 122 to 126 uses the same words; (3) čl. 135 may name only a budget source. The twin for the Federal staff is the finding before this one.",
+  "found_in": "MH-1727",
+  "found_at": "2026-12-25"
+}

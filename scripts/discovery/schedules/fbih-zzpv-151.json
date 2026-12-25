@@ -1,0 +1,137 @@
+{
+ "act_dir": "fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu",
+ "act": "Zakon o zaštiti od požara i vatrogastvu",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+ "version": "64/09 with 77/25 applied by this project (čl. 151 is unchanged since 64/09)",
+ "id": "fbih-zzpv-151",
+ "module": "FbihZzpv151",
+ "title": "FBiH Zakon o zaštiti od požara i vatrogastvu čl. 151 st. 1 tač. 7 and 9, st. 2 tač. 4: which ministry of the interior inspects a store of flammable gas in bottles",
+ "situation": {
+  "name": "BottledGasStore",
+  "doc": "A store of flammable gases in bottles held by a legal person, by its capacity in whole kilograms and by whether the legal person trades in flammable gases."
+ },
+ "measures": [
+  {
+   "field": "capacity",
+   "name": "kapacitet skladišta zapaljivih gasova u bocama (kg)",
+   "unit": "kg",
+   "evidence": {
+    "article": "čl. 151 st. 1 tač. 7",
+    "quote": "skladištima zapaljivih gasova u bocama kapaciteta iznad 5000 kg"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "trades",
+   "kind": "bool",
+   "name": "the legal person that holds the store trades in flammable gases",
+   "evidence": {
+    "article": "čl. 151 st. 1 tač. 9",
+    "quote": "pravnim licima koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Inspectorate",
+  "doc": "the ministry whose inspectors supervise the fire protection measures",
+  "values": [
+   {
+    "ctor": "federal_",
+    "label": "Federalno ministarstvo unutrašnjih poslova"
+   },
+   {
+    "ctor": "cantonal",
+    "label": "Kantonalna ministarstva unutrašnjih poslova"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every store of flammable gases in bottles held by a legal person: st. 1 of čl. 150 gives the supervision of the fire protection measures to the federal and the cantonal ministries of the interior",
+  "evidence": {
+   "article": "čl. 150 st. 1",
+   "quote": "kantonalna ministarstva unutrašnjih poslova vrše poslove inspekcijkog nadzora nad provođenjem mjera zaštite od požara određenih ovim zakonom"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 151 st. 1 tač. 7",
+   "norm": "fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu#cl-151-1-t7",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "capacity",
+     5000
+    ]
+   ],
+   "out": "federal_",
+   "evidence": "skladištima zapaljivih gasova u bocama kapaciteta iznad 5000 kg"
+  },
+  {
+   "cite": "čl. 151 st. 1 tač. 9",
+   "norm": "fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu#cl-151-1-t9",
+   "given": [
+    [
+     "trades",
+     true,
+     "koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova"
+    ]
+   ],
+   "when": [],
+   "out": "federal_",
+   "evidence": "pravnim licima koja se bave prometom eksplozivnih materija, zapaljivih tečnosti i gasova"
+  },
+  {
+   "cite": "čl. 151 st. 2 tač. 4",
+   "norm": "fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu#cl-151-2-t4",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "capacity",
+     5000
+    ]
+   ],
+   "out": "cantonal",
+   "evidence": "u skladištima zapaljivih gasova u bocama kapaciteta do 5000 kg"
+  }
+ ],
+ "readings": [
+  "'iznad 5000 kg' leaves the end out (gt), 'do 5000 kg' takes it in (le): st. 1 and st. 2 of the article divide the stores at that figure.",
+  "A legal person that trades in flammable gases is inspected as such under st. 1 tač. 9 also in its stores: čl. 2 tač. 29 has 'promet' include 'smještaj … u skladištima, priručnim skladištima i prodavnicama'.",
+  "Each supervision is read as given to one ministry: st. 1 and st. 2 share out the objects, and čl. 151 st. 3 gives the federal cases to federal and the cantonal cases to cantonal inspectors."
+ ],
+ "outside": [
+  {
+   "article": "čl. 151 st. 1 tač. 5",
+   "quote": "skladištima zapaljivih tečnosti kapaciteta iznad 1000 m³",
+   "status": "unsupported",
+   "why": "cubic metres are no unit of the grid; the same shape as the bottled gas, read by hand with st. 2 tač. 3"
+  },
+  {
+   "article": "čl. 151 st. 1 tač. 6",
+   "quote": "skladištima zapaljivih gasova kapaciteta iznad 30 m³",
+   "status": "unsupported",
+   "why": "cubic metres; stores up to 30 m³ are not named in st. 2 but fall under its tač. 5 (industrial objects) or tač. 11 (the others), read by hand"
+  },
+  {
+   "article": "čl. 151 st. 2 tač. 2",
+   "quote": "nazivne snage do 35 MNJ",
+   "status": "unsupported",
+   "why": "megawatts are no unit of the grid; with st. 1 tač. 4 it divides all plants at 35 MW without gap or overlap"
+  },
+  {
+   "article": "čl. 151 st. 2 tač. 11",
+   "quote": "koji nisu u kategoriji industrijskih objekata",
+   "status": "unsupported",
+   "why": "a residual item; whether it steps back before the special items of st. 1 is a question of reading"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
