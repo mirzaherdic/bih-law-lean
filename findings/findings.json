@@ -90911,7 +90911,7 @@
     "title": "Appeal against a second-instance decision on an identity card: allowed, to the Ministry of Civil Affairs (state Zakon o ličnoj karti čl. 7 st. 4) vs not allowed (state Zakon o upravnom postupku čl. 15 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -90960,12 +90960,17 @@
         "quote": "U upravnim oblastima za koje je zakonom propisan poseban postupak, postupa se po odredbama tog zakona"
       }
     ],
-    "explanation": "A person is refused an identity card and loses the appeal before the same authority as the second instance (čl. 7 st. 3). Čl. 7 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (identity card law čl. 7 st. 1). Priority: lex specialis points to the identity card law; lex posterior to the procedure law (32/01, in force 27 January 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 7 st. 4 being a provision of 32/01: 56/08 changed only the name of the ministry in it. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the identity card law would prevail (settled_if_reenacted_and_unprotected). The residence law (čl. 5 st. 3, BIH-1711) and the unique number law (čl. 3 st. 4, BIH-1733) have the same three-step appeal. The procedure law is read in the Parliamentary Assembly's unofficial consolidation of August 2016. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
+    "explanation": "A person is refused an identity card and loses the appeal before the same authority as the second instance (čl. 7 st. 3). Čl. 7 st. 4 lets them appeal once more, to the state Ministry of Civil Affairs; the state procedure law allows no appeal against a second-instance decision. The state procedure law governs the third step: the appeal is decided by a state ministry in a matter the state law gives it (čl. 1 st. 1), whichever procedure law the first two instances applied; in Brčko these are made by a body that acts as a state institution (identity card law čl. 7 st. 1). Priority: lex specialis points to the identity card law; lex posterior to the procedure law (32/01, in force 27 January 2002; 29/02, in force 20 October 2002). Čl. 3 of the procedure law gives way to special procedures, and čl. 2 forbids special laws to depart from its principles, among which čl. 15 stands. The proof holds whichever effect čl. 2 and 3 are given. It rests on čl. 7 st. 4 being a provision of 32/01: 56/08 changed only the name of the ministry in it. Were it taken as enacted anew in 2008, the conflict would remain only if čl. 2 protects the principles against other ordinary laws, which is open; otherwise the identity card law would prevail (settled_if_reenacted_and_unprotected). The residence law (čl. 5 st. 3, BIH-1711) and the unique number law (čl. 3 st. 4, BIH-1733) have the same three-step appeal. The procedure law is read in the Parliamentary Assembly's unofficial consolidation of August 2016. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249. Cross-check (MH-1511): a second formalization written before this module was opened (BihLaw.Findings.Bih1695CrossCheck) proves the same conflict on the same conditions: a second-instance decision on the issue, cancellation or replacement of an identity card and a dissatisfied party, against every second-instance decision in a matter within the competence of the institutions of BiH. Both find, each on its own, that the state procedure law governs because a state ministry decides the third step, that lex specialis and lex posterior point opposite ways (the same dates), that čl. 2 and 3 of the procedure law do not remove the conflict, and that čl. 7 st. 4 is a provision of 32/01. Differences, none of which changes the result: (1) the cross-check takes čl. 2 into its main theorem and proves the variants separately (neither clause, both clauses, any date of čl. 7 st. 4); this module has them as parameters of one theorem. (2) The cross-check adds that čl. 3 read without the limit of čl. 2 is an express clause pointing to the identity card law (art3_alone_points_to_special). In the framework this does not settle the pair while the procedure law is also the later one; it does if čl. 7 st. 4 is dated to 56/08 (settled_if_art3_alone_and_later), the same dependence as settled_if_reenacted_and_unprotected here. A reader who holds that čl. 3 alone decides, whatever the dates, would apply the identity card law; against that stands čl. 2, which bars special laws from departing from the principles, and čl. 15 is in the chapter of the principles. (3) The witnesses are a decision of the Brčko authority here and one of a cantonal ministry there; both fall under both modules' norms.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1695",
-      "theorem": "BihLaw.Findings.Bih1695.conflict"
+      "theorem": "BihLaw.Findings.Bih1695.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1695CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1695CrossCheck.conflict",
+        "issue": "MH-1511"
+      }
     }
   },
   {
@@ -91027,7 +91032,7 @@
     "title": "Copy of the identity card with a request for a diplomatic passport: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o izdavanju diplomatskih pasoša čl. 6 tač. a)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -91049,12 +91054,17 @@
         "quote": "Za izdavanje diplomatskog pasoša prilaže se sljedeće: … fotokopija lične karte;"
       }
     ],
-    "explanation": "A diplomatic passport is requested for a diplomat, a citizen of BiH, by the head of their unit (rulebook čl. 5 st. 2). The rulebook makes a photocopy of the identity card a condition of the passport; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the travel documents law asks only that the identity card be shown ('daje na uvid', čl. 19 st. 1) and for the diplomatic passport regulates only who files the request (čl. 18 st. 1, čl. 20) and who prescribes the form (čl. 16 st. 2). The law prevails, so the rulebook is unlawful here (law_prevails). Reading the proof rests on: a rule that makes the copy a condition 'asks for' it from the holder, although the body files the request; where the body already has a copy on file, nothing is asked of the citizen and the case is left out. The kind was changed from permission_conflict: both norms bind the authority (require the copy; do not ask for it). Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
+    "explanation": "A diplomatic passport is requested for a diplomat, a citizen of BiH, by the head of their unit (rulebook čl. 5 st. 2). The rulebook makes a photocopy of the identity card a condition of the passport; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the travel documents law asks only that the identity card be shown ('daje na uvid', čl. 19 st. 1) and for the diplomatic passport regulates only who files the request (čl. 18 st. 1, čl. 20) and who prescribes the form (čl. 16 st. 2). The law prevails, so the rulebook is unlawful here (law_prevails). Reading the proof rests on: a rule that makes the copy a condition 'asks for' it from the holder, although the body files the request; where the body already has a copy on file, nothing is asked of the citizen and the case is left out. The kind was changed from permission_conflict: both norms bind the authority (require the copy; do not ask for it). Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249. Cross-check (MH-1511): a second formalization written before this module was opened (BihLaw.Findings.Bih1697CrossCheck) proves the same conflict: a citizen of BiH, a request for a diplomatic passport, no citizenship procedure and no law that prescribes the copy; a law against a bylaw of one legal order. Both found that the travel documents law has the card only shown (čl. 19 st. 1), and both rest on the reading that a rule making the copy a condition asks it of the citizen although a body files the request. Differences, none of which changes the result: (1) this module leaves out the case where the body already has a copy on file (copyFromHolder), which the cross-check does not separate. The limit is right, as nothing is then asked of the citizen; it does not remove the conflict, since the witness here has no copy on file and falls under both modules. (2) The cross-check states in the rulebook's scope that the person belongs to a group of čl. 3 and holds an identity card; here these are part of a request for a diplomatic passport, and the witness meets them. (3) The cross-check proves the reading of 'i kada je to zakonom propisano' that forbids less; this module proves both.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1697",
-      "theorem": "BihLaw.Findings.Bih1697.conflict"
+      "theorem": "BihLaw.Findings.Bih1697.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1697CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1697CrossCheck.conflict",
+        "issue": "MH-1511"
+      }
     }
   },
   {
@@ -91062,7 +91072,7 @@
     "title": "Copy of the identity card of an entrepreneur who registers as an excise payer: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a rulebook (Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza čl. 15 st. 1 tač. b)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -91093,12 +91103,17 @@
         "quote": "Podnosilac zahtjeva dužan je priložiti propisanu dokumentaciju iz ovog Pravilnika u fotokopiji uz predočenje originala ili ovjerenoj fotokopiji."
       }
     ],
-    "explanation": "An entrepreneur, a citizen of BiH, registers for excise and must file a copy of their own identity card, certified or with the original shown; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The candidate rested on tač. f (the previous owner's card, asked of another person than its holder); the proof takes tač. b, where the applicant is the holder, which removes that doubt. The same demand is in čl. 15 st. 1 tač. a, c, d and f, čl. 12 (VAT) and čl. 13 (foreign trade). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law read prescribes the copy: the excise, VAT, taxation procedure and indirect taxation system laws name no identity card at all; the excise law leaves registration to the regulations and its conditions to the Governing Board (čl. 13 st. 2 and 3). The law on the Indirect Taxation Authority (Zakon o Upravi za indirektno oporezivanje, 89/05), also named as a basis of the rulebook, was read in MH-1512: it names no identity card either. Its čl. 18 st. 2 leaves the manner of registration to the law and to bylaws; čl. 11 st. 3 and čl. 12 st. 1 oblige everyone to give the Authority any data and evidence relating to indirect taxes, and čl. 29 st. 1 tač. b and d let its officials have documentation copied, in general terms that do not prescribe a copy of an identity card. The law prevails (law_prevails). The kind was changed from permission_conflict: both norms bind the authority. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
+    "explanation": "An entrepreneur, a citizen of BiH, registers for excise and must file a copy of their own identity card, certified or with the original shown; the identity card law lets a citizen be asked for a copy only in proceedings on revision or cessation of citizenship and where a law prescribes it. The candidate rested on tač. f (the previous owner's card, asked of another person than its holder); the proof takes tač. b, where the applicant is the holder, which removes that doubt. The same demand is in čl. 15 st. 1 tač. a, c, d and f, čl. 12 (VAT) and čl. 13 (foreign trade). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law read prescribes the copy: the excise, VAT, taxation procedure and indirect taxation system laws name no identity card at all; the excise law leaves registration to the regulations and its conditions to the Governing Board (čl. 13 st. 2 and 3). The law on the Indirect Taxation Authority (Zakon o Upravi za indirektno oporezivanje, 89/05), also named as a basis of the rulebook, was read in MH-1512: it names no identity card either. Its čl. 18 st. 2 leaves the manner of registration to the law and to bylaws; čl. 11 st. 3 and čl. 12 st. 1 oblige everyone to give the Authority any data and evidence relating to indirect taxes, and čl. 29 st. 1 tač. b and d let its officials have documentation copied, in general terms that do not prescribe a copy of an identity card. The law prevails (law_prevails). The kind was changed from permission_conflict: both norms bind the authority. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249. Cross-check (MH-1511): a second formalization written before this module was opened (BihLaw.Findings.Bih1698CrossCheck) proves the same conflict on the same conditions: an entrepreneur, a citizen of BiH, who registers as an excise payer, no citizenship procedure and no law that prescribes the copy; a law against a bylaw of one legal order. The witnesses are the same case. Differences, none of which changes the result: (1) the cross-check writes the two forms of čl. 15 st. 1 and čl. 16 st. 1 (a photocopy with the original shown, a certified photocopy) as separate demands and shows that both are copies; here they are one. (2) The cross-check puts citizenship and the identity card into the rulebook's scope as well, since a foreigner files other documents (tač. e); here the rulebook covers every entrepreneur and only the identity card law is limited to citizens. (3) The cross-check proves the reading of 'i kada je to zakonom propisano' that forbids less; this module proves both. Both read the power of the Governing Board to prescribe conditions (excise law čl. 13 st. 3) as not making the copy 'zakonom propisano'.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1698",
-      "theorem": "BihLaw.Findings.Bih1698.conflict"
+      "theorem": "BihLaw.Findings.Bih1698.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1698CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1698CrossCheck.conflict",
+        "issue": "MH-1511"
+      }
     }
   },
   {
@@ -91106,7 +91121,7 @@
     "title": "Copy of the founder's identity card with a request for a banking licence: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a decision of the FBiH Banking Agency (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 13 st. 3 tač. a)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -91137,12 +91152,17 @@
         "quote": "Kopija putne isprave može se tražiti samo u postupku revizije državljanstva, prestanka državljanstva i u drugim slučajevima kada je to izričito zakonom propisano."
       }
     ],
-    "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'; without the prescribed documents the Agency refuses the licence (decision čl. 14 st. 1 tač. a). The state law lets a citizen be asked for a copy of the identity card only in proceedings on revision or cessation of citizenship and where a law prescribes it. The proof takes a founder without a passport, for whom only the copy of the identity card will do. For a founder with a passport the state law on travel documents (čl. 2 st. 3) limits its copy in the same way, so no demand is lawful under all three (no_way_out_with_passport). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the FBiH law on banks lets the Agency prescribe the documents (čl. 10 st. 3) but, like the law on the Agency, names no identity card; the copy prescribed by the state law on money laundering (čl. 15 st. 14) is taken by obliged entities from their clients. For a foreign founder the identity card law does not apply. The decision is read in the Agency's own PDF, not the gazette page. The kind was changed from permission_conflict: both norms bind the Agency. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
+    "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'; without the prescribed documents the Agency refuses the licence (decision čl. 14 st. 1 tač. a). The state law lets a citizen be asked for a copy of the identity card only in proceedings on revision or cessation of citizenship and where a law prescribes it. The proof takes a founder without a passport, for whom only the copy of the identity card will do. For a founder with a passport the state law on travel documents (čl. 2 st. 3) limits its copy in the same way, so no demand is lawful under all three (no_way_out_with_passport). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the FBiH law on banks lets the Agency prescribe the documents (čl. 10 st. 3) but, like the law on the Agency, names no identity card; the copy prescribed by the state law on money laundering (čl. 15 st. 14) is taken by obliged entities from their clients. For a foreign founder the identity card law does not apply. The decision is read in the Agency's own PDF, not the gazette page. The kind was changed from permission_conflict: both norms bind the Agency. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249. Cross-check (MH-1511): a second formalization written before this module was opened (BihLaw.Findings.Bih1699CrossCheck) proves the same conflict on the same conditions: a natural person, a citizen of BiH, who founds a bank and whose documents čl. 13 st. 2 asks for, without a passport, no citizenship procedure and no law that prescribes the copy. Both read 'odnosno' at its widest (either copy will do) and found on their own that only the founder without a passport gives a conflict of the two norms alone, and that for a founder with a passport the travel documents law closes the way out. Differences, none of which changes the result: (1) the cross-check keeps separate whether a law prescribes the copy of the identity card and of the passport; here it is one condition. (2) The cross-check also proves that with a passport the identity card law alone would not collide with the decision (no_collision_with_passport_alone), so for that founder the defect needs all three norms. (3) The cross-check leaves the pair unsettled for the difference of rank, this module for the difference of legal order; both hold. (4) The cross-check proves the reading of 'i kada je to zakonom propisano' that forbids less; this module proves both.",
     "found_in": "MH-951",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1699",
-      "theorem": "BihLaw.Findings.Bih1699.conflict"
+      "theorem": "BihLaw.Findings.Bih1699.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1699CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1699CrossCheck.conflict",
+        "issue": "MH-1511"
+      }
     }
   },
   {

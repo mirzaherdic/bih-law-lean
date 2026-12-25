@@ -2018,10 +2018,14 @@ import BihLaw.Findings.Bih1690
 import BihLaw.Findings.Bih1690CrossCheck
 import BihLaw.Findings.Bih1694
 import BihLaw.Findings.Bih1695
+import BihLaw.Findings.Bih1695CrossCheck
 import BihLaw.Findings.Bih1696
 import BihLaw.Findings.Bih1697
+import BihLaw.Findings.Bih1697CrossCheck
 import BihLaw.Findings.Bih1698
+import BihLaw.Findings.Bih1698CrossCheck
 import BihLaw.Findings.Bih1699
+import BihLaw.Findings.Bih1699CrossCheck
 import BihLaw.Findings.Bih1700
 import BihLaw.Findings.Bih1701
 import BihLaw.Findings.Bih1701CrossCheck

@@ -3,7 +3,7 @@
   "title": "Copy of the founder's identity card with a request for a banking licence: may be asked for only in citizenship revision or where a law prescribes it (state Zakon o ličnoj karti čl. 3 st. 7) vs required by a decision of the FBiH Banking Agency (Odluka o uslovima i postupku za izdavanje dozvole za rad banke čl. 13 st. 3 tač. a)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Kopija putne isprave može se tražiti samo u postupku revizije državljanstva, prestanka državljanstva i u drugim slučajevima kada je to izričito zakonom propisano."
     }
   ],
-  "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'; without the prescribed documents the Agency refuses the licence (decision čl. 14 st. 1 tač. a). The state law lets a citizen be asked for a copy of the identity card only in proceedings on revision or cessation of citizenship and where a law prescribes it. The proof takes a founder without a passport, for whom only the copy of the identity card will do. For a founder with a passport the state law on travel documents (čl. 2 st. 3) limits its copy in the same way, so no demand is lawful under all three (no_way_out_with_passport). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the FBiH law on banks lets the Agency prescribe the documents (čl. 10 st. 3) but, like the law on the Agency, names no identity card; the copy prescribed by the state law on money laundering (čl. 15 st. 14) is taken by obliged entities from their clients. For a foreign founder the identity card law does not apply. The decision is read in the Agency's own PDF, not the gazette page. The kind was changed from permission_conflict: both norms bind the Agency. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249.",
+  "explanation": "A citizen of BiH founds a bank and must enclose a certified copy of the identity card 'odnosno pasoša'; without the prescribed documents the Agency refuses the licence (decision čl. 14 st. 1 tač. a). The state law lets a citizen be asked for a copy of the identity card only in proceedings on revision or cessation of citizenship and where a law prescribes it. The proof takes a founder without a passport, for whom only the copy of the identity card will do. For a founder with a passport the state law on travel documents (čl. 2 st. 3) limits its copy in the same way, so no demand is lawful under all three (no_way_out_with_passport). The words 'i kada je to zakonom propisano' can add a second case (as in the parallel čl. 2 st. 3 of the travel documents law) or a further condition; the proof holds on both. No law prescribes the copy: the FBiH law on banks lets the Agency prescribe the documents (čl. 10 st. 3) but, like the law on the Agency, names no identity card; the copy prescribed by the state law on money laundering (čl. 15 st. 14) is taken by obliged entities from their clients. For a foreign founder the identity card law does not apply. The decision is read in the Agency's own PDF, not the gazette page. The kind was changed from permission_conflict: both norms bind the Agency. Text: the corpus text of the law; paragraphs are counted by position. Found in MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md); formalized in MH-1249. Cross-check (MH-1511): a second formalization written before this module was opened (BihLaw.Findings.Bih1699CrossCheck) proves the same conflict on the same conditions: a natural person, a citizen of BiH, who founds a bank and whose documents čl. 13 st. 2 asks for, without a passport, no citizenship procedure and no law that prescribes the copy. Both read 'odnosno' at its widest (either copy will do) and found on their own that only the founder without a passport gives a conflict of the two norms alone, and that for a founder with a passport the travel documents law closes the way out. Differences, none of which changes the result: (1) the cross-check keeps separate whether a law prescribes the copy of the identity card and of the passport; here it is one condition. (2) The cross-check also proves that with a passport the identity card law alone would not collide with the decision (no_collision_with_passport_alone), so for that founder the defect needs all three norms. (3) The cross-check leaves the pair unsettled for the difference of rank, this module for the difference of legal order; both hold. (4) The cross-check proves the reading of 'i kada je to zakonom propisano' that forbids less; this module proves both.",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1699",
-    "theorem": "BihLaw.Findings.Bih1699.conflict"
+    "theorem": "BihLaw.Findings.Bih1699.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1699CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1699CrossCheck.conflict",
+      "issue": "MH-1511"
+    }
   }
 }
