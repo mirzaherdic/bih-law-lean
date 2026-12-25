@@ -2,7 +2,7 @@
  "title": "Zakon o matičnim knjigama",
  "jurisdiction": "fbih",
  "rank": "law",
- "gazette": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
+ "gazette": "Službene novine Federacije BiH 37/12, 80/14, 96/16 (presuda Ustavnog suda FBiH U-8/16)",
  "source_urls": [
   "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
   "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/41.htm",
@@ -16,7 +16,7 @@
   "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 37/12 (3. 5. 2012), in force on the eighth day after publication (čl. 85), as amended by 80/14 (1. 10. 2014), in force on the day after publication. On its entry into force the Zakon o matičnim knjigama, Službeni list RBiH 20/92 and 13/94, stopped applying in the Federation (čl. 84).",
   "Text: the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html and 2014/zakoni/41.htm, Bosnian; scripts/corpus/fbih_register.py), its copies of the acts as published, not gazette pages. The Croatian pages were not used. Consolidated here: 80/14 applied by amend.py from scripts/corpus/amendments/fbih-zakon-o-maticnim-knjigama.json. No official consolidated text was found, though čl. 83c empowers two committees of the Parliament to establish one.",
   "The act lists of Službene novine FBiH 2011–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-22, MH-890) list the Ukaz proclaiming this law (37/12) and the one proclaiming the amendments (80/14) and no other amending law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The bylaws of čl. 79 (from 63/12 on) are not in the corpus.",
-  "Čl. 72a (added by 80/14 čl. 24: pay of registrars raised by 10 % to 20 %) no longer applies (MH-1152). The Constitutional Court of FBiH found, unit by unit, that it breached the right to local self-government. Judgments read, on the Court's pages in the Internet Archive's copies, 2026-12-24: U-1/17 Jajce, U-3/17 Banovići, U-19/17 Bosanska Krupa, U-22/17 Srebrenik, U-24/17 Vogošća, U-13/17 Velika Kladuša (2017); U-1/18 Novi Travnik, U-44/17 Doboj Jug (2018); U-5/18 Olovo, U-27/18 Zenica, U-34/18 Sanski Most, U-6/19 Tuzla, U-25/19 Kladanj (2019); U-45/19 Ključ (2020). The first, U-8/16 of 25 October 2016 (96/16), is known only as they cite it. Each operative part names one unit, but the Court says what follows (U-29/18 of 5 May 2020, 37/20; U-12/24): 'kada se utvrdi povreda prava na lokalnu samoupravu, bez obzira na to da li u odnosu na jednu ili više jedinica lokalne samouprave, pravna posljedica takve odluke je da se isti propis ne može primjenjivati na teritoriji svih jedinica lokalne samouprave' (čl. IV.C.3.12 b) of the FBiH Constitution). The article is therefore emptied here, by U-27/18 (40/19 of 12 June 2019), the judgment with a known page and issue whose operative part is in amending_acts.jsonl; it stopped applying no later than that day, and on the Court's reading with 96/16 (7 December 2016). Parliament has not deleted it. Čl. 83b, on when čl. 72a starts to apply, stays as published.",
+  "Čl. 72a (added by 80/14 čl. 24: pay of registrars raised by 10 % to 20 %) no longer applies (MH-1152). The Constitutional Court of FBiH found, unit by unit, that it breached the right to local self-government. The first is U-8/16 of 25 October 2016 on the request of Maglaj, published in 96/16 of 7 December 2016; its text was read in Službene novine Općine Maglaj 7/16 of 6 December 2016, pp. 314 ff. (MH-1480), and its operative part is in amending_acts.jsonl. Also read: U-33/16 Tešanj (22 March 2017, 40/17; the Parliament's copy, MH-1480) and, on the Court's pages in the Internet Archive's copies (2026-12-24), U-1/17 Jajce, U-3/17 Banovići, U-19/17 Bosanska Krupa, U-22/17 Srebrenik, U-24/17 Vogošća, U-13/17 Velika Kladuša (2017); U-1/18 Novi Travnik, U-44/17 Doboj Jug (2018); U-5/18 Olovo, U-27/18 Zenica (40/19), U-34/18 Sanski Most, U-6/19 Tuzla, U-25/19 Kladanj (2019); U-45/19 Ključ (2020). Each operative part names one unit, but the Court says what follows (U-29/18 of 5 May 2020, 37/20; U-12/24): 'kada se utvrdi povreda prava na lokalnu samoupravu, bez obzira na to da li u odnosu na jednu ili više jedinica lokalne samouprave, pravna posljedica takve odluke je da se isti propis ne može primjenjivati na teritoriji svih jedinica lokalne samouprave' (čl. IV.C.3.12 b) of the FBiH Constitution). The article is therefore emptied here by the first judgment, U-8/16, from its publication in 96/16 on 7 December 2016. For the other municipalities that day rests on the Court's later reading; U-8/16 itself names Maglaj only. Parliament has not deleted it. Čl. 83b, on when čl. 72a starts to apply, stays as published.",
   "The paragraphs are printed without numbers and are cited by position, as the law itself does.",
   "80/14 čl. 14 numbers the old čl. 42 as four paragraphs: 'stav 3.' has the word 'stavu 1.' in its fifth row, and st. 4 is the exception for changes the registrar learns of. The register's page breaks st. 3 into three lines, joined here. After the insertion of st. 2 and 3 the old st. 2 stays as st. 4, so st. 3 and st. 4 both say how the facts are established.",
   "80/14 čl. 16 does not name the article it adds two paragraphs to ('Iza stava 2. dodaju se novi st. 3. i 4.'); it is čl. 50, whose st. 2 is on establishing identity, and the same article then adds čl. 50a after čl. 50.",
@@ -56,32 +56,33 @@
     "provisions": [
      "čl. 72a"
     ],
-    "by": "40/19",
+    "by": "96/16",
     "published": {
-     "issue": "40/19",
-     "date": "2019-06-12",
-     "source": "act list of Službene novine FBiH 40/19 on sluzbenilist.ba (gazette_toc.py)"
+     "issue": "96/16",
+     "date": "2016-12-07",
+     "source": "act list of Službene novine FBiH 96/16 on sluzbenilist.ba (gazette_toc.py)"
     },
     "in_force": {
-     "date": "2019-06-12",
+     "date": "2016-12-07",
      "evidence": "gazette",
      "source": "the day the judgment was published; a provision found contrary to the right to local self-government is not applied from that day (FBiH Constitution čl. IV.C.3.12 b))"
     },
     "applies_from": {
-     "unknown": "the article stopped applying no later than 12 June 2019 (40/19); on the Court's reading (U-29/18, U-12/24) already with the first judgment on it, U-8/16 (96/16, 7 December 2016), which was not read",
-     "decided_by": "the operative part of U-8/16 in Službene novine FBiH 96/16"
+     "date": "2016-12-07",
+     "evidence": "gazette",
+     "source": "the day the judgment was published; a provision found contrary to the right to local self-government is not applied from that day (FBiH Constitution čl. IV.C.3.12 b))"
     },
-    "note": "The day from which čl. 72a is not applied, not a new wording."
+    "note": "The day from which čl. 72a is not applied, not a new wording. U-8/16 names Maglaj; for all other units the day rests on the Court's reading in U-29/18 and U-12/24."
    }
   ],
   "note": "The paragraphs written by 80/14 (in force on the day after its publication, 1 October 2014) are not listed.",
-  "issue": "MH-1152"
+  "issue": "MH-1480"
  },
  "repealed": {
   "čl. 72a": {
-   "by": "40/19 (Ustavni sud FBiH U-27/18)",
+   "by": "96/16 (Ustavni sud FBiH U-8/16)",
    "kind": "act",
-   "footnote": "Utvrđuje se da je članom 72a. Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14) povrijeđeno pravo na lokalnu samoupravu Grada Zenica."
+   "footnote": "Utvrđuje se da je članom 72.a Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14), povrijeđeno pravo na lokalnu samoupravu Opštine Maglaj."
   }
  },
  "paragraphs_by_position": true

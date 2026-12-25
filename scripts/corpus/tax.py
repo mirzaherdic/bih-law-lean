@@ -704,6 +704,10 @@ FBIH_ADMIN_NOTES = [
     "and 2 are printed on one line; split, as 40/10 čl. 39 replaces st. 2 and 3 and renumbers st. 4. The page breaks "
     "lines inside sentences (<br>); those are joined (listed below). Deleted articles ('Član 77. briše se', 40/10; "
     "'Čl. 90. do 93. brišu se', 44/22) are entries '(brisano)'. The signatures after čl. 99 are left out.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-14/10 of 9. 3. 2011 (29/11) reviewed čl. 50 and "
+    "čl. 16 of an amending law; 27/12 čl. 8 has since replaced čl. 50, so no provision changed. The judgment "
+    "itself was not read; it is known from the Court's own list of judgments not carried out (letter S-16-1/20 "
+    "of 25. 2. 2020, parlamentfbih.gov.ba, 'odg_aner_5_sjednica.pdf').",
 ]
 
 FBIH_CONTRIBUTIONS_NOTES = [
@@ -876,6 +880,10 @@ FBIH_ACTS = {
             "the line of st. 5; put on its own line.",
             "Kept as published: čl. 51a '31. decembra.2008. godine', 'rigistrovane'; čl. 23 st. 1 'proizvodu/ ima' "
             "(as in 65/13).",
+            "Constitutional Court of FBiH (MH-1480, read 2026-12-25): seven judgments of 18. 3. 2015 on requests "
+            "of courts (U-21/14, U-22/14, U-23/14, U-25/14, U-26/14, U-27/14, U-28/14; Službene novine "
+            "Bosansko-podrinjskog kantona Goražde 4/15) found čl. 10 st. 2 to 4, 48 and 49 in conformity and "
+            "rejected the rest as decided by U-12/14 of 9. 12. 2014; no provision changed.",
             FBIH_CHECKED,
         ],
     },

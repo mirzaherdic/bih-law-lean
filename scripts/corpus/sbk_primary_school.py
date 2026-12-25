@@ -242,6 +242,11 @@ NOTES = [
     "registers of 2016 and 2020–2025 and the issues of 2013–2019 and 2026 to 13/26 hold no act amending the law, and acts "
     "to 5/26 and 6/26 cite it as '11/01, 17/04'. The issues of 2002–2012 are not posted; later citations show no act of "
     "those years but 17/04.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-4/11 of 27. 3. 2012 (38/12; Službene novine SBK "
+    "8/12) decided on Travnik's right to local self-government 'u vezi povrede odredaba člana 87. stav 3.', the "
+    "paragraph on pupils' transport costs. That names a breach of the paragraph, not a breach by it; the text is "
+    "unchanged. The judgment itself was not read; it is known from the Court's own list of judgments not carried "
+    "out (letter S-16-1/20 of 25. 2. 2020, parlamentfbih.gov.ba, 'odg_aner_5_sjednica.pdf').",
 ]
 
 

@@ -66,7 +66,8 @@ import amendment  # noqa: E402
 import run as lint  # noqa: E402
 import validity  # noqa: E402
 
-GAZETTE_NO = re.compile(r"\b\d{1,3}/\d{2}\b")
+# A gazette issue "96/16"; the case number of a judgment, "U-8/16", is none.
+GAZETTE_NO = re.compile(r"(?<![A-Za-z]-)\b\d{1,3}/\d{2}\b")
 PROVISION = re.compile(r"^(čl\. [0-9]+[a-zа-ш]?)(?: st\. ([0-9]+))?(?: (?:tač|al)\. ([^ ]+))?")
 LEDGER = "documentation/ledger/ledger.jsonl"
 LEAN_DIR = ROOT / "BihLaw" / "Maintenance"

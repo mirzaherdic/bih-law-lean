@@ -106,6 +106,14 @@ ACTS = {
             "Kept as printed: 'obrazcu' (čl. 6), 'predsjednici Federacije' (čl. 11), numbered single paragraphs (čl. 17). Čl. 6 st. 4 to 6 cite paragraphs without brackets.",
             "Čl. 7 st. 1 still names 'osnovno osiguranje', which 103/21 čl. 2 deleted from čl. 2 st. 5. Čl. 1 item c) names the earlier law on demobilised veterans (61/06, 27/08, 32/08), "
             "which a law in 9/10 ended; the law 54/19 is not named.",
+            "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-33/11 of 21. 2. 2012 (Službene novine "
+            "Zeničko-dobojskog kantona 4/12) found čl. 7 st. 9 of 82/09 in conformity. U-7/12 of 20. 11. "
+            "2012 struck the words 'ili su izdata u upravnom postupku samo na osnovu izjava svjedoka …' of čl. "
+            "9, and U-17/12 (24/13) the second sentence of čl. 5 st. 2 on statements of the party and other "
+            "persons and the words of čl. 7 st. 2 and 3 on deciding without summoning the holder of the right; "
+            "103/21 čl. 3 to 5 has since deleted them, so no provision changed. U-7/12 and U-17/12 themselves "
+            "were not read; they are known from the Court's own list of judgments not carried out (letter "
+            "S-16-1/20 of 25. 2. 2020, parlamentfbih.gov.ba, 'odg_aner_5_sjednica.pdf').",
         ],
     },
 }

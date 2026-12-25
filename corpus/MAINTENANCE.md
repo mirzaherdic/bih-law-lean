@@ -78,20 +78,38 @@ since deleted čl. 116. Citations '51/24 – O.U.S.' of that law mean the state 
 and no decision of a U case after 20 November 2026 is listed. Its ruling of 2 July 2026 on the execution of U-7/24 is a scan without
 a text layer and was not read.
 
-**Could not be read.** No archived copy exists of the following, and the gazette prints them only for subscribers:
+**Could not be read** on the Court's pages: most judgments of 2011 to 2016, and 122 numbers other pages cite. MH-1480 (next section) read part of
+them elsewhere. pid 669 and 912: the archive kept only the site's bot check.
 
-- **Most judgments of 2011 to 2016.** The gazette's act lists show 136 'PRESUDU' of the Court in those years; 12 were read. For
-  1997–2010 and 2017–2026 the numbers nearly agree (about 340 listed, 299 read).
-- **122 numbers other pages cite**, with date and gazette number as cited: `documentation/maintenance/mh-1152-not-read.tsv` (a few are
-  another court's). In the citing passages most concern municipal fees, the fire protection law or čl. 72a. First to look for:
-  **U-8/16** (96/16), the first on čl. 72a, which fixes the day it stopped applying (`unknown` in `validity`), and
-  **U-24/98, U-25/98, U-29/98** (3/99, 5/99), **U-12/99** (48/00) and **U-13/99** (15/00), on the names 'županija' and
-  'bošnjački jezik' in cantonal constitutions and laws.
-- pid 669 and 912: the archive kept only the site's bot check.
+## Judgments the Court's pages do not have (MH-1480, 2026-12-25)
 
-For the next round (MH-1480): the archive answers one request about every five seconds and refuses faster ones for minutes; ask for the raw copy
+**Where they were found.** The Court's site still does not answer and the Internet Archive has no new page of it. But a judgment on a canton's or
+municipality's act, or on a federal law that a court or municipality asked about, is also printed in the gazettes of cantons and municipalities.
+Read and searched: every free issue with a text layer of the gazettes of Zenica-Doboj, Tuzla, Bosansko-podrinjski, Posavina, Srednja Bosna and
+Maglaj, the archived issues of Una-Sana of 2010 to 2016, the Parliament's sitting papers, and ministries' archived files. 61 judgments and rulings of 1998 to 2018 and an opinion of October 2026 that
+MH-1152 had not read, with address, operative part and act: `documentation/maintenance/mh-1480-judgments.tsv`.
+
+**Applied.** U-8/16 (Maglaj, 25 October 2016; 96/16 of 7 December 2016) is the first judgment on čl. 72a of the Zakon o matičnim knjigama. The article
+now ends with it, not with U-27/18 (40/19), and `applies_from` in `validity` is known: 7 December 2016. The gazette page itself was not read: the text is
+that of Službene novine Općine Maglaj 7/16, the issue number that of the Court's later citations, the date that of the act list. The paragraphs are the
+same as before (`documentation/maintenance/mh-1480.md`), so ledger entries stay.
+
+**Noted in `meta.json`, text unchanged** (14 acts). Where a judgment struck words of a law in `corpus/`, a later amendment had already changed them
+(health care čl. 53, tax administration čl. 50, the veterans' laws, fire protection čl. 114). The other judgments concern municipal decisions,
+collective agreements, or laws that are replaced or not ingested.
+
+**Still not read:** 112 numbers, `documentation/maintenance/mh-1152-not-read.tsv`. The Court's list of judgments not carried out (2011 to 2019; address in
+`corpus/sources/fbih.md`) names the subject of 20 of them: last column. First to look for: **U-24/98, U-29/98** (3/99), **U-12/99** (48/00) and **U-13/99**
+(15/00), on the name 'županija' and other features of cantons; the state court refused the appeal against U-12/99 (42/01, p. 885). U-25/98 is read: it found
+the names 'županija' and 'župan' in the Constitution of the Posavina canton (not ingested) not in conformity.
+
+**Not searched:** scans without text (Zenica-Doboj 1998 and 1999; Una-Sana 1998 to 2000, 1/13, 9/14, 14/15), Travnik (bot check), and the gazettes of Sarajevo, Hercegovina-Neretva,
+Zapadnohercegovački and Kanton 10 (no free archive found).
+
+For the next round: the archive answers one request about every five to ten seconds and refuses parallel ones for minutes; ask for the raw copy
 (`https://web.archive.org/web/<time>id_/<address>`), and list the addresses first with its CDX index. The Court's page numbers
-rise with time; the newest read is pid=1041.
+rise with time; the newest read is pid=1041. In a cantonal gazette the judgment's own number stands under the signature, after the reasoning;
+numbers at the top of the text are often citations.
 
 ## Brčko Statute, Amendment I (MH-1153, 2026-12-24)
 
@@ -150,7 +168,7 @@ reading on 16 December 2026: MH-1153 (applied, above).
 
 Not checked, for the next round:
 
-- **Judgments of the Constitutional Court of FBiH** on other ingested acts: done in MH-1152 (above), except those it could not read: MH-1480.
+- **Judgments of the Constitutional Court of FBiH** on other ingested acts: done in MH-1152 and MH-1480 (above), except those listed there as not read: MH-1822.
 - Issues whose page lists no act and whose PDF is not free. BiH: 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61,
   80/25; 1, 5/26, and those of the earlier rounds. RS: 74, 104/24. Treaties: 9/02, 6/03, 1, 3, 4/13, 9/22.
 - Amending acts known and still without a free text: RS 103/25 (two price lists) and the correction 55/09 of the

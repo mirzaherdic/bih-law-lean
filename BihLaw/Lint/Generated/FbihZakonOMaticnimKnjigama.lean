@@ -10,7 +10,7 @@ namespace BihLaw.Lint.Generated.FbihZakonOMaticnimKnjigama
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00191 (ref_to_deleted, probable): čl. 83b cites čl. 72a. fbih/zakon-o-maticnim-knjigama čl. 72a was repealed by 40/19 (Ustavni sud FBiH U-27/18), which reads 'Utvrđuje se da je članom 72a. Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14) povrijeđeno pravo na lokalnu samoupravu Grada Zenica.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+/-- LINT-00191 (ref_to_deleted, probable): čl. 83b cites čl. 72a. fbih/zakon-o-maticnim-knjigama čl. 72a was repealed by 96/16 (Ustavni sud FBiH U-8/16), which reads 'Utvrđuje se da je članom 72.a Zakona o matičnim knjigama („Službene novine Federacije BiH“, br.: 37/12 i 80/14), povrijeđeno pravo na lokalnu samoupravu Opštine Maglaj.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
 theorem lint_00191 : RefToDeleted Facts.FbihZakonOMaticnimKnjigama.act
     { act := "fbih/zakon-o-maticnim-knjigama", article := "čl. 83b",
       quote := "člana 72.a ovog zakona",

@@ -139,6 +139,10 @@ NOTES = {
         "force on the eighth day after its publication (čl. 121).",
         "Kept as printed: the two-letter items of čl. 3 st. (1) run 'ah)', 'aj)' (no 'ai)'); čl. 42 st. (1) and čl. 52 "
         "st. (4) end in '(CIPS).' and '(1).' printed on a line of their own (rejoined).",
+        "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-65/14 of 24. 2. 2015 (26/15; Službene novine "
+        "Zeničko-dobojskog kantona 3/15) found that the canton breached Usora's right to local self-government "
+        "by not transferring to it powers in primary and secondary education, and gave three months to do so. It "
+        "was given under the law this one replaced (5/04, 20/07) and strikes no provision.",
     ],
     "zakon-o-srednjoj-skoli": [
         "The law enters into force on the eighth day after its publication (čl. 177).",
@@ -146,6 +150,10 @@ NOTES = {
         "last clause of čl. 141 st. (2) printed again as st. (3). The issue's text layer gives every printed line as a "
         "line of its own; items 'ab)' … and 'a.' … each on its line, and lines that start with a number continuing a "
         "citation ('člana' / '140. stav (2)'), are rejoined as printed (zdk_education.broken).",
+        "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-65/14 of 24. 2. 2015 (26/15; Službene novine "
+        "Zeničko-dobojskog kantona 3/15) found that the canton breached Usora's right to local self-government "
+        "by not transferring to it powers in primary and secondary education, and gave three months to do so. It "
+        "was given under the law this one replaced (5/04, 20/07) and strikes no provision.",
     ],
     "zakon-o-visokom-obrazovanju": [
         "Paragraph numbers: 12/22 prints the paragraph numbers of the law, '(1)' to '(9)', as small pictures (a "

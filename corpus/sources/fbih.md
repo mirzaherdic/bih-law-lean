@@ -283,7 +283,9 @@ Recipe: `scripts/corpus/administrative_fees.py --act fbih`; URLs and text fixes 
 | Text | Where | Use |
 |---|---|---|
 | Judgments, rulings and opinions of the Court, 1997 to September 2026 | `https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=N` (Croatian `hr/…l=hr`); before 2010 `http://www.ustavnisudfbih.ba/bos/odluke/odluke/uN_YY.htm`. The site does not answer; the Internet Archive's copies, 487 pages, read 2026-12-24 | operative parts matched against the corpus; table `documentation/maintenance/mh-1152-judgments.tsv` |
-| U-27/18 Zenica (40/19), Zakon o matičnim knjigama čl. 72a | the same | **Applied** (`scripts/corpus/fbih_registers.py`) |
+| U-8/16 Maglaj (25. 10. 2016, 96/16 of 7. 12. 2016), Zakon o matičnim knjigama čl. 72a | Službene novine Općine Maglaj 7/16, `https://www.maglaj.ba/slike2/sl_novine/sl_novine_7_16.pdf`, pp. 314 ff., read 2026-12-25 (MH-1480) | **Applied** (`scripts/corpus/fbih_registers.py`); until then U-27/18 Zenica (40/19) stood in its place |
+| 61 judgments and rulings of 1998 to 2018 and one opinion of 2026 the Court's pages do not have | gazettes of cantons and of Maglaj, papers of the Parliament of FBiH, ministries' copies in the Internet Archive; address of each in `documentation/maintenance/mh-1480-judgments.tsv` (MH-1480) | matched against the corpus; only U-8/16 changed a text |
+| The Court's list of its judgments not carried out, 2011 to 2019 (letter S-16-1/20 of 25. 2. 2020) | `https://parlamentfbih.gov.ba/v2/userfiles/file/delegatski_odgovori_2020/odg_aner_5_sjednica.pdf` (scan with a poor text layer) | names the subject of judgments not read: `mh-1152-not-read.tsv`, last column |
 | U-48/17 (56/18), constitutions of the Hercegovačko-neretvanski and Zapadnohercegovački kanton (and of the Posavski, not ingested) | the same, pid=545 | **Applied** (`scripts/corpus/hnk_government_constitution.py`, `attorney_appointments.py`) |
 | Judgments published in Službene novine FBiH, most of 2011–2016 | text for subscribers only (sluzbenilist.ba); act lists print 'PRESUDU' without number or law | **Not read**: `corpus/MAINTENANCE.md`, `documentation/maintenance/mh-1152-not-read.tsv` |
 

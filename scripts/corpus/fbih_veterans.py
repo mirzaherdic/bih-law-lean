@@ -103,6 +103,11 @@ NOTES = [
     "9/10 čl. 6 (census, spent), 60/24 čl. 3 and 6/26 čl. 4 (application dates above).",
     "The base of the benefits (čl. 12 st. 2, 910,00 KM from 15. 4. 2022) is adjusted by decisions of the Government of the Federation (čl. 57 st. 3); the amount in force "
     "is in those decisions, not here.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-8/13 of 1. 10. 2013 (95/13) reviewed čl. 1 of an "
+    "amending law and čl. 43 and 45; 90/17 has since replaced both articles and deleted the income census (čl. "
+    "8a, 19a), so no provision changed. The judgment itself was not read; it is known from the Court's own list "
+    "of judgments not carried out (letter S-16-1/20 of 25. 2. 2020, parlamentfbih.gov.ba, "
+    "'odg_aner_5_sjednica.pdf').",
 ]
 ACT = {
     "slug": SLUG, "jurisdiction": "fbih", "rank": "law",

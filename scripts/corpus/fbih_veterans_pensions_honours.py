@@ -90,6 +90,10 @@ ACTS = {
             "References the amendments left behind or that miss as printed: čl. 10 st. 2 and 3 name 'člana 1. stav (1)' and 'člana 1. stav (2)' (čl. 1 has one paragraph; the beneficiaries are in čl. 3); čl. 11 st. 5 and 6 name "
             "'člana 2. ovog zakona' for the restored amount, which is čl. 2 of 90/17 (here čl. 10); čl. 6 st. 5 names čl. 5 st. 3 of the law on holders of war honours, st. 6 since 29/22, and gives that law a short title.",
             "Kept as printed: 'Sužbene' (čl. 6), 'učestovanju' (čl. 4 item 3, 6/26), 'ispaćuje' (čl. 16), 'Bosni i Hercegovini' (čl. 16 st. 7), 'poduvjetima' (čl. 24), the repeated title of the decree on police ranks (čl. 15 st. 2).",
+            "Constitutional Court of FBiH (the Court's pages in the Internet Archive's copies; MH-1152, "
+            "MH-1480): U-29/13 of 29. 1. 2014 (23/14, pid=313) found čl. 1 to 7, 11, 12, 16, 23 and 27 of 41/13 "
+            "in conformity and čl. 15 st. 1 not; 90/17 has since changed čl. 15. U-2/22 of 14. 2. 2023 (pid=799) "
+            "found čl. 8 in conformity; 6/26 has since deleted it. No provision changed.",
         ],
     },
     "honours": {
@@ -129,6 +133,11 @@ ACTS = {
             "Until 31. 12. 2025 čl. 13 st. 1 gave a 'puna starosna penzija' and no lowest amount (29/22). The base of čl. 5 st. 2 (730,00 KM) is adjusted by decisions of the Government (čl. 5 st. 3 and 4), and čl. 14a applies a "
             "coefficient: the amounts in force are in those decisions, not here.",
             "Kept as printed: 'janurara' (čl. 23), 'ostvarivanjm' (čl. 18), 'Fedracije' was in čl. 13 before 29/22, 'Medalja pobjeda' (čl. 5; čl. 2 has 'pobjede'), 'hrvatskoga trolista', 'oslobodilačkoga rata' (čl. 5).",
+            "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-11/12 of 7. 11. 2012 (14/13) reviewed "
+            "čl. 1 of an amending law, by its date 9/10 čl. 1, which inserted čl. 5a (the income census); 90/17 "
+            "has since deleted čl. 5a, so no provision changed. The judgment itself was not read; it is known "
+            "from the Court's own list of judgments not carried out (letter S-16-1/20 of 25. 2. 2020, "
+            "parlamentfbih.gov.ba, 'odg_aner_5_sjednica.pdf').",
         ],
     },
 }

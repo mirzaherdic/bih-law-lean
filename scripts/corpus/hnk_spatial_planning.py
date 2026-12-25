@@ -177,6 +177,11 @@ NOTES = [
     "Constitutional Court of the Federation published only in Službene novine FBiH.",
     "Constitutional Court of FBiH (MH-1152; the Court's pages in the Internet Archive's copies, read 2026-12-24): "
     "U-21/18 of 24. 9. 2019 (pid=625) refused the request of Jablanica on čl. 51 st. 1; no provision changed.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-16/11 of 8. 11. 2011 (86/11; Narodne novine HNK "
+    "8/11) decided on Čitluk's right to local self-government in connection with the adoption of the spatial "
+    "planning law; what it says of single articles is not known. The judgment itself was not read; it is known "
+    "from the Court's own list of judgments not carried out (letter S-16-1/20 of 25. 2. 2020, "
+    "parlamentfbih.gov.ba, 'odg_aner_5_sjednica.pdf').",
 ]
 
 

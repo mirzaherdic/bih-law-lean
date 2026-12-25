@@ -84,6 +84,9 @@ NOTES = [
     "were rejected as already decided (U-18/21, U-54/23). They concern the wording before 77/25, which replaced both articles. A "
     "request on čl. 113 (U-25/25, Ključ) was withdrawn, 17. 3. 2026. Read as listed in documentation/maintenance/mh-1152-judgments.tsv "
     "(operative parts, from the Internet Archive's copies of the Court's pages); the gazette texts were not read.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): two more judgments of the same series on čl. 114 "
+    "of 64/09, U-34/16 of 14. 6. 2017 (Službene novine Zeničko-dobojskog kantona 9/17) and U-66/17 of 27. 11. "
+    "2018 (Lukavac; Službene novine Tuzlanskog kantona 17/18); 77/25 has since replaced the article.",
 ]
 
 

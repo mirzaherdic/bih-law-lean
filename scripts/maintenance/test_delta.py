@@ -42,6 +42,10 @@ class Fixture(unittest.TestCase):
         cls.report = build()
         cls.d = act(cls.report)
 
+    def test_case_number_is_no_gazette_number(self):
+        text = "Službene novine Federacije BiH 37/12, 80/14, 96/16 (presuda Ustavnog suda FBiH U-8/16)"
+        self.assertEqual(delta.GAZETTE_NO.findall(text), ["37/12", "80/14", "96/16"])
+
     def test_edits_validated(self):
         self.assertEqual(self.d["mode"], "validated")
         self.assertEqual(self.d["amending_acts"], ["2/26", "3/26"])

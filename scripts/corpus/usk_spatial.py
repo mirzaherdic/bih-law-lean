@@ -115,6 +115,10 @@ NOTES: dict[str, list[str]] = {SLUG: [
     "it; later issues cite the act as '12/13, 3/16, 15/20, 10/22, 23/23, 7/24, 13/24 i 1/25' (25/25) or with the "
     "older lists. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were "
     "not searched.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-52/14 of 20. 1. 2016 (Službeni glasnik "
+    "Unsko-sanskog kantona 6/16) found that čl. 23 st. 1, 25 st. 1 and 2 and 49 st. 1 of the earlier "
+    "consolidated text (12/13), on who draws up planning documents, do not breach Velika Kladuša's right to "
+    "local self-government; no provision changed.",
 ]}
 
 

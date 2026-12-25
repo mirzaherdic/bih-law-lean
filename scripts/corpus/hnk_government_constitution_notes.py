@@ -98,6 +98,11 @@ ACTS = {
             "'dluku' (čl. 57), 'sudaija' (čl. 61), 'Općine je nadležne' (čl. 67) and 'županije' in the titles of chapter V.",
             "Amendment check (2026-12-24, MH-1326): the Assembly's yearly lists of acts 1998-2024 and its posts of 2020-2026 name no "
             "other amendment. Not checked: the gazette issues themselves (no free archive).",
+            "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-12/99 of 29. 3. 2000 (48/00) decided on "
+            "features of the canton, the name 'županija' among them, as the Court's judgment of 2026 in Službene "
+            "novine Bosansko-podrinjskog kantona Goražde 4/26 cites it. The Constitutional Court of BiH refused "
+            "the Assembly's appeal against it at its session of 4 and 5 May 2001 (Službene novine Federacije BiH "
+            "42/01, p. 885). U-12/99 itself was not read, so which articles it names is not known.",
         ],
     },
 }

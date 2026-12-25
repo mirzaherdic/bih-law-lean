@@ -258,6 +258,10 @@ FBIH_CARE_NOTES = [
     "page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, "
     "005.",
     "Kept as published: 'specijalizovnog' in the title of čl. 23.",
+    "Constitutional Court of FBiH (MH-1480, read 2026-12-25): U-12/12 of 16. 10. 2012 (102/12; read in Službene "
+    "novine Tuzlanskog kantona 14/2012) found that čl. 53 st. 5 of 46/10 breached Olovo's right to local "
+    "self-government: a municipality could not found a 'lječilište'. 75/13 čl. 1 added 'lječilišta' to st. 5, so "
+    "the text here is the cured one; no provision changed.",
 ]
 
 ACTS = {

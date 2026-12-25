@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1480 · 62 more judgments, rulings and opinions of the Constitutional Court of FBiH read in cantonal and municipal gazettes; čl. 72a of the registers law ends with U-8/16 on 7. 12. 2016; 112 numbers still unread (MH-1822)
 - 2026-12-25 · MH-1817 · USK decision on police coefficients and police collective agreement (both 13/24) ingested, 273 norms, compared with the police officials law, the FBiH police pay law, the Zakon o radu and the Zakon o štrajku: 5 candidates (BIH-2412 to 2416); certify MH-1826, follow-up MH-1827
 - 2026-12-25 · MH-1495 · Fee for the use of building land before U-64/17: čl. 63, 73–75 of 67/05 kept as an excerpt act (17 norms), compared with ten cantonal planning laws; 7 candidates (BIH-2433 to 2439); BIH-0930 has the note on čl. 63 and the judgment
 - 2026-12-25 · MH-1494 · Cantonal planning laws against the FBiH building land law, fees: BIH-2079, 2080, 2082, 2083, 2084 (amount set by a separate act vs in the consent) and BIH-2085, 2086, 2087 (fee money for environmental protection) proved; BIH-2081, 2088, 2089 stay candidates with the doubt written; two cross-checks filed
