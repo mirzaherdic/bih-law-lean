@@ -3,7 +3,7 @@
   "title": "Who decides whether an act of the Assembly of Hercegovačko-neretvanski kanton concerns a vital interest: the highest court of the canton (Ustav HNK čl. 37 st. 4, 5) vs the Constitutional Court of the Federation (Ustav Federacije BiH čl. V.7b st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly that must send the question on, and the courts. Witness: a law on schools (exclusive competence of the canton) on which the Croat club has invoked its vital interest and no majority in every club is reached: the cantonal Constitution has the cantonal court decide in an urgent procedure, without appeal; the federal one sends the question to the Constitutional Court, whose decision is final. In matters not exclusive to the canton čl. 37 st. 5 leaves an appeal to that Court, but still puts the cantonal court first. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the two could follow one another, but a decision of the cantonal court that settles the question leaves the Constitutional Court none, and the federal text knows no such step. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Constitutional Court (MH-1152): the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; read 2026-12-24, MH-1152) found čl. 37 st. 1 to 3 not in conformity with the FBiH Constitution, so the joint commission of st. 3 is gone, but st. 4, 5 and 6 in conformity; its reasons do not discuss čl. V.7b st. 2. The pair therefore stands on st. 4 and 5; certification must weigh (a) that the Court upheld them, and (b) that st. 4 and 5 start from the commission and from st. 1, which no longer apply, so that they may have no case left.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1821",
+    "theorem": "BihLaw.Findings.Bih1821.no_collision_today"
+  },
+  "rejected_reason": "No case left, proved in Lean (MH-1330): BihLaw.Findings.Bih1821.no_collision_today. Čl. 37 st. 4 and 5 take up the question that the joint commission of st. 3 left open, seven days after an invocation of st. 1. The Constitutional Court of FBiH found st. 1 to 3 not in conformity (U-48/17, Službene novine Federacije BiH 56/18) and they are not applied since 18 July 2018, so st. 1 cannot be invoked, no commission is formed and st. 4 and 5 govern no dispute; čl. V.7b st. 2 of the FBiH Constitution alone says who decides. The same judgment found st. 4 to 6 in conformity, as norms 'neutralnog karaktera'. Before that day the two did collide (collided_before). Read against its words, as sending every dispute over a vital interest to the cantonal court with no commission, st. 4 would still collide (collides_if_detached); that reading also goes against the finding of conformity and is not taken."
 }

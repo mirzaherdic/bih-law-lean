@@ -1990,6 +1990,10 @@ import BihLaw.Findings.Bih1814
 import BihLaw.Findings.Bih1815
 import BihLaw.Findings.Bih1816
 import BihLaw.Findings.Bih1817
+import BihLaw.Findings.Bih1819
+import BihLaw.Findings.Bih1821
+import BihLaw.Findings.Bih1822
+import BihLaw.Findings.Bih1823
 import BihLaw.Findings.Bih1824
 import BihLaw.Findings.Bih1825
 import BihLaw.Findings.Bih1826

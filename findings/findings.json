@@ -97871,9 +97871,13 @@
         "quote": "Kandidata za mjesto predsjednika Vlade imenuje predsjedavajući Skupštine Kantona uz konsultacije sa zamjenicima predsjedavajućeg."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 30 names one deputy but does not say 'samo'; (2) it does not say who decides which candidate presides, so only the number of offices is claimed. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330 for every Assembly with deputies of all three peoples; with two clubs only, nothing collides (no_collision_with_two_clubs). Reading: 'zamjenika predsjednika' is one deputy, as čl. 30 st. 2 and čl. 53 also name one president and one deputy; read as 'at least one' both texts can be met (no_collision_if_at_least_one). Čl. 30 does not say who decides which candidate presides, so only the number of offices is claimed. Čl. 30 was not before the Constitutional Court of FBiH in U-48/17 (56/18). Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1819",
+      "theorem": "BihLaw.Findings.Bih1819.conflict"
+    }
   },
   {
     "id": "BIH-1820",
@@ -97949,7 +97953,7 @@
     "title": "Who decides whether an act of the Assembly of Hercegovačko-neretvanski kanton concerns a vital interest: the highest court of the canton (Ustav HNK čl. 37 st. 4, 5) vs the Constitutional Court of the Federation (Ustav Federacije BiH čl. V.7b st. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -97982,14 +97986,19 @@
     ],
     "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly that must send the question on, and the courts. Witness: a law on schools (exclusive competence of the canton) on which the Croat club has invoked its vital interest and no majority in every club is reached: the cantonal Constitution has the cantonal court decide in an urgent procedure, without appeal; the federal one sends the question to the Constitutional Court, whose decision is final. In matters not exclusive to the canton čl. 37 st. 5 leaves an appeal to that Court, but still puts the cantonal court first. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the two could follow one another, but a decision of the cantonal court that settles the question leaves the Constitutional Court none, and the federal text knows no such step. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Constitutional Court (MH-1152): the judgment of the Constitutional Court of FBiH U-48/17 of 16 May 2018 (Službene novine Federacije BiH 56/18, 18 July 2018; read 2026-12-24, MH-1152) found čl. 37 st. 1 to 3 not in conformity with the FBiH Constitution, so the joint commission of st. 3 is gone, but st. 4, 5 and 6 in conformity; its reasons do not discuss čl. V.7b st. 2. The pair therefore stands on st. 4 and 5; certification must weigh (a) that the Court upheld them, and (b) that st. 4 and 5 start from the commission and from st. 1, which no longer apply, so that they may have no case left.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1821",
+      "theorem": "BihLaw.Findings.Bih1821.no_collision_today"
+    },
+    "rejected_reason": "No case left, proved in Lean (MH-1330): BihLaw.Findings.Bih1821.no_collision_today. Čl. 37 st. 4 and 5 take up the question that the joint commission of st. 3 left open, seven days after an invocation of st. 1. The Constitutional Court of FBiH found st. 1 to 3 not in conformity (U-48/17, Službene novine Federacije BiH 56/18) and they are not applied since 18 July 2018, so st. 1 cannot be invoked, no commission is formed and st. 4 and 5 govern no dispute; čl. V.7b st. 2 of the FBiH Constitution alone says who decides. The same judgment found st. 4 to 6 in conformity, as norms 'neutralnog karaktera'. Before that day the two did collide (collided_before). Read against its words, as sending every dispute over a vital interest to the cantonal court with no commission, st. 4 would still collide (collides_if_detached); that reading also goes against the finding of conformity and is not taken."
   },
   {
     "id": "BIH-1822",
     "title": "An act of the Assembly of Hercegovačko-neretvanski kanton blocked over a vital interest: adopted by the Government on the governor's proposal, or declared in force by the governor (Ustav HNK čl. 38 st. 1 to 3) vs not adopted and returned for a new procedure (Ustav Federacije BiH čl. V.7b st. 4)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -98022,7 +98031,12 @@
     ],
     "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the governor and the Government after a deadlock in the Assembly. Witness: the Constitutional Court finds that a proposed act concerns a vital interest and the needed majorities fail: under the federal Constitution the act counts as not adopted and goes back to its proposer; under čl. 38 the governor sends the proposal of that act to the Government, which must adopt it in seven days, and if it does not, the governor declares it in force, for up to 60 days (st. 2). Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 38 refers to the canton's own procedure (čl. 37), so the overlap needs the reading that an act the Assembly cannot adopt under that procedure is the same as one stopped under čl. V.7b; (2) the governor may change the text of the proposal ('utvrđuje … prijedlog tog propisa'), which meets the ban on the same text but not the rule that the act goes through a new procedure in the Assembly; (3) whether the office of governor is filled was not read. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1822",
+      "theorem": "BihLaw.Findings.Bih1822.no_collision_today"
+    },
+    "rejected_reason": "No case left, proved in Lean (MH-1330): BihLaw.Findings.Bih1822.no_collision_today. Čl. 38 applies when the Assembly cannot adopt an act 'po postupku iz člana 37. ovog Ustava'. The rule of adoption in that procedure is čl. 37 st. 1, which with st. 2 and 3 is not applied since 18 July 2018 (Constitutional Court of FBiH, U-48/17, Službene novine Federacije BiH 56/18). An act stopped under čl. V.7b of the FBiH Constitution was in another procedure: other persons invoke it, every club votes, and the Constitutional Court ends it by sending the act into a new procedure with another text, which is no inability of the Assembly. Nothing extends čl. 38 to that procedure. Before that day an act stuck in both procedures was under both (collided_before). If čl. 38 were read as referring to any procedure on vital interests, the two would collide (collides_if_transferred); its words name čl. 37, so that reading is not taken. Čl. 38 itself was not before the Court."
   },
   {
     "id": "BIH-1823",
@@ -98069,9 +98083,21 @@
         "quote": "Vlada donosi uredbe sa zakonskom snagom u skladu sa Ustavom Kantona."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Government and whoever counts the votes. Witness: the Assembly cannot act in an emergency and seven of twelve members of the Government vote for a decree with the force of law, five against: adopted under čl. V.9 f), not adopted under čl. 52 st. 4. Inside the canton there is no separate conflict: the Zakon o Vladi sends decrees with the force of law to the Constitution (čl. 16 st. 2). Whether a canton may give its Government such decrees at all is not claimed as a defect: čl. V.9 e) leaves the Government further powers set by the cantonal constitution. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) 'odluke' in čl. V.9 f) may mean the Government's ordinary decisions and not acts that stand in for a law; the words are 'sve odluke'; (2) the stricter majority may be defended as a safeguard for the constituent peoples, but the federal text sets no exception. The opinions the Government gives by consensus on the governor (čl. 43 st. 1, 2) raise the same question and are not claimed apart. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Government and whoever counts the votes. Witness: the Assembly cannot act in an emergency and seven of twelve members of the Government vote for a decree with the force of law, five against: adopted under čl. V.9 f), not adopted under čl. 52 st. 4. Inside the canton there is no separate conflict: the Zakon o Vladi sends decrees with the force of law to the Constitution (čl. 16 st. 2). Whether a canton may give its Government such decrees at all is not claimed as a defect: čl. V.9 e) leaves the Government further powers set by the cantonal constitution. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330, whether the two thirds are taken of all members or of the votes cast, which čl. 52 does not say. A second case: ten of twelve for, the only Serb member against (conflict_peoples). Readings: (1) 'sve odluke vlade' takes in these decrees: 'sve' leaves none out and čl. V.9 has no other rule for a decree; the Constitutional Court of FBiH calls the subject of čl. 52 'donošenje odluka Vlade u vanrednim okolnostima' (U-48/17, 56/18). Read as naming only the acts called 'odluka', nothing collides (no_collision_if_not_decisions). (2) The federal rule fixes the majority; read as a least majority both can be met (no_collision_if_least). (3) That judgment found the earlier čl. 52 st. 4 contrary to the federal Constitution because it left out the Serb members, and the canton then added them; it kept to the request before it and does not discuss čl. V.9, so it neither upholds nor strikes down the two thirds. The stricter majority may be defended as a safeguard for the constituent peoples, but the federal text sets no exception. The opinions the Government gives by consensus on the governor (čl. 43 st. 1, 2) raise the same question and are not claimed apart. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
     "found_in": "MH-1329",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1823",
+      "theorem": "BihLaw.Findings.Bih1823.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "u vanrednim okolnostima kad Skupština nije u stanju djelovati",
+        "article": "čl. 52 st. 1",
+        "decided_by": "the Government that adopts the decree, under review by the Constitutional Court of the Federation",
+        "why": "the Constitution does not say which circumstances are extraordinary or when the Assembly is unable to act"
+      }
+    ]
   },
   {
     "id": "BIH-1824",

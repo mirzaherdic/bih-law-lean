@@ -3,7 +3,7 @@
   "title": "An act of the Assembly of Hercegovačko-neretvanski kanton blocked over a vital interest: adopted by the Government on the governor's proposal, or declared in force by the governor (Ustav HNK čl. 38 st. 1 to 3) vs not adopted and returned for a new procedure (Ustav Federacije BiH čl. V.7b st. 4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the governor and the Government after a deadlock in the Assembly. Witness: the Constitutional Court finds that a proposed act concerns a vital interest and the needed majorities fail: under the federal Constitution the act counts as not adopted and goes back to its proposer; under čl. 38 the governor sends the proposal of that act to the Government, which must adopt it in seven days, and if it does not, the governor declares it in force, for up to 60 days (st. 2). Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 38 refers to the canton's own procedure (čl. 37), so the overlap needs the reading that an act the Assembly cannot adopt under that procedure is the same as one stopped under čl. V.7b; (2) the governor may change the text of the proposal ('utvrđuje … prijedlog tog propisa'), which meets the ban on the same text but not the rule that the act goes through a new procedure in the Assembly; (3) whether the office of governor is filled was not read. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
   "found_in": "MH-1329",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1822",
+    "theorem": "BihLaw.Findings.Bih1822.no_collision_today"
+  },
+  "rejected_reason": "No case left, proved in Lean (MH-1330): BihLaw.Findings.Bih1822.no_collision_today. Čl. 38 applies when the Assembly cannot adopt an act 'po postupku iz člana 37. ovog Ustava'. The rule of adoption in that procedure is čl. 37 st. 1, which with st. 2 and 3 is not applied since 18 July 2018 (Constitutional Court of FBiH, U-48/17, Službene novine Federacije BiH 56/18). An act stopped under čl. V.7b of the FBiH Constitution was in another procedure: other persons invoke it, every club votes, and the Constitutional Court ends it by sending the act into a new procedure with another text, which is no inability of the Assembly. Nothing extends čl. 38 to that procedure. Before that day an act stuck in both procedures was under both (collided_before). If čl. 38 were read as referring to any procedure on vital interests, the two would collide (collides_if_transferred); its words name čl. 37, so that reading is not taken. Čl. 38 itself was not before the Court."
 }

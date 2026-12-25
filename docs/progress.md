@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1330 · Hercegovačko-neretvanski kanton Constitution: BIH-1819 (leadership of the Assembly) and BIH-1823 (majority for decrees with the force of law) proved once; BIH-1821 and BIH-1822 rejected with a theorem (no case left since U-48/17); BIH-1820 was already rejected in MH-1152
 - 2026-12-25 · MH-1343 · Cross-check of BIH-1410 (Kanton Sarajevo police seniority increase, 0,6% vs federal 0,5%): second module proves the conflict only on one reading of 'usklađen', which the text leaves open; stays a candidate, like its twin BIH-1310
 - 2026-12-25 · MH-1684 · Norms of the Kanton 10 weapons law (7/26): 881 norms on all 93 articles, every paragraph and list item linked; ten more leads for MH-1680.
 - 2026-12-25 · MH-1341 · Cross-check certifies BIH-1433 and BIH-1434 (Kanton 10 police pay: floor of 70 % vs federal cap of 90 %; coefficient on a temporary assignment to a higher rank); BIH-1432 (started vs full years) stays a candidate on what 'usklađen' asks, as BIH-1310 (MH-1577)
