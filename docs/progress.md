@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1836 · Federal base for police salaries found: 425 KM in 2024 (agreement 8/24), 480 KM in 2025 and 540 KM in 2026 (budget execution laws 7/25, 6/26); four acts, 19 norms. The USK base of 2024 is above the 90% cap (BIH-2454, certify MH-1841); floor and cap did not collide in 2024 to 2026 (BIH-1742, 1745, 2410, 2412), the HNK decree exceeded the cap for every rank since February 2025 (BIH-1623); follow-ups MH-1842, MH-1843
 - 2026-12-25 · MH-1507 · Cross-check: BIH-1701 (register extracts with a request for a change of name) and BIH-1702 (fine for not delivering the decision on a change of name) certified; the transitional exception of names law čl. 23 st. 2 added to the first module of BIH-1701
 - 2026-12-25 · MH-1506 · BIH-1680, BIH-1681 and BIH-1683 (traffic law: two fines for one act) cross-checked and certified; čl. 235 st. 5 added as an exception to the first module of BIH-1681
 - 2026-12-25 · MH-1503 · BIH-0389 (USK Cantonal Hospital rulebook) and BIH-0415 (FBiH Pravilnik 5/20), positive opinions for health care institutions, proved as permission_conflict on the shape of BIH-1673, awaiting cross-check; čl. 100 st. 1 of the health care law read as not letting the canton add the opinion as a condition

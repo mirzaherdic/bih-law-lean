@@ -90,7 +90,7 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
   here for the police), no amending or repealing act; six issues list no act (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). A working group for
   amendments (12/22, 17/22) led to no act.
 - **Seen in the act lists, not ingested**: the Government's decisions on the base and its consents to the agreements on it (14/12, 54/12,
-  97/13, 33/22, 101/22, 8/24, 7/25, 8/26); their texts need a subscription.
+  97/13, 33/22, 101/22, 8/24, 7/25, 8/26); their texts in the gazette need a subscription. MH-1836 read 8/24 and 7/25 on the register (section below).
 - **Related acts, ingested in MH-977**: the FBiH Zakon o policijskim službenicima (27/05, 70/08, 44/11, 13/18), whose pay provisions čl. 40
   partly ended and to which čl. 2, 16 and 17 refer (next section); the Srednjobosanski kanton police pay law (11/11), which U-36/11 names
   (`corpus/sources/canton-srednjobosanski.md`).
@@ -260,3 +260,23 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   added (`--cacert`). The acts are under `/oblastrada-zastite-na-radu-i-zaposljavanja`, `/oblast-mirovinskog-i-invalidskog-osiguranja` and
   `/oblast-socijalne-zastite`, one page per law with its bylaws; the data embedded in a page gives each file's `fileId`, served at
   `https://api.fmrsp.gov.ba/files/<fileId>`.
+
+## FBiH: base for police salaries, 2024 to 2026 (MH-1836)
+
+Recipe: `scripts/corpus/fbih_police_pay_base.py`. Probed on 2026-12-25. `fbihvlada.gov.ba` answered every request with a page that asks for a browser ("One moment, please..."); it was not worked around.
+The register's pages were read from the Internet Archive, each `source_urls` entry naming the snapshot.
+
+| Act | Gazette | Register page (`https://fbihvlada.gov.ba/bs/…`) | Status |
+|---|---|---|---|
+| Consent with the agreement on the base, 425 KM (26. 1. 2024) | 8/24 (31. 1. 2024) | `64-odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika` | **Ingested** |
+| Consent with the agreement for 2025 (30. 1. 2025) | 7/25 (31. 1. 2025) | `31-odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika` | **Ingested**; the agreement is left out, also on the Croatian page |
+| Law on the execution of the budget for 2025 (base 480 KM, čl. 18) | 7/25 | `3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu` | **Ingested**, norms of the salary provisions only (MH-1843) |
+| Law on the execution of the budget for 2026 (base 540 KM, čl. 19) | 6/26 (24. 1. 2026) | see `meta.json` | **Ingested**, the same |
+| Consent with the agreement for 2026 | 8/26 | none found in the Archive | **Not found**; the Government's report of its 278th urgent session (28. 1. 2026) names 540 KM |
+| Agreements for 2022 (346,50 KM) and 2023 (385 KM) | 33/22, 101/22 | `848-…-na-sporazum-o-osnovici-i-bodu-za-obracun-placa-policijskih-sluzbenika` (101/22) | Read, not ingested: before the cantonal bases in `corpus/` |
+| Federal police collective agreement and its annex | 13/25, 19/26 | none found | **Not found** as texts |
+
+- **Comparison**: the numbers of every article of the 2025 law agree with the register's Croatian page, those of the 2026 law with the Serbian page (snapshots of 24. 11. 2025 and 12. 4. 2026).
+- **Amendment check**: act lists of 2025 and 2026 (100 issues each, `gazette_toc.py`): no act amending either budget law; no later consent on the police base. Issues 4/22 and 5/22 list no act.
+- **Average net salary**: the Federal Institute for Statistics answers the runner; monthly releases at `https://fzs.ba/wp-content/uploads/YYYY/MM/8.1.<month>.pdf` (text layer), about six weeks after the month. Statistics,
+  not ingested; the figures used are in `documentation/leads/mh-1836-federal-police-pay-base.md`.

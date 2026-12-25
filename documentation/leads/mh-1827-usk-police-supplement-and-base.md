@@ -61,4 +61,4 @@ Coefficients: policajac 2,70 to generalni inspektor 6,95, the same in the canton
 |---|---|
 | Annex to KU | none to 28/26; the team was appointed in 30/25 (item 1756). Issues after 28/26 could not be looked for: the site answers with a bot check (tried once on 25. 12. 2026, not circumvented) |
 
-Certify: MH-1837. Federal base: MH-1836.
+Certify: MH-1837. Federal base: found in MH-1836 (`mh-1836-federal-police-pay-base.md`): the reported figures are confirmed; S24 is above the cap (BIH-2454), the later agreements keep it.

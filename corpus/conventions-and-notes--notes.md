@@ -101,6 +101,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih--labour-and-civil-service.md` |
+| Base for police salaries, 2024 to 2026 (MH-1836) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o policijskim službenicima (MH-977) | `notes/fbih--labour-and-civil-service.md` |
 | Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o štrajku (MH-1077) | `notes/fbih--labour-and-civil-service.md` |

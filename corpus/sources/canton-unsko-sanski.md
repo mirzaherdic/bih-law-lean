@@ -190,4 +190,4 @@ The site still answered with a bot check on 2026-12-25 (one request); it was not
 | Government's Zaključak 03-017-1473/2009 on the factor from net to gross pay (1,52555) | 6/09 (6. 5. 2009, item 153) | 165 | **Read**, not ingested |
 | Agreements on the base before 2024 | 1/23 and others | 610 | Seen, not ingested |
 | Annex to the collective agreement 13/24 | none | | **Not found** to 28/26 |
-| Federal agreements on the police base (FBiH police pay law čl. 8) | Službene novine FBiH | | Not looked for in the gazette: MH-1836 |
+| Federal agreements on the police base (FBiH police pay law čl. 8) | Službene novine FBiH | | MH-1836: `corpus/sources/fbih--labour-and-civil-service.md` |

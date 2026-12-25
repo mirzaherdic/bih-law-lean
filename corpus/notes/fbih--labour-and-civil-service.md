@@ -88,7 +88,7 @@ Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-
   law extend to cantonal officers, but the cantonal government sets their amount (čl. 34): do not report a different amount in a canton
   as a conflict. U-36/11 upheld čl. 31–35 as a frame of principles.
 - **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
-  Tuzlanski law (čl. 6) means this base.
+  Tuzlanski law (čl. 6) means this base. Its amount: 425 KM in 2024, 480 KM in 2025, 540 KM in 2026 (next section).
 - Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9
   are further norms on the article. Addressees and value keys: the police salaries laws (`corpus/conventions/internal-affairs.md`, MH-737,
   MH-750), with `percent_max_of_federal_salary`, `percent_min_of_federal_coefficient`, `percent_of_average_salary`, `reference_months`.
@@ -98,6 +98,16 @@ Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-
   čl. 6 st. 3 (floor) against čl. 33 st. 1 (cap), see BIH-1270; čl. 31 (cantonal rule) against čl. 34 (cantonal government); čl. 19 st. 3 cites
   st. 1 where the family is paid under st. 2; čl. 18 st. 1 against st. 2 for more than 15 years of service not all as a police officer; čl. 35 counts
   90 days from adoption, not from entry into force.
+
+## Base for police salaries, 2024 to 2026 (MH-1836)
+
+Acts: `fbih/sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2024`, `fbih/odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2025`, `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu`, `fbih/zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu`
+
+- **Which text gives the amount**: for 2024 the agreement (čl. 1). For 2025 and 2026 the law on the execution of the budget (čl. 18 st. 2, čl. 19 st. 2): the consent of 2025 is published without its agreement, that of 2026 was not found.
+- **Not only the police**: st. 2 of those articles sets one base for the salaries under every law st. 1 lists, the authorities' pay law among them.
+- **The budget laws are in `corpus/` for this only** (`norms_partial`): čl. 1, the salary article and the last two. Do not take an absent norm for an absent rule.
+- **Citing**: the 2024 agreement has čl. 1, 2 and 4, no čl. 3; the Government's consent stands in the same file as the entry 'odluka' and gets no norm.
+- **Leads**: `documentation/leads/mh-1836-federal-police-pay-base.md` (cap and floor with the figures of each year).
 
 ## Zakon o policijskim službenicima (MH-977)
 
