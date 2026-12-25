@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00242",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu",
+  "article": "čl. 82",
+  "quote": "(članak 40. stavak (1), (2), (3), (5) i (6))",
+  "target": "čl. 40 st. 6",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu",
+  "target_article": "čl. 40",
+  "target_paragraph": 6,
+  "evidence": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu čl. 40 has 5 paragraph(s) (numbered 1 to 5). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOOruzjuIStreljivu.lint_00242",
+  "found_in": "MH-1648"
+ },
+ {
+  "id": "LINT-00243",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu",
+  "article": "čl. 91",
+  "quote": "(članak 62. stavak (9))",
+  "target": "čl. 62 st. 9",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu",
+  "target_article": "čl. 62",
+  "target_paragraph": 9,
+  "evidence": "canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu čl. 62 has 8 paragraph(s) (numbered 1 to 8). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOOruzjuIStreljivu.lint_00243",
+  "found_in": "MH-1648"
+ }
+]

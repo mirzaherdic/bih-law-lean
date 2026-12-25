@@ -26507,7 +26507,7 @@ Who: a broadcaster who in gross breach of professional standards calls in a prog
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **134** · reference to a deleted provision: **35** · repeated word: **49**
+Total: broken reference to another act: **3** · broken internal reference: **136** · reference to a deleted provision: **35** · repeated word: **49**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -26847,6 +26847,13 @@ repeated word: 2
 
 - LINT-00067 (probable, repeated word) čl. 96: “godine godine”. 'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067`
 - LINT-00068 (probable, repeated word) čl. 115: “i i”. 'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu
+
+broken internal reference: 2
+
+- LINT-00242 (probable, broken internal reference) čl. 82: “(članak 40. stavak (1), (2), (3), (5) i (6))” → čl. 40 st. 6. canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu čl. 40 has 5 paragraph(s) (numbered 1 to 5). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOOruzjuIStreljivu.lint_00242`
+- LINT-00243 (probable, broken internal reference) čl. 91: “(članak 62. stavak (9))” → čl. 62 st. 9. canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu čl. 62 has 8 paragraph(s) (numbered 1 to 8). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOOruzjuIStreljivu.lint_00243`
 
 ### corpus/canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke
 

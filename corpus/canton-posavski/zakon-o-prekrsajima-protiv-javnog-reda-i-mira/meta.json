@@ -1,0 +1,40 @@
+{
+  "title": "Zakon o prekršajima protiv javnog reda i mira",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 2/16, 18/21",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-25T01:30:27Z",
+  "consolidated": false,
+  "articles": 16,
+  "published": {
+    "issue": "2/16",
+    "date": "2016-04-19",
+    "source": "the issue's masthead ('Godina 21 Broj 2 / Orašje, 19. travanj 2016. godine')"
+  },
+  "source_files": {
+    "2/16": {
+      "folder": "2010-2019/2016",
+      "name": "Narodne novine ŽP broj 2_.pdf",
+      "sha256": "bebcd6e955d136ac318c88c4332d583341cb5c8d00d82386e15b2d781359242b"
+    },
+    "18/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 18_ .pdf",
+      "sha256": "8f3386cf461949327d67e95a0a6289bbe03b48a5dc9c75edd1bcdf092d6a4156"
+    }
+  },
+  "notes": [
+    "Broj: 01-02-16/16; in force 27 April 2016, the eighth day after publication. čl. 15 ended the earlier law of 5/00. 18/21 (23 December 2021, Broj: 01-02-87/21) adds words to čl. 4 and is in force since 31 December 2021.",
+    "As printed: čl. 6 is headed 'Član 6.', and čl. 10 st. 5 opens with '5. (5)'. Paragraphs are printed '1.' and cited as '(1)'.",
+    "Source: whole issues of Narodne novine Županije Posavske from the share the Government of the canton links from its site (source_files gives folder, name and SHA-256). No consolidated text was found.",
+    "Text read from the issue's text layer with the layout functions of scripts/corpus/zp_education.py. Left out: the enacting clause and the signature. Misprints of the gazette are kept.",
+    "Paragraph boundaries set by hand where the layout does not show them, each read on the page: 'REDA I MIRA I PREKRŠAJNE SANKCIJE' (the title of Poglavlje II, printed over two lines); 'lj) tko dojavom' (čl. 8 st. 5: tač. l) ends without punctuation at the column's edge); 'c) i d) ovog Zakona.' (čl. 9 st. 3: a citation of items carried to the next line); '(3) i (4) ovog članka mogu' (čl. 10 st. 5: a citation of paragraphs carried to the next line); 'ODREDBE' (the title of Poglavlje III, printed over two lines).",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (822× in the issue), 'Ĉ' to 'Č' (77× in the issue), 'ţ' to 'ž' (646× in the issue), 'Ţ' to 'Ž' (575× in the issue), 'Ċ' to 'đ' (235× in the issue), '' to '–' (87× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ'; U+F02D is the list dash of the Symbol font).",
+    "Amending laws applied with scripts/corpus/amend.py (scripts/corpus/amendments/canton-posavski-zakon-o-prekrsajima-protiv-javnog-reda-i-mira.json; every word written into the act is checked against the amending law's text): 18/21 čl. 1: replace čl. 4.",
+    "Amendment check, December 2026: the chronological registers of Narodne novine Županije Posavske for 2000 to 2009, 2015 and 2018 to 2025 and every issue of 2016, 2017 and 2026 (1 to 15) in the share were searched; no amendment but 18/21 was found."
+  ]
+}

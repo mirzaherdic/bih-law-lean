@@ -166,3 +166,22 @@ not worth an issue of its own: maintenance rounds take it up (`corpus/MAINTENANC
 
 **Met on the way**: on 23. 12. 2026 the Assembly adopted an amendment of the 2026 budget execution law; its bill (`Documents/2026/8089/`) deletes
 čl. 50, on borrowing. Not in `corpus/`: MH-1243, which also looks at the inspection administration's list again.
+
+## ŽZH: weapons and public order (MH-1648)
+
+The row on these laws in the internal affairs section above ("Not ingested") is superseded.
+
+Recipe: `scripts/corpus/zzh_zp_weapons_order.py` (page reader `zzh_gazette.py`, notes `zzh_zp_weapons_order_notes.py`); edit list
+`scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-oruzju-i-streljivu.json`; transcription
+`scripts/corpus/transcribed/canton-zapadnohercegovacki-zakon-o-javnom-redu-i-miru-4-09.txt`. File names and SHA-256 are in the
+recipe (`https://mupzzh.gov.ba/wp-content/uploads/`).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o oružju i streljivu | 5/17, 16/18 (item 323), 9/19, 2/21 (earlier 4/01, 5/08, ended by čl. 93) | **Ingested**, 38 edits; gazette pages with a text layer |
+| Zakon o javnom redu i miru | 4/09 (item 73; earlier 11/05, ended by čl. 27) | **Ingested**; a scan without a text layer, transcribed |
+
+**A new weapons law is being prepared.** The Assembly approved its draft for public debate at the 25th session, 9. 4. 2026
+(`https://www.skupstina-zzh.ba/Opsirnije.aspx?id=7068`). It is not on the agenda of the 26th session (`id=7070`) nor in the
+communiqués of the 2nd and 3rd sessions of the new term (`id=8087`, `id=8092`, the last of 23. 12. 2026). When it is adopted,
+5/17 is to be replaced. The laws on public events and peaceful assembly (17/24) do not touch 4/09.

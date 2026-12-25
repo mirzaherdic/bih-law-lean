@@ -1,0 +1,50 @@
+{
+  "title": "Zakon o oružju i streljivu",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 4/18, 11/22, 8/25",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-25T01:30:27Z",
+  "consolidated": false,
+  "articles": 78,
+  "published": {
+    "issue": "4/18",
+    "date": "2018-07-10",
+    "source": "the issue's masthead ('Godina 23 Broj 4 / Orašje, 10. srpanj 2018. godine')"
+  },
+  "source_files": {
+    "4/18": {
+      "folder": "2010-2019/2018",
+      "name": "Narodne novine ŽP broj 4_.pdf",
+      "sha256": "b38711535b338f140e59e9498022afb967eef1a0e7c661f2627092fead20f685"
+    },
+    "11/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 11_ .pdf",
+      "sha256": "b495ddb53de4165224bb4348eb4cc5d6a6fdc04f610db1ee1767855106f2dd98"
+    },
+    "8/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 8.pdf",
+      "sha256": "9c3e598d83f264d960af5ca586e6e6a0e55c8715ec16060ab9a970910691e95e"
+    }
+  },
+  "notes": [
+    "Broj: 01-02-56/18; in force 18 July 2018, the eighth day after publication (čl. 73); čl. 72 ended the Zakon o oružju (7/09, 7/10, 9/14). 11/22 (13 July 2022, Broj: 01-02-73/22) is in force since 21 July 2022, 8/25 (27 June 2025, Broj: 01-02-26-3/25) since 5 July 2025. Not part of this text: 11/22 čl. 31 and 33 and 8/25 čl. 16 and 17 (alignment of by-laws within three months, entry into force).",
+    "čl. 7 tač. a) podtač. 1): 8/25 čl. 3 replaces 'minsko-eksplozivna sredstva i dijelovi' by a text on semi-automatic weapons nearly the same as tač. b) podtač. 9), which stays. Applied as printed; mines and explosives are therefore no longer named in category A.",
+    "čl. 24: 4/18 prints a second '(5)' for the last paragraph; 11/22 čl. 12 makes it (8).",
+    "čl. 18 st. 6: 11/22 čl. 9 prints '6)', set here as '(6)'.",
+    "čl. 64 st. 1 and čl. 66: the time limits, 'od dana stupanja na snagu ovog Zakona', were changed by 11/22 čl. 28 and 30 (two years) and 8/25 čl. 14 and 15 (one year). The amending laws do not say from which law's entry into force they run.",
+    "11/22 čl. 32 replaces 'komesar' and 'Komisija' in the articles it lists by 'ravnatelj policije' and 'Povjerenstvo' in the fitting case. The words around them stay as printed, so 'Povjerenstvo … imenovana' (čl. 10 st. 2) and 'Povjerenstvo … koja' (čl. 18 st. 4) do not agree.",
+    "Source: whole issues of Narodne novine Županije Posavske from the share the Government of the canton links from its site (source_files gives folder, name and SHA-256). No consolidated text was found.",
+    "Text read from the issue's text layer with the layout functions of scripts/corpus/zp_education.py. Left out: the enacting clause and the signature. Misprints of the gazette are kept.",
+    "Paragraph boundaries set by hand where the layout does not show them, each read on the page: 'aa) Pravna osoba' (čl. 63 st. 1: tač. z) and aa) are printed in one paragraph); 'Županiji;' (čl. 5 st. 2 podtač. 39: the last word of the item, on a line of its own).",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (1532× in the issue), 'Ĉ' to 'Č' (179× in the issue), 'ţ' to 'ž' (1559× in the issue), 'Ţ' to 'Ž' (527× in the issue), 'Ċ' to 'đ' (289× in the issue), '' to '–' (39× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ'; U+F02D is the list dash of the Symbol font).",
+    "Hyphens at line ends kept, each a compound's: minsko-eksplozivna, sportsko-rekreativnom.",
+    "Amending laws applied with scripts/corpus/amend.py (scripts/corpus/amendments/canton-posavski-zakon-o-oruzju-i-streljivu.json; every word written into the act is checked against the amending law's text): 11/22 čl. 1: replace_article čl. 3; 11/22 čl. 1: set_title čl. 3; 11/22 čl. 2: replace_article čl. 4; 11/22 čl. 2: set_title čl. 4; 11/22 čl. 3: replace_article čl. 5; 11/22 čl. 3: set_title čl. 5; 11/22 čl. 4: replace_article čl. 6; 11/22 čl. 4: set_title čl. 6; 11/22 čl. 5: replace_article čl. 7; 11/22 čl. 5: set_title čl. 7; 11/22 čl. 6: replace_article čl. 8; 11/22 čl. 6: set_title čl. 8; 11/22 čl. 7: replace čl. 12; 11/22 čl. 8: replace_article čl. 15; 11/22 čl. 8: set_title čl. 15; 11/22 čl. 9: replace_paragraph čl. 18; 11/22 čl. 10: replace čl. 20; 11/22 čl. 11: replace čl. 21; 11/22 čl. 11: replace čl. 21; 11/22 čl. 12: replace čl. 24; 11/22 čl. 13: replace_article čl. 25; 11/22 čl. 13: set_title čl. 25; 11/22 čl. 14: insert_article čl. 25a; 11/22 čl. 15: replace čl. 26; 11/22 čl. 15: replace_paragraph čl. 26; 11/22 čl. 15: replace čl. 26; 11/22 čl. 15: replace čl. 26; 11/22 čl. 15: replace čl. 26; 11/22 čl. 16: replace čl. 32; 11/22 čl. 17: replace_paragraph čl. 41; 11/22 čl. 18: replace čl. 42; 11/22 čl. 19: replace_paragraph čl. 43; 11/22 čl. 19: insert_paragraph čl. 43; 11/22 čl. 20: insert_paragraph čl. 46; 11/22 čl. 20: insert_paragraph čl. 46; 11/22 čl. 21: set_title čl. 47; 11/22 čl. 21: replace čl. 47; 11/22 čl. 21: replace čl. 47; 11/22 čl. 21: replace čl. 47; 11/22 čl. 22: insert_paragraph čl. 48; 11/22 čl. 23: insert_paragraph čl. 52; 11/22 čl. 24: insert_article čl. 53a; 11/22 čl. 24: insert_article čl. 53b; 11/22 čl. 24: insert_article čl. 53c; 11/22 čl. 24: insert_article čl. 53d; 11/22 čl. 25: replace čl. 61; 11/22 čl. 25: replace čl. 61; 11/22 čl. 25: replace čl. 61; 11/22 čl. 25: replace čl. 61; 11/22 čl. 25: replace čl. 61; 11/22 čl. 26: replace čl. 62; 11/22 čl. 26: replace čl. 62; 11/22 čl. 26: replace čl. 62; 11/22 čl. 26: replace čl. 62; 11/22 čl. 26: replace čl. 62; 11/22 čl. 27: replace čl. 63; 11/22 čl. 27: replace čl. 63; 11/22 čl. 27: replace čl. 63; 11/22 čl. 27: replace čl. 63; 11/22 čl. 27: replace čl. 63; 11/22 čl. 28: replace_article čl. 64; 11/22 čl. 28: set_title čl. 64; 11/22 čl. 29: replace_article čl. 65; 11/22 čl. 29: set_title čl. 65; 11/22 čl. 30: replace čl. 66; 11/22 čl. 32: replace čl. 16; 11/22 čl. 32: replace čl. 16; 11/22 čl. 32: replace čl. 17; 11/22 čl. 32: replace čl. 18; 11/22 čl. 32: replace čl. 21; 11/22 čl. 32: replace čl. 34; 11/22 čl. 32: replace čl. 45; 11/22 čl. 32: replace čl. 51; 11/22 čl. 32: replace čl. 54; 11/22 čl. 32: replace čl. 67; 11/22 čl. 32: replace čl. 10; 11/22 čl. 32: replace čl. 13; 11/22 čl. 32: replace čl. 14; 11/22 čl. 32: replace čl. 16; 11/22 čl. 32: replace čl. 17; 11/22 čl. 32: replace čl. 16; 11/22 čl. 32: replace čl. 18; 11/22 čl. 32: replace čl. 18; 11/22 čl. 32: absent; 8/25 čl. 1: replace čl. 5; 8/25 čl. 1: replace čl. 5; 8/25 čl. 1: replace čl. 5; 8/25 čl. 2: insert_paragraph čl. 6; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 3: replace čl. 7; 8/25 čl. 4: insert_paragraph čl. 8; 8/25 čl. 4: insert_paragraph čl. 8; 8/25 čl. 5: replace čl. 13; 8/25 čl. 6: replace čl. 25a; 8/25 čl. 7: replace čl. 26; 8/25 čl. 7: replace čl. 26; 8/25 čl. 7: replace čl. 26; 8/25 čl. 7: replace_paragraph čl. 26; 8/25 čl. 7: insert_paragraph čl. 26; 8/25 čl. 8: replace_paragraph čl. 33; 8/25 čl. 9: replace čl. 44; 8/25 čl. 9: insert_paragraph čl. 44; 8/25 čl. 9: insert_paragraph čl. 44; 8/25 čl. 10: replace čl. 53c; 8/25 čl. 11: replace_paragraph čl. 53d; 8/25 čl. 12: replace čl. 61; 8/25 čl. 12: replace čl. 61; 8/25 čl. 13: replace čl. 63; 8/25 čl. 14: replace čl. 64; 8/25 čl. 15: replace čl. 66.",
+    "Amendment check, December 2026: the chronological registers of Narodne novine Županije Posavske for 2018 to 2025 and every issue of 2016, 2017 and 2026 (1 to 15) in the share were searched; no other amendment was found. 2/26, 3/26, 4/26 and 6/26 cite the law as '4/18, 11/22 i 8/25'."
+  ]
+}

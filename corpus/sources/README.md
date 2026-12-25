@@ -211,3 +211,5 @@ Every section of the source records in this directory and the files that hold it
 | Communications law (MH-1638) | `state` |
 | Transport of dangerous goods: search (MH-1638) | `fbih--environment` |
 | Veterinary medicines and secondary raw materials (MH-1639) | `fbih--environment` |
+| ŽZH: weapons and public order (MH-1648) | `canton-zapadnohercegovacki--police` |
+| Županija Posavska: weapons and public order (MH-1648) | `canton-posavski` |

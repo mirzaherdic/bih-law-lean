@@ -190,3 +190,21 @@ Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `se
 | Zakon o lokalnoj samoupravi (the law before) | 7/00 | the share | Not ingested: ended by 15/19 čl. 64 |
 
 Amendment check (2026-12-24): the text of the share's issues to 15/26 was searched for the law; nothing after 15/19. Not checked: issues after 15/26. **Norms**: extracted in MH-1376 (`corpus/notes/canton-posavski.md`).
+
+## Županija Posavska: weapons and public order (MH-1648)
+
+The row on these laws in the internal affairs section above ("Not ingested") is superseded.
+
+Recipe: `scripts/corpus/zzh_zp_weapons_order.py` (layout functions of `zp_education.py`, notes
+`zzh_zp_weapons_order_notes.py`); edit lists `scripts/corpus/amendments/canton-posavski-zakon-o-oruzju-i-streljivu.json` and
+`…-zakon-o-prekrsajima-protiv-javnog-reda-i-mira.json`. Folder, name and SHA-256 of each issue are in the recipe.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o oružju i streljivu | 4/18, 11/22, 8/25 (earlier 7/09, 7/10, 9/14, ended by čl. 72) | **Ingested**, 115 edits; no consolidated text |
+| Zakon o prekršajima protiv javnog reda i mira | 2/16, 18/21 | **Ingested**, 1 edit |
+| Zakon o prekršajima protiv javnog reda i mira (2000) | 5/00 | Not ingested: ended by 2/16 čl. 15. The amendment of 2021 that MH-1625 noted is 18/21, of the law of 2016 |
+
+Searched: the chronological registers 2000–2009, 2015 and 2018–2025 and every issue of 2016, 2017 and 2026 (to 15/26). Issues
+of 2010–2014 have no register read here; a law of 2016 or 2018 cannot be amended there. In 2026 the weapons law is cited as
+'4/18, 11/22 i 8/25' (2/26, 3/26, 4/26, 6/26).

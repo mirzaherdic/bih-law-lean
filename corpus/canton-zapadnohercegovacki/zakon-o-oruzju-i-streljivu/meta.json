@@ -1,0 +1,51 @@
+{
+  "title": "Zakon o oružju i streljivu",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+  "source_urls": [
+    "https://mupzzh.gov.ba/zakoni-i-propisi/",
+    "https://mupzzh.gov.ba/wp-content/uploads/ZAKON-O-ORUZJU-I-STRELJIVU-ZUPANIJE-ZAPADNOHERCEGOVACKE-05-17.pdf",
+    "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-izmjenama-i-dopunama-Zakona-o-oruzju-i-streljivu-16-18.pdf",
+    "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-izmjenama-Zakona-o-oruzju-i-streljivu-9-19.pdf",
+    "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-izmjenama-i-dopunama-Zakona-o-oruzju-i-streljivu-2-21.pdf"
+  ],
+  "fetched_at": "2026-12-25T01:30:29Z",
+  "consolidated": false,
+  "articles": 97,
+  "published": {
+    "issue": "5/17",
+    "date": "2017-04-10",
+    "source": "the running header of the gazette pages ('PONEDJELJAK 10. TRAVNJA 2017.')"
+  },
+  "source_files": {
+    "5/17": {
+      "name": "ZAKON-O-ORUZJU-I-STRELJIVU-ZUPANIJE-ZAPADNOHERCEGOVACKE-05-17.pdf",
+      "sha256": "9c8f5a861842a3e5c81814b14960089ccbe80d14f05cbd3d0e6deb6a4729f07f"
+    },
+    "16/18": {
+      "name": "Zakon-o-izmjenama-i-dopunama-Zakona-o-oruzju-i-streljivu-16-18.pdf",
+      "sha256": "9299549c75dd0a549dca72f852cad45a8fea00b42b3faecd1967477b92a25f17"
+    },
+    "9/19": {
+      "name": "Zakon-o-izmjenama-Zakona-o-oruzju-i-streljivu-9-19.pdf",
+      "sha256": "1fd5912293a947dc5da2702f25e8cc3ed5dd63a114c43165285e36909508141b"
+    },
+    "2/21": {
+      "name": "Zakon-o-izmjenama-i-dopunama-Zakona-o-oruzju-i-streljivu-2-21.pdf",
+      "sha256": "da1dbf0d497dd2af67e388753009dbdfa3f54e927880bf7482784fb3baa05273"
+    }
+  },
+  "notes": [
+    "Broj: 01-02-1-XXIII-405/17; in force the eighth day after publication (čl. 94). čl. 93 ended the Zakon o oružju (4/01, 5/08). Amended by 16/18 (5 September 2018, Broj: 01-02-1-XXXIV-889/18), 9/19 (7 May 2019, Broj: 01-02-1-VII-477/19) and 2/21 (12 February 2021, Broj: 01-02-1-XXI-149/21), each in force the eighth day after publication. Not part of this text: 16/18 čl. 8 to 10, 9/19 čl. 3 and 2/21 čl. 19 to 21 (by-laws, pending proceedings, entry into force).",
+    "čl. 23: 16/18 čl. 4 adds st. (2) to a text printed without a paragraph number; the first paragraph stays unnumbered.",
+    "čl. 35 st. (2) and čl. 88 st. (5) are texts of 16/18 and 2/21: 'ovog Zakona' in their time limits is the wording of the amending laws.",
+    "čl. 72 st. (4): 5/17 prints 'Ministarstu', which 2/21 čl. 13 cites as 'Ministarstvu' and replaces.",
+    "čl. 85 st. (3) still sends the appeal to the Ministry: 2/21 replaced 'Ministarstvu' by 'Upravi policije' in seven other articles and not here.",
+    "čl. 82 st. (1): items are labelled l), lj), m), n), nj) as printed. čl. 91 tač. e) cites čl. 62 st. (9), which has eight paragraphs, as printed.",
+    "Source: the gazette pages the canton's Ministry of Internal Affairs posts under 'Zakoni i propisi' (source_files gives name and SHA-256). No consolidated text was found.",
+    "Text read with scripts/corpus/zzh_gazette.py; its 12964 words are all in the articles. Citations carried to the start of a line, which the reader took for labels, put back: 24. Paragraph breaks set by the reader: none. Hyphens at line ends kept: none. Left out: the enacting clause and the signature. Misprints of the gazette are kept.",
+    "Amending laws applied with scripts/corpus/amend.py (scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-oruzju-i-streljivu.json; every word written into the act is checked against the amending law's text): 16/18 čl. 1: replace čl. 12; 16/18 čl. 1: replace čl. 12; 16/18 čl. 1: replace_paragraph čl. 12; 16/18 čl. 2: replace čl. 13; 16/18 čl. 3: replace_article čl. 16; 16/18 čl. 4: insert_paragraph čl. 23; 16/18 čl. 5: replace čl. 32; 16/18 čl. 6: insert_paragraph čl. 35; 16/18 čl. 6: replace čl. 35; 16/18 čl. 6: replace čl. 35; 16/18 čl. 7: replace čl. 73; 16/18 čl. 7: replace čl. 73; 9/19 čl. 1: replace čl. 89; 9/19 čl. 2: replace čl. 90; 2/21 čl. 1: replace čl. 5; 2/21 čl. 2: replace čl. 12; 2/21 čl. 3: insert_article čl. 13a; 2/21 čl. 4: replace čl. 25; 2/21 čl. 5: replace čl. 28; 2/21 čl. 6: insert_article čl. 31a; 2/21 čl. 7: replace čl. 33; 2/21 čl. 8: replace čl. 37; 2/21 čl. 9: replace čl. 53; 2/21 čl. 10: replace čl. 54; 2/21 čl. 10: replace čl. 54; 2/21 čl. 11: replace čl. 61; 2/21 čl. 12: insert_article čl. 64a; 2/21 čl. 13: replace čl. 72; 2/21 čl. 14: replace čl. 75; 2/21 čl. 15: replace čl. 76; 2/21 čl. 16: replace čl. 78; 2/21 čl. 16: replace čl. 78; 2/21 čl. 17: insert_paragraph čl. 88; 2/21 čl. 17: insert_paragraph čl. 88; 2/21 čl. 18: insert_paragraph čl. 89; 2/21 čl. 18: insert_paragraph čl. 89; 2/21 čl. 18: insert_paragraph čl. 89; 2/21 čl. 18: replace čl. 89.",
+    "Amendment check, 25 December 2026: the Ministry's page 'Zakoni i propisi' lists no amendment after 2/21. The gazette's own issues need a login and were not read. A new law is being prepared: the Assembly approved its draft (nacrt) for public debate at the 25th session on 9 April 2026. The Assembly's agenda of the 26th session (10 June 2026) and its communiqués of the 2nd and 3rd sessions of the new term (30 November and 23 December 2026) do not name it, so 5/17 is taken to be in force."
+  ]
+}
