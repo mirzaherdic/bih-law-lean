@@ -107872,9 +107872,13 @@
         "quote": "Dozvolu iz stava (1) ovog člana federalni ministar će oduzeti: … ako ne postupi u skladu sa obavezama propisanim u stavu (3) ovog člana."
       }
     ],
-    "explanation": "Who: a company or institution whose licence was withdrawn for one of the reasons of čl. 21 st. 1 tač. b to e. Witness: an organisation that sent its yearly documentation late, lost the licence, and three months later applies with proof of staff, equipment and premises. Under the law the minister issues the licence to whoever meets the conditions, and čl. 64 st. 4 attaches no waiting time to a withdrawal. The rulebook bars the application for 12 months, which is a sanction the law does not know. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 66 st. 3 lets the minister set 'druge uvjete' and the procedure; the ban may be read as such a condition, though it is stated as a consequence of the withdrawal and not as a property the organisation can prove; (2) the formal version must take from čl. 64 st. 1 that an organisation that meets the conditions may ask for and get the licence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: a company or institution whose licence was withdrawn for one of the reasons of čl. 21 st. 1 tač. b to e. Witness: an organisation that sent its yearly documentation late, lost the licence, and three months later applies with proof of staff, equipment and premises. Under the law the minister issues the licence to whoever meets the conditions, and čl. 64 st. 4 attaches no waiting time to a withdrawal. The rulebook bars the application for 12 months, which is a sanction the law does not know. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2015.conflict). Readings it rests on: (1) čl. 64 st. 1 gives no discretion ('izdaje dozvolu'), so an organisation that meets the conditions may ask for and obtain the licence; (2) the ban is not one of the 'drugi uvjeti' the minister may set (čl. 66 st. 3): the rulebook does not write it among its conditions, which are proved with the application (čl. 18 st. 2), but in the article on withdrawal, as a consequence of the breach that shuts out the application itself, and spares the organisation that lost the licence for not meeting the conditions (tač. a). A reader who takes 'drugi uvjeti' widely enough to hold the ban finds no conflict. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2015",
+      "theorem": "BihLaw.Findings.Bih2015.conflict"
+    }
   },
   {
     "id": "BIH-2016",
@@ -107921,13 +107925,17 @@
         "quote": "Dozvola iz stava (1) ovog člana se izdaje na određeno vrijeme u trajanju od četiri godine."
       }
     ],
-    "explanation": "Who: an authorised organisation that still meets every condition. Witness: one engineer is replaced by another equally qualified, and the organisation reports it only with the yearly documentation. Čl. 64 st. 4 of the law lists when the minister withdraws the licence; its tač. e covers only the yearly documentation and report of st. 3. The rulebook repeats the list but puts into tač. e also the duty to report every change at once, which only the rulebook sets. So it orders the withdrawal of a licence the law gives for four years. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) that the law's list is closed is an a contrario reading; (2) its tač. c (tasks not done in accordance with the law and the regulations made under it) may cover the breach of the rulebook's duty, but it speaks of how the professional tasks are done and of what supervision under čl. 68 finds; (3) the minister's power to regulate conditions and procedure (čl. 66 st. 3) does not name withdrawal. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: an authorised organisation that still meets every condition. Witness: one engineer is replaced by another equally qualified, and seven months later the organisation has not reported it. Čl. 64 st. 4 of the law lists when the minister withdraws the licence; its tač. e covers only the yearly documentation and report of st. 3. The rulebook repeats the list but puts into tač. e also the duty to report every change at once, which only the rulebook sets. So it orders the withdrawal of a licence the law gives for four years. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2016.conflict), with a change not reported for seven months, late on every meaning of 'odmah'. Readings it rests on: (1) the law's list is closed: it has no general clause, the licence has a fixed term, and čl. 66 st. 3 lets the minister regulate the conditions and how they are established, not the loss of the licence; (2) tač. c and d of the law do not cover the case: they are about how the professional tasks are done, as found in supervision or by the inspection, and a notice to the Ministry is no such task; (3) 'st. (3) i (4)' in the rulebook means that breach of either duty suffices. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2016",
+      "theorem": "BihLaw.Findings.Bih2016.conflict"
+    }
   },
   {
     "id": "BIH-2017",
-    "title": "Supervision of authorised organisations' training and risk assessments: by the Ministry for all professional tasks (FBiH rulebook 23/21 čl. 22) vs by the Ministry only for inspections of work equipment and protective equipment (Zakon o zaštiti na radu čl. 68), the rest by the cantonal inspection (čl. 74 st. 1)",
+    "title": "Supervision of authorised organisations' training and risk assessments: by the Ministry (FBiH rulebook 23/21 čl. 22) vs a ministry supervises legal persons only where a law authorises it (Zakon o organizaciji organa uprave 35/05 čl. 102), and the law on safety at work does so only for inspections of equipment (79/20 čl. 68)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
@@ -107945,25 +107953,29 @@
       {
         "jurisdiction": "fbih",
         "rank": "law",
-        "act": "Zakon o zaštiti na radu",
-        "gazette": "Službene novine Federacije BiH 79/20",
-        "article": "čl. 68",
-        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
-        "quote": "u dijelu koji se odnosi na obavljanje periodičnih pregleda i ispitivanja sredstava za rad i sredstava i opreme lične zaštite, vrši ministarstvo."
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "article": "čl. 102 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "quote": "imaju prema pravnim licima ovlaštenja i obaveze predviđene zakonom, odnosno propisom gradskog i općinskog vijeća, a naročito u pogledu vršenja prava nadzora nad zakonitošću rada tih pravnih lica kada su za to ovlašteni zakonom"
       },
       {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o zaštiti na radu",
         "gazette": "Službene novine Federacije BiH 79/20",
-        "article": "čl. 74 st. 1",
+        "article": "čl. 68",
         "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
-        "quote": "vrši kantonalna uprava za inspekcijske poslove (u daljnjem tekstu: kantonalna uprava), osim nadzora koji je ovim zakonom stavljen u nadležnost Federalne uprave za inspekcijske poslove"
+        "quote": "u dijelu koji se odnosi na obavljanje periodičnih pregleda i ispitivanja sredstava za rad i sredstava i opreme lične zaštite, vrši ministarstvo."
       }
     ],
-    "explanation": "Who: an authorised organisation that trains workers, assesses risks or tests harmful agents (čl. 64 st. 1 tač. a, c, d of the law). Witness: the Ministry supervises the lawfulness of a risk assessment and, on what it finds, withdraws the licence (čl. 21 st. 1 tač. c of the rulebook). The law gives the Ministry the supervision only 'u dijelu' on periodic inspections of work equipment and protective equipment, and the supervision of the rest of the law to the cantonal administration, save what it gives to the Federal administration for inspections. The rulebook gives the Ministry all professional tasks. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) that čl. 68 excludes the other tasks is an a contrario reading of 'u dijelu koji se odnosi na'; an administrative body needs a basis in law for supervision, which supports it; (2) the inspection of čl. 74 and the 'nadzor nad zakonitošću rada' may stand side by side, so čl. 74 alone gives no clash; (3) the omission in čl. 68 may be a drafting slip. This is about which body the law empowers, not constitutional competence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: an authorised organisation that trains workers or assesses risks (čl. 64 st. 1 tač. c, d of the law on safety at work). Witness: the Ministry examines whether a licensed company trains its clients' workers lawfully and, on what it finds, withdraws the licence (čl. 21 st. 1 tač. c of the rulebook). Under čl. 102 of the law on the organisation of administrative bodies a ministry has the right to supervise the lawfulness of legal persons' work when a law authorises it. Čl. 68 of the law on safety at work authorises the Ministry only 'u dijelu' on periodic inspections of means of work and protective equipment. The rulebook gives it all four professional tasks. Priority: the laws are of higher rank and name the norm to apply, but a rulebook contrary to a law stays a finding (subordinate illegality); no clause of the acts orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2017.conflict). MH-1443 added čl. 102, so that the case no longer rests on reading čl. 68 a contrario alone, and took out čl. 74 of the law on safety at work, since the cantonal inspection and the Ministry's supervision could stand side by side. Readings it rests on: (1) 'zakonom' in čl. 102 is a law and not a ministry's rulebook; (2) licensed organisations are not legal persons with public powers in these tasks (35/05 čl. 26 to 30), since the law transfers no administrative task to them by the licence; (3) no other law authorises the supervision (none is known from the corpus, but not every federal law is there). The tests of harmful agents (tač. a) are counted as covered by čl. 68, against the finding. The omission in čl. 68 may be a drafting slip. This is about which body the law empowers, not constitutional competence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); 35/05 from the Government of FBiH's copy; the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2017",
+      "theorem": "BihLaw.Findings.Bih2017.conflict"
+    }
   },
   {
     "id": "BIH-2018",
@@ -108033,7 +108045,7 @@
     "title": "Equipment that fails the periodic inspection: the document states whether it complies (FBiH Zakon o zaštiti na radu čl. 67 st. 1–2) vs the document is a use permit stating that it complies (rulebook 23/21 on periodic inspections čl. 12)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -108073,14 +108085,19 @@
         "quote": "konstataciju da pregledana i ispitana sredstva za rad i sredstva i oprema lične zaštite, te električne i gromobranske instalacije na objektima na kojima se primjenjuju mjere zaštite na radu, udovoljavaju zahtjevima utvrđenim zakonom"
       }
     ],
-    "explanation": "Who: the authorised organisation that has inspected equipment and found that it does not comply. Witness: a press whose guard fails; the record says so with the reasons (rulebook čl. 9 st. 2 item 24). The law makes the organisation issue a document on the basis of the record of every inspection, with the result and a finding whether ('da li') the equipment complies: here, that it does not. The rulebook knows one document, the use permit, issued after the record is made, and it must state that ('da') the equipment complies. No document honours both: one says the truth and is no permit in the rulebook's form, the other states a compliance the record denies. The same for work premises in čl. 24 of the rulebook. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 12 of the rulebook may be read as meant only for equipment that passed; then the failed press gets no document, which still leaves the duty of čl. 67 st. 1 of the law unmet, and the pair is an omission in the rulebook and not a clash of duties; (2) the law may be read as leaving the document for the passed cases, but st. 2 gives the record and the document the same content, 'da li'; (3) the inspection of defective equipment stops until the defect is removed (rulebook čl. 8 st. 5), yet čl. 9 st. 2 item 24 plainly expects records of failures. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: the authorised organisation that has inspected equipment and found that it does not comply. Witness: a press whose guard fails; the record says so with the reasons (rulebook čl. 9 st. 2 item 24). The law makes the organisation issue a document on the basis of the record of every inspection, with the result and a finding whether ('da li') the equipment complies: here, that it does not. The rulebook knows one document, the use permit, issued after the record is made, and it must state that ('da') the equipment complies. No document honours both: one says the truth and is no permit in the rulebook's form, the other states a compliance the record denies. The same for work premises in čl. 24 of the rulebook. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Rejected in MH-1443: čl. 12 of the rulebook is read as meant for equipment that passed (see the reason of rejection). Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2019",
+      "theorem": "BihLaw.Findings.Bih2019.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading followed, proved in Lean (MH-1443): BihLaw.Findings.Bih2019.not_genuine (no_collision). Read literally, rulebook čl. 12 would order a use permit after every record, so a certificate that a failed press complies, and would collide with čl. 67 of the law (literal_genuine records that reading). But the article describes the permit as the paper 'kojom se dokazuje da pregledana i ispitana sredstva … udovoljavaju zahtjevima', which presupposes that they do; the rulebook puts the finding of a failure, with its reasons, into the record (čl. 9 st. 2 items 23 and 24, čl. 11 st. 3 items 15 and 16) and stops the inspection until defects are removed (čl. 8 st. 5); and an order to certify what the record denies would defeat the purpose of the inspections (čl. 4). So read, čl. 12 says nothing of equipment that failed and forbids nothing: the organisation can issue the document of čl. 67 st. 1 of the law with the finding that the equipment does not comply, whose content čl. 67 st. 2 itself fixes. Where the equipment passed, one document meets both. What remains is that the rulebook prescribes no form for the document on a failure, an omission and not two duties that collide. The same holds for premises (čl. 24)."
   },
   {
     "id": "BIH-2020",
-    "title": "New work premises before their first inspection for harmful agents: used up to six months without it (FBiH rulebook 23/21 on periodic inspections čl. 17 st. 2) vs means of work subject to periodic inspection, premises included, used only with the inspection record (Zakon o zaštiti na radu čl. 14 st. 3, 3 st. 1 tač. e)",
-    "kind": "permission_conflict",
+    "title": "New work premises: first inspection for harmful agents only after the work process begins, within six months (FBiH rulebook 23/21 on periodic inspections čl. 17 st. 2) vs means of work subject to periodic inspection, premises included, used only with the inspection record (Zakon o zaštiti na radu čl. 14 st. 3, 3 st. 1 tač. e)",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "medium",
@@ -108122,9 +108139,13 @@
         "quote": "objekti namijenjeni za rad sa pripadajućim prostorijama, instalacijama i uređajima, prostorijama i površinama za kretanje radnika, te pomoćnim prostorijama"
       }
     ],
-    "explanation": "Who: an employer that starts work in a newly built hall. Witness: a paint shop in its third month, not yet inspected. The rulebook has the first inspection of new premises done after the work process begins, at the latest in six months, so the hall is used meanwhile. The law allows means of work subject to periodic inspection to be used only with the record or document of the inspection; its definition of 'sredstva za rad' begins with buildings meant for work with their premises, and the rulebook itself makes such premises subject to periodic inspection (čl. 16). Čl. 84 st. 1 tač. 2 of the law fines the use without the record. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. The rulebook cannot simply move the date: it has these inspections made while all technological capacities work (čl. 18 st. 1), so the record cannot exist before the use; the trouble is partly the law's own. Doubts for the certify session: (1) the law often names 'radne i pomoćne prostorije' beside 'sredstva rada' (čl. 22 tač. l, 64 st. 1 tač. a and b), which suggests that čl. 14 st. 3 means machines and not halls, against the words of the definition; (2) what is inspected in the premises are the harmful agents and the microclimate, not the building; (3) čl. 14 st. 3 speaks of a record that the 'sredstva za rad' comply, and čl. 67 st. 2 does the same. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: an employer that starts work in a newly built hall. Witness: a paint shop in its third month, not yet inspected. The rulebook has the first inspection of new premises done after the work process begins, at the latest in six months, so the hall is used meanwhile; machines, by contrast, are inspected before they are put into operation (čl. 7 st. 1). The law allows means of work subject to periodic inspection to be used only with the record or document of the inspection; its definition of 'sredstva za rad' begins with buildings meant for work with their premises, and the rulebook itself makes such premises subject to periodic inspection (čl. 16). Čl. 84 st. 1 tač. 2 of the law fines the use without the record. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. The rulebook cannot simply move the date: it has these inspections made while all technological capacities work (čl. 18 st. 1), so the record cannot exist before the use; the trouble is partly the law's own. Proved once in MH-1443 (BihLaw.Findings.Bih2020.conflict), as a clash of duties and no longer as a permission: 'nakon početka radnog procesa' places the inspection after the start, the law's record must be there before the use. The finding rests on a reading the text leaves open: that premises are 'sredstva za rad' in čl. 14 st. 3. For it: the definition says so for the whole law; čl. 67 has a record on the compliance of the 'sredstva za rad' follow also the inspections of čl. 64 st. 1 tač. a, where only the premises can be meant; čl. 22 tač. l speaks of premises not subject to obligatory inspections, as if others were; and rulebook čl. 16 and 24 subject premises to inspection and give them a use permit that proves they comply. Against it: the law often names the inspection of means of work and that of harmful agents in premises apart (čl. 22 tač. j, k, 35 st. 1 tač. g, h, 64 st. 1 tač. a, b, 83 st. 1 t. 3, 4), and rulebook čl. 6 lists the means of work subject to inspection without premises. On that other reading nothing collides (apart_if_equipment_only). A cross-check that takes the other reading should leave the finding a candidate with both. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2020",
+      "theorem": "BihLaw.Findings.Bih2020.conflict"
+    }
   },
   {
     "id": "BIH-2021",

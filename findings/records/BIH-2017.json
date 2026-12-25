@@ -1,6 +1,6 @@
 {
   "id": "BIH-2017",
-  "title": "Supervision of authorised organisations' training and risk assessments: by the Ministry for all professional tasks (FBiH rulebook 23/21 čl. 22) vs by the Ministry only for inspections of work equipment and protective equipment (Zakon o zaštiti na radu čl. 68), the rest by the cantonal inspection (čl. 74 st. 1)",
+  "title": "Supervision of authorised organisations' training and risk assessments: by the Ministry (FBiH rulebook 23/21 čl. 22) vs a ministry supervises legal persons only where a law authorises it (Zakon o organizaciji organa uprave 35/05 čl. 102), and the law on safety at work does so only for inspections of equipment (79/20 čl. 68)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -18,23 +18,27 @@
     {
       "jurisdiction": "fbih",
       "rank": "law",
-      "act": "Zakon o zaštiti na radu",
-      "gazette": "Službene novine Federacije BiH 79/20",
-      "article": "čl. 68",
-      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
-      "quote": "u dijelu koji se odnosi na obavljanje periodičnih pregleda i ispitivanja sredstava za rad i sredstava i opreme lične zaštite, vrši ministarstvo."
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "article": "čl. 102 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "quote": "imaju prema pravnim licima ovlaštenja i obaveze predviđene zakonom, odnosno propisom gradskog i općinskog vijeća, a naročito u pogledu vršenja prava nadzora nad zakonitošću rada tih pravnih lica kada su za to ovlašteni zakonom"
     },
     {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o zaštiti na radu",
       "gazette": "Službene novine Federacije BiH 79/20",
-      "article": "čl. 74 st. 1",
+      "article": "čl. 68",
       "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
-      "quote": "vrši kantonalna uprava za inspekcijske poslove (u daljnjem tekstu: kantonalna uprava), osim nadzora koji je ovim zakonom stavljen u nadležnost Federalne uprave za inspekcijske poslove"
+      "quote": "u dijelu koji se odnosi na obavljanje periodičnih pregleda i ispitivanja sredstava za rad i sredstava i opreme lične zaštite, vrši ministarstvo."
     }
   ],
-  "explanation": "Who: an authorised organisation that trains workers, assesses risks or tests harmful agents (čl. 64 st. 1 tač. a, c, d of the law). Witness: the Ministry supervises the lawfulness of a risk assessment and, on what it finds, withdraws the licence (čl. 21 st. 1 tač. c of the rulebook). The law gives the Ministry the supervision only 'u dijelu' on periodic inspections of work equipment and protective equipment, and the supervision of the rest of the law to the cantonal administration, save what it gives to the Federal administration for inspections. The rulebook gives the Ministry all professional tasks. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) that čl. 68 excludes the other tasks is an a contrario reading of 'u dijelu koji se odnosi na'; an administrative body needs a basis in law for supervision, which supports it; (2) the inspection of čl. 74 and the 'nadzor nad zakonitošću rada' may stand side by side, so čl. 74 alone gives no clash; (3) the omission in čl. 68 may be a drafting slip. This is about which body the law empowers, not constitutional competence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "explanation": "Who: an authorised organisation that trains workers or assesses risks (čl. 64 st. 1 tač. c, d of the law on safety at work). Witness: the Ministry examines whether a licensed company trains its clients' workers lawfully and, on what it finds, withdraws the licence (čl. 21 st. 1 tač. c of the rulebook). Under čl. 102 of the law on the organisation of administrative bodies a ministry has the right to supervise the lawfulness of legal persons' work when a law authorises it. Čl. 68 of the law on safety at work authorises the Ministry only 'u dijelu' on periodic inspections of means of work and protective equipment. The rulebook gives it all four professional tasks. Priority: the laws are of higher rank and name the norm to apply, but a rulebook contrary to a law stays a finding (subordinate illegality); no clause of the acts orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2017.conflict). MH-1443 added čl. 102, so that the case no longer rests on reading čl. 68 a contrario alone, and took out čl. 74 of the law on safety at work, since the cantonal inspection and the Ministry's supervision could stand side by side. Readings it rests on: (1) 'zakonom' in čl. 102 is a law and not a ministry's rulebook; (2) licensed organisations are not legal persons with public powers in these tasks (35/05 čl. 26 to 30), since the law transfers no administrative task to them by the licence; (3) no other law authorises the supervision (none is known from the corpus, but not every federal law is there). The tests of harmful agents (tač. a) are counted as covered by čl. 68, against the finding. The omission in čl. 68 may be a drafting slip. This is about which body the law empowers, not constitutional competence. Text: 79/20 as adopted (the Parliament of FBiH's PDF); 35/05 from the Government of FBiH's copy; the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
   "found_in": "MH-1094",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2017",
+    "theorem": "BihLaw.Findings.Bih2017.conflict"
+  }
 }
