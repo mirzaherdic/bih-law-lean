@@ -43,3 +43,17 @@ administrative disputes and the constitutional right to a court.
 - **KZ čl. 363** is about radio and television stations and hate speech in the media: the nearest rules are KS čl. 8 st. (5) j) and BPK čl. 7 st. (5) i) (insulting religious, national or racial feelings); no evident overlap.
 - **Weapons law against public order law of the same canton.** Showing or using a weapon in public: KS čl. 8 st. (5) g) and h) (500 to 1.500 KM) and weapons čl. 37 with čl. 77 (1.000 to 2.000 KM); BPK čl. 7 st. (5) g) and h)
   (300 to 1.500 KM) and the weapons law's čl. 34 with čl. 75 (500 to 1.000 KM).
+
+## Public order: noticed while extracting the norms (MH-1672)
+
+Both laws read in full. **Not checked as conflicts.**
+
+- **Two fines for one neglect by a parent.** A minor under 16 commits a misdemeanour between 23:00 and 06:00: KS čl. 8 st. (4) f) (400 to 1.200 KM) and st. (5) l) (500 to 1.500 KM), in the same words about neglect; BPK čl. 7 st. (4) g)
+  (250 to 1.000 KM) and st. (5) k) (300 to 1.500 KM). Counter-reading: the night item is the special rule.
+- **Prostitution.** KS čl. 8 st. (5) c), BPK čl. 7 st. (5) c) fine inducing another to prostitution and letting premises for it as a misdemeanour; KZ čl. 210 st. (1) punishes inducing 'radi zarade ili druge koristi' and taking part in
+  organising it with prison from six months to five years. KZ asks for gain, the cantonal laws do not. A minor: KZ čl. 210g.
+- **Weapon in public without the word 'unauthorised'.** BPK čl. 7 st. (5) g) fines whoever 'рукује или показује оружје' in a public place, item h) only unauthorised use; KS čl. 8 st. (5) g) has 'neovlašteno'. Čl. 4 g) BPK defines unauthorised use.
+- **Appeals about contributions, BPK čl. 6.** St. (7) and (10) speak of the decisions of st. (4) and (5); the ban on further collecting is in st. (9) and is not named, so its appeal and suspensive effect are open. The appeal
+  period is three days: compare the FBiH law on administrative procedure. KS čl. 7 st. (7) names st. (5) and (6) rightly and sets no period.
+- **Appeal against a ban on an event, BPK čl. 5.** The ban may come 24 hours before the event (st. (5)); 48 hours to appeal and 24 to decide (st. (6)), with no suspensive effect (st. (7)): the appeal can come too late.
+- **Treatment of addiction.** BPK čl. 9, first paragraph, names alcohol only, KS čl. 10 st. (1) also narcotic drugs; BPK čl. 7 has no item on taking drugs in public (KS čl. 8 st. (5) i)).

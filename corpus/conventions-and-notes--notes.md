@@ -144,6 +144,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državnoj službi (MH-934) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-986) | `notes/canton-bosansko-podrinjski.md` |
 | Decree on architectural barriers (MH-1216) | `notes/canton-bosansko-podrinjski.md` |
+| Public order law (MH-1672) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -169,6 +170,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o lokalnoj samoupravi (MH-1378) | `notes/canton-sarajevo.md` |
 | Subsidies for places in kindergartens (MH-1520) | `notes/canton-sarajevo.md` |
 | Social protection law (MH-1529) | `notes/canton-sarajevo.md` |
+| Public order law (MH-1672) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Preschool, adult education and recognition laws (MH-767) | `notes/canton-srednjobosanski.md` |

@@ -105,3 +105,11 @@ Act: `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-
 - **Norms** (MH-1535): 376, every article in force, the transitional provisions included; conventions in `corpus/conventions/social-protection.md`. Slips of the text stay in the
   norms as printed (čl. 27 st. 3 'iz prethodnog stava', čl. 13a st. 4 'stava 2.', čl. 46 st. 3 'stava 3.'): the `refs` name the paragraph printed, not the one meant.
 - **Kindergartens**: čl. 162 to 164. Leads: `documentation/leads/mh-1529-ks-social-protection.md`.
+
+## Public order law (MH-1672)
+
+Act: `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (18/07, 7/08, 34/20)
+
+- **Norms**: 130, every article. The fine of čl. 8 st. (5) is printed '500,00 do 1.500,00' without 'KM'; read as KM, as in the other paragraphs. Items f) of st. (2) and l) of st. (3) come from 7/08, item m) of st. (5) from 34/20.
+- **Read from the context**: čl. 7 st. (5) and (6) do not say who refuses or forbids; the norms name the mayor, who gives the approval (st. (2)), with the condition that the text names no actor.
+- Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`.

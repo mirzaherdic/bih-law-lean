@@ -188,3 +188,12 @@ Acts: `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-ot
 - It repeats the Kanton Sarajevo decree 5/00: three articles, rules in the annex, cited `Prilog tač. 1.3.1`. The norms follow the KS norms, with the
   quotes from this text; where a measure or word differs, `action` says what is printed here. The text is the Ministry's copy, not the gazette page.
 - Comparison and what would reopen it: `documentation/leads/mh-1216-bpk-accessibility.md`.
+
+## Public order law (MH-1672)
+
+Act: `canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (11/14, Cyrillic)
+
+- **Norms**: 133, every article; the wording follows the Kanton Sarajevo law, and where it differs `action` says what is printed here. Item letters are Cyrillic: `corpus/conventions/misdemeanours.md`.
+- **References kept as printed**: čl. 6 st. (7) and (10) name 'st. (4) and (5)', though st. (4) holds no decision and the ban is in st. (9); čl. 6 st. (11) names st. (6) for the approval of st. (1).
+- **Read from the context**: čl. 6 st. (5) and (9) do not say who refuses or forbids; the norms name the mayor (st. (1) and (6)), with the condition that the text names no actor.
+- Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`.
