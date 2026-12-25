@@ -105,7 +105,7 @@ ACTS = [
         "published": {"issue": "63/21", "date": "2021-08-11", "source": "act list of Službene novine FBiH 63/21 on sluzbenilist.ba (gazette_toc.py, MH-1571)"},
         "notes": [
             "Rulebook of the Management Board of the Institute for medical assessment of health (Institut za medicinsko vještačenje zdravstvenog stanja), "
-            "no. U.O. 09/21 of 20. 5. 2021, under čl. 14 and 20 of the law on the Institute (70/07, 26/14, 40/18; not in corpus/), Službene novine "
+            "no. U.O. 09/21 of 20. 5. 2021, under čl. 14 and 20 of the law on the Institute (70/07, 26/14, 40/18, 25/22; fbih/zakon-o-osnivanju-instituta-za-medicinsko-vjestacenje-zdravstvenog-stanja), Službene novine "
             "Federacije BiH 63/21 (11. 8. 2021, act 1537); in force thirty days after publication (čl. 45 st. 2). Čl. 43 ends the rulebook 6/10 and the "
             "Lista invaliditeta 32/10.",
             TEXT_63_21,

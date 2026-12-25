@@ -124,6 +124,21 @@ Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_
   `FMBI/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf` (33/04; ingested in MH-1589). By title only: rulebooks on assessing damage to the organism of persons with disabilities 78/21 (1. 10. 2021) and 41/25 (4. 6. 2025); the law on the Institute 70/07, 26/14, 40/18, 25/22.
 - **Check of the table.** Every word of the parsed List was compared with the plain text layer of the PDF: the same words, none missing.
 
+## The law on the Institute for medical assessment (70/07 to 25/22) (MH-1954)
+
+Recipe `scripts/corpus/fbih_medical_institute.py`. `REG` is the Government's old register, `fbihvlada.gov.ba/bosanski/zakoni/`, through the Wayback Machine. Full addresses: `source_urls` in `meta.json`.
+
+| Text | File | Use |
+|---|---|---|
+| 70/07 (1. 10. 2007) | `REG/2007/zakoni/16bos.htm`; Croatian `16hrv.htm`, the same words as the Ministry's copy `ae5b410d-…` (MH-1561 above) | ingested; no gazette page seen |
+| 26/14 (4. 4. 2014) | `REG/2014/zakoni/6.html` | applied; no gazette page seen |
+| 40/18 (25. 5. 2018) | `REG/2018/zakoni/12.htm`; gazette page, a scan, `api.fmrsp.gov.ba/files/e0fdc5a5-…`: the same words | applied |
+| 25/22 (31. 3. 2022) | `parlamentfbih.gov.ba`, Usvojeni materijali 2022, `Zakon o izmjenama o institutu bos.pdf` | applied; no gazette page seen |
+
+- **Title.** The gazette's title is 'Zakon o osnivanju Instituta …'. The earlier decree 17/06 was not looked for.
+- **Act lists** 2007 to 100/26 (`gazette_toc.py`; 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22 list no act): no other change. Seen by title: the Institute's rulebook 6/10 (before 63/21), changes of its Rules 52/22, price lists 26/12, 64/22 and 62/26.
+- `fbihvlada.gov.ba` itself asks for a browser and was not worked around; the Wayback Machine refuses many requests at once: fetch one file at a time.
+
 ## The percentage of military disability and its List (41/04) (MH-1586)
 
 `corpus/fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`, built by `scripts/corpus/fbih_military_disability.py`. Read on 2026-12-24. `FMBI` as in the section MH-1571; its files are read from the Wayback Machine.

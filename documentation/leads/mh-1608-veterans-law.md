@@ -3,7 +3,7 @@
 "Law": `fbih/zakon-o-pravima-branilaca-i-clanova-njihovih-porodica`; "care", "orthopaedic", "military" and "commissions" rulebook: the four of 41/04, "military List" the list of the third; "63/21": the rulebook on medical assessment; "Lista": its Lista invaliditeta.
 **Read whole**: the law; the care, orthopaedic and commissions rulebooks; 54/19; 82/09. **Read in part**: military rulebook čl. 1–19, List points 151–169, 194–202, 230–235, 290–308 and every point of group I (whole in MH-1587); 63/21 čl. 1–9, 15–18, 21, 22, 27, 40–43; Lista čl. 1–12; 60/23 čl. 1–34; 41/13; the pension law čl. 1, 2, 40–44;
 the ZUP čl. 2, 3, 216, 225–229, 235, 236, 239, 240, 246, 247, 255–262; the ZUS čl. 11, 25; the hiring decree 13/19 čl. 1–14; the civil service law čl. 1, 24–31; the law on namještenici čl. 22–33; the state law on discrimination čl. 1–6, 24.
-**Missing texts**: 17/13, 34/18 (military rulebook); 15/13 (orthopaedic rulebook); 29/11, 63/15, 22/16, 44/18 (commissions rulebook) and the later rulebooks of its subject 62/23, 21/24; the law on the Institute for medical assessment 70/07, 26/14, 40/18; the state law on gender equality. No finding that rests on them can be certified before they are read.
+**Missing texts**: 17/13, 34/18 (military rulebook); 15/13 (orthopaedic rulebook); 29/11, 63/15, 22/16, 44/18 (commissions rulebook) and the later rulebooks of its subject 62/23, 21/24; the state law on gender equality. No finding that rests on them can be certified before they are read.
 The law's text is consolidated by the project from the Ministry's copies.
 
 ## Candidates added (18)
@@ -20,7 +20,7 @@ The law's text is consolidated by the project from the Ministry's copies.
 | BIH-2698 | law čl. 9 st. 5 vs čl. 45 | duty_conflict | psychosomatic damage shown after the 90 days |
 | BIH-2699 | law čl. 49 st. 1 vs čl. 35 st. 1 | permission_conflict | worsened illness: four years to wait, three to lapse |
 | BIH-2700 | law čl. 13 st. 2 item 1 vs care rulebook čl. 3 | duty_conflict | group I by a damage outside the list; no missing amendment |
-| BIH-2701 | law čl. 47 st. 1 vs 63/21 čl. 4 st. 1 | duty_conflict | blocked: law on the Institute |
+| BIH-2701 | law čl. 47 st. 1 vs 63/21 čl. 4 st. 1 | duty_conflict | candidate; the law on the Institute, read in MH-1954, does not settle it |
 | BIH-2702 | law čl. 15 st. 1 vs orthopaedic rulebook čl. 1 | permission_conflict | one blind eye not removed; blocked: 15/13 |
 | BIH-2703 | law čl. 9 st. 5 vs military List point 232 | duty_conflict | late neurosis; blocked: 17/13, 34/18 |
 | BIH-2704 | law čl. 13 st. 2 item 2 vs military List point 194 | duty_conflict | old hemiplegia; blocked: 17/13, 34/18 |
@@ -29,7 +29,7 @@ The law's text is consolidated by the project from the Ministry's copies.
 | BIH-2707 | law čl. 20 st. 1 item 1 vs state law on discrimination čl. 2, 6 | duty_conflict | widow at 45, widower at 60; rests on an open term |
 | BIH-2708 | law čl. 3, 10, 12 | gap | a total between two groups; twin of BIH-2598 |
 
-Certify: MH-1952 (BIH-2692 to 2695), MH-1953 (BIH-2691, 2698, 2699, 2700, 2706, 2707). BIH-2701 waits for MH-1954 (the law on the Institute), BIH-2702 to 2705 for the missing amendments.
+Certify: MH-1952 (BIH-2692 to 2695), MH-1953 (BIH-2691, 2698, 2699, 2700, 2706, 2707). MH-1967 (BIH-2701; the law on the Institute is in the corpus since MH-1954). BIH-2702 to 2705 wait for the missing amendments.
 
 ## The leads of MH-1589
 

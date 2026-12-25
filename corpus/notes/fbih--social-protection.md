@@ -61,6 +61,19 @@ Acts: `fbih/pravilnik-o-jedinstvenim-kriterijima-i-pravilima-postupka-medicinsko
 - **Numbers.** 63/21 has no čl. 44. 'Institut' is the Institute for medical assessment of health; 'konačan' in čl. 29 st. 7 and čl. 36 st. 4 is said of its finding, not of a decision on a right.
 - **Leads, not findings**: `documentation/leads/mh-1571-medical-assessment.md`.
 
+## Zakon o osnivanju Instituta za medicinsko vještačenje zdravstvenog stanja, 70/07 to 25/22 (MH-1954)
+
+Act: `fbih/zakon-o-osnivanju-instituta-za-medicinsko-vjestacenje-zdravstvenog-stanja`
+
+- **Consolidated here**, not by an authority: quote an amended provision with its amending act. Only 40/18 was read on a gazette page.
+- **It says nothing on who assesses.** No article sets the number or the qualification of the physicians. Čl. 5 st. 1 and 6 (25/22) speak of 'ljekari vještaci i komisije'; čl. 7 and 20 leave procedure and criteria to the Institute's Rules and general act (63/21). It neither names nor repeals the commissions of the veterans' law (čl. 47).
+- **25/22** changed čl. 2 (now permanent functional damage, before 'definitivno stanje organizma'), 5 and 6. 63/21 is of 2021 and older than this wording.
+- **82/09 cites čl. 5 as it was**: its čl. 7 st. 8 wants the national composition of čl. 5 (now st. 6), its čl. 6 st. 7 'kantonalna odjeljenja' (now six towns).
+- **Citing.** Paragraphs by position; only čl. 5 and 31a print numbers. The indents have no `tač.` form: one norm per indent on the paragraph.
+- **Two reviews.** Čl. 12 st. 2 and 3: any user, by the Institute's general act (63/21 čl. 34 to 36). Čl. 31a: pension cases of invalidity category I and II only.
+- **A bill of 23. 10. 2026** (čl. 23a, personal data) is in procedure: check at the next maintenance.
+- **Leads, not findings**: `documentation/leads/mh-1954-medical-institute.md`.
+
 ## Pravilnik o utvrđivanju procenta vojnog invaliditeta with its Lista, 41/04 (MH-1586)
 
 Act: `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta`
