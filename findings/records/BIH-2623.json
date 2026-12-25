@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2623",
+  "title": "Child without parental care who is not a citizen of BiH, Kanton Sarajevo: no rights under the cantonal law, foster care included (KS Zakon o socijalnoj zaštiti čl. 6) vs placement in a foster family for every child under three, whatever the citizenship (FBiH Zakon o hraniteljstvu čl. 1 st. 2, 38 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 6",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Prava po ovom zakonu ne mogu ostvariti osobe koje nisu državljani Bosne i Hercegovine, ukoliko ovim zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 45",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Hraniteljstvo je oblik zaštite izvan vlastite porodice kojim se djetetu ili odrasloj osobi u skladu sa Zakonom o hraniteljstvu Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 38 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Dijete do treće godine smješta se u hraniteljsku porodicu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 1 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Djeci i odraslim licima koja su privremeno ili trajno bez roditeljskog, odnosno porodičnog staranja omogućit će se zaštita u porodičnom okruženju."
+    }
+  ],
+  "explanation": "Who: a foreign or stateless child of two without parental care, with residence in Kanton Sarajevo. The federal law speaks of 'dijete' and 'djeca' without a condition of citizenship; where it wants one, for the carer, it says so (čl. 17 st. 1 a) and st. 2). The canton bars persons who are not citizens from the rights of its law, which regulates foster care in čl. 45 to 48. Doubts: (1) as for residence (čl. 7 st. 1), the words 'u skladu sa Zakonom o hraniteljstvu' in čl. 45 may be another rule 'ovim zakonom', or foster care may be a right of the federal law only; then nothing collides, though the articles that depart from the bar say so ('Izuzetno od člana 6. ovog zakona', čl. 132 st. 3, 148a, 156 st. 2); (2) the bar on non-citizens in the federal law on the basics of social protection (36/99 čl. 7 st. 4) covers only the rights 'utvrđena ovim Zakonom', which placement in another family left with 19/17 čl. 59, so it does not support the canton; (3) čl. 30 st. 2 ties competence to 'prebivalište', which not every foreign child has; the witness has it. The state law on foreigners and the asylum law, which may give such a child care on their own, were not compared. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1567",
+  "found_at": "2026-12-25"
+}

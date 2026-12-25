@@ -1,0 +1,130 @@
+{
+ "act_dir": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+ "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 19/17",
+ "version": "19/17 as published; no amending act found",
+ "id": "fbih-zoh-25",
+ "module": "FbihZoh25",
+ "title": "FBiH foster care law čl. 25 st. 3, 5 and čl. 50 st. 1, 3: the decision on an applicant with a positive assessment, by kinship and training",
+ "situation": {
+  "name": "FosterApplicant",
+  "doc": "An applicant with a positive expert assessment (čl. 24), by whether he is a kinship carer and whether an educator has given a positive opinion on his training."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kin",
+   "kind": "bool",
+   "name": "kinship foster carer",
+   "evidence": {
+    "article": "čl. 50 st. 3",
+    "quote": "centar će srodničkom hranitelju odrediti rok"
+   }
+  },
+  {
+   "field": "trained",
+   "kind": "bool",
+   "name": "a positive opinion of the educator exists",
+   "evidence": {
+    "article": "čl. 25 st. 3",
+    "quote": "pozitivnog stručnog mišljenja edukatora"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Decision25",
+  "doc": "the decision of the centre",
+  "values": [
+   {
+    "ctor": "met",
+    "label": "rješenje o ispunjavanju uvjeta",
+    "spellings": [
+     "rješenje o ispunjavanju uvjeta",
+     "rješenja o ispunjavanju uvjeta"
+    ]
+   },
+   {
+    "ctor": "notMet",
+    "label": "rješenje o ne ispunjavanju uvjeta"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every applicant with a positive assessment",
+  "evidence": {
+   "article": "čl. 25 st. 1",
+   "quote": "Nakon dobijanja pozitivne stručne procjene"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 25 st. 3",
+   "norm": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine#cl-25-3",
+   "given": [
+    [
+     "trained",
+     true,
+     "pozitivnog stručnog mišljenja edukatora"
+    ]
+   ],
+   "when": [],
+   "out": "met",
+   "evidence": "U roku osam dana od dana pribavljanja pozitivnog stručnog mišljenja edukatora iz stava (2) ovog člana, centar podnosiocu prijave iz člana 23. stav (1) ovog zakona izdaje rješenje o ispunjavanju uvjeta za obavljanje hraniteljstva."
+  },
+  {
+   "cite": "čl. 25 st. 5",
+   "norm": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine#cl-25-5",
+   "given": [
+    [
+     "trained",
+     false,
+     "nije dobilo pozitivno stručno mišljenje edukatora"
+    ]
+   ],
+   "when": [],
+   "out": "notMet",
+   "evidence": "Licu iz člana 23. stav (1) ovog zakona koje nije dobilo pozitivnu stručnu procjenu iz člana 24. stav (1) ovog zakona ili nije dobilo pozitivno stručno mišljenje edukatora iz stava (2) ovog člana, centar donosi rješenje o ne ispunjavanju uvjeta za obavljanje hraniteljstva.",
+   "unless": [
+    {
+     "field": "kin",
+     "is": true,
+     "cite": "čl. 50 st. 1",
+     "words": "izuzev srodničkog hranitelja, prije izdavanja rješenja",
+     "reading": "čl. 50 st. 1 (and st. 2 in the same words for adults) frees the kinship carer from training before the decision, so its absence cannot yet count against him"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 50 st. 3",
+   "norm": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine#cl-50-3",
+   "given": [
+    [
+     "kin",
+     true,
+     "srodničkom hranitelju"
+    ]
+   ],
+   "when": [],
+   "out": "met",
+   "evidence": "Nakon izdavanja rješenja o ispunjavanju uvjeta za obavljanje hraniteljstva centar će srodničkom hranitelju odrediti rok u kojem mora izvršiti osposobljavanje i učestvovanje u edukaciji, odnosno obuci za obavljanje hraniteljstva"
+  }
+ ],
+ "readings": [
+  "The exception for kinship carers is written in čl. 50 st. 1 and 2, not in čl. 25: the noexc variant shows the collision that arises when čl. 25 st. 5 is read alone.",
+  "čl. 50 st. 3 presupposes that the decision is issued before the training; read as fixing the outcome for a kinship carer who meets the other conditions."
+ ],
+ "outside": [
+  {
+   "article": "čl. 25 st. 1",
+   "quote": "i njegov bračni, odnosno vanbračni partner imaju obavezu proći edukaciju",
+   "status": "unsupported",
+   "why": "the partner's own duty; no text gives an outcome for its breach; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

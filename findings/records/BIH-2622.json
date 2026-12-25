@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2622",
+  "title": "Child without parental care who moved to Kanton Sarajevo less than a year ago: no rights under the cantonal law, foster care included, until a year of residence (KS Zakon o socijalnoj zaštiti čl. 7 st. 1) vs placement in a foster family by the centre of the child's residence, with no minimum time (FBiH Zakon o hraniteljstvu čl. 1 st. 2, 30 st. 2, 38 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 7 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/52_21.pdf",
+      "quote": "Prava po osnovu ovog zakona mogu ostvariti osobe koje neposredno prije podnošenja zahtjeva imaju prebivalište najmanje godinu dana u Kantonu Sarajevo (u daljem tekstu: Kanton), ukoliko ovim zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 45",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Hraniteljstvo je oblik zaštite izvan vlastite porodice kojim se djetetu ili odrasloj osobi u skladu sa Zakonom o hraniteljstvu Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 38 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Dijete do treće godine smješta se u hraniteljsku porodicu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 1 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Djeci i odraslim licima koja su privremeno ili trajno bez roditeljskog, odnosno porodičnog staranja omogućit će se zaštita u porodičnom okruženju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 30 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Za rješavanje o priznavanju prava i upućivanju na smještaj u hraniteljsku porodicu, kao i zaključivanje ugovora o hraniteljstvu mjesno je nadležan centar prebivališta hranjenika."
+    }
+  ],
+  "explanation": "Who: a child of two without parental care whose residence (prebivalište) was moved to Kanton Sarajevo six months ago, and the Sarajevo centre for social work. The federal law has a child under three placed in a foster family (čl. 38 st. 2), promises care in a family to children and adults without it (čl. 1 st. 2) and makes the centre of the person's residence competent (čl. 30 st. 2), with no minimum length of residence. The canton regulates foster care in its own law (čl. 45 to 48, among the forms it pays for in čl. 170) and lets only persons with a year of residence exercise the rights of that law. The exception of čl. 7 st. 2 (residence on 30. 4. 1992 and returnee status) does not reach the child; čl. 38 st. 4 of the federal law (an institution, for justified reasons and in the child's best interest) is left out of the witness. Main doubt: čl. 45 gives foster care 'u skladu sa Zakonom o hraniteljstvu', which can be read as another rule 'ovim zakonom' within the closing words of čl. 7 st. 1, or as saying that the right rests on the federal law and is no right 'po osnovu ovog zakona'; on either reading there is no conflict. Against it: čl. 46 has the right recognised under the cantonal law and names no exception to čl. 7, while the articles that depart from the year say so ('Izuzetno od člana 7. ovog zakona', čl. 25, 58b, 148a). Čl. 67 helps persons from another canton and persons without a known residence, not this child. Related: BIH-2125, the same bar for the permanent allowance. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1567",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,328 @@
+{
+ "issue": "MH-1567",
+ "kind": "sweep",
+ "title": "FBiH foster care law (19/17), within itself and against the social protection law (36/99), the Porodični zakon and the Kanton Sarajevo social protection law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "3579fb6e91e51963d999ab96a91a4d9400c7d56194d3d585fe073dd9ba28e3cb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+   "fingerprint": "46dfb3ab099b9c7754152a88dfc7aa9e715d907f23284045068ca9ad28844b68",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+   "fingerprint": "3882fbea2ba2deed5c2fe1e9dce53efe97e32031c8c0bca9cf78f6fb6a7eac67",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 25 st. 6, 27 st. 2, 29, 51 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Deletion of a carer from the register before the negative decision is final.",
+    "findings": [
+     "BIH-2621"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1 st. 2, 30 st. 2, 32 st. 2, 34 st. 2, 38 st. 2",
+     "KS čl. 6, 7 st. 1, 13 st. 1, 45, 48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "Against the Kanton Sarajevo law: residence, citizenship, base of the payments. BIH-2125 has the same bar of residence for the permanent allowance.",
+    "findings": [
+     "BIH-2622",
+     "BIH-2623",
+     "BIH-2624"
+    ],
+    "related": [
+     "BIH-2125"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–61 (čl. 53 is ended)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself and against the acts of the entries below; beyond the four candidates nothing found. Every lead of MH-1548 has its outcome in the leads file; the training of kinship carers is settled by the express exception of čl. 50 st. 1 and 2.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "36/99 čl. 3, 7, 9, 41–45, 97, 98, 100 with 19/17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom"
+    ],
+    "note": "No collision: different cases, or the later and special 19/17 decides. Čl. 98 and 100 refer to ended articles, a mechanical matter."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PZ čl. 5, 124, 129–131, 134–157, 160–190, 213–226, 304–306 with 19/17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Compatible, or 19/17 is the later rule for foster carers (PZ čl. 187 st. 4 with 19/17 čl. 27, 28). The rest of the PZ was not compared."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 1–17, 45–48, 170–175 with 19/17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "Consent, appeal, training and fines: no collision."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 25 st. 3, 5",
+     "čl. 50 st. 1, 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoh-25.json",
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Kinship and training against the centre's decision: no overlap and no gap with the exception of čl. 50 st. 1; without it (noexc) čl. 25 st. 5 collides with čl. 50 st. 3.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoh-25"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 18 st. 1, 20, 21 st. 2–5, 22 st. 2–4",
+     "KS čl. 6, 7 with 19/17 čl. 38 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "Obstacles and exceptions that rest on the best interest and on a team's assessment (open terms), and pairs of acts of two orders, which a schedule does not take. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 19 st. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Ages written 'manja od 25 i veća od 50 godina': the first number has no unit word of its own and run.py refused the threshold. Not searched by the tool; read by hand: st. 2 and the end of st. 3 are express exceptions."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 17 st. 5, 6",
+     "čl. 32 st. 3–5",
+     "čl. 34 st. 3",
+     "čl. 33 st. 1–4",
+     "čl. 21, 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Least shares of an average pay, increases per person, days of care against an open 'opravdano odsustvuje', and counts of children that are themselves the conduct. Not searched by the tool; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "Only the articles that meet the foster care law were compared, and none sorts the same case by a number."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–61 (čl. 53 is ended)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Read. Čl. 19 st. 1 and 3 join two alternatives by 'i', not two conditions; čl. 55 b) reaches a carer whose decision ended while the contract stands. Wrong references (čl. 25 st. 1, 26 st. 6, 54) are mechanical."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–61 (čl. 53 is ended)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Read. Čl. 25 st. 1 names the training of educators by a wrong reference; read with čl. 48 st. 3 and 50 it can be met. Notices (čl. 26 st. 2, 28), plan (čl. 38 st. 1) and time limits (čl. 25, 29, 51 st. 3) can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of 19/17, 36/99 and PZ"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: 27 definitions. The circles of 19/17 čl. 2 are harmless (carer, family, contract name each other); čl. 2 g) and 34 st. 1 describe the maintenance payment alike; PZ čl. 314 st. 2 names the opponent of the proposer inside its own sentence, no circle of meaning.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom corpus/fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 with čl. 8–52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Read. No centre in the municipality: 36/99 čl. 3 and PZ čl. 5 st. 2 name the municipal service. Costs in the year after schooling: čl. 35 st. 2. Time limit of the appeal of čl. 30 st. 4: the general administrative procedure."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 57–61",
+     "36/99 čl. 19 st. 1 item 3, 31–40"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "Čl. 59 ended the old articles from the day the law began to apply, so they never govern with it. Čl. 53 is ended by 52/22 čl. 49 and not used. The transitional periods are over. The four pairs are in the versions in force now."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1567-fbih-foster-care-search.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-hraniteljstvu-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+     "canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom"
+    ],
+    "note": "The limits on children (čl. 21) and the least shares of payments (čl. 32, 34) are not parts of one whole; no set of duties divides a sum."
+   }
+  ]
+ }
+}

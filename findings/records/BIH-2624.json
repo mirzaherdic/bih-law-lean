@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2624",
+  "title": "Base of the foster carer's fee and of the maintenance payment in Kanton Sarajevo: the average net pay of the canton times a coefficient set by its Government (KS Zakon o socijalnoj zaštiti čl. 13 st. 1, 48) vs the average net pay of the Federation (FBiH Zakon o hraniteljstvu čl. 32 st. 2, 34 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 13 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Osnov za utvrđivanje novčanih i drugih materijalnih davanja je prosječna neto plaća ostvarena u Kantonu u prethodnoj kalendarskoj godini pomnožena sa odgovarajućim koeficijentom (u daljem tekstu: prosječna plaća)."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+      "article": "čl. 48",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/zakon_broj28.vp_-_pdfdownload.pdf",
+      "quote": "Ministar će instrukcijom iz člana 13. stava 3. ovog zakona utvrditi iznose novčanih davanja i način isplata za hraniteljstvo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 32 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Osnovica za utvrđivanje iznosa hraniteljske naknade je prosječna neto-plaća isplaćena u Federaciji prema objavljenom podatku Federalnog zavoda za statistiku za prethodnu godinu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 34 st. 2",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Osnovica za utvrđivanje iznosa naknade za izdržavanje hranjenika je prosječna isplaćena neto-plaća u Federaciji prema objavljenom podatku Federalnog zavoda za statistiku za prethodnu godinu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 32 st. 3",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "Mjesečna naknada hranitelju po jednom hranjeniku iznosi najmanje 15% od osnovice iz stava (2) ovog člana"
+    }
+  ],
+  "explanation": "Who: every foster carer and person in foster care whose payments are fixed in Kanton Sarajevo. The federal law fixes the base of both payments, the average net pay in the Federation of the previous year. The canton has the minister set the amounts for foster care in the instruction of čl. 13 st. 3, which fixes amounts from the base of čl. 13: the average net pay in the canton times a coefficient of the cantonal Government. One amount cannot be reckoned from both bases, and with a low enough coefficient it falls below the federal least shares (15 % and 30 % of the fee, 30 % and 50 % for maintenance). Doubts: (1) čl. 48 names the instruction and not the base, so the minister may set the foster care amounts in it on the federal base; then both are honoured. Against it: čl. 13 st. 1 gives the base for 'novčanih i drugih materijalnih davanja' without exception, and st. 3 has the instruction made after the coefficient; (2) the federal shares are minimums, so the canton may give more; but čl. 32 st. 2 and 34 st. 2 fix the base itself and not only a floor. If only the amount counts, the pair collides only where the cantonal base is lower than the federal one. The instruction and the coefficient are not in the corpus, so no actual amount is claimed. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order and binds the cantons to align their rules with it (čl. 60), which names the norm to apply but does not settle a cross-order pair. Texts: 19/17 as published (no amending act found), the canton's official consolidated text 38/14 with the later amendments applied by the project.",
+  "found_in": "MH-1567",
+  "found_at": "2026-12-25"
+}
