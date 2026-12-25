@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1321 · Cross-check: BIH-1365, BIH-1370, BIH-1375 certified; BIH-1380 stays a candidate (whether 45/10 čl. 69 ended the full pay of suspended employees is open; follow-up filed)
 - 2026-12-25 · MH-1322 · Cross-check of BIH-1343, 1352, 1354, 1356, 1358 (Unsko-sanski kanton civil service law vs FBiH employees law): all five certified, differences in the explanations
 - 2026-12-25 · MH-1671 · Norms of the Bosansko-podrinjski weapons law (10/17, 13/19, 11/21, 16/23): 645 norms on all 91 articles, every paragraph linked; conventions, notes, and leads for MH-1673 (two fines for one act, a penalty without a duty, decisions without reasons)
 - 2026-12-25 · MH-1663 · Norms of the state Zakon o veterinarstvu u BiH (34/02): 760 norms on all 103 articles and Prilog 1, every paragraph and list item read. Prilog 1 compared with the gazette pages; their footnote (the asterisk marks 26 especially dangerous diseases) added. Leads for MH-1664
