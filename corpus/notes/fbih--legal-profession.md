@@ -23,7 +23,7 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 
 ## Zakon o parničnom postupku (MH-1981)
 
-`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: 342 on čl. 1–121 (MH-2019; every paragraph and list item linked), then MH-2021, 2022, 2023; search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
+`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; norms: 711 on čl. 1–235 (MH-2019, MH-2021; every paragraph and list item linked), then MH-2022, 2023; search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
 
 - **Old cases**: 98/15 čl. 106 keeps the text before 98/15 for cases with a first-instance decision given before 31. 12. 2015. It is in no article of the corpus.
 - **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1, and its norms are cited on the article (`čl. 25`).
@@ -34,6 +34,10 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 - **Seen while extracting čl. 1–121** (unchecked, for MH-2024): čl. 74 st. 2 lets a counterclaim be filed after the preparatory hearing if 'tuženi' consents, though the defendant is the one who files it (the plaintiff seems meant);
   čl. 52 st. 3 asks for a written, signed agreement only for 'sporazum iz stava 2.', not for the agreement of st. 1; čl. 112 st. 4 lets the court postpone ('odgoditi') a hearing of its own motion only in cases this law provides for,
   in the article on adjournment ('odlaganje'), while the postponement is in čl. 111.
+- **Seen while extracting čl. 122–235** (unchecked, for MH-2024): čl. 227 st. 1 and 227a st. 1 order the second-instance court to annul and return the case without a limit, while čl. 224 st. 2 allows that only once and
+  čl. 217 st. 3 then orders a trial before the second-instance court (e.g. a judgment given twice without a main trial, čl. 227 st. 1 tač. 3); čl. 221 ends its list of čl. 209 st. 2 tač. 2, 3, 8, 9, 12 and 13 with
+  'koje se odnose na stranačku sposobnost i zastupanje', which fits tač. 8 only; čl. 208 st. 3 lets a judgment on admission or waiver be challenged for 'zabluda', st. 4 speaks of 'bitna zabluda'; the time limit for an appeal runs
+  'od dana donošenja presude' in čl. 203 st. 1 and from the first day after it in čl. 185 st. 3; čl. 159 excludes any appeal against the decisions on experts of čl. 152, while čl. 153 st. 5 excludes only a separate one against the decision on their exclusion.
 
 ## Zakon o notarima (MH-1981)
 

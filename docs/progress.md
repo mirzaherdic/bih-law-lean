@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2021 · Norms of the FBiH Zakon o parničnom postupku, part 2 (čl. 122–235: evidence, decisions, appeal): 369 norms, 711 in all; every paragraph and list item linked; five oddities noted for the search (MH-2024)
 - 2026-12-25 · MH-2031 · Norms of the six laws on public gatherings and public events of Kanton 10, Srednjobosanski and Zapadnohercegovački kanton extracted: 742 norms (144, 110; 135, 100; 146, 107), every paragraph and item linked; conventions in misdemeanours.md. Candidate search: MH-2036.
 - 2026-12-25 · MH-2010 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 16 to 261 (contracts, damage, securities): 496 norms on 212 articles, no unread unit there; conventions in corpus/conventions/contracts.md; čl. 262 to 453 filed as a follow-up
 - 2026-12-25 · MH-1680 · Weapons laws of Srednjobosanski kanton (12/14 to 10/22), Hercegovačko-neretvanski kanton (5/17, 5/20) and Kanton 10 (7/26) searched within themselves and against the FBiH criminal, misdemeanour and procedure laws; 22 candidates (BIH-2935 to 2956), every weapons lead of MH-1649, MH-1675 and MH-1677 decided; certify batches filed
