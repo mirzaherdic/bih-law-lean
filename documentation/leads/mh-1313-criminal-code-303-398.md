@@ -36,6 +36,9 @@ twice, the conditions cross, and one band allows what the other forbids. Otherwi
 - **BIH-2258** proved (MH-1621). Even judged by side, a go-between who works for both sides is in both articles.
 - **BIH-2260** proved (MH-1621). Čl. 382b st. 5 is not narrower than čl. 383, not even than its st. 1. Open: whether a bribe is a benefit obtained by the abuse.
 - **BIH-2261** rejected (MH-1621). Čl. 392 lies within čl. 383 st. 1, and st. 2 and 3 only grade that offence, so čl. 392 displaces the article at every amount.
+- **BIH-2254** proved (MH-1622): one offence described twice, crossing conditions.
+- **BIH-2253, 2255** rejected (MH-1622), as BIH-2261. Against a judge čl. 358 st. 3 lies within čl. 359a st. 1, and čl. 396 within čl. 393 st. 3; čl. 359a st. 2 and čl. 393 st. 4 only grade those offences.
+- **BIH-2262, 2265** rejected (MH-1622): two offences. The persons in the data and the holder of the protected system; the relations of the peoples and the endangered public order.
 
 ## Leads of MH-1304 that were dropped
 

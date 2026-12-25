@@ -121673,7 +121673,7 @@
     "title": "FBiH Krivični zakon: forcing a judge or prosecutor by a threat of murder to an official act, six months to five years (čl. 359a st. 2) vs one to ten years (čl. 358 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -121722,9 +121722,14 @@
         "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a person who holds a weapon, threatens to kill a judge there and then, and so forces the judge to an act of office. Čl. 358 st. 3 (coercion of st. 1 against a judge or prosecutor) gives one to ten years, čl. 359a st. 2 (forcing a judge or prosecutor by a threat of murder, grave injury or kidnapping, or in an organised crime group) six months to five. Eight months and eight years are each allowed by one and forbidden by the other. The conditions cross: čl. 358 needs an official act, čl. 359a covers any act or omission; čl. 359a st. 2 needs one of the graver threats or the group, čl. 358 is content with force or the threat to use force directly. Both rules on judges came with the same law, 46/16 (čl. 14 and 16), so neither is the later one. The basic form, čl. 359a st. 1 (up to two years), is not the witness: it is wider than čl. 358 st. 3, which is then the special rule, although it gives the milder penalty. Čl. 359 st. 1 (a serious threat to attack a judge, three months to three years) meets čl. 359a st. 1 the same way. Doubt: whether a threat of murder is always 'prijetnja da će izravno upotrijebiti silu'; the witness is a threat to use the weapon at once. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
+    "explanation": "Who: a person who holds a weapon, threatens to kill a judge there and then, and so forces the judge to an act of office. Čl. 358 st. 3 (coercion of st. 1 against a judge or prosecutor) gives one to ten years, čl. 359a st. 2 (forcing a judge or prosecutor by a threat of murder, grave injury or kidnapping, or in an organised crime group) six months to five. Eight months and eight years are each allowed by one and forbidden by the other. The conditions cross: čl. 358 needs an official act, čl. 359a covers any act or omission; čl. 359a st. 2 needs one of the graver threats or the group, čl. 358 is content with force or the threat to use force directly. Both rules on judges came with the same law, 46/16 (čl. 14 and 16), so neither is the later one. The basic form, čl. 359a st. 1 (up to two years), is not the witness: it is wider than čl. 358 st. 3, which is then the special rule, although it gives the milder penalty. Čl. 359 st. 1 (a serious threat to attack a judge, three months to three years) meets čl. 359a st. 1 the same way. Doubt: whether a threat of murder is always 'prijetnja da će izravno upotrijebiti silu'; the witness is a threat to use the weapon at once. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Rejected in MH-1622: against a judge čl. 358 st. 3 is special to čl. 359a as a whole (rejected_reason). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
     "found_in": "MH-1313",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2253",
+      "theorem": "BihLaw.Findings.Bih2253.no_conflict"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1622): BihLaw.Findings.Bih2253.settled, no_conflict. The bands collide for a person who makes a judge sign an order of release at pistol point (collide), but against a judge or prosecutor every case of čl. 358 st. 3 is a case of čl. 359a st. 1: who by force or a threat to use it directly brings a judge to an official act, or keeps them from one, forces them to do or not do something. St. 2 of čl. 359a is no offence of its own; it grades 'djelo iz stava (1) ovog člana' by the threat or the group. So čl. 358 st. 3 displaces čl. 359a whatever the threat: one to ten years. Čl. 359a keeps private acts and threats for later. BIH-2255 and BIH-2261 are decided the same way. If st. 2 were compared alone, apart from the offence it grades, the conditions would cross and the conflict would be genuine (conflict_if_st2_alone); that reading is not taken. If the two were separate offences (čl. 54), nothing would collide either (no_collision_if_two)."
   },
   {
     "id": "BIH-2254",
@@ -121762,16 +121767,20 @@
         "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a person who without authority breaks the password protection of a networked system and so reaches the data and programs in it. Čl. 393 st. 2 allows up to three years, čl. 397 st. 1 no more than one; two years are allowed by the one and forbidden by the other. The conditions cross: čl. 393 st. 2 needs data or programs, also outside any network, or their interception; čl. 397 st. 1 needs a system or network of electronic processing, whether or not data are reached. Both are in the chapter on offences against electronic data processing and in the wording of 36/03. Doubts: (1) a system always holds programs, so every entry of čl. 397 may be access of čl. 393; čl. 397 would then be the special, milder rule and čl. 393 st. 2 would be left with data outside a system; (2) read the other way, čl. 397 st. 1 is only the entry and čl. 393 st. 2 the graver step that follows; čl. 397 st. 2, up to three years for using the data so obtained, speaks for that. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
+    "explanation": "Who: a person who without authority breaks the password protection of a networked system and so reaches the data and programs in it. Čl. 393 st. 2 allows up to three years, čl. 397 st. 1 no more than one; two years are allowed by the one and forbidden by the other. The conditions cross: čl. 393 st. 2 needs data or programs, also outside any network, or their interception; čl. 397 st. 1 needs a system or network of electronic processing, whether or not data are reached. Both are in the chapter on offences against electronic data processing and in the wording of 36/03. Doubts: (1) a system always holds programs, so every entry of čl. 397 may be access of čl. 393; čl. 397 would then be the special, milder rule and čl. 393 st. 2 would be left with data outside a system; (2) read the other way, čl. 397 st. 1 is only the entry and čl. 393 st. 2 the graver step that follows; čl. 397 st. 2, up to three years for using the data so obtained, speaks for that. On doubt (1): čl. 397 st. 1 asks only that one connects, also to a network, so a protected network joined with nothing opened is its case alone; were every entry access, čl. 397 st. 1 would prevail (settled_if_entry_is_access). On doubt (2): čl. 397 st. 2 calls the entry a way of obtaining data, so both articles are about the broken protection of the data; no clause makes the entry a mere stage of čl. 393 st. 2. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act, the same object and the same harm, where neither article names a harm that the other leaves out (docs/method/conflicts.md, 'Two penalty bands for one act'; no_collision_if_two for the other reading). The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Formalized in MH-1622 (BihLaw.Findings.Bih2254.conflict). Witness: a firm's server opened with a cracked password; two years, above the ceiling of čl. 397 st. 1, whatever the mitigation. Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
     "found_in": "MH-1313",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2254",
+      "theorem": "BihLaw.Findings.Bih2254.conflict"
+    }
   },
   {
     "id": "BIH-2255",
     "title": "FBiH Krivični zakon: stopping the computer system of a public authority by unauthorised access, a fine or up to three years (čl. 396) vs three months to five years (čl. 393 st. 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -121811,9 +121820,14 @@
         "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a person who enters the system of a public authority without authority and brings it to a stop. Čl. 393 st. 3 punishes stopping a system and st. 4 raises the penalty to three months to five years where the system is that of an authority, a public service or institution, or where the damage is substantial. Čl. 396 punishes a stoppage caused by unauthorised access with a fine or up to three years and has no graver form. A fine alone, or four years, is allowed by one and forbidden by the other. The conditions cross: čl. 396 names the means (unauthorised access) and any system, čl. 393 st. 4 the victim or the damage and any means. Doubts: čl. 396 is narrower than the basic form of čl. 393 st. 3, with the same penalty; if a special offence displaces the general one with its graver forms, čl. 396 governs, and an attack on an authority's system by intrusion is punished less than one without it. Over 500,000 KM of damage, čl. 398 is special to both. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
+    "explanation": "Who: a person who enters the system of a public authority without authority and brings it to a stop. Čl. 393 st. 3 punishes stopping a system and st. 4 raises the penalty to three months to five years where the system is that of an authority, a public service or institution, or where the damage is substantial. Čl. 396 punishes a stoppage caused by unauthorised access with a fine or up to three years and has no graver form. A fine alone, or four years, is allowed by one and forbidden by the other. The conditions cross: čl. 396 names the means (unauthorised access) and any system, čl. 393 st. 4 the victim or the damage and any means. Doubts: čl. 396 is narrower than the basic form of čl. 393 st. 3, with the same penalty; if a special offence displaces the general one with its graver forms, čl. 396 governs, and an attack on an authority's system by intrusion is punished less than one without it. Over 500,000 KM of damage, čl. 398 is special to both. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Rejected in MH-1622: čl. 396 is special to čl. 393 st. 3 and 4 as a whole (rejected_reason). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
     "found_in": "MH-1313",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2255",
+      "theorem": "BihLaw.Findings.Bih2255.no_conflict"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-1622): BihLaw.Findings.Bih2255.settled, no_conflict. The bands collide for an intruder who stops a municipality's system (collide), but every case of čl. 396 is a case of čl. 393 st. 3: who stops or disturbs a system by unauthorised access prevents or hinders its work. St. 4 of čl. 393 is no offence of its own; it grades 'krivično djelo iz st. od 1. do 3. ovog člana' by whose system it is and by the damage. So čl. 396 displaces čl. 393 also over a public system: a fine or up to three years, the system's owner weighing within that band. BIH-2261 is decided the same way on the same words. That an intruder then has a lower maximum than one who floods the system from outside is a matter for the legislator. If st. 4 were compared alone, apart from the offence it grades, the conditions would cross and the conflict would be genuine (conflict_if_st4_alone); that reading is not taken. If the two were separate offences (čl. 54), nothing would collide either (no_collision_if_two)."
   },
   {
     "id": "BIH-2256",
@@ -122132,7 +122146,7 @@
     "title": "FBiH Krivični zakon: breaking into a protected computer database of personal data, prison up to six months (čl. 186 st. 2) vs a fine or prison up to three years (čl. 393 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -122165,7 +122179,12 @@
     ],
     "explanation": "Who: a person who without authority breaks through the protection of a computer database of personal data. Čl. 186 st. 2 gives prison up to six months and no fine, čl. 393 st. 2 a fine or up to three years. A fine, or two years, is allowed by one and forbidden by the other. The conditions cross: čl. 186 names personal data and needs no protective measures, čl. 393 names protective measures and any data. Doubts: the chapters differ (freedoms and rights of people; electronic data processing), which speaks for concurrence more than in the other pairs; and if the two are one offence, the kind of data may make čl. 186 the special one, so that the more sensitive data are the less protected. MH-1311 compared čl. 186 with čl. 193 (BIH-2231), not with čl. 393. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
     "found_in": "MH-1313",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2262",
+      "theorem": "BihLaw.Findings.Bih2262.not_genuine"
+    },
+    "rejected_reason": "Two offences, not one described twice, so nothing collides, proved in Lean (MH-1622): BihLaw.Findings.Bih2262.not_genuine. Each article takes in a harm the other leaves out: čl. 186 st. 2 the breached secrecy of the persons the data are about, whether or not anything was protected; čl. 393 st. 2 the overcome protection of the system's holder, whatever the data. The victims differ. Čl. 54 st. 1 then has a sentence determined for each offence within its own band (docs/method/conflicts.md, 'Two penalty bands for one act'). Were they one offence, the conditions would cross and the bands collide (conflict_if_one); that reading is not taken."
   },
   {
     "id": "BIH-2263",
@@ -122252,7 +122271,7 @@
     "title": "FBiH Krivični zakon: a journalist or medium that by hate speech publicly incites ethnic hatred and endangers public order, a fine or up to three years (čl. 363 st. 2) vs three months to three years (čl. 163 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -122285,7 +122304,12 @@
     ],
     "explanation": "Who: a broadcaster who in gross breach of professional standards calls in a programme for violence between ethnic communities and so endangers public order. Čl. 363 st. 2 gives a fine or up to three years, čl. 163 st. 1, for publicly inciting ethnic, racial or religious hatred, prison of three months to three years. A fine is allowed by the one and forbidden by the other. The conditions cross: čl. 363 st. 2 needs the breach of media standards and the endangered order, and also covers speech without ethnic hatred; čl. 163 st. 1 needs hatred among the peoples and others of the Federation, by anyone and without a result. Doubts: the chapters differ (constitutional order; legal transactions, public order), which speaks for concurrence; and čl. 363 st. 2 could be the special rule for media, a milder one. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
     "found_in": "MH-1313",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2265",
+      "theorem": "BihLaw.Findings.Bih2265.not_genuine"
+    },
+    "rejected_reason": "Two offences, not one described twice, so nothing collides, proved in Lean (MH-1622): BihLaw.Findings.Bih2265.not_genuine. Each article takes in a harm the other leaves out: čl. 363 st. 2 needs public order or peace endangered, which čl. 163 st. 1 does not ask; čl. 163 st. 1 takes in the hatred raised among the constituent peoples and others, a harm to the constitutional order, while čl. 363 st. 2 names hate speech only as a way of speaking, on any ground. The law attaches a consequence to the first interest: prison for an offence against the constitutional order is not replaced by a fine (čl. 43a st. 4). Čl. 54 st. 1 then has a sentence determined for each offence within its own band (docs/method/conflicts.md, 'Two penalty bands for one act'). Were they one offence, the bands would collide on a fine (conflict_if_one), unless a medium's call for conflict among the peoples is compared by itself, where čl. 363 st. 2 is special (settled_if_one_and_call_compared); neither reading is taken."
   },
   {
     "id": "BIH-2266",

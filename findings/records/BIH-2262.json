@@ -3,7 +3,7 @@
   "title": "FBiH Krivični zakon: breaking into a protected computer database of personal data, prison up to six months (čl. 186 st. 2) vs a fine or prison up to three years (čl. 393 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a person who without authority breaks through the protection of a computer database of personal data. Čl. 186 st. 2 gives prison up to six months and no fine, čl. 393 st. 2 a fine or up to three years. A fine, or two years, is allowed by one and forbidden by the other. The conditions cross: čl. 186 names personal data and needs no protective measures, čl. 393 names protective measures and any data. Doubts: the chapters differ (freedoms and rights of people; electronic data processing), which speaks for concurrence more than in the other pairs; and if the two are one offence, the kind of data may make čl. 186 the special one, so that the more sensitive data are the less protected. MH-1311 compared čl. 186 with čl. 193 (BIH-2231), not with čl. 393. Main objection: concurrence. Where one act is several offences, čl. 54 st. 1 has a sentence determined for each, each within its own limits, and nothing collides. The conflict rests on reading the act as one offence described twice: the same person, the same act and the same protected interest. The law says nowhere which description then applies. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is set aside by a witness without mitigating circumstances. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 with every amending act applied; no official consolidated text). Record: documentation/leads/mh-1313-criminal-code-303-398.md.",
   "found_in": "MH-1313",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2262",
+    "theorem": "BihLaw.Findings.Bih2262.not_genuine"
+  },
+  "rejected_reason": "Two offences, not one described twice, so nothing collides, proved in Lean (MH-1622): BihLaw.Findings.Bih2262.not_genuine. Each article takes in a harm the other leaves out: čl. 186 st. 2 the breached secrecy of the persons the data are about, whether or not anything was protected; čl. 393 st. 2 the overcome protection of the system's holder, whatever the data. The victims differ. Čl. 54 st. 1 then has a sentence determined for each offence within its own band (docs/method/conflicts.md, 'Two penalty bands for one act'). Were they one offence, the conditions would cross and the bands collide (conflict_if_one); that reading is not taken."
 }

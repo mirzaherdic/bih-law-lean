@@ -115,7 +115,10 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   differ only in what else each reaches (other persons, objects, ways of acting), or only one of them adds something (an aim, a duty). Čl. 54 has nothing
   to join and both bands bound the one sentence: a finding if specialis does not order them (BIH-2237 to 2241).
 - **Several offences**: each description takes in a harm present in the act that the other leaves out (another victim, another protected interest).
-  Each band bounds its own sentence: reject with `not_genuine`.
+  Each band bounds its own sentence: reject with `not_genuine`. So a protected database of personal data (the persons in it; the holder whose
+  protection is broken: BIH-2262) and ethnic hate speech in a medium (the peaceful relations of the peoples; public order endangered: BIH-2265).
+- **A graver paragraph against another article's offence** (MH-1621, MH-1622): where that offence is narrower than the basic form and the graver paragraph grades 'krivično
+  djelo iz stava 1', the special offence displaces the whole article: reject (BIH-2253, BIH-2255, BIH-2261). Where the paragraph names the fact instead, the reading is weaker: prove both.
 - **The chapter** of an offence hints at the protected interest and decides nothing alone: money laundering and concealment, or abuse of powers and tax evasion, stand in
   two chapters and can be one harm.
 - **An express clause** ('a time nije učinjeno drugo krivično djelo za koje je propisana teža kazna', čl. 216 st. 2, 227, 270, 315) settles its own article only. Its absence

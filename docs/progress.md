@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1622 · FBiH Krivični zakon, judges, computer systems and hate speech: BIH-2254 proved once; BIH-2253, 2255 rejected (lex specialis), BIH-2262, 2265 rejected (two offences, each with its own band)
 - 2026-12-25 · MH-1954 · FBiH law on the Institute for medical assessment (70/07, 26/14, 40/18, 25/22) ingested, 98 norms; BIH-2701 still stands as a candidate; follow-ups MH-1966 (candidates), MH-1967 (certify).
 - 2026-12-25 · MH-1612 · FBiH Krivični zakon, office, labour and property offences (MH-1312 batch 2): BIH-2242, 2243, 2245, 2246 proved, BIH-2244 rejected; cross-check filed as MH-1963
 - 2026-12-25 · MH-1628 · BIH-2266 (offence in prison: disciplinary penalty vs court sentence) and BIH-2268 (treatment after the sentence) proved; BIH-2267 rejected ('shodno' leaves the appeal on interruption to čl. 59)
