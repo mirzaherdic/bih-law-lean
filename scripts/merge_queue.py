@@ -39,6 +39,7 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve()
+SOURCE = HERE.read_text(encoding="utf8")   # read once: the session that started the worker removes its worktree after its merge
 MAIN = "main"
 REQUIRED = ("check",)        # the job of .github/workflows/ci.yml; a repository rule can add names, never remove one
 PARALLEL = 4                 # candidates CI runs on at once; GitHub runs 20 jobs at a time for a free account
@@ -434,7 +435,7 @@ class Worker:
     def merged(self, e: dict, message: str) -> None:
         self.leave(e, "merged", message, 0)
         ours = run(["git", "show", f"origin/{MAIN}:scripts/merge_queue.py"], self.repo)
-        self.outdated = not ours.returncode and ours.stdout != HERE.read_text(encoding="utf8")
+        self.outdated = not ours.returncode and ours.stdout != SOURCE
 
     def leave(self, e: dict, state: str, message: str, attempts: int, outside: bool = False) -> None:
         n = e["pr"]
@@ -587,7 +588,7 @@ def work(folder: Path, url: str) -> int:
         except ToolError as e:
             log(f"worker could not start: {e}")
             return 1
-        if ours.returncode or ours.stdout == HERE.read_text(encoding="utf8") or os.environ.get("MERGE_QUEUE_FROM_MAIN"):
+        if ours.returncode or ours.stdout == SOURCE or os.environ.get("MERGE_QUEUE_FROM_MAIN"):
             w.drain()
             if not w.outdated:
                 return 0

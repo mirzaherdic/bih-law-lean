@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1465 · Merge queue: a worker reads its own script once at start, so it goes over to a new version also when the worktree it was started from is gone
 - 2026-12-25 · MH-1452 · Certify: BIH-0566 (Županija Posavska) and BIH-0868 (Kanton 10), a university's scientific institute as a legal person vs framework higher education law čl. 20: both proved (GenuineConflict, on the reading that units have no legal personality of their own); cross-check issue filed
 - 2026-12-25 · MH-1461 · Cross-check: BIH-1591, BIH-1592 and BIH-1593 certified (appeal period from the posting of an inspector's decision against an unknown investor in the Bosansko-podrinjski, Posavski and Srednjobosanski cantons, against ZUP čl. 92 and 227 st. 2).
 - 2026-12-25 · MH-1778 · State Zakon o upravnim sporovima BiH (19/02, 88/07, 83/08, 74/10) ingested and extracted: 87 articles, 257 norms, no lint entry; candidate search is MH-1780

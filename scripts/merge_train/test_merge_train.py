@@ -203,6 +203,23 @@ class Train(simulated.Simulated):
         self.assertEqual(self.state(1), "merged")
         self.assertIn(self.state(2), mq.ACTIVE)             # the new version goes on
 
+    def test_the_worktree_the_worker_was_started_from_is_gone(self):
+        """The session that started it removes its worktree once its PR is merged (MH-1465)."""
+        def change(root):
+            (root / "scripts/merge_queue.py").write_text("# another version\n")
+        self.push(1, self.note(9201))
+        self.enqueue(1)
+        with mock.patch.object(mq, "HERE", self.tmp / "removed/scripts/merge_queue.py"):
+            self.worker.drain()
+            self.assertEqual(self.state(1), "merged")
+            self.assertFalse(self.worker.outdated)          # main has the version that runs
+            self.push(2, change, "origin/main")
+            self.enqueue(2)
+            self.worker.drain()
+        self.assertEqual(self.state(2), "merged")
+        self.assertTrue(self.worker.outdated)
+        self.assertEqual([c.args[0] for c in self.log.call_args_list if "error" in c.args[0]], [])
+
 
 if __name__ == "__main__":
     unittest.main()
