@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2549",
+  "title": "Legal person found with one worker who has no contract and is not registered for insurance, first offence: fined 3.000–30.000 KM (FBiH Zakon o Poreznoj upravi čl. 94b st. 1 with čl. 66 st. 7) vs 500–2.000 KM (FBiH Zakon o radu čl. 170 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 94b st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Pravno lice kod kojeg se utvrde nezakonitosti iz člana 66. Zakona, bit će kažnjeno novčanom kaznom u iznosu od 3.000,00 KM do 30.000,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 66 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Nezakonito poslovanje u smislu ovog zakona uključuje poslovanje bez dozvole, neprijavljivanje zaposlenika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 170 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Pojedinačnom novčanom kaznom od 500,00 KM do 2.000,00 KM kaznit će se za prekršaj poslodavac- pravno lice, za svakog radnika sa kojim ne zaključi ugovor o radu i ne izvrši prijavu na obavezno osiguranje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "administrativne kazne za porezne prekršaje, podzakonski akti, uručenje dokumenata, i porezna mišljenja, drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima"
+    }
+  ],
+  "explanation": "Who: a company and the body that fines it. Situation: a tax inspection finds one person working without an employment contract and without registration for insurance, the company's first offence. Čl. 94b st. 1 with čl. 66 st. 7 of the tax administration law ('neprijavljivanje zaposlenika') fines the company with 3.000 to 30.000 KM; čl. 170 st. 1 of the labour law with 500 to 2.000 KM for each such worker. No fine lies in both ranges. For a repeated offence (5.000 to 10.000 KM), for the responsible person (500 to 3.000 against 500 to 2.000 KM) and for an employer who is a natural person (500 to 5.000 against 200 to 1.000 KM) the ranges overlap. Priority: one order and rank. The labour law is later (in force 14. 4. 2016; the tax administration law 27. 7. 2002, čl. 94b from 40/10) and narrower; čl. 2 st. 1 of the tax administration law gives its rules on 'administrativne kazne za porezne prekršaje' priority over other laws of the Federation, with exceptions in st. 2 that do not name the labour law. The rules point opposite ways, as in BIH-0568 and BIH-1850. Doubts: (1) the two may be different offences that stand side by side, one against the tax rules, one against the worker's rights with the missing contract as part of it; then two fines are due and nothing collides; (2) the express clause of an earlier law may be held not to bind the later legislator, and then the labour law prevails; (3) whether non-registration is a 'porezni prekršaj' follows from čl. 80 st. 1 and čl. 1, which take in contributions. The fine of čl. 30 of the contributions-system law for the same omission (5.000 to 100.000 KM) against the labour law has no such clause and is settled for the labour law, later and narrower (leads file). Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1553",
+  "found_at": "2026-12-25"
+}

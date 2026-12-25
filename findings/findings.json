@@ -134061,6 +134061,480 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2545",
+    "title": "Insured person who pays their own contributions, is a natural person and no craftsman (a farmer), and does not file the application for insurance: fined 1.500–20.000 KM (FBiH law on the unified system of contributions čl. 31 st. 1) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 31 st. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+        "quote": "Novčanom kaznom u iznosu od 1.500,00 KM do 20.000,00 KM kaznit će se za prekršaj osiguranik koji je sam za sebe obveznik uplate doprinosa ako:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 31 st. 1 tač. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "ne podnese prijavu na osiguranje ili je podnese po isteku propisanog roka"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o doprinosima",
+        "gazette": "Službene novine Federacije BiH 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, 14/08, 91/15, 104/16, 34/18, 99/19, 4/21, 6/23, 33/25",
+        "article": "čl. 11 st. 1 tač. b",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/2dcc6-zakon-o-doprinosima-precisceni-tekst-25.pdf",
+        "quote": "koje se bavi poljoprivredom i šumarstvom kao jedinim ili osnovnim zanimanjem, na svoju plaću, lice koje je zaposleno kod nerezidenta Federacije i ostali obveznici doprinosa dužni su sami obračunavati i plaćati doprinose"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj koji počini osoba koja obavlja samostalnu poslovnu djelatnost - obrt zakonom se može propisati novčana kazna do 20.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 12 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 113 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court fining a person insured on their own account. Situation: a farmer whose only occupation is farming does not file the application for insurance and is fined 15.000 KM. Čl. 31 st. 1 allows it: its range goes to 20.000 KM for 'osiguranik koji je sam za sebe obveznik uplate doprinosa', always a natural person; the Zakon o doprinosima čl. 11 st. 1 tač. b names farmers among those who calculate and pay for themselves. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person. From 1.500 to 10.000 KM the two agree. Priority: two laws of one order and rank. The fines of čl. 30 and 31 were set by 86/15 (in force 7. 11. 2015), after čl. 22 of the Zakon o prekršajima (63/14, in force 14. 8. 2014); čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 binds whoever prescribes offences to its limits. The rules point opposite ways, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding (BIH-1600, 1995). Čl. 22 st. 2 allows more in tax matters only for fines set as a multiple or a percentage. A craftsman is outside the finding: čl. 22 st. 6 allows up to 20.000 KM for 'obrt'. Doubts: (1) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, and then čl. 31 prevails; dated by its act, 42/09, instead of 86/15, čl. 31 is the earlier norm and the pair is settled for the Zakon o prekršajima; (2) čl. 22 st. 5 addresses the legislator; (3) 'samostalna poslovna djelatnost - obrt' may be read to take in every independent activity, farmers too. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2546",
+    "title": "Employer who is a natural person and no craftsman (a farmer with workers) and does not register a worker: fined 2.000–20.000 KM as 'fizičko lice - poduzetnik' (FBiH law on the unified system of contributions čl. 30 st. 3) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 30 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+        "quote": "Za prekršaj iz stava 1. ovog člana kaznit će se fizičko lice - poduzetnik novčanom kaznom u iznosu od 2.000,00 KM do 20.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 30 st. 1 tač. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "ne podnese prijave osiguranja, odjave osiguranja i prijave promjene u toku osiguranja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "Fizičko lice - poduzetnik je lice koje obavlja djelatnost u svoje ime i za svoj račun radi sticanja dohotka"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "Obveznik uplate doprinosa je svaki poslodavac, odnosno pravno ili fizičko lice"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Za prekršaj koji počini osoba koja obavlja samostalnu poslovnu djelatnost - obrt zakonom se može propisati novčana kazna do 20.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 12 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 113 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court fining a natural person who employs others. Situation: a farmer with two workers does not file their applications for insurance and is fined 15.000 KM. Čl. 30 st. 3 allows it: a 'poduzetnik' is, by čl. 3 item 11, anyone who carries on an activity in their own name and for their own account to earn income, not only a craftsman. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person; only for 'obrt' does st. 6 allow 20.000 KM. From 2.000 to 10.000 KM the two agree. Priority: two laws of one order and rank. The fines of čl. 30 and 31 were set by 86/15 (in force 7. 11. 2015), after čl. 22 of the Zakon o prekršajima (63/14, in force 14. 8. 2014); čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 binds whoever prescribes offences to its limits. The rules point opposite ways, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding (BIH-1600, 1995). Čl. 22 st. 2 allows more in tax matters only for fines set as a multiple or a percentage. Second case, with its own doubt: an employer who is a natural person and carries on no activity (a household with a helper) is an 'obveznik uplate doprinosa' by čl. 3 item 7 and would fall under čl. 30 st. 1, 5.000 to 100.000 KM; but st. 2 (the responsible person of a legal person) and st. 3 suggest that st. 1 means legal persons. Doubts: (1) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, and then čl. 30 prevails; dated by its act, 42/09, instead of 86/15, čl. 30 is the earlier norm and the pair is settled for the Zakon o prekršajima; (2) 'samostalna poslovna djelatnost - obrt' may be read to take in every independent activity; (3) čl. 22 st. 5 addresses the legislator. Its sister case, the person who insures themselves (čl. 31 st. 1), is recorded apart. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2547",
+    "title": "Farmer who does not deliver the data for registering an insured person: fined 250–400 KM (FBiH Zakon o zdravstvenom osiguranju čl. 114 tač. 2) vs 1.500–20.000 KM for a person insured on their own account who does not file the application for insurance (FBiH law on the unified system of contributions čl. 31 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 114 tač. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "ako ne dostavi nadležnom pravnom licu podatke u vezi sa prijavom i odjavom osiguranog lica, radi ostvarivanja prava i obaveza iz obaveznog zdravstvenog osiguranja. (član 54.)"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 114",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "Novčanom kaznom u iznosu od 250 do 400 KM kaznit će se za prekršaj zemljoradnik, odnosno zemljoradničko domaćinstvo:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 54 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "Obveznici uplate doprinosa dužni su podnijeti nadležnom uredu Porezne uprave Federacije Bosne i Hercegovine obrasce propisane Zakonom o jedinstvenoj registraciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 31 st. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+        "quote": "Novčanom kaznom u iznosu od 1.500,00 KM do 20.000,00 KM kaznit će se za prekršaj osiguranik koji je sam za sebe obveznik uplate doprinosa ako:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 31 st. 1 tač. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "ne podnese prijavu na osiguranje ili je podnese po isteku propisanog roka"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o doprinosima",
+        "gazette": "Službene novine Federacije BiH 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, 14/08, 91/15, 104/16, 34/18, 99/19, 4/21, 6/23, 33/25",
+        "article": "čl. 11 st. 1 tač. b",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/2dcc6-zakon-o-doprinosima-precisceni-tekst-25.pdf",
+        "quote": "koje se bavi poljoprivredom i šumarstvom kao jedinim ili osnovnim zanimanjem, na svoju plaću, lice koje je zaposleno kod nerezidenta Federacije i ostali obveznici doprinosa dužni su sami obračunavati i plaćati doprinose"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 34",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "U roku od šest mjeseci od dana stupanja na snagu ovog Zakona uskladit će se odredbe drugih zakona koji reguliraju pitanja obuhvaćena ovim Zakonom sa odredbama ovog Zakona."
+      }
+    ],
+    "explanation": "Who: the court fining a farmer who pays their own contributions. Situation: the farmer does not file the application for insurance with the Tax Administration. Čl. 54 of the health insurance law makes that filing the duty, on the forms of the contributions-system law; čl. 114 tač. 2 fines a farmer who breaks čl. 54 with 250 to 400 KM. Čl. 31 st. 1 tač. 1 of the contributions-system law fines a person insured on their own account for the same omission with 1.500 to 20.000 KM. No fine lies in both ranges. Priority: one order and rank. The health insurance law is earlier (30/97; čl. 114 was never amended) and its rule narrower (farmers, health insurance only); the contributions-system law is later (42/09, the amounts from 86/15) and general. Lex specialis and lex posterior point opposite ways. Čl. 34 of the later law only orders other laws to be aligned; 48/11 aligned čl. 54, not the fines. Doubts: (1) 'nadležnom pravnom licu' in čl. 114 was written when the data went to the cantonal institute, and the Tax Administration is an administrative body; if the words still mean the institute, čl. 114 punishes another omission and nothing collides; (2) čl. 34 may be read as showing that the later law was to displace the older rules; (3) one application covers more than health insurance, so the two offences may be held to stand side by side. Compared with čl. 115 of the health insurance law (300 to 1.500 KM for others): not recorded, see the leads file. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2548",
+    "title": "Responsible person of an employer that does not file the application for a trainee or volunteer insured against injury at work: fined 500–2.000 KM (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 138 st. 2, with čl. 18) vs 3.000–20.000 KM (FBiH law on the unified system of contributions čl. 30 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 138 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Za prekršaj iz stava (1) tačka a) ovog člana, novčanom kaznom od 500 KM do 2.000 KM, kazniće se i odgovorno lice poslodavca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 138 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "poslodavac ako postupa suprotno odredbama ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 18",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "obaveznik uplate doprinosa obavezan je da u Jedinstveni sistem dostavi prijavu lica koje se nalazi u tim okolnostima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 17 st. 1 tač. f",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "za vrijeme rada kod poslodavca bez zasnivanja radnog odnosa (volonterski rad), u skladu sa zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+        "quote": "Za prekršaj iz stava 1. ovog člana kaznit će se odgovorno lice u pravnom licu novčanom kaznom u iznosu od 3.000,00 KM do 20.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 30 st. 1 tač. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "ne podnese prijave osiguranja, odjave osiguranja i prijave promjene u toku osiguranja"
+      }
+    ],
+    "explanation": "Who: the court fining the responsible person of a company. Situation: the company takes a volunteer (čl. 17 tač. f) and does not file the application. Čl. 18 of the pension law orders the contribution payer to deliver that application to the unified system; čl. 138 st. 1 tač. a and st. 2 fine the responsible person of an employer that acts against that law with 500 to 2.000 KM. Čl. 30 st. 1 tač. 1 and st. 2 of the contributions-system law fine the responsible person for not filing applications for insurance with 3.000 to 20.000 KM. No fine lies in both ranges. For the company itself (2.000 to 10.000 against 5.000 to 100.000 KM) the ranges share 5.000 to 10.000 KM, so only the responsible person is concerned. Priority, the main doubt: the pension law is later (in force 1. 3. 2018; čl. 30 has its amounts since 7. 11. 2015), but its čl. 138 is a blanket clause for every breach of that law, while čl. 30 names this omission. If čl. 30 is the special rule, an earlier special law stands against a later general one and nothing settles the pair. If specialis is asked of the conditions alone, they cross (čl. 138 covers other breaches, čl. 30 other insurances and persons), only posterior is left, and the pair is settled for the pension law; the certify session then rejects it. Further doubts: čl. 138 speaks of 'poslodavac', čl. 18 of 'obaveznik uplate doprinosa', and for volunteers they are the same person only where the employer pays. The ordinary employee is not used as the case: čl. 16 of the pension law says how the status is acquired and orders nothing. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2549",
+    "title": "Legal person found with one worker who has no contract and is not registered for insurance, first offence: fined 3.000–30.000 KM (FBiH Zakon o Poreznoj upravi čl. 94b st. 1 with čl. 66 st. 7) vs 500–2.000 KM (FBiH Zakon o radu čl. 170 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 94b st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Pravno lice kod kojeg se utvrde nezakonitosti iz člana 66. Zakona, bit će kažnjeno novčanom kaznom u iznosu od 3.000,00 KM do 30.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 66 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Nezakonito poslovanje u smislu ovog zakona uključuje poslovanje bez dozvole, neprijavljivanje zaposlenika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 170 st. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "Pojedinačnom novčanom kaznom od 500,00 KM do 2.000,00 KM kaznit će se za prekršaj poslodavac- pravno lice, za svakog radnika sa kojim ne zaključi ugovor o radu i ne izvrši prijavu na obavezno osiguranje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "administrativne kazne za porezne prekršaje, podzakonski akti, uručenje dokumenata, i porezna mišljenja, drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima"
+      }
+    ],
+    "explanation": "Who: a company and the body that fines it. Situation: a tax inspection finds one person working without an employment contract and without registration for insurance, the company's first offence. Čl. 94b st. 1 with čl. 66 st. 7 of the tax administration law ('neprijavljivanje zaposlenika') fines the company with 3.000 to 30.000 KM; čl. 170 st. 1 of the labour law with 500 to 2.000 KM for each such worker. No fine lies in both ranges. For a repeated offence (5.000 to 10.000 KM), for the responsible person (500 to 3.000 against 500 to 2.000 KM) and for an employer who is a natural person (500 to 5.000 against 200 to 1.000 KM) the ranges overlap. Priority: one order and rank. The labour law is later (in force 14. 4. 2016; the tax administration law 27. 7. 2002, čl. 94b from 40/10) and narrower; čl. 2 st. 1 of the tax administration law gives its rules on 'administrativne kazne za porezne prekršaje' priority over other laws of the Federation, with exceptions in st. 2 that do not name the labour law. The rules point opposite ways, as in BIH-0568 and BIH-1850. Doubts: (1) the two may be different offences that stand side by side, one against the tax rules, one against the worker's rights with the missing contract as part of it; then two fines are due and nothing collides; (2) the express clause of an earlier law may be held not to bind the later legislator, and then the labour law prevails; (3) whether non-registration is a 'porezni prekršaj' follows from čl. 80 st. 1 and čl. 1, which take in contributions. The fine of čl. 30 of the contributions-system law for the same omission (5.000 to 100.000 KM) against the labour law has no such clause and is settled for the labour law, later and narrower (leads file). Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2550",
+    "title": "Appeal against the Tax Administration's ruling that takes an insured person off the insurance: 15 days (FBiH law on the unified system of contributions čl. 22 st. 2) vs eight days for appeals against all rulings of the Tax Administration (FBiH Zakon o Poreznoj upravi čl. 79 st. 2, 76 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 22 st. 2",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "Protiv rješenja iz stava 1. ovog člana može se izjaviti žalba Federalnom ministarstvu finansija u roku od 15 dana od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 22 st. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "Porezna uprava rješenjem odjavljuje osiguranika sa osiguranja po službenoj dužnosti ili na njegov zahtjev"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 76 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Žalba se neposredno predaje ili šalje poštom organu koji je donio prvostepeno rješenje u roku od osam (8) dana od dana prijema prvostepenog rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 79 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Žalbe na sva rješenja kojim se ne utvrđuje dodatno razrezana porezna obaveza u postupku kontrole ne odlažu izvršenje rješenja, a rješavaju se i podnose po istom postupku utvrđenom u članovima 76. do člana 78. ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 79 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "porezni obveznik ima pravo žalbe i na sva druga rješenja Porezne uprave koja se izdaju u skladu sa odredbama ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "žalbe na porezna rješenja, administrativne kazne za porezne prekršaje, podzakonski akti, uručenje dokumenata, i porezna mišljenja, drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Ovim Zakonom regulira se osnov za primjenu svih poreznih zakona, Zakona o jedinstvenom sistemu registracije, kontrole i naplate doprinosa"
+      }
+    ],
+    "explanation": "Who: a person taken off the insurance ex officio, and the authority that must take or reject the appeal. Situation: an entrepreneur who insured themselves stopped working by a decision of the municipality and filed no deregistration; the Tax Administration deregisters them by a ruling (čl. 22 st. 1 tač. 1), and they appeal on the twelfth day. Under čl. 22 st. 2 the appeal is in time; under čl. 76 st. 2 with čl. 79 st. 2 of the tax administration law it is late and must be rejected. Within eight days the two agree. Both send the appeal to the Federal Ministry of Finance. Priority: one order and rank. The contributions-system law is later (42/09 against 33/02) and its rule narrower; čl. 2 st. 1 of the tax administration law gives its rules on 'žalbe na porezna rješenja' priority over other laws of the Federation, and čl. 1 st. 1 names the contributions-system law among those it governs. The rules point opposite ways, as in BIH-1850. Doubts, which the certify session has to decide: (1) čl. 79 st. 1 speaks of rulings issued 'u skladu sa odredbama ovog zakona', and this ruling is issued under the other law; read so, čl. 79 does not reach it, and čl. 22 st. 2 stands alone; against that, čl. 1 st. 1 makes the tax administration law the base for applying the other one, and st. 2 speaks of 'sva rješenja'; (2) 40/10 wrote čl. 76 st. 2 anew and put the contributions-system law into čl. 1 (in force 22. 7. 2010); whoever dates the eight days by 40/10 finds posterior and express both pointing to them, which leaves only specialis on the other side; (3) čl. 79 names the 'porezni obveznik', so an employee taken off the insurance is left out and the case is a person who paid for themselves. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2551",
+    "title": "Employee who dies away from work and whose death the employer learns of only later: deregistration at the latest on the day the work ended (FBiH law on the unified system of contributions čl. 14 st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 14 st. 1",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/b353b-16-30-zakon-o-izmjeni-zakona-o-js.pdf",
+        "quote": "a odjava osiguranja za zaposlenika najkasnije sa danom prestanka rada osiguranika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 94 tač. a",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "smrću radnika"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+        "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+        "article": "čl. 30 st. 1 tač. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+        "quote": "podnese prijave osiguranja, odjave osiguranja ili prijave promjena u toku osiguranja po isteku propisanog roka"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A worker on annual leave dies at home on Saturday night. The family tells the employer on Monday. The employment contract ended with the death (Zakon o radu čl. 94 tač. a).",
+      "why_impossible": "The deregistration is due at the latest on the day the insured person's work ended, that is Saturday. On Saturday the employer did not know of the death and had nothing to report; from Monday every deregistration is late."
+    },
+    "explanation": "Who: the employer of a worker who dies away from work. Čl. 14 st. 1 counts to the day itself, with no word on learning of the event, while st. 2 gives other applications seven days from the change. A late deregistration is an offence of its own, 5.000 to 100.000 KM (čl. 30 st. 1 tač. 3). The shape of BIH-2140 and BIH-1993. The implementing rulebook (73/09, čl. 19 st. 1) keeps the same day, 'najkasnije sa danom prestanka osnova za osiguranje'. Doubts for the certify session: (1) a duty to report may be read as presupposing knowledge, so that it does not govern the unknown death; then the finding is to be rejected; (2) that a deregistration needs knowledge of the death is a fact of the world, not said in the text; (3) 'prestanak rada' may be the last day worked, which for a worker on leave lies still earlier and helps nobody. A misdemeanour needs fault (Zakon o prekršajima čl. 2), so the practical effect is small. The other endings of a contract (notice, agreement, end of a fixed term) are known on the day and are not concerned. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+    "status": "candidate",
+    "found_in": "MH-1553",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2552",
     "title": "Employer seated in the Brčko District, employee resident in the Federation who chose the federal pension institute: the application is filed at the tax office of the employee's residence (FBiH rulebook on applications for entry in the unified system of contributions čl. 9 st. 4) vs at the Orašje office (čl. 9 st. 5)",
     "kind": "duty_conflict",

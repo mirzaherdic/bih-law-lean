@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2545",
+  "title": "Insured person who pays their own contributions, is a natural person and no craftsman (a farmer), and does not file the application for insurance: fined 1.500–20.000 KM (FBiH law on the unified system of contributions čl. 31 st. 1) vs at most 10.000 KM for a natural person (FBiH Zakon o prekršajima čl. 22 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 31 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+      "quote": "Novčanom kaznom u iznosu od 1.500,00 KM do 20.000,00 KM kaznit će se za prekršaj osiguranik koji je sam za sebe obveznik uplate doprinosa ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 31 st. 1 tač. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "ne podnese prijavu na osiguranje ili je podnese po isteku propisanog roka"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službene novine Federacije BiH 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, 14/08, 91/15, 104/16, 34/18, 99/19, 4/21, 6/23, 33/25",
+      "article": "čl. 11 st. 1 tač. b",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/2dcc6-zakon-o-doprinosima-precisceni-tekst-25.pdf",
+      "quote": "koje se bavi poljoprivredom i šumarstvom kao jedinim ili osnovnim zanimanjem, na svoju plaću, lice koje je zaposleno kod nerezidenta Federacije i ostali obveznici doprinosa dužni su sami obračunavati i plaćati doprinose"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj koji počini osoba koja obavlja samostalnu poslovnu djelatnost - obrt zakonom se može propisati novčana kazna do 20.000,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the court fining a person insured on their own account. Situation: a farmer whose only occupation is farming does not file the application for insurance and is fined 15.000 KM. Čl. 31 st. 1 allows it: its range goes to 20.000 KM for 'osiguranik koji je sam za sebe obveznik uplate doprinosa', always a natural person; the Zakon o doprinosima čl. 11 st. 1 tač. b names farmers among those who calculate and pay for themselves. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person. From 1.500 to 10.000 KM the two agree. Priority: two laws of one order and rank. The fines of čl. 30 and 31 were set by 86/15 (in force 7. 11. 2015), after čl. 22 of the Zakon o prekršajima (63/14, in force 14. 8. 2014); čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it, and čl. 12 st. 2 binds whoever prescribes offences to its limits. The rules point opposite ways, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding (BIH-1600, 1995). Čl. 22 st. 2 allows more in tax matters only for fines set as a multiple or a percentage. A craftsman is outside the finding: čl. 22 st. 6 allows up to 20.000 KM for 'obrt'. Doubts: (1) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, and then čl. 31 prevails; dated by its act, 42/09, instead of 86/15, čl. 31 is the earlier norm and the pair is settled for the Zakon o prekršajima; (2) čl. 22 st. 5 addresses the legislator; (3) 'samostalna poslovna djelatnost - obrt' may be read to take in every independent activity, farmers too. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1553",
+  "found_at": "2026-12-25"
+}

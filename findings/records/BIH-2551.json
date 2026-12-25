@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2551",
+  "title": "Employee who dies away from work and whose death the employer learns of only later: deregistration at the latest on the day the work ended (FBiH law on the unified system of contributions čl. 14 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/b353b-16-30-zakon-o-izmjeni-zakona-o-js.pdf",
+      "quote": "a odjava osiguranja za zaposlenika najkasnije sa danom prestanka rada osiguranika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 94 tač. a",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "smrću radnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 30 st. 1 tač. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "podnese prijave osiguranja, odjave osiguranja ili prijave promjena u toku osiguranja po isteku propisanog roka"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A worker on annual leave dies at home on Saturday night. The family tells the employer on Monday. The employment contract ended with the death (Zakon o radu čl. 94 tač. a).",
+    "why_impossible": "The deregistration is due at the latest on the day the insured person's work ended, that is Saturday. On Saturday the employer did not know of the death and had nothing to report; from Monday every deregistration is late."
+  },
+  "explanation": "Who: the employer of a worker who dies away from work. Čl. 14 st. 1 counts to the day itself, with no word on learning of the event, while st. 2 gives other applications seven days from the change. A late deregistration is an offence of its own, 5.000 to 100.000 KM (čl. 30 st. 1 tač. 3). The shape of BIH-2140 and BIH-1993. The implementing rulebook (73/09, čl. 19 st. 1) keeps the same day, 'najkasnije sa danom prestanka osnova za osiguranje'. Doubts for the certify session: (1) a duty to report may be read as presupposing knowledge, so that it does not govern the unknown death; then the finding is to be rejected; (2) that a deregistration needs knowledge of the death is a fact of the world, not said in the text; (3) 'prestanak rada' may be the last day worked, which for a worker on leave lies still earlier and helps nobody. A misdemeanour needs fault (Zakon o prekršajima čl. 2), so the practical effect is small. The other endings of a contract (notice, agreement, end of a fixed term) are known on the day and are not concerned. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1553",
+  "found_at": "2026-12-25"
+}

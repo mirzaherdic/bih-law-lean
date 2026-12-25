@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1553 · FBiH law on the unified system of contributions (42/09 to 96/21) searched within itself and against six laws; 7 candidates (BIH-2545 to BIH-2551); BIH-1750 compared, unchanged
 - 2026-12-25 · MH-1882 · FBiH Banking Agency's decision on bank reports ingested (89/24, with 98/25 and 91/26 applied; 12 articles, 59 norms, validity dates); čl. 6 holds the reports on exchange operations, for banks only; candidate search filed
 - 2026-12-25 · MH-1557 · State freedom of information law, certify batch 2: BIH-2120, 2121, 2122 (law against three rulebooks) proved, on serious harm as an open term; BIH-2115 to 2119 rejected as settled by the later law
 - 2026-12-25 · MH-1555 · Candidate search of the FBiH rulebook on applications for entry in the unified system of contributions (73/09 to 86/26), within itself and against the law and the insurance laws: BIH-2552 to BIH-2563; discovery schedules fbih-pjs-6, -9, -19

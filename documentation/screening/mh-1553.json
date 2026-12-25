@@ -1,0 +1,188 @@
+{
+ "issue": "MH-1553",
+ "kind": "sweep",
+ "title": "FBiH law on the unified system of registration, control and collection of contributions (42/09 to 96/21), within itself and against the insurance, employment, tax administration, contributions and labour laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+   "fingerprint": "fb32a189db68e70841a97ed44ab68f477b17d78678ec4523904100bfb5ffd792",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1-37 against ZOD, ZZO, ZPIO, ZPZ, ZPU and ZR"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "The act read whole and compared with the provisions of the other laws the leads file names. Six candidates; the pairs dropped have their reasons there.",
+    "findings": [
+     "BIH-2545",
+     "BIH-2546",
+     "BIH-2547",
+     "BIH-2548",
+     "BIH-2549",
+     "BIH-2550"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1-37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Read within itself: no two provisions of the act clash (čl. 14 st. 1 and 2, 17 and 31, 20 and 21, 30 and 31 looked at closely).",
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 22, 30, 31 with ZPU čl. 76, 79, 94b, ZR čl. 170, ZZO čl. 114, ZPIO čl. 138, ZP čl. 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Categories of persons across several acts; a schedule takes one act. Not searched by the tool; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 12-14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Within the act each application has one filer and one time limit; čl. 14 st. 2 leaves out the applications of st. 1."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 22 st. 2, 30, 31 with ZPU čl. 76 st. 2, 94b, ZR čl. 170, ZZO čl. 114, ZPIO čl. 138, ZP čl. 22 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Time limits and ranges of fines of one act against another. Not searched by the tool; read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 14, 17, 20, 22, 27-31"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Within the act the time limits, the 50 km and the fines sort no cases by an amount."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1-37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Read. Čl. 31 st. 1 tač. 1-3 cite the deleted čl. 15 beside čl. 12 and 14 (a mechanical matter); no conditions exclude each other. Čl. 32 is a transitional rule that has run out.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 14 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "The deregistration due on the day of a death the employer learns of later.",
+    "findings": [
+     "BIH-2551"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2-13, 14 st. 2, 16-37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Read. The other time limits run from a request, a notice or a known event, or are those of the original text and could be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "definitions.py finds none of the 17 numbered definitions, so they were read by hand: each term is defined once, no circle that leaves a meaning open. In the six other acts: 34 definitions, no term twice, harmless self-references.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa corpus/fbih/zakon-o-doprinosima corpus/fbih/zakon-o-zdravstvenom-osiguranju corpus/fbih/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/fbih/zakon-o-posredovanju-u-zaposljavanju-i-socijalnoj-sigurnosti-nezaposlenih-osoba corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1-37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "Read against the domain of čl. 1. Details are left to the minister's rulebooks (čl. 9, 16, 28); no fine for a missing monthly report is silence, not a case of the domain without a rule.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 30, 31 (86/15), 14 (30/16), 32-37 with ZP čl. 113, ZR, ZPIO, ZZO čl. 54 (48/11)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "All the norms compared are in force together. The dates decide priority only: čl. 30 st. 4 (2009) is earlier than ZP and settled, the amounts of 86/15 later.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1-37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1553-contributions-system-law.md"
+    ],
+    "note": "No shares, quotas or composition rules on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2548",
+  "title": "Responsible person of an employer that does not file the application for a trainee or volunteer insured against injury at work: fined 500–2.000 KM (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 138 st. 2, with čl. 18) vs 3.000–20.000 KM (FBiH law on the unified system of contributions čl. 30 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 138 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Za prekršaj iz stava (1) tačka a) ovog člana, novčanom kaznom od 500 KM do 2.000 KM, kazniće se i odgovorno lice poslodavca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 138 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "poslodavac ako postupa suprotno odredbama ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "obaveznik uplate doprinosa obavezan je da u Jedinstveni sistem dostavi prijavu lica koje se nalazi u tim okolnostima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 17 st. 1 tač. f",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "za vrijeme rada kod poslodavca bez zasnivanja radnog odnosa (volonterski rad), u skladu sa zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/0293a-zakon-js-bs.pdf",
+      "quote": "Za prekršaj iz stava 1. ovog člana kaznit će se odgovorno lice u pravnom licu novčanom kaznom u iznosu od 3.000,00 KM do 20.000,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
+      "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
+      "article": "čl. 30 st. 1 tač. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a6d4e-zakon_ojedinstvenom_sistemu_registracije_kontrole_i_naplate_doprinosa_bosanski_jezik.pdf",
+      "quote": "ne podnese prijave osiguranja, odjave osiguranja i prijave promjene u toku osiguranja"
+    }
+  ],
+  "explanation": "Who: the court fining the responsible person of a company. Situation: the company takes a volunteer (čl. 17 tač. f) and does not file the application. Čl. 18 of the pension law orders the contribution payer to deliver that application to the unified system; čl. 138 st. 1 tač. a and st. 2 fine the responsible person of an employer that acts against that law with 500 to 2.000 KM. Čl. 30 st. 1 tač. 1 and st. 2 of the contributions-system law fine the responsible person for not filing applications for insurance with 3.000 to 20.000 KM. No fine lies in both ranges. For the company itself (2.000 to 10.000 against 5.000 to 100.000 KM) the ranges share 5.000 to 10.000 KM, so only the responsible person is concerned. Priority, the main doubt: the pension law is later (in force 1. 3. 2018; čl. 30 has its amounts since 7. 11. 2015), but its čl. 138 is a blanket clause for every breach of that law, while čl. 30 names this omission. If čl. 30 is the special rule, an earlier special law stands against a later general one and nothing settles the pair. If specialis is asked of the conditions alone, they cross (čl. 138 covers other breaches, čl. 30 other insurances and persons), only posterior is left, and the pair is settled for the pension law; the certify session then rejects it. Further doubts: čl. 138 speaks of 'poslodavac', čl. 18 of 'obaveznik uplate doprinosa', and for volunteers they are the same person only where the employer pays. The ordinary employee is not used as the case: čl. 16 of the pension law says how the status is acquired and orders nothing. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+  "status": "candidate",
+  "found_in": "MH-1553",
+  "found_at": "2026-12-25"
+}

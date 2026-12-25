@@ -339,6 +339,7 @@ Acts: `fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprino
   own and the cantonal institutes' databases from it (čl. 5 st. 1). Every person entered gets a certificate with their data on personal request
   (čl. 19 st. 1); entry in the system replaces registration with the institutes (čl. 10 st. 5). The law names no lists for others; čl. 8
   limits the use of the data.
+- **Searched (MH-1553).** BIH-2545 to BIH-2551; pairs read and dropped, and the comparison with BIH-1750: `documentation/leads/mh-1553-contributions-system-law.md`.
 
 ## Zakon o deviznom poslovanju (MH-1869)
 
