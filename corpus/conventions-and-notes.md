@@ -24,6 +24,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |
 | Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) | `conventions/contracts.md` |
+| Bills of exchange and cheques (MH-2066, the FBiH Zakon o mjenici and Zakon o čeku) | `conventions/contracts.md` |
 | Legal effects (MH-2010) | `conventions/contracts.md` |
 | Default rules (MH-2010) | `conventions/contracts.md` |
 | Value keys of obligations laws (MH-2010) | `conventions/contracts.md` |

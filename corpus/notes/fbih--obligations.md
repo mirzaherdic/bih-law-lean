@@ -30,3 +30,17 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Competent court**: čl. 13 names the municipal court (73/05; before, the cantonal court) for defamation in the media only.
 - **Unlabelled lists** in čl. 4 b), 7 st. 2 and 10 st. 1: one norm each. The third item of čl. 7 st. 1 is printed '(c)' and has no `tač.` form: it is on `čl. 7 st. 1`, `(item c)` in `action`.
 - **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. The rest is searched in MH-2040.
+
+## Zakon o mjenici and Zakon o čeku (MH-2066)
+
+`corpus/fbih/zakon-o-mjenici` (32/00, 28/03) and `corpus/fbih/zakon-o-ceku` (32/00, 77/15), norms extracted in full (424 and 132). Diacritics are the project's (`meta.json`).
+
+- **Which law prevails**: Zakon o mjenici čl. 111a (28/03) applies that law in a collision with 'other laws in this field'. Read it before comparing the bill with the Zakon o obligacionim odnosima. The Zakon o čeku has no such rule,
+  and its čl. 26 does not list čl. 111a.
+- **Cited law**: Zakon o mjenici čl. 87 st. 3 sends the limitation of unjust enrichment to the Zakon o obligacionim odnosima for everything but the period of three years.
+- **Cheque through the bill**: čl. 26 of the Zakon o čeku has one norm for each item; its articles are those of the Zakon o mjenici and stand in `action`, not in `refs` (which name only the act).
+  Item 2 cites čl. 10 for the signatures of 'the persons named in' it, item 11 cites čl. 81-86 on limitation and leaves out čl. 80, the periods: the cheque has its own (čl. 24).
+- **Promissory note**: čl. 108 st. 1 does not list čl. 50 (what the person who took up the bill may claim), nor st. 1 to 3 the rules on acceptance (čl. 22-27, 29, 30).
+- **References that do not fit, as the pages print them**: Zakon o mjenici čl. 45 st. 3 sends the protest of a bill at sight to 'stav 1.' for the rules on the protest for non-acceptance, which stand in st. 2 (`refs` keeps st. 1); čl. 45 has two
+  paragraphs (5), the second on the article alone (`#cl-45`). Zakon o čeku čl. 6 st. 2 and 22 st. 2 tač. 2 say 'trasantov' (the drawer's) where the sense points to the drawee ('trasatov'): the norms follow the page and need the gazette page before a finding.
+- **Partial payment**: the holder of a bill 'ne može odbiti' it (čl. 40 st. 2), the holder of a cheque 'može odbiti' it (čl. 19 st. 2). Different instruments: a lead for the candidate search (MH-2069), not a conflict as such.

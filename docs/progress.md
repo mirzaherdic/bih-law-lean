@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2066 · Norms of the FBiH Zakon o mjenici (424 norms, 113 articles) and Zakon o čeku (132 norms, 32 articles): every paragraph and list item linked or reviewed; conventions for bills and cheques in corpus/conventions/contracts.md, reading notes in corpus/notes/fbih--obligations.md; candidates are searched in MH-2069
 - 2026-12-25 · MH-2058 · SBK: the Government's decision on the commission for appeals in administrative matters (7/26) ingested; it hears appeals against a ministry's ban, so public order law čl. 5 is no gap. The Zakon o kantonalnoj upravi (5/98, 10/01, 15/01) has no official text online
 - 2026-12-25 · MH-2052 · Norms of the Kanton Sarajevo Zakon o ministarstvima i drugim organima uprave (40/22): 180 norms on all 31 articles, every paragraph and list item linked; the residual clause of čl. 7 is a norm of its own (#cl-7.7). Candidate search: MH-2053.
 - 2026-12-25 · MH-2009 · FBiH Zakon o obligacionim odnosima, second part (čl. 454 to 1109) ingested: 632 more articles (1,029 in all), 24 left out because SRJ 31/93 or the RBiH acts reworded them or the copies disagree; RBiH 13/94 read: it only confirms the decrees 2/92 and 13/93.

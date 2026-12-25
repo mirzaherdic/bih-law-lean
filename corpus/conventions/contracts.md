@@ -11,6 +11,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   obligations: `acquirer without a ground (sticalac)`, `agent without mandate (poslovođa bez naloga)`, `person whose business it is (onaj čiji je posao)`,
   `promisor of the reward (obećavalac)`; securities: `issuer (izdavalac hartije od vrednosti)`, `holder of the security (imalac hartije od vrednosti)`, `endorser (indosant)`,
   `assignor (cedent)`; everywhere `court`, `any person`, `interested person (zainteresovano lice)`.
+- Bills of exchange and cheques (MH-2066, the FBiH Zakon o mjenici and Zakon o čeku) use these addressees: `drawer (trasant)`, `drawee (trasat)`, `acceptor (akceptant)`, `endorser (indosant)`,
+  `holder of the bill (imalac mjenice)` / `holder of the cheque (imalac čeka)` (compare with `holder of the security`), `guarantor by aval (avalista)`, `intervener (intervenijent)`,
+  `bill debtor (mjenični obveznik)` (anyone bound by the bill), `issuer of the promissory note (izdavalac vlastite mjenice)`, `applicant for the annulment of a lost bill (predlagač amortizacije)`,
+  `protest authority (protestno tijelo)`. An element the bill or cheque 'sadrži' is an `obligation` of the drawer or issuer, one norm for each, as čl. 235 of the Zakon o obligacionim odnosima is read;
+  that a document without it is no bill or cheque is a `definition` of the document. 'Zastarijeva za …' is a `definition` with the claim as addressee, the period as `deadline_*` and its start as `deadline_from`.
+  The act a right of recourse depends on (presentation, protest, notice) is an `obligation` of the holder although its omission only costs the right (čl. 54): say so in a finding. Where a right may be exercised only in one way
+  ('samo preko banke', 'samo radnim danom'), the `permission` keeps the limit in `action`. A period of one or two working days is `deadline_working_days`, 'sutradan' is `deadline_days: 1`.
 - Legal effects (MH-2010): what makes a contract concluded, void, voidable, without effect or terminated by law is a `definition` with the contract, offer, term or security as
   addressee; 'odgovara za štetu' is an `obligation` of the person liable, 'ne odgovara' a `definition`; 'može', 'ima pravo' a `permission`; 'ne može', 'nema pravo da
   zahteva' a `prohibition`, as is a right a person cannot rely on; 'samo ako' stays a `permission` with the limit in `conditions`. 'Sud može' is a `competence`, 'sud će' an `obligation` of the court.
