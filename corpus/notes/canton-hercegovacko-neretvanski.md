@@ -286,3 +286,18 @@ Acts: `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` 
   federal ZKP čl. 223; the approval of čl. 34 st. 2 before a detention does not (BIH-1861).
 - In a finding say that the Constitution was read in the Assembly's retyped copy, not in the gazette, and that the issue of Amendments
   XIII to XVIII (2. 8. 2021) is not confirmed.
+
+## Zakon o oružju i municiji (MH-1679)
+
+Acts: `canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu`
+
+589 norms for all 84 articles (5/17 with 5/20), every paragraph and list item linked; no review record. Conventions: `corpus/conventions/weapons.md`.
+
+- **Citing.** Items aa) to av) of čl. 4 st. (2) and aa) of čl. 69 st. (1) are norms on the paragraph. The last paragraph of čl. 57 has no number: `čl. 57` (čl. 74 cites it as st. (4)).
+- **Silent text.** Where the text names no actor, the norm says so in `conditions` and gives the one that follows from the context: the measures of čl. 65 to 71 (`court`), čl. 46, 48 st. (2), 49 to 51, 71 st. (3), 73, 75 st. (3), 80, 81
+  (the authority or a police officer), 72 st. (6) (the bodies for the proceedings), 53 st. (5) (the dealer). Do not rest a finding on such an addressee.
+- **References that miss, said in the norms**: čl. 17 st. (1) c), 62 st. (4), 73 st. (4), 74 st. (1) c) and d), and in the penal items čl. 66 st. (1) b), 67 st. (1) g), 70 st. (1) b) and j). `refs` names the provision meant,
+  or the one printed where none fits.
+- **Letters of the protective measures.** Čl. 68 st. (2) and 70 st. (2) use the letters from before 5/20. The norms list the items as the letters read today; čl. 68 st. (2) also names 'q)', which does not exist.
+- **Read with care.** Čl. 6 st. (3) h) to čl. 10 st. (2) a) come from the blurred page 4 of 5/17 (`meta.json`). Čl. 68 st. (1) n) and o) print 'onesposobi' without 'ne'; read as failing to do any of the acts of čl. 44 st. (3).
+- **Leads** for MH-1680: `documentation/leads/mh-1675-hnk-weapons.md` and `mh-1649-weapons-public-order.md`, "Noticed while extracting the HNK weapons norms".

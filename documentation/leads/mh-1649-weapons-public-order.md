@@ -71,6 +71,26 @@ All in the SBK weapons law, for MH-1680. Not checked as conflicts.
 
 - K10 public order law: čl. 6 st. (2) is misprinted in the gazette ('od 6’ .00 do 1.200,00 KM'), so the lower limit of the fine is not known; the correction 7/23 does not touch it. Compare the certainty of misdemeanours.
 
+## Noticed while extracting the HNK weapons norms (MH-1679)
+
+Within the act, **not checked as conflicts**; for MH-1680. Norm ids: `canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu#…`. Earlier leads on this act: `mh-1675-hnk-weapons.md`.
+
+- **One conduct, two ranges.** Making a disabled firearm usable again is banned by čl. 27 st. (7) and čl. 29 st. (10) in the same words. Čl. 66 st. (1) e) fines a natural person 1.200 to 2.500 KM, čl. 67 st. (1) h) 800 to 2.200 KM.
+- **Ammunition: weapon document or approval.** Čl. 26 lets a person acquire ammunition for a weapon with a valid document. Čl. 29 st. (1) and 54 st. (1) allow its sale only to a person with an approval to acquire ammunition; the
+  exception of čl. 54 st. (3) covers only smooth-bore hunting weapons and category C.
+- **Age of the person entrusted with a weapon.** Čl. 17 st. (5): an adult who meets čl. 10 st. (2) c), d), e); čl. 36 st. (1): also čl. 10 st. (2) a), 21 years.
+- **Is a disabled weapon a weapon?** Čl. 5 c) says a permanently disabled weapon is not one; čl. 4 st. (2) o) and p) define trophy and old weapons as permanently disabled, and čl. 6 st. (3) k) puts them in category B, with an
+  approval (čl. 27). Counter-reading: čl. 5 c) speaks of procedures 'određeni posebnim propisima'. The same for signal weapons (čl. 4 st. (2) j), 5 d)).
+- **Gaps between categories C and D.** Air weapons of 10,5 J or 200 m/s and more but calibre up to 4,5 mm fit neither čl. 6 st. (4) d) nor st. (5) a); nor does a string weapon of exactly 450 N (st. (4) e), (5) b)).
+- **Fines for duties that do not exist.** Čl. 67 st. (1) g): not reporting the sale of an optical sight (čl. 28 st. (5) is about category C, st. (4) frees the sight from approval). Čl. 70 st. (1) j): not handing over replaced
+  faulty parts, citing čl. 33 st. (4), which has no such duty.
+- **Wooden cabinet.** Čl. 32 st. (1) and čl. 69 st. (1) e) allow it; čl. 66 st. (1) h) fines a natural person who does not keep weapons in a 'metalnom ormaru, sefu ili sličnom spremištu'.
+- **Who approves.** Čl. 69 st. (1) r), s) and u) speak of the approval of the 'nadležni organ' (the police unit, čl. 9 st. (1)); čl. 52, 55 and 57 give it to the Ministry.
+- **No appeal, yet no dispute after it.** Čl. 23 st. (5) bans the dispute against the decision on the appeal, but the article provides for no appeal.
+- **Must or may.** Čl. 17 st. (1): the approval 'može se izdati' to a legal person that meets the conditions; čl. 18 st. (1): 'izdaje se'.
+- **Protective measure for a crime.** Čl. 65 st. (3) orders a 'zaštitna mjera' for a criminal offence; KZ knows security measures. Čl. 65 st. (1) c) and d) also make carrying a licensed weapon at a gathering or under the influence a crime.
+- **Heirs.** Čl. 44 st. (4) delays the duty until 21 only for a 'maloljetni' heir; an heir of 18 to 20 has 60 days but cannot meet čl. 10 st. (2) a) to register the weapon.
+
 ## Public order, noticed in extracting the norms (MH-1678)
 
 Not checked as conflicts either.

@@ -82,3 +82,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - 'Mogu se baviti pravne osobe i obrtnici koji … dobiju odobrenje' is a `prohibition` of the activity without the approval. 'Žalba nije dopuštena' and 'ne može se voditi upravni spor' are a `prohibition`, 'može
     se pokrenuti upravni spor' a `permission`, 'žalba ne odgađa izvršenje' a `definition` of this Law.
   - Further value keys: `deadline_day_of_month` (a monthly report), `deadline_days_before`, `powder_g_max`, `rounds_over`, `made_before_year`, `period_months_max`, `period_from`, `in_force_days_after_publication`.
+
+- HNK weapons law (MH-1679, the Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu 5/17, 5/20) uses these addressees: `competent authority (nadležni organ)`, the local unit of the Police Administration (čl. 9 st. 1),
+  `head of the competent authority (rukovodilac nadležnog organa)`, who signs the decisions, `Ministry (ministarstvo unutrašnjih poslova)`, `minister (…)`, `minister of health, labour and social welfare (…)`, `police officer (…)`,
+  `applicant`, `weapon owner`, `legal person or entrepreneur (pravno lice i poduzetnik)`, `legal person (pravno lice)`, `shooting organisation or hunting association (…)`, `authorised arms dealer (…)`, `heir`, `court (sud)`, `any person`, `this Law`.
+  - Terms, modalities and offences as for the ZDK and USK laws: 'može … samo' and 'može se baviti … koji' are a `prohibition`. A penal paragraph has a norm with the range, each item one more, and two where it joins duties of different
+    kinds; verbs joined in one item ('nabavi, drži i nosi') stay one norm, except in the criminal offence of čl. 65 st. (1) a).
+  - Items with two letters ('aa)', 'ab)') are further norms on the paragraph, the item named in `action` ('(tač. aa) …').
+  - Value keys beside those above: `pistols_max`, `hunting_weapons_max`, `deadline_days_before`, `age_until`, `retention` and `validity` (words), `in_force_days_after_publication`.

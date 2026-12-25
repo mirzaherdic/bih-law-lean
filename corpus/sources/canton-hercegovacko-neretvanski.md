@@ -335,4 +335,4 @@ Recipe: `scripts/corpus/hnk_weapons.py`, edits in `scripts/corpus/amendments/`. 
 - Page 4 of 5/17 (čl. 6 st. (3) h) to čl. 10 st. (2) a)) is out of focus in the Bosnian scan; it was read with the Croatian page 4, which is sharp. The penal provisions of pages 17 to 19 (čl. 66 i) to 71) were compared with the Croatian edition: the same references and amounts. The other pages were read in the Bosnian scan alone.
 - Amendment check (2026-12-25): the Ministry's list alone; the gazette is not free online.
 
-The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1675-hnk-weapons.md`. **No norms yet** (MH-1679).
+The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1675-hnk-weapons.md`. Norms: MH-1679 (`corpus/notes/canton-hercegovacko-neretvanski.md`).

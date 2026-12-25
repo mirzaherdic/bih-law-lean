@@ -158,6 +158,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Civil service: the decree applying the FBiH law (MH-935) | `notes/canton-hercegovacko-neretvanski.md` |
 | The decree on police pay (MH-1179) | `notes/canton-hercegovacko-neretvanski.md` |
 | Constitution and Government law (MH-1326) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o oružju i municiji (MH-1679) | `notes/canton-hercegovacko-neretvanski.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
 | Zakon o državnim službenicima i namještenicima (MH-934) | `notes/canton-posavski.md` |
