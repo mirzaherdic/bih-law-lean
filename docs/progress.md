@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1488 · FBiH law on the survey and cadastre of land: BIH-2062 rejected with a theorem (ZUP čl. 3 leaves the time limit to the special federal law, as BIH-2043); the two definitions of čl. 76 are no definition defect (the act and its successor name marks and signs as two things)
 - 2026-12-25 · MH-1487 · FBiH rulebook on specialisations (75/20): BIH-2056, 2057, 2058 (against the health care law) and BIH-2061 (čl. 35, open term) proved; BIH-2059, 2060 rejected with theorems
 - 2026-12-25 · MH-1485 · Police pay chapters of the Unsko-sanski, Posavski and Bosansko-podrinjski police officials laws compared with the FBiH police pay law: 3 candidates (BIH-2409 to 2411); the cantons' pay decrees and collective agreements found and filed (MH-1816 to 1818), certify batch MH-1819
 - 2026-12-25 · MH-1486 · Specialisations of health workers, MH-1178 batch 1: BIH-2051, 2054, 2055 proved; BIH-2052, 2053 rejected with a proof that both norms can be honoured; Kanton 10 čl. 88 st. 1 stays dropped

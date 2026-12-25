@@ -13,14 +13,14 @@ Acts: 682 (657 with extracted norms). Techniques: 10. Pairs: 6820.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 13 | 25 | 169 | 216 | 0 | 0 | 0 | 259 | 423 |
-| finite_case | 8 | 25 | 206 | 141 | 5 | 32 | 240 | 25 | 380 |
-| threshold_grid | 9 | 25 | 224 | 119 | 42 | 86 | 168 | 9 | 377 |
+| finite_case | 7 | 25 | 206 | 141 | 5 | 32 | 241 | 25 | 379 |
+| threshold_grid | 8 | 25 | 224 | 119 | 42 | 86 | 169 | 9 | 376 |
 | dead_rule | 13 | 25 | 96 | 259 | 0 | 0 | 11 | 278 | 393 |
 | impossible_duty | 13 | 25 | 96 | 264 | 0 | 0 | 11 | 273 | 398 |
 | definition_defect | 12 | 0 | 116 | 52 | 0 | 0 | 63 | 439 | 180 |
 | gap | 13 | 25 | 94 | 336 | 0 | 0 | 11 | 203 | 468 |
 | temporal_scope | 12 | 25 | 96 | 335 | 0 | 0 | 37 | 177 | 468 |
-| joint_compliance | 8 | 25 | 223 | 129 | 0 | 38 | 258 | 1 | 385 |
+| joint_compliance | 7 | 25 | 223 | 129 | 0 | 38 | 259 | 1 | 384 |
 | amendment_regression | 3 | 0 | 237 | 2 | 0 | 113 | 295 | 32 | 242 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,7 +39,7 @@ Acts: 682 (657 with extracted norms). Techniques: 10. Pairs: 6820.
 | other | 22 | 40 | 878 | 520 | 14 | 104 | 558 | 804 | 1460 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
-| property | 18 | 0 | 85 | 133 | 0 | 21 | 50 | 53 | 236 |
+| property | 15 | 0 | 85 | 133 | 0 | 21 | 53 | 53 | 233 |
 | spatial-planning | 0 | 0 | 10 | 35 | 0 | 6 | 76 | 33 | 45 |
 | taxes | 2 | 56 | 109 | 155 | 0 | 14 | 16 | 58 | 322 |
 
@@ -58,7 +58,7 @@ Acts: 682 (657 with extracted norms). Techniques: 10. Pairs: 6820.
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 10 | 27 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 40 | 56 | 2 | 24 | 80 | 137 | 117 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
-| fbih | 34 | 88 | 507 | 445 | 12 | 75 | 292 | 407 | 1074 |
+| fbih | 31 | 88 | 507 | 445 | 12 | 75 | 295 | 407 | 1071 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 29 | 0 | 382 | 377 | 0 | 38 | 245 | 379 | 788 |
 
@@ -391,7 +391,7 @@ Acts: 682 (657 with extracted norms). Techniques: 10. Pairs: 6820.
 | `fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-prekrsajima` | partial | limited | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-premjeru-i-katastru-nekretnina` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
-| `fbih/zakon-o-premjeru-i-katastru-zemljista` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
+| `fbih/zakon-o-premjeru-i-katastru-zemljista` | stale | not_applicable | not_applicable | stale | stale | stale | stale | stale | not_applicable | pending |
 | `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine` | searched | searched | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
@@ -729,6 +729,7 @@ Acts: 682 (657 with extracted norms). Techniques: 10. Pairs: 6820.
 - `documentation/screening/mh-1473.json (MH-1473)`
 - `documentation/screening/mh-1478.json (MH-1478)`
 - `documentation/screening/mh-1485.json (MH-1485)`
+- `documentation/screening/mh-1488.json (MH-1488)`
 - `documentation/screening/mh-1508.json (MH-1508)`
 - `documentation/screening/mh-1528.json (MH-1528)`
 - `documentation/screening/mh-1531.json (MH-1531)`

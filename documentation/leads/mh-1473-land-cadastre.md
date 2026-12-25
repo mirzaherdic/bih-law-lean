@@ -16,6 +16,8 @@
 |---|---|---|
 | BIH-2062 | PKZ čl. 59 st. 1, čl. 60 vs ZUP čl. 216 st. 2 | Decision by 31 October vs within 60 days (twin of BIH-2043) |
 
+MH-1488: BIH-2062 rejected (ZUP čl. 3 leaves the time limit to the special federal law), as BIH-2043.
+
 ## 3. Compared and dropped
 
 | Provisions | Reason |
@@ -38,6 +40,7 @@
 ## 4. Leads that are not findings
 
 - **Čl. 92 st. 1 item 4 cites 'član 12. stav 2'**; the duty to use the data stands in čl. 12 st. 3 (st. 2 is about the copy of the plan). A wrong reference, no conflict.
-- **Čl. 76**: st. 1 and st. 2 both define 'oznake premjera'. An unofficial compilation reads 'biljegama' in st. 1 (`meta.json`). Deferred to MH-1488. MH-1477: 12/87 and 26/90 do not touch čl. 76 (only the fines of čl. 92–93); the gazette of 14/78 was not found, so 'oznakama' rests on the reprint.
+- **Čl. 76**: st. 1 and st. 2 both define 'oznake premjera'. An unofficial compilation reads 'biljegama' in st. 1 (`meta.json`). Decided in MH-1488: no `definition_defect`. Čl. 77, 78, 80 and 92 name 'biljege' and 'oznake'
+  side by side, čl. 78 st. 2 both 'iz člana 76', and the later law (22/84) čl. 40 writes 'Pod biljegama' and 'Pod oznakom': two things, a slip in st. 1. MH-1477: 12/87 and 26/90 do not touch čl. 76 (only the fines of čl. 92–93); the gazette of 14/78 was not found, so 'oznakama' rests on the reprint.
 - **Čl. 69 st. 2** 'troškove koji nisu nastali' puts the ordinary costs on the community and leaves the extra ones open; probably 'su'. To compare with the gazette of 14/78 (not found in MH-1477).
 - **Fines** (čl. 92–94): in dinars and without the four amendments, so not compared with the Zakon o prekršajima.

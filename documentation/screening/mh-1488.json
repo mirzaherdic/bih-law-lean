@@ -1,0 +1,163 @@
+{
+ "issue": "MH-1488",
+ "kind": "sweep",
+ "title": "Certify issue: čl. 59, 60 (BIH-2062) and the two definitions of čl. 76, deferred by MH-1473; only these provisions were read again, MH-1473's search of the act stands",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-premjeru-i-katastru-zemljista",
+   "fingerprint": "57bb9a05d28ca26ca00eef79724f72334b0b083fbee975f2be9863512fca60df",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "PKZ čl. 59 st. 1, 60",
+     "ZUP čl. 2, 3, 216 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "The pair recorded as BIH-2062, decided here: rejected, since ZUP čl. 3 leaves the time limit to the special federal law (PKZ = Zakon o premjeru i katastru zemljišta). No new candidate. Only these provisions; the rest of the act is in mh-1473.json.",
+    "related": [
+     "BIH-2062",
+     "BIH-2043"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "No list of cases with one outcome each. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Three calendar dates (31 August, 31 October, the end of March) for steps that follow one another; no second threshold on the same measure in the act. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Read: a report can come by 31 August and need an inspection; devices and marks of čl. 76 exist. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Read: two months at least lie between the last report and 31 October, five more to the end of March. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 76 st. 1–2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Čl. 76 decided: no definition_defect. St. 1 and st. 2 both print 'Pod oznakama premjera, u smislu ovog zakona', st. 1 for all marks (biljege), st. 2 for devices (piramide, skele, signali). Read as two exhaustive definitions of one term no meaning would satisfy both, but the act itself points to another reading: čl. 77, 78, 80 and 92 name 'biljege' and 'oznake' side by side, and čl. 78 st. 2 speaks of 'biljege ili oznake iz člana 76', so čl. 76 defines two things, the marks in st. 1 and the devices in st. 2. The law on the real property cadastre (22/84) čl. 40 repeats the pair as 'Pod biljegama premjera' and 'Pod oznakom premjera'. 'Oznakama' in st. 1 is thus a slip, of the law or of the reprint. No rule turns on it: each rule on the 'oznake' covers the 'biljege' too, and čl. 79 names only the 'biljege'. 12/87 and 26/90 do not touch čl. 76; the gazette of 14/78 was not found.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Read: a report received after 31 August that is not decided in the year has no date in čl. 59 st. 2; čl. 60 and ZUP čl. 216 give one. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "Čl. 59 and 76 are the text of 14/78, čl. 60 with 61/22; 12/87 and 26/90 change only čl. 92 and 93. All in force where no real property cadastre is established. 4/93 and 13/94 were not found. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PKZ čl. 59, 60, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1473-land-cadastre.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-premjeru-i-katastru-zemljista"
+    ],
+    "note": "No duties on parts of one whole. Only these provisions; the rest of the act is in mh-1473.json."
+   }
+  ]
+ }
+}
