@@ -228,5 +228,8 @@ Recipe: `scripts/corpus/fbih_immunity.py`.
 - **Amendment check**: act lists of Službene novine FBiH 2002–2026 (`gazette_toc.py --gazette fbih --match IMUNITET`): 52/02, 19/03 and the rulebook below. Issues
   2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Not ingested**: the Federal Ministry of Justice's Pravilnik o nadležnosti i načinu rada sudova prilikom rješavanja pitanja imuniteta u krivičnom i parničnom
-  postupku, 1/03 (21. 1. 2003), which names the competent courts (čl. 6 st. 2); its text was not looked for.
+  postupku, 1/03 (21. 1. 2003), called for by čl. 6 st. 2. Looked for in MH-1719 (2026-12-25), **not found on an official site**: the search of the
+  Ministry's site (fmp.gov.ba, WordPress API: pages, posts, media) has nothing on 'imunitet'; the Internet Archive's lists of fmp.gov.ba, ustavnisudfbih.ba and
+  fbihvlada.gov.ba/bosanski name no such file (for fmpravde.gov.ba, vsfbih.pravosudje.ba and `/bosanski/propisi/` the Archive returned nothing); two web searches found no copy.
+  fbihvlada.gov.ba/bs/propisi answered with the waiting page and ustavnisudfbih.ba timed out. The gazette's own text needs a subscription.
 - **Not read**: the gazette pages; judgments of the Constitutional Court of FBiH on immunity.

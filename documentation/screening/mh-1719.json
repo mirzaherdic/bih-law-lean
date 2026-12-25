@@ -1,0 +1,190 @@
+{
+ "issue": "MH-1719",
+ "kind": "sweep",
+ "title": "FBiH law on immunity (19/03) within itself and against the Constitution of the Federation, the laws on criminal procedure, courts and misdemeanours and the two cantonal constitutions in the corpus",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine",
+   "fingerprint": "2ae0c4e5024b9f6d2c42973861ea82446156bb7eb94c54e2a3f2115dd5826f92",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o imunitetu čl. 6 st. 2, 7 st. 1",
+     "Ustav Federacije čl. IV.C.3, VI.7 tač. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "The ministry sets the procedure and the competent court; the Constitution reserves both to laws. Zakon o krivičnom postupku čl. 24 and Zakon o sudovima čl. 27–29 read with it.",
+    "findings": [
+     "BIH-2288"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)",
+     "Ustav Federacije čl. IV.A.13, IV.C.10, V.7 st. 8",
+     "FBiH Zakon o krivičnom postupku čl. 18, 24, 248, 334, 335",
+     "Ustav HNK čl. 34, 53",
+     "Ustav Županije Zapadnohercegovačke čl. 25, 44, 55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "Read whole within itself and against the articles named; pairs dropped with reasons in the leads file. BIH-1861, BIH-2286 and BIH-2287 were recorded by earlier issues.",
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 5, 7 against the FBiH Zakon o parničnom postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "The FBiH law on civil procedure is not in the corpus.",
+    "issue": "MH-89"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 6 st. 3, 7 st. 2 against the law on proceedings before the Constitutional Court of the Federation"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "That law is not in the corpus.",
+    "issue": "MH-1723"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "Two groups of persons and two kinds of liability (čl. 3), each combination regulated once or, for the criminal liability of the executive, left to the ordinary law (čl. 5); no two provisions give one case two outcomes.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "No amount, period, count or share.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "Read: every condition can be met. Čl. 6 st. 1 speaks only of the persons of čl. 3 st. 1, the only ones with immunity from criminal liability; čl. 7 of both groups.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "Read: the duties are the ministry's (adopt rules, name the court) and the courts' (decide, apply the ordinary law); each can be met. That the ministry may lack the power is BIH-2288.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "definitions.py finds no definition and no circle. The one definition, čl. 4 st. 2, was read by hand: one meaning, no second definition in the act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–6, 8, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "Domain of čl. 2: who may invoke immunity and special rules of procedure. In criminal cases čl. 5 supplies the rest from the Zakon o krivičnom postupku, the time for the appeal included (čl. 335 st. 2). The missing rulebook would be a failure to implement."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o imunitetu čl. 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "What the ordinary law supplies in civil cases, the time for the appeal included, cannot be read: the FBiH law on civil procedure is not in the corpus.",
+    "issue": "MH-89"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "One version, in force at once (čl. 9); the High Representative's law 52/02 before it had the same content. The reach of čl. 8 (earlier bars) is a question of content, in BIH-1861 and BIH-2287.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o imunitetu čl. 1–9 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1719-immunity.md"
+    ],
+    "note": "No duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

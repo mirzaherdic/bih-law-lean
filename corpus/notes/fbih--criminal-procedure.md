@@ -192,4 +192,5 @@ Acts: `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` (19/03)
 - **Čl. 8** ends 'prethodne proceduralne zabrane krivičnog gonjenja ili pokretanja parničnog postupka'. Read in MH-1706 as bars to a prosecution or a suit, not the approval before a detention that two cantonal
   constitutions keep (BIH-1861, BIH-2286, proved). Whether it reaches HNK čl. 53 (approval before a prosecution) is open: BIH-2287. U 24/03 of the Constitutional Court of BiH leaves both open;
   its para. 37 calls protection from arrest a 'proceduralni imunitet', the best argument for the wider reading.
-- Not searched for candidates within the law or against the constitutions and procedure laws.
+- **Searched for candidates in MH-1719** (`documentation/leads/mh-1719-immunity.md`): BIH-2288, the ministry sets the procedure and names the court (čl. 6 st. 2, 7 st. 1), which the Constitution leaves to laws.
+  'Konačna' in čl. 6 st. 3 and 7 st. 2 means final for the ordinary courts: the same paragraph gives the appeal to the Constitutional Court of the Federation. The rulebook of 1/03 was not found.

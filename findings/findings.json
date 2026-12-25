@@ -120049,6 +120049,55 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2288",
+    "title": "Procedure and competent court for deciding on immunity in the Federation: set by the competent ministry (Zakon o imunitetu čl. 6 st. 2, 7 st. 1) vs by laws (Ustav Federacije BiH čl. IV.C.3, VI.7 tač. 1)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 19/03",
+        "article": "čl. 6 st. 2",
+        "url": "http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+        "quote": "Resorno ministarstvo donosi standardna proceduralna pravila kojima se uređuje rješavanje tih pitanja te određuje sud nadležan za njihovo rješavanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 19/03",
+        "article": "čl. 7 st. 1",
+        "url": "http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+        "quote": "Resorno ministarstvo donosi standardna proceduralna pravila kojima se uređuje rješavanje tih pitanja te određuje sud nadležan za njihovo rješavanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. IV.C.3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "pravila postupka potrebna da bi se osigurala jednakost u postupanju kao i osnovni principi pravičnosti u postupcima pred sudovima i organizaciji svih sudova, bit će utvrđeni zakonima Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. VI.7",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "imaju nadležnost u svim građanskim i krivičnim stvarima, osim ako ovim ustavom, kantonalnim ustavom ili zakonom Federacije ili zakonom kantona izvorna nadležnost nije dodijeljena nekom drugom sudu."
+      }
+    ],
+    "explanation": "Who may lay down how the courts decide a claim of immunity, and which court decides it. The law on immunity leaves both to the competent ministry, that is to a bylaw: the ministry adopts the 'standard procedural rules' and 'određuje sud nadležan'. The Constitution of the Federation reserves both to laws: the rules of procedure needed for equal treatment and fairness before the courts are set by laws of the Federation (čl. IV.C.3), and municipal courts have jurisdiction in all civil and criminal matters unless a constitution or a law gives original jurisdiction to another court (čl. VI.7 tač. 1). Witness: a member of a cantonal assembly, sued before a municipal court, says that the act was done in office; the ministry's rulebook sends the question to a cantonal court or the Supreme Court. By čl. 7 st. 1 that court is competent; by the Constitution no law has moved the question from the municipal court. The law itself names no court and gives the ministry no criterion. The other provisions read agree with the Constitution: Zakon o krivičnom postupku čl. 24 has the courts try criminal matters within the jurisdiction set by a law of the Federation or a canton, and the Zakon o sudovima u Federaciji BiH čl. 27 to 29 lets other tasks and the original jurisdiction of the Supreme Court come from laws only (as čl. IV.C.15 st. 2 and V.11 tač. 1 of the Constitution). Against: (1) the choice rests on a law, so it may be called jurisdiction given 'by law' through a delegation; (2) if the ministry names the court already seised, čl. VI.7 is respected and only čl. IV.C.3 remains; (3) the ministry's rules may be read as technical ones that only fill in the procedure laws, which čl. 5 of the law keeps in force, and 'standard' rules may be fewer than the rules čl. IV.C.3 means. The rulebook (Pravilnik, Službene novine FBiH 1/03, issued under the High Representative's law 52/02 of the same content) was looked for in MH-1719 and not found on an official site, so which court it names and what it regulates is not known. The Constitutional Court of BiH (U 24/03 of 22. 9. 2004) found čl. 6 st. 3, 7 st. 2 and 8 in conformity with the Constitution of BiH; it was not asked about čl. 6 st. 2 or the ministry's power, nor about the Constitution of the Federation. A question of competence: it has no proof predicate and stays a candidate (docs/method/conflicts.md). The Constitution was read in the House of Representatives' unofficial consolidated text, the law in the Government register's copy.",
+    "found_in": "MH-1719",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2294",
     "title": "Dismissal of the municipal mayor in Kanton Sarajevo: by two thirds of the elected councillors (KS Zakon o lokalnoj samoupravi čl. 28 st. 2) vs only by the vote of the citizens (FBiH law 19/08 čl. 6 st. 4)",
     "kind": "duty_conflict",

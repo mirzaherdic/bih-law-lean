@@ -13,14 +13,14 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 13 | 30 | 163 | 211 | 0 | 0 | 0 | 248 | 417 |
-| finite_case | 8 | 30 | 212 | 130 | 5 | 31 | 223 | 26 | 380 |
-| threshold_grid | 9 | 30 | 218 | 118 | 42 | 80 | 159 | 9 | 375 |
-| dead_rule | 13 | 30 | 90 | 259 | 0 | 0 | 12 | 261 | 392 |
-| impossible_duty | 13 | 30 | 90 | 263 | 0 | 0 | 12 | 257 | 396 |
-| definition_defect | 12 | 0 | 115 | 52 | 0 | 0 | 64 | 422 | 179 |
-| gap | 13 | 30 | 89 | 333 | 0 | 0 | 12 | 188 | 465 |
-| temporal_scope | 12 | 30 | 90 | 328 | 0 | 0 | 37 | 168 | 460 |
-| joint_compliance | 8 | 30 | 232 | 128 | 0 | 34 | 232 | 1 | 398 |
+| finite_case | 8 | 30 | 211 | 130 | 5 | 31 | 224 | 26 | 379 |
+| threshold_grid | 9 | 30 | 217 | 118 | 42 | 80 | 160 | 9 | 374 |
+| dead_rule | 13 | 30 | 89 | 259 | 0 | 0 | 12 | 262 | 391 |
+| impossible_duty | 13 | 30 | 89 | 263 | 0 | 0 | 12 | 258 | 395 |
+| definition_defect | 12 | 0 | 114 | 52 | 0 | 0 | 64 | 423 | 178 |
+| gap | 13 | 30 | 88 | 334 | 0 | 0 | 12 | 188 | 465 |
+| temporal_scope | 12 | 30 | 89 | 328 | 0 | 0 | 38 | 168 | 459 |
+| joint_compliance | 8 | 30 | 231 | 128 | 0 | 34 | 233 | 1 | 397 |
 | amendment_regression | 3 | 0 | 231 | 2 | 0 | 113 | 284 | 32 | 236 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 | health | 17 | 8 | 85 | 161 | 4 | 22 | 76 | 157 | 271 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 878 | 494 | 14 | 95 | 516 | 721 | 1434 |
+| other | 22 | 40 | 870 | 495 | 14 | 95 | 520 | 724 | 1427 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 100 | 138 | 0 | 7 | 27 | 48 | 238 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -58,7 +58,7 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 | canton-unsko-sanski | 0 | 0 | 28 | 106 | 1 | 11 | 26 | 28 | 134 |
 | canton-zapadnohercegovacki | 21 | 0 | 49 | 56 | 2 | 23 | 78 | 131 | 126 |
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
-| fbih | 34 | 88 | 540 | 433 | 12 | 72 | 286 | 375 | 1095 |
+| fbih | 34 | 88 | 532 | 434 | 12 | 72 | 290 | 378 | 1088 |
 | rs | 0 | 32 | 305 | 473 | 0 | 42 | 83 | 125 | 810 |
 | state | 29 | 40 | 302 | 369 | 0 | 32 | 219 | 339 | 740 |
 
@@ -360,7 +360,7 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 | `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-igrama-na-srecu` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
+| `fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | partial | not_applicable | not_applicable | not_applicable |
 | `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine` | stale | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | searched | searched | searched | not_applicable | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-izmjenama-i-dopunama-zakona-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom-14-09` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -720,6 +720,7 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 - `documentation/screening/mh-1690.json (MH-1690)`
 - `documentation/screening/mh-1706.json (MH-1706)`
 - `documentation/screening/mh-171.json (MH-171)`
+- `documentation/screening/mh-1719.json (MH-1719)`
 - `documentation/screening/mh-173.json (MH-173)`
 - `documentation/screening/mh-176.json (MH-176)`
 - `documentation/screening/mh-178.json (MH-178)`
@@ -852,4 +853,4 @@ Acts: 665 (635 with extracted norms). Techniques: 10. Pairs: 6650.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1641.
+Findings named by `searched` entries (new or related): 1640.

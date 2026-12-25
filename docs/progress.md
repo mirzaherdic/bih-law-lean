@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1719 · FBiH law on immunity (19/03) searched for candidates: BIH-2288 (the ministry sets the procedure and the court, competence); the rulebook of 1/03 not found on an official site; MH-1723 filed (law on the Constitutional Court of the Federation)
 - 2026-12-25 · MH-1394 · FBiH law on municipal mayors (19/08) searched within itself and against the Izborni zakon BiH, the Constitution, the pay law and the cantonal laws on local self-government; 6 candidates (BIH-2294 to 2299)
 - 2026-12-25 · MH-1396 · BIH-1910 (head's own use of the facsimile: recorded or not) and BIH-1914 (form 15 in two formats) proved; BIH-1911, 1912, 1913 rejected with theorems on the reading followed (electronic books, citizenship codes)
 - 2026-12-25 · MH-1726 · SBK law on fire protection and firefighting (15/12) ingested, 165 articles, 647 norms, coverage 100%. The only copy is the text before the vote; čl. 1, 112, 114 set to the published wording quoted in U-54/23. BIH-1886 reread: rejection stands. 15 leads; follow-ups MH-1731 (gazette pages) and a candidate search.
