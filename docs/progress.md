@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1423 · BIH-1976 proved (daily copy of the FBiH register data in the server's building); BIH-1977, 1982, 1984 rejected with theorems (two steps, two acts, a slip of 36/13)
 - 2026-12-25 · MH-1425 · Cross-check of BIH-1555 (Kanton Sarajevo police agreement čl. 20 st. 5–6 vs police law čl. 77): the second module proves the same collision under the same conditions; stays a candidate, because one open reading of čl. 93 (the law lets the agreement protect groups čl. 77 does not mention) leaves no conflict
 - 2026-12-25 · MH-1412 · BIH-1974 proved (temporary financing of a municipality, Zeničko-dobojski kanton), BIH-1975 rejected (the council's secretary is not an 'općinski službenik' of čl. VI.6 of the FBiH Constitution); the Sarajevo pair on the secretary not added for the same reason.
 - 2026-12-25 · MH-1750 · Rules of procedure of the Constitutional Court of FBiH: 26/23, 37/24, 98/25 searched again, not found; quotations in the Court's judgments of 2023 to 2026 compared with the text: čl. 58 and most quoted articles confirmed after 98/25 (BIH-2307), čl. 39 st. 3 perhaps changed (BIH-2306 not to be certified before the text is read)

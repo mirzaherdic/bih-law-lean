@@ -105804,16 +105804,20 @@
         "quote": "Podaci na magnetnom ili drugom mediju ne smiju se čuvati u zgradi u kojoj se vrši obrada podataka koji su predmet upisa u matične knjige."
       }
     ],
-    "explanation": "A municipality keeps the server and the registrar's office in its town hall and puts the daily backup in another room of the same town hall. The rulebook is satisfied: another part of the building is enough and another building is only preferred. The law forbids keeping data on any medium in the building where the register data are processed. The law was in force first and is the higher act; the rulebook was issued under its čl. 79. Doubts: (1) a municipality that uses another building meets both, so the clash is between what the rulebook allows and the law forbids, not between two duties; (2) čl. 58 st. 2 only bars keeping the written and the electronic original in the same room, which would be pointless if st. 3 already barred the electronic data from the building, so st. 3 may mean only portable media; a backup copy is the plainest case of those; (3) the rulebook čl. 11 st. 4 extends the same rule to the cantonal ministry, where it is less clear that register data are 'processed'. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+    "explanation": "Formalized and proved in MH-1423 (BihLaw.Findings.Bih1976.conflict : GenuineConflict); awaits the cross-check. A municipality keeps the server and the registrar's office in its town hall and puts the daily backup in another part of the same town hall. The rulebook is satisfied: another part of the building is enough and another building is only preferred ('po mogućnosti'). The law forbids keeping data on any medium in the building where the register data are processed. The law was in force first and is the higher act; the rulebook was issued under its čl. 79, and the law has no clause giving way to it. Limits and doubts: (1) a municipality that uses another building meets both (both_met_elsewhere), so the clash is between what the rulebook allows and the law forbids, not between two duties; (2) čl. 58 st. 2 only bars keeping the written and the electronic original in the same room, so st. 3 is read as not reaching the working data on the server; even if it means only portable media, a backup on tape or disk is one; (3) the building of processing is taken to be the one where the registrar enters the data. Rulebook čl. 9 st. 1 has processing done on the server too; then the two collide in every municipality that uses the option (conflict_everywhere_if_server_processes); (4) nothing is claimed for the cantonal ministry, to which rulebook čl. 11 st. 4 extends the same rule. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
     "found_in": "MH-1072",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1976",
+      "theorem": "BihLaw.Findings.Bih1976.conflict"
+    }
   },
   {
     "id": "BIH-1977",
     "title": "Birth outside a health institution: to be reported within 15 days (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 6 st. 1) vs within 30 days (Zakon o matičnim knjigama čl. 14 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -105837,7 +105841,12 @@
     ],
     "explanation": "A child is born at home without a doctor or midwife and the father reports the birth on the 20th day. Under the law he is in time (30 days for births outside an institution); under the rulebook he is five days late. Doubts: (1) the recipients may differ: the rulebook speaks of the report to the health institution, the law does not say to whom, and čl. 13 and 15 of the law point to the registrar; the two terms may be meant as stages (15 days for the parent, then 15 days for the doctor to fill in the form, čl. 5 st. 4 of the rulebook), which add up to the 30; (2) a father who reports within 15 days meets both, so the clash is between the freedom the law leaves and the shorter duty; (3) the rulebook names no consequence of being late; the instruction on keeping registers (tač. 72 st. 5) asks for a decision only after 30 days. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
     "found_in": "MH-1072",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1977",
+      "theorem": "BihLaw.Findings.Bih1977.not_genuine"
+    },
+    "rejected_reason": "Two steps, not one report, proved in Lean (MH-1423): BihLaw.Findings.Bih1977.not_genuine (no_collision). The rulebook's 15 days run to telling the health institution of the birth 'radi izdavanja prijave o rođenju djeteta' (rulebook čl. 5 st. 4), a step before the report. The report of the law is the form then issued, on which the registrar makes the entry (law čl. 13 st. 1, čl. 15 st. 1; rulebook čl. 2 st. 1, čl. 7 st. 1), and the law's 30 days run to it: only after them does the entry need a decision (law čl. 49; instruction 51/13 tač. 72 st. 5). 15 days for the father and 15 for the doctor who fills in the form (rulebook čl. 5 st. 4) are the law's 30 (stages_fit). The law sets no time for telling the institution, so it allows nothing the rulebook forbids, and čl. 79 st. 2 has the minister prescribe the 'postupak' of the report outside an institution. If telling the institution were itself the report of čl. 14 and the 30 days leave to wait, the two would clash (conflict_if_one_report)."
   },
   {
     "id": "BIH-1978",
@@ -106027,7 +106036,7 @@
     "title": "Death certificate of a person who died in an institution in the Federation and is buried outside it: sent to the register office of the last residence (FBiH Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti čl. 12 st. 3) vs the death is reported to the registrar of the place of death (Zakon o matičnim knjigama čl. 27 st. 5)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -106060,7 +106069,12 @@
     ],
     "explanation": "A resident of Zenica dies in a hospital in Sarajevo and is buried in Serbia. The rulebook makes the hospital send the death certificate to Zenica; under the law the hospital reports the death to the registrar in Sarajevo, who enters it there. The certificate is the basis of the entry (law čl. 29), so the registrar who has to make the entry is not the one who gets it. The rulebook repeats only the general rule of law čl. 27 st. 2 and leaves out the special cases of st. 3 to 5 (unknown place of death, death in transport or a traffic accident, burial outside the Federation). Related: BIH-1736, BIH-1737, which concern čl. 27 itself. Doubts: (1) the hospital can do both if it issues more than one copy, and the rulebook does not say how many there are; (2) the rulebook speaks of sending the certificate and st. 4 leaves the report to the persons of law čl. 28; for a death in a hospital they are the same subject; (3) the rulebook may be read together with čl. 27 st. 5 as the special rule of the higher act. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
     "found_in": "MH-1072",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1982",
+      "theorem": "BihLaw.Findings.Bih1982.not_genuine"
+    },
+    "rejected_reason": "Both can be done in every case, proved in Lean (MH-1423): BihLaw.Findings.Bih1982.not_genuine (both_met). They are two acts, and the rulebook keeps them apart: čl. 12 st. 3 is on sending the certificate, st. 4 on reporting the death for entry to the competent registrar, which it leaves to the persons of law čl. 28, the institution among them (čl. 28 st. 3). The hospital sends the certificate to the service of the last residence and reports the death to the registrar of the place of death. Čl. 12 st. 3 does not say who enters the death: a registrar who receives a certificate first checks whether he is competent (instruction 51/13 tač. 18 st. 1; tač. 113a st. 5 with st. 2 d, which repeats law čl. 27 st. 5) and otherwise proceeds under ZUP čl. 65 (tač. 18 st. 3), whose st. 4 has a submission received by post sent on to the competent body. The detour is clumsy but no contradiction. If sending the certificate were itself the report and there were only one certificate, the two would clash (conflict_if_certificate_is_the_report); no text read says so, and the rulebook on examining the dead (79/13), which sets the form, is not in the corpus."
   },
   {
     "id": "BIH-1983",
@@ -106110,7 +106124,7 @@
     "title": "Printing of the register sheets: one-sided (FBiH Pravilnik o obrascima matičnih knjiga čl. 6 st. 2) vs the sheet's second page holds the column for later entries (čl. 6 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -106134,7 +106148,12 @@
     ],
     "explanation": "The printer of the registers must print sheets on one side only, yet both pages of a sheet of the births, marriages and deaths registers have printed content: the columns of the basic entry on one and the column for later entries on the other. The exception in st. 2 is also 'jednostrano', the same as the rule, so it has no meaning; the amendment 36/13 čl. 1 replaced 'dvostrano' by the whole phrase, rule and exception, and wrote the present st. 3 at the same time. Doubts: (1) 'stranica lista' may be meant as the facing page of an open book, printed on the next sheet; then one-sided printing can be kept, at twice the number of sheets; (2) if it is only a slip of the amendment it is a mechanical error and not a conflict; a reader with the gazette 36/13 and the printed form should decide. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
     "found_in": "MH-1072",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1984",
+      "theorem": "BihLaw.Findings.Bih1984.not_genuine"
+    },
+    "rejected_reason": "A slip of the amendment, read as corrected; so read the paragraphs agree, proved in Lean (MH-1423): BihLaw.Findings.Bih1984.not_genuine (agree). The gazette page of 36/13 (p. 2, Bosnian text) prints what the corpus has: 'riječ \"dvostrano\" zamjenjuje se riječju \"jednostrano\"' and the added exception 'osim … kod Obrazac broj 2 i Obrazac broj 2A koji se štampaju jednostrano'. The act itself excludes the first 'jednostrano': an exception that says the same as its rule is empty and has a meaning only if the rule is 'dvostrano', and st. 3, written by the same article of 36/13, gives two pages with content to every sheet but those of Obrazac 2 and 2A, exactly the two the exception names. Decided as BIH-1086. As printed the two would contradict each other (conflict_if_printed). The printed forms were not read."
   },
   {
     "id": "BIH-1985",

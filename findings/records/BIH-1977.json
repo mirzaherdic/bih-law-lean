@@ -3,7 +3,7 @@
   "title": "Birth outside a health institution: to be reported within 15 days (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 6 st. 1) vs within 30 days (Zakon o matičnim knjigama čl. 14 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A child is born at home without a doctor or midwife and the father reports the birth on the 20th day. Under the law he is in time (30 days for births outside an institution); under the rulebook he is five days late. Doubts: (1) the recipients may differ: the rulebook speaks of the report to the health institution, the law does not say to whom, and čl. 13 and 15 of the law point to the registrar; the two terms may be meant as stages (15 days for the parent, then 15 days for the doctor to fill in the form, čl. 5 st. 4 of the rulebook), which add up to the 30; (2) a father who reports within 15 days meets both, so the clash is between the freedom the law leaves and the shorter duty; (3) the rulebook names no consequence of being late; the instruction on keeping registers (tač. 72 st. 5) asks for a decision only after 30 days. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
   "found_in": "MH-1072",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1977",
+    "theorem": "BihLaw.Findings.Bih1977.not_genuine"
+  },
+  "rejected_reason": "Two steps, not one report, proved in Lean (MH-1423): BihLaw.Findings.Bih1977.not_genuine (no_collision). The rulebook's 15 days run to telling the health institution of the birth 'radi izdavanja prijave o rođenju djeteta' (rulebook čl. 5 st. 4), a step before the report. The report of the law is the form then issued, on which the registrar makes the entry (law čl. 13 st. 1, čl. 15 st. 1; rulebook čl. 2 st. 1, čl. 7 st. 1), and the law's 30 days run to it: only after them does the entry need a decision (law čl. 49; instruction 51/13 tač. 72 st. 5). 15 days for the father and 15 for the doctor who fills in the form (rulebook čl. 5 st. 4) are the law's 30 (stages_fit). The law sets no time for telling the institution, so it allows nothing the rulebook forbids, and čl. 79 st. 2 has the minister prescribe the 'postupak' of the report outside an institution. If telling the institution were itself the report of čl. 14 and the 30 days leave to wait, the two would clash (conflict_if_one_report)."
 }

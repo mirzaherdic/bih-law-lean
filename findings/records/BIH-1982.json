@@ -3,7 +3,7 @@
   "title": "Death certificate of a person who died in an institution in the Federation and is buried outside it: sent to the register office of the last residence (FBiH Pravilnik o obrascima prijave rođenja djeteta i potvrde o smrti čl. 12 st. 3) vs the death is reported to the registrar of the place of death (Zakon o matičnim knjigama čl. 27 st. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A resident of Zenica dies in a hospital in Sarajevo and is buried in Serbia. The rulebook makes the hospital send the death certificate to Zenica; under the law the hospital reports the death to the registrar in Sarajevo, who enters it there. The certificate is the basis of the entry (law čl. 29), so the registrar who has to make the entry is not the one who gets it. The rulebook repeats only the general rule of law čl. 27 st. 2 and leaves out the special cases of st. 3 to 5 (unknown place of death, death in transport or a traffic accident, burial outside the Federation). Related: BIH-1736, BIH-1737, which concern čl. 27 itself. Doubts: (1) the hospital can do both if it issues more than one copy, and the rulebook does not say how many there are; (2) the rulebook speaks of sending the certificate and st. 4 leaves the report to the persons of law čl. 28; for a death in a hospital they are the same subject; (3) the rulebook may be read together with čl. 27 st. 5 as the special rule of the higher act. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
   "found_in": "MH-1072",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1982",
+    "theorem": "BihLaw.Findings.Bih1982.not_genuine"
+  },
+  "rejected_reason": "Both can be done in every case, proved in Lean (MH-1423): BihLaw.Findings.Bih1982.not_genuine (both_met). They are two acts, and the rulebook keeps them apart: čl. 12 st. 3 is on sending the certificate, st. 4 on reporting the death for entry to the competent registrar, which it leaves to the persons of law čl. 28, the institution among them (čl. 28 st. 3). The hospital sends the certificate to the service of the last residence and reports the death to the registrar of the place of death. Čl. 12 st. 3 does not say who enters the death: a registrar who receives a certificate first checks whether he is competent (instruction 51/13 tač. 18 st. 1; tač. 113a st. 5 with st. 2 d, which repeats law čl. 27 st. 5) and otherwise proceeds under ZUP čl. 65 (tač. 18 st. 3), whose st. 4 has a submission received by post sent on to the competent body. The detour is clumsy but no contradiction. If sending the certificate were itself the report and there were only one certificate, the two would clash (conflict_if_certificate_is_the_report); no text read says so, and the rulebook on examining the dead (79/13), which sets the form, is not in the corpus."
 }

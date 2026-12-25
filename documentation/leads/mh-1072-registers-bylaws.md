@@ -73,3 +73,8 @@ Reports čl. 6 st. 1 cites Law čl. 15 st. 1 for the persons of st. 2; čl. 9 st
 ## Left to other work
 
 The six bylaws and the law on registers against the state law on personal data protection, once it is in the corpus (MH-1424). Certification: MH-1422 (BIH-1978 to 1981), MH-1423 (BIH-1976, 1977, 1982, 1984).
+
+## Outcome of batch 2 (MH-1423)
+
+BIH-1976 proved. Rejected, each with a theorem: BIH-1977 (telling the institution is a step before the report; 15 and 15 days are the law's 30), BIH-1982 (sending the
+certificate and reporting the death are two acts, and both can be done), BIH-1984 (the first 'jednostrano' of Forms čl. 6 st. 2 is a slip of 36/13 for 'dvostrano').

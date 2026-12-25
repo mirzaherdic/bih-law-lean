@@ -165,6 +165,9 @@ Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o
   six months of appointment and čl. 16 keeps the earlier authorisation until then, Law čl. 9 st. 2 grants the authorisation only after the exam. Forms: čl. 4 st. 3
   (45/13) and st. 4 set two contents for the title page; čl. 6 st. 2 makes an exception from one-sided printing that is one-sided printing
   too, while st. 3 uses both pages of a sheet. Training: čl. 3 has no item 11. Prices: point II cites 'tačke l.'.
+- **Decided** (MH-1423). Telling the institution of a home birth (Reports čl. 6 st. 1) is a step before the law's report (BIH-1977 rejected); sending the death
+  certificate (Reports čl. 12 st. 3) is not reporting the death (BIH-1982 rejected); the first 'jednostrano' of Forms čl. 6 st. 2 is printed so in 36/13, a slip for
+  'dvostrano' (BIH-1984 rejected).
 
 ## Bylaws on civilian victims of war (MH-1561)
 

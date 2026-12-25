@@ -3,7 +3,7 @@
   "title": "Printing of the register sheets: one-sided (FBiH Pravilnik o obrascima matičnih knjiga čl. 6 st. 2) vs the sheet's second page holds the column for later entries (čl. 6 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "The printer of the registers must print sheets on one side only, yet both pages of a sheet of the births, marriages and deaths registers have printed content: the columns of the basic entry on one and the column for later entries on the other. The exception in st. 2 is also 'jednostrano', the same as the rule, so it has no meaning; the amendment 36/13 čl. 1 replaced 'dvostrano' by the whole phrase, rule and exception, and wrote the present st. 3 at the same time. Doubts: (1) 'stranica lista' may be meant as the facing page of an open book, printed on the next sheet; then one-sided printing can be kept, at twice the number of sheets; (2) if it is only a slip of the amendment it is a mechanical error and not a conflict; a reader with the gazette 36/13 and the printed form should decide. Found in MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
   "found_in": "MH-1072",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1984",
+    "theorem": "BihLaw.Findings.Bih1984.not_genuine"
+  },
+  "rejected_reason": "A slip of the amendment, read as corrected; so read the paragraphs agree, proved in Lean (MH-1423): BihLaw.Findings.Bih1984.not_genuine (agree). The gazette page of 36/13 (p. 2, Bosnian text) prints what the corpus has: 'riječ \"dvostrano\" zamjenjuje se riječju \"jednostrano\"' and the added exception 'osim … kod Obrazac broj 2 i Obrazac broj 2A koji se štampaju jednostrano'. The act itself excludes the first 'jednostrano': an exception that says the same as its rule is empty and has a meaning only if the rule is 'dvostrano', and st. 3, written by the same article of 36/13, gives two pages with content to every sheet but those of Obrazac 2 and 2A, exactly the two the exception names. Decided as BIH-1086. As printed the two would contradict each other (conflict_if_printed). The printed forms were not read."
 }
