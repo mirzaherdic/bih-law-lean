@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1347 · Cross-check: BIH-1421 (USK civil service composition by the last census vs the 1991 census of the FBiH Constitution) and BIH-1425 (failed security check: end of employment vs surplus status under the state law on classified data) certified; differences recorded
 - 2026-12-25 · MH-1342 · FBiH police officials law: BIH-1829 (national composition, 1991 vs last census), BIH-1830 (the same against the Constitution; open term on Annex 7), BIH-1831 (firearm against a fleeing vessel; proved on one reading of čl. 28 st. 2, settled on the other, waits for MH-1483), BIH-1832 (leave at exactly five years) and BIH-1834 (three months that ended in 2005 for a duty of 2011) proved once; cross-checks filed
 - 2026-12-25 · MH-1346 · Cross-check certifies BIH-1422 (USK: head of an administration within a ministry, promotion by the minister vs appointment by the Government on a competition) and BIH-1426 (USK: reserve list gone before a failed probation ends)
 - 2026-12-25 · MH-1340 · Cross-check of BIH-1404 (Tuzlanski kanton, reserve list after a failed probation): both modules prove the impossible duty only if čl. 78 st. 5 caps the list at three months; read as keeping it to the end of the probation, the claimed case can be met; stays a candidate
