@@ -14,6 +14,10 @@ in force 8. 11. 2014 and applied from 1. 4. 2015 (13/18 applied in `corpus/`; it
 * čl. 13 st. 6: the institution is entered in the court register 'i danom upisa stiče status pravnog lica'.
 * Čl. 14 st. 4 lets the Ministry forbid the institution's work by an administrative decision. That is no sanction for a misdemeanour, and the ZP
   does not bound it.
+* Čl. 53 st. 1 (added in the cross-check, MH-1581): 'Početkom primjene ovog Zakona, odredbe istog imaju prednost u primjeni u odnosu na sve druge
+  propise koji se odnose na oblast obrazovanja odraslih.' The ZP is no regulation on adult education, and a clause of a cantonal law
+  cannot displace a federal one; `Norm.overrides` works within one legal order only. The cross-check module writes the clause into the norm
+  and the conflict stands.
 -/
 
 namespace BihLaw.Findings.Bih1773

@@ -11,7 +11,10 @@ measure; the six months for the other restrictions only).
 in force 24. 7. 2015.
 * čl. 37 st. 3: 'Za prekršaje iz stavka (1) ovoga članka ustanovi za obrazovanje odraslih može se izreći i zaštitna mjera zabrane izvođenja
   programa u trajanju od jedne do dvije godine.'
-* The institution is a legal person: čl. 25 st. 1 has it work with 'drugim obrazovnim ustanovama, te drugim pravnim osobama'.
+* 'Ustanova za obrazovanje odraslih' is the short name of every provider in čl. 6 st. 1, not a legal form. Čl. 24 st. 2: those running programmes
+  for school degrees, retraining and the like 'osnivaju se kao ustanove'; the others 'mogu se osnovati i kao gospodarska društva … i kao obrt'. A
+  craftsman is a natural person; the federal limit asks for a legal person, and the witness is one. (Corrected in the cross-check, MH-1581: this
+  note took every institution for a legal person, from 'drugim pravnim osobama' in čl. 25 st. 1.)
 * Čl. 25 st. 2 lets the minister forbid the institution's work by an administrative decision, with a new application after a year. That is no
   sanction for a misdemeanour, and the ZP does not bound it.
 -/

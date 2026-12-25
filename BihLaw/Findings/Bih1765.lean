@@ -24,6 +24,7 @@ articles quoted here).
 * čl. 77 st. 5: 'За прекршаје из ставова (1) и (2) овог члана институцији може се изрећи и заштитна мјера забране извођења програма у
   трајању од једне до три године.' St. 3 (public money used for other purposes) is not among them.
 * čl. 18 st. 6: the organiser of adult education is entered in the court or another register 'и даном уписа стиче статус правног лица'.
+  Čl. 13 st. 1 tač. б also names a 'подузетник', who may be a natural person; the federal limit asks for a legal person, and the witness is one.
 
 **Is the ban on programmes an additional kind of measure (ZP čl. 28 st. 3)? No.**
 * 'Dodatne vrste' are kinds the list of st. 2 does not have. St. 2 tač. 2 has the ban on performing an activity, and running adult education

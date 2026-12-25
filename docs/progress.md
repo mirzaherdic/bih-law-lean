@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1581 · Cross-checked the bans of one to three years (ŽZH: two) on running adult education programmes in five cantonal laws against the six months of the FBiH Zakon o prekršajima čl. 32 st. 4: BIH-1765, 1766, 1771, 1772, 1773 certified; the note in the ŽZH module on institutions as legal persons corrected (čl. 24 st. 2 allows an 'obrt').
 - 2026-12-25 · MH-1579 · FBiH 38/23, 87/26 and 90/25 on the federal institutions of social protection searched again and not found; places searched and a lead for 38/23 (drin.ba) recorded in corpus/sources/fbih--social-protection.md
 - 2026-12-25 · MH-1918 · Amendment 7/25 to the FBiH rulebook on damage to the organism of civilian victims of war (27/24) searched again and not found on a free official site; the search is recorded (corpus/sources/fbih--social-protection.md), the act and its norms are unchanged, BIH-2594 and BIH-2631 reread: both already say that 7/25 must be read first
 - 2026-12-25 · MH-1575 · Repayment and reporting under the FBiH law 14/09 on social protection: BIH-2139 proved once (closed list of čl. 25; cross-check MH-1921), BIH-2140 rejected (¬ ImpossibleDuty: a duty to report presupposes knowledge)
