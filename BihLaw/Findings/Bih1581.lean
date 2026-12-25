@@ -26,6 +26,9 @@ Modelling choices.
   proposal of the minister, and reaches only 'pojedinih izdataka'. The limit is measured from the end that runs when the proposal is made. If a
   later extension were allowed to move the limit back over a proposal already late, a long enough one would meet it
   (`met_if_later_extension_counts`).
+  **Left open by the cross-check (MH-1447)**: čl. 37 st. 2 gives the revision the procedure of the budget, which has steps before the
+  Government's proposal to the Assembly (čl. 33 st. 1), so an extension may also come first, and the proposal then keeps 15 days to the new
+  end. The text does not say from which end the limit counts; the finding stays a candidate.
 * Two cases: a suspension of 15 days or less (any imbalance comes too late, `impossible_if_short`), which the Government's own choice of the
   length brings about, and the full 45 days with an imbalance in the last 15, which it does not. The witness is the second.
 -/

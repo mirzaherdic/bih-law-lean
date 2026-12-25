@@ -2,9 +2,9 @@ import BihLaw.Core
 import BihLaw.Defeasible
 
 /-!
-# BIH-1586: the fine for the responsible person of an extra-budgetary user in Zapadnohercegovački kanton that borrows without the prior consent: 5.000–20.000 KM (canton's budget law čl. 101 tač. d) vs 1.500–3.000 KM (FBiH debt law čl. 89 st. 2)
+# BIH-1586 (rejected): the fine for the responsible person of an extra-budgetary user in Zapadnohercegovački kanton that borrows without the prior consent: 5.000–20.000 KM (canton's budget law čl. 101 tač. d) vs 1.500–3.000 KM (FBiH debt law čl. 89 st. 2)
 
-Formalized in MH-1109. "ZP": Zakon o proračunima u Županiji Zapadnohercegovačkoj (Narodne novine ŽZH 30/20, 41/23, 12/25, 8/26; the amendments
+Formalized in MH-1109; rejected in the cross-check, MH-1447 (`not_genuine`). "ZP": Zakon o proračunima u Županiji Zapadnohercegovačkoj (Narodne novine ŽZH 30/20, 41/23, 12/25, 8/26; the amendments
 applied in `corpus/`). Debt law: Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 45/25).
 
 * ZP čl. 101: 'Novčanom kaznom u iznosu od 5.000 KM do 20.000 KM bit će kažnjena za prekršaj odgovorna osoba proračunskog korisnika, odgovorna
@@ -27,9 +27,11 @@ Modelling choices.
   narrow reading, not taken, čl. 101 leaves them out and nothing collides (`apart_if_not_covered`).
 * **'Postupak zaduženja'** is the making of the loan, consent included; read as the procedure of the canton, cities and municipalities only,
   it would come to the same as the narrow reading.
-* **One offence.** The breach of ZP čl. 65 st. 2 consists in nothing but the breach of the debt law, so the two items describe one offence, for
-  which one fine is set. If they were two offences by one act, FBiH Zakon o prekršajima (63/14, 19/25) čl. 24 would have a fine set for each and
-  a single one imposed, and each range would be kept for its own offence.
+* **Two offences** (corrected in MH-1447). MH-1109 took the two items to describe one offence, since the breach of ZP čl. 65 st. 2 consists in
+  nothing but the breach of the debt law; on that premise the ranges collide (`conflict_if_one_offence`). FBiH Zakon o prekršajima (63/14,
+  19/25) čl. 12 st. 3 lets each body prescribe fines 'samo za povrede propisa koje oni donose', so the canton's fine punishes the breach of
+  its own čl. 65 and the federal one the breach of the debt law. Čl. 24 has a fine set for each and a single one imposed from them: each range
+  bounds its own fine and nothing collides (`not_genuine`; `docs/method/conflicts.md`, "Two fine ranges for one act"; BIH-0709, BIH-0887).
 * **Mitigation.** Čl. 19 of the Zakon o prekršajima lets a fine go below the prescribed minimum where the offence had no serious consequences and
   there are mitigating circumstances. Then the floor of ZP falls away and 3.000 KM honours both (`meet_if_mitigated`). The witness has none.
 
@@ -92,9 +94,9 @@ def federalFine : Norm Case FineKM :=
 Ministry of Finance; nothing speaks for mitigation. -/
 def witness : Case := { body := .extraBudgetaryUser, contract := true, consent := false, mitigated := false }
 
-/-- For the director's loan without consent the canton's budget law prescribes at least 5.000 KM and the federal debt law at most 3.000 KM. No
+/-- On the premise of one offence, not the law's (header). For the director's loan without consent the canton's budget law prescribes at least 5.000 KM and the federal debt law at most 3.000 KM. No
 amount is in both ranges; two legal orders, and neither norm yields. -/
-theorem conflict : GenuineConflict cantonalFine federalFine := by
+theorem conflict_if_one_offence : GenuineConflict cantonalFine federalFine := by
   refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨?_, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, ?_⟩,
     unsettled_of_order_ne (fun e => Jurisdiction.noConfusion e) (fun e => e) (fun e => e)⟩
   · exact fun e => Body.noConfusion e
@@ -122,5 +124,35 @@ theorem apart_if_not_covered (s : Case) : ¬ Collide cantonalFineNarrow federalF
 /-- Control: with the consent neither provision governs. -/
 theorem apart_with_consent (s : Case) (h : s.consent = true) : ¬ Collide cantonalFine federalFine s :=
   fun ⟨ha, _, _⟩ => Bool.noConfusion (h.symm.trans ha.1.2.2)
+
+/-! ## Two offences, one fine for each -/
+
+/-- The fines set for the two offences, in KM (Zakon o prekršajima čl. 24 st. 1). -/
+structure Fines where
+  /-- For the breach of ZP čl. 65 st. 2. -/
+  cantonal : FineKM
+  /-- For the breach of the debt law čl. 16 st. 1. -/
+  federal : FineKM
+  deriving Repr
+
+/-- `cantonalFine` as a bound of the fine for the breach of the canton's law. -/
+def cantonalOwn : Norm Case Fines :=
+  { source := cantonalFine.source
+    enacted := cantonalFine.enacted
+    scope := cantonalFine.scope
+    overrides := cantonalFine.overrides
+    deontic := .duty fun s f => (s.mitigated = true ∨ 5000 ≤ f.cantonal) ∧ f.cantonal ≤ 20000 }
+
+/-- `federalFine` as a bound of the fine for the breach of the debt law. -/
+def federalOwn : Norm Case Fines :=
+  { source := federalFine.source
+    enacted := federalFine.enacted
+    scope := federalFine.scope
+    deontic := .duty fun s f => (s.mitigated = true ∨ 1500 ≤ f.federal) ∧ f.federal ≤ 3000 }
+
+/-- The rejection: 5.000 KM for the one and 1.500 KM for the other honour both provisions in every case. -/
+theorem not_genuine : ¬ GenuineConflict cantonalOwn federalOwn :=
+  fun ⟨_, ⟨_, _, h⟩, _⟩ =>
+    h ⟨5000, 1500⟩ ⟨⟨Or.inr (Nat.le_refl _), by decide⟩, Or.inr (Nat.le_refl _), by decide⟩
 
 end BihLaw.Findings.Bih1586

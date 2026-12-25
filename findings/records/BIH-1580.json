@@ -3,7 +3,7 @@
   "title": "Public investment programme of Zapadnohercegovački kanton: the Government must send the adopted programme to the Federal Ministry of Finance by 5 October (ŽZH budget law čl. 30 st. 3), but the Ministry of Finance may deliver the proposal to it until 10 October and the Government adopts it until 25 October (čl. 30 st. 1 tač. g, h)",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -48,11 +48,16 @@
     "situation": "a year in which the canton's Ministry of Finance delivers the proposal of the programme to the Government on 10 October, the last day čl. 30 st. 1 g allows",
     "why_impossible": "the Government can adopt the programme only on the Ministry's proposal (čl. 29 st. 1), which reaches it on 10 October; the adopted programme was due at the Federal Ministry of Finance five days earlier"
   },
-  "explanation": "Formalized and proved in MH-1109 (BihLaw.Findings.Bih1580.defect : ImpossibleDuty); awaits the cross-check. Found in MH-1069. Addressee: the Government of the canton. It adopts the programme only on the proposal of the canton's Ministry of Finance (čl. 29 st. 1). The calendar lets the Ministry deliver that proposal until 10 October (st. 1 g). When it uses its time, the Government cannot have an adopted programme to send by 5 October. The duty cannot be met exactly when the proposal comes after 5 October (impossible_iff). 41/23 replaced the calendar of st. (1) and left st. (3) unchanged. The 'Program' of st. 3 is the adopted one: st. 3 sets it apart from the draft, and the FBiH budget law čl. 30 st. 3, which asks the canton for the same delivery by 5 October, says 'nakon što ga donese vlada kantona' (its own calendar, 10 and 25 October, is that of the federal programme). The draft (1 June) is not part of this finding: the Ministry must deliver it by 30 May (st. 1 c), and the Government, which may adopt it until 15 June, can do so by 1 June. Doubts: (1) when the Ministry delivers by 5 October the duty can be met (met_if_proposal_in_time), so the defect exists only in the situation described; (2) the calendar can be read as outer limits that shrink so far as st. (3) requires; that reading was not taken, because it makes the 10 October that 41/23 wrote into tač. g unusable. Text: 30/20 with 41/23, 12/25 and 8/26 applied in the corpus (no official consolidated text).",
+  "explanation": "Formalized and proved in MH-1109 (BihLaw.Findings.Bih1580.defect : ImpossibleDuty). Found in MH-1069. Addressee: the Government of the canton. It adopts the programme only on the proposal of the canton's Ministry of Finance (čl. 29 st. 1). The calendar lets the Ministry deliver that proposal until 10 October (st. 1 g). When it uses its time, the Government cannot have an adopted programme to send by 5 October. The duty cannot be met exactly when the proposal comes after 5 October (impossible_iff). 41/23 replaced the calendar of st. (1) and left st. (3) unchanged. The 'Program' of st. 3 is the adopted one: st. 3 sets it apart from the draft, and the FBiH budget law čl. 30 st. 3, which asks the canton for the same delivery by 5 October, says 'nakon što ga donese vlada kantona' (its own calendar, 10 and 25 October, is that of the federal programme). The draft (1 June) is not part of this finding: the Ministry must deliver it by 30 May (st. 1 c), and the Government, which may adopt it until 15 June, can do so by 1 June. Doubts: (1) when the Ministry delivers by 5 October the duty can be met (met_if_proposal_in_time), so the defect exists only in the situation described; (2) the calendar can be read as outer limits that shrink so far as st. (3) requires; that reading was not taken, because it makes the 10 October that 41/23 wrote into tač. g unusable. Text: 30/20 with 41/23, 12/25 and 8/26 applied in the corpus (no official consolidated text). Cross-checked in MH-1447 (BihLaw.Findings.Bih1580CrossCheck.defect : ImpossibleDuty, written and committed before the first module was opened). Both modules use the same compliance condition (adopted on the Ministry's proposal, sent after adoption, by 5 October), the same reading of 'Program' as the adopted act, the same provisions and the same witness, 10 October. Differences, none of which changes the result: (i) the second writes the Ministry's time limit of čl. 30 st. 1 g as a condition of the situation; the first leaves the day free and proves that its witness keeps the limit (witness_lawful). (ii) The second also writes the Government's own limit of 25 October (st. 1 h) into compliance; it plays no part, since 5 October comes first. Both prove that a proposal delivered by 5 October leaves a way to comply; doubt (2) is a reading neither session took.",
   "found_in": "MH-1069",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1580",
-    "theorem": "BihLaw.Findings.Bih1580.defect"
+    "theorem": "BihLaw.Findings.Bih1580.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1580CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1580CrossCheck.defect",
+      "issue": "MH-1447"
+    }
   }
 }

@@ -1850,12 +1850,16 @@ import BihLaw.Findings.Bih1578
 import BihLaw.Findings.Bih1578CrossCheck
 import BihLaw.Findings.Bih1579
 import BihLaw.Findings.Bih1580
+import BihLaw.Findings.Bih1580CrossCheck
 import BihLaw.Findings.Bih1581
+import BihLaw.Findings.Bih1581CrossCheck
 import BihLaw.Findings.Bih1582
 import BihLaw.Findings.Bih1583
+import BihLaw.Findings.Bih1583CrossCheck
 import BihLaw.Findings.Bih1584
 import BihLaw.Findings.Bih1585
 import BihLaw.Findings.Bih1586
+import BihLaw.Findings.Bih1586CrossCheck
 import BihLaw.Findings.Bih1587
 import BihLaw.Findings.Bih1588
 import BihLaw.Findings.Bih1589
