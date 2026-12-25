@@ -106,6 +106,16 @@ Act: `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-
   norms as printed (čl. 27 st. 3 'iz prethodnog stava', čl. 13a st. 4 'stava 2.', čl. 46 st. 3 'stava 3.'): the `refs` name the paragraph printed, not the one meant.
 - **Kindergartens**: čl. 162 to 164. Leads: `documentation/leads/mh-1529-ks-social-protection.md`.
 
+## Weapons law (MH-1670)
+
+Act: `canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` (18/26, as published; conventions: `corpus/conventions/weapons.md`)
+
+- **Norms**: 729, all 92 articles, every paragraph and list item.
+- **References kept as printed**, with the provision meant in `conditions`: čl. 37 st. (2) cites čl. 2 st. (4) (st. (3) is meant); čl. 38 st. (14) cites st. (12) (the altered weapons are in st. (13)); čl. 76 st. (1) b) cites
+  čl. 14 st. (1) and (2) (the time limit is in st. (4)); čl. 6 st. (1) c) item 6) refers to b) item 2), whose magazines do not fit its limit of three rounds.
+- **Offenders.** Čl. 78 f), g) say 'ko', l) 'imalac oružja', čl. 79 g) names nobody; the headings limit both articles to legal persons and craftsmen. The norms say so in `conditions`.
+- **Leads**: `documentation/leads/mh-1670-ks-weapons.md` and `mh-1647-weapons-public-order-ks-bpk.md`; the search is MH-1673.
+
 ## Public order law (MH-1672)
 
 Act: `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (18/07, 7/08, 34/20)

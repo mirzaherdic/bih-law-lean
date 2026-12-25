@@ -21,6 +21,16 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     `persons_max`, `absence_years_over`, `period_days_max`, `period_years_max`, `period_months`, `rounds_max`, `barrel_length_cm_max` / `_over`, `total_length_cm_max` / `_over`, `calibre_mm` / `_max` / `_over`,
     `energy_j_min` / `_under`, `speed_m_s_min` / `_under`, `draw_force_n_over` / `_under`, `draw_weight_lb_over` / `_under`.
 
+- KS weapons law (MH-1670, the Zakon o nabavljanju, držanju i nošenju oružja i municije of Kanton Sarajevo 18/26) follows the MH-1644 rules, with `competent police department (nadležna policijska uprava)` as in MH-1643. Further
+  addressees: `minister of health of Kanton Sarajevo`, `Police Administration (Uprava policije)`, `commission of čl. 11 st. 10` (assesses conditions, supervises), `commission of čl. 57` (seized and surrendered weapons),
+  `authorised persons of the commission (…)`, `expert authorised organisation (stručna ovlaštena organizacija)`, `arms dealer (trgovac oružjem)`, `arms dealer or broker (…)`, `founder of a civilian shooting range (…)`,
+  `founder or user of a civilian shooting range (…)`, `hunting organisation (…)`, `legal person managing a hunting ground (…)`, `natural person, legal person or craftsman`, `heir (nasljednik)`.
+  - Numbered sub-items under a letter (čl. 5, 6): one norm each on `tač. a`, `.2`, `.3`, …, in the printed order; the action opens with the term or with `category A item 1):`. Offences aa) to ee) of čl. 79 have no `tač.` form:
+    they are norms on `čl. 79 st. 1` whose action opens with "(tač. aa)".
+  - 'Neće odgovarati' (čl. 85, amnesty) is a `definition` of `this Law`, as it names no proceedings; an offence 'postupi suprotno odredbama člana N' is one norm, `refs` naming the article and the action its subject in brackets.
+  - Value keys beside those above: `powder_g_max`, `primers_max`, `voltage_v_min` / `_under`, `draw_force_n_min`, `draw_weight_lb_min`, `draw_weight_kg_min` / `_under`, `prison_years_min` (the penalty of the offence a condition names),
+    `period_months_min`, `rounds_under`, `date_from`, `collector_count_min`.
+
 - ŽP weapons law (MH-1665, the Zakon o oružju i streljivu of Županija Posavska 4/18, 11/22, 8/25; Croatian) uses these addressees: `competent police station (nadležna policijska stanica)`, `competent authority
   (nadležni organ)` where the text says so (čl. 10 st. 1 makes it the police station), `commission for approvals (Povjerenstvo iz čl. 18 st. 4)`, `Police Administration (Uprava policije)`, `chief of the Police
   Administration (načelnik policijske Uprave)`, `Ministry`, `minister (ministar unutarnjih poslova)`, `holder of a weapon (posjednik oružja)`, `weapon owner (vlasnik oružja)`, `applicant`, `legal person or craftsman`,

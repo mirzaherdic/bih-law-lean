@@ -25,6 +25,7 @@ administrative disputes and the constitutional right to a court.
 
 ## Weapons: within the acts
 
+- KS: more leads from the extraction of its norms in `mh-1670-ks-weapons.md`.
 - KS čl. 37 st. (2) cites čl. 2 st. (4); čl. 2 has three paragraphs (LINT-00245). St. (3) seems meant.
 - KS čl. 86: legalisation of category A1 and B has no end date, while čl. 85 st. (1) orders the same weapons to be handed in at once and čl. 75 punishes holding them.
 - BPK čl. 81 st. (2): 'sedam godina' from the day 10/17 came into force ran out in October 2024.
