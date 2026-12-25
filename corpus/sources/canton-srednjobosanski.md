@@ -281,3 +281,20 @@ Recipe: `scripts/corpus/cantonal_weapons_order_2.py` (`sw`, `so`). Replaces what
 - Amendment check (2026-12-25): the registers of 2016 and 2020 to 2025 and 104 issue files (2013 to 2019, and 2026 to 13/26). Not searched: 2010 to 2012, not online.
 
 The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1649-weapons-public-order.md`. **No norms yet.**
+
+## SBK: law on fire protection and firefighting (MH-1726)
+
+Recipe: `scripts/corpus/sbk_fire_protection.py`; norms: `sbk_fire_protection_norms.py` and `.txt`. Searched 2026-12-25.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona | 15/12 (date and item not known) | https://kucz.ks.gov.ba/sites/kucz.ks.gov.ba/files/2025-03/zakon_o_zastiti_od_pozara_i_vatrogastvu_srednjobosanskog_kantona.pdf (Kanton Sarajevo's civil protection administration; text layer; session number and date blank) | **Ingested**, as the text before the vote |
+| Čl. 1, 112, 114 of the same law, as published | quoted in judgment U-54/23 of 4. 4. 2024, 6/24 (29. 5. 2024, item 771, pp. 2771–2775, Bosnian) | https://www.sbk-ksb.gov.ba/media/documents/Binder_6.pdf | **Used** for these three articles |
+
+- The number 15/12 is confirmed by acts of 8/19, 4/24, 6/24, 2/26, 6/26 and 10/26 that cite the law. The Government posts issues from 2013 only; the
+  issue 15/12 is known here through the Ministry's extract of another law (administration law, item 473).
+- Looked for a gazette copy: two web searches (only the copy above); `kucz.sbk-ksb.gov.ba`, the canton's own civil protection administration, which
+  posts the federal law, refused connections and answered 503 on 2026-12-25; the Wayback Machine was offline that day. Both are to be tried again in MH-1731.
+- No amending law: the texts of the 225 issues of 2013 to 13/26 were searched for the title. A correction in 17/12 touches another law of 15/12; whether it
+  touches this one is not known.
+- The public debate of November 2017 on the Government's site was on the federal law's amendment, not on this law.

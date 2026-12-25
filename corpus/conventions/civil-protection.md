@@ -26,3 +26,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `interval_months_max`, `interval_years`, `interval_years_max`, `deadline_month`, `supplement_percent_max` (on pay), `premium_percent` and
   `vehicle_premium_percent` (share of insurance premiums), `federation_percent`, `canton_percent`, `municipality_percent` and their `_voluntary_percent`
   (division of those funds), `insurance_months` for `worked_months` (insurance period counted with an increase), `waiting_years`, `shift_hours_max`.
+- Cantonal fire protection laws (MH-1726, Srednjobosanski kanton 15/12) use the same addressees for the canton's bodies, in the singular: `cantonal
+  administration for civil protection (Kantonalna uprava za civilnu zaštitu)`, `cantonal ministry of the interior (Ministarstvo unutrašnjih poslova)`,
+  `municipal civil protection service (služba civilne zaštite)`, `cantonal government (Vlada Kantona)`, `cantonal assembly (Skupština Kantona)`; `fire
+  protection inspector of the cantonal ministry of the interior (inspektor za zaštitu od požara)`. The inspectors of the cantonal administration keep the
+  name above. Further value keys: `explosives_kg_max`, `liquid_litres_max` (fire watch), `passive_duty_percent` (payment for each hour of passive duty) and
+  `supplement_percent` (a fixed increase of pay, where `supplement_percent_max` is a ceiling). A norm that sends to the federal law names it in `refs` by
+  title and gazette number.

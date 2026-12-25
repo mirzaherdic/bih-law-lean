@@ -15,6 +15,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Inspectors (MH-1716) | `conventions/civil-protection.md` |
 | Lists (MH-1716) | `conventions/civil-protection.md` |
 | Value keys besides deadlines and fines (MH-1716) | `conventions/civil-protection.md` |
+| Cantonal fire protection laws (MH-1726, Srednjobosanski kanton 15/12) | `conventions/civil-protection.md` |
 | Communications laws (MH-1659, the state Zakon o komunikacijama 31/03 to 98/12) | `conventions/communications.md` |
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |

@@ -274,3 +274,26 @@ Act: `canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije
   10/22. Čl. 34 st. (6) cites čl. 12 for the conditions of čl. 11. Čl. 50 st. (5) cites st. (2) for the handing over of st. (4). Čl. 71 st. (1) d) cites čl. 58 st. (1), the sale of ammunition is in st. (3).
 - **Passive wording.** Čl. 69 to 75 do not name who imposes the measures: `court (sud)`. Where the text is passive on issue or seizure, the norm names the competent police station (the Ministry in čl. 53, 57 and 59) and says so.
 - **Leads** for MH-1680: `documentation/leads/mh-1649-weapons-public-order.md`, "Noticed while extracting the SBK weapons norms".
+
+## Zakon o zaštiti od požara i vatrogastvu (MH-1726)
+
+Act: `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu`
+
+- **Not the published text, except čl. 1, 112 and 114.** The only copy found is the text before the vote (blank session number and date). The
+  Constitutional Court of the FBiH quotes those three articles from the law in force (U-54/23, Službene novine SBK 6/24) in other words, and čl. 112
+  st. (1) with 10% where the copy says 15%; the corpus prints the Court's quotation. Do not certify a finding on another article before the pages
+  of 15/12 are read. Later acts and the judgment confirm the numbers of čl. 12, 13, 68, 145 and 148; the published čl. 12 has numbered paragraphs,
+  the copy's has none.
+- The law follows the FBiH law 64/09 almost article by article (čl. 19 to 33 are mostly one number behind the federal ones, čl. 37 to 67 one ahead, čl. 68 to
+  132 have the same numbers). The norms are written by hand in `scripts/corpus/sbk_fire_protection_norms.txt`, in the format of the federal law's file (MH-1716) and in
+  its words where the two laws say the same; change that file, not `norms.jsonl`.
+- 'Federalni zakon' is the FBiH law 64/09 (čl. 5). An article number followed by 'Federalnog zakona' is the federal law's and is not in `refs` as an
+  article of this act.
+- Čl. 2 tač. aa) to ee) have no `tač.` form: the norm for ee) is on `čl. 2`.
+- Two inspections, divided question by question: the Kantonalna uprava za civilnu zaštitu has the questions of čl. 144 st. (2) and (3); the ministry
+  of the interior the rest, 'osim u pitanjima koja su u članu 144. ovog zakona, stavljena u nadležnost inspekcije Kantonalne uprave' (čl. 147
+  st. (1)), in the objects of čl. 148 st. (1) (BIH-1886).
+- The deadlines of čl. 159 and 160 run from the entry into force of the federal law (2009), so they had passed when this law was published.
+- Wrong or doubtful references of the copy, not to be reported as errors of the law before 15/12 is read: čl. 23 st. (2) and čl. 46 cite čl. 21 st. (4),
+  which only refers on to the federal law's čl. 22 st. (4); čl. 88 st. (2) 'propisu iz člana 29. zakona' does not say which law; čl. 39 cites čl. 48 of
+  the Zakon o građenju 11/05, since replaced by 10/14.
