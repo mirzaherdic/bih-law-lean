@@ -1,0 +1,119 @@
+# Sources: Bosnia and Herzegovina (state): courts, the High Judicial and Prosecutorial Council, administrative procedure and disputes, misdemeanours, civil service, conflict of interest
+
+Part of `corpus/sources/state.md`, which names the other parts; moved here word for word.
+
+## Administrative procedure bylaws (MH-58)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| state ZUP čl. 285 st. 3 (and čl. 286) | Uputstvo o načinu iskazivanja podataka u godišnjim izvještajima u organima uprave BiH o rješavanju upravnih stvari u upravnom postupku (Minister of Justice) | Službeni glasnik BiH 96/13 (replaced 34/05), amended 71/18 | **Ingested** from the free act pages of sluzbenilist.ba; its forms 1–5 are not on the act pages (čl. 2 st. 7: on the Ministry's site, mpr.gov.ba, unreachable) |
+| state ZUP čl. 286 | Uputstvo o obrascima u upravnom postupku (Ministry of Justice, "within 60 days" of the 2002 law) | None in the act lists 2002–2026 (searched 'OBRAZAC', 'OBRASC', 'UPRAVN… POSTUP'; 2007 issues 17 and 25 unchecked); the only Ministry of Justice acts on administrative procedure are the reporting instructions 34/05 and 96/13 (both cite čl. 286 with čl. 285) | Not adopted as a separate act, as far as the act lists show |
+| state ZUP čl. 88 st. 8 | Decision of the Council of Ministers on the form and manner of electronic delivery | None in the act lists 2009–2026 (searched 'ELEKTRONSK', 'DOSTAV') | Not adopted, as far as the act lists show |
+
+## High Judicial and Prosecutorial Council law (MH-1431)
+
+| Act | Text taken | Checked against |
+|---|---|---|
+| Zakon o Visokom sudskom i tužilačkom vijeću BiH, 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24 | parlament.ba, unofficial consolidated text of January 2025 (`lawId=1224`, `DownloadDocument` URL in `meta.json`) | 25/04, 93/05, 48/07, 15/08: the Ministry of Justice's library, through the Wayback Machine; 63/23, 9/24, 50/24: their act pages on sluzbenilist.ba |
+
+- **Recipe**: `scripts/corpus/state_judicial_council.py` compares every paragraph with the acts and stops on one that is neither found nor listed in `EDITED`.
+- **Ministry of Justice library.** mpr.gov.ba does not answer the runner, but the Wayback Machine holds its files of state laws, for example
+  `web.archive.org/web/2020id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/VSTV%2025%2004.pdf`. Try it for state laws from before 2009, whose act pages
+  are not free.
+- **Act lists 2004–2026** (`gazette_toc.py --gazette bih`, read 2026-12-24): no later amending act. 32/07 (30. 4. 2007) has a law of the Assembly adopting
+  a law that amends a council law; the consolidation does not list it and its text was not found. By its title it may adopt the High
+  Representative's law 10/04 on the earlier law 15/02; not verified.
+- **Struck-through words** were left out with `struck_text.py` (čl. 6, 9, 14, 15).
+- **Not read**: the earlier laws 15/02 (state) and 22/02 (Federation) on the councils, both ended by čl. 92; decisions of the Constitutional Court on
+  this law; the Council's bylaws.
+- **FBiH law on courts**, the other act of this issue, was already in the corpus (MH-1368); nothing was changed in it.
+
+## Misdemeanour law (MH-1466)
+
+`corpus/state/zakon-o-prekrsajima`, built by `scripts/corpus/state_misdemeanours.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of March 2021 (41/07, 18/12, 36/14, 81/15, 65/20) | parlament.ba, `lawId=1178` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 41/07 (4. 6. 2007) | Ministry of the Interior of Kanton Sarajevo, `https://mup.ks.gov.ba/propisi_svi` → `/sites/default/files/2023-05/Zakon%2520o%2520prekrsajima.pdf` (`%2520` is part of the name), text layer, not a gazette page | Compared word by word |
+| 18/12, 36/14 | parlament.ba, `lawId=726` and `lawId=621` | Compared |
+| 81/15, 65/20 | act pages of sluzbenilist.ba (URLs in `meta.json`) | Compared |
+
+- **Result**: the consolidation differs from 41/07 only by the four amending laws, save for two word forms and a lost bracket (`meta.json` notes).
+- **The Ministry's list** also links copies of the four amending laws (not used).
+- **Amendment check**: act lists 2004–2026 (`gazette_toc.py --gazette bih --match PREKRŠAJ`); issues not conclusive are in `meta.json`.
+- **Seen, not ingested**: the earlier law 20/04 (ended by čl. 48); the customs misdemeanours laws 88/05 and 28/22; the rulebook on the misdemeanour
+  records 43/18 (before it 25/09) and on the form of the request to open proceedings 5/10.
+- **Not searched**: decisions of the Constitutional Court on this law. No misdemeanour law of RS or of Brčko is in `corpus/`.
+
+## Civil service law (MH-1516)
+
+`corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`, built by `scripts/corpus/state_civil_service.py`. Read on 2026-12-24.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of September 2023 (to 93/17) | parlament.ba, `lawId=1207` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 18/24 (15. 3. 2024) | act page of sluzbenilist.ba, free | Applied by the project |
+| 12/02, 19/02, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 8/10, 40/12, 93/17 | gazette pages the Agency for Civil Service had posted, ads.gov.ba in the Wayback Machine (12/02 to 8/10 in the Latin YU font, `yu_font.py`) | Compared line by line |
+| The Agency's integral text | the same | Compared, for 43/09 above all |
+| 43/09 (Croatian edition), 32/07 | the same | Read by hand |
+
+- **Result**: three slips of the consolidation corrected (`meta.json` notes). The copy of 19/02 lacks its last page, so čl. 63 st. 4 d) 2) to
+  čl. 70 were compared with 12/02 and the integral text. The text of 8/03 (High Representative) was not read; 35/03 adopted its changes.
+- **Struck-through words** of the consolidation were left out with `struck_text.py`: exactly the provisions 43/09 čl. 33 deletes.
+- **Amendment check**: act lists 2002–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
+- **Wayback Machine**: it refuses connections after about ten quick downloads; wait some minutes, or build with `--offline`.
+- **Not searched**: decisions of the Constitutional Court on this law; the bylaws of the Agency and of the Council of Ministers.
+
+## Conflict of interest law (MH-1779)
+
+`corpus/state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine`, fetched with `fetch_act.py` from the act page
+`https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=` (Službeni glasnik BiH 18/24, 15. 3. 2024). Read on 2026-12-25.
+
+- **Which law is in force.** 18/24, applied since its six months' delay ended in September 2024. It ended the Zakon o sukobu interesa u institucijama vlasti
+  BiH: 13/02 (High Representative), 16/02 (Assembly), 14/03 (correction), 12/04, 63/08, 18/12, 87/13, 41/16. That law is not in `corpus/`; the Prosecutor's
+  Office of BiH posts 13/02 (`tuzilastvobih.gov.ba/files/docs/zakon_o_sukobu_interesa_13_02_-_bos.pdf`) and the Assembly a text of it
+  (`parlament.ba/data/dokumenti/pdf/vazniji propisi/`); neither was read.
+- **Amendment check**: act lists 2024–2026 (`gazette_toc.py --gazette bih --match SUKOB`) show no amendment; issues not conclusive are in `meta.json`.
+  A scan of many years is quick when each year runs as its own process with a shared `--cache`.
+- **Seen in the act lists, not ingested**: the Commission's rules of procedure 51/14 and the Central Election Commission's instruction 16/03 and rules 65/09,
+  all under the earlier law; the Council's rulebook on conflicts of interest of its members 61/14 (Pravilnik o sukobu interesa članova Visokog sudskog i
+  tužilačkog vijeća BiH), useful for the comparison with the Council law; the decision appointing the members of the Commission 73/24.
+- **Not found**: bylaws of the new Commission. The law has them published on the Commission's website (čl. 39), and the act lists name none.
+- **Not searched**: decisions of the Constitutional Court on this law.
+
+## Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790)
+
+| Text | Where | Use |
+|---|---|---|
+| Pravilnik o sukobu interesa članova VSTV-a BiH 61/14 (5. 8. 2014) | sluzbenilist.ba `/page/akt/bz2B4QZtvrs=`; the free PDF of the issue prints the same | **Repealed, not ingested** |
+| Poslovnik VSTV-a BiH, Odjeljak J and K (čl. 32i–32z): 35/21 (11. 6. 2021), 68/21 (9. 11. 2021), 27/24 (19. 4. 2024) | `/page/akt/XO21E1tq96Y=`, `Ot5uMVggztz5k76kjn45hKSw=`, `T1oquRXW7ps=` | **Ingested** as an excerpt, `scripts/corpus/state_judicial_council_rules.py` |
+| Poslovnik, 'Prečišćeni tekst', September 2026 (55/13 to 66/26) | the Council's site vstv.pravosudje.ba, 'Propisi → Poslovnik VSTV-a BiH' (article 91980), file `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/171229` | Compared line by line |
+
+- **61/14 is not in force.** 35/21 čl. 53 ended it (and the rulebook on the election of members) when 35/21 entered into force, eight days after 11. 6. 2021 (čl. 54). No act
+  title shows this: the act lists name only 'Poslovnik o izmjenama i dopunama Poslovnika …'. When a bylaw of a body seems never amended, read the final articles
+  of that body's later acts too.
+- **What replaced it**: čl. 32o to 32z of the Poslovnik. After the law got its own definition (čl. 10a, 63/23), 27/24 rewrote čl. 32r, 32s and 32t.
+- **The Council's consolidated text** is an old Word file whose paragraph and item numbers are Word list numbers: read it with `doc_text.py --lists`. It has all articles
+  (čl. 1 to 121) and is the way to ingest the rest of the Poslovnik. In čl. 32i to 32z it changes single words of the gazette; the gazette's words are kept here.
+- **Act lists**: 2013–2026, body VISOKO; the issues not conclusive are in `meta.json`.
+- **Seen, not ingested**: the rest of the Poslovnik; the Council's rulebook on property and interest reports 20/24 (`/page/akt/EuDaTJz30ohz4nh78h77g=`) with 57/24,
+  37/25, 14/26 (correction 20/26), 33/26 and 86/26, issued under čl. 86i of the law.
+
+## Administrative disputes law (MH-1778)
+
+`corpus/state/zakon-o-upravnim-sporovima-bosne-i-hercegovine`, built by `scripts/corpus/state_administrative_disputes.py` (edits:
+`scripts/corpus/amendments/state-zakon-o-upravnim-sporovima-bosne-i-hercegovine.json`). Read on 2026-12-25; T = `https://www.tuzilastvobih.gov.ba/files/docs/`.
+
+| Text | Where | Use |
+|---|---|---|
+| 19/02 (25. 7. 2002) | Ministry of Justice library, Wayback Machine (URL in `meta.json`), text layer, not a gazette page | The base text |
+| 19/02 | Prosecutor's Office, T`zakon_o_upravnim_sporovima_19_02_-_bos.pdf` | Compared word by word; faulty in čl. 79 and 80 |
+| 19/02, Croatian, Serbian, English | T`zakoni/zakon_o_upravnim_sporovima_19_02_-_hrv.pdf`, `…_srp.pdf`, `…_eng.pdf` (the first two in YU fonts) | Paragraph breaks compared |
+| Consolidated text of April 2016 | parlament.ba, `lawId=1083`, unofficial | Compared word by word; `struck_text.py`: čl. 20 (the two paragraphs), čl. 73 'stav 1.' |
+| 88/07 (20. 11. 2007), 83/08 (14. 10. 2008), 74/10 (7. 9. 2010) | Prosecutor's Office (URLs in `meta.json`); the Ministry's copies have the same words | Applied |
+
+- **Result**: the project's text and the Assembly's have the same words, but for one bracket in čl. 76; the Assembly's paragraph breaks are wrong in čl. 20, 34, 43 and 59.
+- **parlament.ba**: the list of consolidated laws has 14 pages (`Read?categoryId=3&page=N`); this law is on page 12. Read all pages before saying that a law is not there.
+- **Amendment check**: act lists 2002–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
+- **Not searched**: decisions of the Constitutional Court on this law.

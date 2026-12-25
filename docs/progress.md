@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1778 · State Zakon o upravnim sporovima BiH (19/02, 88/07, 83/08, 74/10) ingested and extracted: 87 articles, 257 norms, no lint entry; candidate search is MH-1780
 - 2026-12-25 · MH-1459 · Closed without a change to the act: FERK's decision of 22. 12. 2026 amending the FBiH general conditions for supplying electricity is not published up to Službene novine FBiH 100/26 (23. 12. 2026), so not in force before January 2027; filed again as MH-1799, delayed behind MH-239
 - 2026-12-25 · MH-1451 · Cantonal higher education laws searched for works counted at re-election vs framework čl. 32: 1 candidate (BIH-2383, Tuzlanski kanton čl. 74 st. 4); the other eight cantons without the clause, reasons in documentation/leads/mh-1451-works-at-re-election.md
 - 2026-12-25 · MH-1449 · FBiH debt bylaws: BIH-2025, 2027 and 2028 proved (law 45/25 čl. 45, 52 against the guarantee rulebook 98/25); BIH-2026 (base rate is the class's own matrix rate) and BIH-2029 (lex specialis) rejected with a theorem. Cross-check filed.

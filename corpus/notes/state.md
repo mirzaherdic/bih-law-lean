@@ -222,3 +222,25 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 32s st. 1 tač. a, b and e with čl. 10a st. 1 of the law: which relatives, and whether a relative's application falls under tač. a or b of the law;
   - čl. 32t st. 1 tač. a leaves out the situations that end the term; čl. 6 st. 1 tač. d of the law ends it for all of čl. 10a st. 1 tač. a, čl. 10a st. 2 only when the member applies;
   - čl. 32u st. 4 lets the Council ask a member with a 'minimal' conflict of interest to go on; čl. 32t st. 1 excludes a member in any conflict, čl. 57a tač. e of the law punishes not asking for recusal.
+
+## Zakon o upravnim sporovima BiH (MH-1778)
+
+Acts: `state/zakon-o-upravnim-sporovima-bosne-i-hercegovine`
+
+- **Text.** 19/02 with 88/07, 83/08 and 74/10 applied by the project; the words agree with the Assembly's unofficial consolidation of 2016; no gazette page read. Paragraphs have no numbers and are cited by position.
+- **Count paragraphs here, not in the other Bosnian copies.** The Assembly's consolidation and the Prosecutor's Office's copy of 19/02 split paragraphs of čl. 20, 34, 43 and 59 (the
+  Croatian and Serbian copies do not); the latter also lacks čl. 80 st. 1 and 2.
+- **čl. 20 after 74/10**: st. 4 and 5 (armies of the entities) are gone; the law has no renumbering clause. Our st. 4 and 5 were st. 6 and 7.
+- **Scope.** Acts of the institutions of BiH (čl. 4), before the Court of BiH. The FBiH law (9/05) and the Brčko law govern other acts, so a difference from them is not a conflict in itself.
+- **Norms**: all 87 articles, every paragraph and list item. Addressees as in the FBiH law (`corpus/notes/fbih.md`), with `Administrative Division of the Court (…)`,
+  `Appellate Division of the Court (…)`, `Attorney of BiH (Pravobranilac BiH)`, `competent authority (nadležna institucija)`. The items '1.' of čl. 40 are further norms on the article.
+- **Elections** (čl. 76–82): two days to appeal, three to decide, as in the Izborni zakon BiH čl. 6.9.
+- **References that do not fit**, kept as printed: čl. 19 st. 4 and 5 ('izuzetno od stava 1.'; the time limit is in st. 2), čl. 73 st. 3 ('rješenje iz stava 1.'; it is in st. 2), čl. 55 st. 3
+  ('Apelaciono upravno vijeće'). In čl. 85 st. 4 'ovaj zakon' is 88/07.
+- **Leads, not findings** (read at extraction, not searched; for MH-1780):
+  - enforcement: čl. 12 st. 1 and čl. 18 st. 1 state the same rule with different exceptions (the Court decides otherwise; a law provides otherwise);
+  - discretion: čl. 11 tač. 4 asks for both exceeding the powers and acting against their aim ('i');
+  - review: čl. 49 (review) and čl. 55 (protection of legality) open two remedies to one decision; čl. 55 st. 3 closes the second only against a decision on review;
+  - single judge: čl. 7 st. 2 against the articles that speak only of the panel (čl. 24, 30, 36, 39);
+  - fine: čl. 83 st. 1 tač. 1 names 'zahtjev stranke' and cites čl. 18 st. 2 (three days to decide on suspension); its st. 1 fines the institution itself, compare the Zakon o prekršajima BiH;
+  - time limits: 60 days (čl. 19 st. 2) against special laws, among them the civil service law čl. 63 st. 5 (15 days) and the laws on aliens and asylum (čl. 19 st. 4 and 5).

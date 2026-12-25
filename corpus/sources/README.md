@@ -4,7 +4,7 @@ Every section of the source records in this directory and the files that hold it
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
-| Administrative procedure bylaws (MH-58) | `state`, `fbih`, `rs`, `brcko`, `several` |
+| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih`, `rs`, `brcko`, `several` |
 | Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
@@ -175,17 +175,17 @@ Every section of the source records in this directory and the files that hold it
 | Evidence for naturalisation, citizenship records and persons of special benefit (MH-1415) | `state--registers-and-travel` |
 | Personal data protection law (MH-1424) | `state` |
 | Central record of naturalised citizens (MH-1428) | `state--registers-and-travel` |
-| High Judicial and Prosecutorial Council law (MH-1431) | `state` |
+| High Judicial and Prosecutorial Council law (MH-1431) | `state--courts-and-officials` |
 | Electricity law (MH-1453) | `fbih` |
 | SBK: communal services law (MH-1453) | `canton-srednjobosanski` |
 | General conditions for supplying electricity (MH-1456) | `fbih` |
 | FBiH law on the survey and cadastre of real property (MH-1464, MH-1471) | `fbih--property-and-planning` |
-| Misdemeanour law (MH-1466) | `state` |
+| Misdemeanour law (MH-1466) | `state--courts-and-officials` |
 | FBiH law on the survey and cadastre of land (MH-1470, MH-1477) | `fbih--property-and-planning` |
 | Službeni list SRBiH 1984–1990: scanned issues on sistory.si (MH-1471) | `fbih` |
 | FBiH rulebook on leasing the capacities of health care institutions (MH-1505) | `fbih--health-and-pensions` |
 | The law on the Indirect Taxation Authority (MH-1512) | `state--finance` |
-| Civil service law (MH-1516) | `state` |
+| Civil service law (MH-1516) | `state--courts-and-officials` |
 | Kanton Sarajevo: paying for places in kindergartens (MH-1520) | `canton-sarajevo` |
 | Kanton Sarajevo: social protection law (MH-1529) | `canton-sarajevo` |
 | The law on the basics of social protection, civilian victims of war and families with children (MH-1536) | `fbih--health-and-pensions` |
@@ -236,5 +236,6 @@ Every section of the source records in this directory and the files that hold it
 | Rules of procedure of the Constitutional Court of FBiH (MH-1735) | `fbih` |
 | Citizenship law (MH-1761) | `rs` |
 | Dual citizenship treaties (MH-1761) | `state--registers-and-travel` |
-| Conflict of interest law (MH-1779) | `state` |
-| Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state` |
+| Administrative disputes law (MH-1778) | `state--courts-and-officials` |
+| Conflict of interest law (MH-1779) | `state--courts-and-officials` |
+| Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state--courts-and-officials` |
