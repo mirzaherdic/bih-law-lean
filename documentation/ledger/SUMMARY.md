@@ -13,14 +13,14 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 16 | 25 | 139 | 261 | 0 | 0 | 0 | 364 | 441 |
-| finite_case | 11 | 25 | 190 | 188 | 10 | 58 | 301 | 22 | 414 |
-| threshold_grid | 22 | 25 | 205 | 185 | 45 | 126 | 191 | 6 | 437 |
+| finite_case | 11 | 25 | 190 | 188 | 10 | 57 | 302 | 22 | 414 |
+| threshold_grid | 22 | 25 | 205 | 183 | 42 | 126 | 196 | 6 | 435 |
 | dead_rule | 17 | 25 | 75 | 286 | 0 | 0 | 11 | 391 | 403 |
 | impossible_duty | 17 | 25 | 75 | 295 | 0 | 0 | 11 | 382 | 412 |
-| definition_defect | 15 | 0 | 92 | 86 | 0 | 0 | 75 | 537 | 193 |
+| definition_defect | 15 | 0 | 92 | 83 | 0 | 0 | 81 | 534 | 190 |
 | gap | 17 | 25 | 75 | 374 | 0 | 0 | 11 | 303 | 491 |
 | temporal_scope | 16 | 25 | 71 | 414 | 0 | 0 | 35 | 244 | 526 |
-| joint_compliance | 9 | 25 | 203 | 131 | 0 | 34 | 402 | 1 | 368 |
+| joint_compliance | 9 | 25 | 203 | 131 | 0 | 38 | 398 | 1 | 368 |
 | amendment_regression | 3 | 0 | 278 | 2 | 0 | 116 | 374 | 32 | 283 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,13 +30,13 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 | administrative-procedure | 9 | 8 | 19 | 19 | 0 | 4 | 11 | 10 | 55 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 10 | 24 | 67 | 37 | 0 | 6 | 18 | 28 | 138 |
+| constitutions | 10 | 24 | 67 | 37 | 0 | 6 | 19 | 27 | 138 |
 | education | 10 | 0 | 121 | 284 | 19 | 61 | 153 | 382 | 415 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
-| internal-affairs | 14 | 0 | 30 | 217 | 16 | 13 | 99 | 41 | 261 |
+| internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 58 | 40 | 717 | 782 | 14 | 152 | 797 | 1330 | 1597 |
+| other | 58 | 40 | 717 | 780 | 13 | 153 | 800 | 1329 | 1595 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -52,7 +52,7 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 | canton-bosansko-podrinjski | 3 | 0 | 22 | 56 | 7 | 7 | 46 | 69 | 81 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 28 | 36 | 0 | 15 | 53 | 58 | 64 |
 | canton-posavski | 0 | 0 | 34 | 45 | 3 | 8 | 57 | 123 | 79 |
-| canton-sarajevo | 0 | 32 | 28 | 70 | 5 | 17 | 54 | 94 | 130 |
+| canton-sarajevo | 0 | 32 | 28 | 65 | 2 | 20 | 62 | 91 | 125 |
 | canton-srednjobosanski | 3 | 0 | 43 | 48 | 3 | 9 | 56 | 88 | 94 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
 | canton-unsko-sanski | 0 | 0 | 29 | 158 | 1 | 11 | 52 | 39 | 187 |
@@ -177,24 +177,24 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | partial | unsupported | partial | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
-| `canton-sarajevo/ustav-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | searched | partial | partial | partial | pending |
-| `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-sarajevo/ustav-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | partial | pending |
+| `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | pending |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo` | partial | not_applicable | limited | partial | partial | searched | partial | partial | not_applicable | pending |
-| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
+| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
+| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` | partial | partial | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo` | partial | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
-| `canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-sarajevo/zakon-o-visokom-obrazovanju` | partial | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-vladi-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | searched | partial | partial | partial | pending |
 | `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje` | partial | not_applicable | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
@@ -983,6 +983,7 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 - `documentation/screening/mh-2065.json (MH-2065)`
 - `documentation/screening/mh-207.json (MH-207)`
 - `documentation/screening/mh-2073.json (MH-2073)`
+- `documentation/screening/mh-2089.json (MH-2089)`
 - `documentation/screening/mh-209.json (MH-209)`
 - `documentation/screening/mh-212.json (MH-212)`
 - `documentation/screening/mh-214.json (MH-214)`
@@ -1102,4 +1103,4 @@ Acts: 805 (780 with extracted norms). Techniques: 10. Pairs: 8050.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2342.
+Findings named by `searched` entries (new or related): 2344.

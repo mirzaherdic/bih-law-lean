@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3014",
+  "title": "Founding of a cantonal civil service agency in Kanton Sarajevo: by an act of the Government (Zakon o državnoj službi čl. 67 st. 2) vs the organisation of the cantonal administration is laid down by a law of the canton and cantonal administrative organisations, agencies among them, are founded by a cantonal law (Ustav Kantona Sarajevo čl. 30 st. 2; FBiH Zakon o organizaciji organa uprave čl. 46 st. 1, 47 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+      "article": "čl. 67 st. 2",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
+      "quote": "Vlada svojim aktom može osnovati kantonalnu agenciju za državnu službu."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "constitution",
+      "act": "Ustav Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 1/96, 2/96 (ispravka), 3/96 (ispravka), 16/97, 14/00, 4/01, 28/04, 6/13, 31/17",
+      "article": "čl. 30 st. 2",
+      "url": "https://skupstina.ks.gov.ba/sites/default/files/2024-08/Ustavkantona_0.pdf",
+      "quote": "Zakonom Kantona, sukladno načelima i principima organizacije uprave, utvrđuje se ukupna organizacija kantonalne uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "article": "čl. 46 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "quote": "Kantonalni organi uprave i kantonalne upravne organizacije osnivaju se i ukidaju i njihov djelokrug utvrđuje kantonalnim zakonom o organizaciji i djelokrugu kantonalnih organa uprave i upravnih organizacija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "article": "čl. 47 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "quote": "Kantonalne upravne organizacije su: kantonalni zavodi, kantonalne direkcije i kantonalne agencije."
+    }
+  ],
+  "explanation": "Found in MH-2089 (documentation/leads/mh-2089-ks-laws-constitution.md). Who is affected: the Government, and everyone whose competition, training or surplus status such an agency would decide. Witness: the Government founds the cantonal agency for the civil service by its own act, without a law that founds it and sets its tasks. Čl. 67 st. 2 of the civil service law allows this. The canton's Constitution has the whole organisation of the cantonal administration laid down by a law of the canton, and the FBiH law on the organisation of administration has cantonal administrative organisations, which include 'kantonalne agencije', founded and their tasks set by the cantonal law on the organisation of the administration. The canton's law on the ministries and other administrative bodies (40/22, čl. 1, 22) names five independent administrative organisations and no agency for the civil service; the federal Agency does the work by delegation (čl. 67 st. 1). Doubts: (1) čl. 67 st. 2 is itself a law of the Assembly, so the agency would have a basis in a law; but the law fixes neither its tasks nor its organisation, and the founding act is the Government's; (2) FBiH čl. 54 st. 2 item 2 lets a cantonal government found services 'ili druga tijela' for its own needs and those of the administration: if the agency is such a body, čl. 46 does not apply; against this, čl. 47 st. 2 names agencies among the administrative organisations, and this one would run procedures for the City and the municipalities as well; (3) for the Federation, the FBiH civil service law (čl. 64) has the Government found the federal agency, but that is a federal law for a federal body. The same power for a cantonal appeals board (čl. 69 st. 2) is not claimed here: a board is none of the bodies of čl. 47. Priority: the Constitution and the federal law are both of higher rank; the civil service law is later and more special, so no rule reconciles them. Text: čl. 30 of the Constitution was read in the Assembly's retyped copy, not on a gazette page; the FBiH law in the Government's copy of the law as published.",
+  "found_in": "MH-2089",
+  "found_at": "2026-12-25"
+}

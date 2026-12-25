@@ -1,0 +1,216 @@
+{
+ "issue": "MH-2089",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo: the laws on internal affairs, police officials (38/18 and the kept chapter of 25/06), civil service and pay against the canton's Constitution",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/ustav-kantona-sarajevo",
+   "fingerprint": "fa773603a54b939377fe2da519831f7241b775dd4aa11dcee1bda054b4f32d7d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+   "fingerprint": "b70b4ad0228acde6c5c5e05ded4360a6f831213301fdc64326cbf7de17e43558",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+   "fingerprint": "2f1f9d17b80d9b6ca182e7486393874d31b8075e5024be439aba35c9ed801063",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo",
+   "fingerprint": "e2add2060dee279689e3e2e4fb276a1bca68780f29c58b26b952609680267808",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+   "fingerprint": "45c6f7d4a98b4626e16f8663b1f234ae627d383af2f7da0f5412b236a851a51d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Pairs between the Constitution and each law; all acts read in full. Pairs inside the laws and against federal law are not part of this search (MH-225, MH-823, MH-892), nor are those inside the Constitution (MH-2064). Dropped pairs with reasons are in the leads file.",
+    "findings": [
+     "BIH-3013",
+     "BIH-3014",
+     "BIH-3015"
+    ],
+    "related": [
+     "BIH-1864",
+     "BIH-1975",
+     "BIH-2277",
+     "BIH-2677"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "The constitutional provisions compared name one body, act or condition each; none of them and a law's provision sort the same cases by several features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "The Constitution has no amounts, bands or time limits on the matters of these laws (service, pay, police powers)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Every rule of the laws read for one that the Constitution leaves without a case: none. The closest, ZUP čl. 22 (replacing a minister) beside Ustav KS čl. 27 st. 2, covers absence and keeps its cases."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Every duty of the laws read against what the Constitution forbids or requires first: none is impossible from the start. The choice of one officer to act is left in each pair of the leads file."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "The Constitution defines none of the terms of these laws (one definition in it, the territory, čl. 4), so there is no pair of definitions. The laws' own definitions belong to the searches within them."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Every matter the Constitution leaves to a law of the canton in this field (čl. 28 tač. f, 30, 34, 37 st. 5) looked up in the laws. The laws do not say how the police structure per municipality is reached; the Constitution's rule applies by itself, so this is noted and not claimed."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Final and transitional provisions of each law read against Ustav KS čl. 21 st. 3 and the dates of the amendments: they agree. Čl. 4c (31/17) is later than ZDS (31/16); that bears on the priority of BIH-3015, not on a rule in time."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Ustav KS čl. 1–52 against ZUP čl. 1–99",
+     "Ustav KS čl. 1–52 against ZPS čl. 1–134 and the 25/06 chapter čl. 84–96",
+     "Ustav KS čl. 1–52 against ZDS čl. 1–80",
+     "Ustav KS čl. 1–52 against the pay law čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2089-ks-laws-constitution.md"
+    ],
+    "note": "Whether the police structure of Ustav KS čl. 28 tač. f can be reached when each post goes to the candidate with most points (ZPS čl. 51, 57) depends on the numbers of candidates and officers, which no text gives; read by hand only."
+   }
+  ]
+ }
+}

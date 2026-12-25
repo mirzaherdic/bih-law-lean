@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2089 · Kanton Sarajevo laws on internal affairs, police officials, civil service and pay read whole against the canton's Constitution: 3 candidates (BIH-3013 to BIH-3015); certify batch MH-2092
 - 2026-12-25 · MH-2068 · Norms of the FBiH Zakon o tržištu vrijednosnih papira, part 2 (čl. 133–272): 612 norms (1148 in all), every paragraph and list item linked; norms_partial removed. Leads and references that do not fit are in corpus/notes/fbih--obligations.md for the candidate search (MH-2070).
 - 2026-12-25 · MH-2028 · 438 norms of the FBiH Zakon o obligacionim odnosima, čl. 686-896 (licence, deposit, storage, mandate, commission, agency, mediation, forwarding, control of goods, travel, allotment); čl. 898-1109 left (MH-2029)
 - 2026-12-25 · MH-2064 · Kanton Sarajevo: the Constitution and the law on the Government searched against each other, the FBiH Constitution and laws, the election law and four cantonal laws; 13 candidates (BIH-2997 to BIH-3009), all MH-2054 leads decided; certify batches MH-2086 to MH-2088, follow-up MH-2089.
