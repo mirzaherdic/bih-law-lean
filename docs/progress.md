@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1550 · Duplicate of MH-1551 (same body, filed seconds apart): the Kanton Sarajevo law against 36/99 is already searched, every lead a candidate (BIH-2125 to 2132) or dropped with its reason; nothing searched again, no finding added
 - 2026-12-25 · MH-1544 · Cross-check of BIH-1753, BIH-1754, BIH-1755 (release of police officers from secrecy in Unsko-sanski, Tuzlanski and Zeničko-dobojski kanton against the state law on secret data): all three proved a second time and certified
 - 2026-12-25 · MH-1543 · Cross-check of the release of police officers from secrecy in three cantonal laws against the state law on secret data: BIH-1756, BIH-1757, BIH-1758 certified
 - 2026-12-25 · MH-1868 · FBiH rulebook on documents for the child allowance ingested: 71/24 with 4/25 (31 articles, 98 norms) and the repealed 69/22 (28 articles, 85 norms). None sets a time limit for proof of continued conditions, so BIH-2508 stands.
