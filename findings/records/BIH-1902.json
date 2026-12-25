@@ -3,7 +3,7 @@
   "title": "Loss of a travel certificate for foreigners reported by a foreigner without lawful residence: a certificate of the report is issued (state Zakon o strancima čl. 45 st. 4) vs issued only once the lawfulness of the residence is established (rulebook 65/16 čl. 8 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu \"Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave\""
     }
   ],
-  "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. The conflict rests on readings the text leaves room to dispute: (1) 'nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda' states conditions: one verb governs all three, and nobody would read the certificate as due when the statements are found untrue. Read as a mere check of the status (the aliens law čl. 8 st. 9 uses 'utvrđivanje zakonitosti boravka' neutrally) there is no conflict (no_clash_if_only_checked). (2) The condition covers the loss of the putni list, as the headings of čl. 7 and 8 and čl. 7 st. 1 say, although čl. 8 st. 2 describes a use that fits a foreign passport; if it were meant for foreign passports only, the norms would not meet (no_clash_if_foreign_passports_only). (3) The rulebook's certificate is the certificate of the law, not a second one. The rulebook's forms (Obrazac 2 and 3) are not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+  "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. The conflict rests on readings the text leaves room to dispute: (1) 'nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda' states conditions: one verb governs all three, and nobody would read the certificate as due when the statements are found untrue. Read as a mere check of the status (the aliens law čl. 8 st. 9 uses 'utvrđivanje zakonitosti boravka' neutrally) there is no conflict (no_clash_if_only_checked). (2) The condition covers the loss of the putni list, as the headings of čl. 7 and 8 and čl. 7 st. 1 say, although čl. 8 st. 2 describes a use that fits a foreign passport; if it were meant for foreign passports only, the norms would not meet (no_clash_if_foreign_passports_only). (3) The rulebook's certificate is the certificate of the law, not a second one. The rulebook's forms (Obrazac 2 and 3) are not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1902CrossCheck.conflict). The two agree on the conditions and, independently, on readings (1) and (2) above: lawfulness of the residence is a condition, and čl. 8 covers the putni list as well as a foreign passport. Both show that there is no conflict if the Service only looks into the residence and certifies whatever it finds (no_clash_if_only_checked, no_collision_if_only_looked_into). Differences, none of which removes the conflict: (1) the second writes the body that received the report as a condition of the rulebook, which binds the Service only; in the first every report is one made to the Service. A report to the police or a mission is outside the finding in both. (2) Only the first proves that the norms would not meet if čl. 8 concerned foreign passports only. The witnesses are the same case.",
   "found_in": "MH-1054",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1902",
-    "theorem": "BihLaw.Findings.Bih1902.conflict"
+    "theorem": "BihLaw.Findings.Bih1902.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1902CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1902CrossCheck.conflict",
+      "issue": "MH-1730"
+    }
   }
 }

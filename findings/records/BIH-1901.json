@@ -3,7 +3,7 @@
   "title": "Order of the words on the cover of a refugee's travel document: 'BOSNA I HERCEGOVINA' first (state travel documents law čl. 7a) vs 'PUTNA ISPRAVA' first and the state's name last (rulebook 65/16 čl. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Prednja strana korica sadrži riječi slijedećim redoslijedom:\n1) \"PUTNA ISPRAVA\"\n2) \"(Konvencija od 28.jula 1951) \"\n3) \"BOSNA I HERCEGOVINA\"."
     }
   ],
-  "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. One cover cannot follow both. The law also requires the mark of an electronic travel document (tač. d), which the rulebook does not mention; since the rulebook orders only the words, that silence is no conflict (mark_is_compatible). The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). The asylum law čl. 81 st. 2 and the travel documents law čl. 8a st. 2 empower the ministry to prescribe the document's form and content, but not to depart from the order the law fixes; the asylum law čl. 75 calls the document one prescribed by the Zakon o putnim ispravama. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+  "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. One cover cannot follow both. The law also requires the mark of an electronic travel document (tač. d), which the rulebook does not mention; since the rulebook orders only the words, that silence is no conflict (mark_is_compatible). The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). The asylum law čl. 81 st. 2 and the travel documents law čl. 8a st. 2 empower the ministry to prescribe the document's form and content, but not to depart from the order the law fixes; the asylum law čl. 75 calls the document one prescribed by the Zakon o putnim ispravama. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1901CrossCheck.conflict). The two agree on the document, the two orders and the mark of an electronic document, on which nothing rests. Differences, none of which removes the conflict: (1) the first describes a cover as the list of its elements from the top, the second by the place of each element; in both each inscription stands once, so a cover that printed the state's name both first and last would follow neither provision. (2) The first requires exactly the law's four elements, the second only their order. (3) The condition that the cover is a refugee's document is in the situation type of the first and in the scope of the second.",
   "found_in": "MH-1054",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1901",
-    "theorem": "BihLaw.Findings.Bih1901.conflict"
+    "theorem": "BihLaw.Findings.Bih1901.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1901CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1901CrossCheck.conflict",
+      "issue": "MH-1730"
+    }
   }
 }

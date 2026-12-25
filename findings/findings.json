@@ -103522,7 +103522,7 @@
     "title": "Collecting a stateless person's travel document by proxy: open to every holder (state travel documents law čl. 18 st. 7) vs in person, by proxy only where the application was taken by the mobile station (rulebook 65/16 čl. 10 st. 1 and 4)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -103553,12 +103553,17 @@
         "quote": "Izuzetno, putna isprava može biti preuzeta putem punomoćnika, u slučaju kada je zahtjev za izdavanje putne isprave Služba zaprimila putem mobilne radne stanice."
       }
     ],
-    "explanation": "An adult stateless person applied at the Service's counter and sends an authorised person to collect the document. The law lets any travel document be collected in person, by proxy or by post; documents for stateless persons are travel documents under it (čl. 4 st. 3). The rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. BIH-1876, the same clash for citizens under the rulebook of 2009, was rejected because the instruction of 2013 (79/13), which repeats the law's choice, is later than that rulebook. This rulebook (in force 10. 9. 2016) is later than the instruction, which therefore does not displace it. Readings: (1) the law leaves the manner of collection to a bylaw of the Ministry of Civil Affairs, not the choice among the three ways; (2) the aliens law čl. 46 st. 2 lets the ministry prescribe 'postupanje prilikom izdavanja', which gives no power to depart from the travel documents law; (3) čl. 10 st. 6 of the rulebook (a proxy with a certified authorisation) says how a proxy proves the power in the case of st. 4, and does not open collection by proxy to everybody. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+    "explanation": "An adult stateless person applied at the Service's counter and sends an authorised person to collect the document. The law lets any travel document be collected in person, by proxy or by post; documents for stateless persons are travel documents under it (čl. 4 st. 3). The rulebook makes collection in person the rule and a proxy an exception for applications taken by the mobile station. BIH-1876, the same clash for citizens under the rulebook of 2009, was rejected because the instruction of 2013 (79/13), which repeats the law's choice, is later than that rulebook. This rulebook (in force 10. 9. 2016) is later than the instruction, which therefore does not displace it. Readings: (1) the law leaves the manner of collection to a bylaw of the Ministry of Civil Affairs, not the choice among the three ways; (2) the aliens law čl. 46 st. 2 lets the ministry prescribe 'postupanje prilikom izdavanja', which gives no power to depart from the travel documents law; (3) čl. 10 st. 6 of the rulebook (a proxy with a certified authorisation) says how a proxy proves the power in the case of st. 4, and does not open collection by proxy to everybody. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1899CrossCheck.conflict). The two agree on the scope, the exception for the mobile station and the reading: the law leaves the manner of collection to a bylaw, not the choice. Differences, none of which removes the conflict: (1) the second allows the proxy only where one was appointed as the instruction 79/13 čl. 3 asks, since the law says 'na način koji će biti propisan'; the first allows it without a condition. Its witness, who sends an authorised person, is a case of both. (2) The second takes in minors and writes čl. 10 st. 2 of the rulebook (a parent or guardian collects for a holder under 14) as an exception; the first leaves minors out of the situation type. (3) Only the first proves that the instruction of 2013, the earlier bylaw, does not displace the rulebook (rulebook_settled_over_instruction).",
     "found_in": "MH-1054",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1899",
-      "theorem": "BihLaw.Findings.Bih1899.conflict"
+      "theorem": "BihLaw.Findings.Bih1899.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1899CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1899CrossCheck.conflict",
+        "issue": "MH-1730"
+      }
     }
   },
   {
@@ -103566,7 +103571,7 @@
     "title": "Collecting a refugee's travel document by post: allowed (state travel documents law čl. 18 st. 7) vs in person or by proxy at the Ministry (rulebook 65/16 čl. 10 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -103588,12 +103593,17 @@
         "quote": "Putnu ispravu podnosilac zahtjeva preuzima lično ili putem punomoćnika u Ministarstvu."
       }
     ],
-    "explanation": "A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does, so a refugee is offered what čl. 10 then refuses. The conflict rests on reading čl. 10 st. 1 as closed: it takes two of the law's three ways and fixes the place, and the rulebook for stateless persons of the same day needs an express exception to add a proxy to such a sentence. If st. 1 only named the usual ways there would be no conflict (no_clash_if_not_closed). The instruction of 2013 (79/13), which offers all three ways, and the form are earlier than the rulebook and do not displace it. The law leaves the manner of collection to a bylaw, not the choice; the asylum law čl. 75 itself refers to the Zakon o putnim ispravama for this document. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+    "explanation": "A refugee living far from Sarajevo asks for the document by post. The law offers collection by post for every travel document; the rulebook has it collected at the Ministry, in person or by proxy. The application form for the same document (64/16 čl. 3 st. 3 tač. l) lists collection 'putem pošte', as the law does, so a refugee is offered what čl. 10 then refuses. The conflict rests on reading čl. 10 st. 1 as closed: it takes two of the law's three ways and fixes the place, and the rulebook for stateless persons of the same day needs an express exception to add a proxy to such a sentence. If st. 1 only named the usual ways there would be no conflict (no_clash_if_not_closed). The instruction of 2013 (79/13), which offers all three ways, and the form are earlier than the rulebook and do not displace it. The law leaves the manner of collection to a bylaw, not the choice; the asylum law čl. 75 itself refers to the Zakon o putnim ispravama for this document. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1900CrossCheck.conflict). The two agree on the scope and on the reading the conflict rests on: čl. 10 st. 1 is a closed list. Differences, none of which removes the conflict: (1) the second allows the post only where the applicant chose it in the application and paid for it (instruction 79/13 čl. 2 and 5); the first allows it without a condition. A refugee who asks for the post in that way is a case of both. (2) The second takes in minors and writes čl. 10 st. 2 of the rulebook as an exception; the first leaves them out of the situation type. (3) Both show that without the closed reading there is no conflict (no_clash_if_not_closed, no_collision_if_list_open). (4) Only the first uses the application form 64/16 and the rulebook for stateless persons as support, and proves that the instruction of 2013 does not displace the rulebook.",
     "found_in": "MH-1054",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1900",
-      "theorem": "BihLaw.Findings.Bih1900.conflict"
+      "theorem": "BihLaw.Findings.Bih1900.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1900CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1900CrossCheck.conflict",
+        "issue": "MH-1730"
+      }
     }
   },
   {
@@ -103601,7 +103611,7 @@
     "title": "Order of the words on the cover of a refugee's travel document: 'BOSNA I HERCEGOVINA' first (state travel documents law čl. 7a) vs 'PUTNA ISPRAVA' first and the state's name last (rulebook 65/16 čl. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -103623,12 +103633,17 @@
         "quote": "Prednja strana korica sadrži riječi slijedećim redoslijedom:\n1) \"PUTNA ISPRAVA\"\n2) \"(Konvencija od 28.jula 1951) \"\n3) \"BOSNA I HERCEGOVINA\"."
       }
     ],
-    "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. One cover cannot follow both. The law also requires the mark of an electronic travel document (tač. d), which the rulebook does not mention; since the rulebook orders only the words, that silence is no conflict (mark_is_compatible). The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). The asylum law čl. 81 st. 2 and the travel documents law čl. 8a st. 2 empower the ministry to prescribe the document's form and content, but not to depart from the order the law fixes; the asylum law čl. 75 calls the document one prescribed by the Zakon o putnim ispravama. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+    "explanation": "Both provisions fix the order of the words on the front cover of the same document, and the orders differ: the law puts the state's name first, the rulebook last. One cover cannot follow both. The law also requires the mark of an electronic travel document (tač. d), which the rulebook does not mention; since the rulebook orders only the words, that silence is no conflict (mark_is_compatible). The rulebook for stateless persons of the same day follows the law's order (čl. 2 st. 2). The asylum law čl. 81 st. 2 and the travel documents law čl. 8a st. 2 empower the ministry to prescribe the document's form and content, but not to depart from the order the law fixes; the asylum law čl. 75 calls the document one prescribed by the Zakon o putnim ispravama. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1901CrossCheck.conflict). The two agree on the document, the two orders and the mark of an electronic document, on which nothing rests. Differences, none of which removes the conflict: (1) the first describes a cover as the list of its elements from the top, the second by the place of each element; in both each inscription stands once, so a cover that printed the state's name both first and last would follow neither provision. (2) The first requires exactly the law's four elements, the second only their order. (3) The condition that the cover is a refugee's document is in the situation type of the first and in the scope of the second.",
     "found_in": "MH-1054",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1901",
-      "theorem": "BihLaw.Findings.Bih1901.conflict"
+      "theorem": "BihLaw.Findings.Bih1901.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1901CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1901CrossCheck.conflict",
+        "issue": "MH-1730"
+      }
     }
   },
   {
@@ -103636,7 +103651,7 @@
     "title": "Loss of a travel certificate for foreigners reported by a foreigner without lawful residence: a certificate of the report is issued (state Zakon o strancima čl. 45 st. 4) vs issued only once the lawfulness of the residence is established (rulebook 65/16 čl. 8 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -103667,12 +103682,17 @@
         "quote": "Nadležna organizaciona jedinica Službe, nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda, izdat će strancu \"Potvrdu o prijavi gubitka ili uništenja ili iz drugih razloga neupotrebljivosti putne isprave\""
       }
     ],
-    "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. The conflict rests on readings the text leaves room to dispute: (1) 'nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda' states conditions: one verb governs all three, and nobody would read the certificate as due when the statements are found untrue. Read as a mere check of the status (the aliens law čl. 8 st. 9 uses 'utvrđivanje zakonitosti boravka' neutrally) there is no conflict (no_clash_if_only_checked). (2) The condition covers the loss of the putni list, as the headings of čl. 7 and 8 and čl. 7 st. 1 say, although čl. 8 st. 2 describes a use that fits a foreign passport; if it were meant for foreign passports only, the norms would not meet (no_clash_if_foreign_passports_only). (3) The rulebook's certificate is the certificate of the law, not a second one. The rulebook's forms (Obrazac 2 and 3) are not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+    "explanation": "A foreigner in removal proceedings, who has no lawful residence, was given a travel certificate (putni list) and reports its loss to the Service. The law has the body that receives the report issue a certificate of the report, without conditions. The rulebook has the Service issue it only after establishing, among other things, that the residence is lawful, which it cannot establish here, so no certificate follows. The conflict rests on readings the text leaves room to dispute: (1) 'nakon što utvrdi identitet stranca, zakonitost njegovog boravka i istinitost navoda' states conditions: one verb governs all three, and nobody would read the certificate as due when the statements are found untrue. Read as a mere check of the status (the aliens law čl. 8 st. 9 uses 'utvrđivanje zakonitosti boravka' neutrally) there is no conflict (no_clash_if_only_checked). (2) The condition covers the loss of the putni list, as the headings of čl. 7 and 8 and čl. 7 st. 1 say, although čl. 8 st. 2 describes a use that fits a foreign passport; if it were meant for foreign passports only, the norms would not meet (no_clash_if_foreign_passports_only). (3) The rulebook's certificate is the certificate of the law, not a second one. The rulebook's forms (Obrazac 2 and 3) are not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1902CrossCheck.conflict). The two agree on the conditions and, independently, on readings (1) and (2) above: lawfulness of the residence is a condition, and čl. 8 covers the putni list as well as a foreign passport. Both show that there is no conflict if the Service only looks into the residence and certifies whatever it finds (no_clash_if_only_checked, no_collision_if_only_looked_into). Differences, none of which removes the conflict: (1) the second writes the body that received the report as a condition of the rulebook, which binds the Service only; in the first every report is one made to the Service. A report to the police or a mission is outside the finding in both. (2) Only the first proves that the norms would not meet if čl. 8 concerned foreign passports only. The witnesses are the same case.",
     "found_in": "MH-1054",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1902",
-      "theorem": "BihLaw.Findings.Bih1902.conflict"
+      "theorem": "BihLaw.Findings.Bih1902.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1902CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1902CrossCheck.conflict",
+        "issue": "MH-1730"
+      }
     }
   },
   {
@@ -103680,7 +103700,7 @@
     "title": "Request for the personal number of a foreigner with permanent residence: filed by the body that decided on the status, the Service (state number law čl. 32 st. 1, aliens law čl. 87 st. 1) vs by the cantonal or entity interior authority or Brčko's (rulebook 39/02 čl. 3 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -103711,12 +103731,17 @@
         "quote": "na zahtjev nadležnog kantonalnog ministarstva unutrašnjih poslova Federacije Bosne i Hercegovine, centra javne bezbjednosti Ministarstva unutarnjih poslova Republike Srpske i nadležnog organa koji funkcionalno djeluje kao državna institucija u Brčko Distriktu Bosne i Hercegovine"
       }
     ],
-    "explanation": "A foreigner is granted permanent residence and needs a personal number. The law has the number assigned at the request of the body that established the status, which is now the Service for Foreigners' Affairs. The rulebook names the interior authority of the canton, the entity or Brčko, as if those bodies decided on residence. The number is assigned on one body's request, and the interior authority did not establish the status. The conflict rests on these readings: (1) čl. 3 st. 2 of the rulebook ('nadležni organ koji je taj status odredio') uses the term st. 1 defines, which lists interior authorities only; read as following the present competence it would agree with the law (no_clash_if_competence_followed). (2) One body files the request (number law čl. 32 st. 5, rulebook čl. 4 st. 2, 3). (3) The rulebook still applies: no act repealing it was found, and 2/09 left the list of čl. 3 unchanged. Where a listed authority decided on the status, both provisions agree. Refugees are outside the formalized case: the rulebook's st. 1 names only permanent residence, and the asylum law čl. 72 st. 1 has the Ministry of Security file their request. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+    "explanation": "A foreigner is granted permanent residence and needs a personal number. The law has the number assigned at the request of the body that established the status, which is now the Service for Foreigners' Affairs. The rulebook names the interior authority of the canton, the entity or Brčko, as if those bodies decided on residence. The number is assigned on one body's request, and the interior authority did not establish the status. The conflict rests on these readings: (1) čl. 3 st. 2 of the rulebook ('nadležni organ koji je taj status odredio') uses the term st. 1 defines, which lists interior authorities only; read as following the present competence it would agree with the law (no_clash_if_competence_followed). (2) One body files the request (number law čl. 32 st. 5, rulebook čl. 4 st. 2, 3). (3) The rulebook still applies: no act repealing it was found, and 2/09 left the list of čl. 3 unchanged. Where a listed authority decided on the status, both provisions agree. Refugees are outside the formalized case: the rulebook's st. 1 names only permanent residence, and the asylum law čl. 72 st. 1 has the Ministry of Security file their request. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1903CrossCheck.conflict). The two agree on the conditions, on the conduct (the one body on whose request the number is assigned) and on the reading of čl. 3 st. 2 of the rulebook. Differences, none of which removes the conflict: (1) the rulebook's request must come from the authority 'na čijem području' the foreigner has the status: the second ties it to the area, the first accepts any of the listed authorities. The second is closer to the text, but the Service is none of them, so the first's result stands. (2) The second proves the conflict for every permanent residence decided under the aliens law čl. 87 st. 1, in each part of the country (conflict_everywhere); the first proves it for a witness. (3) Both show that the provisions agree where the interior authority decided on the status; only the first formalizes the reading of st. 2 not taken. (4) The second also read the number law čl. 36, which applies the rules for citizens only where the chapter on foreigners has none of its own; čl. 32 is such a rule.",
     "found_in": "MH-1054",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1903",
-      "theorem": "BihLaw.Findings.Bih1903.conflict"
+      "theorem": "BihLaw.Findings.Bih1903.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1903CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1903CrossCheck.conflict",
+        "issue": "MH-1730"
+      }
     }
   },
   {

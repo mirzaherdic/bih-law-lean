@@ -3,7 +3,7 @@
   "title": "Request for the personal number of a foreigner with permanent residence: filed by the body that decided on the status, the Service (state number law čl. 32 st. 1, aliens law čl. 87 st. 1) vs by the cantonal or entity interior authority or Brčko's (rulebook 39/02 čl. 3 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "na zahtjev nadležnog kantonalnog ministarstva unutrašnjih poslova Federacije Bosne i Hercegovine, centra javne bezbjednosti Ministarstva unutarnjih poslova Republike Srpske i nadležnog organa koji funkcionalno djeluje kao državna institucija u Brčko Distriktu Bosne i Hercegovine"
     }
   ],
-  "explanation": "A foreigner is granted permanent residence and needs a personal number. The law has the number assigned at the request of the body that established the status, which is now the Service for Foreigners' Affairs. The rulebook names the interior authority of the canton, the entity or Brčko, as if those bodies decided on residence. The number is assigned on one body's request, and the interior authority did not establish the status. The conflict rests on these readings: (1) čl. 3 st. 2 of the rulebook ('nadležni organ koji je taj status odredio') uses the term st. 1 defines, which lists interior authorities only; read as following the present competence it would agree with the law (no_clash_if_competence_followed). (2) One body files the request (number law čl. 32 st. 5, rulebook čl. 4 st. 2, 3). (3) The rulebook still applies: no act repealing it was found, and 2/09 left the list of čl. 3 unchanged. Where a listed authority decided on the status, both provisions agree. Refugees are outside the formalized case: the rulebook's st. 1 names only permanent residence, and the asylum law čl. 72 st. 1 has the Ministry of Security file their request. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392.",
+  "explanation": "A foreigner is granted permanent residence and needs a personal number. The law has the number assigned at the request of the body that established the status, which is now the Service for Foreigners' Affairs. The rulebook names the interior authority of the canton, the entity or Brčko, as if those bodies decided on residence. The number is assigned on one body's request, and the interior authority did not establish the status. The conflict rests on these readings: (1) čl. 3 st. 2 of the rulebook ('nadležni organ koji je taj status odredio') uses the term st. 1 defines, which lists interior authorities only; read as following the present competence it would agree with the law (no_clash_if_competence_followed). (2) One body files the request (number law čl. 32 st. 5, rulebook čl. 4 st. 2, 3). (3) The rulebook still applies: no act repealing it was found, and 2/09 left the list of čl. 3 unchanged. Where a listed authority decided on the status, both provisions agree. Refugees are outside the formalized case: the rulebook's st. 1 names only permanent residence, and the asylum law čl. 72 st. 1 has the Ministry of Security file their request. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); proved in MH-1392. Cross-check (MH-1730): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1903CrossCheck.conflict). The two agree on the conditions, on the conduct (the one body on whose request the number is assigned) and on the reading of čl. 3 st. 2 of the rulebook. Differences, none of which removes the conflict: (1) the rulebook's request must come from the authority 'na čijem području' the foreigner has the status: the second ties it to the area, the first accepts any of the listed authorities. The second is closer to the text, but the Service is none of them, so the first's result stands. (2) The second proves the conflict for every permanent residence decided under the aliens law čl. 87 st. 1, in each part of the country (conflict_everywhere); the first proves it for a witness. (3) Both show that the provisions agree where the interior authority decided on the status; only the first formalizes the reading of st. 2 not taken. (4) The second also read the number law čl. 36, which applies the rules for citizens only where the chapter on foreigners has none of its own; čl. 32 is such a rule.",
   "found_in": "MH-1054",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1903",
-    "theorem": "BihLaw.Findings.Bih1903.conflict"
+    "theorem": "BihLaw.Findings.Bih1903.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1903CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1903CrossCheck.conflict",
+      "issue": "MH-1730"
+    }
   }
 }

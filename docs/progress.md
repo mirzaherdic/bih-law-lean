@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1730 · Cross-check of BIH-1899 to BIH-1903 (bylaws of 65/16 on travel documents for foreigners, rulebook 39/02 on their personal numbers): all five certified.
 - 2026-12-25 · MH-2078 · Srednjobosanski kanton law on pay and fees in the bodies of government (12/25) ingested, 181 norms; its čl. 38 compared with the decree on working bodies and the commission for appeals (BIH-2991 to 2993 updated); deferred searches of the decree done; 3 candidates (BIH-3010 to 3012); MH-2090, MH-2091 filed
 - 2026-12-25 · MH-1718 · BIH-2287 proved once (HNK, prosecution of ministers without the Assembly's approval), on the reading that čl. 8 of the FBiH law on immunity ended the approval for the federal prosecutor; the reading by ZKP čl. 223 is a control
 - 2026-12-25 · MH-1721 · State law on the Agency for identification documents (56/08) and its four bylaws searched within themselves and against the travel documents, identity card, personal number, residence, data protection, misdemeanour and road traffic laws: 11 candidates (BIH-3027 to 3037).
