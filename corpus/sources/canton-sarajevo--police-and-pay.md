@@ -240,3 +240,14 @@ gave nothing for issues 28/18, 43/18, 8/19 and 3/21.
 - **Not found.** The laws on the execution of the budget (Službene novine KS 13/25 čl. 18: 400 KM; 52/25 čl. 18: 420 KM; scans, read as images, not ingested) set the base only for users under the authorities' pay law; st. 3
   leaves the others, the police among them, to agreements with their unions. The contents lists of Službene novine KS for 2023 to 2026 name no agreement on the police base. Follow-up: MH-1853, then MH-1862.
 - **Tried on 2026-12-25**: `mf.ks.gov.ba`, `mup.ks.gov.ba`, `mpu.ks.gov.ba`, `skupstina.ks.gov.ba` (all answer); the Internet Archive (offline, 503).
+
+## Kanton Sarajevo: base for police salaries, not in the gazette's act lists (MH-1862)
+
+**The act lists of the gazette name no such agreement**, so there is probably no page to find. Searched on 2026-12-25.
+
+- The act lists of Službene novine KS (`gazette_toc.py --gazette ks --match OSNOVIC --match POLICIJ`, 1/24 to 50/26) name agreements on the base for schools only: 4/24 and 7/24 (consent in 3/24, 6/24), 17/25 (16/25), 19/26 (18/26). None is with the police
+  union. 13/25 has a decision of the Government on the base for 2025, known here by its title only. The police collective agreement (4/24 čl. 24, 28) leaves the base to an agreement and does not say that it is published.
+- **A trap**: the pages of 4/24 the interior ministry posts with the police collective agreement print '385,00 KM' too. That is čl. 1 of the agreement for **preschool and primary education**, the next act on the page, not the police base.
+- That the police base was 385 KM in 2024 rests on the ministry's news page (`mup.ks.gov.ba/node/311458`), which is no legal text: no finding was recorded.
+- **Tried without a text**: `mup.ks.gov.ba`, the police union's site (`sindikatpolicijeks.co.ba`), web searches.
+- **To obtain**: the agreements themselves (2024, 2025, 2026), from the Government of the Canton, the interior ministry or the police union.

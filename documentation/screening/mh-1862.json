@@ -1,0 +1,249 @@
+{
+ "issue": "MH-1862",
+ "kind": "sweep",
+ "title": "Pay base and coefficients of the ŽZH police, 2023 to May 2026, against the 90% cap and the 70% floor of the FBiH police pay law and the canton's police officials law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+   "fingerprint": "0ec971b89b8f11e9a4def3ce3b589f64e31f7bc72d857813034082944b9a3452",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+   "fingerprint": "b2fa20e64e73e83ba5bcd2de79f944d1ad3a3dd8df5158fcbbef4c82c19e89e8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+   "fingerprint": "7f5e91ba9217201b260b33256f60a785ec661204836b05798a49fa8454b226b9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+   "fingerprint": "0fab27bc084c9fda3c71b8355a53da7bff548387465ee87b67f70bad099f9bd3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5",
+     "ŽZH police officials law čl. 85, 86, 95, 127",
+     "FBiH police pay law čl. 5–9, 31, 33"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "Base times coefficient brought to net against 90% of the federal basic salary for ten ranks and five periods: kept. The floor pair is the one rejected in BIH-1411. Dropped pairs with reasons in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "No features that sort cases beyond the group of employees and the rank, each with its own amount."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5",
+     "ŽZH police officials law čl. 85, 86, 95, 127",
+     "FBiH police pay law čl. 5–9, 31, 33"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "A product of two amounts, less contributions and tax, against a share of another product: a computed value, which no tool takes. Calculated by hand in the leads file."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "Read whole: no conditions that exclude each other."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "Read whole: the one duty with a time limit (decree čl. 4, 60 days for the rulebook) can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "The acts define no terms; they set amounts and coefficients."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "Item e) takes in all other employees of the budget users; every rank of the police officials law has a coefficient."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "The three decisions follow each other day by day; application before publication is noted in the leads file."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ŽZH decisions on the base 9/23, 20/24, 11/25 čl. 1–3",
+     "ŽZH police pay decree 7/08 čl. 1–5"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24",
+     "canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23",
+     "canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1862-zzh-police-pay-base.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -192,3 +192,21 @@ conclusion accepting the report on the public debate on the draft (communiqué `
 - **2026**: in `corpus/` already: budget execution law for 2026 (28/25, 14/26) čl. 29 st. 2: 680 KM **gross**, point 1,00, from 1. 6. 2026, the police named.
 - **2024 and 2025: not found.** A decision is cited to Narodne novine Županije Zapadnohercegovačke 11/25; the text was not found. Tried on 2026-12-25: `uip-zzh.com` (503), `vladazzh.gov.ba` and `mfzzh.gov.ba` (answer; the
   budget PDFs carry no base), the gazette (needs a login), the Internet Archive (offline, 503). Follow-up: MH-1853, then MH-1862.
+
+## ŽZH: base for police salaries 2023 to May 2026 and the police pay decree (MH-1862)
+
+Recipe: `scripts/corpus/zzh_pay_base.py`. Searched on 2026-12-25.
+
+- **Source: the gazette's own archive** (`https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx`). The login page offers a button 'Gost' for everybody who is not a subscriber ('ne trebaju unositi nikakve podatke'): all issues but those of the
+  last 365 days, 1/96 to 27/25 on that day. No name or password is used. Earlier records that say 'needs a login' are out of date for these issues; what they left open is MH-1872.
+
+| Act | Gazette | Base for the police, gross |
+|---|---|---|
+| Odluka o utvrđivanju osnovice za izračun bruto plaće … | 9/23 (item 121), 23/23, 15/24 | 349,06 KM from 1. 2. 2023 |
+| The same title | 20/24 (item 565), 24/24, 6/25 | 373,50 KM from 1. 8. 2024 |
+| The same title | 11/25 (item 426) | 399,65 KM from 1. 5. 2025 to 31. 5. 2026 (police pay law 14/26 čl. 35 item e)) |
+| Uredba o plaćama i drugim oblicima naknada policijskih službenika | 7/08 (item 197) | coefficients 3,8 to 10,0 |
+
+- All four are **ingested**. The amendments of 23/23, 15/24, 24/24 and 6/25 change the bases of schools only.
+- **Read, not ingested**: the decisions 6/10, 10/14, 11/14 and 15/15 (police 256,75 KM from 1. 8. 2010; 248,02 KM from 1. 1. 2014), older than the years compared; the collective agreement of the ministry's employees in 20/24 (item 586): MH-1871.
+- **Not reached**: 28/25 and the issues of 2026 (subscribers only). The base from 1. 6. 2026 is in the budget execution law for 2026.

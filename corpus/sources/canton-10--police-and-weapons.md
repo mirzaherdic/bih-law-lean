@@ -103,3 +103,15 @@ had downloaded from the Government's free archive (to 10/25).
 | Amendments of the police pay law | 9/25 | **Read**: no change to the base |
 | Agreements of the school unions, 460 KM | 10/25 | Read; not the police |
 | Anything of 2026 | the issues of 2026 need a subscription | **Not found**; follow-up: MH-1853, then MH-1862 |
+
+## Kanton 10: police pay base 2025 and 2026, second search (MH-1862)
+
+**No official text was reached; nothing ingested.** Searched on 2026-12-25.
+
+- **Which issues**: a web search shows the contents list of a commercial database (not opened) with a 'Sporazum o utvrđivanju osnovice za obračun plaće za 2026. godinu' in Narodne novine HBŽ **2/26** of 22. 1. 2026 and one for 2026 beside a
+  conclusion of the Government in **10/25** of 26. 11. 2025 (the agreements of the school unions, read in MH-1842). By press reports the base of 460 KM covers civil servants, employees and police officers for the whole of 2026; 490 KM
+  applies from 1. 8. to 31. 12. 2026. The reports conflict on the police: one says that the union of the ministry's employees asked for 520 KM and did not sign, another that it accepted 490 KM and signed. The first reports are of about 10. 8. 2026, so the agreement on 490 KM
+  is in an issue of August 2026 or later: **not known which**.
+- **vladahbz.com**: a bot check again ('One moment, please...'), not worked around.
+- **Internet Archive**, list of the site's PDF files captured since January 2025 (585): no issue of 2025 or 2026. A new folder, `sadrzaj/dokumenti/narodne-novine/<year>/`, was captured in October 2026 with issues of 1996 to 2020 only. The archive answers now and then.
+- **To obtain**: 3/25 (item 89) and the issue with the agreement for 2025, 2/26, and the one with the agreement on 490 KM (August 2026 or later).

@@ -264,4 +264,7 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: police pay base 2024 and 2025, not found (MH-1853) | `canton-zapadnohercegovacki` |
 | Foreign exchange law (MH-1856) | `fbih--business` |
 | Pay law of the institutions (MH-1859) | `state--courts-and-officials` |
+| Kanton 10: police pay base 2025 and 2026, second search (MH-1862) | `canton-10--police-and-weapons` |
+| Kanton Sarajevo: base for police salaries, not in the gazette's act lists (MH-1862) | `canton-sarajevo--police-and-pay` |
+| ŽZH: base for police salaries 2023 to May 2026 and the police pay decree (MH-1862) | `canton-zapadnohercegovacki--police` |
 | Foreign exchange bylaws (MH-1870) | `fbih--business` |

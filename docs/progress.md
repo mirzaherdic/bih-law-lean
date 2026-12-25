@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1862 · ŽZH police pay base found: the gazette's archive is open to guests for issues older than 365 days; decisions on the base 9/23, 20/24, 11/25 and the police pay decree 7/08 ingested (30 norms); gross base times coefficient, net, keeps the 90% cap for every rank from 2024 to May 2026: no candidate. Kanton 10 (490 KM) not reachable; the act lists of Službene novine KS name no agreement on the police base. Follow-ups MH-1871, MH-1872
 - 2026-12-25 · MH-1859 · State pay law of the institutions (50/08 to 41/26) ingested: 68 articles, 317 norms; severance of a surplus civil servant settled by its čl. 47 (no conflict); 7 candidates (BIH-2514 to 2520)
 - 2026-12-25 · MH-1870 · Implementing acts of the FBiH law on foreign exchange ingested: Uredba 91/26, two Pravilnici 56/10, Pravilnik and Odluka 92/26 (104 articles and points); BIH-1732 unchanged; extraction, search and the Banking Agency's exchange-office decision filed (MH-1875 to MH-1877)
 - 2026-12-25 · MH-1842 · Police pay bases of the other cantons: laws on the execution of the budget of ZDK and SBK (2024 to 2026) and Kanton 10 (2024) and the Posavina conclusion ingested, 76 norms of the salary articles; the base of ZDK (2024, 2025, second half of 2026) and SBK (second half of each year, all of 2024) is above 90% of the federal one: BIH-2470 to 2475 (certify MH-1855); Kanton 10, Posavina, BPK and ŽZH 2026 keep the cap; not found: Kanton 10 2025 and 2026, ŽZH 2024 and 2025, KS (MH-1853)

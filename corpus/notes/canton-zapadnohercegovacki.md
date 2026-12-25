@@ -301,3 +301,13 @@ Acts: `canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu`
 - **Čl. 13 has no numbered paragraph**, though the act cites 'članak 13. stavak (1)': `refs` name `čl. 13 tač. a` to `c`.
 - **'Ovog Zakona' in čl. 35 st. (2) and 88 st. (5)** is the wording of 16/18 and 2/21 (in force 13. 9. 2018 and 20. 2. 2021): the year may run from there. The five years of čl. 88 st. (1), 89 and 90 run from 18. 4. 2017.
 - **Leads** for MH-1668: `documentation/leads/mh-1648-weapons-public-order-zp-zzh.md`, "Noticed while extracting the ŽZH norms".
+
+## Salary base decisions and the police pay decree (MH-1862)
+
+Acts: `canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-9-23`, `canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-20-24`, `canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-za-izracun-bruto-place-11-25`, `canton-zapadnohercegovacki/uredba-o-placama-i-drugim-oblicima-naknada-policijskih-sluzbenika-zupanije-zapadnohercegovacke`
+
+- **One title, three acts**: the gazette number of the first publication ends the title and the slug. Together they cover 1. 2. 2023 to 31. 5. 2026 without a break.
+- **Item e) is the police**, though it says 'ostali uposlenici'; the bases are **gross**, the federal one is net. The norms give the last amount of an item; earlier ones are in `conditions` and `meta.json`.
+- **The decree's coefficients are its own** (policajac 3,8, generalni inspektor 10,0): compare base times coefficient, after contributions and tax.
+- **All four have ended for the police** on 1. 6. 2026. A finding on them is about pay of earlier months.
+- **Leads**: `documentation/leads/mh-1862-zzh-police-pay-base.md`.
