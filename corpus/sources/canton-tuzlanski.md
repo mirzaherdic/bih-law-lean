@@ -344,4 +344,4 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: the Ministry of Inter
 
 This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
 
-Amendment check: the registers of 2001 to 2025 and the issues to 14/26 (MH-741). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**
+Amendment check: the registers of 2001 to 2025 and the issues to 14/26 (MH-741). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. Norms of the weapons law: MH-1645; of the public order law: MH-1646.

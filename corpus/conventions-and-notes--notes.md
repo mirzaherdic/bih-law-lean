@@ -184,6 +184,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državnoj službi u Tuzlanskom kantonu (MH-932) | `notes/canton-tuzlanski.md` |
 | Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona (MH-980) | `notes/canton-tuzlanski.md` |
 | Zakon o visokom obrazovanju: final articles of 16/22 and the earlier čl. 62 and 28 (MH-735) | `notes/canton-tuzlanski.md` |
+| Zakon o oružju i municiji (MH-1645) | `notes/canton-tuzlanski.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |

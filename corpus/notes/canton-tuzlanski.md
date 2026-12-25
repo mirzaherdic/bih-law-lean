@@ -312,3 +312,19 @@ the Wayback Machine's capture 20240808043527 are identical).
   Whether 7/16 already said so was not read (its PDF gave no text with `pdf_text.py`).
 - **čl. 28 before 16/22** (21/21): '(1) Ako se na osnovu inspekcijskog nadzora utvrdi …'; '(2) Ako se uočeni nedostaci mogu
   otkloniti, Ministarstvo će ostaviti rok ne duži od šest mjeseci …'. čl. 26 is the same in 21/21 as now.
+
+## Zakon o oružju i municiji (MH-1645)
+
+Acts: `canton-tuzlanski/zakon-o-oruzju-i-municiji`
+
+- 703 norms on all 90 articles in force (3/25 with 10/26; čl. 27 is repealed). Nine lists (čl. 55 st. 3, 62, 64 st. 3, 70 st. 1, 71 st. 1, 2, 5, 6, 72 st. 2) are one norm that names every item, with a `covered` record.
+  Conventions: `corpus/conventions/weapons.md`.
+- **Dates.** 3/25: published 17. 2. 2025, in force 19. 3. 2025 (čl. 91, the thirtieth day, the day of publication not counted). 10/26: published 10. 7. 2026, in force 18. 7. 2026 (the eighth day). Both are reckoned.
+  So the periods of čl. 81 st. 3 (12 months, legalisation), 82 and 84 (one year) ended on 19. 3. 2026.
+- **Citing.** Čl. 7 numbers its sub-items under a letter: one norm each on `tač. a`, `b` or `c`, the item named in `action` ("category B item 9)"). Čl. 10 st. 2 item 'а)' and čl. 76 st. 1 item 'п)' are printed in
+  Cyrillic (10/26) and čl. 3 st. 1 'aa)' has two letters: no `tač.` form for the check, so they are norms on the paragraph; `refs` still writes `čl. 10 st. 2 tač. a`.
+- **Wrong references kept as printed**, said in `conditions`: čl. 77 st. 1 tač. d and e cite čl. 31 st. 4 and 5 (meant 32); čl. 82 st. 1 tač. f cites čl. 15 st. 3 (meant st. 4); čl. 73 st. 1 tač. c cites čl. 24 (registration),
+  not čl. 8 st. 5; čl. 73 st. 1 tač. h cites čl. 57 and 58 for deactivation, not čl. 61 and 62; čl. 30 st. 4 'članka 9. … ovog članka'; čl. 39 st. 5 'stavaka (1) i (2) ovog zakona'. `refs` names the provision meant too.
+- **Readings.** Čl. 10 st. 4 lets the approval be given from 18 but says that it 'ne uključuje kupnju i posjedovanje': kept in the condition, not resolved. Čl. 55 st. 4 joins its two grounds of refusal by 'i'. Čl. 6 st. 3 and 48 st. 7
+  ('neće se posebno obrazlagati') are a `prohibition` with those words in `conditions`: they could also be read as freeing the police from the duty.
+- **Leads**: `documentation/leads/mh-1645-weapons-tk.md` (for MH-1650).

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1645 · Norms of the Tuzlanski kanton weapons law (Zakon o oružju i municiji 3/25, 10/26): 703 norms on all 90 articles in force, every paragraph and list item linked or reviewed; notes, conventions and leads (documentation/leads/mh-1645-weapons-tk.md) for MH-1650
 - 2026-12-25 · MH-1661 · Norms of the state laws on animal welfare (25/09, 9/18; 312) and plant protection products (49/04; 370), every paragraph and item read; leads for MH-1664
 - 2026-12-25 · MH-1652 · Norms of the FBiH Zakon o zaštiti prirode (66/13, 10/25): 1259 norms on all 257 articles, nothing unread; leads for MH-1653 in documentation/leads/mh-1652-nature-protection.md
 - 2026-12-25 · MH-1654 · FBiH rulebook on the medical commissions for veterans (41/04) ingested as the text of 2004, 28 articles, 57 norms; its amendments (29/11, 63/15, 22/16, 44/18), the later rulebooks 62/23 and 21/24 and the Institute's 14/11 are known by title only

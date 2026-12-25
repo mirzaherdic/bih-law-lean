@@ -35,3 +35,15 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     per conduct, a misdemeanour one per item. An obligatory measure is an `obligation` of the court, one that 'može se izreći' a `permission`.
   - Value keys beside the general ones: `prison_max_years`, `ban_months`, `alcohol_over_g_kg`, `deadline_days_before` (counted back from the event), `deadline_date`, `waiting_months_min`, `residence_over_years`,
     `absence_months_over`, `count_over`, `retention_years`, `access_years_max`, `total_length_cm_max` / `_min` / `_under`, `barrel_length_cm_max`, `calibre_mm_min`, `rounds_max` / `_over`, `magazine_over`.
+
+- TK weapons law (MH-1645, the Zakon o oružju i municiji of Tuzlanski kanton 3/25, 10/26; Croatian with Cyrillic insertions) follows the MH-1644 rules, with the MH-1643 words for the bodies it shares with the USK law:
+  `competent police department (nadležna policijska uprava)`, which issues documents, decides on approvals and seizes; `competent police station (nadležna policijska stanica)`, which receives reports and handed-over weapons;
+  `Police Administration (Uprava policije)`, the body above them (keep the three apart); `director of the Police Administration (ravnatelj Uprave policije)`, `minister (…)`, `minister of health (…)`,
+  `commission (komisija prema pravilniku iz članka 9.)`, `supervision commission (komisija za nadzor)`, `arms dealer (trgovac oružjem)`, `broker (posrednik)`, `heir (nasljednik)`, `legal person or registered
+  natural person (…)`, `responsible person in the legal person (…)`.
+  - Terms: `approval to acquire and possess` (odobrenje za nabavljanje i posjedovanje), `approval to hold`, `approval to acquire for sale`, `weapon licence` (oružni list), `certificate of reporting`, `certificate for carrying` /
+    `for transferring` (potvrda za nošenje / prenošenje), `permit to carry` (dozvola za nošenje), `essential part` (bitan dio), `deactivation` (onesposobljavanje), `alteration` (prepravljanje), `cold weapon` (hladno oružje).
+  - 'Zahtjev će se odbiti', 'odobrenje će se ukinuti' and 'oduzet će se' are an `obligation` of the body competent for the approval, with "the text names no actor". A criminal offence has one norm per conduct, a misdemeanour one per item
+    (cold weapons: carrying apart).
+  - Value keys beside those above: `prison_min_months`, `ban_months`, `age_under`, `age_until`, `absence_months_over`, `count_over`, `rounds_over` / `_under_centre_fire`, `magazine_over`, `voltage_v_above` / `_under`,
+    `document_age_days_max` / `_months_max`, `membership_months_min`, `retention_years`, `period_days` / `_months` / `_years` with `period_from`, `deadline_hours`, `times_per_year`, `validity` ("permanent").
