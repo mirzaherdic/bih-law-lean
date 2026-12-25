@@ -20,8 +20,8 @@ Modelling choices.
 * Situation: a post in a court of the canton is vacant (which court; a judge's post or the president's). Conduct: the body that chooses
   who fills it ('bira'; 'odabira, imenuje').
 * **'Sukladno zakonu' in čl. 54** governs how the court elects, not who elects: the subject is 'Županijski sud'. It is no clause by which
-  čl. 54 gives way to a law that names another elector ('ako zakonom nije drukčije određeno'), so no `yields`. The laws on the
-  courts and on the Council are not in the corpus.
+  čl. 54 gives way to a law that names another elector ('ako zakonom nije drukčije određeno'), so no `yields`. The state law on
+  the Council, read in MH-1430, gives the court no vote (čl. 17 tač. 1, 18 tač. f, 27 st. 2, 36).
 * **Čl. 54 against čl. 74, inside the canton's Constitution.** One consolidated act, so *posterior* does not order them
   (`docs/method/formalizing.md`; the question open since BIH-0029). Čl. 74 speaks of every judge and president of both kinds of
   court, čl. 54 of one post, so the framework settles the pair for čl. 54 as the special rule (`settled_within_canton`). That formal

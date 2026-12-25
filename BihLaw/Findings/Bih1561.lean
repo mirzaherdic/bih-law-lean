@@ -24,8 +24,8 @@ Modelling choices.
     step as in BIH-0840.
   - If the clause only stops the federal ban short, the federal Constitution has no norm on the case to collide with the cantonal
     ban, and leaving the pay alone honours both (`no_collision_prohibition_only`).
-* **'U skladu sa zakonom'** is a condition of the permission (`underLaw`). The law on the Council is not in the corpus, so whether it
-  provides such a measure was not read: the witness is a case in which it does.
+* **'U skladu sa zakonom'** is a condition of the permission (`underLaw`). The law on the Council, read in MH-1430,
+  provides such a measure: a cut of up to 50% for up to a year (Službeni glasnik BiH 25/04 to 50/24, čl. 58 st. 1 tač. c).
 * **What the cantonal ban covers.** It has no exception and names none; every reduction during service is under it. Read as aimed
   at general cuts only, not at sanctions, it does not reach the case (`no_collision_if_general_cuts_only`).
 * Two legal orders, neither text yields to the other (`unsettled_of_order_ne`). That the federal Constitution is higher names the

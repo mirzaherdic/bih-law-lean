@@ -158,7 +158,8 @@ Acts: `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke`, `canton-z
   is not exact (XXXIV, XXXV, XXXVI with XLV, XLII, LII) are in `meta.json`. Check them before a finding rests on čl. 43, 61, 63, 67 or 69.
 - **Constitution, immunity** (MH-1706). Čl. 25 st. 2 (no arrest or detention of a deputy without the Assembly's approval) collides with the federal ZKP: BIH-2286, proved, the pair of HNK's
   BIH-1861. Čl. 44 gives the Government immunity from civil liability only, as the federal law on immunity 19/03 čl. 3 st. 2.
-- **Constitution, languages.** Čl. 10: Croatian and Bosniak are official, with the Latin script; no amendment touched it.
+- **Constitution, languages.** Čl. 10: Croatian and Bosniak are official, with the Latin script; no amendment touched it. St. 1 is not applied since
+  18. 7. 2018 (Constitutional Court of FBiH, U-48/17; `meta.json`): čl. I.6 of the FBiH Constitution applies.
 - **Constitution, dead text.** The office of župan went in 2003 (Amendment XXIX), but čl. 81 still speaks of it. Čl. 83 and 78 are transitional.
   Čl. 74 names the Federation's High Judicial and Prosecutorial Council.
 - **Appointments law.** It is the FBiH law of 2003 adapted, with 17/20 applied. Čl. 18 ends the application of the FBiH law in the canton. Since

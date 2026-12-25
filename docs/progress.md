@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1430 · Cross-check: BIH-1559, 1560, 1561 certified (judges' dismissal, court president, disciplinary pay cut in Zapadnohercegovački kanton; the state law on the Council read); BIH-1557, 1558 stay rejected (čl. 10 st. 1 not applied since U-48/17), no second module
 - 2026-12-25 · MH-1429 · FBiH budget law batch: BIH-1986, 1987, 1988 proved (await the cross-check); BIH-1985, 1989, 1990 rejected with a theorem
 - 2026-12-25 · MH-1426 · Cross-check of BIH-1549 (municipal attorneys' coefficients, Županija Posavska): not certified, stays a candidate; the second module proves the conflict only if the attorney's office is a municipal body of authority, which the text leaves open (open term added; follow-up filed)
 - 2026-12-25 · MH-1761 · RS citizenship law (59/14, 159 norms) and the dual citizenship treaties with Yugoslavia/Serbia, Sweden and Croatia (73 norms) ingested; BIH-2325, 2328, 2330, 2331, 2338 reread and kept; 2 candidates added (BIH-2340, 2341: emigrants and spouses tied to RS)
