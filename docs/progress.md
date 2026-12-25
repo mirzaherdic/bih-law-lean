@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1856 · FBiH Zakon o deviznom poslovanju (47/10 with 35/26 applied, 102 edits) ingested: 74 articles, no linter entry; no article prescribes a copy of a travel document, so BIH-1732 keeps its conflict (explanation updated); follow-ups MH-1869 (norms), MH-1870 (implementing acts 91/26, 56/10)
 - 2026-12-25 · MH-1539 · FBiH law on material support to families with children (52/22, 58/24) searched within itself and against the inspections, misdemeanour, administrative procedure and family laws: 4 candidates (BIH-2506 to 2509); the other leads of MH-1537 dismissed with reasons
 - 2026-12-25 · MH-1861 · Norms of the budget execution laws of the Bosansko-podrinjski kanton for 2024 to 2026 complete (758 new); compared with the FBiH budgets, debt and courts laws; 7 candidates (BIH-2499 to 2505)
 - 2026-12-25 · MH-1541 · Cross-check: BIH-1747, BIH-1749 and BIH-1750 certified; the law on the contribution system (42/09), now in the corpus, confirms who keeps the record in BIH-1750

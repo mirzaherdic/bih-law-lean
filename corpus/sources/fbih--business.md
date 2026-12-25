@@ -57,3 +57,19 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 Part 3 (MH-322, 2026-12-15): the FBiH capital decision 98/23 (with its Ispravka 13/24) and large exposures decision 98/25, same recipe; act lists re-read with `gazette_toc.py --gazette fbih --from 2023 --to 2026 --match "IZRACUNAVANJU KAPITALA" --match "VELIKIM IZLOZENOSTIMA" --match Ispravka` (no amendment of either). New hooks in `banking_bylaws.py`: `subtitles` (unnumbered sub-titles in capitals under a numbered part, into `section`), `split_before` (list items the text layer runs into the line above), `annexes` (annexes after the signature kept as entries, `Prilog I`), and `replace_lines` with `after` (the replaced lines start after an anchor line, for formulas whose first line is a stray glyph) and `at_count`; the tables and formulas of the capital decision are in `scripts/corpus/fbih_capital.py`. Renderings: pdf.js 4 in node with `@napi-rs/canvas` (no browser), `standardFontDataUrl` given as a file path, not a URL, or the PDF's non-embedded Times glyphs are dropped.
 
 Part 5 (MH-324, 2026-12-16): the FBiH decision on consents for supervisory and management board members (90/17), same recipe (`fbih-board-consents`). Act lists re-read with `gazette_toc.py --gazette fbih --from 2017 --to 2026 --match "SAGLASNOSTI ZA IZBOR" --match "CLANOVA NADZORNOG ODBORA I UPRAVE" --match "AGENCIJ\w* ZA BANKARSTVO"` (issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive): 90/17 and no amendment; the Agency's page lists the same. Tooling: `numbered_twice` (an article number printed twice, kept as published; the rest of the sequence still checked) and `merged_titles` keys 'čl. 10#2' (the second article of that number). On the runner, /tmp is a tmpfs with a per-user quota that earlier sessions' caches had filled; the gazette cache went to ~/.cache instead.
+
+## Foreign exchange law (MH-1856)
+
+`corpus/fbih/zakon-o-deviznom-poslovanju`, built by `scripts/corpus/fbih_foreign_exchange.py`. Read on 2026-12-25.
+
+| Gazette | Source | SHA-256 | Use |
+|---|---|---|---|
+| 47/10 (4. 8. 2010) | Tax Administration of FBiH, retyped PDF: `https://www.pufbih.ba/v1/public/upload/zakoni/07a49-zakon-o-deviznom-poslovanju-sl.nov.br.47-10.pdf` (found in `https://pufbih.ba/api/regulations/public/all`) | `9d1d9cc536c60d4457bc034f8088ee6a6330d54581acb446ff3c4b25e4dbd527` | the base text |
+| 35/26 (13. 5. 2026) | Parliament of FBiH, the law as adopted: `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Devizno_poslovanje_bos.pdf` | `fcb96ed7e28c2b0d413defc12c9e43392b82b66c10cd928569fd238a073f5bb7` | applied, 102 edits; in force from 21. 5. 2026 |
+| to 35/26 | a law office's unofficial consolidation: `https://advokat-prnjavorac.com:8443/zakoni/Zakon_o_deviznom_poslovanju_FBiH.pdf` | `a40bc57a269f2d784c23fd84d72ba883c5790c1a4544d8db71425745a74f902c` | compared only: the same words in every article |
+
+- **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py --match DEVIZN`, up to 100/26): 35/26 is the only amending law. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Not read**: the gazette pages of either law. The Government's register answers with a page that asks for a browser, and the Internet Archive was offline on that day.
+- **Implementing acts seen in the lists, not ingested**: the Government's Uredba o provođenju pojedinih odredbi Zakona o deviznom poslovanju 91/26 (18. 11. 2026), which came with the end of the decision on accounts abroad 58/10, 73/22; the
+  Ministry of Finance's Pravilnik o postupku otvaranja i vođenja deviznih računa i deviznih štednih uloga rezidenata u banci 56/10.
+- **Repealed predecessors, not ingested**: 35/98; Zakon o kreditnim poslovima sa inostranstvom, Službeni list RBiH 2/92, 13/94.

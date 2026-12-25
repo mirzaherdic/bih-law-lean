@@ -22,7 +22,8 @@ asks, with no exception for entity bodies. A rule that a document must be delive
 identification document, and every FBiH law that names a travel document. The FBiH Zakon o Poreznoj upravi lets the Administration
 ask for documents to be produced (čl. 7, 8, 14), leaves the application form to a bylaw (čl. 16 st. 2) and names no travel document; the rulebook rests on
 its general clause (čl. 95 st. 1). The laws on income and profit tax name none either. The state law on money laundering (čl. 15 st. 14) has obliged entities copy their clients'
-documents, here the bank, not the Tax Administration. The FBiH law on foreign exchange is not in the corpus.
+documents, here the bank, not the Tax Administration. The FBiH law on foreign exchange (47/10, 35/26;
+read in MH-1856) names no copy of a document: the bank establishes the client's identity (čl. 33 st. 1).
 
 **The way out.** The state law governs the travel documents it regulates. A citizen who also holds a foreign one can deliver a copy
 of that (`apart_with_foreign_document`); the witness has none. For foreigners nothing collides (`apart_for_foreigner`).

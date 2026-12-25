@@ -256,3 +256,4 @@ Every section of the source records in this directory and the files that hold it
 | Kanton 10: police pay base 2025 and 2026, not found (MH-1853) | `canton-10` |
 | Kanton Sarajevo: police pay base 2024 to 2026, not found (MH-1853) | `canton-sarajevo` |
 | ŽZH: police pay base 2024 and 2025, not found (MH-1853) | `canton-zapadnohercegovacki` |
+| Foreign exchange law (MH-1856) | `fbih--business` |
