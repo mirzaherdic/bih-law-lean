@@ -16,6 +16,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection is below).
 `corpus/notes/fbih--courts.md`: the courts, the Constitutional Court's procedure, the Federal Attorney's Office.
 `corpus/notes/fbih--civil-protection.md`: fire protection and firefighting.
+`corpus/notes/fbih--foreign-exchange.md`: implementing acts of the law on foreign exchange (the law itself: finance).
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 
