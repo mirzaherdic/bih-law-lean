@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1994 · FBiH Zakon o obligacionim odnosima ingested as an excerpt: 397 articles of the general part (čl. 1-453), complete for securities (čl. 234-261), from a Serbian Government body's copy of the SFRJ law with 29/03 applied; articles SRJ 31/93 or the RBiH acts reworded are left out and listed; new legal domain 'Contracts and obligations'. Filed MH-2009 (second part), MH-2010 (norms)
 - 2026-12-25 · MH-1664 · State laws on animal welfare, veterinary matters, plant health and plant protection products searched within themselves, against each other and against FBiH law; 35 candidates (BIH-2844 to 2878), 8 certify batches
 - 2026-12-25 · MH-1656 · Searched the FBiH laws on demobilised veterans (54/19) and on the control of legality (82/09): 8 candidates (BIH-2816 to BIH-2823), leads of MH-1609 settled in documentation/leads/mh-1656-veterans-laws.md; schedule fbih-zdb-31; filed MH-2002 (certify).
 - 2026-12-25 · MH-1650 · Weapons laws of USK, ZDK and TK searched within themselves and against FBiH law: 15 candidates (BIH-2776 to 2790: hand-in without prosecution, penalty bands beside KZ čl. 371, a weapon in two categories, double fines, a dead rule); certify issues MH-1985, MH-1986, MH-1987, MH-1988

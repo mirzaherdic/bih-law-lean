@@ -174,3 +174,21 @@ Read on 2026-12-25 to find whether a bill of exchange (mjenica) and a cheque (č
 - Leads only, not official: `https://pravnapomoc.upfbih.ba/udocs/Zakon20o20obligacionim20odnosima20FBiH.pdf` (its part on securities is čl. 234 to 261); the Kanton Sarajevo government's `propisi.ks.gov.ba` file is a copyrighted author's
   consolidation, 404 now, and cut at čl. 178 in the Wayback Machine.
 - 62/06 lists a decision approving the transfer of the competence for a law on obligations to BiH; no state law was found in the lists read.
+
+## Law on obligations (MH-1994)
+
+Read on 2026-12-25; built by `scripts/corpus/fbih_obligations.py`. No text of the law published by a body of BiH was found.
+
+| Text | Source | SHA-256 | Use |
+|---|---|---|---|
+| SFRJ law with SRJ 31/93, ekavian | Anti-Corruption Council of the Government of Serbia: `http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf` | `6bb8b53ddf74b3c6e8cb865c7297ca8c8dc43c022276e2f5c33f45c44b1ee635` | **the base text**, without the articles 31/93 or RBiH acts reworded |
+| 29/03 (30. 6. 2003) | the Government of FBiH's old page: `http://web.archive.org/web/20041127212452id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2003/zakoni/25bos.htm` | `2b12e99f5d7e282c16a2b6dfa0077340ca29ee4b61d581e3784184e76905af92` | applied: čl. 437 st. 2, 3 |
+| 42/11 (13. 7. 2011) | the Parliament of FBiH, as adopted: `https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20izmjeni%20Zakona%20o%20obligacionim%20odnosima.pdf` | `902a786c85a0ab1f367d5fec86ea97807c00730ad20c703b6a7f288de1ef3d8b` | čl. 374: nothing left to delete |
+| to 42/11, ijekavian, unofficial | `https://pravnapomoc.upfbih.ba/udocs/Zakon20o20obligacionim20odnosima20FBiH.pdf` | `3237244d87dfc46ba0b5e3865355bf90b6a353e7588fd19107aa19d97aa653db` | compared only |
+| to 13/94 and RS 3/96, annotated by a lawyer | `https://advokat-prnjavorac.com/zakoni/Zakon-o-obligacionim-odnosima-FBiH-RS.pdf` | `a0b87996d8d12776702305dc83462a9a61df69542ee555325e4737946d7d5c3d` | compared only: its notes name the articles RBiH 2/92 and 13/93 and RS 17/93 changed; the annexes it announces with those texts are not in the file |
+
+- **Not this law**: the PDF of the Government of Montenegro (`https://wapi.gov.me/download/180fb1a1-08a9-4950-975b-bf1a8e654851?version=1.0`) is Montenegro's own law of 2008 (47/08); the one on `md.rks-gov.net` is Kosovo's of 2012.
+- **Serbia's legal information system** (`pravno-informacioni-sistem.rs/eli/rep/slsfrj/skupstina/zakon/1978/29/1/reg`) has the law with its gazette history, but only through JavaScript, and it stopped answering after some scripted
+  requests; not tried further. Its search listing names SRJ 31/93 and RS 18/2020 too. `ujn.gov.rs` has a DOCX behind a browser check.
+- **Not found**: a scan of Službeni list SFRJ 29/78 (HathiTrust and Google Books: search only) and the texts of Službeni list RBiH 2/92, 13/93, 13/94.
+- **Amendment check**: the act lists of Službene novine FBiH 1996 to 100/26, read for MH-1964, show only 29/03 and 42/11; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.

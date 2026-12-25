@@ -6,6 +6,7 @@ Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
+`corpus/notes/fbih--obligations.md`: the law on obligations (contracts, damage, securities).
 `corpus/notes/fbih--criminal-procedure.md`: criminal procedure, children and juveniles in it.
 `corpus/notes/fbih--criminal-law.md`: criminal code, execution of sanctions, misdemeanours.
 `corpus/notes/fbih--environment.md`: environmental protection, waste, water, air, noise, hunting, freshwater fishing.

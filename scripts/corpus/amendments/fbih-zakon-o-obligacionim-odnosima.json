@@ -1,0 +1,23 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "29/03 čl. 1",
+  "article": "čl. 437",
+  "paragraph": 2,
+  "expect": "(2) Ipak, ustupilac može predati",
+  "text": "(2) Pretpostavlja se da su dospjele, a neisplaćene kamate ustupljene sa glavnim potraživanjem."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/03 čl. 1",
+  "article": "čl. 437",
+  "paragraph": 3,
+  "expect": "(3) Pretpostavlja se da su dospele",
+  "text": "(3) Svako ažuriranje javnih registara zbog prijenosa potraživanja i njegovih sporednih prava je odgovornost primaoca ukoliko nije drukčije određeno ugovorom o ustupanju."
+ },
+ {
+  "op": "absent",
+  "by": "42/11 čl. 1",
+  "pattern": "(?i)društvenih pravnih lica"
+ }
+]

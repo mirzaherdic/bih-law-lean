@@ -1,0 +1,215 @@
+{
+  "title": "Zakon o obligacionim odnosima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+  "source_urls": [
+    "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+    "http://web.archive.org/web/20041127212452id_/http://fbihvlada.gov.ba:80/bosanski/zakoni/2003/zakoni/25bos.htm",
+    "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20izmjeni%20Zakona%20o%20obligacionim%20odnosima.pdf"
+  ],
+  "fetched_at": "2026-12-25T18:13:39Z",
+  "consolidated": false,
+  "articles": 397,
+  "notes": [
+    "Zakon o obligacionim odnosima, Službeni list SFRJ 29/78 (26. 5. 1978), 39/85, 45/89 (decision of the Constitutional Court of Yugoslavia: čl. 24), 57/89; taken over as a law of RBiH by Službeni list RBiH 2/92, 13/93, 13/94; amended in the Federation by 29/03 (30. 6. 2003) and 42/11 (13. 7. 2011).",
+    "Text: not a gazette page and not a text of a BiH body, none was found. The base is the PDF of the Serbian Government's Anti-Corruption Council, the SFRJ law in its ekavian edition ('hartija od vrednosti', 'poverilac'), as amended to 57/89 and by SRJ 31/93, which never applied in BiH. The texts used in BiH are ijekavian: quote this text as it is and say so; a finding that turns on one word needs the gazette.",
+    "Left out (meta.json 'excerpt'): the articles 31/93 or the RBiH acts reworded. They were found by comparing the text word by word with an unofficial consolidated text of the FBiH law (pravnapomoc.upfbih.ba, to 42/11) and with the notes of a lawyer's annotated edition, which name the articles changed by the RBiH acts and by the RS law 17/93 (which made the same changes as 31/93). Both were used for comparison only; no wording was taken from them. Do not record a defect ('no rule on …') or a broken reference from a missing article.",
+    "What the comparison texts say of the left-out articles (leads, not a source): RBiH 2/92 changed čl. 1, 2, 10, 25, 49, 51, 55, 75, 84, 98, 103, 104, 144, 155, 170, 184 and others and suspended čl. 3-9, 13 st. 2, 14, 23 and 118-120; 13/93 put those back from 7. 6. 1993. The general limitation period of čl. 371 is five years in the Federation; the Serbian copy has the ten years of 31/93. What 13/94 changed is not known. The texts of RBiH 2/92, 13/93 and 13/94 were not found.",
+    "Čl. 25 is kept although 2/92 changed it: the two comparison texts, which include that change, have the same words as this text.",
+    "Čl. 233 is left out for another reason: the Serbian copy has a clause (an undertaking with no time limit ends a year after the notice) that both comparison texts lack, and nothing found shows which is the SFRJ text. Čl. 80, 142, 277 and 289 are left out because one word or phrase differs or was changed by the RS law 17/93.",
+    "Differences left in ingested articles are of dialect, spelling or typing in one of the copies, or synonyms (čl. 32, 45, 67, 188 'docnije' / 'kasnije'; čl. 43 'zadocnelo' / 'zakašnjelo'; čl. 263 'zakasnio' / 'zadocnio'; čl. 310 'priznati' / 'primiti'; čl. 297 'osporavati' / 'osporiti'). In čl. 410 st. 2 the comparison text says 'ne odgovara' where this text has 'odgovara', which the sentence requires. Čl. 234-261 (hartije od vrednosti) differ only in spelling and typing. fbih_obligations.py --compare prints the list.",
+    "Title of the first part: this copy prints 'OPŠTI DEO', the comparison texts 'OSNOVI OBLIGACIONIH ODNOSA (OPŠTI DIO)'; 'part' keeps 'Deo prvi' alone. The PDF's fonts map č, đ and ž wrongly ('ĉ', 'Ċ', 'ţ'); corrected.",
+    "42/11 deletes 'društvenih' in čl. 374 st. 1 ('društvenih pravnih lica'); 31/93 had deleted the same word in this copy, so there is nothing left to change (checked). 29/03 replaced čl. 437 st. 2 and 3 (its words are ijekavian).",
+    "Edits (amend.py, scripts/corpus/amendments/fbih-zakon-o-obligacionim-odnosima.json; the inserted text was found in the amending act): 29/03 čl. 1: replace_paragraph čl. 437; 29/03 čl. 1: replace_paragraph čl. 437; 42/11 čl. 1: absent."
+  ],
+  "excerpt": {
+    "chapters": [
+      "Deo prvi / Glava I - OSNOVNA NAČELA",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 1 Zaključenje ugovora",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 2 Zastupanje",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 3 Tumačenje ugovora",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 4 Nevažnost ugovora",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 5 Dvostrani ugovori",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 1 - UGOVOR / Odsek 6 Opšta dejstva ugovora",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 1 Opšta načela",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 2 Odgovornost po osnovu krivice",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 3 Odgovornost za drugog",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 4 Odgovornost preduzeća i drugih pravnih lica prema trećem",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 5 Odgovornost za štetu od opasne stvari ili opasne delatnosti",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 6 Posebni slučajevi odgovornosti",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 7 Naknada",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 8 Odgovornost više lica za istu štetu",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 2 - PROUZROKOVANJE ŠTETE / Odsek 9 Pravo oštećenika posle zastarelosti prava da zahteva naknadu",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 3 - STICANJE BEZ OSNOVA / Odsek 2 Pravila vraćanja",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 4 - POSLOVODSTVO BEZ NALOGA / Odsek 2 Obaveze i prava poslovođe bez naloga",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 4 - POSLOVODSTVO BEZ NALOGA / Odsek 3 Vršenje tuđih poslova protiv zabrane",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 4 - POSLOVODSTVO BEZ NALOGA / Odsek 4 Nepravo poslovodstvo",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 4 - POSLOVODSTVO BEZ NALOGA / Odsek 5 Odobrenje",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 5 - JEDNOSTRANA IZJAVA VOLJE / Odsek 1 Javno obećanje nagrade",
+      "Deo prvi / Glava II - NASTANAK OBAVEZA / Odeljak 5 - JEDNOSTRANA IZJAVA VOLJE / Odsek 2 Hartije od vrednosti",
+      "Deo prvi / Glava III - DEJSTVA OBAVEZA / Odeljak 1 - POVERIOČEVA PRAVA I DUŽNIKOVE OBAVEZE / Odsek 1 Pravo na naknadu štete",
+      "Deo prvi / Glava III - DEJSTVA OBAVEZA / Odeljak 1 - POVERIOČEVA PRAVA I DUŽNIKOVE OBAVEZE / Odsek 2 Pobijanje dužnikovih pravnih radnji",
+      "Deo prvi / Glava III - DEJSTVA OBAVEZA / Odeljak 1 - POVERIOČEVA PRAVA I DUŽNIKOVE OBAVEZE / Odsek 3 Pravo zadržavanja",
+      "Deo prvi / Glava III - DEJSTVA OBAVEZA / Odeljak 2 - POVERIOČEVA PRAVA U NEKIM POSEBNIM SLUČAJEVIMA",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 1 - OPŠTE PRAVILO",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 2 - ISPUNJENJE / Odsek 1 Opšta pravila o ispunjenju",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 2 - ISPUNJENJE / Odsek 2 Docnja",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 2 - ISPUNJENJE / Odsek 3 Polaganje i prodaja dugovane stvari",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 1 Prebijanje (kompenzacija)",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 2 Otpuštanje duga",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 3 Prenov (novacija)",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 4 Sjedinjenje (konfuzija)",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 5 Nemogućnost ispunjenja",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 6 Protek vremena, otkaz",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 3 - OSTALI NAČINI PRESTANKA OBAVEZA / Odsek 7 Smrt",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 4 - ZASTARELOST / Odsek 1 Opšte odredbe",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 4 - ZASTARELOST / Odsek 2 Vreme potrebno za zastarelost",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 4 - ZASTARELOST / Odsek 3 Zastoj zastarevanja",
+      "Deo prvi / Glava IV - PRESTANAK OBAVEZA / Odeljak 4 - ZASTARELOST / Odsek 4 Prekid zastarevanja",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 1 - NOVČANE OBAVEZE / Odsek 1 Opšte odredbe",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 1 - NOVČANE OBAVEZE / Odsek 2 Ugovorna kamata",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 2 - OBAVEZE SA VIŠE PREDMETA / Odsek 1 Alternativne obaveze",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 2 - OBAVEZE SA VIŠE PREDMETA / Odsek 2 Fakultativne obaveze i fakultativna potraživanja",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 3 - OBAVEZE SA VIŠE DUŽNIKA ILI POVERILACA / Odsek 1 Deljive obaveze",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 3 - OBAVEZE SA VIŠE DUŽNIKA ILI POVERILACA / Odsek 2 Solidarne obaveze",
+      "Deo prvi / Glava V - RAZNE VRSTE OBAVEZA / Odeljak 3 - OBAVEZE SA VIŠE DUŽNIKA ILI POVERILACA / Odsek 3 Nedeljive obaveze",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 1 - USTUPANJA POTRAŽIVANJA UGOVOROM (CESIJA) / Odsek 1 Opšte odredbe",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 1 - USTUPANJA POTRAŽIVANJA UGOVOROM (CESIJA) / Odsek 2 Odnos prijemnika i dužnika",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 1 - USTUPANJA POTRAŽIVANJA UGOVOROM (CESIJA) / Odsek 3 Odnos ustupioca i prijemnika",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 1 - USTUPANJA POTRAŽIVANJA UGOVOROM (CESIJA) / Odsek 4 Posebni slučajevi ustupanja potraživanja",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 2 - PROMENA DUŽNIKA / Odsek 1 Preuzimanje duga",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 2 - PROMENA DUŽNIKA / Odsek 2 Pristupanje dugu",
+      "Deo prvi / Glava VI - PROMENA POVERIOCA ILI DUŽNIKA / Odeljak 2 - PROMENA DUŽNIKA / Odsek 3 Preuzimanje ispunjenja"
+    ],
+    "left_out": [
+      [
+        1,
+        15
+      ],
+      [
+        17,
+        22
+      ],
+      [
+        49,
+        49
+      ],
+      [
+        51,
+        51
+      ],
+      [
+        55,
+        55
+      ],
+      [
+        75,
+        75
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        84,
+        84
+      ],
+      [
+        95,
+        95
+      ],
+      [
+        97,
+        98
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        118,
+        120
+      ],
+      [
+        140,
+        140
+      ],
+      [
+        142,
+        144
+      ],
+      [
+        155,
+        155
+      ],
+      [
+        170,
+        171
+      ],
+      [
+        174,
+        174
+      ],
+      [
+        180,
+        180
+      ],
+      [
+        184,
+        184
+      ],
+      [
+        210,
+        210
+      ],
+      [
+        220,
+        220
+      ],
+      [
+        233,
+        233
+      ],
+      [
+        277,
+        277
+      ],
+      [
+        289,
+        289
+      ],
+      [
+        319,
+        319
+      ],
+      [
+        371,
+        371
+      ],
+      [
+        395,
+        396
+      ],
+      [
+        399,
+        399
+      ],
+      [
+        452,
+        452
+      ],
+      [
+        454,
+        1109
+      ]
+    ],
+    "note": "Only the general part (čl. 1-453), without the articles whose text in force in the Federation no official copy found gives: SRJ 31/93 or the RBiH acts reworded them. A missing article here is a gap of the sources, never of the law. The second part (čl. 454-1109) is not ingested yet."
+  },
+  "repealed": {
+    "čl. 24": {
+      "by": "Odluka Ustavnog suda Jugoslavije, Službeni list SFRJ 45/89",
+      "footnote": "(Prestao da važi na osnovu odluke USJ)"
+    }
+  }
+}
