@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1606 · FBiH law on juveniles in criminal proceedings: BIH-2154 (dead rule), 2155 (definition defect), 2156, 2157, 2158 (conflicts) proved in Lean once; cross-check filed
 - 2026-12-25 · MH-1604 · BIH-2166, 2167 (impossible duties: single sentence for joined offences), 2168 (fines of legal persons, čl. 148 vs 136) and 2169 (dead ban on an admonition) of the FBiH Krivični zakon proved; cross-check filed
 - 2026-12-25 · MH-1601 · BIH-2179, 2188, 2191, 2195, 2209 proved (person once sentenced to prison barred from the police for good, BPK, Posavina, KS, SBK, ŽZH, vs FBiH Krivični zakon čl. 119, 121); await the cross-check. In three cantons a sentence of three months is also a security obstacle, so the witness there is a two-month sentence
 - 2026-12-25 · MH-1600 · BIH-2178, 2201, 2189, 2205 and 2216 proved (higher education bars in BPK, TK, KS, USK and the USK teachers' licence vs the FBiH Krivični zakon); cross-check filed

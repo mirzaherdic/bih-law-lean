@@ -22,7 +22,7 @@
       "gazette": "Službene novine Federacije BiH 7/14, 74/20",
       "article": "čl. 40 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
-      "quote": "Posebne obaveze iz člana 35. stav (2) tač. od c) do j) ovog zakona traju koliko i izrečena mjera pojačanog nadzora"
+      "quote": "Posebne obaveze iz člana 35. stav (2) tač. od c) do j) ovog zakona traju koliko i izrečena mjera pojačanog nadzora, s tim da sud može u tom vremenu izmijeniti ili obustaviti obaveze koje je izrekao"
     },
     {
       "jurisdiction": "fbih",
@@ -34,7 +34,11 @@
       "quote": "Ova mjera može trajati najkraće šest mjeseci a najduže dvije godine"
     }
   ],
-  "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the social-care authority lasts one year, with the obligation of čl. 35 st. 2 d) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names items c) to j), so also d), and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Priority: one act; čl. 35 st. 5 is special by the kind of obligation (d alone, with or without supervision), čl. 40 st. 2 by the combination with supervision (items c to j), so neither is the narrower one. (The general limit of one year, čl. 35 st. 4, is different: čl. 40 st. 2 is strictly narrower than it and settles that pair.) Doubts: (1) čl. 40 st. 2 lets the court change or stop the obligations meanwhile, so it can end the work after six months and so meet both in the result; the decision imposing it still has to state one length or the other; (2) čl. 35 st. 5 may be read as a limit inherent in the obligation, which čl. 40 st. 2 takes over with it: 'iz člana 35.'. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
+  "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the social-care authority lasts one year, with the obligation of čl. 35 st. 2 d) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names items c) to j), so also d), and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Priority: one act; čl. 35 st. 5 is special by the kind of obligation (d alone, with or without supervision), čl. 40 st. 2 by the combination with supervision (items c to j), so neither is the narrower one. (The general limit of one year, čl. 35 st. 4, is different: čl. 40 st. 2 is strictly narrower than it and settles that pair.) Doubts: (1) čl. 40 st. 2 lets the court change or stop the obligations meanwhile, so it can end the work after six months and so meet both in the result; the decision imposing it still has to state one length or the other; (2) čl. 35 st. 5 may be read as a limit inherent in the obligation, which čl. 40 st. 2 takes over with it: 'iz člana 35.'. Proved in Lean in MH-1606 (Bih2157.conflict) for the seventh month of a year's supervision, the court not having stopped the obligation: čl. 35 st. 5 has it run out, čl. 40 st. 2 has it go on. The court's power to change or stop it is written as an exception to čl. 40 st. 2; once used, nothing collides (no_collision_once_stopped). So the court can avoid the conflict but, the power being a 'može', need not. Text: the Government register's copy of 7/14 (compared with the Parliament's PDF in MH-1297), not a gazette page. Found in MH-1301 (documentation/leads/mh-1301-juvenile-law.md).",
   "found_in": "MH-1301",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2157",
+    "theorem": "BihLaw.Findings.Bih2157.conflict"
+  }
 }
