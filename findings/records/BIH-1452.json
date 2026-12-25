@@ -3,7 +3,7 @@
   "title": "Administrative organisations in municipalities: only in municipalities with at least 50,000 inhabitants (FBiH Zakon o organizaciji organa uprave čl. 34 st. 2) vs exceptionally in any city or municipality, 'prvenstveno u većim općinama' (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 33 st. 2)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,24 @@
       "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
     }
   ],
-  "explanation": "Found in MH-995, proved in MH-1043. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need, and suitable tasks its services cannot do, founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The federal exception is exhaustive: by rule administrative organisations exist at the federal and cantonal level, and municipalities come in only 'izuzetno', named with their least size. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, which gives them precedence and does not shut smaller ones out. Whom the threshold binds: in 'općini i gradu - općinama sa najmanje 50.000 stanovnika' it is tied to 'općinama', so it binds municipalities on every reading; whether cities are bound too is left open, and the proof claims nothing for them. Doubts: the federal čl. 49 st. 3 allows municipal organisations 'samo izuzetno' without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. The later FBiH Zakon o principima lokalne samouprave (49/06, 51/09) counts organising an efficient local administration among a municipality's own competences (čl. 8 st. 3), which federal law may limit (čl. 8 st. 2); it says nothing on administrative organisations. No population figure for the canton's municipalities was read. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "explanation": "Found in MH-995, proved in MH-1043. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need, and suitable tasks its services cannot do, founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The federal exception is exhaustive: by rule administrative organisations exist at the federal and cantonal level, and municipalities come in only 'izuzetno', named with their least size. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, which gives them precedence and does not shut smaller ones out. Whom the threshold binds: in 'općini i gradu - općinama sa najmanje 50.000 stanovnika' it is tied to 'općinama', so it binds municipalities on every reading; whether cities are bound too is left open, and the proof claims nothing for them. Doubts: the federal čl. 49 st. 3 allows municipal organisations 'samo izuzetno' without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. The later FBiH Zakon o principima lokalne samouprave (49/06, 51/09) counts organising an efficient local administration among a municipality's own competences (čl. 8 st. 3), which federal law may limit (čl. 8 st. 2); it says nothing on administrative organisations. No population figure for the canton's municipalities was read. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Priority: two legal orders, so specialis and posterior do not order the norms. Cross-check (MH-1353, BihLaw.Findings.Bih1452CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written, built and committed from the claim and the articles before the first module and this explanation were opened. Both read the federal exception as exhaustive, bind only municipalities by the threshold, take 'prvenstveno' as a preference that excludes nobody, and require suitable tasks that the municipal body cannot do. Differences: (1) The first module wrote 'stvarna potreba' as a Bool; it is an open term, as in the second, and is now one in both (open_terms), so the conflict holds where the founding organ finds the need real. (2) The cantonal norm of the first covers cities too, the second only municipalities; the federal norm is limited to municipalities in both, so the collision is the same. (3) The second states the days the laws entered into force, which removes nothing today. (4) The witnesses have 20,000 and 28,000 inhabitants; each falls under the other module's scopes. No condition that either leaves out removes the conflict.",
   "found_in": "MH-995",
   "found_at": "2026-12-23",
   "lean": {
     "module": "BihLaw.Findings.Bih1452",
-    "theorem": "BihLaw.Findings.Bih1452.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih1452.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1452CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1452CrossCheck.conflict",
+      "issue": "MH-1353"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "ako za njihovim osnivanjem ima stvarne potrebe",
+      "article": "čl. 33 st. 2",
+      "decided_by": "the organ that founds the municipal administrative organisation (cantonal law čl. 46 st. 4: the mayor)",
+      "why": "neither law says when the need for an administrative organisation is real"
+    }
+  ]
 }

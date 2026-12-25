@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1353 · Cross-check certifies BIH-1451, BIH-1452 (who founds municipal administrative organisations, and the 50,000 threshold, FBiH vs Zapadnohercegovački kanton); 'stvarna potreba' taken out of the scopes of Bih1451 and made an open term in Bih1452; judgment U-12/22 read
 - 2026-12-25 · MH-1361 · FBiH Zakon o principima lokalne samouprave (49/06) searched within itself and against 35/05, the ŽZH law on administration, the budget law and the Constitution: 6 candidates (BIH-2278 to 2283); the budget law prevails over čl. 18 where they differ, so BIH-1960 probably falls
 - 2026-12-25 · MH-1359 · Cross-check certifies BIH-1490 (Srednjobosanski kanton police pay: floor of 70% of the average net salary vs the FBiH cap of 90% of the federal salary)
 - 2026-12-25 · MH-1358 · Merge queue: a branch pushed again after queueing no longer costs one of the five attempts; tests for progress lines main added between existing ones and for reordered ones (the combining itself came with #1004)

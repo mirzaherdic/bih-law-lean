@@ -4,7 +4,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-1451: who founds municipal and city administrative organisations, the council (FBiH 35/05 čl. 49 st. 4, 50 st. 3) or the mayor (ZOTU čl. 46 st. 4, 45 st. 3)
 
-Formalized in MH-1043.
+Formalized in MH-1043; the conditions of čl. 34 taken out of the scopes in the cross-check (MH-1353).
 
 Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 35/05; "35/05"):
 * čl. 49 st. 4: 'Općinski organi uprave i općinske upravne organizacije osnivaju se i ukidaju i njihov djelokrug utvrđuje odlukom općinskog
@@ -38,7 +38,10 @@ laws give it (49/06 čl. 13 st. 2), so 35/05 čl. 49 st. 4 and 50 st. 3 stand fo
 Modelling choices. Conduct: the organ whose decision founds the body and sets its scope of work; a body is founded by one decision. The
 words 'u skladu sa … odgovarajućim zakonom kantona' let the canton add rules on the matter, but the sentence names the council itself, so
 no `yields` is set. The population is a field because 35/05 čl. 34 st. 2 allows the founding from 50.000 inhabitants; the witnesses meet
-it, so that founding the organisation is lawful under both laws whatever unit the threshold binds (BIH-1452).
+it, so that the threshold is no obstacle to the founding whatever unit it binds (BIH-1452). When an organisation may be founded (35/05
+čl. 34 st. 2 and 3, ZOTU čl. 33 st. 2 and 3: a real need, suitable tasks, the threshold) is not a condition of the articles that say who
+founds it: they govern every founding, and the organ they name also judges the need. The first version had these conditions in the
+scopes, the real need, an open term, as a `Bool`; MH-1353 removed them, and the conflict does not depend on them.
 -/
 
 namespace BihLaw.Findings.Bih1451
@@ -68,15 +71,7 @@ structure Founding where
   unit : Unit
   body : Body
   inhabitants : Nat
-  /-- 'stvarna potreba' and tasks that belong to an administrative organisation (35/05 čl. 34 st. 2; ZOTU čl. 33 st. 2) -/
-  needed : Bool
-  /-- the tasks cannot be done within a body of the administration (35/05 čl. 34 st. 3; ZOTU čl. 33 st. 3) -/
-  notWithinBody : Bool
   deriving Repr
-
-/-- An administrative organisation both laws allow to be founded; a service has no such conditions. -/
-def Allowed (f : Founding) : Prop :=
-  f.body = .organisation → 50000 ≤ f.inhabitants ∧ f.needed = true ∧ f.notWithinBody = true
 
 def src3505 (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law,
@@ -88,33 +83,33 @@ def srcZotu (article : String) : Source :=
     act := "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
     gazette := "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20", article }
 
-/-- 35/05 čl. 49 st. 4 (quoted above; in force 28. 6. 2005). Conditions: a municipality; a service or an administrative organisation, the
-latter where čl. 34 st. 2 and 3 allow it. -/
+/-- 35/05 čl. 49 st. 4 (quoted above; in force 28. 6. 2005). Conditions: a municipality; a service or an administrative organisation
+(the situation type). -/
 def councilMunicipal : Norm Founding Organ :=
   { source := src3505 "čl. 49 st. 4"
     enacted := 20050628
-    scope := fun f => f.unit = .municipality ∧ Allowed f
+    scope := fun f => f.unit = .municipality
     deontic := .duty fun _ o => o = .council }
 
 /-- 35/05 čl. 50 st. 3 (quoted above). Conditions: a city; otherwise as čl. 49 st. 4. -/
 def councilCity : Norm Founding Organ :=
   { councilMunicipal with
     source := src3505 "čl. 50 st. 3"
-    scope := fun f => f.unit = .city ∧ Allowed f }
+    scope := fun f => f.unit = .city }
 
-/-- ZOTU čl. 46 st. 4 (quoted above; wording of 6/20, in force 19. 3. 2020). Conditions: a municipality; an administrative organisation
-only on the conditions of čl. 33 st. 2 and 3, which have no threshold. -/
+/-- ZOTU čl. 46 st. 4 (quoted above; wording of 6/20, in force 19. 3. 2020). Conditions: a municipality; a service or
+an administrative organisation (the situation type). -/
 def mayorMunicipal : Norm Founding Organ :=
   { source := srcZotu "čl. 46 st. 4"
     enacted := 20200319
-    scope := fun f => f.unit = .municipality ∧ (f.body = .organisation → f.needed = true ∧ f.notWithinBody = true)
+    scope := fun f => f.unit = .municipality
     deontic := .duty fun _ o => o = .mayor }
 
 /-- ZOTU čl. 45 st. 3 (quoted above). Conditions: a city; otherwise as čl. 46 st. 4. -/
 def mayorCity : Norm Founding Organ :=
   { mayorMunicipal with
     source := srcZotu "čl. 45 st. 3"
-    scope := fun f => f.unit = .city ∧ (f.body = .organisation → f.needed = true ∧ f.notWithinBody = true) }
+    scope := fun f => f.unit = .city }
 
 /-- 49/06 čl. 15 st. 1, seventh indent (quoted above; in force 7. 9. 2006), in municipalities. Condition: a service. -/
 def mayorOrganisesServices : Norm Founding Organ :=
@@ -125,16 +120,14 @@ def mayorOrganisesServices : Norm Founding Organ :=
     scope := fun f => f.unit = .municipality ∧ f.body = .service
     deontic := .duty fun _ o => o = .mayor }
 
-/-- The witness: a municipality of 50.000 inhabitants founds a municipal agency for which there is a real need and whose tasks its
-services cannot do. -/
+/-- The witness: a municipality of 50.000 inhabitants founds a municipal agency. -/
 def agency : Founding :=
-  { unit := .municipality, body := .organisation, inhabitants := 50000, needed := true, notWithinBody := true }
+  { unit := .municipality, body := .organisation, inhabitants := 50000 }
 
 /-- Both articles govern the founding of the agency: the federal law wants the council's decision, the cantonal law the mayor's. The
 laws belong to two legal orders and neither yields to the other. -/
 theorem conflict : GenuineConflict councilMunicipal mayorMunicipal := by
-  refine ⟨agency, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, fun _ => ⟨by decide, rfl, rfl⟩⟩,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, fun _ => ⟨rfl, rfl⟩⟩, ?_⟩,
+  refine ⟨agency, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl, ?_⟩,
     unsettled_of_order_ne (by intro h; cases h) (fun h => h) (fun h => h)⟩
   intro o ⟨h₁, h₂⟩
   have a : o = .council := h₁
@@ -144,8 +137,7 @@ theorem conflict : GenuineConflict councilMunicipal mayorMunicipal := by
 
 /-- The same in a city. -/
 theorem conflict_city : GenuineConflict councilCity mayorCity := by
-  refine ⟨{ agency with unit := .city }, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, fun _ => ⟨by decide, rfl, rfl⟩⟩,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, fun _ => ⟨rfl, rfl⟩⟩, ?_⟩,
+  refine ⟨{ agency with unit := .city }, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl, ?_⟩,
     unsettled_of_order_ne (by intro h; cases h) (fun h => h) (fun h => h)⟩
   intro o ⟨h₁, h₂⟩
   have a : o = .council := h₁
@@ -186,7 +178,7 @@ theorem settled_over_council {n : Norm Founding Organ} (hs : n.source = mayorOrg
 /-- For the services the federal order itself points to the mayor: 49/06 is later and special. -/
 theorem services_settled : Settled mayorOrganisesServices councilMunicipal :=
   settled_over_council rfl rfl
-    (fun f h => ⟨h.1, fun ho => by rw [h.2] at ho; cases ho⟩) (fun _ h => h)
+    (fun _ h => h.1) (fun _ h => h)
 
 /-- And there the canton's rule asks for the same: no collision with 49/06. -/
 theorem services_agree (f : Founding) : ¬ Collide mayorOrganisesServices mayorMunicipal f :=
@@ -197,7 +189,7 @@ theorem agency_not_a_service : ¬ mayorOrganisesServices.applies agency := fun h
 
 /-- The reading not taken: 'druge službe' in 49/06 čl. 15 includes administrative organisations. -/
 def mayorOrganisesAll : Norm Founding Organ :=
-  { mayorOrganisesServices with scope := fun f => f.unit = .municipality ∧ Allowed f }
+  { mayorOrganisesServices with scope := fun f => f.unit = .municipality }
 
 /-- On that reading the council's power is gone for them too, and the conflict with it. -/
 theorem organisations_settled_if_services : Settled mayorOrganisesAll councilMunicipal :=
