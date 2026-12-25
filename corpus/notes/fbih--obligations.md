@@ -4,7 +4,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 
 ## Zakon o obligacionim odnosima (MH-1994, MH-2009)
 
-`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010), 262-453 (MH-2026), 456-685 (MH-2027) and 686-896 (MH-2028, `norms_partial`), not yet for čl. 898-1109.
+`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010), 262-453 (MH-2026), 456-685 (MH-2027), 686-896 (MH-2028) and 898-1109 (MH-2029): every ingested article has its norms.
 
 - **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body; the texts used in BiH are ijekavian ('hartija od vrijednosti'). Quotes are
   ekavian: say so in a finding, and do not certify one that turns on a single word without the gazette.
@@ -36,6 +36,14 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   Read the chapter pointed to before calling a rule missing or two rules contradictory.
 - **Price rules in travel and allotment**: čl. 876 (organiser, more than ten per cent gives the traveller rescission) and čl. 893 (hotel keeper to the agency, notice six months ahead) bind different parties, not a conflict. In čl. 893, st. 1 asks
   six months' notice of a change and st. 2 lets new prices apply a month after their delivery: a lead for the candidate search, since st. 2 may only serve the exchange-rate exception of st. 1.
+- **Reading čl. 898-1109** (MH-2029): no norm stands for the missing čl. 897 (what the contract of insurance is), 967, 983, 1088, 1099-1105 and 1107: a gap of the sources, not of the law. Kept as printed, to be checked in the gazette before a finding relies on them:
+  čl. 948 st. 1 'odgovornog za zastupanje osiguranog slučaja' (st. 2 has 'nastupanje'), čl. 954 st. 4 'radi čijeg je osiguranja data zaloga', čl. 960 st. 1 'njihovi naslednici' (the policyholder's), čl. 991 'založnog potraživanja', čl. 1023 st. 3 'prijaviocu' (the acquirer, 'pribavilac').
+  Čl. 1015 joins its three cases with 'i' although it calls them cases ('u sledećim slučajevima'): the text does not say clearly whether one is enough. Čl. 1082 st. 1 speaks of the instructions 'prvog korisnika', st. 2 only of 'izričitih uputstava'.
+- **Insurance is mostly mandatory**: čl. 900 lets the contract depart only from the provisions that allow it, or in the undoubted interest of the insured, the reverse of the general part. Čl. 899 leaves marine insurance, insurance of claims and reinsurance out of the chapter.
+- **Dates of the law**: čl. 1106 leaves relations that arose before the law out of it; čl. 1109 brings it into force on 1 October 1978, as the SFRJ text of 29/78, not as a law of the Federation.
+- **Leads for the candidate search of čl. 898-1109**, not checked further: suicide in the first year (čl. 949 st. 1, the risk is not covered) against suicide within three years (st. 2, the mathematical reserve is due); the beginning of cover on the day after payment (čl. 913 st. 1) against the twenty-fourth hour of the
+  day in the policy (čl. 922 st. 1); the savings book to bearer (čl. 1043 st. 2) against the ban on anonymous savings books in the state law on money laundering (čl. 40 st. 1); compensation of the bank's damage on early return of a credit (čl. 1068 st. 3) against the ban on interest for the remaining time (st. 4);
+  the limitation of the surety's obligation after two years (čl. 1019 st. 2) against čl. 1019 st. 1 and 3.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

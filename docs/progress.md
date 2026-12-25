@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2029 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 898 to 1109 (480 norms: insurance, pledge, surety, assignation, bank contracts, settlement); the act is now fully extracted (2361). Candidate search of the part filed as MH-2097.
 - 2026-12-25 · MH-1697 · Cross-check of BIH-1829, 1830, 1832 and 1834 (FBiH police officials and internal affairs laws): all four certified by a second, blind formalization
 - 2026-12-25 · MH-1696 · BIH-2271 (profit tax of the economic units of prisons) proved once: earlier special exemption (ZIKS čl. 162, 163) against the later general profit tax law; taxpayer, name of the tax and priority settled in the finding; cross-check filed
 - 2026-12-25 · MH-1691 · Cross-check: BIH-1824, BIH-1825 (HNK Constitution, publication only 'as a rule') and BIH-1826 (top of the party's list vs the 20 % rule) proved a second time and certified
