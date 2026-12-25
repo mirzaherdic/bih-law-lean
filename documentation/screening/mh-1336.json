@@ -1,0 +1,172 @@
+{
+ "issue": "MH-1336",
+ "kind": "sweep",
+ "title": "FBiH law on the execution of criminal sanctions (44/98 to 39/24) against the criminal procedure, civil service, employees and profit tax laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1079bd52d7c294809493164fc93759a1d6e9600536c09d311d772f980a3db5ff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+   "fingerprint": "f31bbd10884237551d04df4e8a00254879f31a26569d60914406ddeb5893253a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZIKS čl. 119–166, 225 (staff, search, economic units)",
+     "ZKP čl. 21, 65–78, 155, 446",
+     "Zakon o državnoj službi čl. 1–77",
+     "Zakon o namještenicima čl. 1–81",
+     "Zakon o porezu na dobit čl. 1–7, 31, 36, 47–62"
+    ],
+    "note": "Read against each other. Guards are not authorised officials of the ZKP; the two service laws yield to a special law for prisons (čl. 74, čl. 73). The profit tax law has no norms.jsonl yet (MH-75), so it was read as text and is not listed among the acts.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ],
+    "findings": [
+     "BIH-2271"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZIKS čl. 119–166, 225 (staff, search, economic units)"
+    ],
+    "note": "Each comparison is between two laws, and a schedule takes one act. Read by hand; the law itself was searched in MH-1317.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZIKS čl. 123 st. 4, 5, 132 st. 3 tač. 4, 137, 138 st. 2, 5, 140 st. 1",
+     "Zakon o državnoj službi čl. 25, 32, 37",
+     "Zakon o namještenicima čl. 28, 37, 53"
+    ],
+    "note": "Periods, ages and days of absence stand in different laws, and a schedule takes one act. Compared by hand: equal, or settled by the clause for prisons.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 133, 146, 162, 163"
+    ],
+    "note": "Read with the three laws. čl. 133 refers to a law no longer in force (13/98): a stale reference, whose own conditions (staff of the prisons) still hold. The rest of the law: MH-1317.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 146 st. 2–4, 163 st. 1"
+    ],
+    "note": "Read with the three laws. Certificate, record and payment into the Fund can all be done. The rest of the law: MH-1317.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 151, 152",
+     "ZKP čl. 21",
+     "Zakon o državnoj službi (definitions)",
+     "Zakon o porezu na dobit čl. 2"
+    ],
+    "note": "No term defined twice in the five acts. The five circles name a word inside its own definition or describe activity and actor; all harmless.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-porezu-na-dobit"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 1 st. 1 (status of the staff)",
+     "ZIKS čl. 123–143"
+    ],
+    "note": "Read. What the law leaves out about staff (disciplinary procedure, appeals, advertisement) is covered by the service laws, which apply 'shodno' to prisons.",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIKS čl. 119–166",
+     "Zakon o državnoj službi čl. 75–77",
+     "Zakon o namještenicima čl. 79–81",
+     "Zakon o porezu na dobit čl. 61, 62"
+    ],
+    "note": "All laws compared are in force together. None repeals a rule of this law; 13/98 ended (Zakon o državnoj službi čl. 76, Zakon o namještenicima čl. 80).",
+    "evidence": [
+     "documentation/leads/mh-1336-sanctions-other-laws.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole among the provisions compared."
+   }
+  ]
+ }
+}

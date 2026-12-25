@@ -59,6 +59,8 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
 | Travel and basic outfit on release | paid (220 st. 2) | no rule |
 
 - **Searched** (MH-1317): BIH-2266 to 2268; every pair dropped, the open points and leads below included, has its reason in `documentation/leads/mh-1317-execution-of-sanctions.md`.
+- **Searched against other laws** (MH-1336): BIH-2271 (profit tax of the economic units). Search of a dwelling and staff rules: no conflict. A guard is not an 'ovlaštena službena osoba' (ZKP čl. 21 tač. g); the Zakon o državnoj službi čl. 74
+  and the Zakon o namještenicima čl. 73 yield to this law for prisons. Reasons: `documentation/leads/mh-1336-sanctions-other-laws.md`.
 - **Open points, answered there.** (1) 7/14 čl. 160 and 161 allow more than ZIKS čl. 27 st. 2 for illness and for the other grounds; čl. 160 st. 2 is a rule of its own, so ZIKS periods seem not to apply, but 'iz razloga predviđenih'
   ZIKS could be read as bringing them in. (2) 7/14 čl. 160 st. 1 lets the juvenile ask for postponement and st. 3 gives the appeal to parents, adoptive parent or guardian only; čl. 161 st. 3 gives it to all persons named in its st. 1.
   (3) čl. 179 st. 1 applies čl. 150–157 and 159–161 to juvenile imprisonment and leaves out čl. 158 and 162; čl. 179 st. 2 fills the gap with ZIKS. (4) ZIKS čl. 106, 105 and 209 are better for the juvenile than 7/14; whether they survive
@@ -82,10 +84,10 @@ Acts: `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovin
     (čl. 179–182; KZ čl. 74 has 'obavezno psihijatrijsko liječenje' beside prison, community work or a suspended sentence), nor expulsion of an alien (čl. 188–190, fines in 227 and 228). čl. 172 st. 3 cites 'član 64. Krivičnog zakona', which
     in the KZ in force is the revocation of a suspended sentence. Stale references to the Criminal Law of 1998, not read here.
   - Search of a dwelling (MH-1316): čl. 146 st. 1 and 4 let a guard search without a warrant, and without witnesses only if they cannot be secured; ZKP čl. 78 st. 1 allows entry without warrant and witnesses in its own cases, and st. 3 asks for a written report
-    to the prosecutor at once, where čl. 146 st. 2 and 3 know only a certificate and a record. To compare: whether a guard is an 'ovlaštena službena osoba' there.
+    to the prosecutor at once, where čl. 146 st. 2 and 3 know only a certificate and a record. A guard is no 'ovlaštena službena osoba' there (MH-1336).
   - Staff (MH-1316): čl. 133 applies the law 13/98 'shodno'; the Zakon o državnoj službi čl. 76 (with čl. 75 st. 5) and the Zakon o namještenicima čl. 80 ended it. čl. 123 st. 3 and 124 st. 3 appoint the director, deputy, assistants and advisers without a competition, while
-    the Zakon o državnoj službi čl. 3 st. 2 fills posts only by public competition and čl. 6 counts heads of independent institutions and assistants as civil servants. Whether the special rule of 1998 survives is a question for the search.
-  - Profit tax (MH-1316): čl. 162 st. 1 exempts economic units from it and čl. 163 st. 1 has them pay it into the Fund of the Ministry; the Zakon o porezu na dobit (15/16) čl. 3 makes legal persons trading on the market taxpayers. Not searched: whether a unit is a legal person.
+    the Zakon o državnoj službi čl. 3 st. 2 fills posts only by public competition and čl. 6 counts heads of independent institutions and assistants as civil servants. The special rule survives by čl. 74 of that law (MH-1336).
+  - Profit tax (MH-1316): čl. 162 st. 1 exempts economic units from it and čl. 163 st. 1 has them pay it into the Fund of the Ministry; the Zakon o porezu na dobit (15/16) čl. 3 makes legal persons trading on the market taxpayers. BIH-2271 (MH-1336).
   - Penalties without a matching duty (MH-1316): čl. 226 st. 1 fines a health institution for acting against čl. 183 st. 3, which only says where the measure is carried out; čl. 228 st. 1 fines a released person for not continuing the treatment and cites čl. 183 st. 2,
     which binds only the prison (to inform).
   - čl. 232 st. 2 keeps the measure of custody in the prison in Zenica until the ministries name an institution, st. 3 for three years at most from the entry into force; čl. 169 allows such a department without a limit (MH-1316).

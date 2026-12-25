@@ -118329,5 +118329,54 @@
     "explanation": "Found in MH-1323, the reverse of BIH-1360 in the same two provisions. Addressee: the head of the body. Witness: the disciplinary penalty of dismissal has become final; the head issues the decision ending the employment; the employee appeals against it in 15 days and the appeal is pending. The cantonal law holds the decision back: disciplinary dismissal (čl. 52 tač. k) is not among the exceptions of čl. 53 st. 2. The federal law lets the head carry it out: čl. 71 st. 4 names čl. 70 st. 1 tač. 10. There are two decisions and two appeals, which must not be confused. The first is the penalty itself, imposed by the Disciplinary Commission, with an appeal to the Board (USK čl. 60 st. 5; federal čl. 59, to the second-instance commission); while that appeal is pending the penalty is not final, the ground of the federal tač. 10 is not there yet, and nothing collides. The second is the head's decision ending the employment, which both laws require (USK čl. 53 st. 1; federal čl. 71 st. 1 and 2, 'iz bilo kog razloga'); the collision is on the appeal against it. Main doubt: whether the cantonal law means a separate appeal against the head's decision once the penalty is final, or treats čl. 60 st. 5 as the only remedy in disciplinary matters. Its text points to a separate one: čl. 53 makes no exception for tač. k, neither in st. 1 nor in st. 2. Second doubt: that the federal employees law binds the canton (settled in MH-937 and MH-1008 until the Constitutional Court of FBiH finds that law itself unconstitutional; the reasons of U-27/09 would fit it). Limit the claim to the canton's own bodies: for others the cantonal čl. 93 gives way to a special law. Priority: two legal orders, so specialis and posterior do not order the norms.",
     "found_in": "MH-1323",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2271",
+    "title": "Profit of an economic unit of a prison from sales on the market: no profit tax is paid on it (FBiH Zakon o izvršenju krivičnih sankcija čl. 162 st. 1 tač. 1, čl. 163 st. 1) vs a federal institution owes profit tax on the profit of its market activity (FBiH Zakon o porezu na dobit čl. 4 st. 2, čl. 53 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 162 st. 1 tač. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Privredne jedinice kaznenopopravnih zavoda ne plaćaju: … porez na dobit preduzeća"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 163 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Privredna jedinica dužna je obračunavati porez na dobit iz stava 1. člana 162. ovog zakona i uplatiti u Fond za razvoj ustanova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o porezu na dobit",
+        "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+        "article": "čl. 4 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/2h.html",
+        "quote": "obavljaju neku tržišnu djelatnost te ostvaruju i druge prihode sa tržišta, izuzev prihoda navedenih u stavu (1) tačka c) ovog člana, obveznici su poreza na dobit za dobit koju ostvare obavljanjem takvih djelatnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o porezu na dobit",
+        "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+        "article": "čl. 53 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/2h.html",
+        "quote": "obveznik je tu razliku dužan uplatiti najkasnije 20 radnih dana nakon dana podnošenja porezne prijave"
+      }
+    ],
+    "explanation": "Who: a prison of the Federation (kaznenopopravni zavod) and its economic unit, which sells what the prisoners make. The law on the execution of sanctions says that economic units do not pay 'porez na dobit preduzeća' (čl. 162 st. 1 tač. 1); they calculate it and pay it into the development fund on an account of the Federal Ministry of Justice (čl. 163 st. 1). The profit tax law says which persons are not subject to the tax (čl. 4 st. 1), names no prison and no economic unit, and makes federal institutions that earn income on the market taxpayers for the profit of that activity (st. 2); the tax shown in the return is to be paid within 20 working days (čl. 53 st. 2). Witness: a prison's furniture workshop sells to shops and ends the year with a profit and no advances paid. The first law lets it pay no tax; the second obliges it to. The payment into the Ministry's fund does not discharge the tax: the profit tax law knows only payment as a tax, whose revenue a special law distributes (čl. 1 st. 2). Who is the taxpayer does not change the result: (a) the prison is a legal person (čl. 119 st. 3) and a 'posebna federalna ustanova' (čl. 119 st. 1), so čl. 4 st. 2 reaches it; (b) if the unit, which is entered in the court register (čl. 158 st. 2), is itself a legal person in the sense of čl. 2 st. 2 tač. c of the profit tax law, čl. 3 st. 1 reaches it, provided it works to make a profit. Priority: one legal order, one rank, no clause on either side. The profit tax law (15/16) is later and general; the exemption of 1998 is earlier and special (amended last by 39/24, which did not touch čl. 162 and 163), so the two criteria point opposite ways; čl. 61 of the profit tax law ends only the profit tax law of 2007. Doubts, for the certifying session: (1) the special rule may be taken to survive the general one; then the pair is settled and to be rejected; (2) 'porez na dobit preduzeća' is the name of the tax of 1998; it is read as today's 'porez na dobit', the tax on the same profit; (3) under reading (a) the taxpayer is the prison and the exempted one its unit: the exemption is read as covering the prison for the profit of the unit, since the unit has no profit apart from it; (4) čl. 4 st. 2 speaks of the persons of st. 1 tač. c 'registrirana u skladu sa posebnim propisima'; a prison is founded by the law itself (čl. 119 st. 2, 232), and if it were an 'organ uprave' under tač. b it would not be a taxpayer at all, which čl. 119 st. 1, 3 and 4 speak against. Text: the Kanton Sarajevo ministry's copy of 44/98 with the later acts applied in corpus/, not an official consolidated text. Record: documentation/leads/mh-1336-sanctions-other-laws.md.",
+    "found_in": "MH-1336",
+    "found_at": "2026-12-25"
   }
 ]
