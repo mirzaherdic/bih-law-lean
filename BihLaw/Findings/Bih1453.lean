@@ -18,7 +18,7 @@ vlasti u Federaciji' (čl. 1, 2); its chapter on inspection speaks of cantonal a
 132 st. 2, 135, 136); the cantonal administrative inspection 'postupa u skladu sa odredbama čl. od 117. do 143.' (čl. 144 st. 2);
 and the cantons had to align their own rules on administration with it (čl. 154).
 
-**The reading the result rests on** (`Reading`). ZOOU čl. 117: 'Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na
+**The reading** (`Reading`). ZOOU čl. 117: 'Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na
 inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali
 samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena.' ZOTU čl. 105 says the same of its own
 čl. 106 to 123. Which inspections are 'tih inspekcija'?
@@ -30,12 +30,16 @@ samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije ure
   gives it čl. 108 (čl. 124 st. 4); for municipal inspectors the canton's Zakon o inspekcijama (4/09, 12/25) čl. 189 applies its
   chapter IV, with čl. 49 st. 2 (a rulebook of the same cantonal minister), 'shodno'. If these are laws on the organisation of
   those inspections, the federal norm gives way and nothing collides (`no_collision_everyInspection`).
-The text does not settle it. A cross-check that takes the second reading should not certify.
+The text does not settle it for these two. **Added after the cross-check (MH-1351):** an inspection inside another cantonal ministry
+that no law organising it gives a card rule of its own (`Seat.otherMinistry`). The FBiH Zakon o matičnim knjigama (37/12) čl. 72
+st. 4 gives the cantonal ministry the inspection of the registers, and st. 7 gives its inspectors the powers of the ZOOU; the ZOTU does
+not organise that inspection. There the federal norm governs on both readings, so `conflict` holds for each `Reading`;
+`conflict_administrative` and `conflict_municipal` rest on the narrow one.
 
 Outside the conflict on either reading: the inspectors of the Županijska uprava za inspekcijske poslove, a special administration
 whose own law regulates the card (Zakon o inspekcijama čl. 49; `no_collision_zupanijskaUprava`).
 
-Modelling choices. The situation type holds the three kinds of inspector named above; inspections a separate cantonal law
+Modelling choices. The situation type holds the four kinds of inspector named above; inspections a separate cantonal law
 organises inside a ministry (education) are not in it, for either norm. Conduct: which minister's regulation fixes the form and
 content of the card. The ministers' regulations are not in the corpus; no difference between their contents is claimed.
 Two legal orders, neither norm yields to the other's act in its words beyond čl. 117: `unsettled_of_order_ne`. Whether the
@@ -56,6 +60,9 @@ inductive Seat where
   | zupanijskaUprava
   /-- The Županijska upravna inspekcija in the cantonal Ministry of Justice and Administration (ZOTU čl. 124). -/
   | administrativeInspection
+  /-- Another cantonal ministry, for an inspection no law organising it gives a card rule of its own (registers of births, marriages and
+  deaths: FBiH Zakon o matičnim knjigama čl. 72 st. 4, 7). -/
+  | otherMinistry
   /-- A municipal or city service. -/
   | municipal
   deriving DecidableEq, Repr
@@ -81,11 +88,12 @@ def zotuSource (article : String) : Source :=
     gazette := "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20", article }
 
 /-- ZOOU čl. 117 (quoted above): the law organising the inspection regulates the card otherwise. For the Županijska uprava that is
-Zakon o inspekcijama čl. 49 st. 2, on both readings; for the other two (ZOTU čl. 124 with 108; Zakon o inspekcijama čl. 189 with
-49) only on the wide reading. -/
+Zakon o inspekcijama čl. 49 st. 2, on both readings; for the administrative and municipal inspections (ZOTU čl. 124 with 108; Zakon o
+inspekcijama čl. 189 with 49) only on the wide reading; for `otherMinistry` there is none. -/
 def regulatedOtherwise (r : Reading) : Exception Card :=
   { source := zoouSource "čl. 117"
-    holds := fun k => k.seat = .zupanijskaUprava ∨ r = .everyInspection }
+    holds := fun k => k.seat = .zupanijskaUprava ∨
+      (r = .everyInspection ∧ (k.seat = .administrativeInspection ∨ k.seat = .municipal)) }
 
 /-- ZOTU čl. 105, the same reservation towards the law organising the inspection, which here can only be the Zakon o inspekcijama
 (čl. 49, for municipal inspectors through čl. 189); the administrative inspection is organised by the ZOTU itself. -/
@@ -120,7 +128,7 @@ theorem collide_of (k : Card) (h : k.seat ≠ .zupanijskaUprava) :
     subst he
     rintro (hs | hr)
     · exact h hs
-    · exact Reading.noConfusion hr
+    · exact Reading.noConfusion hr.1
   · intro e he
     simp only [cantonalForm, List.mem_cons, List.not_mem_nil, or_false] at he
     subst he
@@ -128,25 +136,42 @@ theorem collide_of (k : Card) (h : k.seat ≠ .zupanijskaUprava) :
     · exact h hs
     · exact Reading.noConfusion hr.1
 
+/-- An inspector of the registers of births, marriages and deaths in the canton's Ministry of the Interior gets the card of an inspector. -/
+def witness : Card := { seat := .otherMinistry }
+
+/-- The form and content of the witness's one card are for the Federal Minister of Justice under ZOOU čl. 120 st. 2 and for the cantonal
+minister of justice and administration under ZOTU čl. 108 st. 2, however the reservation of čl. 117 is read. -/
+theorem conflict (r : Reading) : GenuineConflict (federalForm r) (cantonalForm r) := by
+  refine ⟨witness, ⟨⟨trivial, ?_⟩, ⟨trivial, ?_⟩, fun _ ⟨h1, h2⟩ => Minister.noConfusion (h1.symm.trans h2)⟩,
+    unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+  · intro e he
+    simp only [federalForm, List.mem_cons, List.not_mem_nil, or_false] at he
+    subst he
+    rintro (hs | ⟨_, hs | hs⟩) <;> exact Seat.noConfusion hs
+  · intro e he
+    simp only [cantonalForm, List.mem_cons, List.not_mem_nil, or_false] at he
+    subst he
+    rintro (hs | ⟨_, hs⟩) <;> exact Seat.noConfusion hs
+
 /-- A cantonal administrative inspector is appointed in the Ministry of Justice and Administration in Široki Brijeg and gets the
 card of an inspector. -/
-def witness : Card := { seat := .administrativeInspection }
+def administrativeWitness : Card := { seat := .administrativeInspection }
 
-/-- The form and content of the witness's one card are for the Federal Minister of Justice under ZOOU čl. 120 st. 2 (applied to the
+/-- On the narrow reading: that card is for the Federal Minister of Justice under ZOOU čl. 120 st. 2 (applied to the
 cantonal administrative inspection by čl. 144 st. 2) and for the cantonal minister under ZOTU čl. 108 st. 2 (applied to it by
 čl. 124 st. 4). -/
-theorem conflict : GenuineConflict (federalForm .specialAdministrations) (cantonalForm .specialAdministrations) :=
-  ⟨witness, collide_of witness (by decide), unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
+theorem conflict_administrative : GenuineConflict (federalForm .specialAdministrations) (cantonalForm .specialAdministrations) :=
+  ⟨administrativeWitness, collide_of administrativeWitness (by decide), unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
-/-- The same for a municipal inspector. -/
+/-- The same for a municipal inspector, on the narrow reading. -/
 theorem conflict_municipal :
     GenuineConflictAt (federalForm .specialAdministrations) (cantonalForm .specialAdministrations) { seat := .municipal } :=
   ⟨collide_of _ (by decide), unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
-/-- The other reading: the federal norm gives way for every inspection in the model. -/
-theorem no_collision_everyInspection (k : Card) :
+/-- The other reading: the federal norm gives way for the administrative and the municipal inspections. -/
+theorem no_collision_everyInspection (k : Card) (h : k.seat = .administrativeInspection ∨ k.seat = .municipal) :
     ¬ Collide (federalForm .everyInspection) (cantonalForm .everyInspection) k :=
-  not_collide_of_defeated_left ⟨regulatedOtherwise .everyInspection, List.mem_cons_self .., Or.inr rfl⟩
+  not_collide_of_defeated_left ⟨regulatedOtherwise .everyInspection, List.mem_cons_self .., Or.inr ⟨rfl, h⟩⟩
 
 /-- Control: the inspectors of the Županijska uprava, on both readings. -/
 theorem no_collision_zupanijskaUprava (r : Reading) (k : Card) (h : k.seat = .zupanijskaUprava) :

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1351 · Cross-checked BIH-1453, BIH-1454 and BIH-1456 (Zapadnohercegovački kanton law on administration, inspection): all three certified; BIH-1453 now proved on both readings of 35/05 čl. 117
 - 2026-12-25 · MH-1345 · Certify: BIH-1837, 1839, 1841, 1845 proved (FBiH instruction on registers against the registers law: extract for a marriage, names law, stillborn child; state instruction on urgent travel documents against the ZUP); BIH-1843 (inspection by family) rejected, no collision once tač. 173 st. 2 is read whole. Cross-check filed.
 - 2026-12-25 · MH-1350 · FBiH laws on labour disputes and representativeness: BIH-1846 (conciliation council, čl. 8) and BIH-1849 (craftsman's fine) proved; BIH-1847 (49/21 čl. 6 bars no suit) and BIH-1848 (103/21 čl. 21 st. 5 excludes the appeal) rejected with theorems
 - 2026-12-25 · MH-1348 · Cross-check: BIH-1443 (end of employment after a failed probation, Posavina) and BIH-1446 (reserve list for employees, Posavina) certified; both blind modules prove them on the same readings.

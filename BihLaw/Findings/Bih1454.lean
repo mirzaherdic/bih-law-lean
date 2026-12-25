@@ -34,7 +34,7 @@ the way it is kept.
 Outside the conflict on every reading: the Županijska uprava za inspekcijske poslove, a special administration whose own law gives
 the record to a rulebook of its director (Zakon o inspekcijama čl. 30 st. 3; `no_collision_zupanijskaUprava`).
 
-Modelling choices. The situation type holds these three kinds of inspector; an inspection a separate cantonal law organises inside
+Modelling choices. The situation type holds these three kinds of inspector and, since the cross-check (MH-1351), that of another cantonal ministry; an inspection a separate cantonal law organises inside
 a ministry (education) is not in it. Conduct: whose regulation fixes the content and keeping of the record. The regulations are
 not in the corpus: no difference between them is claimed, and an inspector could keep a record that satisfies both. What
 cannot be is that each law's minister is the one who prescribes. Two legal orders, neither norm yields to the other:
@@ -66,6 +66,9 @@ inductive Seat where
   | zupanijskaUprava
   /-- The Županijska upravna inspekcija in the cantonal Ministry of Justice and Administration (ZOTU čl. 124). -/
   | administrativeInspection
+  /-- Another cantonal ministry, for an inspection no law organising it gives a record rule of its own (registers of births, marriages
+  and deaths: FBiH Zakon o matičnim knjigama, 37/12, čl. 72 st. 4, 7). Added after the cross-check (MH-1351). -/
+  | otherMinistry
   /-- A municipal or city service. -/
   | municipal
   deriving DecidableEq, Repr
@@ -96,7 +99,8 @@ def zotuSource (article : String) : Source :=
     gazette := "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20", article }
 
 /-- ZOOU čl. 117: the law organising the inspection regulates the record otherwise. The Županijska uprava: Zakon o inspekcijama
-čl. 30 st. 3. The administrative inspection: the ZOTU, on the wide reading. Municipal inspectors: no such law. -/
+čl. 30 st. 3. The administrative inspection: the ZOTU, on the wide reading. Municipal inspectors and
+`otherMinistry`: no such law. -/
 def regulatedOtherwise (r : Reading) : Exception Inspection :=
   { source := zoouSource "čl. 117"
     holds := fun i => i.seat = .zupanijskaUprava ∨
@@ -151,6 +155,15 @@ def witness : Inspection := { seat := .municipal, federalMinisterField := true, 
 the cantonal one under ZOTU čl. 119 st. 2, however the reservation of čl. 117 is read. -/
 theorem conflict (v : Reservation) : GenuineConflict (federalRecord ⟨.subjectMatter, v⟩) cantonalRecord :=
   ⟨witness, collide_of _ witness rfl rfl rfl (by decide) (fun _ => by decide),
+    unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+
+/-- An inspection by the register inspector of the canton's Ministry of the Interior: both levels have a minister of the interior. -/
+def ministryWitness : Inspection := { seat := .otherMinistry, federalMinisterField := true, cantonalMinisterField := true }
+
+/-- The same conflict there, however the reservation is read (the witness of the cross-check). -/
+theorem conflict_ministry (v : Reservation) :
+    GenuineConflictAt (federalRecord ⟨.subjectMatter, v⟩) cantonalRecord ministryWitness :=
+  ⟨collide_of _ ministryWitness rfl rfl rfl (by decide) (fun _ => by decide),
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
 /-- An inspection by the cantonal administrative inspection: its field, the work of the bodies of administration, belongs to the
