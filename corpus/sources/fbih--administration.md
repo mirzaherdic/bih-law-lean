@@ -147,3 +147,28 @@ Recipe: `scripts/corpus/fbih_archives.py`.
 - **Seen in the lists, not ingested**: the Government's decrees on archival work in legal persons (12/03) and in administration bodies (22/03), on the archivist examination (12/03, changed by
   41/09; new ones 91/14 and 37/20), and the Archive's examination programme (55/03, 67/05, 8/06).
 - **Not read**: the gazette page (subscription); judgments of the Constitutional Court of FBiH; the cantons' laws on archival material (čl. 10 st. 2, 47).
+
+## Law on the seal of the Federation (MH-2124)
+
+**Not ingested: the base text (2/94) was not found on a free official page.** Searched on 2026-12-25 for BIH-2292 (who has a seal).
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o pečatu Federacije Bosne i Hercegovine | 2/94 (1. 8. 1994), Constituent Assembly | act list of the issue (`gazette_toc.py --gazette fbih --from 1994 --to 1996 --match PEČAT`): title only, no link to a text | **Text not found** |
+| Zakon o izmjenama i dopunama Zakona o pečatu | 21/96 (the number as the 2007 law cites it) | https://fbihvlada.gov.ba/bosanski/zakoni/1996/zakoni/id%20o%20pecatu.htm (no diacritics), no. 26 of the register `/bosanski/zakoni/1996/zakoni%20registar%2096.htm` | Read, not ingested without its base |
+| Zakon o izmjenama Zakona o pečatu | **46/07** (4. 7. 2007) | https://fbihvlada.gov.ba/bosanski/zakoni/2007/zakoni/5bos.htm (`5hrv.htm`) | Read, not ingested without its base |
+
+- **The number of the 2007 law is 46/07**: the gazette's act list of 2007 has it in that issue, and so has the Parliament's list
+  (`parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni2.htm`: passed 26. 6. 2007, 46/07; the '34/07' printed before it there is the preceding law's). '47/07' (a ministry's page, search results) comes
+  from the Government's register, where the heading of the next issue follows the law's links; a heading stands above the laws of its issue.
+- **What the amendments say.** 21/96: čl. 4 st. 1 and čl. 7, the word 'Republika' deleted; čl. 4 st. 3, the coat of arms of the Federation in the
+  middle of the seal; čl. 9 and 11, the ministries of justice and of the interior become federal; čl. 19 st. 1, 'Federalnom' added. 46/07: čl. 4
+  st. 3 deleted. Neither says who has a seal.
+- **Places tried for 2/94.** fbihvlada.gov.ba: its registers begin in 1996; `/bosanski/zakoni/1994/`, `/1995/` and the new site's
+  `/bs/hronoloski-registar-zakona-…-u-1994-godini`, `-1995-` answer 404. Internet Archive: the same register names for 1994 and 1995 are not
+  there or did not answer; the lists of all saved pages (CDX) under `/bosanski/zakoni/1994` and `/1995` could **not** be read (503, 'Temporarily Offline', at every try), so they stay open (a follow-up issue takes them).
+  parlamentfbih.gov.ba (`/dom_naroda/bos/parlament/propisi/`): `usvojeni2.htm` lists the 2007 law only; `usvojeni.htm` (live and archived) does not name the seal law. fmp.gov.ba, fuzip.gov.ba
+  (their WordPress search), fmup.gov.ba (`/v2/propisi.php?idkat=1` to `5`): nothing. ustavnisudfbih.ba did not answer. Web searches found only
+  citations, the state law and cantonal laws (Kanton Sarajevo 3/09, Bosansko-podrinjski kanton 7/03), which are other legislators' acts and
+  do not show what the federal law says; the Civil Service Agency's training slides of 2024 list the gazettes, not the text.
+- Related: Uputstvo o radu pečatoreznice … (16/96, Federal Ministry of Justice), title in the act list only.

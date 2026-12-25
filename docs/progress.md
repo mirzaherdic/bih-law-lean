@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2124 · FBiH law on seals: base text 2/94 not found on a free official page (places tried in corpus/sources/fbih--administration.md); the 2007 amendment is 46/07; amendments 21/96 and 46/07 read, not ingested; BIH-2292 stays a candidate, its doubts restated
 - 2026-12-25 · MH-1738 · Cross-check of BIH-1910 and BIH-1914: both certified; the note on BIH-1914 now points to the printed forms in the corpus
 - 2026-12-25 · MH-1727 · FBiH law on fire protection and firefighting (64/09, 77/25) searched, within itself and against related laws; 11 candidates (BIH-3038 to 3048), schedule fbih-zzpv-151; follow-ups MH-2117, MH-2118
 - 2026-12-25 · MH-2107 · FBiH decrees on archival work (12/03, 22/03, 37/20) and the archive laws of Sarajevo (50/16) and Srednja Bosna (10/01) ingested, 223 articles; the other cantons' laws located or recorded as not found; the SBK law names no form for its archive (BIH-1889 undisturbed)
