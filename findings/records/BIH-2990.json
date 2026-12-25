@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2990",
+  "title": "Bars and restaurants in a settlement open until 3.00 by a general municipal decision: the municipal body sets the hours without a limit (FBiH Zakon o ugostiteljskoj djelatnosti čl. 11 st. 2) vs it may extend 24.00 by two hours at most (HNK Zakon o ugostiteljskoj djelatnosti čl. 9 st. 1 a), st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ugostiteljskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 32/09",
+      "url": "https://fmoit.gov.ba/wp-content/uploads/dokumenti/Zakon-o-ugostiteljskoj-djelatnosti-bosanski-jezik-Sl.novine-br.32-09.pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Radno vrijeme i raspored dnevnog i sedmičnog radnog vremena u ugostiteljskim objektima, radno vrijeme u dane državnih praznika i neradnih dana u kojima je ugostitelj dužan poslovati utvrđuje nadležni organ."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o ugostiteljskoj djelatnosti",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 12/17",
+      "url": "https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf",
+      "article": "čl. 9 st. 1 tač. a",
+      "quote": "iz grupe „Restorani“ i „Barovi“ od 6.00 do 24.00 sata;"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o ugostiteljskoj djelatnosti",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 12/17",
+      "url": "https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf",
+      "article": "čl. 9 st. 2",
+      "quote": "Nadležni organ može najduže za 2 sata odlukom produžiti propisano radno vrijeme ugostiteljskih objekata iz stava 1. tačka a) ovog člana."
+    }
+  ],
+  "explanation": "Who: the municipal or city administrative body competent for catering, 'nadležni organ' in both laws (FBiH čl. 4 st. 3; HNK čl. 5 st. 3), here in Hercegovačko-neretvanski kanton. Witness: in the summer season it lets all restaurants and bars inside a town stay open until 3.00, by one general decision. The federal law leaves the hours to it and sets no limit; the cantonal law allows an extension to 2.00 at most. The other ways of the cantonal law are left out of the witness: the bars are not licensed for night work (čl. 9 st. 1 b)), they are not outside a settlement or in a station (c), d)), and no ruling for a single establishment is made (st. 4, which allows other hours 'za pojedine ugostiteljske objekte'). Two more limits of the same kind: hotels must stay open from 0.00 to 24.00 (st. 1), and the end of the hours of night bars and of places outside settlements may be brought forward by two hours at most (st. 3). Doubts for the certifying session: (1) whether čl. 11 st. 2 is a power to choose any hours or only names the body that sets them within other rules, so that a cantonal law may bound it; (2) tourism is a shared competence (Constitution of the Federation čl. III.2 g)), in which both may legislate (čl. III.3), and cantonal tourism policy is the canton's (čl. III.4 k)); no clause read says which law prevails, and the federal law has none on cantonal laws; (3) čl. 75 of the cantonal law applies federal regulations only where its bylaws are silent and they are not contrary to it, which is the canton's own view. Laws of two legal orders: neither the later nor the special rule decides. The fines for breaking the hours (FBiH čl. 66, HNK čl. 64) differ and are not part of this: two bodies, two misdemeanours (docs/method/conflicts.md, 'Two fine ranges for one act'). Text: FBiH from the Federal Ministry's copy, no amending act in the act lists of the gazette to 100/26; HNK transcribed from the gazette's scan, no amendment on the Ministry's list, later issues not searched. Found in MH-2060 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md, 'Working hours').",
+  "found_in": "MH-2060",
+  "found_at": "2026-12-25"
+}

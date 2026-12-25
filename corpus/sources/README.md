@@ -300,3 +300,5 @@ Every section of the source records in this directory and the files that hold it
 | Kanton Sarajevo: Constitution and law on the Government (MH-2054) | `canton-sarajevo--constitution-and-government` |
 | SBK: appeals against the cantonal administration; the law on cantonal administration (MH-2058) | `canton-srednjobosanski` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `state--human-rights` |
+| Hercegovačko-neretvanski kanton: law on catering (MH-2060) | `canton-hercegovacko-neretvanski` |
+| Law on catering (MH-2060) | `fbih--business` |

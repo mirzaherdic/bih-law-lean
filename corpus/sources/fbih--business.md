@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: banking, companies, procurement and concessions
+# Sources: Federation of BiH: banking, companies, procurement, concessions, catering
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -213,3 +213,15 @@ Recipe: `scripts/corpus/fbih_defamation.py`.
 - **Amendment check**: act lists of Službene novine FBiH 1999–2026 (`gazette_toc.py --gazette fbih --match KLEVET`): 37/99 (the High Representative's decision on freedom of information and criminal penalties for insult
   and defamation, not read), 59/02, 19/03, 73/05. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Not read**: the gazette pages (subscription).
+
+## Law on catering (MH-2060)
+
+Recipe: `scripts/corpus/catering.py`.
+
+- **Text used**: `https://fmoit.gov.ba/wp-content/uploads/dokumenti/Zakon-o-ugostiteljskoj-djelatnosti-bosanski-jezik-Sl.novine-br.32-09.pdf` (text layer), of the Federal Ministry of Environment and Tourism. The same folder has the Bosnian and Croatian text as
+  `.doc` files (`…-hrvatski-jezik-Sl.novine-br.32-09.doc`), not compared word by word. The gazette page (subscription) was not read.
+- **Amendment check** (2026-12-25): act lists of Službene novine FBiH 2001 to 100/26 (`gazette_toc.py --gazette fbih`, UGOSTITELJ, TURIS, TURIZ): the law, a Uredba on inspection 41/11 and rulebooks of the Ministry 32/10, 35/10, 40/10, 53/10,
+  68/10, 70/10, 76/11 (none ingested); no act amending or ending the law. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive. Drafts of a new law (2018, 2020) were not adopted according to these lists.
+- **Constitutional Court of FBiH**: no judgment on this law in the case lists of MH-1152 and MH-1480. U-34/13 (3. 7. 2014, `fmoit.gov.ba`) concerns the Zakon o turističkim zajednicama 19/96, 28/03 only. Its site did not answer.
+- **Cantonal laws**: Hercegovačko-neretvanski has its own (12/17, ingested; before it 5/00, then 3/11, 1/13, 9/15). Zapadnohercegovački too (12/09, 12/11, 10/17; U-10/26 of 6. 5. 2026 rejected the request to review it), not ingested. Kanton 10: its Ministry
+  of Economy (`https://www.vladahbz.com/ministarstvo-gospodarstva/propisi-ministarstva/`) lists only the federal law; its gazette was not searched for the title. The other cantons were not checked.

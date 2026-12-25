@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00308",
+  "category": "broken_internal_ref",
+  "act": "fbih/zakon-o-ugostiteljskoj-djelatnosti",
+  "article": "čl. 17",
+  "quote": "člana 16. stav 1. tač. od 2. do 8. ovog Zakona",
+  "target": "čl. 16 st. 1 tač. 8",
+  "target_act": "fbih/zakon-o-ugostiteljskoj-djelatnosti",
+  "target_article": "čl. 16",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "8"
+  },
+  "evidence": "fbih/zakon-o-ugostiteljskoj-djelatnosti čl. 16 st. 1 lists 7 numbered points (1, 2, 3, 4, 5, 6, 7) and no point 8. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOUgostiteljskojDjelatnosti.lint_00308",
+  "found_in": "MH-2060"
+ }
+]

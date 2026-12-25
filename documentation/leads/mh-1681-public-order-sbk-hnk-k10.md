@@ -93,6 +93,21 @@ one item is only the special one.
 | Use of weapons in public (SBK nj) and weapons čl. 34; K10 čl. 26 and weapons čl. 38, 75; HNK none) | SBK's weapons law bans it and fines nobody for it. K10: two laws of one body whose conditions cross; the weapons law of 2026 is later (posterior), as in MH-1651. |
 | Vagrancy as a way of living (SBK čl. 4 a), 8 j); K10 čl. 28) | No provision read forbids such an offence. Whether it is certain enough, or treats the poor unequally, is weighed case by case. |
 
+## Working hours against the catering laws (MH-2060)
+
+"FU": FBiH Zakon o ugostiteljskoj djelatnosti (32/09). "HU": the law of Hercegovačko-neretvanski kanton with the same title (12/17), which the canton applies. Kanton 10 was found to have none of its own: its Ministry of Economy lists the federal law
+alone (its gazette was not searched for the title). Both laws read whole, compared on working hours only; the rest is MH-2076.
+
+| Pair | Result |
+|---|---|
+| K10 čl. 38 st. 1 ('jedinica lokalne uprave' sets the hours) and FU čl. 11 st. 2 (the municipal or city body competent for catering, čl. 4 st. 3) | **No conflict.** The same municipality sets the hours in both. Which of its bodies acts is its own order. |
+| K10 čl. 38 st. 6, 7, 39 and FU čl. 66 st. 1 tač. 4 (keeping other hours: company 500–5.000, responsible person 200–2.000, natural person 150–1.500 KM) | **No conflict.** The fines of čl. 38 are for the music rules (st. 3 to 5), none for the hours. On hours the police warn, then order and tell the inspection (čl. 39); the fine comes from FU. |
+| HNK čl. 7 st. 1 and FU čl. 11 st. 2 | **No conflict**, as for K10. |
+| HNK čl. 7 st. 6 to 8 and FU čl. 66, HU čl. 64 st. 1 f) | **No conflict.** The public order law fines no breach of hours. Its čl. 8 st. 6 to 8 let the police warn, order and close for up to seven days, a measure beside the fine. |
+| HNK čl. 7 st. 1 (the municipality lays down the hours, no limit) and HU čl. 9 (hours fixed by law, two hours more by decision) | **Dropped.** Laws of one Assembly; HU is later and special for catering. Čl. 7 keeps trade and places that do no catering. Čl. 8 st. 6 speaks of the municipal 'odluka o radnom vremenu': where the hours now follow from HU itself and no decision was made, its words do not fit. A gap in the police's power, not a contradiction. |
+| FU čl. 11 st. 2 and HU čl. 9 st. 1 a), 2 | **BIH-2990.** The federal law lets the municipal body set the hours without a limit; the cantonal law lets it add two hours to 24.00. The doubts (shared competence for tourism, no clause of precedence) are in the `explanation`. |
+| Fines for breaking the hours: FU čl. 66 (500–5.000 KM for a company) and HU čl. 64 (1.000–10.000 KM) | **Dropped.** Laws of two bodies: two misdemeanours (`docs/method/conflicts.md`, "Two fine ranges for one act"). |
+
 ## Not decided
 
 - **K10 čl. 47**: decided in MH-2059, candidate BIH-2989. The law of 2007 (4/07) applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5
@@ -112,7 +127,6 @@ one item is only the special one.
   | false official capacity; unlawful insignia | čl. 13: 300–500; 400–700 KM | čl. 34: 200–400 KM | false capacity: 300–400 KM meets both; insignia: only 400 KM does |
 
   Few cases are left: such a misdemeanour is barred after two years, and in any case after four (ZP čl. 50, 52 st. 3), so by 1 August 2027.
-- **Working hours** (HNK čl. 7 st. 1, K10 čl. 38 st. 1) against the FBiH catering law, which is not in `corpus/`: **not searched** (MH-2060).
 - **Fireworks and public events**: the laws on public gatherings and events of the three cantons are compared in MH-2036.
 
 ## Appeal against the Ministry's own ban in SBK (decided in MH-2058)

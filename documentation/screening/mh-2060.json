@@ -1,0 +1,172 @@
+{
+ "issue": "MH-2060",
+ "kind": "sweep",
+ "title": "Working hours of catering establishments: FBiH and Hercegovačko-neretvanski kanton laws on catering, against each other and the public order laws of Hercegovačko-neretvanski kanton and Kanton 10",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-ugostiteljskoj-djelatnosti",
+   "fingerprint": "83f4aa0ff00241eab3be795631cdd6c99df879901c292084f80e3bc0529c8159",
+   "coverage": {
+    "paragraphs_unread": 181,
+    "paragraphs_ambiguous": 2,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Both acts were read whole for the ingest; only the provisions on working hours were compared and have norms. The rest: norms MH-2075, candidate search MH-2076."
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-ugostiteljskoj-djelatnosti",
+   "fingerprint": "50303f4b30048cf9316027bd2e4aff7115871a565b4539ef9d9b295eb3cf4aa1",
+   "coverage": {
+    "paragraphs_unread": 194,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 218,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Both acts were read whole for the ingest; only the provisions on working hours were compared and have norms. The rest: norms MH-2075, candidate search MH-2076."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH catering law čl. 4 st. 3, 11, 66",
+     "HNK catering law čl. 5 st. 3, 9, 10 st. 1 g), 64, 75"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Working hours: who sets them, within which limits, and the fines, compared between the two catering laws and with HNK Zakon o javnom redu i miru (9/09) čl. 7, 8 and Kanton 10 Zakon o javnom redu i miru (6/23) čl. 38, 39. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-2990"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law, all but the working hours",
+     "HNK catering law, all but the working hours"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched; leads noted while reading are in the issue.",
+    "issue": "MH-2076"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH catering law čl. 1–76",
+     "HNK catering law čl. 1–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Not searched here: this issue compared the working hours only.",
+    "issue": "MH-2076"
+   }
+  ]
+ }
+}

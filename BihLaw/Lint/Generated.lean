@@ -104,6 +104,7 @@ import BihLaw.Lint.Generated.FbihZakonOPrekrsajima
 import BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr
 import BihLaw.Lint.Generated.FbihZakonOSumama
 import BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira
+import BihLaw.Lint.Generated.FbihZakonOUgostiteljskojDjelatnosti
 import BihLaw.Lint.Generated.FbihZakonOUpravljanjuOtpadom
 import BihLaw.Lint.Generated.FbihZakonOUstanovamaSocijalneZastiteFederacijeBosneIHercegov
 import BihLaw.Lint.Generated.FbihZakonOVodama

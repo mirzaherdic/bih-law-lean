@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1231** · Rejected: **612**
+Certified: **883** (cross-checked: **883**) · Candidates: **1232** · Rejected: **612**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -28791,6 +28791,19 @@ Who: the social protection service that decides on the child allowance. Witness:
 - **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 13 st. 1 tač. a (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
   > ukupni mjesečni prihodi po članu porodice iz člana 5. ovoga zakona ne prelaze 40% (četrdeset posto) najniže plate u Federaciji utvrđene u skladu s odredbama Zakona o radu
 
+### BIH-2990 · Bars and restaurants in a settlement open until 3.00 by a general municipal decision: the municipal body sets the hours without a limit (FBiH Zakon o ugostiteljskoj djelatnosti čl. 11 st. 2) vs it may extend 24.00 by two hours at most (HNK Zakon o ugostiteljskoj djelatnosti čl. 9 st. 1 a), st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the municipal or city administrative body competent for catering, 'nadležni organ' in both laws (FBiH čl. 4 st. 3; HNK čl. 5 st. 3), here in Hercegovačko-neretvanski kanton. Witness: in the summer season it lets all restaurants and bars inside a town stay open until 3.00, by one general decision. The federal law leaves the hours to it and sets no limit; the cantonal law allows an extension to 2.00 at most. The other ways of the cantonal law are left out of the witness: the bars are not licensed for night work (čl. 9 st. 1 b)), they are not outside a settlement or in a station (c), d)), and no ruling for a single establishment is made (st. 4, which allows other hours 'za pojedine ugostiteljske objekte'). Two more limits of the same kind: hotels must stay open from 0.00 to 24.00 (st. 1), and the end of the hours of night bars and of places outside settlements may be brought forward by two hours at most (st. 3). Doubts for the certifying session: (1) whether čl. 11 st. 2 is a power to choose any hours or only names the body that sets them within other rules, so that a cantonal law may bound it; (2) tourism is a shared competence (Constitution of the Federation čl. III.2 g)), in which both may legislate (čl. III.3), and cantonal tourism policy is the canton's (čl. III.4 k)); no clause read says which law prevails, and the federal law has none on cantonal laws; (3) čl. 75 of the cantonal law applies federal regulations only where its bylaws are silent and they are not contrary to it, which is the canton's own view. Laws of two legal orders: neither the later nor the special rule decides. The fines for breaking the hours (FBiH čl. 66, HNK čl. 64) differ and are not part of this: two bodies, two misdemeanours (docs/method/conflicts.md, 'Two fine ranges for one act'). Text: FBiH from the Federal Ministry's copy, no amending act in the act lists of the gazette to 100/26; HNK transcribed from the gazette's scan, no amendment on the Ministry's list, later issues not searched. Found in MH-2060 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md, 'Working hours').
+
+- **Federation of BiH**, Zakon o ugostiteljskoj djelatnosti, čl. 11 st. 2 (Službene novine Federacije BiH 32/09) [source](https://fmoit.gov.ba/wp-content/uploads/dokumenti/Zakon-o-ugostiteljskoj-djelatnosti-bosanski-jezik-Sl.novine-br.32-09.pdf)
+  > Radno vrijeme i raspored dnevnog i sedmičnog radnog vremena u ugostiteljskim objektima, radno vrijeme u dane državnih praznika i neradnih dana u kojima je ugostitelj dužan poslovati utvrđuje nadležni organ.
+- **Canton Hercegovačko-neretvanski**, Zakon o ugostiteljskoj djelatnosti, čl. 9 st. 1 tač. a (Službene novine Hercegovačko-neretvanskog kantona 12/17) [source](https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf)
+  > iz grupe „Restorani“ i „Barovi“ od 6.00 do 24.00 sata;
+- **Canton Hercegovačko-neretvanski**, Zakon o ugostiteljskoj djelatnosti, čl. 9 st. 2 (Službene novine Hercegovačko-neretvanskog kantona 12/17) [source](https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf)
+  > Nadležni organ može najduže za 2 sata odlukom produžiti propisano radno vrijeme ugostiteljskih objekata iz stava 1. tačka a) ovog člana.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -35361,7 +35374,7 @@ Found in MH-2059. Who: a private person who let premises for prostitution in Kan
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **152** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **153** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -36079,6 +36092,12 @@ broken internal reference: 1 · reference to a deleted provision: 1
 
 - LINT-00299 (certain, broken internal reference) čl. 262: “člankom 51. stavak 2. ovoga Zakona” → čl. 51 st. 2. fbih/zakon-o-trzistu-vrijednosnih-papira čl. 51 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00299`
 - LINT-00300 (certain, reference to a deleted provision) čl. 262: “čl. 131. i 132. ovoga Zakona” → čl. 132. fbih/zakon-o-trzistu-vrijednosnih-papira čl. 132 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službene novine Federacije BiH 85/08, 109/12, 86/15, 25/17). Lean: `BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira.lint_00300`
+
+### corpus/fbih/zakon-o-ugostiteljskoj-djelatnosti
+
+broken internal reference: 1
+
+- LINT-00308 (probable, broken internal reference) čl. 17: “člana 16. stav 1. tač. od 2. do 8. ovog Zakona” → čl. 16 st. 1 tač. 8. fbih/zakon-o-ugostiteljskoj-djelatnosti čl. 16 st. 1 lists 7 numbered points (1, 2, 3, 4, 5, 6, 7) and no point 8. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. Lean: `BihLaw.Lint.Generated.FbihZakonOUgostiteljskojDjelatnosti.lint_00308`
 
 ### corpus/fbih/zakon-o-upravljanju-otpadom
 

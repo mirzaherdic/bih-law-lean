@@ -346,3 +346,14 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. Files: scans that the Ministr
 | Zakon o javnom okupljanju | 4/00 (24. 7. 2000, item 54), 13/08 (item 462) | **Ingested**, amendment applied |
 
 This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the Ministry's list names these two acts only; the gazette is not free online and was not searched. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 95, MH-2032; conventions: `corpus/conventions/misdemeanours.md`.
+
+## Hercegovačko-neretvanski kanton: law on catering (MH-2060)
+
+Recipe: `scripts/corpus/catering.py`; transcription in `scripts/corpus/transcribed/`.
+
+- **Text used**: the gazette pages of 12/17 as a scan (17 JPEG pages of 619 × 825 pixels, no text layer), `https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf`
+  (`a6d589c061915e39f94de5d14db8ec9618bd673bf4fd060bbe4b9a1442f46d42`), of the Ministry of Trade, Tourism and Environmental Protection, listed on `https://mtto.gov.ba/zakoni/`.
+- **Croatian edition** (Narodne novine HNŽ 12/17): `https://mtto.gov.ba/wp-content/uploads/2024/03/Zakon-_o-ugostiteljskoj-djelatnost.pdf` (`fe1329c637ccd22f1bf79563985e22460b28643a2b90c60856035a03f52a465e`), letters drawn as outlines
+  (`render_outlines.py` shows them sharply). Pages 3, 14 and 15 (čl. 9, 62 to 65) were compared: the same hours and amounts.
+- **Amendment check** (2026-12-25): no amendment on the Ministry's list, nor in the Assembly's lists of adopted acts 2018–2024. Later lists are not posted; the gazette is not free online.
+- **Access**: `mtto.hnzk.ba` has no documents; the Ministry's own site is `mtto.gov.ba`.

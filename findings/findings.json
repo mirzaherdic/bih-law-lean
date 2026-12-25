@@ -155733,5 +155733,45 @@
     "explanation": "Found in MH-2059. Who: a private person who let premises for prostitution in Kanton 10 before 2 August 2023, when the new law came into force, and whose case is decided after it, without mitigating circumstances. Čl. 47 tells the court to apply the law of 2007: a fine of 1.000 to 2.000 KM (čl. 9 st. 2). The new law punishes the same act with 200 to 800 KM (čl. 32 st. 2). The Covenant gives the offender the benefit of the lighter penalty, so the court owes a fine of at most 800 KM; no fine satisfies both. The same holds for a private person who held an unannounced fireworks show that disturbed people: 500 to 700 KM under 4/07 čl. 26, 200 to 400 KM under 6/23 čl. 25 st. 1. The European Convention prints only the ban on a heavier penalty, but the Court reads the rule of the milder later law into čl. 7 st. 1 for every case without a final judgment (Scoppola v. Italy (No. 2) [GC], 10249/03, 17 September 2009, §§ 103-109). Other lowered fines leave a range that meets both laws, such as gambling by a natural person: 500 to 800 KM (4/07 čl. 10 st. 1), 400 to 600 KM (6/23 čl. 14 st. 1). Do these rules reach misdemeanours? Both texts say 'krivično djelo'. For the Convention, yes: in Muslija v. Bosnia and Herzegovina (32042/11, 14 January 2014, §§ 25-31) the Court held a minor offence of a cantonal public order law of the FBiH criminal by its nature, and reads 'criminal charge' and 'penalty' in čl. 6 and 7 the same way; Maresti v. Croatia (55759/07, 25 June 2009, §§ 55-61) likewise. For the Covenant no decision was read. The Constitution of BiH applies the Convention directly, with priority over all other law (čl. II st. 2), and lists the Covenant in Aneks I tač. 7. Doubts to decide before a proof. (1) The Covenant's word 'krivično djelo' may be read as leaving out misdemeanours. (2) The Convention's text alone does not state the milder-law rule; it rests on case law. (3) Priority: the constitution's rule settles which provision a court applies, but čl. 47 stays in the law and commands the opposite; the higher rank does not remove the conflict (docs/method/conflicts.md). (4) The Zakon o prekršajima FBiH has no milder-law rule, and its čl. 18 does not take over čl. 5 of the Krivični zakon; a court could still read one into čl. 47. (5) Its čl. 19 lets a fine go below the minimum where there are mitigating circumstances, so the case is one without them. (6) Time: such a misdemeanour is barred after two years, and in any case after four (čl. 50, 52 st. 3), so by 1 August 2027 no case is left. (7) The texts of both treaties are unofficial translations. Severity low: a transitional rule for few cases.",
     "found_in": "MH-2059",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2990",
+    "title": "Bars and restaurants in a settlement open until 3.00 by a general municipal decision: the municipal body sets the hours without a limit (FBiH Zakon o ugostiteljskoj djelatnosti čl. 11 st. 2) vs it may extend 24.00 by two hours at most (HNK Zakon o ugostiteljskoj djelatnosti čl. 9 st. 1 a), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ugostiteljskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 32/09",
+        "url": "https://fmoit.gov.ba/wp-content/uploads/dokumenti/Zakon-o-ugostiteljskoj-djelatnosti-bosanski-jezik-Sl.novine-br.32-09.pdf",
+        "article": "čl. 11 st. 2",
+        "quote": "Radno vrijeme i raspored dnevnog i sedmičnog radnog vremena u ugostiteljskim objektima, radno vrijeme u dane državnih praznika i neradnih dana u kojima je ugostitelj dužan poslovati utvrđuje nadležni organ."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o ugostiteljskoj djelatnosti",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 12/17",
+        "url": "https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf",
+        "article": "čl. 9 st. 1 tač. a",
+        "quote": "iz grupe „Restorani“ i „Barovi“ od 6.00 do 24.00 sata;"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o ugostiteljskoj djelatnosti",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 12/17",
+        "url": "https://mtto.gov.ba/wp-content/uploads/2025/07/Zakon-o-ugostiteljskoj-djelatnosti-HNK-BOS.pdf",
+        "article": "čl. 9 st. 2",
+        "quote": "Nadležni organ može najduže za 2 sata odlukom produžiti propisano radno vrijeme ugostiteljskih objekata iz stava 1. tačka a) ovog člana."
+      }
+    ],
+    "explanation": "Who: the municipal or city administrative body competent for catering, 'nadležni organ' in both laws (FBiH čl. 4 st. 3; HNK čl. 5 st. 3), here in Hercegovačko-neretvanski kanton. Witness: in the summer season it lets all restaurants and bars inside a town stay open until 3.00, by one general decision. The federal law leaves the hours to it and sets no limit; the cantonal law allows an extension to 2.00 at most. The other ways of the cantonal law are left out of the witness: the bars are not licensed for night work (čl. 9 st. 1 b)), they are not outside a settlement or in a station (c), d)), and no ruling for a single establishment is made (st. 4, which allows other hours 'za pojedine ugostiteljske objekte'). Two more limits of the same kind: hotels must stay open from 0.00 to 24.00 (st. 1), and the end of the hours of night bars and of places outside settlements may be brought forward by two hours at most (st. 3). Doubts for the certifying session: (1) whether čl. 11 st. 2 is a power to choose any hours or only names the body that sets them within other rules, so that a cantonal law may bound it; (2) tourism is a shared competence (Constitution of the Federation čl. III.2 g)), in which both may legislate (čl. III.3), and cantonal tourism policy is the canton's (čl. III.4 k)); no clause read says which law prevails, and the federal law has none on cantonal laws; (3) čl. 75 of the cantonal law applies federal regulations only where its bylaws are silent and they are not contrary to it, which is the canton's own view. Laws of two legal orders: neither the later nor the special rule decides. The fines for breaking the hours (FBiH čl. 66, HNK čl. 64) differ and are not part of this: two bodies, two misdemeanours (docs/method/conflicts.md, 'Two fine ranges for one act'). Text: FBiH from the Federal Ministry's copy, no amending act in the act lists of the gazette to 100/26; HNK transcribed from the gazette's scan, no amendment on the Ministry's list, later issues not searched. Found in MH-2060 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md, 'Working hours').",
+    "found_in": "MH-2060",
+    "found_at": "2026-12-25"
   }
 ]

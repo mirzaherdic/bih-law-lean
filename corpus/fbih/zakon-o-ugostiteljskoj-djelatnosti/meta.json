@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o ugostiteljskoj djelatnosti",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 32/09",
+  "source_urls": [
+    "https://fmoit.gov.ba/wp-content/uploads/dokumenti/Zakon-o-ugostiteljskoj-djelatnosti-bosanski-jezik-Sl.novine-br.32-09.pdf"
+  ],
+  "fetched_at": "2026-12-25T20:15:43Z",
+  "consolidated": false,
+  "articles": 76,
+  "published": {
+    "issue": "32/09",
+    "date": "2009-05-11",
+    "source": "sluzbenilist.ba, act list of issue 32/09 (MH-2060)"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "As published in 32/09 of 11. 5. 2009; in force on the eighth day after publication (čl. 76). It ended the catering provisions of the Zakon o turističko-ugostiteljskoj djelatnosti 19/96, 28/03 (čl. 75).",
+    "Source: the text posted by the Federal Ministry of Environment and Tourism (fmoit.gov.ba), the ministry that applies the law, in Bosnian and Croatian; not a gazette page.",
+    "Amendment check (2026-12-25): the act lists of Službene novine FBiH 2001 to 100/26 (gazette_toc.py, titles with UGOSTITELJ, TURIS, TURIZ) show no act amending or ending it; issues that could not be read: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005. The lists of cases of the Constitutional Court of FBiH in documentation/maintenance/ (mh-1152, mh-1480) show no judgment on it.",
+    "Some cantons have catering laws of their own (Hercegovačko-neretvanski 12/17, in this corpus; Zapadnohercegovački 12/09, 12/11, 10/17, which the Constitutional Court of FBiH reviewed in U-10/26). On the federal list of the Ministry of Economy of Kanton 10 this law stands with no cantonal one beside it.",
+    "Paragraphs are not numbered; they are cited by position.",
+    "As printed: čl. 17 cites points 2 to 8 of čl. 16 st. 1, which has 7; čl. 66 'taka 3'; čl. 70 names čl. 65, 67 and 68, not 66. The heading 'Člana 11.' is read as 'Član 11.'. Recipe: scripts/corpus/catering.py."
+  ],
+  "norms_partial": "MH-2060 extracted only the provisions on working hours and the fines for breaking them, which it compared; the rest is the work of MH-2075."
+}
