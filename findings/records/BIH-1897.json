@@ -41,9 +41,31 @@
       "article": "čl. 13 st. 7",
       "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
       "quote": "Oduzimanje putne isprave predstavlja zabranu za izdavanje nove putne isprave istoj osobi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 75",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Na lični zahtjev, odnosno zahtjev staratelja, opunomoćenika ili zakonskog zastupnika stranca kome je konačnom odlukom iz člana 41. (1) a) ovog zakona priznat status izbjeglice u BiH Ministarstvo može izdati putnu ispravu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Strani državljani koji imaju priznat status izbjeglice u Bosni i Hercegovini imaju pravo na putnu ispravu za izbjeglice"
     }
   ],
-  "explanation": "A refugee's travel document was seized because they let another person use it; years later the refugee, whose status continues, applies for a new one. The asylum law gives them the right, an earlier seizure is not among the grounds of refusal of čl. 7 of the rulebook, and the travel documents law knows a ban on issue only as a protective measure of up to two years. The rulebook makes every seizure a ban without an end. The rulebook for stateless persons, of the same day, ends the same ban when the reasons for the seizure end (čl. 13 st. 8). BIH-1878 is the same clash for citizens under another act. Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the ban may be read as lasting only while the reasons last, as st. 10 provides for a temporary seizure. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1391 (BihLaw.Findings.Bih1897.conflict : GenuineConflict); awaits the cross-check. A refugee's travel document was seized because they let another person use it; its two years have since run out, the status continues, and they file a complete application for a new one. No ground of refusal exists and no ban was imposed. The asylum law gives them the document. An earlier seizure is a ground of refusal neither in čl. 21 of the travel documents law nor in čl. 7 of the rulebook, and that law knows a ban on issue only as a protective measure of at most two years for the misdemeanours of čl. 25a; lending the document is one of čl. 25b, without such a measure. The rulebook makes every seizure a ban without an end. BIH-1878 is the same clash for citizens under another act and is read in the same way. How asylum law čl. 75 ('može izdati') stands to čl. 78 st. 2: the document is a right. Čl. 78 st. 2 says so, st. 3 obliges the Ministry of Security to secure it, and the travel documents law čl. 3 st. 2 says the same of recognised refugees; čl. 75 names who issues it, on whose application and for how long. If 'može' did leave a discretion, the law would still allow the Ministry of Security to issue the document where the rulebook forbids it; the theorem is proved for both readings. Decisions on the doubts: (1) the ban has no end in the text; the rulebook for stateless persons, of the same day, ends its ban when the reasons for the seizure end (čl. 13 st. 8), and st. 10 of this one concerns temporary seizures only. Read as lasting only while the reason does, the ban would not reach this case (apart_if_ban_ends_with_reason). (2) One document for one person could explain the ban while the seized document is valid, so the claim is limited to an applicant without a valid one. (3) Where a ground of čl. 21 or a protective measure exists, nothing collides (apart_where_law_refuses). The law prevails over the rulebook, which names the norm to apply but does not cure the rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); formalized in MH-1391.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1897",
+    "theorem": "BihLaw.Findings.Bih1897.conflict"
+  }
 }

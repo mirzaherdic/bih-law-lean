@@ -32,9 +32,40 @@
       "article": "čl. 7 tač. c",
       "url": "https://www.sluzbenilist.ba/page/akt/06wz2NCzIAU=",
       "quote": "ako je u slučaju podnosioca zahtjeva pokrenut postupak prestanka ili ukidanja izbjegličkog statusa;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 75",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Na lični zahtjev, odnosno zahtjev staratelja, opunomoćenika ili zakonskog zastupnika stranca kome je konačnom odlukom iz člana 41. (1) a) ovog zakona priznat status izbjeglice u BiH Ministarstvo može izdati putnu ispravu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 78 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Pristup pravima iz stava (1) a) i stava (2) ovog člana osigurava Ministarstvo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Strani državljani koji imaju priznat status izbjeglice u Bosni i Hercegovini imaju pravo na putnu ispravu za izbjeglice"
     }
   ],
-  "explanation": "The Ministry of Security has started proceedings to end a person's refugee status. Until its decision, and during a court action against it, which suspends its execution, the person is still a refugee with the rights of čl. 78, the travel document among them. The rulebook orders a refusal as soon as proceedings have started. Such a document already issued is not seized on this ground (čl. 12 st. 1 tač. c names only tač. b and e of čl. 7), and the Ministry seizes it only once the status has ended by a final decision (st. 4). Doubts: (1) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (2) the travel documents law čl. 22 speaks of refusals 'iz drugih razloga'; (3) proceedings may be started by the refugee (čl. 54 st. 1). Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1391 (BihLaw.Findings.Bih1896.conflict : GenuineConflict); awaits the cross-check. The Ministry of Security has started, of its own motion, proceedings to end a person's refugee status, for example because circumstances in the country of origin have changed, and has not decided. Until a decision has effect the person is a refugee with the rights of čl. 78; a court action even suspends the decision (čl. 54 st. 3). The rulebook orders a refusal as soon as proceedings have started. How asylum law čl. 75 ('može izdati') stands to čl. 78 st. 2: the document is a right. Čl. 78 st. 2 says so, st. 3 obliges the Ministry of Security to secure it, and the travel documents law čl. 3 st. 2 says the same of recognised refugees; čl. 75 names who issues it, on whose application and for how long. If 'može' did leave a discretion, the law would still allow the Ministry of Security to issue the document where the rulebook, an act of another ministry, orders a refusal; the theorem is proved for both readings. Decisions on the doubts: (1) asylum law čl. 81 st. 2 ('postupanje kod izdavanja i druga tehnička pitanja') is not read as a power to add a ground of refusal, as in BIH-1891; a reader who takes it so finds no conflict. (2) Čl. 22 of the travel documents law ('iz drugih razloga') gives an appeal and creates no ground. (3) The refugee's own request may start the proceedings (čl. 54 st. 1); a person who has expressly renounced the status is not the case claimed. (4) The grounds of refusal and the ban of the travel documents law (čl. 21, 25a st. 2) are exceptions of the right and absent in the witness. The rulebook itself has a document already issued given up or seized only once the status has ended (čl. 11 st. 2, 12 st. 4). Once it has ended nothing collides (apart_once_status_ended). The law prevails over the rulebook, which names the norm to apply but does not cure the rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); formalized in MH-1391.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1896",
+    "theorem": "BihLaw.Findings.Bih1896.conflict"
+  }
 }

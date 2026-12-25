@@ -32,9 +32,31 @@
       "article": "čl. 74 st. 3",
       "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
       "quote": "Zahtjev za zamjenu izbjegličkog kartona ili kartona o supsidijarnoj zaštiti podnosi se 30 dana prije isteka roka važenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o azilu",
+      "gazette": "Službeni glasnik BiH 11/16, 16/16",
+      "article": "čl. 75",
+      "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+      "quote": "Na lični zahtjev, odnosno zahtjev staratelja, opunomoćenika ili zakonskog zastupnika stranca kome je konačnom odlukom iz člana 41. (1) a) ovog zakona priznat status izbjeglice u BiH Ministarstvo može izdati putnu ispravu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Strani državljani koji imaju priznat status izbjeglice u Bosni i Hercegovini imaju pravo na putnu ispravu za izbjeglice"
     }
   ],
-  "explanation": "A refugee whose card runs out in two months needs a travel document, for the first time or because the old one was lost. The status does not depend on the card's validity, and the asylum law gives every refugee the right to the document without a time limit for applying. The rulebook allows applications only up to three months before the card expires. The card itself is replaced on an application filed 30 days before it expires, so for some two months the refugee can neither apply nor obtain a new card. Doubts: (1) a late application is not among the grounds of refusal of čl. 7 of the rulebook, so the time limit may be meant as an instruction only; (2) the asylum law čl. 75 says the Ministry 'može izdati' the document, which may leave it a discretion, although čl. 78 st. 2 calls it a right; (3) the rulebook's power (asylum law čl. 81 st. 2) covers 'postupanje kod izdavanja'. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1391 (BihLaw.Findings.Bih1895.conflict : GenuineConflict); awaits the cross-check. A refugee loses the travel document when the refugee card has two months left, and applies for a new one. The status does not depend on the card, and the asylum law admits the application of every recognised refugee without a time limit. The rulebook has the application filed at the latest three months before the card expires. The card is replaced on an application filed 30 days before it expires, so for some two months the refugee can neither apply in time nor replace the card. How asylum law čl. 75 ('može izdati') stands to čl. 78 st. 2: the document is a right. Čl. 78 st. 2 says so, st. 3 obliges the Ministry of Security to secure it, and the travel documents law čl. 3 st. 2 says the same of recognised refugees; čl. 75 names who issues it, on whose application and for how long. The conflict does not depend on this: a discretion too is exercised on an application, and čl. 75 admits one at any time. Decisions on the doubts: (1) a late application is not among the grounds of refusal of čl. 7 of the rulebook, while the rulebook on stateless persons of the same day has such a ground (čl. 7 st. 1 tač. f); so what is compared is the filing, which 'najkasnije' forbids, not a refusal. A reader who takes the time limit as advice only finds no conflict (apart_if_advice_only). (2) The rulebook's power (asylum law čl. 81 st. 2: 'postupanje kod izdavanja i druga tehnička pitanja') is not read as covering a time after which a right cannot be claimed. How the Ministry treats late applications was not checked. The law prevails over the rulebook, which names the norm to apply but does not cure the rulebook. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md); formalized in MH-1391.",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1895",
+    "theorem": "BihLaw.Findings.Bih1895.conflict"
+  }
 }
