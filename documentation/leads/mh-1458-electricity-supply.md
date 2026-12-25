@@ -1,7 +1,7 @@
 # MH-1458: leads noticed while extracting the FBiH general conditions for supplying electricity (59/24, 43/25)
 
 Noticed while reading the act beside the electricity law (60/23); not searched and not verified against other acts; none is a finding. For the candidate search (MH-1457). "GC" is the general
-conditions, "Law" the Zakon o električnoj energiji. FERK's decision of 22. 12. 2026 (MH-1459) changes some of these provisions.
+conditions, "Law" the Zakon o električnoj energiji. FERK's decision of 22. 12. 2026 (MH-1799) changes some of these provisions.
 
 | Provisions | Lead |
 |---|---|

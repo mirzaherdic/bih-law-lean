@@ -262,7 +262,7 @@ Act: `fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine` (60/23)
 Act: `fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom` (59/24, 43/25)
 
 - Norms of the whole act and the Prilog; conventions: `corpus/conventions/energy-and-communal-services.md`; leads for the candidate search: `documentation/leads/mh-1458-electricity-supply.md`.
-- Extracted from the text before FERK's decision of 22. 12. 2026 (not in the act lists on 24. 12. 2026). When it is applied (MH-1459), the norms and records of čl. 7, 8, 14, 15, 32, 51,
+- Extracted from the text before FERK's decision of 22. 12. 2026 (not in the act lists up to 100/26, read on 25. 12. 2026). When it is applied (MH-1799), the norms and records of čl. 7, 8, 14, 15, 32, 51,
   56, 59, 62, 63, 66, 74, 81 and 82 must be read again.
 - Read as printed: čl. 74 st. (1) with points e) to j) of čl. 71 st. (1); Prilog čl. 1 st. (2) with čl. 62 st. (4), which does not exist. čl. 14 st. (3) and (4) each have a norm, though (4) repeats (3).
 - čl. 54 st. (4) and čl. 73 st. (1) name no event their time runs from: no `deadline_from`.
