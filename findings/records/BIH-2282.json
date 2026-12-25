@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2282",
+  "status": "candidate",
+  "found_in": "MH-1361",
+  "found_at": "2026-12-25",
+  "title": "Letting or lending a municipality's office premises to other authorities: decided by the mayor (FBiH Zakon o organizaciji organa uprave čl. 115 st. 2) vs by the council (FBiH Zakon o principima lokalne samouprave čl. 35 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 115 st. 2",
+      "quote": "općinski načelnik, odnosno gradonačelnik odlučuju o raspodjeli (davanju) nepokretnih stvari na korištenje organima uprave i upravnim organizacijama, o davanju tih stvari na privremeno korištenje, u zakup, ili na poslugu drugim organima vlasti, uz naknadu, ili bez naknade"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 35 st. 3",
+      "quote": "Vijeće odlučuje o pribavljanju, korištenju, upravljanju i raspolaganju imovinom jedinice lokalne samouprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 13 st. 2 alineja 5",
+      "quote": "donosi odluke o upravljanju i raspolaganju imovinom jedinice lokalne samouprave"
+    }
+  ],
+  "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor and the council of a municipality or city. Witness: the municipality owns an office building used by its services; two rooms are to be let to a cantonal ministry. Under 35/05 čl. 115 st. 2 the mayor decides on it; under 49/06 čl. 35 st. 3 the council decides on the use and management of the municipality's property. There is one decision to take, and the two organs may take it differently. Priority: laws of one order and rank. 49/06 is the later one, but on this matter the general one (all property of the unit); 35/05 is the earlier and special one (premises for the work of the administration): lex posterior generalis against lex prior specialis, so neither rule settles it. 49/06 has no clause on contrary federal laws except the duty of the Federation to align its laws (čl. 58 st. 2), and 35/05 was not amended. Doubts: (1) the council may decide in general and leave single lettings to the mayor, which honours both only if the council chooses to; (2) if the special rule is held to survive, the pair is settled for the mayor. In Zapadnohercegovački kanton see the companion finding on ZOTU čl. 103 st. 2."
+}

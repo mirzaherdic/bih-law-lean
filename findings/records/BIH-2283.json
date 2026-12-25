@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2283",
+  "status": "candidate",
+  "found_in": "MH-1361",
+  "found_at": "2026-12-25",
+  "title": "Letting or lending a municipality's real property to other authorities in Zapadnohercegovački kanton: decided by the mayor (Zakon o organizaciji tijela uprave čl. 103 st. 2) vs by the council (FBiH Zakon o principima lokalne samouprave čl. 35 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 103 st. 2",
+      "quote": "Vlada Županije, a u gradu, odnosno općini gradonačelnik, odnosno općinski načelnik, odlučuju o davanju ili uzimanju nepokretnih stvari u zakup ili na poslugu tijelima uprave, upravnim organizacijama i drugim tijelima vlasti uz naknadu ili bez naknade"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 35 st. 3",
+      "quote": "Vijeće odlučuje o pribavljanju, korištenju, upravljanju i raspolaganju imovinom jedinice lokalne samouprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 13 st. 2 alineja 5",
+      "quote": "donosi odluke o upravljanju i raspolaganju imovinom jedinice lokalne samouprave"
+    }
+  ],
+  "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor and the council of a municipality or city in the canton. Witness: a municipality is to let two rooms of its office building to a cantonal ministry; the cantonal law has the mayor decide, 49/06 the council. The paragraph was written by 6/20 čl. 12 (in force 19. 3. 2020), so čl. 58 st. 4 of 49/06, which ended contrary provisions of cantonal laws on local self-government when it entered into force, does not reach it. The canton's own law on local self-government gives the decision on the municipality's property to the council too (3/09 čl. 19, 49 st. 3); within the canton the later and special rule of 6/20 settles that pair. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one (subordinate illegality). Doubt: the federal law 35/05 čl. 115 st. 2 has nearly the cantonal rule; if within federal law it survives against 49/06 as the special one, the federal law says the same as the canton's and nothing is left. Decide the companion finding on 35/05 čl. 115 st. 2 first."
+}

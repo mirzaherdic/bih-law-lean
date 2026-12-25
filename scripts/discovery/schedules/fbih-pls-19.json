@@ -1,0 +1,103 @@
+{
+  "act_dir": "fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+  "version": "49/06 with 51/09 applied",
+  "id": "fbih-pls-19",
+  "module": "FbihPls19",
+  "title": "FBiH law on the principles of local self-government čl. 19, 20, 21: whether an adopted municipal budget is executed while a procedure about it runs",
+  "situation": {
+    "name": "BudgetUnderReview",
+    "doc": "One adopted budget of a unit of local self-government on a day on which every procedure asked for about it still runs."
+  },
+  "features": [
+    {
+      "field": "arbitration",
+      "kind": "bool",
+      "name": "arbitration on the budget was asked for and no decision is taken yet",
+      "evidence": {
+        "article": "čl. 19 st. 4",
+        "quote": "Do donošenja arbitražne odluke budžet se izvršava."
+      }
+    },
+    {
+      "field": "unlawful",
+      "kind": "bool",
+      "name": "the other organ asked for a review of the act as unconstitutional or unlawful and was not yet told the outcome",
+      "evidence": {
+        "article": "čl. 20 st. 1",
+        "quote": "preispita odluku ili akt koji smatra neustavnim ili nezakonitim"
+      }
+    },
+    {
+      "field": "harmful",
+      "kind": "bool",
+      "name": "the other organ asked for a review of the act as harmful and it has not yet taken place",
+      "evidence": {
+        "article": "čl. 21 st. 1",
+        "quote": "preispita odluku, ili akt koji smatra štetnim po jednicu lokalne samouprave"
+      }
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Execution",
+    "doc": "whether the act is executed meanwhile",
+    "values": [
+      { "ctor": "executed", "label": "budžet se izvršava" },
+      { "ctor": "suspended", "label": "se taj akt neće izvršiti", "spellings": ["se ona ne primjenjuje"] }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every adopted budget; the case without any procedure has its rule in čl. 18 st. 4 (in force after publication)",
+    "evidence": {
+      "article": "čl. 18 st. 4",
+      "quote": "Budžet stupa na snagu nakon objavljivanja u službenom glasilu jedinice lokalne samouprave."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 19 st. 4",
+      "norm": "fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine#cl-19-4",
+      "given": [["arbitration", true, "Do donošenja arbitražne odluke"]],
+      "when": [],
+      "out": "executed",
+      "evidence": "Do donošenja arbitražne odluke budžet se izvršava."
+    },
+    {
+      "cite": "čl. 20 st. 2",
+      "norm": "fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine#cl-20-2.2",
+      "given": [["unlawful", true, "U slučaju iz prethodnog stava"]],
+      "when": [],
+      "out": "suspended",
+      "evidence": "U slučaju iz prethodnog stava nadležni organ dužan je preispitati svoju odluku, odnosno akt u roku od 30 dana i obavijestiti vijeće, odnosno načelnika o svojoj odluci do kada se taj akt neće izvršiti."
+    },
+    {
+      "cite": "čl. 21 st. 2",
+      "norm": "fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine#cl-21-2.2",
+      "given": [["harmful", true, "preispitat će je"]],
+      "when": [],
+      "out": "suspended",
+      "evidence": "Organ koji je donio odluku preispitat će je nakon 15 dana do kada se ona ne primjenjuje."
+    }
+  ],
+  "readings": [
+    "The budget is a decision of the council (čl. 13 st. 2 alineja 2, čl. 18 st. 1), so čl. 20 and 21 reach it by their words 'odluku ili akt'; neither excepts it.",
+    "The three procedures can run on one day: arbitration is asked for within seven days, a review within three days of the decision; arbitration lasts up to a month, a review up to 30 days or 15 days.",
+    "The case with no procedure pending is no gap: the budget is in force after publication (čl. 18 st. 4) and is executed (čl. 15 st. 1 alineja 5)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 20 st. 3",
+      "quote": "Kada vijeće, odnosno načelnik/ca potvrdi svoju odluku, odnosno akt, vijeće, odnosno načelnik/ca može u roku od 15 dana pokrenuti postupak preispitivanja odluke, odnosno akta pred nadležnim organom u skladu sa ustavom i zakonom.",
+      "status": "unsupported",
+      "why": "a further procedure under other acts; the paragraph says nothing on execution"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

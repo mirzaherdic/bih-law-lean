@@ -8199,6 +8199,128 @@
       }
     },
     {
+      "schedule": "fbih-pls-19",
+      "pair": [
+        "čl. 19 st. 4",
+        "čl. 21 st. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "arbitration": true,
+          "unlawful": false,
+          "harmful": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPls19",
+        "theorem": "BihLaw.Discovery.FbihPls19.genuine_c19_4_c21_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2278",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH law on the principles of local self-government čl. 19, 20, 21: čl. 19 st. 4 and čl. 21 st. 2 both apply at  (arbitration = true, unlawful = false, harmful = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+            "article": "čl. 19 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+            "quote": "Do donošenja arbitražne odluke budžet se izvršava."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+            "article": "čl. 21 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+            "quote": "Organ koji je donio odluku preispitat će je nakon 15 dana do kada se ona ne primjenjuje."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pls-19: at  (arbitration = true, unlawful = false, harmful = true) both čl. 19 st. 4 and čl. 21 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The budget is a decision of the council (čl. 13 st. 2 alineja 2, čl. 18 st. 1), so čl. 20 and 21 reach it by their words 'odluku ili akt'; neither excepts it. The three procedures can run on one day: arbitration is asked for within seven days, a review within three days of the decision; arbitration lasts up to a month, a review up to 30 days or 15 days. The case with no procedure pending is no gap: the budget is in force after publication (čl. 18 st. 4) and is executed (čl. 15 st. 1 alineja 5). Not modelled: čl. 20 st. 3 (a further procedure under other acts; the paragraph says nothing on execution).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pls-19",
+      "pair": [
+        "čl. 19 st. 4",
+        "čl. 20 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "arbitration": true,
+          "unlawful": true,
+          "harmful": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPls19",
+        "theorem": "BihLaw.Discovery.FbihPls19.genuine_c19_4_c20_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2278",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH law on the principles of local self-government čl. 19, 20, 21: čl. 19 st. 4 and čl. 20 st. 2 both apply at  (arbitration = true, unlawful = true, harmful = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+            "article": "čl. 19 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+            "quote": "Do donošenja arbitražne odluke budžet se izvršava."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+            "article": "čl. 20 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+            "quote": "U slučaju iz prethodnog stava nadležni organ dužan je preispitati svoju odluku, odnosno akt u roku od 30 dana i obavijestiti vijeće, odnosno načelnika o svojoj odluci do kada se taj akt neće izvršiti."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pls-19: at  (arbitration = true, unlawful = true, harmful = false) both čl. 19 st. 4 and čl. 20 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The budget is a decision of the council (čl. 13 st. 2 alineja 2, čl. 18 st. 1), so čl. 20 and 21 reach it by their words 'odluku ili akt'; neither excepts it. The three procedures can run on one day: arbitration is asked for within seven days, a review within three days of the decision; arbitration lasts up to a month, a review up to 30 days or 15 days. The case with no procedure pending is no gap: the budget is in force after publication (čl. 18 st. 4) and is executed (čl. 15 st. 1 alineja 5). Not modelled: čl. 20 st. 3 (a further procedure under other acts; the paragraph says nothing on execution).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-pripadnost-naknade",
       "pair": [
         "čl. 4 tač. c",

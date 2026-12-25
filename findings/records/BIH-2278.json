@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2278",
+  "status": "candidate",
+  "found_in": "MH-1361",
+  "found_at": "2026-12-25",
+  "title": "Adopted municipal budget under arbitration and under review at once: executed until the arbitral decision (FBiH Zakon o principima lokalne samouprave čl. 19 st. 4) vs not executed until the review the other organ asked for is done (čl. 20 st. 2, 21 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 19 st. 4",
+      "quote": "Do donošenja arbitražne odluke budžet se izvršava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 20 st. 1",
+      "quote": "Vijeće, odnosno, načelnik/ca može u roku od tri dana nakon donošenja odluke zatražiti da vijeće, odnosno načelnik/ca preispita odluku ili akt koji smatra neustavnim ili nezakonitim."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 20 st. 2",
+      "quote": "do kada se taj akt neće izvršiti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 21 st. 2",
+      "quote": "Organ koji je donio odluku preispitat će je nakon 15 dana do kada se ona ne primjenjuje."
+    }
+  ],
+  "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the mayor, who executes the budget (čl. 15 st. 1 alineja 5). Witness: the council adopts this year's budget on 10 February and it is published at once. On 12 February the mayor asks the council to review it, because the mayor holds one appropriation to be unlawful, and also asks for arbitration, because another position endangers the working of the municipality. On 20 February neither procedure has ended: čl. 19 st. 4 has the budget executed, čl. 20 st. 2 forbids its execution. The same follows with čl. 21 st. 2 when the review was asked for because the budget is harmful. The budget is a decision of the council (čl. 13 st. 2 alineja 2, 18 st. 1), and čl. 20 and 21 speak of 'odluku ili akt' without excepting it. Search: schedule scripts/discovery/schedules/fbih-pls-19.json. Priority: one act, so no later rule. Lex specialis is the main doubt: čl. 19 speaks of the budget alone, čl. 20 and 21 of every decision; but čl. 19 st. 4 applies only where arbitration was asked for and čl. 20 only where a review was, so neither scope lies within the other. Čl. 19 and 21 are nearer to each other (both about harm), so for čl. 21 the special rule is easier to defend than for čl. 20 (unlawfulness, which the arbitral body does not judge). Second doubt: 'budžet se izvršava' may only say that the request for arbitration itself does not suspend. The laws of Županija Posavska (čl. 26 st. 4, 27 st. 2) and Zapadnohercegovački kanton (čl. 27 st. 4, 28 st. 2) copy the two rules."
+}

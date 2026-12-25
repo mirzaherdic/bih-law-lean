@@ -307,8 +307,8 @@ Acts: `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovi
 - **Gaps in the text.** čl. 19 st. 1 (seven days) and 20 st. 3 (15 days) do not say when the period starts, and čl. 18 st. 3 does not say what happens to a budget the mayor
   proclaims when the council later adopts one.
 - **Spent**: čl. 60a (1. 4. to 30. 9. 2009) and the periods of čl. 58 and 60 st. 2.
-- **Leads, not findings**: čl. 15 st. 1 alineje 7 and 8 against 35/05 čl. 49 st. 4, 50 and 52 st. 1 tač. 3 and 4 (the council founds the services and consents to the
-  rulebook); čl. 18 against the Zakon o budžetima čl. 35 (whether and how that article reaches municipalities was not read here).
+- **Leads**, searched in MH-1361 (`documentation/leads/mh-1361-principles-of-local-self-government.md`; BIH-2278 to 2283): čl. 15 st. 1 alineje 7 and 8 against 35/05 čl. 49 st. 4,
+  50 and 52 st. 1 tač. 3 and 4 is no open pair; the Zakon o budžetima čl. 35 reaches municipalities through its čl. 38 and prevails over čl. 18 where they differ (its čl. 105).
 
 ## Pravilnik o kancelarijskom poslovanju (MH-1373)
 

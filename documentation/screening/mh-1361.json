@@ -1,0 +1,176 @@
+{
+ "issue": "MH-1361",
+ "kind": "sweep",
+ "title": "Find candidates: the FBiH law on the principles of local self-government (49/06, 51/09) within itself and against the laws on administration (35/05, ŽZH), the budget law and the FBiH Constitution",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "e016766d417119e266f60719f8f438762b0b907809ee3493aa49d9b5ffce2b40",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–61, 60a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "Every article read, within the law and against 35/05, the ZOTU of Zapadnohercegovački kanton, the budget law and the FBiH Constitution (the articles read are listed in the leads file, with the settled and dropped pairs and their reasons). The cantonal laws on local self-government were compared in MH-1380, MH-1389 and MH-1690.",
+    "findings": [
+     "BIH-2278",
+     "BIH-2279",
+     "BIH-2280",
+     "BIH-2281",
+     "BIH-2282",
+     "BIH-2283"
+    ],
+    "related": [
+     "BIH-1451",
+     "BIH-1960",
+     "BIH-1965"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 19 st. 4, 20 st. 2, 21 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md",
+     "scripts/discovery/schedules/fbih-pls-19.json"
+    ],
+    "note": "Execution of an adopted budget by the procedures pending. Čl. 19 st. 4 collides with čl. 20 st. 2 and with čl. 21 st. 2; the case with no procedure pending, shown as a gap, has its rule in čl. 18 st. 4 and 15 st. 1 alineja 5.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pls-19"
+    ],
+    "findings": [
+     "BIH-2278"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "The other categories (organs, competences, revenues, kinds of supervision) are each sorted by one provision of the act. The tool takes one act, so the comparison with the other acts was made by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 18 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "The ceiling is last year's execution less capital investments, a computed value; compared by hand with the budget law čl. 35 st. 4 (semantic, leads file)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "The numbers (30.000 and 10.000 inhabitants in čl. 5, 90 days in čl. 18, 7, 3, 30 and 15 days in čl. 19 to 21, 5% in čl. 45, 30 days in čl. 46 and 53, two thirds in čl. 13 and 51) stand once each for their case; čl. 18 st. 2 and 3 use the 90 days alike."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–61, 60a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "Every condition read with the articles it refers to. Čl. 5 st. 3 and 4 are exceptions to st. 1 and 2, not empty; čl. 60a and the periods of čl. 58 and 60 st. 2 are spent, not contradictory in their words.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–61, 60a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "Every time limit read with what starts it. The review of čl. 20 st. 2 and 21 st. 2 can be done in time, also as one review; the transfer of čl. 58 st. 2 can be made with the funds of čl. 59.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2, 3, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "Two definitions and one circle: 'lokalna samouprava' (čl. 2) uses 'jedinica lokalne samouprave', which čl. 3 names by itself (municipalities and cities), so the circle fixes one meaning. 'Grad' (čl. 5) has one definition with express extensions.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "The express domain of čl. 1 read against the chapters. What is spent between day 90 and the proclaimed budget is answered by the budget law čl. 35 st. 11; the unnamed starts of čl. 19 st. 1 and 20 st. 3 are a question of reading, not a missing outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 18, 58–61, 60a",
+     "FBiH budget law čl. 105, 107"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "The norms of the six candidates are in force together today, as far as the amendment check in meta.json goes; for BIH-2279 only if the budget law čl. 105 has not displaced čl. 18 st. 3 since 1. 1. 2014 (its explanation says so). Čl. 58 st. 4 reaches only provisions standing on 7. 9. 2006; čl. 60a is spent."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–61, 60a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1361-principles-of-local-self-government.md"
+    ],
+    "note": "No quotas or shares on parts of one whole; čl. 19 st. 3 names one member for each body.",
+    "whole_act": true
+   }
+  ]
+ }
+}

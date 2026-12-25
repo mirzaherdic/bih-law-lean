@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2279",
+  "status": "candidate",
+  "found_in": "MH-1361",
+  "found_at": "2026-12-25",
+  "title": "Budget of a municipality the council has not adopted within 90 days: proclaimed by the mayor (FBiH Zakon o principima lokalne samouprave čl. 18 st. 3) vs adopted by the municipal council (Ustav Federacije BiH čl. VI.4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "article": "čl. 18 st. 3",
+      "quote": "Ukoliko vijeće ne usvoji budžet u roku od 90 dana od početka budžetske godine, načelnik/ca proglašava budžet."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. VI.4 tač. b",
+      "quote": "usvaja općinski budžet i donosi propise o oporezivanju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. VI.A st. 5",
+      "quote": "donosi budžet grada"
+    }
+  ],
+  "explanation": "Found in MH-1361 (documentation/leads/mh-1361-principles-of-local-self-government.md). Addressee: the council and the mayor of a municipality or city. Witness: a council rejects the budget until the end of March; on 1 April the mayor proclaims a budget. Under čl. 18 st. 3 that is the municipality's budget; under the Constitution the municipal budget is the one the council adopts (for a city čl. VI.A st. 5), and čl. VI.6 gives the mayor no power over it. Priority: the Constitution is the higher act, which names the norm to apply but does not settle the pair (subordinate illegality). Doubts: (1) the Constitution says who adopts the budget, not what happens when nobody does; the law may be read as filling that silence; 'proglašava' can also be read as announcing a budget the council should have adopted; (2) the later budget law (102/13, čl. 7 st. 1, 32 st. 5 with 38, 35 st. 11) has the council adopt the budget and, after 31 March, allows only debt payments until it is adopted, and its čl. 105 prevails over contrary provisions of other laws: if čl. 18 st. 3 is contrary to it, čl. 18 st. 3 is not applied since 1. 1. 2014 and nothing is left. Settle that first; (3) no judgment of the Constitutional Court of FBiH on čl. 18 was read."
+}

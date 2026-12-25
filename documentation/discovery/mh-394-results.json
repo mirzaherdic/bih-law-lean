@@ -8045,6 +8045,164 @@
       "known": []
     },
     {
+      "id": "fbih-pls-19",
+      "title": "FBiH law on the principles of local self-government čl. 19, 20, 21: whether an adopted municipal budget is executed while a procedure about it runs",
+      "module": "BihLaw.Discovery.FbihPls19",
+      "rules": 3,
+      "features": [
+        {
+          "field": "arbitration",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 19 st. 4"
+        },
+        {
+          "field": "unlawful",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 1"
+        },
+        {
+          "field": "harmful",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 21 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 20 st. 3",
+          "status": "unsupported",
+          "why": "a further procedure under other acts; the paragraph says nothing on execution"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "arbitration": false,
+                "unlawful": false,
+                "harmful": false
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 19 st. 4",
+                "čl. 21 st. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "arbitration": true,
+                  "unlawful": false,
+                  "harmful": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "arbitration": true,
+                  "unlawful": false,
+                  "harmful": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "arbitration": false,
+                  "unlawful": false,
+                  "harmful": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2278",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 4",
+                "čl. 20 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "arbitration": true,
+                  "unlawful": true,
+                  "harmful": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "arbitration": true,
+                  "unlawful": false,
+                  "harmful": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "arbitration": false,
+                  "unlawful": true,
+                  "harmful": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-2278",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-popr-4",
       "title": "FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 4 st. 2: the form on which a birth is reported",
       "module": "BihLaw.Discovery.FbihPopr4",
