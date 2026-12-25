@@ -85,6 +85,10 @@ What sets some apart:
 - **Higher education** (BIH-2178, 2189, 2201, 2205), proved in MH-1600: a bar that asks for a prison sentence gives the case after prison only, on either
   reading of the legal consequence; a suspended sentence is left out. The USK bars for rector and dean give both cases, also if 'i' joins the offences strictly.
 - **Prison bars for police candidates** are rated low: the age limits for candidates make the witness rare.
+  Decided in MH-1601 (BIH-2179, 2188, 2191, 2195, 2209 proved; shared shape in `BihLaw/Findings/Bih2179.lean`). A sentence of three months or more is also a
+  security obstacle (state Zakon o zaštiti tajnih podataka čl. 59 st. 1 tač. b), and BPK, Posavina and KS shut out candidates with one: six years of prison
+  is then no safe witness. Two months of prison, with the deletion stopped by a later fined offence, is. Check this for the other cantons (BIH-2183, 2200,
+  2213, 2214); a fine is no such obstacle.
 - **HNK police law čl. 127** (extraordinary ranks, 'da nije kažnjavan') is a transitional rule; it is only named in BIH-2183.
 
 ## Certified so far
