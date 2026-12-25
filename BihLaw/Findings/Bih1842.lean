@@ -30,6 +30,11 @@ collision (`apart_if_miscopies_excepted`): the instruction would then say two th
 **The law as a permission.** The least čl. 47 says is that the registry service may decide the correction of a miscopied datum; that is enough.
 
 Modelling choice. A situation is one datum on a parent in the child's closed entry, with the party's written request (čl. 47 st. 5) or without.
+
+**Changed after the cross-check** (MH-1700). Čl. 47 st. 4 leaves a name to the registry service only if it was miscopied from an act of an authority, a
+religious register or another register **of births**. The module took every other register, also that of marriages, from which tač. 83 st. 1 has the
+father's data entered. The condition is now encoded (`fromBirthsOrReligious`); both conflicts stay, and a name from the register of marriages is
+outside (`apart_if_name_from_marriages`).
 -/
 
 namespace BihLaw.Findings.Bih1842
@@ -49,6 +54,8 @@ structure ParentDatum where
   datum : Datum
   /-- wrongly copied from another register, such as the parent's own entry of birth -/
   miscopied : Bool
+  /-- the register it was copied from is one of births or a religious one, not one of marriages or citizens -/
+  fromBirthsOrReligious : Bool
   /-- the party asks for the correction in writing -/
   requested : Bool
   deriving DecidableEq, Repr
@@ -75,12 +82,12 @@ def law (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o matičnim knjigama",
     gazette := "Službene novine Federacije BiH 37/12, 80/14", article }
 
-/-- Law čl. 47 st. 1 tač. 3, st. 2 tač. 1, st. 4 and 5 (quoted above). Conditions encoded: the datum was wrongly copied from another register (for a
-name the same, by the exception of st. 4); the party asks in writing. Allows: the correction by a decision of the registry service. -/
+/-- Law čl. 47 st. 1 tač. 3, st. 2 tač. 1, st. 4 and 5 (quoted above). Conditions encoded: the datum was wrongly copied from another register, a
+name from one of births or a religious one (st. 4); the party asks in writing. Allows: the correction by a decision of the registry service. -/
 def registryCorrects : Norm ParentDatum Basis :=
   { source := law "čl. 47 st. 2 tač. 1"
     enacted := 20141002
-    scope := fun p => p.miscopied = true ∧ p.requested = true
+    scope := fun p => p.miscopied = true ∧ p.requested = true ∧ (p.datum = .name → p.fromBirthsOrReligious = true)
     deontic := .permission fun _ b => b = .registryDecision }
 
 /-- Instruction tač. 84 (quoted above). Condition: a datum on the father or the mother in the child's entry (every situation). Compliant: it is
@@ -92,14 +99,14 @@ def onlyThreeWays : Norm ParentDatum Basis :=
     deontic := .duty fun _ b => b ≠ .registryDecision }
 
 /-- The mother's date of birth, miscopied from her own entry; she asks for the correction. -/
-def miscopiedBirthDate : ParentDatum := { datum := .other, miscopied := true, requested := true }
+def miscopiedBirthDate : ParentDatum := { datum := .other, miscopied := true, fromBirthsOrReligious := true, requested := true }
 
 /-- The witness in words: the mother's date of birth was miscopied from her own entry into her child's, and she asks in writing that it be
 corrected. The law has the registry service decide the correction; the instruction lets a parent's data be changed only by establishment of
 identity, a court decision or a change of name. A bylaw against its law: no reconciling rule decides. -/
 theorem conflict : GenuineConflict registryCorrects onlyThreeWays :=
   ⟨miscopiedBirthDate,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl trivial,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, fun _ => rfl⟩, Norm.applies_of_no_exceptions rfl trivial,
       .registryDecision, rfl, fun h => h rfl⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
@@ -109,15 +116,15 @@ def onlyThreeWaysNames : Norm ParentDatum Basis :=
 
 /-- The narrow reading collides too: the mother's surname, miscopied from her own entry of birth. -/
 theorem conflict_names_only : GenuineConflict registryCorrects onlyThreeWaysNames :=
-  ⟨⟨.name, true, true⟩,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl rfl,
+  ⟨⟨.name, true, true, true⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, fun _ => rfl⟩, Norm.applies_of_no_exceptions rfl rfl,
       .registryDecision, rfl, fun h => h rfl⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The law is to be applied. -/
 theorem law_prevails : Prevails registryCorrects onlyThreeWays miscopiedBirthDate :=
   (superior_beats_posterior (a := registryCorrects) (b := onlyThreeWays) (s := miscopiedBirthDate) rfl (by unfold Rank.Above; decide) (fun h => h) (fun h => h)
-    (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩) (Norm.applies_of_no_exceptions rfl trivial)).2
+    (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, fun _ => rfl⟩) (Norm.applies_of_no_exceptions rfl trivial)).2
 
 /-- Tač. 84 under a reading **not** taken: correcting a miscopied datum is no 'change'. -/
 def onlyRealChanges : Norm ParentDatum Basis :=
@@ -137,5 +144,10 @@ theorem apart_if_miscopies_excepted (p : ParentDatum) : ¬ Collide registryCorre
 /-- Control: a datum that was copied correctly is not for the registry service under čl. 47 st. 1 tač. 3. -/
 theorem apart_if_not_miscopied (p : ParentDatum) (h : p.miscopied = false) : ¬ Collide registryCorrects onlyThreeWays p :=
   fun ⟨ha, _, _⟩ => Bool.noConfusion (ha.1.1.symm.trans h)
+
+/-- Control: a name miscopied from the register of marriages is not for the registry service (čl. 47 st. 4). -/
+theorem apart_if_name_from_marriages (p : ParentDatum) (hn : p.datum = .name) (hb : p.fromBirthsOrReligious = false) :
+    ¬ Collide registryCorrects onlyThreeWays p :=
+  fun ⟨ha, _, _⟩ => Bool.noConfusion ((ha.1.2.2 hn).symm.trans hb)
 
 end BihLaw.Findings.Bih1842

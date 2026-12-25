@@ -99988,7 +99988,7 @@
     "title": "Wrong entry noticed before the basic entry is closed: crossed out with one line (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 47) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -100010,12 +100010,17 @@
         "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
       }
     ],
-    "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out: a correction with a note and nothing crossed out meets both articles of the law. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) collides in the same way (conflict_columns). Proved once in MH-1344. Readings settled there: data are 'upisani' before the entry is closed, since čl. 46 speaks of data on which the entry 'je izvršen' before the closing, and čl. 53 names no such condition (on the other reading nothing collides, apart_if_only_closed); a single legible line is still 'precrtavanje', which čl. 53 forbids beside erasing and overwriting. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out: a correction with a note and nothing crossed out meets both articles of the law. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) collides in the same way (conflict_columns). Proved once in MH-1344. Readings settled there: data are 'upisani' before the entry is closed, since čl. 46 speaks of data on which the entry 'je izvršen' before the closing, and čl. 53 names no such condition (on the other reading nothing collides, apart_if_only_closed); a single legible line is still 'precrtavanje', which čl. 53 forbids beside erasing and overwriting. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. Differences: (1) The second module limits tač. 47 to mistakes in data from the decisions or public documents of the entry, because tač. 46 sends to 'greške predviđene u članu 46. Zakona'; the first had left that condition out, and it is now added there. It does not touch the conflict: čl. 53 covers all entered data. (2) The first treats a mistake in many columns (tač. 48) as another situation and proves that it collides too; the second makes tač. 48 an exception to tač. 47. (3) The second also asks for the brackets of tač. 47. (4) The first leaves a wrong serial number out of čl. 53, the second out of tač. 47 only; either way it is outside the finding. Both read čl. 46 as a way of correcting that needs no crossing out; read as an exception to all of čl. 53 it would remove the conflict (no_collision_if_art46_excepts).",
     "found_in": "MH-1026",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1835",
-      "theorem": "BihLaw.Findings.Bih1835.conflict"
+      "theorem": "BihLaw.Findings.Bih1835.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1835CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1835CrossCheck.conflict",
+        "issue": "MH-1700"
+      }
     }
   },
   {
@@ -100023,7 +100028,7 @@
     "title": "Annulled entry in a register: crossed out with two lines (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 45, 68 st. 3) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -100054,12 +100059,17 @@
         "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
       }
     ],
-    "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; where the law does say how an entry is annulled (čl. 19 st. 4, full adoption) it is by a note. A note alone meets the law. The theorem is on tač. 68 st. 3; tač. 45 (entries annulled on request or by the inspector) collides in the same way (conflict_on_request), and tač. 118 st. 1 (declaration of death set aside) has the same wording but is not formalized. Proved once in MH-1344. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled (apart_if_only_valid); the law makes no such exception, and čl. 51 st. 1 still uses the data of the annulled entries. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; where the law does say how an entry is annulled (čl. 19 st. 4, full adoption) it is by a note. A note alone meets the law. The theorem is on tač. 68 st. 3; tač. 45 (entries annulled on request or by the inspector) collides in the same way (conflict_on_request), and tač. 118 st. 1 (declaration of death set aside) has the same wording but is not formalized. Proved once in MH-1344. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled (apart_if_only_valid); the law makes no such exception, and čl. 51 st. 1 still uses the data of the annulled entries. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. Both modules prove both pairs: tač. 68 st. 3 and tač. 45, each against čl. 53. lean and lean.cross_check name the theorems on tač. 68 st. 3 (the second module's conflict is on tač. 45). The conditions are the same: a basic entry annulled by a final decision, on request, by the inspector or as a later one of several entries. The second takes finality for all of them from tač. 40 st. 1 as well as tač. 43 st. 2. Both found the same doubt and settled it alike: čl. 53 has no exception for an annulled entry, and čl. 51 st. 1 still uses its data.",
     "found_in": "MH-1026",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1836",
-      "theorem": "BihLaw.Findings.Bih1836.conflict"
+      "theorem": "BihLaw.Findings.Bih1836.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1836CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1836CrossCheck.conflict_later_entry",
+        "issue": "MH-1700"
+      }
     }
   },
   {
@@ -100219,7 +100229,7 @@
     "title": "First of several entries of one person, made by a body without competence: must be annulled (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 68 st. 2) vs the first entry stays valid and the later ones are annulled (FBiH Zakon o matičnim knjigama čl. 51 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -100241,12 +100251,17 @@
         "quote": "organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis"
       }
     ],
-    "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. The conditions are the same: one person entered twice or more in one municipality, an entry among them made by a body without competence. Differences are of form: the second numbers the entries and proves that the two provisions collide exactly when the first entry is the one made without competence (collide_iff); the first puts the later entries together. Its witness has a second entry by the then competent body, the first module's has both without competence; both cases collide in both modules. Both settled the doubt alike: čl. 51 states no condition of competence. The second also looked at the Zakon o upravnom postupku (čl. 260, 264): it is on decisions, while a basic entry is made without one (law čl. 39a st. 2), and it applies only where the law on registers has no rule (čl. 6 st. 1).",
     "found_in": "MH-1026",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1840",
-      "theorem": "BihLaw.Findings.Bih1840.conflict"
+      "theorem": "BihLaw.Findings.Bih1840.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1840CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1840CrossCheck.conflict",
+        "issue": "MH-1700"
+      }
     }
   },
   {
@@ -100294,7 +100309,7 @@
     "title": "Parent's data wrongly copied into the child's entry: may be changed only on establishment of identity, a court decision or a change of name (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 84) vs corrected by the registry service (FBiH Zakon o matičnim knjigama čl. 47)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -100334,12 +100349,17 @@
         "quote": "osim u slučajevima kada se radi o pogrešnom prepisu ličnog imena iz akta nadležnog organa (sudska odluka ili rješenje organa uprave ili drugog organa) ili vjerske knjige ili druge matične knjige rođenih na osnovu kojih je lično ime upisano (prepisano) u matičnu knjigu rođenih, o čemu odlučuje općinska i gradska služba za matične knjige prema stavu 2. ovog člana"
       }
     ],
-    "explanation": "The mother's date of birth was miscopied from her own register entry into her child's, and she asks for its correction. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which is a decision of that service. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Proved once in MH-1344. If tač. 84 means only who the parents are and their names, the two still collide: a parent's name miscopied from another register of births is for the registry service under law čl. 47 st. 4 (conflict_names_only). Doubts: 'mijenjati' may be meant apart from correcting an error (apart_if_correction_no_change), though the point itself calls one of its ways 'ispravka' and tač. 63 st. 2 says data 'mijenjaju se putem ispravke'; and the instruction repeats the law's rule on wrong copies in tač. 49 and 56 st. 4, which could be read as exceptions to tač. 84 (apart_if_miscopies_excepted), though tač. 84 says 'samo' and no point says that it gives way. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "The mother's date of birth was miscopied from her own register entry into her child's, and she asks for its correction. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which is a decision of that service. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Proved once in MH-1344. If tač. 84 means only who the parents are and their names, the two still collide: a parent's name miscopied from another register of births is for the registry service under law čl. 47 st. 4 (conflict_names_only). Doubts: 'mijenjati' may be meant apart from correcting an error (apart_if_correction_no_change), though the point itself calls one of its ways 'ispravka' and tač. 63 st. 2 says data 'mijenjaju se putem ispravke'; and the instruction repeats the law's rule on wrong copies in tač. 49 and 56 st. 4, which could be read as exceptions to tač. 84 (apart_if_miscopies_excepted), though tač. 84 says 'samo' and no point says that it gives way. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. Differences: (1) Law čl. 47 st. 4 leaves a personal name to the registry service only if it was miscopied from an authority's act, a religious register or another register of births. The first module took every other register, also that of marriages, from which tač. 83 st. 1 has the father's data entered; the condition is now added there. A name miscopied from the register of marriages is outside the finding (apart_if_name_from_marriages); the witness, a date of birth, and a name from a register of births stay. (2) The second states the closing of the basic entry as a condition of both norms; in the first every situation is a closed entry. (3) The second counts establishment of identity and change of name as open only for a name, so for a date of birth tač. 84 leaves only a court decision on parentage; the clash does not depend on it. On tač. 56 st. 4: it was inserted by 82/13, after tač. 84 (51/13), and does not mention it. Both modules read tač. 84 as covering corrections of the parents' data, because it names the one correction it allows ('samo putem ispravke kada …'). A reader who takes tač. 56 st. 4 as an exception to it finds no conflict.",
     "found_in": "MH-1026",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1842",
-      "theorem": "BihLaw.Findings.Bih1842.conflict"
+      "theorem": "BihLaw.Findings.Bih1842.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1842CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1842CrossCheck.conflict",
+        "issue": "MH-1700"
+      }
     }
   },
   {

@@ -3,7 +3,7 @@
   "title": "First of several entries of one person, made by a body without competence: must be annulled (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 68 st. 2) vs the first entry stays valid and the later ones are annulled (FBiH Zakon o matičnim knjigama čl. 51 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis"
     }
   ],
-  "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. The conditions are the same: one person entered twice or more in one municipality, an entry among them made by a body without competence. Differences are of form: the second numbers the entries and proves that the two provisions collide exactly when the first entry is the one made without competence (collide_iff); the first puts the later entries together. Its witness has a second entry by the then competent body, the first module's has both without competence; both cases collide in both modules. Both settled the doubt alike: čl. 51 states no condition of competence. The second also looked at the Zakon o upravnom postupku (čl. 260, 264): it is on decisions, while a basic entry is made without one (law čl. 39a st. 2), and it applies only where the law on registers has no rule (čl. 6 st. 1).",
   "found_in": "MH-1026",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1840",
-    "theorem": "BihLaw.Findings.Bih1840.conflict"
+    "theorem": "BihLaw.Findings.Bih1840.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1840CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1840CrossCheck.conflict",
+      "issue": "MH-1700"
+    }
   }
 }

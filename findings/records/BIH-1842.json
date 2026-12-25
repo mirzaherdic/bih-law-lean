@@ -3,7 +3,7 @@
   "title": "Parent's data wrongly copied into the child's entry: may be changed only on establishment of identity, a court decision or a change of name (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 84) vs corrected by the registry service (FBiH Zakon o matičnim knjigama čl. 47)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "osim u slučajevima kada se radi o pogrešnom prepisu ličnog imena iz akta nadležnog organa (sudska odluka ili rješenje organa uprave ili drugog organa) ili vjerske knjige ili druge matične knjige rođenih na osnovu kojih je lično ime upisano (prepisano) u matičnu knjigu rođenih, o čemu odlučuje općinska i gradska služba za matične knjige prema stavu 2. ovog člana"
     }
   ],
-  "explanation": "The mother's date of birth was miscopied from her own register entry into her child's, and she asks for its correction. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which is a decision of that service. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Proved once in MH-1344. If tač. 84 means only who the parents are and their names, the two still collide: a parent's name miscopied from another register of births is for the registry service under law čl. 47 st. 4 (conflict_names_only). Doubts: 'mijenjati' may be meant apart from correcting an error (apart_if_correction_no_change), though the point itself calls one of its ways 'ispravka' and tač. 63 st. 2 says data 'mijenjaju se putem ispravke'; and the instruction repeats the law's rule on wrong copies in tač. 49 and 56 st. 4, which could be read as exceptions to tač. 84 (apart_if_miscopies_excepted), though tač. 84 says 'samo' and no point says that it gives way. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "The mother's date of birth was miscopied from her own register entry into her child's, and she asks for its correction. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which is a decision of that service. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Proved once in MH-1344. If tač. 84 means only who the parents are and their names, the two still collide: a parent's name miscopied from another register of births is for the registry service under law čl. 47 st. 4 (conflict_names_only). Doubts: 'mijenjati' may be meant apart from correcting an error (apart_if_correction_no_change), though the point itself calls one of its ways 'ispravka' and tač. 63 st. 2 says data 'mijenjaju se putem ispravke'; and the instruction repeats the law's rule on wrong copies in tač. 49 and 56 st. 4, which could be read as exceptions to tač. 84 (apart_if_miscopies_excepted), though tač. 84 says 'samo' and no point says that it gives way. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. Differences: (1) Law čl. 47 st. 4 leaves a personal name to the registry service only if it was miscopied from an authority's act, a religious register or another register of births. The first module took every other register, also that of marriages, from which tač. 83 st. 1 has the father's data entered; the condition is now added there. A name miscopied from the register of marriages is outside the finding (apart_if_name_from_marriages); the witness, a date of birth, and a name from a register of births stay. (2) The second states the closing of the basic entry as a condition of both norms; in the first every situation is a closed entry. (3) The second counts establishment of identity and change of name as open only for a name, so for a date of birth tač. 84 leaves only a court decision on parentage; the clash does not depend on it. On tač. 56 st. 4: it was inserted by 82/13, after tač. 84 (51/13), and does not mention it. Both modules read tač. 84 as covering corrections of the parents' data, because it names the one correction it allows ('samo putem ispravke kada …'). A reader who takes tač. 56 st. 4 as an exception to it finds no conflict.",
   "found_in": "MH-1026",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1842",
-    "theorem": "BihLaw.Findings.Bih1842.conflict"
+    "theorem": "BihLaw.Findings.Bih1842.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1842CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1842CrossCheck.conflict",
+      "issue": "MH-1700"
+    }
   }
 }

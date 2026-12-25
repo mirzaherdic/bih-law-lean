@@ -12,8 +12,8 @@ Interior under čl. 79 st. 1 tač. 1) of the law (37/12, in force 11. 5. 2012; �
 * Instruction tač. 48: where data in many columns are wrong, 'matičar će sve rubrike tog upisa dijagonalno precrtati'.
 * Law čl. 53: 'Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen
   ovim zakonom.'
-* Law čl. 46 st. 1: 'Greške koje je matičar primijetio prije zaključenja upisa u matičnu knjigu … matičar sam ispravlja o čemu se sastavlja
-  zabilješka.'
+* Law čl. 46 st. 1: 'Greške koje je matičar primijetio prije zaključenja upisa u matičnu knjigu, koje se odnose na podatke iz rješenja ili javnih
+  isprava na osnovu kojih je izvršen upis, matičar sam ispravlja o čemu se sastavlja zabilješka.'
 
 **Data are 'upisani' before the entry is closed.** Čl. 46 speaks of mistakes noticed before the closing in data 'na osnovu kojih je izvršen
 upis': the writing is done, the closing comes later. Čl. 41 likewise has the 'izvršeni upis' read aloud before it is signed. Čl. 53 has no
@@ -27,6 +27,9 @@ left as it is, meets both articles of the law (`law_met_by_note`). So čl. 46 is
 
 **No clause orders them for the instruction.** Tač. 19 st. 2 repeats the ban and lets data be crossed out 'samo u slučajevima koji su
 predviđeni ovim uputstvom'. That exception is the instruction's own; čl. 53 allows changes only 'na način utvrđen ovim zakonom'.
+
+**Changed after the cross-check** (MH-1700). Tač. 47 sends to tač. 46, which is on the 'greške predviđene u članu 46. Zakona': mistakes in data from
+the decisions or public documents of the entry. That condition (`fromDocuments`) was missing; the conflict is the same with it.
 -/
 
 namespace BihLaw.Findings.Bih1835
@@ -48,6 +51,8 @@ structure Mistake where
   wrong : Wrong
   /-- the basic entry is already closed ('zaključen') -/
   closed : Bool
+  /-- it is in data from the decisions or public documents the entry was made from (law čl. 46 st. 1) -/
+  fromDocuments : Bool
   deriving DecidableEq, Repr
 
 /-- What the registrar does with the page. -/
@@ -71,11 +76,11 @@ def law (article : String) : Source :=
     gazette := "Službene novine Federacije BiH 37/12, 80/14", article }
 
 /-- Instruction tač. 47 (quoted above). Conditions encoded: a wrongly entered datum (a wrong serial number is only bracketed); the basic entry
-is not closed (title of part V). Compliant: the datum is crossed out, the right one written, a note made (tač. 46, 47). -/
+is not closed (title of part V); the mistake is one of law čl. 46 (tač. 46). Compliant: the datum is crossed out, the right one written, a note made (tač. 46, 47). -/
 def crossOutDatum : Norm Mistake Correction :=
   { source := instruction "čl. 47 st. 1"
     enacted := 20130704
-    scope := fun m => m.wrong = .datum ∧ m.closed = false
+    scope := fun m => m.wrong = .datum ∧ m.closed = false ∧ m.fromDocuments = true
     deontic := .duty fun _ c => c.crossesOut = true ∧ c.writesRight = true ∧ c.makesNote = true }
 
 /-- Instruction tač. 48 (quoted above). Conditions encoded: wrong data in many columns; the basic entry is not closed. -/
@@ -96,23 +101,23 @@ def noCrossingOut : Norm Mistake Correction :=
 def correctWithNote : Norm Mistake Correction :=
   { source := law "čl. 46 st. 1"
     enacted := 20120511
-    scope := fun m => m.wrong ≠ .serialNumber ∧ m.closed = false
+    scope := fun m => m.wrong ≠ .serialNumber ∧ m.closed = false ∧ m.fromDocuments = true
     deontic := .duty fun _ c => c.writesRight = true ∧ c.makesNote = true }
 
-/-- A wrong place of birth, noticed before the entry is closed. -/
-def wrongBirthplace : Mistake := { wrong := .datum, closed := false }
+/-- A place of birth copied wrongly from the document, noticed before the entry is closed. -/
+def wrongBirthplace : Mistake := { wrong := .datum, closed := false, fromDocuments := true }
 
 /-- The witness in words: the registrar writes a wrong place of birth and notices it before closing the basic entry. Tač. 47 makes them cross
 the word out; čl. 53 forbids crossing out data entered in the registers. A bylaw against its law: no reconciling rule decides. -/
 theorem conflict : GenuineConflict crossOutDatum noCrossingOut :=
   ⟨wrongBirthplace,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl (fun h => Wrong.noConfusion h),
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl (fun h => Wrong.noConfusion h),
       fun _ ⟨ha, hb⟩ => Bool.noConfusion (ha.1.symm.trans hb.1)⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The same for an entry with wrong data in many columns (tač. 48). -/
 theorem conflict_columns : GenuineConflict crossOutColumns noCrossingOut :=
-  ⟨⟨.manyColumns, false⟩,
+  ⟨⟨.manyColumns, false, true⟩,
     ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl (fun h => Wrong.noConfusion h),
       fun _ ⟨ha, hb⟩ => Bool.noConfusion (ha.1.symm.trans hb.1)⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
@@ -120,7 +125,7 @@ theorem conflict_columns : GenuineConflict crossOutColumns noCrossingOut :=
 /-- The law is to be applied. -/
 theorem law_prevails : Prevails noCrossingOut crossOutDatum wrongBirthplace :=
   (superior_beats_posterior (a := noCrossingOut) (b := crossOutDatum) (s := wrongBirthplace) rfl (by unfold Rank.Above; decide) (fun h => h) (fun h => h)
-    (Norm.applies_of_no_exceptions rfl (fun h => Wrong.noConfusion h)) (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩)).2
+    (Norm.applies_of_no_exceptions rfl (fun h => Wrong.noConfusion h)) (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩)).2
 
 /-- The law's two articles never collide: the right datum and a note, with nothing crossed out, meet both. -/
 theorem law_met_by_note (m : Mistake) : ¬ Collide correctWithNote noCrossingOut m :=
@@ -131,10 +136,10 @@ def onlyClosed : Norm Mistake Correction :=
   { noCrossingOut with scope := fun m => m.wrong ≠ .serialNumber ∧ m.closed = true }
 
 theorem apart_if_only_closed (m : Mistake) : ¬ Collide crossOutDatum onlyClosed m :=
-  fun ⟨ha, hb, _⟩ => Bool.noConfusion (ha.1.2.symm.trans hb.1.2)
+  fun ⟨ha, hb, _⟩ => Bool.noConfusion (ha.1.2.1.symm.trans hb.1.2)
 
 /-- Control: a wrong serial number is only bracketed, and nothing collides. -/
-theorem apart_serial_number (closed : Bool) : ¬ Collide crossOutDatum noCrossingOut ⟨.serialNumber, closed⟩ :=
+theorem apart_serial_number (closed docs : Bool) : ¬ Collide crossOutDatum noCrossingOut ⟨.serialNumber, closed, docs⟩ :=
   fun ⟨_, hb, _⟩ => hb.1 rfl
 
 end BihLaw.Findings.Bih1835

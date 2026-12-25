@@ -3,7 +3,7 @@
   "title": "Annulled entry in a register: crossed out with two lines (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 45, 68 st. 3) vs data in the registers may not be crossed out (FBiH Zakon o matičnim knjigama čl. 53)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
     }
   ],
-  "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; where the law does say how an entry is annulled (čl. 19 st. 4, full adoption) it is by a note. A note alone meets the law. The theorem is on tač. 68 st. 3; tač. 45 (entries annulled on request or by the inspector) collides in the same way (conflict_on_request), and tač. 118 st. 1 (declaration of death set aside) has the same wording but is not formalized. Proved once in MH-1344. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled (apart_if_only_valid); the law makes no such exception, and čl. 51 st. 1 still uses the data of the annulled entries. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; where the law does say how an entry is annulled (čl. 19 st. 4, full adoption) it is by a note. A note alone meets the law. The theorem is on tač. 68 st. 3; tač. 45 (entries annulled on request or by the inspector) collides in the same way (conflict_on_request), and tač. 118 st. 1 (declaration of death set aside) has the same wording but is not formalized. Proved once in MH-1344. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled (apart_if_only_valid); the law makes no such exception, and čl. 51 st. 1 still uses the data of the annulled entries. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md). Cross-checked in MH-1700: a second formalization written blind proves the same conflict, and each module's witness falls under the other's norms. Both modules prove both pairs: tač. 68 st. 3 and tač. 45, each against čl. 53. lean and lean.cross_check name the theorems on tač. 68 st. 3 (the second module's conflict is on tač. 45). The conditions are the same: a basic entry annulled by a final decision, on request, by the inspector or as a later one of several entries. The second takes finality for all of them from tač. 40 st. 1 as well as tač. 43 st. 2. Both found the same doubt and settled it alike: čl. 53 has no exception for an annulled entry, and čl. 51 st. 1 still uses its data.",
   "found_in": "MH-1026",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1836",
-    "theorem": "BihLaw.Findings.Bih1836.conflict"
+    "theorem": "BihLaw.Findings.Bih1836.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1836CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1836CrossCheck.conflict_later_entry",
+      "issue": "MH-1700"
+    }
   }
 }
