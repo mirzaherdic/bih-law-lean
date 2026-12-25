@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: the Council, deciding on the merits whether a law of the Parliament of the Federation concerns a vital interest. Witness: of the seven members two vote that it does and five that it does not. By the Constitution the Court has decided that it does, and the law counts as not adopted. By čl. 42 st. 1 the Council follows the procedure of this law, whose only rule on voting is čl. 28 st. 1: a majority of the votes of all judges of the Court; two votes are not that majority and the claim fails. Doubts: (1) čl. 28 speaks of the Constitutional Court, not of the Council: read narrowly it covers the full Court only, the law has no voting rule for the Council and nothing collides (čl. 42 st. 1 and čl. 51 then leave it to the Constitution and the rules of procedure); against that, a majority of nine cannot sensibly be asked of a body of seven, which speaks for the narrow reading, or for reading the rule as a majority of the Council, where the collision stays; (2) čl. 42a st. 1 speaks of the procedure 'у складу са Амандманом XL на Устав', the earlier place of the same rule (čl. IV.A.18a item 6): if those words cover the vote and not only the start of the procedure, the law itself refers to the Constitution's rule; (3) for cantonal acts čl. 42b st. 2 does so expressly, so they are no witness; (4) the Constitution's 'najmanje' can be read as a minimum of support. The two-thirds majority on admissibility (st. 7) differs from čl. 28 in the same way. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1723",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2290",
+    "theorem": "BihLaw.Findings.Bih2290.not_genuine"
+  },
+  "rejected_reason": "Nothing collides (theorem BihLaw.Findings.Bih2290.not_genuine). Čl. 42a st. 1 of the law describes the establishing of a vital interest as a procedure 'u skladu sa Amandmanom XL na Ustav', whose items 5 and 6 held the Council's majorities, two votes among them; Amendments CXVIII and CXIX (79/22) moved them to čl. IV.A.18 st. 7 and 8, to which the reference reads on. The law's special procedure so takes the case out of the general rule of čl. 28 st. 1. Independently, čl. 28 speaks of 'all judges of the Constitutional Court', not of the Council of seven that 37/03 set up under a name of its own (not_genuine_if_full_court_only). This is an inference from the words, not a priority clause; if čl. 28 governed the Council and čl. 42a only the start of the procedure, the pair would collide (controls genuine_if_general_rule_governs_council, genuine_if_majority_of_council)."
 }

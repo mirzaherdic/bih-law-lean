@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1736 · Constitutional Court procedure (FBiH): BIH-2289 proved; BIH-2290, 2291 rejected with theorems; BIH-2292 stays a candidate (text of the federal law on seals 2/94 not found)
 - 2026-12-25 · MH-1734 · Cross-check of BIH-1904 (personal number of a citizen abroad): certified; exceptions for displaced persons, returnees and naturalised citizens added to the first module
 - 2026-12-25 · MH-1728 · Cross-check: BIH-1894 to BIH-1898 (travel documents of refugees and stateless persons, rulebooks 65/16 against the asylum and travel documents laws) certified
 - 2026-12-25 · MH-1730 · Cross-check of BIH-1899 to BIH-1903 (bylaws of 65/16 on travel documents for foreigners, rulebook 39/02 on their personal numbers): all five certified.

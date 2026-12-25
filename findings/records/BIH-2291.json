@@ -34,7 +34,12 @@
     }
   ],
   "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: the Constitutional Court with a request to remove the President. Witness: the House of Representatives votes the request by two thirds and lodges it; the House of Peoples does not. The law speaks throughout of the request of one house ('Захтјев дома Парламента Федерације', čl. 45 st. 1), makes 'the house that lodged the request' the party (čl. 46) and has the Court decide on the merits: remove, or refuse an unfounded request (čl. 47). Under the Constitution the Court acts on a request carried by two thirds of each house, so it may not remove the President here. Doubts: (1) the singular may only describe the request each house makes, the Court waiting for both; the law nowhere says that one is enough; (2) čl. 26 st. 1 has the Court reject a request of an applicant who is not authorised, and who is authorised is a matter of the Constitution: then the law itself leads to the Constitution's answer and nothing collides; (3) čl. IV.A.20 st. 1 b) gives the submission of the request to the Parliament. The candidate stands only if čl. 45 to 47 are read as naming the authorised applicant. The change of čl. 46 by 37/03 čl. 8 is read as in the act's meta.json notes; it does not touch the words cited. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1723",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2291",
+    "theorem": "BihLaw.Findings.Bih2291.not_genuine"
+  },
+  "rejected_reason": "Nothing collides (theorem BihLaw.Findings.Bih2291.not_genuine). The law asks for an authorised applicant (čl. 9) and has the Court reject the request of one who is not (čl. 26 st. 1), but does not say who is authorised to ask for the removal: čl. 45 lays down the content of a house's request, čl. 46 the parties. The only rule on that is čl. IV.B.3 st. 1 of the Constitution, two thirds of each house, whose function the law only gives a procedure (čl. 1). A request of one house alone is rejected before čl. 47 is reached; with both majorities both texts allow the removal. This is an inference from the law read as a whole, not a priority clause; if čl. 45 to 47 named one house as the authorised applicant, the pair would collide (control genuine_if_one_house_suffices)."
 }

@@ -47,3 +47,10 @@ the merits. The later changes were not read. Left to the issue that ingests it (
 
 - `definitions.py`: one definition (čl. 9, party), no circle. Čl. 33, 39, 46 and 49 name the parties of single proceedings within it.
 - `triage.py`: one group (čl. 40, period), not eligible: one provision.
+
+## 6. Certification (MH-1736)
+
+- BIH-2289 proved; BIH-2290 and BIH-2291 rejected with a theorem; BIH-2292 stays a candidate.
+- **Federal law on seals** (Zakon o pečatu Federacije BiH, 2/94; amended by 21/96 and in 2007, number not settled: other acts cite 46/07, search results 34/07 and 47/07). Found: only the 1996 amendment,
+  `http://www.fbihvlada.gov.ba/bosanski/zakoni/1996/zakoni/id%20o%20pecatu.htm`, Internet Archive's copy of 23. 11. 2003; it touches the seal's design and the ministries' names (čl. 4, 7, 9, 11, 19), not who has a seal. The text of
+  2/94 was not found (two web searches; the Archive answered 'Temporarily Offline' for the Government's and Parliament's older pages on 2026-12-25).
