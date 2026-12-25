@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1724 · Cross-check of BIH-1890, BIH-1891, BIH-1892 (travel document for stateless persons, rulebook 65/16 čl. 7 against the state laws): second, blind formalizations prove all three; certified. Differences (open terms, protective measure, seizure of documents) in the explanations.
 - 2026-12-25 · MH-1717 · Cross-check: BIH-1861 and BIH-2286 certified (detention of deputies of the HNK and ZHK Assemblies without the Assembly's approval); sentence thresholds of ZKP čl. 146 st. 1 c), d) added to the first module
 - 2026-12-25 · MH-1709 · Cross-check of the state travel document law against its bylaws: BIH-1877, BIH-1878 and BIH-1881 certified
 - 2026-12-25 · MH-1713 · Cross-check of BIH-1882 to BIH-1885 (biometric data for travel documents, Agency instruction 83/13): all four certified; exceptions added to the first modules of BIH-1882 (best finger of a poor hand, stored data) and BIH-1885 (consent)
