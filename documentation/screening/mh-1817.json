@@ -1,0 +1,294 @@
+{
+ "issue": "MH-1817",
+ "kind": "sweep",
+ "title": "The Unsko-sanski kanton decision on police coefficients and the police collective agreement (13/24) against the police officials law, the FBiH police pay law, the Zakon o radu and the Zakon o štrajku",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+   "fingerprint": "a48daa820f024aa7713830085cc6fd8b992a1cdaa212f9456c21cedbc0010fab",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 1,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "The one ambiguous unit is čl. 14 ¶3, the second paragraph printed '(2)': no 'st.' reaches it. It was read and has the norm #cl-14 (coverage.jsonl)."
+  },
+  {
+   "dir": "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+   "fingerprint": "37706d10514051d9636ca613964c01a3a67c75f973951b5d700c929b117fd026",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-strajku",
+   "fingerprint": "26011b9eb2878987e1c418156834090f434410af9b6948edd3bf48cf660b3dcb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK police agreement 13/24 čl. 1–73",
+     "USK coefficients decision points I–IV",
+     "USK police law čl. 64a, 67–69, 84–104b, 122, 124",
+     "FBiH police pay law čl. 1–35",
+     "FBiH Zakon o radu čl. 14–19, 36–53, 111, 137–143",
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "Every article compared with the four laws. Differences in the size of a right between the agreement and the police law or the Zakon o radu are settled by the police law's own čl. 97 st. 2; what remains concerns the federal pay law, the end of the agreement, the grounds of a surplus and the body that decides. Reasons for dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2412",
+     "BIH-2413",
+     "BIH-2414",
+     "BIH-2415",
+     "BIH-2416"
+    ],
+    "related": [
+     "BIH-0392",
+     "BIH-1270",
+     "BIH-1542",
+     "BIH-1547",
+     "BIH-1619",
+     "BIH-1759",
+     "BIH-2049"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK coefficients decision points I–IV",
+     "USK police agreement 13/24 čl. 36",
+     "FBiH police pay law čl. 9"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "Ten fixed coefficients, and five rates of čl. 36 that exclude each other without saying which stays; no schedule was written. Read by hand: the coefficients equal the federal ones; the higher rate follows from čl. 97 st. 2 of the police law."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police agreement 13/24 čl. 16 st. 2",
+     "USK police agreement 13/24 čl. 35"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/usk-kup-16.json",
+     "BihLaw/Discovery/UskKup16.lean",
+     "scripts/discovery/schedules/usk-kup-35.json",
+     "BihLaw/Discovery/UskKup35.lean",
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "Annual leave by completed years and severance by years of insurance: fresh Lean search, no overlap and no gap.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only usk-kup-16 usk-kup-35"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK police agreement 13/24 čl. 27 st. 3–4, 28 st. 3, 41 st. 1, 45, 70",
+     "USK police law čl. 86, 90, 92",
+     "FBiH police pay law čl. 6, 7, 33"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "Shares of two different measures, percentages times years, hours of the day and months against days: the grid takes none of them. Compared by hand; the collisions are BIH-2412 to 2414."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police agreement 13/24 čl. 1–73",
+     "USK coefficients decision points I–IV",
+     "USK police law čl. 64a, 67–69, 84–104b, 122, 124",
+     "FBiH police pay law čl. 1–35",
+     "FBiH Zakon o radu čl. 14–19, 36–53, 111, 137–143",
+     "FBiH Zakon o štrajku čl. 1–16"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "No rule emptied. The references of čl. 52 and 53 to articles of the Zakon o radu that ceased with 49/21 leave the agreement's own procedure standing (MH-1071); čl. 53 st. 4 cites the wrong paragraph."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police agreement 13/24 čl. 1–73",
+     "USK coefficients decision points I–IV"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "No duty that cannot be performed: the short time limits of čl. 52 (24 hours, three days) and 69 can be kept."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police agreement 13/24 čl. 9, 26 st. 2, 38, 45 st. 2",
+     "USK police law čl. 33a–107",
+     "FBiH police pay law čl. 2",
+     "FBiH Zakon o radu čl. 5, 6, 8, 77"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "definitions.py: 30 definitions in five acts, no pair of one term in one legal order; the circle of 'pripravnost' only repeats the word in 'nalog za pripravnost'.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije corpus/canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-radu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police agreement 13/24 čl. 1–73",
+     "USK coefficients decision points I–IV"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "After the agreement's end the laws apply. The leave table has no row between bands only if read in months, and čl. 16 st. 1 gives a minimum. The nine days of March 2024 between the old and the new coefficients are past; see temporal_scope."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK coefficients decision points III, IV",
+     "USK police agreement 13/24 čl. 70, 73",
+     "USK police law čl. 97 st. 2",
+     "FBiH Zakon o radu čl. 140"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "Both acts are in force on 25 December 2026. Point III ends the old coefficients on 22 March 2024 and point IV applies the new ones from 1 April 2024: not added, reasons in the leads file. The end of the agreement is BIH-2414, listed under semantic."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police agreement 13/24 čl. 1–73",
+     "USK coefficients decision points I–IV"
+    ],
+    "acts": [
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1817-usk-police-pay-acts.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "act_dir": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+  "act": "Kolektivni ugovor između Vlade Unsko-sanskog kantona, Sindikata policije Unsko-sanskog kantona i Sindikata policijskih službenika Ministarstva unutrašnjih poslova Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 13/24",
+  "version": "13/24 as published",
+  "id": "usk-kup-35",
+  "module": "UskKup35",
+  "title": "USK collective agreement for the police čl. 35: severance of a police officer dismissed as surplus, by years of insurance",
+  "situation": {
+    "name": "UskSurplusSeverance",
+    "doc": "The severance of one police officer dismissed as surplus (čl. 35), by years of insurance."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "staž osiguranja",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 35 tač. a",
+        "quote": "ukoliko ima do 15 godina staža osiguranja"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SeveranceSalaries",
+    "doc": "the number of monthly salaries of severance čl. 35 gives",
+    "values": [
+      {
+        "ctor": "m5",
+        "label": "pet"
+      },
+      {
+        "ctor": "m10",
+        "label": "deset"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer dismissed as surplus: the lead-in of čl. 35",
+    "evidence": {
+      "article": "čl. 35",
+      "quote": "U slučaju prekobrojnosti, otpušteni policijski službenik ima pravo na naknadu:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 35 tač. a",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-35-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m5",
+      "evidence": "ukoliko ima do 15 godina staža osiguranja, ima pravo na otpremninu koja odgovara iznosu plaće koju je primao kada je proglašen viškom obračunate za period od pet mjeseci"
+    },
+    {
+      "cite": "čl. 35 tač. b",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-35-tb",
+      "when": [
+        [
+          "gt",
+          "service",
+          15
+        ]
+      ],
+      "out": "m10",
+      "evidence": "ukoliko ima preko 15 godina staža osiguranja, ima pravo na otpremninu koja odgovara iznosu njegovih deset mjesečnih plaća"
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le); 'preko 15 godina' is above 15 (gt): at exactly 15 years only tač. a applies.",
+    "The law's bands (27/24 čl. 92: 6, 9, 12 salaries by 'radni staž') are another act and another measure; the comparison is in documentation/leads/mh-1817-usk-police-pay-acts.md."
+  ],
+  "outside": [],
+  "known": []
+}

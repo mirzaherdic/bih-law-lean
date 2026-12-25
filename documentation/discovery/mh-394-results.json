@@ -27337,6 +27337,52 @@
       "known": []
     },
     {
+      "id": "usk-kup-16",
+      "title": "USK collective agreement for the police čl. 16 st. 2: working days of annual leave by completed years of insurance",
+      "module": "BihLaw.Discovery.UskKup16",
+      "rules": 10,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-kup-35",
+      "title": "USK collective agreement for the police čl. 35: severance of a police officer dismissed as surplus, by years of insurance",
+      "module": "BihLaw.Discovery.UskKup35",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-pson-11",
       "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
       "module": "BihLaw.Discovery.UskPson11",

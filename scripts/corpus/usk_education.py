@@ -616,9 +616,11 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     # line_paragraphs: the act numbers no paragraph and cites them by position ('stava 1. ovog člana'); each line
     # that is not a list item is a paragraph, and list_item names further item lines that stay in their paragraph
     # (the hospital rulebook 21/17, MH-477: a dash item printed without a space, '-spisak medicinsko-tehničke …').
-    articles = unmask(split_articles(mask(lines, act.get("numbered_items", False)),
-                                     line_paragraphs=act.get("line_paragraphs", False),
-                                     list_item=re.compile(act["list_item"]) if act.get("list_item") else None))
+    # split: the recipe's own splitter for an act without articles (a decision in points I, II, III, MH-1817).
+    articles = act["split"](lines) if act.get("split") else unmask(
+        split_articles(mask(lines, act.get("numbered_items", False)),
+                       line_paragraphs=act.get("line_paragraphs", False),
+                       list_item=re.compile(act["list_item"]) if act.get("list_item") else None))
     moved = move_titles(articles)
     rows = table_rows(articles, act.get("rows", ()))
     relined = reline(articles, act.get("relines", ()))

@@ -148,10 +148,27 @@ This section replaces the two 'Not ingested' rows of the internal affairs record
 
 Amendment check (2026-12-24): the readable issues to 28/26; nothing later. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. **No norms yet.**
 
+## Unsko-sanski kanton: police pay decision and police collective agreement (MH-1817)
+
+Recipe: `scripts/corpus/usk_police_pay.py`. Files: gazette archive, `https://www.sluzbeniglasnikusk.com/do.php?form=download&id=<id>` (text layer). **Access, 2026-12-25**: the site answers
+every request with a bot check ('One moment, please…', HTTP 200, 12 KB of HTML). It was not circumvented; the copies MH-150 downloaded in December 2026 (issues to 28/26) were read.
+
+| Act | Gazette | Id | Status |
+|---|---|---|---|
+| Odluka o utvrđivanju platnih razreda i koeficijenata činova za policijske službenike (Government, 22. 3. 2024) | 13/24 (26. 4. 2024, item 489) | 651 (`files/662f479882721_13.pdf`) | **Ingested**; ended 4/14, 14/14, 15/15 |
+| Kolektivni ugovor, Government and the two police unions (2. 4. 2024, three years) | 13/24 (item 502; the Government's consent: item 496) | 651 | **Ingested**; the agreement before it: 28/20, not ingested |
+| Agreements on the base for the salary | 15/24 (385 KM, 1. 4. to 31. 12. 2024), 2025 (385 KM), 31/25 (423,50 KM for 2026), 21/26 (450 KM, 1. 8. to 31. 12. 2026) | 653, 689, 710, 731 | **Read**, not ingested: MH-1827 |
+| Pravilnik o radnim mjestima za koja se dodjeljuje trajni dodatak na plaću za posebne uslove rada (minister, police law čl. 87) | 14/14 (item 666), 11/24 (item 381) | 49, 649 | Found, not ingested: MH-1827 |
+| The minister's bylaw on compensation for work in special conditions (police law čl. 99 st. 5) | none | | **Not found** in the readable issues |
+| Annex to the agreement | none; a negotiating team was appointed in 30/25 (item 1756) | 709 | **Not found** to 28/26 |
+
+Amendment check (2026-12-25): the text of ids 1 to 738 (to 28/26, 29. 11. 2026) was searched for 'policijsk-' near 'koeficijen-', 'platnih razreda', 'kolektivn-', 'aneks', 'ispravk-', and for amendments naming either act: none. Not
+covered: files without a text layer (mostly ids 311 to 374) and issues after 28/26.
+
 ## Police pay decrees and collective agreements (MH-1485)
 
 Found on 25 December 2026 by a search of the extracted text of the gazette (the issues MH-150 mapped, to 28/26) for pay, base, coefficient or collective agreement next to
-'policijskih službenika'. The canton has no police pay law there. Not ingested: MH-1817. Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
+'policijskih službenika'. The canton has no police pay law there. Not ingested then; MH-1817 ingested the first two acts (section above). Leads: `documentation/leads/mh-1485-usk-zp-bpk-police-pay-fbih.md`.
 
 - Odluka o utvrđivanju platnih razreda i koeficijenata činova za policijske službenike (Government), Službeni glasnik USK 13/24 (id 651), applied from 1. 4. 2024; it ended the decision 4/14, 14/14, 15/15.
 - Kolektivni ugovor između Vlade, Sindikata policije USK i Sindikata policijskih službenika MUP-a USK, 13/24 (id 651); an earlier one in 28/20 (id 523).

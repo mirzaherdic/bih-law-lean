@@ -244,3 +244,4 @@ Every section of the source records in this directory and the files that hold it
 | Data on cases of discrimination, guidelines (MH-1791) | `state` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794) | `state--courts-and-officials` |
 | Council rulebook on reports on property and interests (MH-1795) | `state--courts-and-officials` |
+| Unsko-sanski kanton: police pay decision and police collective agreement (MH-1817) | `canton-unsko-sanski` |

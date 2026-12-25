@@ -1,0 +1,260 @@
+{
+  "act_dir": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+  "act": "Kolektivni ugovor između Vlade Unsko-sanskog kantona, Sindikata policije Unsko-sanskog kantona i Sindikata policijskih službenika Ministarstva unutrašnjih poslova Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 13/24",
+  "version": "13/24 as published",
+  "id": "usk-kup-16",
+  "module": "UskKup16",
+  "title": "USK collective agreement for the police čl. 16 st. 2: working days of annual leave by completed years of insurance",
+  "situation": {
+    "name": "UskPoliceLeave",
+    "doc": "The annual leave of one police officer with at least six months of insurance (čl. 16 st. 2), by completed years of insurance."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "staž osiguranja (navršene godine)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 16 st. 2",
+        "quote": "Godine staža osiguranja | Radni dani"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeaveDays",
+    "doc": "the number of working days of annual leave čl. 16 st. 2 gives",
+    "values": [
+      {
+        "ctor": "d22",
+        "label": "22"
+      },
+      {
+        "ctor": "d24",
+        "label": "24"
+      },
+      {
+        "ctor": "d26",
+        "label": "26"
+      },
+      {
+        "ctor": "d28",
+        "label": "28"
+      },
+      {
+        "ctor": "d30",
+        "label": "30"
+      },
+      {
+        "ctor": "d32",
+        "label": "32"
+      },
+      {
+        "ctor": "d33",
+        "label": "33"
+      },
+      {
+        "ctor": "d34",
+        "label": "34"
+      },
+      {
+        "ctor": "d35",
+        "label": "35"
+      },
+      {
+        "ctor": "d36",
+        "label": "36"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer with at least six months of insurance: the first row of the table begins there",
+    "evidence": {
+      "article": "čl. 16 st. 2",
+      "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 16 st. 2 row 1",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2",
+      "when": [
+        [
+          "le",
+          "service",
+          2
+        ]
+      ],
+      "out": "d22",
+      "evidence": "Od 6 mjeseci do 2 godine | 22"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 2",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.2",
+      "when": [
+        [
+          "ge",
+          "service",
+          3
+        ],
+        [
+          "le",
+          "service",
+          5
+        ]
+      ],
+      "out": "d24",
+      "evidence": "Od 3 do 5 godina | 24"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 3",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.3",
+      "when": [
+        [
+          "ge",
+          "service",
+          6
+        ],
+        [
+          "le",
+          "service",
+          8
+        ]
+      ],
+      "out": "d26",
+      "evidence": "Od 6 do 8 godina | 26"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 4",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.4",
+      "when": [
+        [
+          "ge",
+          "service",
+          9
+        ],
+        [
+          "le",
+          "service",
+          11
+        ]
+      ],
+      "out": "d28",
+      "evidence": "Od 9 do 11 godina | 28"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 5",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.5",
+      "when": [
+        [
+          "ge",
+          "service",
+          12
+        ],
+        [
+          "le",
+          "service",
+          14
+        ]
+      ],
+      "out": "d30",
+      "evidence": "Od 12 do 14 godina | 30"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 6",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.6",
+      "when": [
+        [
+          "ge",
+          "service",
+          15
+        ],
+        [
+          "le",
+          "service",
+          17
+        ]
+      ],
+      "out": "d32",
+      "evidence": "Od 15 do 17 godina | 32"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 7",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.7",
+      "when": [
+        [
+          "ge",
+          "service",
+          18
+        ],
+        [
+          "le",
+          "service",
+          20
+        ]
+      ],
+      "out": "d33",
+      "evidence": "Od 18 do 20 godina | 33"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 8",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.8",
+      "when": [
+        [
+          "ge",
+          "service",
+          21
+        ],
+        [
+          "le",
+          "service",
+          23
+        ]
+      ],
+      "out": "d34",
+      "evidence": "Od 21 do 23 godina | 34"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 9",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.9",
+      "when": [
+        [
+          "ge",
+          "service",
+          24
+        ],
+        [
+          "le",
+          "service",
+          26
+        ]
+      ],
+      "out": "d35",
+      "evidence": "Od 24 do 26 godina | 35"
+    },
+    {
+      "cite": "čl. 16 st. 2 row 10",
+      "norm": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije#cl-16-2.10",
+      "when": [
+        [
+          "ge",
+          "service",
+          27
+        ]
+      ],
+      "out": "d36",
+      "evidence": "Od 27 godina i više | 36"
+    }
+  ],
+  "readings": [
+    "The rows are read in completed years: an officer with two years and seven months has two completed years, the first row. Read in months the table would leave the time between the end of one row and the start of the next (25 to 35 months, and so on) without a row; čl. 16 st. 1 would still give at least 22 days.",
+    "The first row starts at six months; below that the table gives nothing, and the grid, which counts in years, takes the six months as part of the domain."
+  ],
+  "outside": [],
+  "known": []
+}

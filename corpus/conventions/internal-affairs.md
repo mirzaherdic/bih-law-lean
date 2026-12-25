@@ -175,6 +175,9 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   holder. The table of čl. 29 is one `definition` per row (`pay_grade`, `coefficient`) after a norm for the lead-in. Further value keys:
   `counted_months` (čl. 11 st. (3): 12 months counted as 16), `percent_max_of_average_net_salary`, `hours_per_shift`,
   `break_minutes`, `members_above`, `members_max`, `applies_until`, `months_max`.
+- Unsko-sanski kanton police pay decision and police collective agreement (MH-1817, both 13/24): as the Sarajevo agreement, with `Union (Sindikat: the two police unions)`, `director of the Police
+  Administration (direktor Uprave policije)` and `Ministry or Police Administration (Ministarstvo, odnosno Uprava)`. The rows of the leave table (čl. 16) are one `permission` per row. Further value keys:
+  `increase_percent_per_year_min` ('najmanje 0,5%'), `service_months_min`, `amount_km_per_hour`, `amount_max_km`, `term_years`.
 - The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) uses the
   addressees and value keys of the cantonal police laws for the same rules (MH-179, MH-197). Items '1.' have no `tač.` form: the norm is on the
   paragraph with '(item n)' in `action`; items 'a)' have `tač.` norms; the tables (čl. 101 st. 2, 112 st. 3) are one norm per row. Provisions the

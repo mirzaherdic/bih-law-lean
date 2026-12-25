@@ -115,3 +115,14 @@ Acts: `canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona`
 - **Readings.** Čl. 55 st. 4 joins its two grounds of refusal by 'i'. Čl. 73 st. 1 tač. g and h: 'bez odobrenja' is read with both conducts before it. Čl. 24 st. 3 'u roku od 15 dana prije datuma isteka' is read as
   the 15 days before expiry; whether an earlier request is allowed is open.
 - **Leads**: `documentation/leads/mh-1643-weapons-usk.md` (for MH-1650).
+
+## Police pay decision and police collective agreement (MH-1817)
+
+Acts: `canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike`, `canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije`
+
+- **Conventions**: `corpus/conventions/internal-affairs.md`, the Kanton Sarajevo police agreement (MH-1053).
+- **Which prevails**: čl. 97 st. 2 of the canton's police officials law gives the officer the most favourable right among that law, a collective agreement and the Zakon o radu. It settles differences in a right, not
+  who decides, and not a clash with the federal pay law. The Sarajevo law has no such clause.
+- **Citing.** Čl. 14 of the agreement prints '(2)' twice: the second (45 minutes in 12-hour shifts) is norm `#cl-14`, coverage unit `čl. 14 ¶3`. Čl. 1 and 38 list with dashes: one norm per dash on the article.
+- **'Sindikat'** means both unions together (čl. 1).
+- **Leads**: `documentation/leads/mh-1817-usk-police-pay-acts.md`.
