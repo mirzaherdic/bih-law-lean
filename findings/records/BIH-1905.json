@@ -3,7 +3,7 @@
   "title": "Personal number of a child born abroad whose parents never had a residence in BiH: assigned by the authority of a place with which a parent can establish an effective link (state number law čl. 10 st. 1) vs of the parents' place of birth (rulebook 39/02 čl. 2 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Both parents are citizens who never lived in BiH; one was born in Bihać, and the family's only link is a house and relatives in Mostar. The law lets them establish the link with Mostar, the rulebook sends the application to the parents' place of birth. For parents born abroad the rulebook names no authority at all. Doubts: (1) 'nije poznato' (the residence is not known) is not the same as never having had one, and the rulebook may leave this case to the law; (2) the place of birth can often serve as the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "No common case, proved in Lean (MH-1393): BihLaw.Findings.Bih1905.not_genuine (no_common_case). The law's last sentence of čl. 10 st. 1 is for parents who never had a residence in BiH. The rulebook's fallback applies when 'isto', the last residence, 'nije poznato': it existed and cannot be found. The law has no rule for that case, so the rulebook fills a gap. The same ministry's instruction 30/16 keeps the two apart in one article (čl. 3 st. 2 'nije nikada imao prebivalište', st. 3 'Ako nije moguće utvrditi posljednje prebivalište'). If 'not known' were read to include parents who never had a residence, there would be a conflict (conflict_if_never_counts_as_unknown); the words do not say so, and a bylaw is read in line with its law where it can be.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1905",
+    "theorem": "BihLaw.Findings.Bih1905.not_genuine"
+  }
 }

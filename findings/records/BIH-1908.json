@@ -3,7 +3,7 @@
   "title": "Extract from the register of births enclosed with an application to enter a birth that is in no register: person who acquired citizenship by birth in BiH of unknown or stateless parents (state instruction 30/16 čl. 2 st. 2 with čl. 1 st. 1)",
   "kind": "impossible_duty",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "duty_norm": 1,
     "situation": "A person born in BiH before the end of the Republic’s citizenship law to unknown parents, whose birth was never entered in a register, applies for the later entry of the birth and the citizenship.",
     "why_impossible": "An extract from the register of births is issued from the entry in the register (FBiH registers law čl. 65 st. 1), and the person is by čl. 1 st. 1 in no register in BiH, where their birth would have been entered; the extract can exist only after the entry it must be enclosed for."
+  },
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-1393): BihLaw.Findings.Bih1908.not_impossible (¬ ImpossibleDuty). The state citizenship law, which was not in the corpus when the candidate was recorded, has a rule for papers that cannot be had: čl. 39 st. 4 (official consolidated text 22/16) obliges the bodies that keep the registers of births and the ministries to let citizens show data on citizenship 'na drugi način, uključujući i izjave' when the documented data are unavailable. The birth in BiH is what this person's citizenship rests on, so a person in no register, for whom no extract can exist, shows it by other means. The law stands above the instruction. A person whose birth is entered and who lacks only the entry of citizenship (instruction čl. 3 st. 4) has the extract (governs_entered). Without čl. 39 st. 4 the duty would be impossible (impossible_without_art39), and the instruction does not mention that rule.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1908",
+    "theorem": "BihLaw.Findings.Bih1908.not_impossible"
   }
 }

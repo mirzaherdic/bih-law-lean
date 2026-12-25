@@ -98,3 +98,10 @@ Short names: refugee = 65/16 on the travel document for refugees; stateless = 65
 
 Not in the corpus: the state citizenship law, the conventions of 1951 and 1954, the Agency's law (56/08) and the bylaw under aliens law čl. 104 (BIH-1893 may turn on it).
 Not compared: Republika Srpska's registers law (BIH-1908, 1909) and the criminal procedure code.
+
+## Decided in MH-1393
+
+BIH-1904 proved, with a citizen born abroad as the case, so that it does not turn on čl. 8 of the number law or on whether čl. 47 is spent. Rejected: BIH-1905 (a residence
+not known is one that existed), BIH-1906 and 1907 (both provisions can be followed), BIH-1908 (the state citizenship law, in the corpus since MH-1405, čl. 39 st. 4 lets
+data be shown by other means), BIH-1909 (the FBiH citizenship law čl. 30 st. 5 to 7 itself sends these persons to the municipality where they live).
+Correction to BIH-1906: the price rulebook 86/14 was adopted by the Council of Ministers under čl. 28 st. 4, not by the Ministry of Civil Affairs.

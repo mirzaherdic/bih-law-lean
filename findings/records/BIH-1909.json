@@ -3,7 +3,7 @@
   "title": "Later entry of the birth of a citizen by descent born abroad: in the register of the parents' last common residence (FBiH Zakon o matičnim knjigama čl. 54 st. 1 tač. 1) vs decided and entered by the authority of the applicant's own residence (state instruction 30/16 čl. 3 st. 1, 4 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A person born in Germany in 1994 to citizens whose last common residence was Zenica now lives in Sarajevo and is in no register in BiH. The Federation's law enters a birth abroad in the register of the parents' last common residence (Zenica); the state instruction has the authority of the applicant's residence (Sarajevo) decide and make the entry. A birth is entered in one register. A similar clash arises with čl. 20 st. 3 of the law (birth abroad of a person in the old books of citizens: the municipality of that book). Doubts: (1) the instruction covers only citizenship acquired under the Republic's law and may be special for these persons; (2) the FBiH rulebook on entering citizenship (čl. 56) itself sends the entry of their citizenship to the instruction; (3) registers are the entities' matter, and whether the state minister may name the register of birth rests on the state citizenship law, which is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "The Federation's law itself takes these persons out of čl. 54, proved in Lean (MH-1393): BihLaw.Findings.Bih1909.not_genuine (special_law_prevails, agree). The candidate did not compare the FBiH Zakon o državljanstvu Federacije (34/16). Its čl. 30 st. 5 has the later entry of the citizenship of BiH in the register of births, for persons born before 1. 1. 1998, made under the Republic's citizenship law and the state instruction (27/00 and 57/09, replaced by 30/16). St. 6 tač. a gives it to the municipality of the applicant's residence, as the instruction does, and st. 7 gives way to a state rule that says otherwise. Only the applications of st. 3 are sent to čl. 54 of the registers law (st. 9). That law is later and narrower than čl. 54. The FBiH rulebook 85/16 čl. 56 also refers to 30/16. The reading not taken: st. 5 names the entry of citizenship, not of the birth; if the birth stayed under čl. 54 the clash would remain (conflict_if_birth_left_to_registers_law). Citizenship is entered in the entry of the birth, so the municipality of residence can enter it for a person in no register only by making that entry.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1909",
+    "theorem": "BihLaw.Findings.Bih1909.not_genuine"
+  }
 }

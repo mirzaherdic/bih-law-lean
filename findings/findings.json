@@ -102403,18 +102403,31 @@
         "article": "čl. 2 st. 5",
         "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Jedinstveni%20mati%C4%8Dni%20broj/1/pravinik_o_obrascima_nacinu_odredjivanja_izdavanja_ponistavanja_zamjene_jmb_evidencijama_nacinu_upisivanja_u_maticne_knjige_39-02_h.pdf",
         "quote": "Državljaninu BiH koji nema prebivalište na području BiH, a nije mu određen JMB po dosadašnjim propisima, JMB će odrediti nadležni organ po mjestu upisa u matičnu knjigu rođenih u BiH."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o jedinstvenom matičnom broju",
+        "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+        "article": "čl. 10 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+        "quote": "Državljaninu BiH rođenom u inostranstvu JMB dodjeljuje nadležni organ u mjestu posljednjeg prebivališta u BiH roditelja."
       }
     ],
-    "explanation": "A citizen born and registered in Tuzla last lived in Sarajevo, emigrated and never had a personal number. The law sends the application to the authority of the last residence (Sarajevo), and if there was none, of the place with an effective link; the rulebook gives it to the authority of the place of entry in the register of births (Tuzla). Each number is assigned by one authority. čl. 5 st. 5 of the rulebook repeats the rule. Doubts: (1) čl. 47 is a transitional provision that asked for applications within six months, and may be held not to govern later ones; the law then names the authority only by residence (čl. 3 st. 2) and has no rule for this person; (2) for a person who never lived in BiH the place of birth registration may be the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+    "explanation": "A man was born in Germany to citizens of BiH then living in Tuzla, where his birth was entered. The family moved to Sarajevo and later emigrated; he never had a personal number and now applies for one from abroad. The law sends his papers to the authority of his last residence (Sarajevo), which must assign the number; the rulebook has the authority of the place of entry in the register of births (Tuzla) assign it. Both describe the same persons, citizens abroad without a number under the earlier rules, and a citizen gets one number from one authority. Čl. 5 st. 5 of the rulebook repeats its rule. Proved in MH-1393 (BihLaw.Findings.Bih1904.conflict). Nothing collides where one authority covers both places, as within Republika Srpska (no_collision_same_authority). Priority: a bylaw against its law. Readings: (1) čl. 47 is a transitional rule that asked for applications within six months, which ended before the rulebook was issued; it is read as still naming the authority for those who come late. If it is spent, čl. 10 st. 1 governs a citizen born abroad and gives the parents' last residence, and the clash is the same for this man (conflict_if_transitional_rule_spent); (2) for a person born and registered in BiH, čl. 8 of the law names the place of registration as the rulebook does (no_collision_with_art8); there the clash rests on čl. 47 being the special rule (conflict_born_in_bih), so the case above is of a man born abroad; (3) čl. 2 st. 3 of the rulebook, on 'children' born abroad, is read as covering minors only; if it covered adults too, it would take this man out of st. 5. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
     "found_in": "MH-1054",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1904",
+      "theorem": "BihLaw.Findings.Bih1904.conflict"
+    }
   },
   {
     "id": "BIH-1905",
     "title": "Personal number of a child born abroad whose parents never had a residence in BiH: assigned by the authority of a place with which a parent can establish an effective link (state number law čl. 10 st. 1) vs of the parents' place of birth (rulebook 39/02 čl. 2 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -102438,14 +102451,19 @@
     ],
     "explanation": "Both parents are citizens who never lived in BiH; one was born in Bihać, and the family's only link is a house and relatives in Mostar. The law lets them establish the link with Mostar, the rulebook sends the application to the parents' place of birth. For parents born abroad the rulebook names no authority at all. Doubts: (1) 'nije poznato' (the residence is not known) is not the same as never having had one, and the rulebook may leave this case to the law; (2) the place of birth can often serve as the effective link. The rulebook of 39/02 with 2/09 was read in IDDEEA's copies, which were not compared with the gazette's pages; the amendment is applied in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
     "found_in": "MH-1054",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "No common case, proved in Lean (MH-1393): BihLaw.Findings.Bih1905.not_genuine (no_common_case). The law's last sentence of čl. 10 st. 1 is for parents who never had a residence in BiH. The rulebook's fallback applies when 'isto', the last residence, 'nije poznato': it existed and cannot be found. The law has no rule for that case, so the rulebook fills a gap. The same ministry's instruction 30/16 keeps the two apart in one article (čl. 3 st. 2 'nije nikada imao prebivalište', st. 3 'Ako nije moguće utvrditi posljednje prebivalište'). If 'not known' were read to include parents who never had a residence, there would be a conflict (conflict_if_never_counts_as_unknown); the words do not say so, and a bylaw is read in line with its law where it can be.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1905",
+      "theorem": "BihLaw.Findings.Bih1905.not_genuine"
+    }
   },
   {
     "id": "BIH-1906",
     "title": "Price of a diplomatic passport for an employee of the Ministry of Foreign Affairs: 40 KM, set under the law (state travel documents law čl. 28 st. 5, price rulebook 86/14 čl. 2 tač. c) vs no payment, and the real cost of the form for the others (rulebook 95/14 čl. 6 tač. b)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -102478,14 +102496,19 @@
     ],
     "explanation": "A diplomatic passport is issued to an employee of the Ministry of Foreign Affairs. The price rulebook, issued by the ministry the law empowers, sets 40 KM for every diplomatic passport and has the money paid into a treasury account (čl. 3). The foreign ministry's rulebook has other applicants pay the real cost of the form to that ministry and exempts its own employees. The law gives that ministry no power over prices. Doubts: (1) the foreign ministry's rulebook is five weeks younger (published 9. 12. 2014, the price rulebook 4. 11. 2014) and special; between two bylaws it could prevail if it had the power; (2) čl. 28 st. 4 gives the price to the Council of Ministers (BIH-1725); (3) an exemption from proving payment may not mean that no price is due; the ministry could pay it. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
     "found_in": "MH-1054",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Both provisions can be followed, proved in Lean (MH-1393): BihLaw.Findings.Bih1906.not_genuine (both_honoured). Čl. 6 of the foreign ministry's rulebook lists what is enclosed with the application. Tač. b sets no price; its exception frees the Ministry's employees from enclosing a proof (asks_nothing_of_employees) and does not say that nothing is due. The price rulebook sets 40 KM and does not say who bears it, so the Ministry can pay it for its staff. For others the price goes to the treasury and the cost of the form to the Ministry; whether the Ministry may collect the second is a question of its power, not a clash of duties. The candidate's explanation was wrong on one point: 86/14 was adopted by the Council of Ministers under čl. 28 st. 4 of the law, not by the ministry st. 5 names (that clash is BIH-1725). Only if tač. b meant that an employee's passport is free would it collide (conflict_if_free_for_employees).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1906",
+      "theorem": "BihLaw.Findings.Bih1906.not_genuine"
+    }
   },
   {
     "id": "BIH-1907",
     "title": "Lost official passport declared invalid: by a decision of the competent authority (state travel documents law čl. 19a st. 2) vs by the person it was issued to (rulebook 79/21 čl. 11 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -102509,14 +102532,19 @@
     ],
     "explanation": "An official loses an official passport at home and reports it. The law has the competent authority declare the document invalid by a decision, published in the official gazette (st. 4). The rulebook has the declaration made by the holder, and a new passport follows only after it. Doubts: (1) 'oglašavanje' in the rulebook may mean only placing the notice in the gazette, at the holder's expense, while the authority's decision remains necessary; then both can be followed; (2) čl. 13 of the rulebook has the ministry declare passports invalid in another case, which supports the first reading of the law. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
     "found_in": "MH-1054",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "Both provisions can be followed, proved in Lean (MH-1393): BihLaw.Findings.Bih1907.not_genuine (both_honoured). Čl. 19a st. 2 of the law is about the decision that the document is invalid, which the authority makes. The rulebook's 'oglašavanje' takes up the sentence before it, 'oglasi nevažećim u \"Službenom glasniku BiH\"': the notice in the gazette, which the holder places. The law does not say who places it. The instruction on lost documents (45/09 čl. 4 st. 1 and 3) also keeps the decision and the publication apart. It gives the publication to the authority, but there the later and special rulebook prevails (publication_settled). Only if the holder's notice replaced the decision would the law be broken (conflict_if_holder_declares), and the rulebook does not say that.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1907",
+      "theorem": "BihLaw.Findings.Bih1907.not_genuine"
+    }
   },
   {
     "id": "BIH-1908",
     "title": "Extract from the register of births enclosed with an application to enter a birth that is in no register: person who acquired citizenship by birth in BiH of unknown or stateless parents (state instruction 30/16 čl. 2 st. 2 with čl. 1 st. 1)",
     "kind": "impossible_duty",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -102554,6 +102582,11 @@
       "duty_norm": 1,
       "situation": "A person born in BiH before the end of the Republic’s citizenship law to unknown parents, whose birth was never entered in a register, applies for the later entry of the birth and the citizenship.",
       "why_impossible": "An extract from the register of births is issued from the entry in the register (FBiH registers law čl. 65 st. 1), and the person is by čl. 1 st. 1 in no register in BiH, where their birth would have been entered; the extract can exist only after the entry it must be enclosed for."
+    },
+    "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-1393): BihLaw.Findings.Bih1908.not_impossible (¬ ImpossibleDuty). The state citizenship law, which was not in the corpus when the candidate was recorded, has a rule for papers that cannot be had: čl. 39 st. 4 (official consolidated text 22/16) obliges the bodies that keep the registers of births and the ministries to let citizens show data on citizenship 'na drugi način, uključujući i izjave' when the documented data are unavailable. The birth in BiH is what this person's citizenship rests on, so a person in no register, for whom no extract can exist, shows it by other means. The law stands above the instruction. A person whose birth is entered and who lacks only the entry of citizenship (instruction čl. 3 st. 4) has the extract (governs_entered). Without čl. 39 st. 4 the duty would be impossible (impossible_without_art39), and the instruction does not mention that rule.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1908",
+      "theorem": "BihLaw.Findings.Bih1908.not_impossible"
     }
   },
   {
@@ -102561,7 +102594,7 @@
     "title": "Later entry of the birth of a citizen by descent born abroad: in the register of the parents' last common residence (FBiH Zakon o matičnim knjigama čl. 54 st. 1 tač. 1) vs decided and entered by the authority of the applicant's own residence (state instruction 30/16 čl. 3 st. 1, 4 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -102594,7 +102627,12 @@
     ],
     "explanation": "A person born in Germany in 1994 to citizens whose last common residence was Zenica now lives in Sarajevo and is in no register in BiH. The Federation's law enters a birth abroad in the register of the parents' last common residence (Zenica); the state instruction has the authority of the applicant's residence (Sarajevo) decide and make the entry. A birth is entered in one register. A similar clash arises with čl. 20 st. 3 of the law (birth abroad of a person in the old books of citizens: the municipality of that book). Doubts: (1) the instruction covers only citizenship acquired under the Republic's law and may be special for these persons; (2) the FBiH rulebook on entering citizenship (čl. 56) itself sends the entry of their citizenship to the instruction; (3) registers are the entities' matter, and whether the state minister may name the register of birth rests on the state citizenship law, which is not in the corpus. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
     "found_in": "MH-1054",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "rejected_reason": "The Federation's law itself takes these persons out of čl. 54, proved in Lean (MH-1393): BihLaw.Findings.Bih1909.not_genuine (special_law_prevails, agree). The candidate did not compare the FBiH Zakon o državljanstvu Federacije (34/16). Its čl. 30 st. 5 has the later entry of the citizenship of BiH in the register of births, for persons born before 1. 1. 1998, made under the Republic's citizenship law and the state instruction (27/00 and 57/09, replaced by 30/16). St. 6 tač. a gives it to the municipality of the applicant's residence, as the instruction does, and st. 7 gives way to a state rule that says otherwise. Only the applications of st. 3 are sent to čl. 54 of the registers law (st. 9). That law is later and narrower than čl. 54. The FBiH rulebook 85/16 čl. 56 also refers to 30/16. The reading not taken: st. 5 names the entry of citizenship, not of the birth; if the birth stayed under čl. 54 the clash would remain (conflict_if_birth_left_to_registers_law). Citizenship is entered in the entry of the birth, so the municipality of residence can enter it for a person in no register only by making that entry.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1909",
+      "theorem": "BihLaw.Findings.Bih1909.not_genuine"
+    }
   },
   {
     "id": "BIH-1910",

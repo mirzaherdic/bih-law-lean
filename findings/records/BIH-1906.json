@@ -3,7 +3,7 @@
   "title": "Price of a diplomatic passport for an employee of the Ministry of Foreign Affairs: 40 KM, set under the law (state travel documents law čl. 28 st. 5, price rulebook 86/14 čl. 2 tač. c) vs no payment, and the real cost of the form for the others (rulebook 95/14 čl. 6 tač. b)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A diplomatic passport is issued to an employee of the Ministry of Foreign Affairs. The price rulebook, issued by the ministry the law empowers, sets 40 KM for every diplomatic passport and has the money paid into a treasury account (čl. 3). The foreign ministry's rulebook has other applicants pay the real cost of the form to that ministry and exempts its own employees. The law gives that ministry no power over prices. Doubts: (1) the foreign ministry's rulebook is five weeks younger (published 9. 12. 2014, the price rulebook 4. 11. 2014) and special; between two bylaws it could prevail if it had the power; (2) čl. 28 st. 4 gives the price to the Council of Ministers (BIH-1725); (3) an exemption from proving payment may not mean that no price is due; the ministry could pay it. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Both provisions can be followed, proved in Lean (MH-1393): BihLaw.Findings.Bih1906.not_genuine (both_honoured). Čl. 6 of the foreign ministry's rulebook lists what is enclosed with the application. Tač. b sets no price; its exception frees the Ministry's employees from enclosing a proof (asks_nothing_of_employees) and does not say that nothing is due. The price rulebook sets 40 KM and does not say who bears it, so the Ministry can pay it for its staff. For others the price goes to the treasury and the cost of the form to the Ministry; whether the Ministry may collect the second is a question of its power, not a clash of duties. The candidate's explanation was wrong on one point: 86/14 was adopted by the Council of Ministers under čl. 28 st. 4 of the law, not by the ministry st. 5 names (that clash is BIH-1725). Only if tač. b meant that an employee's passport is free would it collide (conflict_if_free_for_employees).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1906",
+    "theorem": "BihLaw.Findings.Bih1906.not_genuine"
+  }
 }

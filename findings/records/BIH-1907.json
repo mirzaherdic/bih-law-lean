@@ -3,7 +3,7 @@
   "title": "Lost official passport declared invalid: by a decision of the competent authority (state travel documents law čl. 19a st. 2) vs by the person it was issued to (rulebook 79/21 čl. 11 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "An official loses an official passport at home and reports it. The law has the competent authority declare the document invalid by a decision, published in the official gazette (st. 4). The rulebook has the declaration made by the holder, and a new passport follows only after it. Doubts: (1) 'oglašavanje' in the rulebook may mean only placing the notice in the gazette, at the holder's expense, while the authority's decision remains necessary; then both can be followed; (2) čl. 13 of the rulebook has the ministry declare passports invalid in another case, which supports the first reading of the law. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "Both provisions can be followed, proved in Lean (MH-1393): BihLaw.Findings.Bih1907.not_genuine (both_honoured). Čl. 19a st. 2 of the law is about the decision that the document is invalid, which the authority makes. The rulebook's 'oglašavanje' takes up the sentence before it, 'oglasi nevažećim u \"Službenom glasniku BiH\"': the notice in the gazette, which the holder places. The law does not say who places it. The instruction on lost documents (45/09 čl. 4 st. 1 and 3) also keeps the decision and the publication apart. It gives the publication to the authority, but there the later and special rulebook prevails (publication_settled). Only if the holder's notice replaced the decision would the law be broken (conflict_if_holder_declares), and the rulebook does not say that.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1907",
+    "theorem": "BihLaw.Findings.Bih1907.not_genuine"
+  }
 }

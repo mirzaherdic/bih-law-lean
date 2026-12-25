@@ -2093,6 +2093,12 @@ import BihLaw.Findings.Bih1900
 import BihLaw.Findings.Bih1901
 import BihLaw.Findings.Bih1902
 import BihLaw.Findings.Bih1903
+import BihLaw.Findings.Bih1904
+import BihLaw.Findings.Bih1905
+import BihLaw.Findings.Bih1906
+import BihLaw.Findings.Bih1907
+import BihLaw.Findings.Bih1908
+import BihLaw.Findings.Bih1909
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 
