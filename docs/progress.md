@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1870 · Implementing acts of the FBiH law on foreign exchange ingested: Uredba 91/26, two Pravilnici 56/10, Pravilnik and Odluka 92/26 (104 articles and points); BIH-1732 unchanged; extraction, search and the Banking Agency's exchange-office decision filed (MH-1875 to MH-1877)
 - 2026-12-25 · MH-1842 · Police pay bases of the other cantons: laws on the execution of the budget of ZDK and SBK (2024 to 2026) and Kanton 10 (2024) and the Posavina conclusion ingested, 76 norms of the salary articles; the base of ZDK (2024, 2025, second half of 2026) and SBK (second half of each year, all of 2024) is above 90% of the federal one: BIH-2470 to 2475 (certify MH-1855); Kanton 10, Posavina, BPK and ŽZH 2026 keep the cap; not found: Kanton 10 2025 and 2026, ŽZH 2024 and 2025, KS (MH-1853)
 - 2026-12-25 · MH-1856 · FBiH Zakon o deviznom poslovanju (47/10 with 35/26 applied, 102 edits) ingested: 74 articles, no linter entry; no article prescribes a copy of a travel document, so BIH-1732 keeps its conflict (explanation updated); follow-ups MH-1869 (norms), MH-1870 (implementing acts 91/26, 56/10)
 - 2026-12-25 · MH-1539 · FBiH law on material support to families with children (52/22, 58/24) searched within itself and against the inspections, misdemeanour, administrative procedure and family laws: 4 candidates (BIH-2506 to 2509); the other leads of MH-1537 dismissed with reasons

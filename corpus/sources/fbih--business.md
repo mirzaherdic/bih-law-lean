@@ -27,6 +27,34 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 |---|---|---|---|---|
 | fbih | Pravila o postupku dodjele koncesija; Pravila o utvrđivanju naknada za koncesije (Komisija za koncesije FBiH) | Službene novine FBiH 17/06, 68/06 (consents; web pages found by search cite the procedure rules as '68/06' and the fee rules as '67/06', not checked), 34/17 | No free text: the Commission's domain does not resolve from the runner, the Government's register (`fbihvlada.gov.ba/bosanski/zakoni/2005/odluke/dodatak 309.pdf` holds the Commission's policy document, not the rules) and web searches (2026-12-15) give no copy | Not ingested: no free official text |
 
+## Foreign exchange bylaws (MH-1870)
+
+The implementing acts of the FBiH Zakon o deviznom poslovanju (47/10, 35/26; the law: "Foreign exchange law (MH-1856)"), read on 2026-12-25. This record supersedes that section's list of
+implementing acts not ingested. Source: the Federal Ministry of Finance, `https://www.fmf.gov.ba/Content/Read/zakoni` ('Zakoni', section 'Zakon o deviznom poslovanju'), DOCX files under
+`/Content/Open/<number>`; retyped texts, not gazette pages. Built by `scripts/corpus/fbih_foreign_exchange_bylaws.py`, which checks each file's SHA-256.
+
+| Act | Gazette | File | Status |
+|---|---|---|---|
+| Uredba o provođenju pojedinih odredbi Zakona o deviznom poslovanju | 91/26 (18. 11. 2026) | 102938 | **Ingested** (41) |
+| Pravilnik o postupku otvaranja i vođenja deviznih računa i deviznih štednih uloga rezidenata u banci | 56/10 (6. 9. 2010) | 101074 | **Ingested** (15) |
+| Pravilnik o uslovima i načinu otvaranja, vođenja i zatvaranja računa nerezidenata u banci | 56/10 (6. 9. 2010) | 101075 | **Ingested** (18) |
+| Pravilnik o izvještavanju o kreditnim poslovima s inostranstvom | 92/26 (20. 11. 2026) | 102939 | **Ingested** (16), applied from 1. 1. 2027; forms KP 1 to KP 5 not ingested |
+| Odluka o fizičkom prenosu gotovine | 92/26 (20. 11. 2026) | 102946 | **Ingested** (14 points); forms (file 102947) not ingested |
+
+- **Act lists** (`gazette_toc.py --gazette fbih --from 2010 --to 2026`, up to 100/26; patterns DEVIZN, MJENJAC, NEREZIDEN, GOTOVIN, KREDITNI POSLOV, INOSTRANSTV, INOZEMSTV, KONVERTIBILN, VIRTUELN, STRAN VALUT, PLATNI PROMET): no
+  amendment of the five acts. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Ended, not ingested**: the five decisions of 58/10. Four ended by decisions in 91/26: payment and collection in foreign currency and cash; residents' cash dealings with non-residents; exchange offices (with 49/11);
+  accounts abroad (with 73/22). The fifth, on taking out foreign cash and cheques (with 38/17), is still on the Ministry's page; no list shows its end by title. 100/25, whose text was not read, regulated the same subject and was ended by 92/26.
+- **Ends on 1. 1. 2027, not ingested**: the Pravilnik o načinu, rokovima i obrascima izvještavanja o kreditnim poslovima sa inostranstvom 79/10, 47/20, 82/21 (file 101073, the Ministry's unofficial consolidation).
+- **Not ingested, filed as MH-1877**: the Banking Agency's Odluka o minimalnim standardima za obavljanje mjenjačkih poslova 95/13, 103/18 (fba.ba). The Agency's decision on the control of exchange offices 95/13 was repealed by 79/24.
+- **Not found in the lists**: an act of the Securities Commission on providers of virtual currency services (law čl. 54a st. 4), or one of the Agency on reporting by exchange offices (law čl. 47 st. 2).
+- **Other sites**: fbihvlada.gov.ba and finpol.gov.ba (the Financial Police, 'Pravilnici') answer the runner only with a page that asks for a browser.
+- **The law itself**: the same page has the Ministry's unofficial consolidation of 47/10 with 35/26 (file 102937, SHA-256 `a0dc303299fd487818682e43f03296c58a4b808a633ed96ded4da88a189211eb`). Letters and digits, paragraph
+  numbers left out, agree with the text built in MH-1856 in every article.
+- **Copy of a travel document (BIH-1732)**: none of the acts is a law, so none can prescribe a copy in the sense of the state Zakon o putnim ispravama čl. 2 st. 3. The Pravilnik on residents' accounts has the document shown only
+  (čl. 6, 8). The Pravilnik on non-residents' accounts asks for the passport or another identity document (čl. 8 st. 1) in a certified copy (st. 5), and the Odluka o fizičkom prenosu gotovine for a copy of an identification
+  document with a picture (point V st. 1). Both leave a choice of document. BIH-1732 is unchanged; the two provisions are leads of MH-1876.
+
 ## Banking and AML laws (MH-117)
 
 | Legal order | Act | Source | Status |

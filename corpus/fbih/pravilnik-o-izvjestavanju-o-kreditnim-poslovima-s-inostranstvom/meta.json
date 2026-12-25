@@ -1,0 +1,42 @@
+{
+  "title": "Pravilnik o izvještavanju o kreditnim poslovima s inostranstvom",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 92/26",
+  "source_urls": [
+    "https://www.fmf.gov.ba/Content/Open/102939"
+  ],
+  "fetched_at": "2026-12-25T13:26:53Z",
+  "consolidated": false,
+  "articles": 16,
+  "notes": [
+    "Text: the Federal Ministry of Finance's DOCX file (fmf.gov.ba, 'Zakoni', section 'Zakon o deviznom poslovanju'), retyped, not the gazette page. The gazette pages need a subscription and were not read.",
+    "Act lists of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2010 --to 2026, read 2026-12-25 up to issue 100/26): no amending act. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 were not conclusive.",
+    "Federal Ministry of Finance; law čl. 25 st. 3. In force on the eighth day after publication, applied from 1. 1. 2027 (čl. 16). From that day it ends the Pravilnik o načinu, rokovima i obrascima izvještavanja o kreditnim poslovima s inostranstvom 79/10, 47/20, 82/21 (čl. 15), not ingested.",
+    "Not ingested: the Prilog (forms KP 1 to KP 5 with instructions), which is not in the file."
+  ],
+  "published": {
+    "issue": "92/26",
+    "date": "2026-11-20",
+    "source": "act list of Službene novine FBiH 92/26 on sluzbenilist.ba (gazette_toc.py, MH-1870)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-11-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 16",
+      "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u"
+    },
+    "applies_from": {
+      "date": "2027-01-01",
+      "evidence": "text",
+      "article": "čl. 16",
+      "words": "a primjenjuje se od 1. januara 2027. godine"
+    },
+    "ends": {
+      "unrepealed": "act lists of Službene novine FBiH (gazette_toc.py --gazette fbih --from 2010 --to 2026, read 2026-12-25 up to issue 100/26): no repealing act"
+    },
+    "issue": "MH-1870"
+  }
+}
