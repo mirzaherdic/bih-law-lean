@@ -61,7 +61,19 @@
       "quote": "Stupanjem na snagu ovog zakona prestaje da važi Zakon o slobodi pristupa informacijama u Bosni i Hercegovini"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Commission for Concessions of BiH, a state institution. Situation: a citizen asks for the agreed concession fee; it touches confidential commercial interests, no serious harm can be expected, and the concessionaire refuses consent. Under the law of 2023 access can be restricted for commercial interests only where serious harm can reasonably be expected (čl. 19 st. 4 tač. d), so the Commission has to give the information (čl. 22 st. 1 tač. b). The rulebook of 2012 makes the written consent of the contracting parties a condition of giving it, under an article of the former law, which čl. 52 st. 2 of the new law repealed. Priority: the law is of higher rank and later; a higher rank names the norm to apply but does not settle the pair. Doubts: (1) the rulebook says only that the Commission obtains consent beforehand, not what follows if it is refused; 'prethodno pribaviti' makes the consent a condition all the same; (2) čl. 52 st. 4 of the new law keeps bylaws in force, but only those adopted 'na osnovu' the former freedom of information law, and the rulebook was adopted under the concessions law; (3) the pointer to the former law may be read as a pointer to the new one, which has no rule on consent.",
+  "explanation": "Formalized and proved in MH-1557 (BihLaw.Findings.Bih2120.conflict : GenuineConflict); awaits the cross-check. Found in MH-1278. Addressee: the Commission for Concessions of BiH, a state institution. Situation: a citizen asks for the agreed concession fee; it touches confidential commercial interests, no serious harm can be expected, and the concessionaire refuses consent. Under the law of 2023 access can be restricted for commercial interests only where serious harm can reasonably be expected (čl. 19 st. 4 tač. d), so the Commission has to give the information (čl. 22 st. 1 tač. b). The rulebook of 2012 makes the written consent of the contracting parties a condition of giving it, under an article of the former law, which čl. 52 st. 2 of the new law repealed. Priority: the law is of higher rank and later; a higher rank names the norm to apply but does not settle the pair. Doubts: (1) the rulebook says only that the Commission obtains consent beforehand, not what follows if it is refused; 'prethodno pribaviti' makes the consent a condition all the same; (2) čl. 52 st. 4 of the new law keeps bylaws in force, but only those adopted 'na osnovu' the former freedom of information law, and the rulebook was adopted under the concessions law; (3) the pointer to the former law may be read as a pointer to the new one, which has no rule on consent. Decisions on the doubts (MH-1557): (1) 'prethodno pribaviti' is read as a condition of giving the data. (2) The preamble of the rulebook names only the concessions law (čl. 19 st. 1) and the document on concession policy, so čl. 52 st. 4 does not speak of it. (3) The article of the former law it points to is not in the corpus and was not read. If 'u skladu sa' were read as giving way to the freedom of information law in force, the pair would be settled for that law (settled_if_the_rulebook_yields). The theorem takes as a hypothesis that no serious harm can be expected.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2120",
+    "theorem": "BihLaw.Findings.Bih2120.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta",
+      "article": "čl. 19 st. 4",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "the law gives no measure of serious harm or of a reasonable expectation; the theorem takes as a hypothesis that no such harm can be expected in the witness"
+    }
+  ]
 }

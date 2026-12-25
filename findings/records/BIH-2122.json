@@ -61,7 +61,19 @@
       "quote": "treba biti dostupna na zahtjev drugih evropskih nadležnih tijela i drugih nacionalnih nadležnih tijela"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a journalist asks how many reports of adverse events a device received in a year, without data on patients; disclosure would harm nobody seriously. Under the law the information is public unless an exception prescribed by law applies (čl. 6 st. 1), access is restricted only where serious harm can be expected (čl. 19 st. 4), and the institution has to give it (čl. 22 st. 1 tač. b). The rulebook makes all information on the vigilance system confidential; its st. 4 opens the reports only to other competent authorities. Priority: the law is of higher rank and later (2023 against 2012); a higher rank does not settle the pair. Doubts: (1) čl. 22 st. 1 tač. c and čl. 29 of the rulebook let the Agency spread information that prevents further events, so the confidentiality is not complete; it leaves that to the Agency and gives a person who asks no access; (2) 'informacije o sistemu' may mean only information exchanged within the system; (3) 'smatraju povjerljivim' forbids disclosure only by its meaning.",
+  "explanation": "Formalized and proved in MH-1557 (BihLaw.Findings.Bih2122.conflict : GenuineConflict); awaits the cross-check. Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a journalist asks how many reports of adverse events a device received in a year, without data on patients; disclosure would harm nobody seriously. Under the law the information is public unless an exception prescribed by law applies (čl. 6 st. 1), access is restricted only where serious harm can be expected (čl. 19 st. 4), and the institution has to give it (čl. 22 st. 1 tač. b). The rulebook makes all information on the vigilance system confidential; its st. 4 opens the reports only to other competent authorities. Priority: the law is of higher rank and later (2023 against 2012); a higher rank does not settle the pair. Doubts: (1) čl. 22 st. 1 tač. c and čl. 29 of the rulebook let the Agency spread information that prevents further events, so the confidentiality is not complete; it leaves that to the Agency and gives a person who asks no access; (2) 'informacije o sistemu' may mean only information exchanged within the system; (3) 'smatraju povjerljivim' forbids disclosure only by its meaning. Decisions on the doubts (MH-1557): the proof uses another example, the existing entries on one device in the Agency's record of adverse events (čl. 22 st. 1 tač. f of the rulebook), because a yearly count could be new information, which čl. 23 st. 6 of the law does not cover. (1) Information the Agency spreads itself and requests of other authorities are written as exceptions. (2) 'Informacije o sistemu vigilanse' is read as the information gathered in the system. (3) 'Smatraju povjerljivim' is read as a ban on giving it to an outsider; st. 4, which opens the reports to other authorities, supports that. The theorem takes as a hypothesis that no serious harm can be expected.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2122",
+    "theorem": "BihLaw.Findings.Bih2122.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta",
+      "article": "čl. 19 st. 4",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "the law gives no measure of serious harm or of a reasonable expectation; the theorem takes as a hypothesis that no such harm can be expected in the witness"
+    }
+  ]
 }

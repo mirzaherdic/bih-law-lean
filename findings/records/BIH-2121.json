@@ -61,7 +61,19 @@
       "quote": "smatrati službenom tajnom u skladu s propisima o slobodi pristupa informacijama BiH i entiteta"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patient asks for a certificate of conformity filed with an application for a medical device; its disclosure harms nobody. Under the law every item of information is public unless an exception prescribed by law applies (čl. 6 st. 1), commercial interests restrict access only where serious harm can be expected (čl. 19 st. 4), and the institution has to give the information on request (čl. 22 st. 1 tač. b). The rulebook makes the whole documentation and all data outside the registers a business secret, whatever they contain and without a test of harm. Priority: the law is of higher rank and later than the rulebook (2010, 2022); a higher rank does not settle the pair. Doubts: (1) the medicines law may give the rulebook a basis: its čl. 16 st. 3 lets the Expert Council adopt instructions that make data an official secret 'u skladu s propisima o slobodi pristupa informacijama', which still points to the limits of that law; (2) 'predstavljaju poslovnu tajnu' states a quality and forbids disclosure only by its meaning; (3) the amendment 21/22 is read as applied in the corpus.",
+  "explanation": "Formalized and proved in MH-1557 (BihLaw.Findings.Bih2121.conflict : GenuineConflict); awaits the cross-check. Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patient asks for a certificate of conformity filed with an application for a medical device; its disclosure harms nobody. Under the law every item of information is public unless an exception prescribed by law applies (čl. 6 st. 1), commercial interests restrict access only where serious harm can be expected (čl. 19 st. 4), and the institution has to give the information on request (čl. 22 st. 1 tač. b). The rulebook makes the whole documentation and all data outside the registers a business secret, whatever they contain and without a test of harm. Priority: the law is of higher rank and later than the rulebook (2010, 2022); a higher rank does not settle the pair. Doubts: (1) the medicines law may give the rulebook a basis: its čl. 16 st. 3 lets the Expert Council adopt instructions that make data an official secret 'u skladu s propisima o slobodi pristupa informacijama', which still points to the limits of that law; (2) 'predstavljaju poslovnu tajnu' states a quality and forbids disclosure only by its meaning; (3) the amendment 21/22 is read as applied in the corpus. Decisions on the doubts (MH-1557): (1) čl. 35 st. 2 of the medicines law makes a secret of the documentation of medicines, not of devices, and no other provision of that law found by a search for secrecy covers devices, so the rulebook's rule is no exception 'zakonom propisan'. (2) 'Predstavljaju poslovnu tajnu' is read as a ban on giving the data to an outsider. The exchange with other states and bodies (čl. 67 st. 3) is written as an exception. The theorem takes as a hypothesis that no serious harm can be expected.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2121",
+    "theorem": "BihLaw.Findings.Bih2121.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako se može razumno očekivati da bi omogućavanjem pristupa informaciji nastala ozbiljna šteta",
+      "article": "čl. 19 st. 4",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "the law gives no measure of serious harm or of a reasonable expectation; the theorem takes as a hypothesis that no such harm can be expected in the witness"
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "title": "Minutes and conclusions of the sessions of the Governing Board of the Central Bank: to be published (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. e) vs the debates are secret and only their results may be disclosed, if the Board so decides (state Zakon o Centralnoj banci čl. 15 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "Institucija BiH nije dužna osigurati neposredan uvid u svoj rad kada je riječ o pitanjima u kojima se po zakonu javnost mora isključiti"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Central Bank of BiH, a state institution founded by a special law. Situation: the Governing Board has held a session, the minutes record the debate, and the Board has not decided to disclose the results. Čl. 14 st. 1 and st. 2 tač. e of the freedom of information law order the institution to publish information on its sessions, conclusions and minutes within 15 days of their origin. Čl. 15 st. 1 of the law on the Central Bank makes the debates secret and leaves the disclosure of the results to the Board. Priority: same rank; the freedom of information law is later (2023) and general, the law on the Central Bank special (1997 to 2007). Doubts: (1) lex specialis may decide for the law on the Central Bank; (2) 'informacije o … zapisnicima' may be met by saying that minutes exist, without their content, but the conclusions would still have to be published; (3) čl. 16 st. 2 frees the institution only from direct insight into its work, not from publication; (4) čl. 19 st. 4 tač. d (monetary policy) allows a restriction where serious harm can be expected, so the finding concerns sessions with no such harm; (5) the secrecy of čl. 15 is not a classification under the law on classified information, so čl. 2 st. 2 does not plainly apply.",
+  "explanation": "Found in MH-1278. Addressee: the Central Bank of BiH, a state institution founded by a special law. Situation: the Governing Board has held a session, the minutes record the debate, and the Board has not decided to disclose the results. Čl. 14 st. 1 and st. 2 tač. e of the freedom of information law order the institution to publish information on its sessions, conclusions and minutes within 15 days of their origin. Čl. 15 st. 1 of the law on the Central Bank makes the debates secret and leaves the disclosure of the results to the Board. Priority: same rank; the freedom of information law is later (2023) and general, the law on the Central Bank special (1997 to 2007). Doubts: (1) lex specialis may decide for the law on the Central Bank; (2) 'informacije o … zapisnicima' may be met by saying that minutes exist, without their content, but the conclusions would still have to be published; (3) čl. 16 st. 2 frees the institution only from direct insight into its work, not from publication; (4) čl. 19 st. 4 tač. d (monetary policy) allows a restriction where serious harm can be expected, so the finding concerns sessions with no such harm; (5) the secrecy of čl. 15 is not a classification under the law on classified information, so čl. 2 st. 2 does not plainly apply. Decided in MH-1557: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2119",
+    "theorem": "BihLaw.Findings.Bih2119.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1557): BihLaw.Findings.Bih2119.settled, with not_genuine. The conclusions do not collide: čl. 15 st. 1 lets the Board decide to disclose the results, and a Bank that does so and publishes them honours both laws (conclusions_do_not_collide). The content of the minutes collides as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the secrecy of the debates (1997) is not the narrower rule: it also covers what was said and never recorded, which is no information under čl. 5 tač. c. Serious harm to monetary policy restricts access under the later law itself (čl. 19 st. 4 tač. d). Only if the secrecy is compared among recorded debates, as a special rule for the Board, would the conflict be genuine (conflict_if_compared_by_records); čl. 15 st. 1 is not limited to them."
 }

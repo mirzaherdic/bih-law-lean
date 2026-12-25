@@ -3,7 +3,7 @@
   "title": "Documentation filed with the Medicines Agency for a marketing authorisation: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 4 tač. d) vs is an official secret except for the summary, the leaflet and the packaging data (state Zakon o lijekovima i medicinskim sredstvima čl. 35 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,20 @@
       "quote": "povreda čuvanja tajnosti podataka predstavlja povredu službene dužnosti"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patients' association asks for the results of trials filed with an application; they show a danger to health, and disclosure would harm the maker's commercial interests. Commercial interests are an exception of the freedom of information law (čl. 19 st. 4 tač. d); čl. 20 st. 1 lets the institution publish despite it, and st. 2 names danger to health as a ground. Čl. 35 st. 2 of the medicines law makes the documentation an official secret, with three exceptions that do not include the trials, and čl. 13 st. 4 makes a breach of secrecy a breach of official duty. Priority: same rank; the freedom of information law is later (2023) and general, the medicines law special (2008). Doubts: (1) lex specialis may decide for the medicines law; (2) 'službena tajna' may be read as classified data, which čl. 2 st. 2 takes out of the act; but the law on classified information classifies data by a marking and a level, and čl. 16 st. 3 of the medicines law refers for official secrets to 'propisima o slobodi pristupa informacijama'; (3) the permission is a discretion, so an agency that refuses breaches neither law.",
+  "explanation": "Found in MH-1278. Addressee: the Agency for Medicines and Medical Devices, a state institution. Situation: a patients' association asks for the results of trials filed with an application; they show a danger to health, and disclosure would harm the maker's commercial interests. Commercial interests are an exception of the freedom of information law (čl. 19 st. 4 tač. d); čl. 20 st. 1 lets the institution publish despite it, and st. 2 names danger to health as a ground. Čl. 35 st. 2 of the medicines law makes the documentation an official secret, with three exceptions that do not include the trials, and čl. 13 st. 4 makes a breach of secrecy a breach of official duty. Priority: same rank; the freedom of information law is later (2023) and general, the medicines law special (2008). Doubts: (1) lex specialis may decide for the medicines law; (2) 'službena tajna' may be read as classified data, which čl. 2 st. 2 takes out of the act; but the law on classified information classifies data by a marking and a level, and čl. 16 st. 3 of the medicines law refers for official secrets to 'propisima o slobodi pristupa informacijama'; (3) the permission is a discretion, so an agency that refuses breaches neither law. Decided in MH-1557: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2116",
+    "theorem": "BihLaw.Findings.Bih2116.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1557): BihLaw.Findings.Bih2116.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the official secret of the medicines law (čl. 35 st. 2, of 2008) is not the narrower rule: it also forbids a disclosure that nobody requested and one that no public interest justifies, while čl. 20 st. 1 needs a request, an established exception and a prevailing public interest. If čl. 20 st. 1 sets aside only an exception 'propisan ovim zakonom', it gives no permission where another law forbids the disclosure, and nothing collides (not_genuine_if_own_exceptions_only). The same holds if 'službena tajna' is read as classified data, which čl. 2 st. 2 takes out of the act. Which of these readings is right decides whether the information may be published; that is a question of interpretation. Only if the secrecy rule is taken as special for its subject and compared only among the requests čl. 20 st. 1 reaches would the conflict be genuine (conflict_if_compared_by_subject); that writes conditions of čl. 20 st. 1 into the other law. The line is that of BIH-1764 and BIH-2112.",
+  "open_terms": [
+    {
+      "term": "ako je to opravdano javnim interesom",
+      "article": "čl. 20 st. 1",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+    }
+  ]
 }

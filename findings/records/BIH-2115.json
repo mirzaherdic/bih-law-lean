@@ -3,7 +3,7 @@
   "title": "Evaluation of tenders by a state institution before the result is communicated: may be published when the public interest justifies it (state Zakon o slobodi pristupa informacijama čl. 20 st. 1, with čl. 19 st. 6) vs no information may be disclosed to any participant or third person (state Zakon o javnim nabavkama čl. 11 st. 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,20 @@
       "quote": "neovlašteno korištenje javnih fondova"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: a state institution that is a contracting authority. Situation: tenders have been opened, the commission is evaluating them, the result has not been communicated; a journalist asks for the draft evaluation, which points to unauthorised use of public funds. Information still being drawn up by a commission is an exception of the freedom of information law (čl. 19 st. 6), and čl. 20 st. 1 lets the institution publish despite it; st. 2 names 'neovlašteno korištenje javnih fondova' as a ground. Čl. 11 st. 3 of the procurement law forbids disclosing any information on the evaluation to a third person until the result is communicated. Priority: same rank; the freedom of information law (2023) is general and later than the procurement law (39/14), which is special; the amendments 59/22 (which only added st. 6 to čl. 11) and 50/24 did not touch st. 3. Doubts: (1) lex specialis may decide for the procurement law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the prohibition is short: it ends when the decision reaches the participants.",
+  "explanation": "Found in MH-1278. Addressee: a state institution that is a contracting authority. Situation: tenders have been opened, the commission is evaluating them, the result has not been communicated; a journalist asks for the draft evaluation, which points to unauthorised use of public funds. Information still being drawn up by a commission is an exception of the freedom of information law (čl. 19 st. 6), and čl. 20 st. 1 lets the institution publish despite it; st. 2 names 'neovlašteno korištenje javnih fondova' as a ground. Čl. 11 st. 3 of the procurement law forbids disclosing any information on the evaluation to a third person until the result is communicated. Priority: same rank; the freedom of information law (2023) is general and later than the procurement law (39/14), which is special; the amendments 59/22 (which only added st. 6 to čl. 11) and 50/24 did not touch st. 3. Doubts: (1) lex specialis may decide for the procurement law; (2) čl. 2 st. 2 takes out of the act only information kept secret under 'posebnim propisima kojima se uređuje oblast tajnih podataka', which this law is not; if it were read to cover every statutory duty of secrecy, the pair would be settled; (3) the prohibition is short: it ends when the decision reaches the participants. Decided in MH-1557: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2115",
+    "theorem": "BihLaw.Findings.Bih2115.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1557): BihLaw.Findings.Bih2115.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and the ban of the procurement law (čl. 11 st. 3, of 2014) is not the narrower rule: it also forbids a disclosure that nobody requested and one that no public interest justifies, while čl. 20 st. 1 needs a request, an established exception and a prevailing public interest. If čl. 20 st. 1 sets aside only an exception 'propisan ovim zakonom', it gives no permission where another law forbids the disclosure, and nothing collides (not_genuine_if_own_exceptions_only). Which of these readings is right decides whether the information may be published; that is a question of interpretation. Only if the secrecy rule is taken as special for its subject and compared only among the requests čl. 20 st. 1 reaches would the conflict be genuine (conflict_if_compared_by_subject); that writes conditions of čl. 20 st. 1 into the other law. The line is that of BIH-1764 and BIH-2112.",
+  "open_terms": [
+    {
+      "term": "ako je to opravdano javnim interesom",
+      "article": "čl. 20 st. 1",
+      "decided_by": "the institution deciding on the request, under review by the appeals council and the court",
+      "why": "čl. 20 st. 2 lists circumstances to weigh, not a measure"
+    }
+  ]
 }

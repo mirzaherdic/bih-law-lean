@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1557 · State freedom of information law, certify batch 2: BIH-2120, 2121, 2122 (law against three rulebooks) proved, on serious harm as an open term; BIH-2115 to 2119 rejected as settled by the later law
 - 2026-12-25 · MH-1555 · Candidate search of the FBiH rulebook on applications for entry in the unified system of contributions (73/09 to 86/26), within itself and against the law and the insurance laws: BIH-2552 to BIH-2563; discovery schedules fbih-pjs-6, -9, -19
 - 2026-12-25 · MH-1879 · Eight decisions of the Council of Ministers on pay in the institutions of BiH ingested (surplus 66/09, retirement and sick pay 58/09, boards and working bodies 19/09, pay base 2024 to 2027; 67 norms) and compared with the state pay law: 6 candidates (BIH-2539 to 2544), BIH-2514 and 2515 completed. Follow-ups MH-1889 (certify), MH-1890, MH-1891 (remaining bylaws), MH-1892 (collective agreement 14/25)
 - 2026-12-25 · MH-1556 · State law on freedom of access to information (61/23), certify batch 1: BIH-2109 proved (cross-check filed); BIH-2107, 2108, 2110 to 2114 rejected, each with a Lean theorem

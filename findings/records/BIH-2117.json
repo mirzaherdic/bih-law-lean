@@ -3,7 +3,7 @@
   "title": "Post, education and pay of the staff of the Indirect Taxation Authority: to be published on its website (state Zakon o slobodi pristupa informacijama čl. 14 st. 1, st. 2 tač. b) vs confidential data of the staff records, only for the Authority's own needs and the competent bodies (state Zakon o Upravi za indirektno oporezivanje čl. 49 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,12 @@
       "quote": "vodi evidenciju relevantnih profesionalnih i ličnih podataka svih zaposlenih"
     }
   ],
-  "explanation": "Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: the Authority holds the post, level of education and pay of its staff in the staff records. Čl. 14 st. 1 and st. 2 tač. b of the freedom of information law order it to publish the name, post, education, pay and contact of each employee, and čl. 19 st. 3 says that privacy does not restrict names, pay and qualifications. Čl. 49 st. 3 of the law on the Authority makes the professional and personal data in the records confidential and limits their use to the Authority's needs and to delivery to competent bodies. Priority: same rank; the freedom of information law is later (2023) and general as to institutions, the law on the Authority special (2005). Doubts: (1) which law is the special one is open: the later law regulates exactly the publication of staff data; (2) the confidentiality may be read as covering the records and not the same data held elsewhere, for example in the payroll; (3) 'dostavljati nadležnim organima u skladu sa zakonom' does not reach publication; (4) which data the records hold is left to a bylaw not in the corpus.",
+  "explanation": "Found in MH-1278. Addressee: the Indirect Taxation Authority, a state institution. Situation: the Authority holds the post, level of education and pay of its staff in the staff records. Čl. 14 st. 1 and st. 2 tač. b of the freedom of information law order it to publish the name, post, education, pay and contact of each employee, and čl. 19 st. 3 says that privacy does not restrict names, pay and qualifications. Čl. 49 st. 3 of the law on the Authority makes the professional and personal data in the records confidential and limits their use to the Authority's needs and to delivery to competent bodies. Priority: same rank; the freedom of information law is later (2023) and general as to institutions, the law on the Authority special (2005). Doubts: (1) which law is the special one is open: the later law regulates exactly the publication of staff data; (2) the confidentiality may be read as covering the records and not the same data held elsewhere, for example in the payroll; (3) 'dostavljati nadležnim organima u skladu sa zakonom' does not reach publication; (4) which data the records hold is left to a bylaw not in the corpus. Decided in MH-1557: see rejected_reason.",
   "found_in": "MH-1278",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2117",
+    "theorem": "BihLaw.Findings.Bih2117.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-1557): BihLaw.Findings.Bih2117.settled, with not_genuine. The two collide as worded (collide), but the freedom of information law of 2023 is the later one of the same order and rank, and it names exactly these items of staff data. The confidentiality of the staff records (2005) is not the narrower rule: it also covers data čl. 14 does not list, such as disciplinary measures (čl. 49 st. 4). If it protects only the records, the Authority can publish the same items from another source, and nothing collides (no_collision_if_only_the_record). Only if the confidentiality is compared among the items čl. 14 lists, as a special rule for the Authority, would the conflict be genuine (conflict_if_compared_by_items); čl. 49 st. 3 does not single those items out. The later register of employees (čl. 62a of the civil service law) is BIH-2118. Čl. 53 of the law on the protection of personal data (12/25) does not order the two laws."
 }
