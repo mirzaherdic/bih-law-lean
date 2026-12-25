@@ -229,6 +229,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o lokalnoj samoupravi Unsko-sanskog kantona (MH-1375) | `notes/canton-unsko-sanski.md` |
 | Zakon o oružju i municiji Unsko-sanskog kantona (MH-1643) | `notes/canton-unsko-sanski.md` |
 | Police pay decision and police collective agreement (MH-1817) | `notes/canton-unsko-sanski.md` |
+| Rulebook on the permanent police supplement and agreements on the police pay base (MH-1827) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |

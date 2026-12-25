@@ -126,3 +126,13 @@ Acts: `canton-unsko-sanski/odluka-o-utvrdjivanju-platnih-razreda-i-koeficijenata
 - **Citing.** Čl. 14 of the agreement prints '(2)' twice: the second (45 minutes in 12-hour shifts) is norm `#cl-14`, coverage unit `čl. 14 ¶3`. Čl. 1 and 38 list with dashes: one norm per dash on the article.
 - **'Sindikat'** means both unions together (čl. 1).
 - **Leads**: `documentation/leads/mh-1817-usk-police-pay-acts.md`.
+
+## Rulebook on the permanent police supplement and agreements on the police pay base (MH-1827)
+
+Acts: `canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika`, `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024`, `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025`, `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026`, `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust`
+
+- **Which agreement governs**: 15/24 from 1. 4. to 31. 12. 2024, 10/25 from 1. 3. to 31. 12. 2025, 31/25 from 1. 1. to 31. 7. 2026, 21/26 from 1. 8. to 31. 12. 2026. Three of them have one title; tell them apart by gazette.
+- **The base is not the salary**: base × coefficient (decision 13/24); where that is under 70% of the average net salary, čl. 27 st. 4 of the collective agreement has the 70% paid.
+- **The rulebook was not aligned with 8/24**: its čl. 5 has 30%, the law 35% (BIH-2440); its čl. 6 cites čl. 87 st. 4 of the law, now st. 5, and names the 'policijski komesar', now the director.
+- **Citing.** The rulebook numbers no paragraph: čl. 5 has st. 1 and 2 by position; the posts of čl. 6 ('1.' … '7.') are one norm each on the article.
+- **Leads**: `documentation/leads/mh-1827-usk-police-supplement-and-base.md`.

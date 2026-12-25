@@ -183,6 +183,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 - Unsko-sanski kanton police pay decision and police collective agreement (MH-1817, both 13/24): as the Sarajevo agreement, with `Union (Sindikat: the two police unions)`, `director of the Police
   Administration (direktor Uprave policije)` and `Ministry or Police Administration (Ministarstvo, odnosno Uprava)`. The rows of the leave table (čl. 16) are one `permission` per row. Further value keys:
   `increase_percent_per_year_min` ('najmanje 0,5%'), `service_months_min`, `amount_km_per_hour`, `amount_max_km`, `term_years`.
+- Rulebooks on the police supplement and agreements on the police pay base (MH-1827, Unsko-sanski kanton): the base is an `obligation` of `government (Vlada USK)` with `base_km`, a planned one `base_km_min` with
+  `year`; the period is a `definition` with `applies_from` / `applies_to`. A supplement is `supplement_percent`; each post of a list is a `police officer (<post>)`.
 - The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) uses the
   addressees and value keys of the cantonal police laws for the same rules (MH-179, MH-197). Items '1.' have no `tač.` form: the norm is on the
   paragraph with '(item n)' in `action`; items 'a)' have `tač.` norms; the tables (čl. 101 st. 2, 112 st. 3) are one norm per row. Provisions the

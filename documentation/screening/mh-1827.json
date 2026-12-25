@@ -1,0 +1,349 @@
+{
+ "issue": "MH-1827",
+ "kind": "sweep",
+ "title": "The Unsko-sanski kanton rulebook on the permanent police supplement and the agreements on the police pay base (2024 to 2026) against the police officials law, the police collective agreement, the FBiH police pay law and the Zakon o radu",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+   "fingerprint": "a37b4b4cc059b11f7281db09935cad7a208a8e4a78c7621ef795044e80ab8094",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+   "fingerprint": "84c0fe202b6659539778792bb9c1a5c63154c63d0afda26d9801d1fe34587c3e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+   "fingerprint": "e3374291d495c9332d65771ffbaaffbbf1ffa503fe6c7695927693eaa1a6403f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+   "fingerprint": "3823e9ec215d4d338b14d7977ef27ac99d30ba0cec9ced623c60320b132be737",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust",
+   "fingerprint": "07bb0553c0a9d7393280c0bfb3cb2412a522c0c17232561298e4f67123cfab21",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+   "fingerprint": "a48daa820f024aa7713830085cc6fd8b992a1cdaa212f9456c21cedbc0010fab",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 1,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "The one ambiguous unit is čl. 14 ¶3 of the agreement, printed '(2)' a second time; read in MH-1817 (norm #cl-14)."
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7",
+     "USK police law čl. 84–88, 95, 97, 99, 126–140",
+     "USK police agreement 13/24 čl. 1, 2, 7, 8, 23–31, 69–73",
+     "FBiH police pay law čl. 1–41",
+     "FBiH Zakon o radu čl. 75–81"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "Every article of the five acts compared with the police pay provisions. One collision; reasons for the dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2440"
+    ],
+    "related": [
+     "BIH-2412",
+     "BIH-2049",
+     "BIH-1544"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "USK agreements on the base čl. 1",
+     "FBiH police pay law čl. 33 st. 1"
+    ],
+    "acts": [
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "issue": "MH-1836",
+    "note": "Whether each base keeps the cap of 90% depends on the federal base, whose agreements are not in corpus/."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "No features that sort cases: one supplement for every police post, a closed list of seven posts with a further one, one base for all."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK rulebook čl. 5, 6",
+     "USK agreements on the base čl. 1",
+     "USK police agreement 13/24 čl. 27 st. 3–4",
+     "FBiH police pay law čl. 6, 33"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust",
+     "canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "Fixed amounts and percentages, and shares of two other measures (the federal salary, the average net salary): the grid takes none of them. Compared by hand; the table is in the leads file."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "Read article by article: no conditions that exclude each other."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "Read article by article: the only duty with a short time limit, the first instalment by the end of March 2025 (10/25 čl. 4), could be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "One definition, 'posebni uslovi rada' (rulebook čl. 2), the same list as čl. 99 st. 2 of the law; no pair and no circle that touches these acts.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika corpus/canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024 corpus/canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025 corpus/canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026 corpus/canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-unsko-sanski/kolektivni-ugovor-izmedju-vlade-unsko-sanskog-kantona-i-sindikata-policije"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "No agreement on the base was found for January and February 2025; the police law has the Government set the base, so an outcome exists. No other express domain without a rule."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7",
+     "USK police law čl. 87, 137"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "The periods of the four agreements do not overlap: 21/26 čl. 6 st. 2 ends 31/25 on 1 August 2026. The rulebook and the law of 8/24 both apply since 16 March 2024."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK rulebook on the permanent supplement čl. 1–8",
+     "USK agreement on the base 15/24 čl. 1–3",
+     "USK agreement on the base 10/25 čl. 1–5",
+     "USK agreement on the base 31/25 čl. 1–4",
+     "USK agreement on the base 21/26 čl. 1–7"
+    ],
+    "acts": [
+     "canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-trajni-dodatak-na-placu-policijskih-sluzbenika",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2024",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2025",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026",
+     "canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1827-usk-police-supplement-and-base.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

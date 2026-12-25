@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1827 · USK rulebook on the permanent police supplement (14/14, 11/24) and four agreements on the police pay base (15/24, 10/25, 31/25, 21/26) ingested, 43 norms, compared with the police pay provisions: 1 candidate (BIH-2440, supplement 30% vs 35%); certify MH-1837, federal base MH-1836
 - 2026-12-25 · MH-1832 · No regulation on the Goražde building-land fund (ZPUG čl. 59 st. 3) in the cantonal gazette (338 files) or the posted Goražde city gazette (200 files); search recorded, BIH-2090 stays a candidate with the open reading stated
 - 2026-12-25 · MH-1498 · BIH-1642 (ramp of a USK centre for inclusive practice, at least 120 cm vs exactly 90 cm) cross-checked and certified, on the open term of decree čl. 1 st. 2; the outer-width reading collides too if the kerbs of Slika 6 bind
 - 2026-12-25 · MH-1816 · BPK decree on police pay (6/22, 16/23) ingested, 113 norms; against the police officials law and the FBiH police pay law 7 candidates (BIH-2419 to BIH-2424, BIH-2432); the collective agreement 2/26 split off (MH-1825)

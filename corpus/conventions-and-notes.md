@@ -105,6 +105,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Kanton Sarajevo collective agreement for the police (MH-1053, 13/26, applied 1. 1. 2026 to 31. 12. 2027; Bosnian) | `conventions/internal-affairs.md` |
 | Županija Posavska decree on police pay and police collective agreement (MH-1818, 11/14 to 8/23 and 7/25; Croatian) | `conventions/internal-affairs.md` |
 | Unsko-sanski kanton police pay decision and police collective agreement (MH-1817, both 13/24) | `conventions/internal-affairs.md` |
+| Rulebooks on the police supplement and agreements on the police pay base (MH-1827, Unsko-sanski kanton) | `conventions/internal-affairs.md` |
 | The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) | `conventions/internal-affairs.md` |
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) | `conventions/internal-affairs.md` |
 | Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o policijskim službenicima Kantona Središnja Bosna 12/06, 1/08, 12/09 with 9/18 and 7/24; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |

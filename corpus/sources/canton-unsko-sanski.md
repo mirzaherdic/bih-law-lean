@@ -157,8 +157,8 @@ every request with a bot check ('One moment, please…', HTTP 200, 12 KB of HTML
 |---|---|---|---|
 | Odluka o utvrđivanju platnih razreda i koeficijenata činova za policijske službenike (Government, 22. 3. 2024) | 13/24 (26. 4. 2024, item 489) | 651 (`files/662f479882721_13.pdf`) | **Ingested**; ended 4/14, 14/14, 15/15 |
 | Kolektivni ugovor, Government and the two police unions (2. 4. 2024, three years) | 13/24 (item 502; the Government's consent: item 496) | 651 | **Ingested**; the agreement before it: 28/20, not ingested |
-| Agreements on the base for the salary | 15/24 (385 KM, 1. 4. to 31. 12. 2024), 2025 (385 KM), 31/25 (423,50 KM for 2026), 21/26 (450 KM, 1. 8. to 31. 12. 2026) | 653, 689, 710, 731 | **Read**, not ingested: MH-1827 |
-| Pravilnik o radnim mjestima za koja se dodjeljuje trajni dodatak na plaću za posebne uslove rada (minister, police law čl. 87) | 14/14 (item 666), 11/24 (item 381) | 49, 649 | Found, not ingested: MH-1827 |
+| Agreements on the base for the salary | 15/24 (385 KM, 1. 4. to 31. 12. 2024), 2025 (385 KM), 31/25 (423,50 KM for 2026), 21/26 (450 KM, 1. 8. to 31. 12. 2026) | 653, 689, 710, 731 | **Ingested** in MH-1827 (section below) |
+| Pravilnik o radnim mjestima za koja se dodjeljuje trajni dodatak na plaću za posebne uslove rada (minister, police law čl. 87) | 14/14 (item 666), 11/24 (item 381) | 49, 649 | **Ingested** in MH-1827 (section below) |
 | The minister's bylaw on compensation for work in special conditions (police law čl. 99 st. 5) | none | | **Not found** in the readable issues |
 | Annex to the agreement | none; a negotiating team was appointed in 30/25 (item 1756) | 709 | **Not found** to 28/26 |
 
@@ -172,3 +172,22 @@ Found on 25 December 2026 by a search of the extracted text of the gazette (the 
 
 - Odluka o utvrđivanju platnih razreda i koeficijenata činova za policijske službenike (Government), Službeni glasnik USK 13/24 (id 651), applied from 1. 4. 2024; it ended the decision 4/14, 14/14, 15/15.
 - Kolektivni ugovor između Vlade, Sindikata policije USK i Sindikata policijskih službenika MUP-a USK, 13/24 (id 651); an earlier one in 28/20 (id 523).
+
+## Unsko-sanski kanton: rulebook on the permanent police supplement and agreements on the police pay base (MH-1827)
+
+Recipe: `scripts/corpus/usk_police_pay_base.py`. Files: gazette archive (`do.php?form=download&id=<id>`), read from the copies MH-150 downloaded in December 2026 (`$TMPDIR/mh150/issues/<id>.pdf` on the runner host).
+The site still answered with a bot check on 2026-12-25 (one request); it was not circumvented.
+
+| Act | Gazette | Id | Status |
+|---|---|---|---|
+| Pravilnik o radnim mjestima za koja se dodijeljuje trajni dodatak na plaću (minister, 5. 8. 2014) | 14/14 (10. 9. 2014, item 666) | 49 (`files/sl_glasnik_2014/br_14-2014.pdf`) | **Ingested**, with 11/24 applied |
+| Pravilnik o izmjeni (15. 3. 2024) | 11/24 (5. 4. 2024, item 381) | 649 (`files/660fbffd38799_11.pdf`) | **Applied**: čl. 6 points 8 to 10 deleted |
+| The rulebook before it, 05-3-02-26/07 (10. 5. 2007) and its amendment | 8/07, 14/07 | 206, 212 | Found, not ingested: ended by 14/14 čl. 7 |
+| Agreement on the base, 385 KM (2. 4. 2024) | 15/24 (3. 6. 2024, item 672) | 653 (`files/665e37a7780d9_15.pdf`) | **Ingested** |
+| Agreement on the base, 385 KM (26. 3. 2025) | 10/25 (25. 4. 2025, item 579) | 689 (`files/680b57515ba2f_10.pdf`) | **Ingested** |
+| Agreement on the base, 423,50 KM (15. 12. 2025) | 31/25 (31. 12. 2025, item 1849) | 710 (`files/6954f66917a1b_31.pdf`) | **Ingested** |
+| Agreement on the base, 450 KM (3. 8. 2026) | 21/26 (31. 8. 2026, item 1018) | 731 (`files/6a958c85eb327_21.pdf`) | **Ingested**, the current one |
+| Government's Zaključak 03-017-1473/2009 on the factor from net to gross pay (1,52555) | 6/09 (6. 5. 2009, item 153) | 165 | **Read**, not ingested |
+| Agreements on the base before 2024 | 1/23 and others | 610 | Seen, not ingested |
+| Annex to the collective agreement 13/24 | none | | **Not found** to 28/26 |
+| Federal agreements on the police base (FBiH police pay law čl. 8) | Službene novine FBiH | | Not looked for in the gazette: MH-1836 |
