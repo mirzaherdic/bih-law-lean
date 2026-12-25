@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1350 · FBiH laws on labour disputes and representativeness: BIH-1846 (conciliation council, čl. 8) and BIH-1849 (craftsman's fine) proved; BIH-1847 (49/21 čl. 6 bars no suit) and BIH-1848 (103/21 čl. 21 st. 5 excludes the appeal) rejected with theorems
 - 2026-12-25 · MH-1348 · Cross-check: BIH-1443 (end of employment after a failed probation, Posavina) and BIH-1446 (reserve list for employees, Posavina) certified; both blind modules prove them on the same readings.
 - 2026-12-25 · MH-1347 · Cross-check: BIH-1421 (USK civil service composition by the last census vs the 1991 census of the FBiH Constitution) and BIH-1425 (failed security check: end of employment vs surplus status under the state law on classified data) certified; differences recorded
 - 2026-12-25 · MH-1342 · FBiH police officials law: BIH-1829 (national composition, 1991 vs last census), BIH-1830 (the same against the Constitution; open term on Annex 7), BIH-1831 (firearm against a fleeing vessel; proved on one reading of čl. 28 st. 2, settled on the other, waits for MH-1483), BIH-1832 (leave at exactly five years) and BIH-1834 (three months that ended in 2005 for a duty of 2011) proved once; cross-checks filed

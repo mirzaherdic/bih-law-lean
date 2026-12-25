@@ -2015,6 +2015,10 @@ import BihLaw.Findings.Bih1836
 import BihLaw.Findings.Bih1838
 import BihLaw.Findings.Bih1840
 import BihLaw.Findings.Bih1842
+import BihLaw.Findings.Bih1846
+import BihLaw.Findings.Bih1847
+import BihLaw.Findings.Bih1848
+import BihLaw.Findings.Bih1849
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 
