@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1509 · Cross-check: BIH-1685 and BIH-1686 (two fines for one traffic offence) certified; BIH-1687 stays a candidate, since čl. 232 may prevail as the special rule for public roads
 - 2026-12-25 · MH-1517 · State law on the Indirect Taxation Authority (89/05) searched within itself and against the system, civil service, labour, procedure and border control laws: 2 candidates (BIH-2455, 2456), one discovery module; follow-ups MH-1847, MH-1848.
 - 2026-12-25 · MH-1519 · FBiH Family Law batch 2: BIH-2100 (minor of 14 suing to establish parentage) and BIH-2101 (definition of vanbračna zajednica) proved once; BIH-2098 and BIH-2099 rejected with theorems (the management of property ends with parental care; čl. 141 st. 3 is lex specialis)
 - 2026-12-25 · MH-1518 · FBiH Family Law batch 1: BIH-2095 and BIH-2096 (interim maintenance, čl. 249 against 376) proved once; BIH-2093, BIH-2094 and BIH-2097 rejected with theorems

@@ -28,7 +28,8 @@ open BihLaw
 
 inductive Place where
   | tunnel
-  /-- Another place of čl. 73 or 74: a bridge, a pedestrian crossing, a pavement, … -/
+  /-- Another place where čl. 73, or for parking only čl. 74, forbids the act: a bridge, a pedestrian crossing, a pavement, …; not a place for
+  disabled persons (čl. 238 st. 1 tač. 14a). -/
   | otherForbidden
   | elsewhere
   deriving DecidableEq, Repr

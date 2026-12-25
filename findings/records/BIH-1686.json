@@ -3,7 +3,7 @@
   "title": "Stopping or parking in a tunnel: fine of 50 KM (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 237 st. 1 tač. 21, čl. 123) vs fine of 40 KM (čl. 238 st. 1 tač. 14, čl. 73 tač. 5)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "u tunelima, na mostovima, u podvožnjacima i na nadvožnjacima, kao i na dijelovima puta ispod mostova i nadvožnjaka i na udaljenosti manjoj od 15 m od tih objekata;"
     }
   ],
-  "explanation": "A driver parks in a tunnel by choice and causes no accident. čl. 123 and čl. 73 tač. 5 both forbid it; čl. 237 st. 1 tač. 21 sets 50 KM, čl. 238 st. 1 tač. 14 sets 40 KM, so no fine follows both. The conditions cross: čl. 237 also covers turning round and reversing in a tunnel, čl. 238 also stopping at the other places of čl. 73 and 74. With each point divided into its items the two rules on stopping in a tunnel have the same conditions, so lex specialis does not decide on that view either (conflict_if_divided). Doubt: the prohibition stands in two articles; for stopping in a tunnel they forbid the same act of the same person at the same place, so they are read as one prohibition stated twice and one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Severity low: 10 KM. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248.",
+  "explanation": "A driver parks in a tunnel by choice and causes no accident. čl. 123 and čl. 73 tač. 5 both forbid it; čl. 237 st. 1 tač. 21 sets 50 KM, čl. 238 st. 1 tač. 14 sets 40 KM, so no fine follows both. The conditions cross: čl. 237 also covers turning round and reversing in a tunnel, čl. 238 also stopping at the other places of čl. 73 and 74. With each point divided into its items the two rules on stopping in a tunnel have the same conditions, so lex specialis does not decide on that view either (conflict_if_divided). Doubt: the prohibition stands in two articles; for stopping in a tunnel they forbid the same act of the same person at the same place, so they are read as one prohibition stated twice and one misdemeanour. If a court held them to be two misdemeanours, state Zakon o prekršajima čl. 21 would have a fine fixed for each and nothing would collide (no_collision_if_two; test: docs/method/conflicts.md, MH-1161, MH-1466). Severity low: 10 KM. Text: the Parliamentary Assembly's unofficial consolidation (July 2026). Found in MH-951; formalized in MH-1248. Cross-check (MH-1509): a second formalization written without this module (BihLaw.Findings.Bih1686CrossCheck) proves the same conflict on the same readings: a stop to obey a sign or rule is no stopping or parking (čl. 9 st. 1 tač. 39, 84), a forced stop is left out, and the conditions cross. Differences, none of which changes the result: (1) the second separates stopping from parking, because čl. 74 forbids only parking; the first put the places of čl. 73 and 74 together, and its comment now says that at a place of čl. 74 only parking counts. (2) The second writes the 200 KM of čl. 238 st. 1 tač. 14a and the accident of st. 2 as exceptions; the first leaves the places for disabled persons out and has 'no accident' as a condition. (3) The second writes both fines as duties, the first the higher as a permission. The cross-check did not itself model the reading with two misdemeanours; it agrees with the first that čl. 123 and čl. 73 tač. 5 are one prohibition stated twice (docs/method/conflicts.md, MH-1247), the ground the finding rests on. Compared by single facts on both sides the conditions are equal, so specialis does not decide. Certified on that reading.",
   "found_in": "MH-951",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1686",
-    "theorem": "BihLaw.Findings.Bih1686.conflict"
+    "theorem": "BihLaw.Findings.Bih1686.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1686CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1686CrossCheck.conflict",
+      "issue": "MH-1509"
+    }
   }
 }

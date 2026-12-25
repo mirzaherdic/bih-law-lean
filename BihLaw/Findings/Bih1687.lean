@@ -129,6 +129,15 @@ theorem settled_if_purpose_includes_flow : Settled publicUpkeep allUpkeepFlow :=
     ⟨fun _ h => h.2.elim Or.inl (fun h => Or.inr (Or.inr h)), forestRoad, Or.inl rfl, fun h => Bool.noConfusion h.1⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
+/-- With one fact alone on both sides, a road not kept safe, čl. 232 is narrower by the kind of road and prevails whatever 'namjena' means
+(added in the cross-check, MH-1509). -/
+theorem settled_if_unsafe_alone :
+    Settled { publicRoads with scope := fun s => s.publicRoad = true ∧ s.unsafeUpkeep = true }
+      { allRoads with scope := fun s => s.unsafeUpkeep = true } :=
+  settled_specialis_within_act rfl rfl rfl
+    ⟨fun _ h => h.2, forestRoad, rfl, fun h => Bool.noConfusion h.1⟩
+    (fun _ h => h) (fun _ h => h) (fun _ h => h)
+
 /-! ## Were they two misdemeanours
 
 State Zakon o prekršajima (41/07 to 65/20) čl. 21 st. 1: 'Ukoliko okrivljeni, jednom ili sa više radnji, počini više prekršaja, novčana
