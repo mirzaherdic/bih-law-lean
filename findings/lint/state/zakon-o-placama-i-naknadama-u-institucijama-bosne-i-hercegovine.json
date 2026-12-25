@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00260",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine",
+  "article": "čl. 39a",
+  "quote": "čl.30.-48. ovog zakona",
+  "target": "čl. 48",
+  "target_act": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine",
+  "target_article": "čl. 48",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00260",
+  "found_in": "MH-1859"
+ },
+ {
+  "id": "LINT-00261",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine",
+  "article": "čl. 56",
+  "quote": "čl. 30. do 48. ovog zakona",
+  "target": "čl. 48",
+  "target_act": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine",
+  "target_article": "čl. 48",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00261",
+  "found_in": "MH-1859"
+ }
+]

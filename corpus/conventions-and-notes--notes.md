@@ -15,6 +15,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
 | Zakon o komunikacijama (MH-1659) | `notes/state.md` |
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
+| Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state.md` |
 | Zakon o Upravi za indirektno oporezivanje (MH-1514) | `notes/state.md` |
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
 | Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH (MH-1779) | `notes/state.md` |

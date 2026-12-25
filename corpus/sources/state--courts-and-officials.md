@@ -80,6 +80,22 @@ Part of `corpus/sources/state.md`, which names the other parts; moved here word 
 - **Wayback Machine**: it refuses connections after about ten quick downloads; wait some minutes, or build with `--offline`.
 - **Not searched**: decisions of the Constitutional Court on this law; the bylaws of the Agency and of the Council of Ministers.
 
+## Pay law of the institutions (MH-1859)
+
+`corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine`, built by `scripts/corpus/state_pay.py` (`--offline` once the files are fetched). Read on 2026-12-25.
+
+| Text | Where | Use |
+|---|---|---|
+| Consolidated text of July 2025 (to 30/25) | parlament.ba, `lawId=1230` (`DownloadDocument` URL in `meta.json`), unofficial | The text |
+| 41/26 (16. 6. 2026) | act page of sluzbenilist.ba, free | Applied by the project |
+| 50/08 and most amending laws to 2016 | copies of the Ministry of Finance and Treasury, mft.gov.ba in the Wayback Machine | Compared line by line |
+| 80/10 (Constitutional Court) and later amending laws | act pages of sluzbenilist.ba | Compared line by line |
+
+- **Not found**: 35/09 (no free act page); čl. 7a rests on the consolidation alone.
+- **Tables** come out of the PDF as runs of cells; the recipe rebuilds the rows and checks each cell against the gazette copies.
+- **Amendment check**: act lists 2008–2026 (`gazette_toc.py --gazette bih`); issues not conclusive are in `meta.json`.
+- **Not ingested**: the bylaws of the Council of Ministers under the law (base, surplus, retirement, sick pay, meals, travel, rewards) and the judicial pay law of the state.
+
 ## Conflict of interest law (MH-1779)
 
 `corpus/state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine`, fetched with `fetch_act.py` from the act page

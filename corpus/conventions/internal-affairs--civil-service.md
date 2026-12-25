@@ -245,6 +245,14 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   keys: `media_count`, `members_total`, `education_degree_min`, `lookback_years`, `competition_ban_years`, `count_per_year`, `interval_months_min`,
   `absence_months_above`, `negative_marks_consecutive`, `period_years_max`, `paid_leave_working_days`, `leave_working_days_min` / `_max`, `insurance_years_alone`,
   `salary_percent_min` / `_max`, `report_interval_months`, `newspapers_min`, `coefficient`.
+- State pay law (MH-1859, the Zakon o plaćama i naknadama u institucijama BiH 50/08 to 41/26; Bosnian): `employee of the institutions (zaposleni)` for all staff,
+  `civil servant (državni službenik)`, `employee other than a civil servant (zaposlenik)`, `head of institution (rukovodilac institucije)`, `Council of Ministers (Vijeće
+  ministara)`, `Ministry of Finance and Treasury (…)`, `competent committee of the Parliamentary Assembly (nadležna komisija)`. Every table row is one `definition` with
+  `pay_grade` and the addressee `coefficient (koeficijent)`: `coefficient` for a fixed one, `coefficient_min` and `coefficient_max` for the first and last step. The list of
+  allowances (čl. 30) has the addressee `allowances (naknade)`; provisions other laws lost by čl. 60 `earlier provisions`. Fines (čl. 56) are `prohibition` norms.
+  Further value keys: `base_year`, `percent_min_of_average_net_salary`, `percent_of_base_max`, `allowance_percent` / `_max`, `fund_percent_max`, `reward_percent_max`,
+  `salary_percent`, `net_salaries`, `average_net_salaries`, `salary_bases_max`, `monthly_allowances_max`, `reference_months`, `period_days_max` / `_above`,
+  `employees_percent_max`, `increase_percent_per_year`, `service_years_min`, `applies_until`.
 - State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian): `public office-holder (nosilac javne
   funkcije)`, `former public office-holder (…)` for the duties after the office (čl. 13, 16 st. 5), `Commission for deciding on conflicts of interest (Komisija …)`, `member of
   the Commission`, `chair of the Commission`, `Joint Committee for Administrative Affairs of the Parliamentary Assembly (Zajednička komisija …)`, `Department of the

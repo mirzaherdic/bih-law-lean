@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2518",
+  "title": "Institutions of BiH not financed from the budget must bring their pay acts into line by 31 December 2009 (state Zakon o plaćama i naknadama u institucijama BiH čl. 61), but in that law an institution of BiH is by definition financed from the budget (čl. 2 tač. a)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "article": "čl. 61",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "quote": "Institucije Bosne i Hercegovine koje se ne finansiraju iz budžeta dužne su uskladiti akte o plaćama i naknadama s odgovarajućim odredbama ovog zakona najkasnije do 31. decembra 2009."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "article": "čl. 2 tač. a",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "quote": "Institucija Bosne i Hercegovine, u smislu ovog zakona, predstavlja budžetskog korisnika koji se finansira iz budžeta institucija Bosne i Hercegovine i međunarodnih obaveza Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
+  "found_in": "MH-1859",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "koje se ne finansiraju iz budžeta",
+    "why_unsatisfiable": "čl. 2 a) defines an institution of BiH, for the whole law, as a budget user financed from the budget of the institutions of BiH; no institution in that sense is not financed from the budget"
+  }
+}

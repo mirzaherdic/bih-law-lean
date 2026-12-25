@@ -179,15 +179,28 @@ Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`
 - **Two ways to cite.** The law cites "člana 4. stav 1." and also "člana 4.1.", "7.1.b)", "čl. 20.3" for article, paragraph, item.
 - **Left behind by renumbering, not conflicts by themselves**: čl. 19 cites čl. 32 st. 4 (now st. 3); čl. 29 st. 5 cites čl. 28 st. 3 for the
   reserve list (now st. 5); čl. 63a st. 9 a) cites čl. 28 st. 8 (now čl. 21a). See the notes in `meta.json`.
-- **Pay** (čl. 36–44) was deleted by 43/09; the state pay law of the institutions governs it and is not in `corpus/`.
+- **Pay** (čl. 36–44) was deleted by 43/09; the state pay law of the institutions governs it (MH-1859, below).
 - **Not civil servants**: the persons of čl. 4; only the articles čl. 4a and 5 list apply to the secretaries of the houses and to advisers.
   Employees without the status of a civil servant fall under Zakon o radu u institucijama BiH.
 - **Norms** (MH-1521): all 68 articles with text, every paragraph and list item. Conventions: `corpus/conventions/internal-affairs--civil-service.md`. 18/24 is in force from
   23. 3. 2024 (published 15. 3. 2024; its čl. 19: the eighth day after publication); only its changes are marked in `conditions`.
-- **Searched** (MH-1525): `documentation/leads/mh-1525-state-civil-service.md` (BIH-2482 to BIH-2489, dropped pairs, dates of the amended provisions). Open: severance pay of a surplus
-  servant (čl. 33 st. 3 c), 52), which needs the state pay law (MH-1859); whether the register of čl. 62a was set up.
+- **Searched** (MH-1525): `documentation/leads/mh-1525-state-civil-service.md` (BIH-2482 to BIH-2489, dropped pairs, dates of the amended provisions). Severance pay of a surplus
+  servant (čl. 33 st. 3 c), 52): settled by the state pay law čl. 47 (MH-1859). Open: whether the register of čl. 62a was set up.
 - **Dead reference, not a finding** (MH-1517):
   - the system law on indirect taxation, čl. 12, keeps čl. 42 of this law applicable to the Authority's staff, but 43/09 deleted čl. 42: a dead reference, not a finding (MH-1517).
+
+## Zakon o plaćama i naknadama u institucijama BiH (MH-1859)
+
+Acts: `state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine`
+
+- **Unofficial to 30/25, with 41/26 (čl. 7 st. 4–6) applied by the project**; 35/09 (čl. 7a, ended in 2009) was not read. The base of pay itself is in yearly decisions
+  of the Council of Ministers, not in `corpus/`.
+- **Who is covered** (čl. 1, 2): all staff and officials of institutions financed from the budget of the institutions of BiH, but not judges, prosecutors and the staff the
+  judicial pay law names. čl. 47 st. 1 (severance for surplus) is for civil servants only.
+- **It ended other laws' pay provisions** (čl. 60, from 1. 7. 2008), among them čl. 12 of the system law on indirect taxation and čl. 43 st. 4 (now st. 5) of the Zakon o
+  komunikacijama, which `corpus/` still shows as in force (MH-1874).
+- **Two items f)** in čl. 26 st. 1: internal audit, and inspectors of the Personal Data Protection Agency. Cite with the words.
+- **Searched**: `documentation/leads/mh-1859-state-pay-law.md` (the severance answer, candidates, dropped pairs). Conventions: `corpus/conventions/internal-affairs--civil-service.md`.
 
 ## Zakon o Upravi za indirektno oporezivanje (MH-1514)
 

@@ -139,6 +139,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Hercegovačko-neretvanski kanton Constitution and Zakon o Vladi (MH-1326; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Office work rulebooks (MH-1373, FBiH 96/19 with 91/23, Bosnian; Zapadnohercegovački kanton 1/21, Croatian) | `conventions/internal-affairs--civil-service.md` |
 | State civil service law (MH-1521, the Zakon o državnoj službi u institucijama BiH 19/02 to 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| State pay law (MH-1859, the Zakon o plaćama i naknadama u institucijama BiH 50/08 to 41/26; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |
 | Labour bylaws (MH-70) | `conventions/labour.md` |

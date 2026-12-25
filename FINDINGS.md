@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **840** (cross-checked: **840**) · Candidates: **844** · Rejected: **566**
+Certified: **840** (cross-checked: **840**) · Candidates: **851** · Rejected: **566**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15448,6 +15448,19 @@ Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rul
 - **BiH (state)**, Zakon o upravnom postupku, čl. 218 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
   > Žalba protiv rješenja podnosi se u roku od 15 dana, ako zakonom nije drugačije određeno.
 
+### BIH-2514 · Salary base of ministers, deputy ministers, members of parliament and of the Presidency of BiH after a late budget: the 2024 base (state Zakon o plaćama i naknadama u institucijama BiH čl. 7c) vs the base set for the current year, from the month after the budget is adopted (čl. 7 st. 6)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Found in MH-1859. Addressee: the institution that calculates the salary. Witness: a minister's salary for September 2026. The 2026 budget law was not adopted by 31 December 2025; it was published in 53/26 on 28 July 2026. By čl. 7 st. 6 the base set under st. 1 for 2026 applies from the month after adoption; by čl. 7c the base of 2024 is to be used. Two bases, one salary. Every post of čl. 7c is also named in čl. 7 st. 6 (which adds advisers and heads of cabinet, for whom there is no clash). Dates: čl. 7c was inserted by 20/25 (in force 12. 4. 2025, applied from the month after the 2025 budget) and has no end date, unlike čl. 7a and 7b; čl. 7 st. 6 was written by 41/26 (in force 24. 6. 2026, applied from 1. 1. 2026), which left čl. 7c standing. Priority: čl. 7c opens 'Izuzetno od člana 7. ovog zakona', an express exception to the whole of čl. 7. Against it stands that the later law named the same officials one by one and said which base applies to them and from when; if čl. 7c still governed, st. 6 would have no effect for any of them. Doubts: (1) the strongest: a court may let the express exception win and read st. 6 as a rule on the day only, with effect once čl. 7c is repealed, or for the posts čl. 7c does not name; (2) it may instead take 41/26 as an implied repeal of čl. 7c. Either reading decides the case, but the text does not say which. The amounts of the bases of 2024 and 2026 are in decisions of the Council of Ministers that are not in the corpus. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 7c (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > ministar i zamjenik ministra, koristit će se osnovica iz 2024. godine
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 7 st. 6 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.sluzbenilist.ba/page/akt/NvzKFJe7gHg=)
+  > osnovica za obračun plaće utvrđena u skladu s odredbama stava (1) ovog člana primjenjivati tek od narednog mjeseca od dana usvajanja budžeta ako budžet za narednu fiskalnu godinu ne bude usvojen do 31. decembra tekuće godine
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 7 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Osnovicu za obračun plaće Vijeće ministara Bosne i Hercegovine utvrđuje do 30. juna tekuće godine za narednu godinu
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -23719,6 +23732,74 @@ Who: a carrier, cinema or shop, a legal person, that does not add the 1 % of čl
 - **Federation of BiH**, Zakon o prekršajima, čl. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj
 
+### BIH-2515 · Civil servant who sits on a selection commission of the Civil Service Agency during working hours: right to an allowance for the work (state Zakon o državnoj službi čl. 24 st. 4) vs no right to one (state Zakon o plaćama i naknadama u institucijama BiH čl. 39 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1859. Addressee: the Agency for Civil Service, which sets and pays the allowance; the head who approves one contrary to the pay law commits a misdemeanour (pay law čl. 56 st. 2). Witness: a civil servant of a ministry, paid from the budget of the institutions of BiH, is one of the two members from the institution and the commission interviews candidates on a working day. The civil service law gives every member the right to an allowance; the pay law denies it to members employed in budget institutions for work in working hours. Outside working hours, and for members employed elsewhere, there is no clash of this kind. Dates and priority: the civil service law's rule is the earlier one (12/02 with its first amendments) and special (these commissions); the pay law's st. 3 is later (88/15, in force 25. 11. 2015) and general for all bodies. No clause orders the two: čl. 24 has no reservation for the pay law, and pay law čl. 60 a) lists the provisions of the civil service law it ends without čl. 24. 18/24 rewrote čl. 24 st. 6 and left st. 4 as it was. Doubts: (1) a selection commission may not be one of the 'drugih radnih tijela' of čl. 39, which is an open term; st. 1 leaves their allowance to the Council of Ministers, while čl. 24 st. 4 leaves it to the Agency; (2) a reader may prefer lex specialis (the right stays) or lex posterior (it is gone). Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 24 st. 4 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > Članovi komisije imaju pravo na naknadu za svoj rad koju utvrđuje i isplaćuje Agencija.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 39 st. 3 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > nemaju pravo na naknadu za rad u takvim tijelima koji obavljaju tokom radnog vremena
+- **BiH (state)**, Zakon o državnoj službi u institucijama Bosne i Hercegovine, čl. 24 st. 2 (Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1207)
+  > komisiju za izbor sačinjava pet članova, od kojih su dva člana državni službenici iz institucije na koju se javni konkurs odnosi
+
+### BIH-2516 · Pay of the staff of the Commission for Concessions of BiH: by criteria the Commission sets in its own rulebook (state Zakon o koncesijama čl. 10 st. 1) vs only by the pay grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 22, 24, 56 st. 1 tač. a)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1859. Addressee: the Commission for Concessions and its chair, who heads the staff. Witness: the Commission's rulebook sets a criterion under which an expert adviser of the Commission gets a salary of coefficient 4,00. The concessions law empowers the Commission to set the criteria; the pay law allows 2,93 to 3,48 for that post, and a decision on pay not based on it is a misdemeanour. The Commission is a budget user (concessions law čl. 11), so čl. 1 and 2 a) of the pay law cover it, and čl. 21 (A3 to A5) names its members. Dates and priority: the concessions law's rule (32/02) is earlier and special; the pay law (50/08, in force 1. 7. 2008) is later and general. Its čl. 60 ends the pay provisions of ten named laws and does not name the concessions law. The same pair for the members of the Commission (čl. 10 st. 2, the Council of Ministers sets their pay) is not claimed: the later law names those posts itself. Doubts: (1) the Commission may use its power inside the pay law, for criteria within a grade, so that both are met; the words 'kriteriji za određivanje visine plaće' reach further; (2) pay law čl. 58 keeps earlier laws only until its bylaws and only if not contrary to it, which speaks for the later law without repealing anything by name. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- **BiH (state)**, Zakon o koncesijama Bosne i Hercegovine, čl. 10 st. 1 (Službeni glasnik BiH 32/02, 56/04) [source](https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30)
+  > Pravilnikom Komisije propisuju se kriteriji za određivanje visine plaće i drugih naknada po osnovu zaposlenosti.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Ovim zakonom uređuju se plaće i naknade zaposlenih, imenovanih i izabranih lica u institucijama Bosne i Hercegovine, koje se finansiraju iz budžeta institucija Bosne i Hercegovine
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 56 st. 1 tač. a (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > izda rješenje o plaći ili naknadi za zaposlene koje nije zasnovano na odredbama ovog zakona
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 22 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > B3 | Stručni savjetnik | 2,93 | 3,00 | 3,10 | 3,20 | 3,30 | 3,40 | 3,48
+- **BiH (state)**, Zakon o koncesijama Bosne i Hercegovine, čl. 11 st. 1 (Službeni glasnik BiH 32/02, 56/04) [source](https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30)
+  > Sredstva za rad Komisije su sastavni dio budžeta institucija Bosne i Hercegovine.
+
+### BIH-2517 · Pay of the staff of the Secretariat of the High Judicial and Prosecutorial Council whom the judicial pay law does not name: decided by the Council in agreement with the Council of Ministers (state Zakon o VSTV čl. 15 st. 8) vs fixed by the grades and coefficients of the pay law (state Zakon o plaćama i naknadama u institucijama BiH čl. 1, 22, 24)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1859. Addressee: the High Judicial and Prosecutorial Council and the director of its Secretariat. Witness: a clerk with secondary education (referent) in the Secretariat, not named in the judicial pay law. The Council and the Council of Ministers decide on a salary of coefficient 2,20; the pay law allows 1,69 to 1,79. Dates and priority: čl. 15 st. 8 is of 25/04 and special (one body's staff); the pay law (in force 1. 7. 2008) is later and general. The exception in its čl. 1 is for pay set by a special law; čl. 15 st. 8 sets none and speaks of exactly those whom that special law does not name. Pay law čl. 60 ends pay provisions of ten named laws, not this one; later amendments of the Council's law (63/23, 9/24, 50/24) left st. 8 standing. Doubts: (1) 'posebnim zakonom' in čl. 1 may be read to include the Council's law itself, which would exempt the staff; (2) the Council may decide inside the pay law's grades; (3) the judicial pay law of the state is not in the corpus, so whom it names was not checked; the witness is conditional on that; (4) pay law čl. 58 keeps earlier laws only as far as they are not contrary to it. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 15 st. 8 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/LawDetails?lawId=1224)
+  > Vijeće, u dogovoru s Vijećem ministara Bosne i Hercegovine, odlučuje o plaćama uposlenika Sekretarijata koji nisu pomenuti u Zakonu o plaćama i drugim naknadama u sudskim i tužilačkim institucijama na nivou Bosne i Hercegovine.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > izuzev plaća i naknada sudija, tužilaca i određenih kategorija stručnog osoblja u pravosudnim institucijama koje se uređuju posebnim zakonom
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 56 st. 1 tač. a (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > izda rješenje o plaći ili naknadi za zaposlene koje nije zasnovano na odredbama ovog zakona
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 24 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > C3 | Referent SSS | 1,69 | 1,72 | 1,74 | 1,77 | 1,79
+
+### BIH-2520 · Employee of an institution of BiH without civil servant status who loses the security clearance and cannot be reassigned: employment ends 'uz otpremninu utvrđenu Zakonom' (state Zakon o zaštiti tajnih podataka čl. 32 st. 4, čl. 61 st. 1), but no state law sets a severance pay for such an employee
+
+Severity: medium · Kind: gap · Scope: law vs law · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1859. Addressee: the employer. Witness: a clerk in a state ministry, employed under the Zakon o radu u institucijama BiH, whose clearance is withdrawn by a final decision and for whom no similar vacant post exists. The secret data law ends the employment with a severance pay 'set by law' and sends to the surplus rules of the laws of the field. Those give the clerk a paid period of two, four or six months and a notice of 15 days, but no severance pay; the pay law's severance for surplus (čl. 47 st. 1) is for civil servants only. For a civil servant there is no gap. Doubts: (1) the words may mean 'a severance pay, if a law sets one', and the reference in čl. 61 st. 2 to the surplus rules would then give none; (2) 'Zakonom' with a capital letter usually means the secret data law itself in that act, which sets no severance pay either; (3) čl. 47 st. 1 may be applied by analogy; (4) the labour law knows a severance pay under the employer's own act or the contract (čl. 80 st. 2 b), but that is not one 'set by law'. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- Intended domain: toj osobi prestaje radni odnos uz otpremninu utvrđenu Zakonom
+- declared in: Zakon o zaštiti tajnih podataka, čl. 61 st. 1
+- Situation with no applicable outcome: an employee of an institution of BiH who is not a civil servant, whose clearance was withdrawn and who cannot be reassigned: the amount of the severance pay
+- Provisions read: Zakon o zaštiti tajnih podataka (whole): only čl. 32 and 61 speak of severance pay; Zakon o radu u institucijama BiH (whole): čl. 87 and 88 on surplus set a period of availability and the notice, no severance pay; čl. 50 st. 4 g) retirement, h) availability; čl. 80 st. 2 b) the employer's act or the contract; Zakon o plaćama i naknadama u institucijama BiH (whole): čl. 46 (retirement), čl. 47 st. 1 (civil servants), čl. 47 st. 2 (salary during availability); Zakon o državnoj službi u institucijama BiH čl. 64 and 65: severance pay in the revision of 2002 only
+- Why not silence or a discretion: the law promises a severance pay set by law; nothing lets the employer set the amount
+
+- **BiH (state)**, Zakon o zaštiti tajnih podataka, čl. 61 st. 1 (Službeni glasnik BiH 54/05, 12/09) [source](https://www.parlament.ba/law/LawDetails?lawId=1127)
+  > U slučaju nemogućnosti raspoređivanja, zbog nepostojanja sličnih radnih mjesta, toj osobi prestaje radni odnos uz otpremninu utvrđenu Zakonom.
+- **BiH (state)**, Zakon o zaštiti tajnih podataka, čl. 32 st. 4 (Službeni glasnik BiH 54/05, 12/09) [source](https://www.parlament.ba/law/LawDetails?lawId=1127)
+  > tim osobama prestaje radni odnos, uz otpremninu utvrđenu Zakonom
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 47 st. 1 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > državni službenik ima pravo na otpremninu u iznosu od šest netoplaća
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 47 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Zaposleni koji je stavljen na raspolaganje u smislu člana 87. Zakona o radu u institucijama Bosne i Hercegovine ostvaruje pravo na isplatu plaće na način i u rokovima utvrđenim članom 88.
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 88 st. 4 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/LawDetails?lawId=1229)
+  > prestaje mu radni odnos, uz otkazni rok od 15 dana
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -28240,6 +28321,38 @@ As published in 52/22, čl. 15 let the right last at most 12 months; the represe
 - **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 48 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
   > donijeti provedbeni akt kojim će propisati obrazac za podnošenje zahtjeva i potrebnu dokumentaciju za ostvarivanje prava na dječiji dodatak
 
+### BIH-2518 · Institutions of BiH not financed from the budget must bring their pay acts into line by 31 December 2009 (state Zakon o plaćama i naknadama u institucijama BiH čl. 61), but in that law an institution of BiH is by definition financed from the budget (čl. 2 tač. a)
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Found in MH-1859. Addressee: a state body with its own income, for example a regulator financed from fees. Witness: such a body on 31 December 2009. By čl. 2 a) it is not an institution of BiH 'u smislu ovog zakona', so čl. 61 has no addressee; by its own words čl. 61 is written for just these bodies. čl. 2 b) defines the budget as the budget of the institutions of BiH, so 'budžet' in čl. 61 is the same one. Doubts: (1) the obvious purpose of čl. 61 is that the word has its ordinary sense there, and a court would read it so; (2) the time limit is long past, so the duty matters only for a body that never complied. čl. 1 also limits the law to institutions financed from the budget. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- Condition no situation meets: koje se ne finansiraju iz budžeta
+- in: Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 61
+- Why: čl. 2 a) defines an institution of BiH, for the whole law, as a budget user financed from the budget of the institutions of BiH; no institution in that sense is not financed from the budget
+
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 61 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Institucije Bosne i Hercegovine koje se ne finansiraju iz budžeta dužne su uskladiti akte o plaćama i naknadama s odgovarajućim odredbama ovog zakona najkasnije do 31. decembra 2009.
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 2 tač. a (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Institucija Bosne i Hercegovine, u smislu ovog zakona, predstavlja budžetskog korisnika koji se finansira iz budžeta institucija Bosne i Hercegovine i međunarodnih obaveza Bosne i Hercegovine
+
+### BIH-2519 · Allowance for the time of the extended employment status of elected and appointed officials of the institutions of BiH: named among the allowances 'utvrđuju se' by the law (state Zakon o plaćama i naknadama u institucijama BiH čl. 30 st. 1 tač. s), but its article (čl. 48) was deleted and nothing sets who gets it, how much or how long
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1859. Addressee: the institution that a former official asks for the allowance. Witness: a minister whose term ends in 2026 and who asks for it. čl. 30 st. 1 lists it with the allowances the law sets; the title of čl. 48 repeats it, but 16/16 (in force 16. 3. 2016) deleted the article. Doubts: (1) the strongest: the legislator plainly wished to end the allowance and forgot item s), a leftover of drafting rather than an unregulated right; (2) st. 2 lets the Council of Ministers set the manner and procedure, not the right or the amount. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.
+
+- Intended domain: Ovim zakonom utvrđuju se sljedeće naknade za: … s) vrijeme produženja radnopravnog statusa izabranih lica i imenovanih zvaničnika
+- declared in: Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 30 st. 1 tač. s
+- Situation with no applicable outcome: an elected or appointed official of an institution of BiH whose term has ended asks for the allowance of čl. 30 st. 1 s): whether it is due, how much and for how long
+- Provisions read: the pay law, čl. 1 to 62 (all): čl. 31 to 47 set the other allowances, čl. 48 is deleted; Zakon o radu u institucijama BiH and Zakon o državnoj službi u institucijama BiH (whole): nothing on officials whose term ended; not read: bylaws of the Council of Ministers under čl. 30 st. 2 (not in the corpus)
+- Why not silence or a discretion: čl. 30 st. 1 says the law itself sets the allowance; st. 2 gives the Council of Ministers only the manner and the procedure
+
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 30 st. 1 tač. s (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > vrijeme produženja radnopravnog statusa izabranih lica i imenovanih zvaničnika
+- **BiH (state)**, Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine, čl. 30 st. 2 (Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26) [source](https://www.parlament.ba/law/LawDetails?lawId=1230)
+  > Vijeće ministara utvrđuje podzakonskim aktom način i postupak ostvarivanja prava po osnovu naknada iz stava (1) ovog člana.
+
 ## Rejected candidates
 
 - BIH-0004 Mandatory interruption for a preliminary question vs the 60-day decision deadline that čl. 139a st. 3 does not stop: The conflict needs the first sentence of čl. 139a st. 3 read as not covering the decision deadline, and its words do not allow that (MH-253). 'Prekidom postupka prestaju teći svi rokovi određeni za procesne radnje' stops every time limit set for an act in the procedure; issuing and serving the decision is the authority's act in the procedure, and čl. 208 (headed 'Rok za izdavanje rješenja') sets a time limit for it, as chapter VI ('Za poduzimanje pojedinih radnji u postupku mogu biti određeni rokovi', čl. 90 st. 1) describes. So during an interruption under čl. 136 st. 1 and čl. 139a st. 1 tač. 4 the 60 days of čl. 208 st. 2 stop as well, and an authority that waits for the final resolution of the preliminary question (čl. 139 st. 1, čl. 139a st. 2 tač. 3) misses no 'propisani rok' (čl. 289 st. 1 tač. 9). The second sentence ('U vrijeme prekida ne teče rok za izdavanje rješenja iz člana 208. stav (1), odnosno iz člana 235. stav (1)') has no 'samo' and cannot narrow the universal 'svi rokovi' of the first; it repeats the rule for two deadlines. Its choice of čl. 208 st. 1, which by its own terms excludes cases where a preliminary question must be resolved, looks like a slip for st. 2 or for both paragraphs, but a redundant sentence is a drafting flaw, not a conflict. Reopen only if a court reads the first sentence as limited to parties' acts.
@@ -28813,7 +28926,7 @@ As published in 52/22, čl. 15 let the right last at most 12 months; the represe
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **148** · reference to a deleted provision: **35** · repeated word: **55**
+Total: broken reference to another act: **3** · broken internal reference: **148** · reference to a deleted provision: **37** · repeated word: **55**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -29717,6 +29830,13 @@ reference to a deleted provision: 1 · repeated word: 1
 
 - LINT-00157 (probable, reference to a deleted provision) čl. 252: “(član 202.)” → čl. 202. state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini čl. 202 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00157`
 - LINT-00158 (probable, repeated word) čl. 9: “je je”. 'je je' in čl. 9, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00158`
+
+### corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine
+
+reference to a deleted provision: 2
+
+- LINT-00260 (certain, reference to a deleted provision) čl. 39a: “čl.30.-48. ovog zakona” → čl. 48. state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'. Lean: `BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00260`
+- LINT-00261 (certain, reference to a deleted provision) čl. 56: “čl. 30. do 48. ovog zakona” → čl. 48. state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine čl. 48 reads only '(brisano)'. Lean: `BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine.lint_00261`
 
 ### corpus/state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza
 

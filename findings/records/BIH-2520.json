@@ -1,0 +1,70 @@
+{
+  "id": "BIH-2520",
+  "title": "Employee of an institution of BiH without civil servant status who loses the security clearance and cannot be reassigned: employment ends 'uz otpremninu utvrđenu Zakonom' (state Zakon o zaštiti tajnih podataka čl. 32 st. 4, čl. 61 st. 1), but no state law sets a severance pay for such an employee",
+  "kind": "gap",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 61 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1127",
+      "quote": "U slučaju nemogućnosti raspoređivanja, zbog nepostojanja sličnih radnih mjesta, toj osobi prestaje radni odnos uz otpremninu utvrđenu Zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti tajnih podataka",
+      "gazette": "Službeni glasnik BiH 54/05, 12/09",
+      "article": "čl. 32 st. 4",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1127",
+      "quote": "tim osobama prestaje radni odnos, uz otpremninu utvrđenu Zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "article": "čl. 47 st. 1",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "quote": "državni službenik ima pravo na otpremninu u iznosu od šest netoplaća"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 50/08, 35/09, 75/09, 80/10, 32/12, 42/12, 50/12, 32/13, 87/13, 75/15, 88/15, 16/16, 94/16, 72/17, 25/18, 32/20, 65/20, 59/22, 20/25, 30/25, 41/26",
+      "article": "čl. 47 st. 2",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1230",
+      "quote": "Zaposleni koji je stavljen na raspolaganje u smislu člana 87. Zakona o radu u institucijama Bosne i Hercegovine ostvaruje pravo na isplatu plaće na način i u rokovima utvrđenim članom 88."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+      "article": "čl. 88 st. 4",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1229",
+      "quote": "prestaje mu radni odnos, uz otkazni rok od 15 dana"
+    }
+  ],
+  "explanation": "Found in MH-1859. Addressee: the employer. Witness: a clerk in a state ministry, employed under the Zakon o radu u institucijama BiH, whose clearance is withdrawn by a final decision and for whom no similar vacant post exists. The secret data law ends the employment with a severance pay 'set by law' and sends to the surplus rules of the laws of the field. Those give the clerk a paid period of two, four or six months and a notice of 15 days, but no severance pay; the pay law's severance for surplus (čl. 47 st. 1) is for civil servants only. For a civil servant there is no gap. Doubts: (1) the words may mean 'a severance pay, if a law sets one', and the reference in čl. 61 st. 2 to the surplus rules would then give none; (2) 'Zakonom' with a capital letter usually means the secret data law itself in that act, which sets no severance pay either; (3) čl. 47 st. 1 may be applied by analogy; (4) the labour law knows a severance pay under the employer's own act or the contract (čl. 80 st. 2 b), but that is not one 'set by law'. Text: the pay law is Parliament's unofficial consolidation to 30/25 with 41/26 applied by the project.",
+  "found_in": "MH-1859",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "toj osobi prestaje radni odnos uz otpremninu utvrđenu Zakonom",
+    "domain_norm": 1,
+    "situation": "an employee of an institution of BiH who is not a civil servant, whose clearance was withdrawn and who cannot be reassigned: the amount of the severance pay",
+    "searched": [
+      "Zakon o zaštiti tajnih podataka (whole): only čl. 32 and 61 speak of severance pay",
+      "Zakon o radu u institucijama BiH (whole): čl. 87 and 88 on surplus set a period of availability and the notice, no severance pay; čl. 50 st. 4 g) retirement, h) availability; čl. 80 st. 2 b) the employer's act or the contract",
+      "Zakon o plaćama i naknadama u institucijama BiH (whole): čl. 46 (retirement), čl. 47 st. 1 (civil servants), čl. 47 st. 2 (salary during availability)",
+      "Zakon o državnoj službi u institucijama BiH čl. 64 and 65: severance pay in the revision of 2002 only"
+    ],
+    "not_discretion": "the law promises a severance pay set by law; nothing lets the employer set the amount"
+  }
+}

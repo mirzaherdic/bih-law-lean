@@ -1,0 +1,161 @@
+{
+ "issue": "MH-1859",
+ "kind": "sweep",
+ "title": "Ingest and find candidates: state Zakon o plaćama i naknadama u institucijama BiH (50/08 to 41/26) against the civil service, labour and other state laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "20c2b8a9a23eb3e428ae12af4bb7c26cbbe32dc7b5ae5c89b26ece1d85529256",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "The pay law read whole, within itself and with the state civil service and labour laws (whole) and the pay rules of the other state laws named in the leads file. The severance question is settled there; dropped pairs with their reasons.",
+    "findings": [
+     "BIH-2514",
+     "BIH-2515",
+     "BIH-2516",
+     "BIH-2517"
+    ],
+    "related": [
+     "BIH-0049",
+     "BIH-2117",
+     "BIH-2118",
+     "BIH-2489"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 8–11, 13, 14, 17, 18, 21, 22, 24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "The tables give one pay grade to each named post and no two rows name one post for the same person; no table of combined cases."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 34",
+     "Pay law čl. 47 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "One limit each, given to one side: up to 30 days or more than 30; at least 15 years or fewer. No bands that could overlap or leave a hole."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "Every condition and in-text reference read. The wrong references are mechanical and in the leads file.",
+    "findings": [
+     "BIH-2518"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "Every duty with a time limit or a composition read: the back pay within 30 days of the budget (čl. 7 st. 5), applied from 1. 1. 2026 by a law of June 2026, could be kept because the 2026 budget came later; the working body of čl. 54 st. 1 can be composed.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "13 definitions, no pair of one term. The circles are names of known bodies and accounts; the effect of čl. 2 a) on čl. 61 is recorded as a dead rule. (technique dead_rule).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "Read against the domain of čl. 1 and the list of allowances in čl. 30 st. 1; the severance pay promised by the secret data law read against čl. 47.",
+    "findings": [
+     "BIH-2519",
+     "BIH-2520"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 7 st. 5, 6",
+     "Pay law čl. 7a, 7b, 7c",
+     "Pay law čl. 60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "The provisions of each candidate dated in the amending laws. čl. 7c (20/25) has no end date, unlike čl. 7a and 7b, and 41/26 wrote čl. 7 st. 6 beside it.",
+    "findings": [
+     "BIH-2514"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 54 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1859-state-pay-law.md"
+    ],
+    "note": "One composition rule for one body; no second rule to meet together with it."
+   }
+  ]
+ }
+}
