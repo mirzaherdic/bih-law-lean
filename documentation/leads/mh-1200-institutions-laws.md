@@ -17,7 +17,7 @@ Acts: `corpus/canton-posavski/zakon-o-ustanovama` ("ZP", čl. 1–71) and `corpu
 | Id | Provisions | In short |
 |---|---|---|
 | BIH-1865 | ZP čl. 5 vs čl. 7 st. 1 tač. 3 | Private founder where no law speaks: allowed vs only if a law expressly allows it. ZP dropped 'javnu', which K10 has |
-| BIH-1866, BIH-1867 | ZP, K10 čl. 66 st. 2 vs pharmacy rulebook čl. 42a st. 2, registration law čl. 8 st. 1 | The court that keeps the register: cantonal vs municipal |
+| BIH-1866, BIH-1867 | ZP, K10 čl. 66 st. 2 vs law on courts čl. 24, registration law čl. 8 st. 1, 2 (MH-1370; first the pharmacy rulebook čl. 42a st. 2) | The court that keeps the register: cantonal vs municipal |
 | BIH-1868, BIH-1869 | ZP, K10 čl. 57 st. 3 vs Zakon o upravnim sporovima čl. 4, 8, 25 | Dispute against the Government's ruling annulling a statute; as BIH-1855 to 1858 |
 | BIH-1870, BIH-1871 | ZP, K10 čl. 22 st. 1 vs Constitution čl. I.6 | Name only in the Latin script; as BIH-1140, 1538 |
 

@@ -100494,7 +100494,7 @@
   },
   {
     "id": "BIH-1866",
-    "title": "Court register of a pharmacy that is an institution in Županija Posavska: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs the pharmacy must prove entry in the register of the competent municipal court (FBiH pharmacy rulebook 44/12 čl. 42a st. 2, with FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1)",
+    "title": "Court register of institutions in Županija Posavska: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs entries in the registers of legal persons made by the municipal court in Orašje for the whole canton (FBiH Zakon o sudovima čl. 24), the only court where the institution may be registered (FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1, 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -100511,12 +100511,12 @@
       },
       {
         "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
-        "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
-        "article": "čl. 42a st. 2",
-        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/internacionalna_apoteka.pdf",
-        "quote": "rješenje o upisu apoteke zdravstvene ustanove u sudski registar nadležnog općinskog suda u Federaciji"
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "Poslove upisa u registre pravnih lica vrše općinski sudovi u: … Orašju … za područje cijelog kantona."
       },
       {
         "jurisdiction": "fbih",
@@ -100532,18 +100532,49 @@
         "rank": "law",
         "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 8 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa može biti registriran samo kod nadležnog registarskog suda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
         "article": "čl. 6 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
         "quote": "Odredbe ovog Zakona primjenjuju se i na upis u sudski registar pravnih lica za koje je zakonom kantona predviđeno da se upisuju u sudski registar."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 80 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 80 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "Kantonalna zakonodavna tijela dužna su u roku od 90 dana od dana stupanja na snagu ovog Zakona uskladiti svoje zakone i druge propise sa odredbama ovog Zakona."
       }
     ],
-    "explanation": "Who: a pharmacy founded as a health care institution, the cantonal ministry of health, and the courts. Witness: such a pharmacy with its seat in Orašje asks the cantonal ministry to verify a branch. The federal rulebook has it enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda' (čl. 42a st. 2; the same for a depot, čl. 42b st. 2, and for the status of an international pharmacy, čl. 41a st. 2). Under the cantonal law the register of institutions is kept by the cantonal court, so an institution entered where that law says holds a ruling of the cantonal court and cannot enclose one of a municipal court. The federal registration law, which also covers legal persons whose entry a cantonal law provides for (čl. 6 st. 2), leaves the choice of the registering courts to the federal law on courts (čl. 8 st. 1) and lets a subject be entered only at the competent registering court (čl. 8 st. 2), so the cantonal law cannot choose the court itself. Priority: two legal orders; the federal registration law is later (2005), and the cantonal law was never aligned. Lex superior names the norm to apply but does not remove the collision. The federal law on courts (Zakon o sudovima u Federaciji BiH, Službene novine FBiH 38/05, 22/06, 63/10, 72/10, 7/13, 52/14, 85/21; read in MH-1368) makes the choice that čl. 8 st. 1 leaves to it: 'Poslove upisa u registre pravnih lica vrše općinski sudovi u: … za područje cijelog kantona' (čl. 24, whose list names 'Orašju'; the same work in čl. 27 tač. 5 g). So since 12. 7. 2005 the register of legal persons of Posavina is kept by the Municipal Court in Orašje, with no exception for institutions, and čl. 28 names no such work of the cantonal court. That law prevails over other laws in the Federation that are contrary to it (čl. 80 st. 2) and gave the cantonal legislatures 90 days to align theirs (čl. 80 st. 4). The contradiction with the cantonal čl. 66 st. 2 is therefore direct, and čl. 24 is a stronger norm to set against it than the rulebook. Doubts: (1) čl. 28 tač. 3 g) lets the cantonal court do 'druge poslove određene zakonom', which could be read to cover a cantonal law on institutions, though čl. 24 is special for registers of legal persons; and čl. 80 st. 2 settles which law applies without removing the cantonal provision; (2) the rulebook states a document to enclose, not a rule on competence, and its 'nadležnog općinskog suda' can be read as a mere description; (3) rank: a federal bylaw against a cantonal law, which is why čl. 8 st. 1 of the federal law is cited with it. Text: the cantonal act as published (no amending act found), corpus/fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine and the pharmacy rulebook in corpus/fbih (amendments applied, no official consolidated text). The law on courts: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine (amendments applied, no official consolidated text). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "explanation": "Who: every institution (school, health institution, cultural institution) and community of institutions founded under the law on institutions of Županija Posavska, and the two courts. Witness: an institution with its seat in Orašje is to be entered in the court register, by which it becomes a legal person (čl. 2 of the cantonal law). Čl. 66 st. 2 has the cantonal court keep that register. The FBiH law on courts gives the entries in the registers of legal persons, for the whole canton, to the municipal court in Orašje (čl. 24; the same work in čl. 27 tač. 5 g), with no exception for institutions. It is the law to which čl. 8 st. 1 of the FBiH registration law leaves the choice of the court. The registration law covers institutions (čl. 5 st. 2) and legal persons whose entry a cantonal law provides for (čl. 6 st. 2), and lets a subject be registered only at the competent court (čl. 8 st. 2), so an entry in both courts is no way out. Priority: two legal orders. The law on courts says that it is applied where other laws in the Federation are contrary to it (čl. 80 st. 2) and gave the cantons 90 days from 12. 7. 2005 to align theirs (čl. 80 st. 4); no amendment of the cantonal law was found. The clause names the law to apply (the federal one) but, across legal orders, does not make the cantonal provision harmless: it is unlawful where it collides, as decided for the like clause of the misdemeanour law (docs/method/conflicts.md, MH-988). Between two laws of one order it would settle the pair (`settled_if_one_order`). Readings not taken: (1) čl. 28 tač. 3 g) of the law on courts lets a cantonal court do 'druge poslove određene zakonom'; but čl. 24 and čl. 27 tač. 5 g) carry no reservation for another law, while čl. 27 tač. 5 a) to c) do ('ako zakonom nije drugačije određeno'). (2) The FBiH Constitution lets a cantonal law give original jurisdiction 'u svim građanskim i krivičnim stvarima' to a court other than the municipal one (čl. VI.7 st. 1). Whether keeping a register is such a matter is not said; even so, that rule does not exempt the cantonal law from čl. 24, which is in force, and čl. IV.C.3 leaves the organisation of all courts to federal law and only supplementary rules to the cantons. (3) čl. 66 st. 3 of the cantonal law applies the rules on registering public companies to the entry as appropriate; it does not replace the court that st. 2 names. A branch of an institution is not a legal person (čl. 9 st. 3) and is left out of the federal norm. One consequence: the federal pharmacy rulebook (44/12, čl. 42a st. 2) has a pharmacy that is an institution enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda', which an entry at the cantonal court could not give; the finding does not rest on it. Severity: medium, because čl. 80 st. 2 tells the courts which law to apply; the practice was not checked. Text: the cantonal act as published; the two federal laws in corpus/fbih with the amendments applied, no official consolidated text. Record: documentation/leads/mh-1200-institutions-laws.md.",
     "found_in": "MH-1200",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1866",
+      "theorem": "BihLaw.Findings.Bih1866.conflict"
+    }
   },
   {
     "id": "BIH-1867",
-    "title": "Court register of a pharmacy that is an institution in Kanton 10: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs the pharmacy must prove entry in the register of the competent municipal court (FBiH pharmacy rulebook 44/12 čl. 42a st. 2, with FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1)",
+    "title": "Court register of institutions in Kanton 10: kept by the cantonal court (Zakon o ustanovama čl. 66 st. 2) vs entries in the registers of legal persons made by the municipal court in Livno for the whole canton (FBiH Zakon o sudovima čl. 24), the only court where the institution may be registered (FBiH Zakon o registraciji poslovnih subjekata čl. 8 st. 1, 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -100560,12 +100591,12 @@
       },
       {
         "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
-        "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
-        "article": "čl. 42a st. 2",
-        "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/internacionalna_apoteka.pdf",
-        "quote": "rješenje o upisu apoteke zdravstvene ustanove u sudski registar nadležnog općinskog suda u Federaciji"
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "Poslove upisa u registre pravnih lica vrše općinski sudovi u: … Livnu … za područje cijelog kantona."
       },
       {
         "jurisdiction": "fbih",
@@ -100581,14 +100612,45 @@
         "rank": "law",
         "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+        "article": "čl. 8 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa može biti registriran samo kod nadležnog registarskog suda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
         "article": "čl. 6 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
         "quote": "Odredbe ovog Zakona primjenjuju se i na upis u sudski registar pravnih lica za koje je zakonom kantona predviđeno da se upisuju u sudski registar."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 80 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "article": "čl. 80 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "quote": "Kantonalna zakonodavna tijela dužna su u roku od 90 dana od dana stupanja na snagu ovog Zakona uskladiti svoje zakone i druge propise sa odredbama ovog Zakona."
       }
     ],
-    "explanation": "Who: a pharmacy founded as a health care institution, the cantonal ministry of health, and the courts. Witness: such a pharmacy with its seat in Livno asks the cantonal ministry to verify a branch. The federal rulebook has it enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda' (čl. 42a st. 2; the same for a depot, čl. 42b st. 2, and for the status of an international pharmacy, čl. 41a st. 2). Under the cantonal law the register of institutions is kept by the cantonal court, so an institution entered where that law says holds a ruling of the cantonal court and cannot enclose one of a municipal court. The federal registration law, which also covers legal persons whose entry a cantonal law provides for (čl. 6 st. 2), leaves the choice of the registering courts to the federal law on courts (čl. 8 st. 1) and lets a subject be entered only at the competent registering court (čl. 8 st. 2), so the cantonal law cannot choose the court itself. Priority: two legal orders; the federal registration law is later (2005), and the cantonal law was never aligned. Lex superior names the norm to apply but does not remove the collision. The federal law on courts (Zakon o sudovima u Federaciji BiH, Službene novine FBiH 38/05, 22/06, 63/10, 72/10, 7/13, 52/14, 85/21; read in MH-1368) makes the choice that čl. 8 st. 1 leaves to it: 'Poslove upisa u registre pravnih lica vrše općinski sudovi u: … za područje cijelog kantona' (čl. 24, whose list names 'Livnu'; the same work in čl. 27 tač. 5 g). So since 12. 7. 2005 the register of legal persons of Kanton 10 is kept by the Municipal Court in Livno, with no exception for institutions, and čl. 28 names no such work of the cantonal court. That law prevails over other laws in the Federation that are contrary to it (čl. 80 st. 2) and gave the cantonal legislatures 90 days to align theirs (čl. 80 st. 4). The contradiction with the cantonal čl. 66 st. 2 is therefore direct, and čl. 24 is a stronger norm to set against it than the rulebook. Doubts: (1) čl. 28 tač. 3 g) lets the cantonal court do 'druge poslove određene zakonom', which could be read to cover a cantonal law on institutions, though čl. 24 is special for registers of legal persons; and čl. 80 st. 2 settles which law applies without removing the cantonal provision; (2) the rulebook states a document to enclose, not a rule on competence, and its 'nadležnog općinskog suda' can be read as a mere description; (3) rank: a federal bylaw against a cantonal law, which is why čl. 8 st. 1 of the federal law is cited with it. Text: the cantonal act as published (no amending act found), corpus/fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine and the pharmacy rulebook in corpus/fbih (amendments applied, no official consolidated text). The law on courts: corpus/fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine (amendments applied, no official consolidated text). Record: documentation/leads/mh-1200-institutions-laws.md.",
+    "explanation": "Who: every institution (school, health institution, cultural institution) and community of institutions founded under the law on institutions of Kanton 10, and the two courts. Witness: an institution with its seat in Livno is to be entered in the court register, by which it becomes a legal person (čl. 2 of the cantonal law). Čl. 66 st. 2 has the cantonal court keep that register. The FBiH law on courts gives the entries in the registers of legal persons, for the whole canton, to the municipal court in Livno (čl. 24; the same work in čl. 27 tač. 5 g), with no exception for institutions. It is the law to which čl. 8 st. 1 of the FBiH registration law leaves the choice of the court. The registration law covers institutions (čl. 5 st. 2) and legal persons whose entry a cantonal law provides for (čl. 6 st. 2), and lets a subject be registered only at the competent court (čl. 8 st. 2), so an entry in both courts is no way out. Priority: two legal orders. The law on courts says that it is applied where other laws in the Federation are contrary to it (čl. 80 st. 2) and gave the cantons 90 days from 12. 7. 2005 to align theirs (čl. 80 st. 4); no amendment of the cantonal law was found. The clause names the law to apply (the federal one) but, across legal orders, does not make the cantonal provision harmless: it is unlawful where it collides, as decided for the like clause of the misdemeanour law (docs/method/conflicts.md, MH-988). Between two laws of one order it would settle the pair (`settled_if_one_order`). Readings not taken: (1) čl. 28 tač. 3 g) of the law on courts lets a cantonal court do 'druge poslove određene zakonom'; but čl. 24 and čl. 27 tač. 5 g) carry no reservation for another law, while čl. 27 tač. 5 a) to c) do ('ako zakonom nije drugačije određeno'). (2) The FBiH Constitution lets a cantonal law give original jurisdiction 'u svim građanskim i krivičnim stvarima' to a court other than the municipal one (čl. VI.7 st. 1). Whether keeping a register is such a matter is not said; even so, that rule does not exempt the cantonal law from čl. 24, which is in force, and čl. IV.C.3 leaves the organisation of all courts to federal law and only supplementary rules to the cantons. (3) čl. 66 st. 3 of the cantonal law applies the rules on registering public companies to the entry as appropriate; it does not replace the court that st. 2 names. A branch of an institution is not a legal person (čl. 9 st. 3) and is left out of the federal norm. One consequence: the federal pharmacy rulebook (44/12, čl. 42a st. 2) has a pharmacy that is an institution enclose the ruling on its entry 'u sudski registar nadležnog općinskog suda', which an entry at the cantonal court could not give; the finding does not rest on it. Severity: medium, because čl. 80 st. 2 tells the courts which law to apply; the practice was not checked. Text: the cantonal act as published; the two federal laws in corpus/fbih with the amendments applied, no official consolidated text. Record: documentation/leads/mh-1200-institutions-laws.md.",
     "found_in": "MH-1200",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1867",
+      "theorem": "BihLaw.Findings.Bih1867.conflict"
+    }
   },
   {
     "id": "BIH-1868",
