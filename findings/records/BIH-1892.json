@@ -25,7 +25,25 @@
       "quote": "ako je podnosilac zahtjeva, zahtjev za izdavanje putne isprave podnio tri mjeseca prije isteka važenja odobrenja boravka;"
     }
   ],
-  "explanation": "A stateless person whose temporary residence (up to one year, aliens law čl. 48 st. 3) runs out in two months applies for a travel document. The residence is approved, so the right exists; neither the aliens law čl. 44 nor čl. 21 of the travel documents law lists the remaining length of the residence as a ground of refusal. The rulebook refuses. Doubts: (1) 'podnio tri mjeseca prije isteka' is unclear: read here as within the last three months; read as at least three months before, it would refuse nearly everybody, and read as on that very day it would hardly ever apply; (2) the document is valid for two years, and the ministry may have meant to avoid documents that outlive the residence, under its power to prescribe 'postupanje prilikom izdavanja' (aliens law čl. 46 st. 2); (3) the person may apply again once the residence is extended; (4) čl. 22 of the travel documents law speaks of refusals 'iz drugih razloga'. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "explanation": "Formalized and proved in MH-1390 (BihLaw.Findings.Bih1892.conflict); a second, blind formalization is due before it can be certified. A stateless person whose temporary residence (up to one year, aliens law čl. 58 st. 7) runs out in two months applies for a travel document. The residence is approved, so the right exists; the laws do not list the remaining length of the residence as a ground of refusal. The rulebook refuses. 'Podnio tri mjeseca prije isteka' is unclear: in the last three months, on that very day, or three months before or earlier. The conflict is proved for each of the three readings, so it does not depend on the choice. May the bylaw add the ground? No, as read here: aliens law čl. 46 st. 2 covers 'postupanje prilikom izdavanja i druga tehnička pitanja' under a heading on technical matters, while the cases in which the document is not issued are the subject of čl. 44 of the law itself, which leaves nothing to a bylaw. A reader who takes 'postupanje prilikom izdavanja' to include grounds of refusal finds no conflict. The aim of avoiding a document that outlives the residence is not the law's: the document is issued for two years (čl. 42 st. 3) and temporary residence for up to one, and the document is returned when the residence is cancelled (čl. 45 st. 2). The person may apply again once the residence is extended, which delays the right but does not give it at the time of the application. Permanent residence has no end and is not affected (no_collision_permanent). The right is read with every ground of refusal of the two laws as an exception (travel documents law čl. 21, 25a st. 2; aliens law čl. 44), and the theorem assumes that the Service has found neither a public-order ground nor a suspicion under čl. 21 st. 2. Čl. 22 of the travel documents law ('iz drugih razloga') gives an appeal and creates no ground. Aliens law čl. 42 st. 1 adds the conditions of the international conventions, which are not in the corpus: the theorem speaks of a case in which they are met. The law has higher rank and prevails, which names the norm to apply but does not cure the bylaw. Text of the travel documents law: 4/97 with its amendments applied in the corpus (no official consolidation); its paragraphs are counted by position. Found in MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
   "found_in": "MH-1054",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "open_terms": [
+    {
+      "term": "ako to zahtijevaju razlozi zaštite javnog poretka, sigurnosti ili javnog zdravlja BiH",
+      "article": "čl. 44 st. 1 tač. c (Zakon o strancima)",
+      "decided_by": "the Service for foreigners' affairs, under appeal and court review; the theorem assumes it has not found this ground",
+      "why": "the law gives no measure of when public order, security or public health require a refusal"
+    },
+    {
+      "term": "ako se osnovano sumnja da će podnosilac zahtjeva djelovati protivno propisima",
+      "article": "čl. 21 st. 2 (Zakon o putnim ispravama)",
+      "decided_by": "the Service for foreigners' affairs, under appeal and court review; the theorem assumes it has not found this ground",
+      "why": "whether a suspicion is well founded is an assessment of the evidence"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1892",
+    "theorem": "BihLaw.Findings.Bih1892.conflict"
+  }
 }
