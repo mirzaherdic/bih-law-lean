@@ -73,6 +73,8 @@ Acts: `fbih/porodicni-zakon-federacije-bosne-i-hercegovine`
 - **Several rules can look like one.** The procedural part repeats the substantive one (čl. 153 and 350, 154 and 351, 192 and 325, 15 and 342):
   read both before calling a time limit or a condition missing.
 - **Searched whole in MH-1254**: candidates BIH-2093 to 2102, dropped pairs and further leads in `documentation/leads/mh-1254-fbih-family-law.md`.
+- **Decided in MH-1518.** čl. 65 st. 2 cites čl. 74 for the woman's time limit where čl. 73 is meant (BIH-2094, rejected). čl. 192 st. 1 is read with čl. 333: on the grounds for
+  removal the court may also only limit capacity (BIH-2097, rejected).
 - **Leads, not findings.** čl. 74 is on maternity, asked for by the man who considers himself the father (čl. 296 st. 1 lists him), čl. 76 st. 2 on
   paternity: no conflict (MH-1254). čl. 90 st. 3 cites
   st. 3 of itself. čl. 293 cites čl. 47 for the conditions of a consensual divorce, which čl. 44 sets.

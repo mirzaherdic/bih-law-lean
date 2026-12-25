@@ -3,7 +3,7 @@
   "title": "Woman whose recognition of maternity got no consent: action within the time limit of čl. 74, six months from learning of the birth (FBiH Porodični zakon čl. 65 st. 2) vs within one year of the notice that consent was not obtained (čl. 73)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A woman recognises her maternity of a child born some years ago and the guardianship authority does not give the consent of čl. 60. Čl. 73 is written for exactly this case: one year from the notice. Čl. 65 st. 2 is on the same case, but sends the person who recognised maternity to the time limit of čl. 74, which is six months from learning of the birth. She has known of the birth from the start, so that time limit is long over: by čl. 65 st. 2 she may no longer sue, by čl. 73 she may. Neither paragraph is the special one: both are on the person whose recognition got no consent. Doubts: (1) the reference is very probably a slip for čl. 73, since čl. 74 is on a man who considers himself the father, and a court would correct it by interpretation; it is recorded because čl. 74 exists, sets another time limit and is what the law says; (2) that čl. 65 st. 2 bars a later action is read from 'može … u roku', the usual form of a time limit; read as a mere permission it would not forbid what čl. 73 allows. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
   "found_in": "MH-1254",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2094",
+    "theorem": "BihLaw.Findings.Bih2094.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1518): BihLaw.Findings.Bih2094.settled (Settled, lex specialis, čl. 73 over čl. 65 st. 2) and not_genuine. As printed the two collide (collide), but čl. 73 asks for everything čl. 65 st. 2 asks for on maternity and for the registrar's notice besides, while čl. 65 st. 2 also covers paternity and the time before the notice; the result is the same when it is taken for maternity alone (settled_maternity_only). The number 74 is in all likelihood a slip for 73: čl. 74 is on a man, čl. 73 on this woman, and the paternity half of the sentence points to čl. 76 st. 2, the counterpart of čl. 73 with one year from the same notice. Read so, nothing collides (no_collision_intended). On both ways the woman has one year from the notice; what remains is a wrong cross-reference, as in BIH-0048. Weighed against it: if the notice only starts the time and is no condition of čl. 73, specialis does not order the two on maternity (unsettled_if_notice_no_condition); not taken, because čl. 73 gives the action its time only from the notice, and the slip would be corrected all the same. Correction 41/05 was not read and may concern this number."
 }

@@ -3,7 +3,7 @@
   "title": "Adult who because of mental illness or addiction cannot look after his rights and also directly endangers rights or interests: legal capacity is removed (FBiH Porodični zakon čl. 192 st. 1) vs limited (čl. 192 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A person with severe dementia cannot look after his rights at all and, signing whatever is put before him, directly endangers his property. St. 1 fits (not able to look after his rights, because of a listed cause): capacity is removed. St. 2 fits too (directly endangers his rights because of the same cause): capacity is limited. The two outcomes exclude each other (čl. 194 st. 1 and 2 give the guardian different duties). Neither group contains the other: a person can be unable without endangering anything, and can endanger without being unable. Doubts: (1) the usual reading takes st. 2 as the milder case, for persons who are not wholly unable, though it does not say so; read that way nothing collides; (2) čl. 333 lets the court, when it finds grounds for removal, 'oduzeti ili ograničiti' capacity, which leaves the choice to the court and can be taken as the rule that joins the two; but čl. 325 st. 1 has the court examine only the grounds of st. 1, and st. 1 says 'oduzima se'. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
   "found_in": "MH-1254",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2097",
+    "theorem": "BihLaw.Findings.Bih2097.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1518): BihLaw.Findings.Bih2097.not_genuine (no_collision for every person). Capacity is removed or limited only by the court, and čl. 333 says what the court does when it finds the grounds for removal, which by čl. 325 st. 1 are those of čl. 192 st. 1: it shall 'oduzeti ili ograničiti' capacity. So čl. 192 st. 1 gives the ground and čl. 333 a choice of two measures on it; for a person who also meets st. 2 the court limits capacity and honours both paragraphs. The reading not taken: čl. 192 st. 1 as a duty to remove, čl. 333 left out, gives a genuine conflict (genuine_if_333_left_out), but it leaves out words of the act written for this very finding of the court. To read čl. 333 as 'remove under st. 1, limit under st. 2' changes its condition, which names the grounds for removal only. Correction 41/05 was not read."
 }

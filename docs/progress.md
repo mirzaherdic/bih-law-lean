@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1518 · FBiH Family Law batch 1: BIH-2095 and BIH-2096 (interim maintenance, čl. 249 against 376) proved once; BIH-2093, BIH-2094 and BIH-2097 rejected with theorems
 - 2026-12-25 · MH-1522 · Cross-check: BIH-1704, 1705 and 1709 certified; 'viša sila' in BIH-1704 made an open term in both modules
 - 2026-12-25 · MH-1511 · Blind second formalizations of BIH-1695 (third appeal on an identity card) and BIH-1697, 1698, 1699 (copies of the identity card asked for by bylaws): all four prove the conflict on the same conditions; certified.
 - 2026-12-25 · MH-1513 · BIH-2091 (lease of a health institution's non-health space alone, FBiH) read again and left a candidate, not formalized: the text does not decide whether čl. 135 of the health care law covers units of non-health space only; both readings recorded.

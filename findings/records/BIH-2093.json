@@ -3,7 +3,7 @@
   "title": "Child fully adopted by a stepparent and the parent who is the adopter's spouse: rights with blood relatives continue (FBiH Porodični zakon čl. 114) vs mutual inheritance rights with blood relatives end in full adoption (FBiH Zakon o nasljeđivanju čl. 4 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A widowed mother remarries and her husband fully adopts her child, as Porodični zakon čl. 102 st. 1 allows. Later the mother dies. Under čl. 114 the mutual rights of the child and its blood relatives do not end when a stepparent adopts, so the child inherits from its mother (and from her parents) as before; čl. 156 st. 2 likewise leaves the mother her parental care. The inheritance law says without an exception that in full adoption the mutual inheritance rights of the adoptee and the blood relatives end, and the mother is a blood relative. The probate court cannot both count the child among the heirs on that ground and leave it out. The rule of čl. 114 is the special and earlier one (2005), the inheritance law the later one (2014) and the special one on inheritance, so specialis and posterior point apart. Doubts: (1) čl. 4 st. 2 can be read together with čl. 114, as speaking only of the ordinary full adoption that breaks the blood tie; (2) the child may be held to inherit from the mother simply as 'djeca' (čl. 10 st. 1), but that is what st. 2 takes away from an adoptee; (3) Zakon o nasljeđivanju čl. 275 st. 2 keeps special provisions on inheritance only if they are not contrary to it: whether čl. 114, a rule on all mutual rights, is such a provision is open; (4) čl. 114 does not say whether the exception reaches the relatives of the other parent too: the witness should be the parent married to the adopter. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
   "found_in": "MH-1254",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2093",
+    "theorem": "BihLaw.Findings.Bih2093.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1518): BihLaw.Findings.Bih2093.settled (Settled, lex posterior) and not_genuine. If Zakon o nasljeđivanju čl. 4 st. 2 covers every full adoption, as it is worded, it collides with čl. 114 and prevails: čl. 114 is a rule on all 'međusobna prava i dužnosti' as one class, so it is not the narrower rule, and the inheritance law is the later one (in force 9 October 2014, the family law 28 June 2005). Effect of čl. 275 st. 2: if čl. 114 is cut down to inheritance it becomes the special and earlier rule, but then čl. 275 st. 2 ends it where it is contrary to the later law (not_genuine_if_cut_down; without that clause the pair would be unsettled, unsettled_if_cut_down). To read 'propisi' as whole acts on inheritance only does not help čl. 114: a law that ends contrary rules made specially for inheritance does not leave standing one that only touches it. If čl. 4 st. 2 speaks only of the adoption that breaks the tie of blood, nothing collides (no_collision_if_read_together). Each reading gives an answer, so there is no genuine conflict; which one is right decides whether a child adopted by a stepparent inherits from the parent married to the adopter, and the text leaves that open. Correction 41/05 of the family law was not read."
 }

@@ -23,6 +23,9 @@ postupku, Zakon o notarima, the laws on protection from domestic violence and on
 | BIH-2101 | PZ čl. 3: 'vanbračna zajednica' | definition_defect |
 | BIH-2102 | PZ čl. 387, 388: June to December 2005; **rests on čl. 387, correction 41/05 not read** | gap (candidate only) |
 
+**Outcome of batch 1 (MH-1518).** BIH-2095 and BIH-2096 proved once. Rejected with a theorem: BIH-2093 (if the two laws collide, the inheritance law is the later one, and its čl. 275 st. 2 ends contrary special rules; read together nothing collides), BIH-2094
+(čl. 73 is the narrower rule; the '74' in čl. 65 st. 2 is very probably a slip for 73), BIH-2097 (čl. 333 lets the court limit capacity on the grounds for removal).
+
 ## 2. Where the law regulates one matter twice
 
 | Pair | Result |
