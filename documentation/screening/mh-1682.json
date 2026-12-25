@@ -1,0 +1,183 @@
+{
+ "issue": "MH-1682",
+ "kind": "sweep",
+ "title": "FBiH laws on the early retirement of veterans (41/13 to 6/26) and on holders of war honours (70/05 to 6/26), within themselves, against each other, the pension, veterans', control, family support, misdemeanour, budget and procedure laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata",
+   "fingerprint": "8b066d065436559f87ca03b49720785b1da04391b968091addd6ed2d21802401",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica",
+   "fingerprint": "07c739fc8e8f22a2799733e3c7f96fc0585cdaaa361ad46ed532ce69bd352b0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1 to čl. 28 (as amended to 6/26)",
+     "ZDP čl. 1 to čl. 23 (as amended to 6/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Both laws read whole, within themselves and against each other; the other acts in the articles the leads file names. Every lead of MH-1655 settled there. BIH-2981, 2982, 2983, 2984 and 2987 are leads rejected with their reasons. Not in the corpus: the pension law of 1998, the state law on service in the Armed Forces, 25/22 and 81/23, pension agreements, the Government's decisions on amounts.",
+    "findings": [
+     "BIH-2973",
+     "BIH-2974",
+     "BIH-2975",
+     "BIH-2977",
+     "BIH-2978",
+     "BIH-2979",
+     "BIH-2980",
+     "BIH-2981",
+     "BIH-2982",
+     "BIH-2983",
+     "BIH-2984",
+     "BIH-2987"
+    ],
+    "related": [
+     "BIH-2694",
+     "BIH-2818",
+     "BIH-2819"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPP čl. 4, 6",
+     "ZDP čl. 2, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Amounts and coefficients by honour, rank and post are tables with one value a label; the statuses of ZPP čl. 4 open rights that do not exclude each other. triage.py gives no group. Not searched by the tool; the 20 honours of ZDP čl. 2 were matched with čl. 5 by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPP čl. 3 st. 3, 4, 6 st. 7, 9 st. 2, 16, 21",
+     "ZDP čl. 5, 13, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "triage.py gives one eligible group (ZPP čl. 9 st. 2 with čl. 4: 12 months of command, three years of defence): the periods measure different things and each opens a right, so no outcomes exclude each other. The rest are computed values (the reduction by missing years, the adjustment rate, the budget share). Fines and pension conditions of two acts do not go in one schedule. Not searched by the tool; limits compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1 to čl. 28 (as amended to 6/26)",
+     "ZDP čl. 1 to čl. 23 (as amended to 6/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Every condition read. One lead, rejected: the reference in ZDP čl. 6 st. 4 left behind by 9/10 does not empty the rule.",
+    "findings": [
+     "BIH-2986"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1 to čl. 28 (as amended to 6/26)",
+     "ZDP čl. 1 to čl. 23 (as amended to 6/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Every duty read with its time and papers. One lead, rejected as not shown: the sub-account of the repealed pension law. The time limit of ZPP čl. 14 st. 3 for soldiers of čl. 4 item 5 cannot be judged without the state law on service in the Armed Forces.",
+    "findings": [
+     "BIH-2988"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1 to čl. 28 (as amended to 6/26)",
+     "ZDP čl. 1 to čl. 23 (as amended to 6/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "definitions.py finds no definition by its patterns (0 definitions, 11 aliases, no circle). By reading: two lists of the armed forces of RBiH in ZPP.",
+    "findings": [
+     "BIH-2976"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata corpus/fbih/zakon-o-posebnim-pravima-dobitnika-ratnih-priznanja-i-odlikovanja-i-clanova-njihovih-porodica"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1 to čl. 28 (as amended to 6/26)",
+     "ZDP čl. 1 to čl. 23 (as amended to 6/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Read against the express domains (ZPP čl. 1; ZDP čl. 1). One lead, rejected: the ZUP names the body where ZDP čl. 11 does not.",
+    "findings": [
+     "BIH-2985"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 3, 10, 11, 14, 16, 16a, 23, 25, 27, 28 and the own dates of 90/17, 29/22, 6/26",
+     "ZDP čl. 5, 6, 13, 23 and the own dates of 61/06, 9/10, 90/17, 29/22, 60/24, 6/26"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1682-early-retirement-honours.md"
+    ],
+    "note": "Every pair dated: the changes of 6/26 apply from 1. 1. 2026, PIO čl. 79 in its present words too; 29/22 replaced ZPP čl. 16a and left čl. 16 st. 7. Amendments of one act give no order by date. The time limits of 2013 and 2015 (ZPP čl. 14 st. 3) leave only items 3 and 4 of čl. 4 open to new claims.",
+    "findings": [
+     "BIH-2973",
+     "BIH-2975"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "One composition rule (ZPP čl. 20, eight members), whose parts add up to the whole; no other provision asks for several shares of one thing. triage.py gives no such group."
+   }
+  ]
+ }
+}

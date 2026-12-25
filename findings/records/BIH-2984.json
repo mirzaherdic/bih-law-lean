@@ -1,0 +1,50 @@
+{
+  "title": "Early pension of a veteran at the lowest amount when the budget does not suffice: may not be less than the lowest pension (FBiH law on early retirement of veterans čl. 6 st. 7) vs the payment coefficient is lowered (čl. 16 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 6 st. 7",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "iznos penzije nakon umanjenja ne može biti manji od iznosa najniže penzije isplaćene u decembru 2024. godine u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 16 st. 5",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "Upravni odbor Federalnog zavoda za penzijsko i invalidsko osiguranje će utvrditi isplatni koeficijent da bi se uklopili u raspoloživa finansijska sredstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 16 st. 7",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "iznos pojedinačnih penzija ne može biti manji od najniže penzije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 10 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "Penzija obračunata u skladu sa ovim zakonom predstavlja zakonski iznos penzije (isplatni koeficijent 1)."
+    }
+  ],
+  "explanation": "Noted in MH-1682 while reading for the neighbouring leads. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "rejected_reason": "The law keeps two quantities apart: the pension determined ('zakonski iznos penzije', čl. 10 st. 1) and the share of it paid (the 'isplatni koeficijent'). Čl. 6 st. 7 sets a floor for the pension after the reduction for missing years, čl. 16 st. 5 lowers only the coefficient of payment, and čl. 16 st. 7 names the floor and the use of coefficients in one sentence. Prose, because there is no clash of conduct to encode.",
+  "id": "BIH-2984"
+}

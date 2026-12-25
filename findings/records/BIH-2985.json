@@ -1,0 +1,60 @@
+{
+  "title": "Supplement of a holder of a war honour who lives in the Federation: no body is named to issue the decision on the amount and to pay (FBiH law on holders of war honours čl. 11 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 1",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "Ovim Zakonom uređuju se: prava, uvjeti i postupak za ostvarivanje prava dobitnika ratnih priznanja i odlikovanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 11 st. 1",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "donosi i isplatu vrši Federalno ministarstvo za lica koja imaju prebivalište u Brčko Distriktu Bosne i Hercegovine i za lica sa prebivalištem u Republici Srpskoj, ukoliko nisu korisnici invalidnine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 10 st. 3",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "na osnovu čega se donosi rješenje o novčanom iznosu mjesečnog novčanog dodatka"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 19 st. 5",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Ako propisima iz st. 1 do 4 ovog člana nije određeno koji je organ uprave stvarno nadležan za rješavanje u određenoj upravnoj stvari, a to se ne može utvrditi ni po prirodi stvari, takva stvar spada u nadležnost organa uprave koji je nadležan za poslove uprave u Federaciji odnosno kantonu"
+    }
+  ],
+  "explanation": "Lead of MH-1655. Čl. 11 st. 1 names the federal ministry only for residents of Brčko and some of Republika Srpska. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "the procedure for gaining the rights of holders of war honours",
+    "domain_norm": 1,
+    "situation": "a holder who lives in the Federation, or in Republika Srpska and receives the disability benefit, after the ministry's decision under čl. 10 st. 3",
+    "searched": [
+      "honours law čl. 8, 10, 11, 12, 14, 15, 19",
+      "Zakon o upravnom postupku čl. 18, 19 (applied by čl. 12 st. 1)"
+    ],
+    "not_discretion": "tested and refused: a residual rule covers it, see rejected_reason"
+  },
+  "rejected_reason": "A residual rule covers the case. The honours law applies the ZUP where it is silent (čl. 12 st. 1), and ZUP čl. 19 st. 5 names the competent body where the special rules do not: by the nature of the matter, or else the body competent for administration. The drafting is poor (the sentence seems to have lost the words on the municipal service that takes the claim under čl. 8), but the situation has an outcome. A gap has no proof predicate, so no theorem.",
+  "id": "BIH-2985"
+}

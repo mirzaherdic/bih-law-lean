@@ -154957,5 +154957,705 @@
     "explanation": "Who: a person who threatens another with a weapon. Witness: in a street someone points a gun at a neighbour and says they will shoot; the court fines them 1.300 KM. Tač. nj allows that, because the act's definition of unauthorised use names 'prijetnja oružjem'; for the threat tač. ć allows at most 1.000 KM. The minimum fines differ too (200 and 300 KM). Taken whole, neither item is narrower: tač. ć also covers threats without a weapon and outside public places, tač. nj also firing, handling and showing a weapon, so lex specialis does not decide. Doubt: compared limb by limb, a threat with a weapon is nearly always a threat to life or body, and then tač. nj is the special item and the pair is settled for the higher fine; the certifying session decides this first. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same threat, the same fear. Second objection: tač. nj may protect everyone's safety and tač. ć the person threatened. A serious threat to life is also an offence (Krivični zakon FBiH čl. 183), with its own proceedings. The canton's weapons law (12/14) bans the use of weapons in public (čl. 34 st. 2) and lays down no fine for it. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 3/10, one version from the Ministry's file; no amendment found, the issues of 2010 to 2012 were not searched. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
     "found_in": "MH-1681",
     "found_at": "2026-12-25"
+  },
+  {
+    "title": "Yearly increase of pensions under the FBiH law on early retirement of veterans when wages grow faster than prices: may not exceed the inflation of the previous year (čl. 16 st. 7) vs follows the pension insurance law (čl. 16a), which adds 60 % of the growth of wages (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 79 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 7",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Nivo godišnjeg povećanja individualnih penzija prema ovom zakonu neće premašiti stopu inflacije mjerene indeksom potrošačkih cijena iz prethodne godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16a",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Korisnicima prava iz ovog Zakona penzije se usklađuju i povećavaju svake godine prema odredbama Zakona o penzijskom i invalidskom osiguranju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 79 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "po stopi koja predstavlja zbir 40% stope rasta, odnosno smanjenja indeksa potrošačkih cijena i 60% stope rasta, odnosno smanjenja bruto plaće ako je stopa promjene indeksa potrošačkih cijena manja od stope promjene bruto plaće"
+      }
+    ],
+    "explanation": "Who: the Federal pension institute, which adjusts the pensions. Witness: prices grew by 2 % and gross wages by 10 % in the period measured. Čl. 16a orders the adjustment of the pension insurance law, 0,4 × 2 + 0,6 × 10 = 6,8 %; čl. 16 st. 7 forbids a yearly increase above the inflation of the previous year, 2 %. Priority: one act, its amendments included, so date gives no order (čl. 16 st. 7 is of 41/13, čl. 16a of 29/22, čl. 79 of 6/26); both provisions cover the yearly increase of every pension under this law, so neither is narrower; no clause orders them. History: čl. 16a of 90/17 adjusted by the prices of the previous year, which agreed with st. 7; 29/22 replaced it and left st. 7 as it was. Doubts: (1) čl. 16a may be read as having displaced the ceiling without saying so; (2) st. 7 may be read as addressed to the planning of the budget (it speaks of the budget and of coefficients), not to the single adjustment; (3) st. 7 measures a calendar year and čl. 79 half-years, so a proof states a year in which both adjustments together pass the inflation of the year before. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2973"
+  },
+  {
+    "title": "Budget share of an early pension of a veteran with 30 years of pensionable service who does not yet meet the general conditions: 50 % of the pension (FBiH law on early retirement of veterans čl. 16 st. 1, 3) vs only the part for the years missing to 40 (čl. 16 st. 2, 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "isplata penzija će se finansirati u omjeru 50% iz sredstava podračuna na osnovu člana 126. Zakona o PIO, a 50% iz budžeta Federacije Bosne i Hercegovine sve dok korisnik penzije ne ispuni uvjete za starosnu penziju prema Zakonu o PIO"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 2",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "vršit će na način što će za svakog korisnika povoljne penzije iskazivati samo razliku između ostvarenog staža osiguranja, posebnog staža priznatog u penzijski staž i staža osiguranja potrebnog za ostvarivanje prava na starosnu penziju prema Zakonu o PIO (40 godina penzijskog staža), prema godinama, u procentima i novčanim sredstvima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 5",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "obavezan vršiti mjesečni obračun sredstava za svakog korisnika prava na penziju koja se osiguravaju u budžetu Federacije BiH na način utvrđen stavom (2) ovog člana"
+      }
+    ],
+    "explanation": "Who: the Federal pension institute, which calculates each month what the budget owes for each beneficiary, and the ministry that pays it. Witness: 30 years of service, not yet entitled under the general law. St. 1 charges the budget with 50 % of the pension. St. 2 and 5 have the sum the budget owes calculated, for the same beneficiary, only from the difference between the years of service and 40: 10 of 40 years, 25 %. Only at 20 years do the two agree. The pensioner receives the same pension either way; the clash is on who pays. Priority: one act, so no order by date; both provisions cover every beneficiary for whom the budget pays, st. 2 also those of st. 6 and 8, st. 1 only until the general conditions are met, so st. 1 may be argued to be the narrower rule: a certify issue decides that first. Doubts: (1) 'iskazivati samo razliku' may ask only for a separate display beside the 50 %; against it, st. 5 has the money paid on that calculation; (2) how years are turned into 'procenti' is not said; any proportional method gives 25 % here. The sub-account of čl. 126 belongs to the pension insurance law of 1998, repealed in 2018 and not in the corpus; the clash is on the budget's half and does not need it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2974"
+  },
+  {
+    "title": "Veteran who reaches the lowered retirement age only in 2026: payment of the pension is due from 1 January 2014 (FBiH law on early retirement of veterans čl. 14 st. 6) vs the right exists only from the age that item 3 calculates (čl. 4 item 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 14 st. 6",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Isplata penzija za lica iz stava (1) ovog člana koja ostvare pravo na penziju u skladu sa ovim zakonom, pripada od 01.01. 2014. godine, osim za korisnike iz člana 4. tačka 5. ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 4 st. 1 tač. 3",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Starosna penzija iz ove tačke ostvaruje se tako da se od 65 godina života oduzima period koji je licu priznat u učestvovanju u odbrani Bosne i Hercegovine u jednostrukom trajanju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 14 st. 3",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Rok za podnošenje zahtjeva za priznavanje prava na povoljnije penzionisanje u skladu sa ovim zakonom, izuzev za lica iz člana 4. tač. 3. i 4. ovog zakona, ističe zaključno sa 01.12.2013. godine"
+      }
+    ],
+    "explanation": "Who: the Federal pension institute, which fixes the first month paid. Witness: a veteran born in 1964 with three years in the defence and 22 years of pensionable service reaches 65 less 3, that is 62, in 2026 and applies then; čl. 14 st. 3 sets no last day for the persons of items 3 and 4. Čl. 14 st. 6 makes the payment due from 1. 1. 2014, when the applicant was 49, for everyone of st. 1 except item 5. Under čl. 4 item 3 there is no right before the age of 62, so nothing is owed for the years before. Priority: one act, no order by date; čl. 14 st. 6 covers more groups, item 3 also those who applied in 2013, so the conditions cross. Doubts: (1) the date may be read as 'at the earliest', written in 2013 for the first applicants; the words do not say so, while čl. 11 st. 6, added in 90/17, does say 'najranije'; (2) čl. 22 brings in the pension insurance law (čl. 106, 112: from the day the conditions are met) only where this law is silent, so it does not settle the pair. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2975"
+  },
+  {
+    "title": "Member of the HOS in the FBiH law on early retirement of veterans: among the armed forces of the Republic of BiH (čl. 1) vs not among them (čl. 4 item 3)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "bivših pripadnika Oružanih snaga Republike Bosne i Hercegovine (ARBiH, HVO, HOS, MUP-a RBiH i Odjela za unutarnje poslove/MUP-a HZHB)"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 4 st. 1 tač. 3",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Pripadnici Oružanih snaga Republike Bosne i Hercegovine (ARBiH, HVO, MUP-a RBiH i HZHB) (u daljnjem tekstu: OSRBIH)"
+      }
+    ],
+    "explanation": "Who: a veteran whose recognised three years of defence include service in the HOS. Čl. 1 lists the HOS among the armed forces whose former members the law covers; čl. 4 item 3, in the words 6/26 repeated, lists the same armed forces without it and gives the early pension to their members. Practical effect is small: most HOS units passed into the Army or the HVO in 1992. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "defect": {
+      "term": "Oružanih snaga Republike Bosne i Hercegovine",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A member of the HOS belongs to the armed forces by the list of čl. 1 and does not by the list of čl. 4 item 3; no meaning of the term satisfies both.",
+      "reading": "Each bracket is read as the full list of what the term means in this act. On the other reading the bracket of čl. 4 item 3 only picks some of the armed forces for this right, and there is no defect; for the first reading speak the short form 'u daljnjem tekstu: OSRBIH' attached to it and its use for the whole term."
+    },
+    "id": "BIH-2976"
+  },
+  {
+    "title": "Holder of a war honour whose employment ended and who claims the pension within three months: the right runs from the first day of the month after the claim (FBiH law on holders of war honours čl. 16) vs from the day after the insurance ended (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 106 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 16",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Prava prema ovom Zakonu pripadaju od prvog dana narednog mjeseca po podnošenju zahtjeva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 13 st. 1",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "stiče pravo na starosnu penziju sa navršenih 35 godina penzijskog staža, bez obzira na godine života … pod uslovima i na način propisan Zakonom o penzijskom i invalidskom osiguranju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 106 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na starosnu penziju osiguranik stiče od prvog narednog dana nakon prestanka osiguranja, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana prestanka osiguranja."
+      }
+    ],
+    "explanation": "Who: the Federal pension institute. Witness: a holder of a war honour of 57 with 36 years of service whose insurance ends on 10 March and who applies on 1 April. The pension is a right under the honours law (čl. 3 item 15, čl. 13), so čl. 16 gives it from 1 May; the pension insurance law gives it from 11 March. Priority: the honours law is special for these persons (čl. 16 is of 2005), the pension insurance law is later (2018) and general, so the two rules point opposite ways. Main doubt: čl. 13 st. 1, in its words of 29/22 and 6/26, sends to the pension insurance law for the 'conditions and manner'; if that includes the day the right begins, čl. 106 applies as part of the special rule of čl. 13 and čl. 16 is left with the supplement. Čl. 17 st. 2 shows that the law's common rules do name the right of čl. 13 where they mean it. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2977"
+  },
+  {
+    "title": "Holder of a war honour who gained the early pension with false data and drew it for five years: must return at most the last three years (FBiH law on holders of war honours čl. 17 st. 5 with the law on the rights of veterans čl. 56 st. 3) vs must return the sum received (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 134 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 17 st. 5",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Lice kome je, prema ovom Zakonu, isplaćeno novčano primanje na koje nije imalo pravo, dužno je vratiti primljeni iznos pod uvjetima iz člana 56. Zakona o pravima branilaca i članova njihovih porodica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 56 st. 3",
+        "url": "https://web.archive.org/web/20220104162945id_/https://fmbi.gov.ba/wp-content/uploads/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf",
+        "quote": "dužno je da vrati novčano primanje najviše u iznosu primljenom za posljednje tri godine, računajući od posljednje isplate na koju nije imalo pravo"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 134 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Lice kome je na teret nosioca osiguranja izvršena isplata, na koju nije imalo pravo po zakonu, obavezno je da vrati nosiocu osiguranja primljeni iznos."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 13 st. 1",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Dobitnik ratnog priznanja ili odlikovanja iz člana 2. stav (1) ovog zakona stiče pravo na starosnu penziju"
+      }
+    ],
+    "explanation": "Who: the beneficiary, and the Federal pension institute that fixes the sum to be returned (pension law čl. 134 st. 2). Witness: a pension under čl. 13 obtained with a false record of service and paid for five years. The honours law limits the return to the last three years; the pension insurance law asks for all of it, and its limitation (čl. 136: five years from the year in which the institute learns of the payment) takes nothing away here. The same clash arises for a person in good faith who had no right to the pension at all: čl. 56 st. 1 asks for a return only on the grounds it lists. Priority: the honours law is special and earlier (čl. 17 of 2005), the pension insurance law general and later (2018), so the rules point opposite ways. Doubts: (1) 'novčano primanje prema ovom Zakonu' may mean only the supplement; against it, čl. 13 gives the pension as a right of this law and čl. 17 st. 2 treats it together with the supplement; (2) 'na način propisan' in čl. 13 may bring in čl. 134 as well; (3) 'na teret nosioca osiguranja': these pensions are financed from the budget (čl. 13 st. 2) but paid by the institute. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2978"
+  },
+  {
+    "title": "Family of a holder of a war honour whose income passes the limit for the child allowance only with the monthly supplement: the supplement does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs benefits under the rules on veterans' protection are counted in the income (FBiH law on support to families with children čl. 5 st. 3 item c, čl. 13 st. 1 item a)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 11 st. 2",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+        "article": "čl. 5 st. 3 tač. c",
+        "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+        "quote": "primanja po propisima o boračko-invalidskoj zaštiti i zaštiti civilnih žrtava rata"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+        "article": "čl. 13 st. 1 tač. a",
+        "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+        "quote": "ukupni mjesečni prihodi po članu porodice iz člana 5. ovoga zakona ne prelaze 40% (četrdeset posto) najniže plate u Federaciji utvrđene u skladu s odredbama Zakona o radu"
+      }
+    ],
+    "explanation": "Who: the social protection service that decides on the child allowance. Witness: a child of a killed holder of a war honour receives the supplement (honours law čl. 6 st. 2); without it the family's income per member is below 40 % of the lowest wage, with it above. The law on support to families counts the supplement and refuses the allowance; the honours law says that the supplement does not affect the other rights of the holder and the family. The honours law belongs to the rules on veterans' protection: its čl. 3 speaks of 'drugim propisima iz oblasti boračko-invalidske zaštite', and the control law 82/09 čl. 1 lists it there. Priority: the conditions cross (most families have no supplement; the supplement meets many other rights). The law of 2022 is later than that of 2005, which may settle the pair by date: the same question as in BIH-2819, to be decided first and alike. Doubts: (1) čl. 11 st. 2 protects rights of 'lica iz člana 2'; the allowance is the child's right (čl. 12 st. 1), so the witness is a child who is itself a family member of čl. 2 st. 2; (2) 'ne utječe' may be read as addressed to rights already held. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2979"
+  },
+  {
+    "title": "Federal pension institute that denies the ministry insight into a case of early retirement of a veteran: fined 500–5.000 KM (FBiH law on early retirement of veterans čl. 21 st. 1 item 7) vs 2.000–10.000 KM (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 139 st. 1 item b)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 139 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Novčanom kaznom od 2.000 KM do 10.000 KM kazniće se za prekršaj nosilac osiguranja ako"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 139 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Ministarstvima koje vrše nadzor nad primjenom zakona, onemogući uvid u upravno rješavanje, ne dostavi potrebne podatke, spise i obavještenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 21 st. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Novčanom kaznom od 500,00 KM do 5.000,00 KM bit će kažnjena za prekršaj ustanova, odnosno drugo pravno lice, ako"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 21 st. 1 tač. 7",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Federalnom ministarstvu rada i socijalne politike ili Komisiji koja vrši nadzor nad primjenom zakona onemogući uvid u upravno rješavanje, ne dostavi potrebne podatke, spise i obavještenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 22",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Na sva pitanja koja nisu regulirana ovim zakonom primjenjivat će se odredbe Zakona o PIO, ukoliko nisu u suprotnosti sa odredbama ovog zakona."
+      }
+    ],
+    "explanation": "Who: the misdemeanour court. Witness: the institute refuses the federal ministry of labour and social policy insight into its decisions on pensions under the early retirement law. Both laws describe this act in nearly the same words. A fine of 8.000 KM is allowed by the pension insurance law and above the ceiling of the other; 1.000 KM is allowed by the early retirement law and below the floor of the pension insurance law. The same holds for not following the ministry's instruction (item 8 vs item c), the administrative inspection (item 6 vs item a) and the responsible person (500–1.500 vs 500–2.000 KM). Both laws are of one body and the breached rule, giving the supervising ministry insight, is one, so this is one misdemeanour (docs/method/conflicts.md, 'Two fine ranges for one act'); if they are two, nothing collides. Priority: the early retirement law is special and its čl. 22 makes the pension insurance law subsidiary; the pension insurance law is later (2018 against 2013). The rules point opposite ways, as in BIH-1600. Main doubt: čl. 22 is written for exactly these two laws, so the pair may well be settled for the early retirement law; čl. 22 of an earlier law may, on the other side, be held not to bind the later one. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "id": "BIH-2980"
+  },
+  {
+    "title": "Old-age pension of a holder of a war honour at 35 years of service or at 55 with 15 years (FBiH law on holders of war honours čl. 13 st. 1) vs only at 65, or with 40 years of insurance (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 40, 4 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 13 st. 1",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "stiče pravo na starosnu penziju sa navršenih 35 godina penzijskog staža, bez obzira na godine života, odnosno pravo na starosnu penziju kada navrši 55 godina života i najmanje 15 godina penzijskog staža"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 40",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 4 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Prava iz penzijskog i invalidskog osiguranja ostvaruju se i koriste pod uslovima propisanim ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 129 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "prava ostvarenih na osnovu posebnih propisa o povoljnijem penzionisanju i to u iznosu propisanom svakim od posebnih propisa o povoljnijem penzionisanju"
+      }
+    ],
+    "explanation": "Lead of MH-1655. A holder of 57 with 20 years of service has the right under the one law and not yet under the other. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "rejected_reason": "The pension insurance law itself reckons with rights gained 'na osnovu posebnih propisa o povoljnijem penzionisanju' (čl. 129 st. 1 tač. a), so its own conditions do not reach a right the honours law gives; that is an exception to čl. 40, read with čl. 4 st. 2: BihLaw.Findings.Bih2981.not_genuine. This is an inference from čl. 129, not an express clause. The words 'pod uslovima i na način propisan' in čl. 13 cannot bring back the age and service of čl. 40, which would leave čl. 13 without effect; they concern the rest (the claim, the calculation, the payment). On the day the right begins: the separate candidate on čl. 16.",
+    "id": "BIH-2981",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2981",
+      "theorem": "BihLaw.Findings.Bih2981.not_genuine"
+    }
+  },
+  {
+    "title": "Rights under čl. 4 of the FBiH law on early retirement of veterans: under regular control by the ministries (čl. 23 st. 2) vs under the revision of the control law 82/09 (čl. 1 item d, čl. 7 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 23 st. 2",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Prava iz člana 4. ovog Zakona će biti predmet redovne kontrole u skladu sa članom 19. ovog Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o provođenju kontrole zakonitosti korištenja prava iz oblasti branilačko-invalidske zaštite",
+        "gazette": "Službene novine Federacije BiH 82/09, 11/10, 103/21",
+        "article": "čl. 7 st. 1",
+        "url": "https://web.archive.org/web/20220806195244id_/https://fmbi.gov.ba/wp-content/uploads/2020/05/zakon_o_provodjenju_kontrole.pdf",
+        "quote": "osnovno osiguranje i penzije pod povoljnijim uvjetima, podliježu reviziji u skladu sa ovim Zakonom"
+      }
+    ],
+    "explanation": "Lead of MH-1655. 29/22 took the rights of čl. 4 out of čl. 23 st. 1, which still sends those of čl. 3 to the revision. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision: a decision can be under regular control and be revised, and čl. 23 st. 2 does not exclude the revision. Prose, because there is no clash of conduct to encode. If st. 2 were read as excluding it, it would be the later (29/22 of 2022 against 103/21) and the special rule, and would prevail.",
+    "id": "BIH-2982"
+  },
+  {
+    "title": "Supplement of a holder of a war honour when the budget does not suffice: the last adjusted base shall not be lowered (FBiH law on holders of war honours čl. 5 st. 5) vs a coefficient shall be applied to the calculation and payment (čl. 14a)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 5 st. 5",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Posljednja usklađena osnovica iz stava (2) ovog člana neće se smanjivati."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 14a",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Za obračun i isplatu mjesečnog novčanog dodatka po ovom Zakonu, primjenjivat će se koeficijent u skladu sa zakonom o budžetima u Federaciji BiH."
+      }
+    ],
+    "explanation": "Lead of MH-1655; the same question as BIH-2818 for demobilised veterans. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "rejected_reason": "The two provisions act on different quantities: čl. 5 st. 5 on the base ('osnovica iz stava (2)', 730 KM as adjusted), čl. 14a on the calculation and payment of the supplement. The base stays while the coefficient lowers the sum paid, and both are met. The budgets law čl. 54 st. 2 and 3 keeps them apart too: the coefficient divides the planned money by the sum calculated on the base. BIH-2818 differs: there one phrase, 'iznos mjesečne novčane egzistencijalne naknade', stands in both provisions. Prose, because there is no clash of conduct to encode.",
+    "id": "BIH-2983"
+  },
+  {
+    "title": "Early pension of a veteran at the lowest amount when the budget does not suffice: may not be less than the lowest pension (FBiH law on early retirement of veterans čl. 6 st. 7) vs the payment coefficient is lowered (čl. 16 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 6 st. 7",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "iznos penzije nakon umanjenja ne može biti manji od iznosa najniže penzije isplaćene u decembru 2024. godine u Federaciji Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 5",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Upravni odbor Federalnog zavoda za penzijsko i invalidsko osiguranje će utvrditi isplatni koeficijent da bi se uklopili u raspoloživa finansijska sredstva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 7",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "iznos pojedinačnih penzija ne može biti manji od najniže penzije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 10 st. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Penzija obračunata u skladu sa ovim zakonom predstavlja zakonski iznos penzije (isplatni koeficijent 1)."
+      }
+    ],
+    "explanation": "Noted in MH-1682 while reading for the neighbouring leads. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "rejected_reason": "The law keeps two quantities apart: the pension determined ('zakonski iznos penzije', čl. 10 st. 1) and the share of it paid (the 'isplatni koeficijent'). Čl. 6 st. 7 sets a floor for the pension after the reduction for missing years, čl. 16 st. 5 lowers only the coefficient of payment, and čl. 16 st. 7 names the floor and the use of coefficients in one sentence. Prose, because there is no clash of conduct to encode.",
+    "id": "BIH-2984"
+  },
+  {
+    "title": "Supplement of a holder of a war honour who lives in the Federation: no body is named to issue the decision on the amount and to pay (FBiH law on holders of war honours čl. 11 st. 1)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 1",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Ovim Zakonom uređuju se: prava, uvjeti i postupak za ostvarivanje prava dobitnika ratnih priznanja i odlikovanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 11 st. 1",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "donosi i isplatu vrši Federalno ministarstvo za lica koja imaju prebivalište u Brčko Distriktu Bosne i Hercegovine i za lica sa prebivalištem u Republici Srpskoj, ukoliko nisu korisnici invalidnine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 10 st. 3",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "na osnovu čega se donosi rješenje o novčanom iznosu mjesečnog novčanog dodatka"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 19 st. 5",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako propisima iz st. 1 do 4 ovog člana nije određeno koji je organ uprave stvarno nadležan za rješavanje u određenoj upravnoj stvari, a to se ne može utvrditi ni po prirodi stvari, takva stvar spada u nadležnost organa uprave koji je nadležan za poslove uprave u Federaciji odnosno kantonu"
+      }
+    ],
+    "explanation": "Lead of MH-1655. Čl. 11 st. 1 names the federal ministry only for residents of Brčko and some of Republika Srpska. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "defect": {
+      "domain": "the procedure for gaining the rights of holders of war honours",
+      "domain_norm": 1,
+      "situation": "a holder who lives in the Federation, or in Republika Srpska and receives the disability benefit, after the ministry's decision under čl. 10 st. 3",
+      "searched": [
+        "honours law čl. 8, 10, 11, 12, 14, 15, 19",
+        "Zakon o upravnom postupku čl. 18, 19 (applied by čl. 12 st. 1)"
+      ],
+      "not_discretion": "tested and refused: a residual rule covers it, see rejected_reason"
+    },
+    "rejected_reason": "A residual rule covers the case. The honours law applies the ZUP where it is silent (čl. 12 st. 1), and ZUP čl. 19 st. 5 names the competent body where the special rules do not: by the nature of the matter, or else the body competent for administration. The drafting is poor (the sentence seems to have lost the words on the municipal service that takes the claim under čl. 8), but the situation has an outcome. A gap has no proof predicate, so no theorem.",
+    "id": "BIH-2985"
+  },
+  {
+    "title": "Parents of a married killed holder of a war honour without offspring: the supplement only if 'lica iz stava 2' cannot have it because they married (FBiH law on holders of war honours čl. 6 st. 4), but st. 2 is now about the holder's children",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 6 st. 4",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "ukoliko pravo na mjesečni novčani dodatak ne mogu ostvariti lica iz stava 2. ovog člana zbog stupanja u brak ili vanbračnu zajednicu, kao i u slučaju kada je brak prestao prije smrti poginulog, umrlog ili nestalog dobitnika ratnog priznanja ili odlikovanja, a iza kojeg nije ostalo potomstvo"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 6 st. 2",
+        "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+        "quote": "Djeca rođena u braku ili van braka, usvojenici i pastorčad poginulog, umrlog ili nestalog dobitnika ratnog priznanja ili odlikovanja imaju pravo na mjesečni novčani dodatak"
+      }
+    ],
+    "explanation": "Lead of MH-1655. 9/10 deleted the first paragraph of čl. 6 and moved the spouse from st. 2 to st. 1; st. 4, inserted by 61/06, kept its reference. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "lica iz stava 2. ovog člana",
+      "why_unsatisfiable": "claimed: a holder without offspring has no children of st. 2 who could marry; refuted in rejected_reason"
+    },
+    "rejected_reason": "Not a dead rule: its second case, a marriage that ended before the holder's death ('kao i u slučaju kada je brak prestao prije smrti'), does not depend on the reference and can occur, and even the first case has stepchildren of st. 2. The reference left behind by 9/10 is a mechanical error, which is not a finding. Its effect deserves the legislator's attention: read to the letter, the parents get nothing when the widow remarries, the very case 61/06 was written for. Prose: the living case is a plain alternative in the text.",
+    "id": "BIH-2986"
+  },
+  {
+    "title": "Appeal against a decision ending an early pension: to the Federal pension institute, which made the decision (FBiH law on early retirement of veterans čl. 12 st. 2) vs a right of appeal decided in the second instance (FBiH Zakon o upravnom postupku čl. 11 st. 1, 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 12 st. 2",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "Protiv rješenja iz stava (1) ovog člana može se podnijeti žalba Federalnom zavodu za penzijsko i invalidsko osiguranje u roku 15 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako nema organa uprave drugog stupnja, žalba protiv prvostepenog rješenja može se izjaviti samo kad je to zakonom predviđeno. Tim zakonom odredit će se i organ koji će rješavati po žalbi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 103 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "u drugom stepenu rješava direktor nosioca osiguranja"
+      }
+    ],
+    "explanation": "Lead of MH-1655. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision. The law provides the appeal and names the body, as ZUP čl. 11 st. 2 asks. Inside the institute the pension insurance law, applied by čl. 22 and čl. 14 st. 4, separates the instances: the competent service decides first (čl. 103 st. 1) and the director second (čl. 103 st. 3). That čl. 12 st. 3 gives the appeal no suspensive effect is allowed by ZUP čl. 228 st. 2, and the period of 15 days is that of ZUP čl. 227 st. 1. Prose, because there is no clash of conduct to encode.",
+    "id": "BIH-2987"
+  },
+  {
+    "title": "Half of an early pension of a veteran to be paid from the sub-account under čl. 126 of the pension insurance law (FBiH law on early retirement of veterans čl. 16 st. 1), while čl. 126 of the present law only refers contributions to another law",
+    "kind": "impossible_duty",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+        "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+        "article": "čl. 16 st. 1",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+        "quote": "isplata penzija će se finansirati u omjeru 50% iz sredstava podračuna na osnovu člana 126. Zakona o PIO"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 126",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Doprinosi, obveznici doprinosa, uplatioci doprinosa, osnovice i stope doprinosa, način obračuna i rokovi plaćanja, kao i druga pitanja koja se odnose na doprinose uređuju se posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 130 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije."
+      }
+    ],
+    "explanation": "Lead of MH-1655. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+    "found_in": "MH-1682",
+    "found_at": "2026-12-25",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "any pension under this law before the general conditions are met",
+      "why_impossible": "claimed: no sub-account under čl. 126 exists any more; not shown, see rejected_reason"
+    },
+    "rejected_reason": "Not shown to be impossible. The reference is to čl. 126 of the pension insurance law of 1998 (29/98 to 55/12), in force when 41/13 was adopted and repealed in 2018 (čl. 152); 6/26 deleted its gazette numbers from čl. 5 without touching čl. 16. That law is not in the corpus, so what the sub-account was cannot be read. The duty can still be met in substance: contributions are now revenue of the budget kept on a deposit account (čl. 124 st. 2), and nothing in the corpus forbids charging half of the pension to them. A stale reference is a mechanical error, not a finding. Prose, because the content of the repealed law is unknown.",
+    "id": "BIH-2988"
   }
 ]

@@ -1,0 +1,46 @@
+{
+  "title": "Half of an early pension of a veteran to be paid from the sub-account under čl. 126 of the pension insurance law (FBiH law on early retirement of veterans čl. 16 st. 1), while čl. 126 of the present law only refers contributions to another law",
+  "kind": "impossible_duty",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 16 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "isplata penzija će se finansirati u omjeru 50% iz sredstava podračuna na osnovu člana 126. Zakona o PIO"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 126",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Doprinosi, obveznici doprinosa, uplatioci doprinosa, osnovice i stope doprinosa, način obračuna i rokovi plaćanja, kao i druga pitanja koja se odnose na doprinose uređuju se posebnim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 130 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije."
+    }
+  ],
+  "explanation": "Lead of MH-1655. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "any pension under this law before the general conditions are met",
+    "why_impossible": "claimed: no sub-account under čl. 126 exists any more; not shown, see rejected_reason"
+  },
+  "rejected_reason": "Not shown to be impossible. The reference is to čl. 126 of the pension insurance law of 1998 (29/98 to 55/12), in force when 41/13 was adopted and repealed in 2018 (čl. 152); 6/26 deleted its gazette numbers from čl. 5 without touching čl. 16. That law is not in the corpus, so what the sub-account was cannot be read. The duty can still be met in substance: contributions are now revenue of the budget kept on a deposit account (čl. 124 st. 2), and nothing in the corpus forbids charging half of the pension to them. A stale reference is a mechanical error, not a finding. Prose, because the content of the repealed law is unknown.",
+  "id": "BIH-2988"
+}

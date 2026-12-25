@@ -1,0 +1,41 @@
+{
+  "title": "Member of the HOS in the FBiH law on early retirement of veterans: among the armed forces of the Republic of BiH (čl. 1) vs not among them (čl. 4 item 3)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "bivših pripadnika Oružanih snaga Republike Bosne i Hercegovine (ARBiH, HVO, HOS, MUP-a RBiH i Odjela za unutarnje poslove/MUP-a HZHB)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata",
+      "gazette": "Službene novine Federacije BiH 41/13, 90/17, 29/22, 6/26",
+      "article": "čl. 4 st. 1 tač. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p/Zakon%20o%20povoljnijem%20penzionisanju.pdf",
+      "quote": "Pripadnici Oružanih snaga Republike Bosne i Hercegovine (ARBiH, HVO, MUP-a RBiH i HZHB) (u daljnjem tekstu: OSRBIH)"
+    }
+  ],
+  "explanation": "Who: a veteran whose recognised three years of defence include service in the HOS. Čl. 1 lists the HOS among the armed forces whose former members the law covers; čl. 4 item 3, in the words 6/26 repeated, lists the same armed forces without it and gives the early pension to their members. Practical effect is small: most HOS units passed into the Army or the HVO in 1992. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "Oružanih snaga Republike Bosne i Hercegovine",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A member of the HOS belongs to the armed forces by the list of čl. 1 and does not by the list of čl. 4 item 3; no meaning of the term satisfies both.",
+    "reading": "Each bracket is read as the full list of what the term means in this act. On the other reading the bracket of čl. 4 item 3 only picks some of the armed forces for this right, and there is no defect; for the first reading speak the short form 'u daljnjem tekstu: OSRBIH' attached to it and its use for the whole term."
+  },
+  "id": "BIH-2976"
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Old-age pension of a holder of a war honour at 35 years of service or at 55 with 15 years (FBiH law on holders of war honours čl. 13 st. 1) vs only at 65, or with 40 years of insurance (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 40, 4 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 13 st. 1",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "stiče pravo na starosnu penziju sa navršenih 35 godina penzijskog staža, bez obzira na godine života, odnosno pravo na starosnu penziju kada navrši 55 godina života i najmanje 15 godina penzijskog staža"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 40",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 4 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Prava iz penzijskog i invalidskog osiguranja ostvaruju se i koriste pod uslovima propisanim ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 129 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "prava ostvarenih na osnovu posebnih propisa o povoljnijem penzionisanju i to u iznosu propisanom svakim od posebnih propisa o povoljnijem penzionisanju"
+    }
+  ],
+  "explanation": "Lead of MH-1655. A holder of 57 with 20 years of service has the right under the one law and not yet under the other. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "rejected_reason": "The pension insurance law itself reckons with rights gained 'na osnovu posebnih propisa o povoljnijem penzionisanju' (čl. 129 st. 1 tač. a), so its own conditions do not reach a right the honours law gives; that is an exception to čl. 40, read with čl. 4 st. 2: BihLaw.Findings.Bih2981.not_genuine. This is an inference from čl. 129, not an express clause. The words 'pod uslovima i na način propisan' in čl. 13 cannot bring back the age and service of čl. 40, which would leave čl. 13 without effect; they concern the rest (the claim, the calculation, the payment). On the day the right begins: the separate candidate on čl. 16.",
+  "id": "BIH-2981",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2981",
+    "theorem": "BihLaw.Findings.Bih2981.not_genuine"
+  }
+}

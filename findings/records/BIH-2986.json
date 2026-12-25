@@ -1,0 +1,37 @@
+{
+  "title": "Parents of a married killed holder of a war honour without offspring: the supplement only if 'lica iz stava 2' cannot have it because they married (FBiH law on holders of war honours čl. 6 st. 4), but st. 2 is now about the holder's children",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 6 st. 4",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "ukoliko pravo na mjesečni novčani dodatak ne mogu ostvariti lica iz stava 2. ovog člana zbog stupanja u brak ili vanbračnu zajednicu, kao i u slučaju kada je brak prestao prije smrti poginulog, umrlog ili nestalog dobitnika ratnog priznanja ili odlikovanja, a iza kojeg nije ostalo potomstvo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posebnim pravima dobitnika ratnih priznanja i odlikovanja i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 70/05, 61/06, 9/10, 90/17, 29/22, 60/24, 6/26",
+      "article": "čl. 6 st. 2",
+      "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
+      "quote": "Djeca rođena u braku ili van braka, usvojenici i pastorčad poginulog, umrlog ili nestalog dobitnika ratnog priznanja ili odlikovanja imaju pravo na mjesečni novčani dodatak"
+    }
+  ],
+  "explanation": "Lead of MH-1655. 9/10 deleted the first paragraph of čl. 6 and moved the spouse from st. 2 to st. 1; st. 4, inserted by 61/06, kept its reference. Text: consolidated by the project from the published laws and amendments, not an official consolidated text. Record: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "found_in": "MH-1682",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "lica iz stava 2. ovog člana",
+    "why_unsatisfiable": "claimed: a holder without offspring has no children of st. 2 who could marry; refuted in rejected_reason"
+  },
+  "rejected_reason": "Not a dead rule: its second case, a marriage that ended before the holder's death ('kao i u slučaju kada je brak prestao prije smrti'), does not depend on the reference and can occur, and even the first case has stepchildren of st. 2. The reference left behind by 9/10 is a mechanical error, which is not a finding. Its effect deserves the legislator's attention: read to the letter, the parents get nothing when the widow remarries, the very case 61/06 was written for. Prose: the living case is a plain alternative in the text.",
+  "id": "BIH-2986"
+}
