@@ -3,7 +3,7 @@
   "title": "Change the beneficiary learns of only later: must be reported within 15 days from the day it occurred (FBiH law 14/09 on social protection čl. 24 st. 2)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -50,5 +50,10 @@
   },
   "explanation": "Who: a beneficiary whose right depends on facts about other people. The duty covers 'svaku promjenu' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The law itself reckons with changes the beneficiary does not know of: čl. 25 item 2 asks for repayment only if the person 'znalo je ili moralo znati za te promjene'. The Kanton Sarajevo law, čl. 13a st. 1, sets the same 15 days 'od dana nastale promjene, odnosno saznanja o nastaloj promjeni', which avoids the defect. Same wording as here, not recorded apart: 13/25 čl. 42 and 60/23 čl. 45. Doubts for the certify session: (1) a duty to report may be read as presupposing knowledge, so that it does not govern the unknown change; then the duty is possible and the finding is to be rejected; (2) that a report needs knowledge of the change is a fact of the world, shown in the text only by čl. 25 item 2. Effect: small; no repayment follows (čl. 25), and a misdemeanour needs fault (Zakon o prekršajima čl. 2 st. 2 and 3). The fine of čl. 98a names čl. 24 'ovog Zakona', which fits this article; čl. 24 of the law of 1999 is on medical commissions. Compare BIH-1993. Text: gazette pages of 14/09 (documentation/leads/mh-1569-own-provisions-14-09.md).",
   "found_in": "MH-1569",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-1575): BihLaw.Findings.Bih2140.not_defect (¬ ImpossibleDuty), on the reading that a duty to report a change presupposes that the beneficiary knew or had to know of it while the 15 days ran. To report is to pass on what one knows, and the law attaches repayment for the omission only to a person who 'znalo je ili moralo znati za te promjene' (čl. 25 item 2). The literal words 'svaku promjenu' also cover the unknown change, and čl. 25 item 2 can be read as counting it as unreported; but even then no provision makes the report impossible, only the person's lack of knowledge does. BIH-1993 differs: there the prescribed form must hold a finding that does not exist yet. BIH-0931 was rejected on the same ground: lack of knowledge is not lack of a lawful way to comply. The duty is impossible only if it governs unknown changes and knowledge is added as a condition of compliance (impossible_if_unknown_governed). The wording remains poorer than that of the Kanton Sarajevo law (čl. 13a st. 1: 'odnosno saznanja o nastaloj promjeni'). The same holds for 13/25 čl. 42 and 60/23 čl. 45, which count the 15 days in the same way.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2140",
+    "theorem": "BihLaw.Findings.Bih2140.not_defect"
+  }
 }
