@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2971",
+  "title": "Parent who urges their 15-year-old to fight in public: at most 400 KM for inciting to a fight (Kanton 10 Zakon o javnom redu i miru čl. 5 st. 1) vs up to 800 KM for encouraging a minor to commit an offence (čl. 31 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "Tko na javnom mjestu govorom ili na drugi način potiče na tučnjavu ili vršenje nasilja, kaznit će se novčanom kaznom u iznosu od 200,00 KM do 400,00 KM."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403185344id_/https://www.mupk10.gov.ba/public/zakonski_propisi/narodne-novine-7.pdf%20Ispravak%20tiskarske%20gre%C5%A1ke%20Zakon%20o%20ojavnom%20redu%20i%20miru%20HB%C5%BD.pdf",
+      "article": "čl. 31 st. 3",
+      "quote": "Roditelj, usvojitelj ili staratelj koji potiče maloljetnika ili štićenika na vršenje prekršaja propisanog ovim Zakonom, kaznit će se novčanom kaznom u iznosu od 400,00 KM do 800,00 KM."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 5 st. 2",
+      "quote": "Tko na javnom mjestu drugog udari ili vrši nasilje nad drugim ili sudjeluje u tučnjavi, kaznit će se novčanom kaznom u iznosu od 300,00 KM do 500,00 KM."
+    }
+  ],
+  "explanation": "Who: a parent or guardian. Witness: at a playground a parent shouts at a son of 15 to hit another boy, and the court fines the parent 700 KM. Čl. 31 st. 3 allows that, since taking part in a fight is an offence of this act (čl. 5 st. 2); čl. 5 st. 1 allows at most 400 KM for the same urging. The ranges meet at 400 KM only. Neither provision is narrower: čl. 5 st. 1 covers everyone who urges anyone, čl. 31 st. 3 covers every offence of the act and places that are not public, so lex specialis does not decide. The son is over 14, so that he can commit a misdemeanour (FBiH Zakon o prekršajima čl. 40 st. 2). Where the urging is done in a group or against a child, čl. 5 st. 3 gives 400 to 800 KM and nothing collides; the other boy is therefore taken to be older than a child. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same parent, the same urging ('potiče' in both), the same fight. Second objection: čl. 31 may protect the minor and čl. 5 public order. Shape of BIH-2901. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
+  "found_in": "MH-1681",
+  "found_at": "2026-12-25"
+}

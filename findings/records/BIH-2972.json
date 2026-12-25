@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2972",
+  "title": "Person who threatens someone's life with a gun in public: at most 1.000 KM for a threat (SBK Zakon o prekršajima protiv javnog reda i mira čl. 8 tač. ć, čl. 9 tač. b) vs up to 1.500 KM for unauthorised use of a weapon (čl. 8 tač. nj with čl. 4 tač. c, čl. 9 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 8 st. 1",
+      "quote": "tko ugrožava sigurnost ili izaziva osjećaj ugroženosti druge osobe prijetnjom da će napasti na njezin život ili tijelo"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 9 tač. b",
+      "quote": "od 200,00 KM do 1.000,00 KM kaznit će se počinitelj prekršaja za učinjeni prekršaj iz članka 8. točka c), ć), č), d), dž), e), g), h), n), p), š), u) i ž)"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 8 tač. nj",
+      "quote": "tko neovlašteno uporabi oružje kojim može ugroziti sigurnost ljudi ili imovine ili izazove osjećaj uznemirenosti ili negodovanja građana"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 4 tač. c",
+      "quote": "„Neovlaštena uporaba oružja“ je ispaljivanje hitaca iz oružja, prijetnja oružjem, rukovanje oružjem ili pokazivanje oružja na javnom mjestu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 9 tač. c",
+      "quote": "od 300,00 KM do 1.500,00 KM kaznit će se počinitelj prekršaja za učinjeni prekršaj iz članka 8. točka b), đ), f), k), l), lj), nj), r), s) i t)"
+    }
+  ],
+  "explanation": "Who: a person who threatens another with a weapon. Witness: in a street someone points a gun at a neighbour and says they will shoot; the court fines them 1.300 KM. Tač. nj allows that, because the act's definition of unauthorised use names 'prijetnja oružjem'; for the threat tač. ć allows at most 1.000 KM. The minimum fines differ too (200 and 300 KM). Taken whole, neither item is narrower: tač. ć also covers threats without a weapon and outside public places, tač. nj also firing, handling and showing a weapon, so lex specialis does not decide. Doubt: compared limb by limb, a threat with a weapon is nearly always a threat to life or body, and then tač. nj is the special item and the pair is settled for the higher fine; the certifying session decides this first. One act, so lex posterior is not used. Main objection: two misdemeanours, each with its own fine (FBiH Zakon o prekršajima čl. 24), and then nothing collides. The conflict rests on reading them as one, described twice (docs/method/conflicts.md, 'Two fine ranges for one act'): the same person, the same threat, the same fear. Second objection: tač. nj may protect everyone's safety and tač. ć the person threatened. A serious threat to life is also an offence (Krivični zakon FBiH čl. 183), with its own proceedings. The canton's weapons law (12/14) bans the use of weapons in public (čl. 34 st. 2) and lays down no fine for it. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. Text: 3/10, one version from the Ministry's file; no amendment found, the issues of 2010 to 2012 were not searched. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
+  "found_in": "MH-1681",
+  "found_at": "2026-12-25"
+}

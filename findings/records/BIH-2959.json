@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2959",
+  "title": "Parent whose child under 14 quarrels loudly in public for want of supervision: fined 300–600 KM (Kanton 10 Zakon o javnom redu i miru čl. 31 st. 2) vs punished as if they had committed the offence themselves, that is 100–300 KM (FBiH Zakon o prekršajima čl. 40 st. 7 with Kanton 10 čl. 4 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403185344id_/https://www.mupk10.gov.ba/public/zakonski_propisi/narodne-novine-7.pdf%20Ispravak%20tiskarske%20gre%C5%A1ke%20Zakon%20o%20ojavnom%20redu%20i%20miru%20HB%C5%BD.pdf",
+      "article": "čl. 31 st. 2",
+      "quote": "Roditelj, usvojitelj ili staratelj maloljetnika ili štićenika koji je učinio prekršaj protiv javnog reda i mira propisan ovim Zakonom, ako je izvršenje prekršaja posljedica propuštanja dužnog staranja o maloljetniku ili štićeniku, a u mogućnosti je da takvo staranje obavlja, kaznit će se novčanom kaznom u iznosu od 300,00 KM do 600,00 KM."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 4 st. 1",
+      "quote": "kaznit će se novčanom kaznom u iznosu od 100,00 KM do 300,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 40 st. 7",
+      "quote": "Kada je maloljetnik koji nije navršio 14 godina počinio prekršaj zbog propuštanja dužnog nadzora roditelja, usvojitelja, odnosno staratelja, a ove osobe su bile u mogućnosti da takav nadzor vrše, roditelj, usvojitelj ili staratelj maloljetnika bit će kažnjen za prekršaj kao da ga je sam učinio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 113 st. 2",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park; the parent is fined 500 KM. The cantonal law allows that; under the federal law the parent's range is that of the quarrel, at most 300 KM. The ranges meet at 300 KM only. It also turns the other way: where the child plays far too loud music in public (čl. 8 st. 3, 500 to 1.000 KM), the canton caps the parent at 600 KM. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798, BIH-2891, BIH-2892. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
+  "found_in": "MH-1681",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,203 @@
+{
+ "issue": "MH-1681",
+ "kind": "sweep",
+ "title": "Find candidates: public order laws of Srednjobosanski, Hercegovačko-neretvanski kanton and Kanton 10, within themselves and against the FBiH misdemeanour law and Krivični zakon",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira",
+   "fingerprint": "a453d51d7c2b45e32adbd290b498659398ab5859ca5ce922314e4765057a436b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "732831a008763af2475232589d793a933e81df2fe0d3c25fbf89849f5ce15852",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "7f509a668eb65bf587b922292d1fe35d50bce6300ae2e24d610b0c52ef96332a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "The three acts read whole, each within itself, against the FBiH misdemeanour law, the KZ offences for the same conduct, the weapons law of the same canton (weapons in public), and the FBiH rules on appeals and noise and the state rules on video surveillance. Dropped pairs with reasons in the leads file. Not searched: K10 čl. 47 against the milder-law rule of the human rights treaties, and working hours against the FBiH catering law; neither is in corpus/.",
+    "findings": [
+     "BIH-2957",
+     "BIH-2958",
+     "BIH-2959",
+     "BIH-2960",
+     "BIH-2961",
+     "BIH-2962",
+     "BIH-2963",
+     "BIH-2964",
+     "BIH-2965",
+     "BIH-2966",
+     "BIH-2967",
+     "BIH-2968",
+     "BIH-2969",
+     "BIH-2970",
+     "BIH-2971",
+     "BIH-2972"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Who is fined for which item is finite, but the pairs turn on facts of the act (public place, kind of noise, weapon in a fight) and the limits stand in another act. No finite type was written. Not searched by the tool; read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK čl. 8 p), 9–12",
+     "HNK čl. 5–8, 11, 12",
+     "K10 čl. 4–35, 37, 38, 43, 44"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Ranges of fines and durations of bans bound the sanction itself; their limits stand in another act, where a schedule takes one act. triage.py names two eligible groups (SBK čl. 9, HNK čl. 7 and 8, amounts): both are such ranges, with no amount as a condition. The single ages and the hours have no second threshold to meet. Not searched by the tool; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Every condition and in-text reference read. The fines for not acting on rules addressed to the municipal council (HNK čl. 7, K10 čl. 38) still reach the authorised organisation and owners; the bans for offences no legal person is fined for (SBK čl. 12) reach owners and managers.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "The duties with time limits: report of an event (72 hours, eight and seven days), service of a ban (24, 48, 48 hours), three days to decide on contributions and appeals (K10 čl. 41), alignment of municipal decisions (three months). None is impossible.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 3, 4",
+     "HNK čl. 3, 17",
+     "K10 čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "definitions.py: 19 definitions, no two of one term within an act. One circle, 'Službeno lice' in HNK čl. 3 f): harmless, its second sentence only adds other officials. The definitions of K10 čl. 2 the script does not find were read by hand: one each.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru corpus/canton-10/zakon-o-javnom-redu-i-miru"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 1–4, 6–20",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "The subjects named in čl. 1 of each act read against the articles. Appeals and durations left out are supplied by the FBiH laws on administrative procedure and misdemeanours, except the appeal below."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "SBK čl. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "Who decides the appeal when the Ministry itself bans an event (st. 3, 7, 8). ZUP leaves it to cantonal law, and the canton's law on administration is not in corpus/.",
+    "issue": "MH-2058"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK čl. 19, 20",
+     "HNK čl. 18, 19",
+     "K10 čl. 47–49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "SBK and HNK: one version each. K10: the correction 7/23 prints three articles anew. The earlier laws ended; K10 čl. 47 keeps the law of 2007 for earlier misdemeanours, so the two never govern one act. All three govern today beside the FBiH misdemeanour law of 2014. The K10 weapons law of 2026 is later and prevails on weapons in public.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK čl. 1–20 (all)",
+     "HNK čl. 1–19 (all)",
+     "K10 čl. 1–49 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1681-public-order-sbk-hnk-k10.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}
