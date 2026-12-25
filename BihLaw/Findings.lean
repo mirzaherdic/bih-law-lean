@@ -1917,10 +1917,13 @@ import BihLaw.Findings.Bih1615CrossCheck
 import BihLaw.Findings.Bih1616
 import BihLaw.Findings.Bih1617
 import BihLaw.Findings.Bih1625
+import BihLaw.Findings.Bih1625CrossCheck
 import BihLaw.Findings.Bih1626
+import BihLaw.Findings.Bih1626CrossCheck
 import BihLaw.Findings.Bih1627
 import BihLaw.Findings.Bih1627CrossCheck
 import BihLaw.Findings.Bih1628
+import BihLaw.Findings.Bih1628CrossCheck
 import BihLaw.Findings.Bih1629
 import BihLaw.Findings.Bih1629CrossCheck
 import BihLaw.Findings.Bih1630
