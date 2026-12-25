@@ -349,4 +349,4 @@ Acts: `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom`
 - **Conditions of the child allowance** (čl. 13 st. 1): one `permission` listing them all and a `definition` per item. Grounds on which a right ends (čl. 16, 21) are one
   `definition` per item. Fined acts (čl. 43, 44) are `prohibition` with the fine.
 - **Value keys**: `percent` / `percent_max` (of the lowest pay in the Federation, 'najniža plata'), `divisor`, `count_items`, `applies_after_months`.
-- **Leads, not findings**: `documentation/leads/mh-1537-family-support.md`.
+- **Searched in MH-1539** (`documentation/leads/mh-1539-family-support.md`): BIH-2506 to BIH-2509; the other leads of `mh-1537-family-support.md` were dismissed there.

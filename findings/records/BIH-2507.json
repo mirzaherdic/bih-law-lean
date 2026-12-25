@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2507",
+  "status": "candidate",
+  "found_in": "MH-1539",
+  "found_at": "2026-12-25",
+  "title": "Municipal social protection service that denies a family its rights: the 'nadležni prvostepeni organ' is fined 2.000–15.000 KM (FBiH law on support to families with children čl. 43 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 43 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Novčanom kaznom od 2.000,00 do 15.000,00 KM kaznit će se nadležni prvostepeni organ ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 43 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "korisniku, protivno odredbama ovoga zakona, uskrati ili ograniči prava koja mu pripadaju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 22 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "u prvom stepenu odlučuje nadležni centar za socijalni rad, odnosno opštinska služba socijalne zaštite prema mjestu prebivališta djeteta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 2 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršaj mogu počiniti fizička i pravna lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "The first-instance body is a centre for social work or, where the municipality has none, its social protection service (čl. 22 st. 1 and 2). Čl. 43 st. 1 fines that body, and st. 2 separately its responsible person. Only natural and legal persons can commit a misdemeanour (čl. 2 st. 6); a municipal service is a part of the municipality, and the legal person is the municipality (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10). Witness: a municipal service refuses the child allowance to a child who meets the conditions: the family support law says the body shall be fined, the misdemeanour law that it cannot be. A centre for social work that is a legal person of its own can be fined, so nothing collides there, and the fine of the responsible person (st. 2) is not affected (čl. 6 st. 2 of the misdemeanour law). Priority: the law on family support is later (2022) and special for its field, while čl. 113 st. 2 of the misdemeanour law says that law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113': a federal law later than 63/14). Same shape as BIH-1512 and BIH-2138 (cantonal laws). Doubts: (1) čl. 43 fines the 'organ', not the municipality; read strictly, a service without legal personality is no possible offender at all, and the defect is that the rule cannot be applied to it rather than a clash with čl. 10; (2) the service might be read as outside čl. 43 for that reason, which its words ('nadležni prvostepeni organ') do not suggest. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md)."
+}

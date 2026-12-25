@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1539 · FBiH law on material support to families with children (52/22, 58/24) searched within itself and against the inspections, misdemeanour, administrative procedure and family laws: 4 candidates (BIH-2506 to 2509); the other leads of MH-1537 dismissed with reasons
 - 2026-12-25 · MH-1861 · Norms of the budget execution laws of the Bosansko-podrinjski kanton for 2024 to 2026 complete (758 new); compared with the FBiH budgets, debt and courts laws; 7 candidates (BIH-2499 to 2505)
 - 2026-12-25 · MH-1541 · Cross-check: BIH-1747, BIH-1749 and BIH-1750 certified; the law on the contribution system (42/09), now in the corpus, confirms who keeps the record in BIH-1750
 - 2026-12-25 · MH-1540 · Cross-check: BIH-1717 and BIH-1718 (statements of intent as proof of an institute's researchers, Unsko-sanski and Zeničko-dobojski kanton) certified; the transitional exceptions added to both first modules

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2506",
+  "status": "candidate",
+  "found_in": "MH-1539",
+  "found_at": "2026-12-25",
+  "title": "Social protection inspector who finds a misdemeanour for which the minimum fine is enough: must file a request to start misdemeanour proceedings (FBiH law on support to families with children čl. 41 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 41 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Ako nadležni federalni ili kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog, odnosno prijavu za pokretanje krivičnoa postupka"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 53 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 3 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "nadležni inspekcijski organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Situation: a cantonal inspector sees during an inspection that a centre for social work does not keep the prescribed records (čl. 43 st. 1 tač. d, 2.000 to 15.000 KM) and decides that the minimum fine is enough. The conditions of a misdemeanour order are met (observed in an inspection, čl. 54 st. 1; minimum fine, st. 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 41 st. 1 obliges the same inspector to file the request within 15 days of the end of the inspection and names no order. Priority: the law on family support is later (2022) and special for its field, while čl. 113 st. 2 of the misdemeanour law says that law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113': a federal law later than 63/14). Same shape as BIH-2395 (a cantonal law). Doubts: (1) čl. 41 st. 1 may only mean that proceedings must be started, in the form the procedural law gives; its words name the request; (2) čl. 37 and 39 keep the inspectors' powers under the Zakon o inspekcijama, which include the misdemeanour order (its čl. 62 st. 1 tač. 16); that may be read as leaving the order open beside čl. 41; (3) the inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen; (4) čl. 41 speaks of suspicion, čl. 54 of an established misdemeanour: the witness has both. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md)."
+}

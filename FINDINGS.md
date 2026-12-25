@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **840** (cross-checked: **840**) · Candidates: **834** · Rejected: **566**
+Certified: **840** (cross-checked: **840**) · Candidates: **838** · Rejected: **566**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -23565,6 +23565,46 @@ Witness: in 2026 the Government of the canton, on the proposal of the Ministry o
 - **Canton Bosansko-podrinjski**, Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu, čl. 82 (Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26) [source](https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf)
   > У случају да су одредбе других закона и прописа у супротности са овим Законом, примјењиваће се овај Закон.
 
+### BIH-2507 · Municipal social protection service that denies a family its rights: the 'nadležni prvostepeni organ' is fined 2.000–15.000 KM (FBiH law on support to families with children čl. 43 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+The first-instance body is a centre for social work or, where the municipality has none, its social protection service (čl. 22 st. 1 and 2). Čl. 43 st. 1 fines that body, and st. 2 separately its responsible person. Only natural and legal persons can commit a misdemeanour (čl. 2 st. 6); a municipal service is a part of the municipality, and the legal person is the municipality (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10). Witness: a municipal service refuses the child allowance to a child who meets the conditions: the family support law says the body shall be fined, the misdemeanour law that it cannot be. A centre for social work that is a legal person of its own can be fined, so nothing collides there, and the fine of the responsible person (st. 2) is not affected (čl. 6 st. 2 of the misdemeanour law). Priority: the law on family support is later (2022) and special for its field, while čl. 113 st. 2 of the misdemeanour law says that law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113': a federal law later than 63/14). Same shape as BIH-1512 and BIH-2138 (cantonal laws). Doubts: (1) čl. 43 fines the 'organ', not the municipality; read strictly, a service without legal personality is no possible offender at all, and the defect is that the rule cannot be applied to it rather than a clash with čl. 10; (2) the service might be read as outside čl. 43 for that reason, which its words ('nadležni prvostepeni organ') do not suggest. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md).
+
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 43 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Novčanom kaznom od 2.000,00 do 15.000,00 KM kaznit će se nadležni prvostepeni organ ako:
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 43 st. 1 tač. b (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > korisniku, protivno odredbama ovoga zakona, uskrati ili ograniči prava koja mu pripadaju
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 22 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > u prvom stepenu odlučuje nadležni centar za socijalni rad, odnosno opštinska služba socijalne zaštite prema mjestu prebivališta djeteta
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2509 · Fine for not charging in 'Dječja nedjelja' the amount 'utvrđen odlukom Vlade Federacije u skladu s članom 33.' (FBiH law on support to families with children čl. 44 st. 1): čl. 33 sets the amounts itself and provides for no decision of the Government
+
+Severity: medium · Kind: dead rule · Scope: intra act
+
+Who: a carrier, cinema or shop, a legal person, that does not add the 1 % of čl. 33 in October. Čl. 44 fines not charging an amount set by a decision of the Government in accordance with čl. 33. Čl. 33 st. 1 sets the amounts; the way of charging is for the cantonal finance minister (čl. 34), the use of the money for the cantonal minister for child protection (čl. 35). The Government of the Federation is mentioned nowhere else in the Law. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the missing element cannot be read out of the item against the accused. The words stood so in 52/22 as published; 58/24 did not touch them. Doubts: (1) 'utvrđen odlukom Vlade' may be read as a slip that adds nothing, with 'u skladu s članom 33' naming the amount; then the fine applies, but only for the first week of October, while čl. 33 has the amounts charged the whole month (a difference in reach, not a conflict); (2) a Government that adopted such a decision without a basis in čl. 33 would give the item a case on its words alone; none was looked for in the gazette. Compare BIH-1632. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md).
+
+- Condition no situation meets: novčani iznos utvrđen odlukom Vlade Federacije u skladu s članom 33. ovoga zakona
+- in: Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 44 st. 1
+- Why: čl. 33 st. 1 fixes the amounts itself (1 % on tickets, parcels and recordings) and gives the Government nothing to decide; no provision of the Law provides for such a decision, so no amount can be one set by a decision of the Government in accordance with čl. 33
+
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 44 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Novčanom kaznom od 10.000,00 do 15.000,00 KM kaznit će se za prekršaj pravno lice ako za vrijeme "Dječje nedjelje" ne naplaćuje novčani iznos utvrđen odlukom Vlade Federacije u skladu s članom 33. ovoga zakona.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 33 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Za "Dječju nedjelju" tokom cijelog mjeseca oktobra naplaćivat će se novčani iznosi u visini od:
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 34 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Način naplate i evidentiranja novčanih iznosa iz člana 33. ovoga zakona utvrdit će kantonalni ministar nadležan za finansije
+- **Federation of BiH**, Zakon o prekršajima, čl. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -28047,6 +28087,44 @@ The same shape as BIH-1536 (certified; the 2026 law of Zapadnohercegovački kant
   > Ovaj Zakon stupa na snagu danom objavljivanja u “Službenim novinama Bosansko-podrinjskog kantona Goražde”.
 - **Canton Bosansko-podrinjski**, Zakon o izvršenju Proračuna Bosansko-podrinjskog kantona Goražde za 2024. godinu, čl. 4 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 16/23) [source](https://bpkg.gov.ba/media/images/2024/01/Broj-16.pdf)
   > Proračun se odnosi i važi za fiskalnu 2024. godinu
+
+### BIH-2506 · Social protection inspector who finds a misdemeanour for which the minimum fine is enough: must file a request to start misdemeanour proceedings (FBiH law on support to families with children čl. 41 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+Situation: a cantonal inspector sees during an inspection that a centre for social work does not keep the prescribed records (čl. 43 st. 1 tač. d, 2.000 to 15.000 KM) and decides that the minimum fine is enough. The conditions of a misdemeanour order are met (observed in an inspection, čl. 54 st. 1; minimum fine, st. 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 41 st. 1 obliges the same inspector to file the request within 15 days of the end of the inspection and names no order. Priority: the law on family support is later (2022) and special for its field, while čl. 113 st. 2 of the misdemeanour law says that law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113': a federal law later than 63/14). Same shape as BIH-2395 (a cantonal law). Doubts: (1) čl. 41 st. 1 may only mean that proceedings must be started, in the form the procedural law gives; its words name the request; (2) čl. 37 and 39 keep the inspectors' powers under the Zakon o inspekcijama, which include the misdemeanour order (its čl. 62 st. 1 tač. 16); that may be read as leaving the order open beside čl. 41; (3) the inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen; (4) čl. 41 speaks of suspicion, čl. 54 of an established misdemeanour: the witness has both. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md).
+
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 41 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Ako nadležni federalni ili kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog, odnosno prijavu za pokretanje krivičnoa postupka
+- **Federation of BiH**, Zakon o prekršajima, čl. 53 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu
+- **Federation of BiH**, Zakon o prekršajima, čl. 3 st. 1 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > nadležni inspekcijski organi
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2508 · Child allowance ends if the legal representative did not deliver proof 'u propisanom roku' (FBiH law on support to families with children čl. 16 tač. d): 58/24 removed the yearly renewal and its time limit from čl. 15, and none is left
+
+Severity: low · Kind: dead rule · Scope: amendment
+
+As published in 52/22, čl. 15 let the right last at most 12 months; the representative had to renew the application in the month before it ended (st. 3), and without application and proof in that time the right ended (st. 4). Čl. 16 tač. d restated that. 58/24 čl. 6 replaced čl. 15: the right lasts while the conditions hold and the authority checks them at least once a year of its own motion. 58/24 čl. 7 changed čl. 16 but left tač. d. The words of 52/22 were read again in the register's copy (Wayback snapshot of 28. 1. 2023); corpus/ holds the present text and the change in its notes. The only other time limit for the representative, 15 days for reporting a change (čl. 25), is not one for proof of continued conditions. Doubts: (1) a time limit the authority sets in its check may be meant; but 'propisan' is one set by a regulation, and a set one is 'određen'; (2) the Pravilnik on the documents for the child allowance (69/22), made for the first text, was not read (not in corpus/) and may set one; čl. 48 gives no power to prescribe a time limit after which the right ends. Its ingestion is filed as an issue; decide this finding after it if it can be had. Compare BIH-1780. Effect: an authority that still ends allowances on tač. d takes away a right that lasts by čl. 15 st. 2. Found in MH-1539 (documentation/leads/mh-1539-family-support.md).
+
+- Condition no situation meets: nije u propisanom roku dostavio dokaze o ispunjavanju uslova za nastavak ostvarivanja prava
+- in: Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 16 tač. d
+- Why: since 58/24 no provision of the Law sets a time limit for proof of continued conditions: čl. 15 st. 3 has the authority check them of its own motion, and čl. 48 lets the Minister prescribe only the application form and the documents; a time limit that is not prescribed cannot be missed
+
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 16 tač. d (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > ukoliko zakonski zastupnik djeteta nije u propisanom roku dostavio dokaze o ispunjavanju uslova za nastavak ostvarivanja prava
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 15 st. 3 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Prvostepeni organ će najmanje jednom godišnje po službenoj dužnosti izvršiti provjeru ispunjenosti uslova za nastavak ostvarivanja prava na dječiji dodatak.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 15 st. 2 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Pravo na dječiji dodatak traje dok postoje uslovi za ostvarivanje prava, a najduže do navršene 18. godine života djeteta.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 48 (Službene novine Federacije BiH 52/22, 58/24) [source](https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > donijeti provedbeni akt kojim će propisati obrazac za podnošenje zahtjeva i potrebnu dokumentaciju za ostvarivanje prava na dječiji dodatak
 
 ## Rejected candidates
 

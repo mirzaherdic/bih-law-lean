@@ -110,6 +110,7 @@ import BihLaw.Discovery.FbihZiks32
 import BihLaw.Discovery.FbihZiks90
 import BihLaw.Discovery.FbihZkp151
 import BihLaw.Discovery.FbihZmk27
+import BihLaw.Discovery.FbihZmppd22
 import BihLaw.Discovery.FbihZmrrs8
 import BihLaw.Discovery.FbihZo35
 import BihLaw.Discovery.FbihZo7

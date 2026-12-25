@@ -1,0 +1,181 @@
+{
+ "issue": "MH-1539",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH law on material support to families with children (52/22, 58/24), within itself and against the FBiH inspections, misdemeanour, administrative procedure and family laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom",
+   "fingerprint": "995d3295aad74242d8c06d64ca563885f7649886b60e878cb6522e7a6b716f6a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–50, within the law",
+     "čl. 22, 24, 27, 28, 37–44 against the inspections, misdemeanour, administrative procedure and family laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "The law read whole, the four others in the articles the leads file lists (the rest by word search). Pairs dropped are there with their reasons.",
+    "findings": [
+     "BIH-2506",
+     "BIH-2507"
+    ],
+    "related": [
+     "BIH-2395",
+     "BIH-1512",
+     "BIH-2138"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 22 st. 1",
+     "čl. 22 st. 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zmppd-22.json",
+     "BihLaw/Discovery/FbihZmppd22.lean",
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Which body decides the appeal, by the right: no overlap and no gap over the two rights of čl. 10 st. 1.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zmppd-22"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 12",
+     "čl. 13",
+     "čl. 17",
+     "čl. 18",
+     "čl. 38 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Conditions of one right joined in one permission and a division of supervision whose item c names either inspector: no single fixed outcomes. Not searched by the tool; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 5",
+     "čl. 13 st. 1 tač. a",
+     "čl. 14",
+     "čl. 19",
+     "čl. 20 st. 1–4",
+     "čl. 33 st. 1",
+     "čl. 43",
+     "čl. 44"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Shares of the lowest pay and of prices, a computed average, a time limit worded 'po isteku roka od 60 dana' that the schedule reader does not take, and fine ranges by offender. Not searched by the tool; read by hand: the limits do not collide within the law."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Every condition read against the provisions it cites, with 52/22 as first published for čl. 15 and 16.",
+    "findings": [
+     "BIH-2508",
+     "BIH-2509"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Time limits and duties of čl. 15, 20, 25–28, 30, 33, 40–42, 45 and 48 read: all can be met. Open: reporting a change 'od nastale promjene' the person does not know of (čl. 25, 26), the wording of BIH-2140; it follows that finding and was not recorded apart.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2",
+     "čl. 4",
+     "čl. 5",
+     "čl. 37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "definitions.py: six definitions, no circle, no pair of one term. Čl. 5 st. 1 and 2 give one measure with an exception whose extent is unclear, not two definitions.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Read against the domain of čl. 1 st. 1. Procedure not regulated is left to the administrative procedure law (čl. 22 st. 3), further rights to the cantons (čl. 10 st. 3); čl. 46 waits for a special regulation (at most a failure to implement).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 45–50",
+     "čl. 15 and 16 as changed by 58/24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "Dates of application of 52/22 (three months after entry into force) and 58/24 read, with 58/24 čl. 9 (pending requests, from meta.json) and čl. 49. The norms of BIH-2506, 2507 and 2509 have stood together since 52/22 applied; BIH-2508 begins with 58/24.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1539-family-support.md"
+    ],
+    "note": "No quotas or shares that several duties set for parts of one whole; the percentages are amounts of separate rights and charges.",
+    "whole_act": true
+   }
+  ]
+ }
+}

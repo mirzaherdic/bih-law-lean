@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2509",
+  "status": "candidate",
+  "found_in": "MH-1539",
+  "found_at": "2026-12-25",
+  "title": "Fine for not charging in 'Dječja nedjelja' the amount 'utvrđen odlukom Vlade Federacije u skladu s članom 33.' (FBiH law on support to families with children čl. 44 st. 1): čl. 33 sets the amounts itself and provides for no decision of the Government",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 44 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Novčanom kaznom od 10.000,00 do 15.000,00 KM kaznit će se za prekršaj pravno lice ako za vrijeme \"Dječje nedjelje\" ne naplaćuje novčani iznos utvrđen odlukom Vlade Federacije u skladu s članom 33. ovoga zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 33 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Za \"Dječju nedjelju\" tokom cijelog mjeseca oktobra naplaćivat će se novčani iznosi u visini od:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 34",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Način naplate i evidentiranja novčanih iznosa iz člana 33. ovoga zakona utvrdit će kantonalni ministar nadležan za finansije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "novčani iznos utvrđen odlukom Vlade Federacije u skladu s članom 33. ovoga zakona",
+    "why_unsatisfiable": "čl. 33 st. 1 fixes the amounts itself (1 % on tickets, parcels and recordings) and gives the Government nothing to decide; no provision of the Law provides for such a decision, so no amount can be one set by a decision of the Government in accordance with čl. 33"
+  },
+  "explanation": "Who: a carrier, cinema or shop, a legal person, that does not add the 1 % of čl. 33 in October. Čl. 44 fines not charging an amount set by a decision of the Government in accordance with čl. 33. Čl. 33 st. 1 sets the amounts; the way of charging is for the cantonal finance minister (čl. 34), the use of the money for the cantonal minister for child protection (čl. 35). The Government of the Federation is mentioned nowhere else in the Law. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the missing element cannot be read out of the item against the accused. The words stood so in 52/22 as published; 58/24 did not touch them. Doubts: (1) 'utvrđen odlukom Vlade' may be read as a slip that adds nothing, with 'u skladu s članom 33' naming the amount; then the fine applies, but only for the first week of October, while čl. 33 has the amounts charged the whole month (a difference in reach, not a conflict); (2) a Government that adopted such a decision without a basis in čl. 33 would give the item a case on its words alone; none was looked for in the gazette. Compare BIH-1632. Text: the register's copy of 52/22 with 58/24 applied in the corpus, no official consolidation; corpus/fbih/zakon-o-prekrsajima. Found in MH-1539 (documentation/leads/mh-1539-family-support.md)."
+}

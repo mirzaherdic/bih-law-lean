@@ -1,0 +1,104 @@
+{
+ "act_dir": "fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom",
+ "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+ "version": "52/22 with 58/24 applied here (no official consolidated text)",
+ "id": "fbih-zmppd-22",
+ "module": "FbihZmppd22",
+ "title": "FBiH law on support to families with children čl. 22: which body decides the appeal, by the right claimed",
+ "situation": {
+  "name": "RightAppeal",
+  "doc": "An appeal against a first-instance decision on a right of the Law, by the right it is about."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "right",
+   "kind": "enum",
+   "type": "FamilyRight",
+   "name": "the right the decision is about",
+   "evidence": {
+    "article": "čl. 10 st. 1",
+    "quote": "Prava koja, u smislu ovog zakona, ostvaruje porodica s djecom su:"
+   },
+   "values": [
+    {
+     "ctor": "childAllowance",
+     "label": "Dječji dodatak",
+     "evidence": {
+      "article": "čl. 10 st. 1 tač. a",
+      "quote": "Dječji dodatak"
+     }
+    },
+    {
+     "ctor": "motherAid",
+     "label": "Novčana pomoć nezaposlenoj porodilji",
+     "evidence": {
+      "article": "čl. 10 st. 1 tač. b",
+      "quote": "Novčana pomoć nezaposlenoj porodilji"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealBody",
+  "doc": "the body that decides the appeal",
+  "values": [
+   {
+    "ctor": "federal",
+    "label": "Federalno ministarstvo rada i socijalne politike"
+   },
+   {
+    "ctor": "cantonal",
+    "label": "kantonalno ministarstvo nadležno za oblast socijalne i dječje zaštite"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every appeal on one of the two rights of čl. 10 st. 1",
+  "evidence": {
+   "article": "čl. 10 st. 2",
+   "quote": "Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 22 st. 1",
+   "norm": "fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom#cl-22-1.2",
+   "given": [
+    [
+     "right",
+     "childAllowance",
+     "tačka a)"
+    ]
+   ],
+   "when": [],
+   "out": "federal",
+   "evidence": "O pravu iz člana 10. stav (1) tačka a) ovoga zakona u prvom stepenu odlučuje nadležni centar za socijalni rad, odnosno opštinska služba socijalne zaštite prema mjestu prebivališta djeteta, a o žalbama protiv odluka donesenih u prvom stepenu odlučuje Federalno ministarstvo rada i socijalne politike"
+  },
+  {
+   "cite": "čl. 22 st. 2",
+   "norm": "fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom#cl-22-2.2",
+   "given": [
+    [
+     "right",
+     "motherAid",
+     "tačka b)"
+    ]
+   ],
+   "when": [],
+   "out": "cantonal",
+   "evidence": "O pravu iz člana 10. stav (1) tačka b) ovoga zakona u prvom stepenu odlučuje nadležni centar za socijalni rad, odnosno opštinska služba socijalne zaštite prema mjestu prebivališta nezaposlene porodilje u skladu s ovim zakonom i kantonalnim propisima, a o žalbama protiv odluka donesenih u prvom stepenu odlučuje kantonalno ministarstvo nadležno za oblast socijalne i dječje zaštite"
+  }
+ ],
+ "readings": [
+  "Čl. 10 st. 1 lists two rights and čl. 22 names them by their items; the additional rights a canton may give (čl. 10 st. 3) are rights of cantonal law and are left out."
+ ],
+ "outside": [],
+ "known": []
+}

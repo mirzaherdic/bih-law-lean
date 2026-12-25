@@ -1,0 +1,54 @@
+{
+  "id": "BIH-2508",
+  "status": "candidate",
+  "found_in": "MH-1539",
+  "found_at": "2026-12-25",
+  "title": "Child allowance ends if the legal representative did not deliver proof 'u propisanom roku' (FBiH law on support to families with children čl. 16 tač. d): 58/24 removed the yearly renewal and its time limit from čl. 15, and none is left",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 16 tač. d",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "ukoliko zakonski zastupnik djeteta nije u propisanom roku dostavio dokaze o ispunjavanju uslova za nastavak ostvarivanja prava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 15 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Prvostepeni organ će najmanje jednom godišnje po službenoj dužnosti izvršiti provjeru ispunjenosti uslova za nastavak ostvarivanja prava na dječiji dodatak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 15 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/13-zakon-o-izmjenama-i-dopunama-zakona-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Pravo na dječiji dodatak traje dok postoje uslovi za ostvarivanje prava, a najduže do navršene 18. godine života djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 48",
+      "url": "https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "donijeti provedbeni akt kojim će propisati obrazac za podnošenje zahtjeva i potrebnu dokumentaciju za ostvarivanje prava na dječiji dodatak"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "nije u propisanom roku dostavio dokaze o ispunjavanju uslova za nastavak ostvarivanja prava",
+    "why_unsatisfiable": "since 58/24 no provision of the Law sets a time limit for proof of continued conditions: čl. 15 st. 3 has the authority check them of its own motion, and čl. 48 lets the Minister prescribe only the application form and the documents; a time limit that is not prescribed cannot be missed"
+  },
+  "explanation": "As published in 52/22, čl. 15 let the right last at most 12 months; the representative had to renew the application in the month before it ended (st. 3), and without application and proof in that time the right ended (st. 4). Čl. 16 tač. d restated that. 58/24 čl. 6 replaced čl. 15: the right lasts while the conditions hold and the authority checks them at least once a year of its own motion. 58/24 čl. 7 changed čl. 16 but left tač. d. The words of 52/22 were read again in the register's copy (Wayback snapshot of 28. 1. 2023); corpus/ holds the present text and the change in its notes. The only other time limit for the representative, 15 days for reporting a change (čl. 25), is not one for proof of continued conditions. Doubts: (1) a time limit the authority sets in its check may be meant; but 'propisan' is one set by a regulation, and a set one is 'određen'; (2) the Pravilnik on the documents for the child allowance (69/22), made for the first text, was not read (not in corpus/) and may set one; čl. 48 gives no power to prescribe a time limit after which the right ends. Its ingestion is filed as an issue; decide this finding after it if it can be had. Compare BIH-1780. Effect: an authority that still ends allowances on tač. d takes away a right that lasts by čl. 15 st. 2. Found in MH-1539 (documentation/leads/mh-1539-family-support.md)."
+}

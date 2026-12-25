@@ -13260,6 +13260,39 @@
       "known": []
     },
     {
+      "id": "fbih-zmppd-22",
+      "title": "FBiH law on support to families with children čl. 22: which body decides the appeal, by the right claimed",
+      "module": "BihLaw.Discovery.FbihZmppd22",
+      "rules": 2,
+      "features": [
+        {
+          "field": "right",
+          "kind": "enum",
+          "values": [
+            "childAllowance",
+            "motherAid"
+          ],
+          "article": "čl. 10 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zmrrs-8",
       "title": "FBiH Zakon o mirnom rješavanju radnih sporova čl. 8 st. 2 and 3: which conciliation council is competent for a labour dispute",
       "module": "BihLaw.Discovery.FbihZmrrs8",
