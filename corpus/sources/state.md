@@ -32,9 +32,19 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 - **Not used**: the High Judicial and Prosecutorial Council's copy (`csd.pravosudje.ba`, article 145568), whose wording follows neither text; the OSCE's Croatian edition; the Ministry of Human
   Rights and Refugees' site and fuzip.gov.ba, which did not give the file to the runner.
 - **Amendment check**: act lists 2009–2026 (`gazette_toc.py --gazette bih --match DISKRIMINACIJ`): 66/16 only; 24/25 (25. 4. 2025) still cites 59/09 and 66/16. Issues not conclusive are in `meta.json`.
-- **Bylaws found, not ingested**: the rulebook on collecting data on cases of discrimination (čl. 8 st. 6) 27/13 (`/page/akt/tXBohz4nh78h77fNwWnJU=`) and 51/23 (`/page/akt/D5ModUxXAFs=`), the guidelines for bringing
-  regulations into line with the law 69/24 (`/page/akt/bo6GeE3UJWs=`), internal rulebooks of the Indirect Taxation Authority 33/20 and of the Ministry 24/25.
+- **Bylaws found**: on collecting data on cases of discrimination and on bringing regulations into line, next section (MH-1791); internal rulebooks of the Indirect Taxation Authority 33/20 and of the Ministry
+  24/25, not ingested.
 - **Not searched**: decisions of the Constitutional Court of BiH on this law.
+
+## Data on cases of discrimination, guidelines (MH-1791)
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije | 51/23 (`tXBohz4nh78h77fNwWnJU=`) | **Ingested** (17 articles, forms 1 and 2), `state_discrimination_data.py`; every line found in the free PDF of the issue |
+| The rulebook of the same title | 27/13 (`D5ModUxXAFs=`) | Not ingested: repealed by 51/23 čl. 16 |
+| Odluka o usvajanju Smjernica za usklađivanje propisa sa Zakonom o zabrani diskriminacije | 69/24 (`bo6GeE3UJWs=`) | Not ingested, read whole: its three articles adopt the guidelines, charge the Ministry with monitoring and set the entry into force; the guidelines advise drafters ('trebao bi', questions, examples) and set no duty beyond the law's |
+
+- **Amendments**: act lists to 2026 (section above) show none to 51/23.
 
 ## Health insurance bylaws (MH-124)
 

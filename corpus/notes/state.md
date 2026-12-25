@@ -32,6 +32,18 @@ Act: `state/zakon-o-zabrani-diskriminacije` (59/09, 66/16)
   the person 'smatra', where st. 1 asks for probability; čl. 13 st. 3 cites 'člana 12. tačka b) i d)' without st. 1; čl. 19 st. 4 and 5 make the misdemeanour of st. 1 by failing to follow a recommendation or an order;
   čl. 13 st. 1 speaks of courts 'u prvom i drugom stepenu' by place of residence; the time limits for revision (čl. 13 st. 4, three months) and the security measures (čl. 14) against the entity laws on civil procedure.
 
+## Rulebook on data on cases of discrimination (MH-1791)
+
+Act: `state/pravilnik-o-nacinu-prikupljanja-podataka-o-predmetima-diskriminacije-u-bosni-i-hercegovini` (51/23)
+
+- **Norms**: all 17 articles and the two forms; conventions in `corpus/conventions/equality.md`. In force about 19. 9. 2023 (60 days from publication on 21. 7. 2023).
+- **Leads, not findings** (read at extraction, not searched):
+  - age groups: form 1 prints '51 - 65' and '65 i stariji', so a person of 65 fits two groups; čl. 7 tač. 2 and form 2 have 51-64. No group for persons under 18;
+  - definition: čl. 2 tač. a asks of an 'other circumstance' that it has 'za cilj i posljedicu' to prevent rights, all three language editions alike; the law's čl. 2 st. 1 has 'za svrhu ili posljedicu';
+  - central database: čl. 8 st. 5 of the law places it in the Ministry; 27/13 set it up, 51/23 no longer mentions it;
+  - forms: čl. 9 has the institutions deliver reports on 'obrazaca', though form 1 is filled in per case (čl. 2 tač. b), only form 2 is a report;
+  - personal data: čl. 6 cites the law 49/06, replaced by 12/25; form 1 asks for nationality ('Nacionalnost'), with no name.
+
 ## Zakon o ministarstvima i drugim organima uprave BiH (MH-479)
 
 Acts: `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine`

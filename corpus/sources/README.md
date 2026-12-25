@@ -241,5 +241,6 @@ Every section of the source records in this directory and the files that hold it
 | Conflict of interest law (MH-1779) | `state--courts-and-officials` |
 | Law on the prohibition of discrimination (MH-1788) | `state` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, conflict of interest of its members (MH-1790) | `state--courts-and-officials` |
+| Data on cases of discrimination, guidelines (MH-1791) | `state` |
 | Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794) | `state--courts-and-officials` |
 | Council rulebook on reports on property and interests (MH-1795) | `state--courts-and-officials` |
