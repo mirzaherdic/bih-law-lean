@@ -240,10 +240,24 @@ Acts: `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu
 
 Acts: `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu`, `canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine`, `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu`, `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu`
 
-- **What was read.** In the three laws only čl. 1, 35 and the last two articles (`norms_partial`; the rest is MH-1861); the decision of December 2024 whole.
+- **What was read.** By MH-1853 čl. 1, 35 and the last two articles of the three laws and the decision of December 2024 whole; by MH-1861 the rest of the laws (next section).
 - **Whose base.** Čl. 35 sets the base for the persons paid under the law on salaries in the bodies of authority. The police are named only in its last paragraph, 'under the acts that regulate their pay'. Those acts (decree 6/22 čl. 6
   st. 2, collective agreement 2/26 čl. 31) point back to this law for the base and the point. Only the decision 12/24 čl. 4 names the police beside the amount (400 KM). Do not cite čl. 35 as if it named the police.
 - **Paragraphs** carry no numbers and are cited by position; the laws write 'stav (1)' or 'stav 1.' of them.
 - **2026.** Čl. 35 as corrected in 1/26 has six paragraphs, st. 2–5 in Latin letters inside a Cyrillic text. The correction changes the content (two points in the place of one), so name it whenever the point matters.
 - **Clash clause.** Čl. 81 (2024) and 82 (2025, 2026) put the law before 'other laws and regulations'; that reaches acts of the canton, not federal laws.
 - Compared in `documentation/leads/mh-1853-bpk-police-pay-base.md`.
+
+## Laws on the execution of the budget, the whole texts (MH-1861)
+
+Acts: the three laws of the section above.
+
+- **Conventions** are those for budget execution laws in `corpus/conventions/public-finance.md`. The laws are near copies of the FBiH budgets law; read the three in parallel. Numbers: 2025 and 2026 are the same; 2024 is
+  the same to čl. 43, has no counterpart of čl. 44 and is one lower from there on.
+- **Addressees and keys** besides the conventions: `Government of the Canton (Vlada Kantona)`, `Ministry of Finance (Ministarstvo za finansije)`, `minister of finance (ministar za finansije)`, `heads of budget users (…)`,
+  `Assembly committee for budget, finance and administrative questions (…)`, `budget supervision (budžetski nadzor)`; a passive rule names the role ('authority executing the refund'). Keys: `amount_over_km`, `percent`,
+  `percent_min`, `share_of_year`, `times_per_quarter`, `deadline_days`, `deadline_months`, `deadline_years`, `starts_on`, `ends_on`.
+- **Lists.** The list in čl. 25 has dot leaders; the quotes stop before them.
+- **2024, čl. 46.** St. 1 and 2 are one sentence broken by a line, so one norm on st. 2 covers both (`coverage.jsonl`).
+- **Wrong references as printed**: 2025 and 2026 čl. 16 st. 4 and 5, 2025 čl. 52 st. 8. The norms keep the text.
+- Compared in `documentation/leads/mh-1861-bpk-budget-execution-laws.md`.

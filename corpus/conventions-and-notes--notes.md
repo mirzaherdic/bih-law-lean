@@ -175,6 +175,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Decree on police pay (MH-1816) | `notes/canton-bosansko-podrinjski.md` |
 | Police collective agreement (MH-1825) | `notes/canton-bosansko-podrinjski.md` |
 | Yearly acts on the execution of the budget (MH-1853) | `notes/canton-bosansko-podrinjski.md` |
+| Laws on the execution of the budget, the whole texts (MH-1861) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |

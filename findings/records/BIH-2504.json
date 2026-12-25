@@ -1,0 +1,85 @@
+{
+  "id": "BIH-2504",
+  "status": "candidate",
+  "found_in": "MH-1861",
+  "found_at": "2026-12-25",
+  "title": "Reallocation inside the budget of a court of the Bosansko-podrinjski kanton on the court's request: the ministry of justice must carry it out and then only notifies the ministry of finance (FBiH courts law čl. 71 st. 4–6) vs only on a decision of the Ministry of Finance, once a quarter, and more often only with the Government's consent (BPK 2026 budget execution law čl. 25 st. 1, 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 71 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "Ministarstvo pravde dužno je udovoljiti zahtjevu suda iz stava 4. ovog člana, te o izvršenoj preraspodjeli obavijestiti nadležno ministarstvo finansija i Visoko sudsko i tužilačko vijeće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 71 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "U toku budžetske godine sud može zahtijevati preraspodjelu novčanih sredstava u okviru različitih pozicija usvojenog budžeta, s tim da nijedna pozicija ne može biti smanjena za više od 10 % od odobrenog iznosa za tu poziciju."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 25 st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "Министарство за финансије једном квартално може на захтјев буџетског корисника донијети рјешење о прерасподјели расхода и издатака у оквиру буџета одобреног за буџетског корисника, а највише до 10% у току једне календарске године"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 25 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "Изузетно, у случају потребе за прерасподјелом средстава унутар буџетског корисника у већем броју од једном квартално, на приједлог Министарства за финансије, сагласност даје Влада Кантона."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 68 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "Sredstava za rad kantonalnih i općinskih sudova osiguravaju kantoni."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 80 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "article": "čl. 80 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "quote": "Kantonalna zakonodavna tijela dužna su u roku od 90 dana od dana stupanja na snagu ovog Zakona uskladiti svoje zakone i druge propise sa odredbama ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 82",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "У случају да су одредбе других закона и прописа у супротности са овим Законом, примјењиваће се овај Закон."
+    }
+  ],
+  "explanation": "Witness: in one quarter of 2026 the municipal court in Goražde asks a second time to move 5% of one item of its budget to another; the Government gives no consent. The federal courts law obliges the ministry of justice to grant the request and to report the reallocation as carried out; the canton's law allows a second reallocation in a quarter only with the Government's consent, and even the first only on a decision the Ministry of Finance 'may' take. The canton's rule covers all budget users (čl. 5 st. 1) and excepts no court; the canton finances the courts (courts law čl. 68 st. 2). The two ceilings of 10% (per item; per user or group of items) can be met together and are not the conflict. Priority: the courts law puts itself before other laws in the Federation (čl. 80 st. 2) and orders the cantons to align theirs (st. 4); the canton's own clause (čl. 82) cannot set a federal law aside, so the pair is a cantonal rule outside the federal law. The federal twin, courts law against budgets law, is BIH-1988; the budgets law itself has neither the quarterly limit nor the Government's consent for this case. Doubts: (1) where the Ministry of Finance and the Government agree, both are honoured; the conflict is the case in which they do not, which the canton's law leaves open to them; (2) čl. 59 st. 2 and 5 of the budgets law let the yearly law set the extent and conditions of reallocations, and čl. 105 puts the budgets law first, so the canton can point to a federal basis (as in BIH-1988, whose priority question is open); (3) the budget was not read: that the courts are entered in it as budget users follows from čl. 68 st. 4 of the courts law. The law for 2025 says the same (1/25 čl. 25 st. 1, 2); the law for 2024 (16/23 čl. 25 st. 1) asks for the minister's decision without the quarterly limit."
+}

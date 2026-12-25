@@ -1,0 +1,76 @@
+{
+  "id": "BIH-2500",
+  "status": "candidate",
+  "found_in": "MH-1861",
+  "found_at": "2026-12-25",
+  "title": "Short-term debt of the Bosansko-podrinjski kanton for a cash-flow deficit that falls due in the next fiscal year: repaid within one year (BPK 2026 budget execution law čl. 54 st. 2) vs must be repaid in the fiscal year in which it arose (FBiH debt law čl. 10 st. 1; budgets law čl. 69 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 54 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "Краткорочни дуг настао задужењем ради привременог финансирања дефицита насталог из готовинског тока отплатиће се у периоду од једне године"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 10 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 69 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 71",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe čl. od 67. do 70. ovog zakona shodno primjenjuju kantoni, gradovi i općine."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 53 st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "Кантон се може задужити и издати гаранције у сврхе, на начин, под условима и у обиму прописаном Законом о дугу, задуживању и гаранцијама у Федерацији Босне и Херцеговине."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2026. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/25, 1/26",
+      "article": "čl. 82",
+      "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+      "quote": "У случају да су одредбе других закона и прописа у супротности са овим Законом, примјењиваће се овај Закон."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 105",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: in September 2026 the canton takes a loan of eight months for a deficit from the cash flow, within 5% of last year's revenues, due in May 2027. Čl. 54 st. 2 of the canton's law gives such debt a year, so the due date is allowed; the federal debt law (in force since 26 June 2025), which covers cantons directly (čl. 1 st. 1), and the budgets law (since 6/26, for cantons through čl. 71) demand repayment by 31 December 2026. The ceilings do not collide: 5% in the canton is stricter than the federal 15%, and both can be kept. The wording of the canton is older than the federal rule and was not adapted; the law for 2025 (1/25 čl. 54 st. 2) has it too, and governed beside the debt law from 26 June 2025; the law for 2024 (16/23 čl. 53 st. 2) ended before, and the debt law 86/07 of that time was not read. The twin in the Federation's 2025 law is BIH-2481. Priority: the two laws' own clauses (čl. 82; budgets law čl. 105) point opposite ways and the lower legal order cannot set the federal law aside. Main doubt: čl. 53 st. 1 and čl. 54 st. 1 of the canton's law let it borrow only 'in the manner and under the conditions' of the federal debt law, and čl. 53 st. 3 does not count other debt as the canton's. If that reference limits čl. 54 st. 2 as well, 'a period of one year' is only the outer limit and the federal due date applies inside it: then nothing collides. It was recorded because st. 2 sets a time limit of its own, for exactly this debt, that differs from the federal one. Second doubt: st. 2 can be read as a duty to repay within a year, which repayment by 31 December also meets; the conflict is with the permission it implies to repay later."
+}

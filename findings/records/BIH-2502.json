@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2502",
+  "status": "candidate",
+  "found_in": "MH-1861",
+  "found_at": "2026-12-25",
+  "title": "Operational plans of a Bosansko-podrinjski kanton budget user for January and the first quarter of 2025: due five days before the month or quarter begins, 27 December 2024 (BPK 2025 budget execution law čl. 20 st. 2), under a law in force only from 3 February 2025 (čl. 83)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2025. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 1/25",
+      "article": "čl. 20 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2025/02/novine-1-25.pdf",
+      "quote": "Буџетски корисници су дужни достављати приједлоге годишњих, кварталних и мјесечних оперативних планова у складу са инструкцијом Министарства за финансије пет (5) дана прије почетка сљедећег мјесеца, односно тромјесечја."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2025. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 1/25",
+      "article": "čl. 83",
+      "url": "https://bpkg.gov.ba/media/images/2025/02/novine-1-25.pdf",
+      "quote": "Овај Закон ступа на снагу даном објављивања у “Службеним новинама Босанско-подрињског кантона Горажде”."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o izvršenju Budžeta Bosansko-podrinjskog kantona Goražde za 2025. godinu",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 1/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2025/02/novine-1-25.pdf",
+      "quote": "Буџет се односи и важи за фискалну 2025. годину"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a budget user of the canton on 3 February 2025, the day the law entered into force, that has not submitted its proposal of the plan for the quarter that begins on 1 January 2025",
+    "why_impossible": "the proposal is due five days before 1 January 2025, on 27 December 2024; the law was published on 3 February 2025 and entered into force that day (čl. 83), when the due day had passed"
+  },
+  "explanation": "The same shape as BIH-1536 (certified; the 2026 law of Zapadnohercegovački kanton) and BIH-2476 (the Federation). The law governs the fiscal year 2025 (čl. 4) and the duty is stated for every month and quarter, but it arose after the time limit for the first ones; the limit for February (27 January 2025) had passed too; the later plans can be submitted in time. No paragraph gives an outcome for a plan submitted late, and no transitional article deals with the first quarter (every article was read). Doubts: (1) the law can be read as asking only for the plans whose time limit is still open when it enters into force; (2) the law for 2024 (16/23 čl. 20 st. 2) set the same time limit, but for the fiscal year 2024 alone (its čl. 4), and the decision on temporary financing for January to March 2025 (12/24), under which the canton was financed until the law, was read and asks for no plans; that duty would come from another act; (3) the words 'u skladu sa instrukcijom' may leave the Ministry of Finance room to set another day for the first plans, although the five days stand in the law itself; the instruction was not found. The effect ended with the first quarter of 2025, but each yearly law of the canton repeats the wording."
+}

@@ -12,14 +12,14 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 14 | 25 | 167 | 228 | 0 | 0 | 0 | 271 | 434 |
+| semantic | 14 | 25 | 167 | 225 | 0 | 0 | 0 | 274 | 431 |
 | finite_case | 9 | 25 | 205 | 145 | 5 | 34 | 257 | 25 | 384 |
-| threshold_grid | 10 | 25 | 223 | 137 | 43 | 87 | 171 | 9 | 395 |
-| dead_rule | 15 | 25 | 95 | 276 | 0 | 0 | 11 | 283 | 411 |
-| impossible_duty | 15 | 25 | 95 | 281 | 0 | 0 | 11 | 278 | 416 |
-| definition_defect | 13 | 0 | 115 | 69 | 0 | 0 | 65 | 443 | 197 |
-| gap | 15 | 25 | 97 | 352 | 0 | 0 | 11 | 205 | 489 |
-| temporal_scope | 14 | 25 | 95 | 356 | 0 | 0 | 37 | 178 | 490 |
+| threshold_grid | 13 | 25 | 223 | 134 | 43 | 87 | 171 | 9 | 395 |
+| dead_rule | 15 | 25 | 95 | 273 | 0 | 0 | 11 | 286 | 408 |
+| impossible_duty | 15 | 25 | 95 | 278 | 0 | 0 | 11 | 281 | 413 |
+| definition_defect | 13 | 0 | 115 | 66 | 0 | 0 | 65 | 446 | 194 |
+| gap | 15 | 25 | 95 | 351 | 0 | 0 | 11 | 208 | 486 |
+| temporal_scope | 14 | 25 | 95 | 353 | 0 | 0 | 37 | 181 | 487 |
 | joint_compliance | 9 | 25 | 222 | 128 | 0 | 37 | 283 | 1 | 384 |
 | amendment_regression | 3 | 0 | 242 | 2 | 0 | 113 | 313 | 32 | 247 |
 
@@ -36,7 +36,7 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 23 | 208 | 16 | 11 | 97 | 41 | 245 |
 | labour | 9 | 24 | 54 | 72 | 0 | 7 | 12 | 32 | 159 |
-| other | 40 | 40 | 885 | 562 | 14 | 105 | 581 | 813 | 1527 |
+| other | 43 | 40 | 883 | 543 | 14 | 105 | 581 | 831 | 1509 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -49,7 +49,7 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
 | canton-10 | 7 | 0 | 26 | 45 | 7 | 8 | 53 | 84 | 78 |
-| canton-bosansko-podrinjski | 0 | 0 | 33 | 70 | 5 | 5 | 45 | 42 | 103 |
+| canton-bosansko-podrinjski | 3 | 0 | 31 | 51 | 5 | 5 | 45 | 60 | 85 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 28 | 32 | 0 | 13 | 50 | 47 | 60 |
 | canton-posavski | 0 | 0 | 33 | 36 | 2 | 5 | 52 | 112 | 69 |
 | canton-sarajevo | 0 | 32 | 34 | 61 | 5 | 13 | 44 | 71 | 127 |
@@ -110,9 +110,9 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 | `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde` | partial | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | pending |
-| `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | pending | partial | not_applicable | not_applicable |
-| `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | pending | partial | not_applicable | not_applicable |
+| `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
@@ -795,6 +795,7 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 - `documentation/screening/mh-1848.json (MH-1848)`
 - `documentation/screening/mh-185.json (MH-185)`
 - `documentation/screening/mh-1853.json (MH-1853)`
+- `documentation/screening/mh-1861.json (MH-1861)`
 - `documentation/screening/mh-189.json (MH-189)`
 - `documentation/screening/mh-191.json (MH-191)`
 - `documentation/screening/mh-194.json (MH-194)`
@@ -921,4 +922,4 @@ Acts: 705 (680 with extracted norms). Techniques: 10. Pairs: 7050.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1827.
+Findings named by `searched` entries (new or related): 1834.

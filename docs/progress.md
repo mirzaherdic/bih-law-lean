@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1861 · Norms of the budget execution laws of the Bosansko-podrinjski kanton for 2024 to 2026 complete (758 new); compared with the FBiH budgets, debt and courts laws; 7 candidates (BIH-2499 to 2505)
 - 2026-12-25 · MH-1541 · Cross-check: BIH-1747, BIH-1749 and BIH-1750 certified; the law on the contribution system (42/09), now in the corpus, confirms who keeps the record in BIH-1750
 - 2026-12-25 · MH-1540 · Cross-check: BIH-1717 and BIH-1718 (statements of intent as proof of an institute's researchers, Unsko-sanski and Zeničko-dobojski kanton) certified; the transitional exceptions added to both first modules
 - 2026-12-25 · MH-1848 · Disciplinary rulebook of the Indirect Taxation Authority (6/20) ingested, 335 norms; searched within itself and against the law on the Authority, labour, civil service, administrative procedure and disputes laws: 13 candidates (BIH-2457 to BIH-2469), one mechanical error (LINT-00258); certify MH-1850, MH-1851

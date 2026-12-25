@@ -1,0 +1,243 @@
+{
+ "issue": "MH-1861",
+ "kind": "sweep",
+ "title": "The laws on the execution of the budget of the Bosansko-podrinjski kanton for 2024 to 2026 against the FBiH budgets, debt and courts laws, the canton's laws and each other",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+   "fingerprint": "9fabb894ca117dce84873119d7e3f242c001022d5998201126dfe58ba21e6c30",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+   "fingerprint": "4c6f0819c9637da794172968f009437a8c35b5700fae54a3527bbd129b5b7765",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu",
+   "fingerprint": "900996a758c2f0e292f4aa822853997161be15df60d65fdeb036f86da97feb43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "Every article read against the budgets law, the debt law 45/25, the courts law and the canton's laws in the corpus, and the three years against each other. Four pairs recorded; the dropped ones are in the leads file with reasons.",
+    "findings": [
+     "BIH-2499",
+     "BIH-2500",
+     "BIH-2504",
+     "BIH-2505"
+    ],
+    "related": [
+     "BIH-1582",
+     "BIH-1987",
+     "BIH-1988",
+     "BIH-2478",
+     "BIH-2481"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "No group of rules gives different outcomes to finitely many combinations of the same features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "budget execution law for 2026 čl. 25, 26, 28, 32, 39, 54",
+     "budget execution law for 2025 čl. 25, 26, 28, 32, 39, 54",
+     "budget execution law for 2024 čl. 25, 26, 28, 32, 39, 53"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "The limits (3% reserve, 5% short-term debt, amounts for the reserve and for direct payment) are shares of computed bases or stand in different procedures, which the grid does not take; triage.py finds no eligible group. Compared by reading."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "Read: no rule has conditions that exclude each other. The triage.py lead in the article on programmes (80% and 20%) is two shares of one payment.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "Every time limit compared with the day of entry into force: the first operational plans were due before it in each of the three years.",
+    "findings": [
+     "BIH-2501",
+     "BIH-2502",
+     "BIH-2503"
+    ],
+    "related": [
+     "BIH-1536",
+     "BIH-2476",
+     "BIH-2477"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "The circles definitions.py reports are the genus words 'ostali korisnici'; the same term is defined twice only in the acts of different years.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "Read: the procedures name who decides; where the text is passive the budgets law names the body. The gap in čl. 35 was recorded by MH-1853 (BIH-2490).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "Each law governs its own fiscal year, so no two apply to one payment. The debt law 45/25 came into force during 2025; the pair that follows from it is BIH-2500.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "budget execution law for 2026 čl. 1–83",
+     "budget execution law for 2025 čl. 1–83",
+     "budget execution law for 2024 čl. 1–82"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu",
+     "canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1861-bpk-budget-execution-laws.md"
+    ],
+    "note": "The only parts of one whole are the shares for the parties in čl. 41 (30, 60 and 10%), which add up to 100%."
+   }
+  ]
+ }
+}
