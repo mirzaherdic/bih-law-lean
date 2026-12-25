@@ -172,3 +172,12 @@ Acts: `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanj
 - čl. 5: the paragraph 'Građevine stambene i stambeno-poslovne namjene jesu:' has no number and is cited on the article (`čl. 5`). čl. 10: the
   first of two paragraphs printed '(2)' is `st. 1`. čl. 44 st. 1 has one norm per kind of building; the items of čl. 56 and 57 are `(item a)`.
 - Leads and the comparison with the FBiH decree: `documentation/leads/mh-1211-accessibility-cantons.md`.
+
+## Zakon o lokalnoj samoupravi (MH-1685)
+
+Acts: `canton-10/zakon-o-lokalnoj-samoupravi`
+
+- The Kanton 10 law on local self-government (4/98 with 13/00 and 10/05 applied) has no official consolidated text; its misprints and how the amendments were read are in `meta.json`. It numbers no paragraph and is cited by position.
+- **Older than the FBiH law 49/06**, whose čl. 58 st. 4 ended the contrary provisions of cantonal laws on local self-government; the text still prints them. Model for the norms: the Zeničko-dobojski law (`notes/canton-zenicko-dobojski.md`, MH-1388).
+- **The Župan** in čl. 44: 10/05 put the 'Predsjedatelj Skupštine' in his place in st. 2, 3 and 4 only. St. 1 (to whom the mayor sends the acts) and st. 5 (whose inaction ends the suspension) still name the Župan.
+- Čl. 45 st. 1, first item, cites 'stavka 2. i 3. prethodnog članka' for a suspension that čl. 44 st. 4 provides. No norms yet; no lead was judged.

@@ -289,7 +289,7 @@ the same first numbers and says that only Unsko-sanski, Posavski and Zapadnoherc
 | Hercegovačko-neretvanski | 4/00 | **Gap**: the gazette's text is not free |
 | Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
 | Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
-| Kanton 10 | 4/98, 13/00, 10/05 | **Gap** (MH-1379): 4/98 and 10/05 read, 13/00 (pp. 241–242) changed at least čl. 44 and 45; found in MH-1677 on the Livno court's site, to ingest in MH-1685 |
+| Kanton 10 | 4/98, 13/00, 10/05 | **Ingested** (MH-1685), amendments applied; 13/00 is posted by the Cantonal Court in Livno |
 
 ## FBiH cantons: laws on weapons and on public order (MH-1625)
 

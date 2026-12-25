@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1685 · Ingested the Kanton 10 law on local self-government (Narodne novine HBŽ 4/98 with 13/00 and 10/05 applied, 16 edits, 52 articles) from the gazette pages posted by the Cantonal Court in Livno; the gap of MH-1379 is closed; no mechanical errors; norm extraction filed
 - 2026-12-25 · MH-1327 · Cross-check: BIH-1344, 1349, 1362, 1367 and 1372 (employees in Županija Posavska vs the FBiH Zakon o namještenicima) certified; the first module of BIH-1344 corrected (fixed-term posts are outside čl. 21)
 - 2026-12-25 · MH-1328 · Cross-check: BIH-1346, 1350, 1353, 1355, 1363 (Kanton 10 vs FBiH law on employees: internal advertisement, fixed term without advertisement, time to apply, appeal period and body) certified by a second formalization made blind
 - 2026-12-25 · MH-1324 · Cross-check: BIH-1366, 1371, 1376, 1381, 1389 certified (USK civil service law against the federal employees law)

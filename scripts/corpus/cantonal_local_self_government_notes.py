@@ -1,4 +1,4 @@
-"""Data of the five acts of cantonal_local_self_government.py (MH-1360, MH-1379): sources, notes, and the corrections of the text layers."""
+"""Data of the six acts of cantonal_local_self_government.py (MH-1360, MH-1379, MH-1685): sources, notes, and the corrections of the text layers."""
 import zp_education as zp
 
 FRAMEWORK = (
@@ -8,6 +8,8 @@ FRAMEWORK = (
     "self-government contrary to it")
 
 ZDK_SITE = "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId="
+
+HBZ_COURT = "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/"
 
 ACTS = {
     "usk": {
@@ -220,6 +222,51 @@ ACTS = {
             "The FBiH association of municipalities' analysis of 12. 10. 2022 names the law with 13/98.",
             "Kept as printed: 'samopravnog' (čl. 8), 'druga akta' (čl. 1), the comma ending čl. 9 tač. 3, 'ombdusmenima' (čl. 23 tač. 6), 'utvrđenim' and 'cijeni' as they stand, 'odlučuje' with 'građana' (čl. 55 tač. 1), 'Podnosi' with a capital in čl. 22 "
             "tač. 14. A space is added in 'SR BiH\",broj' (čl. 58). Left inconsistent by the amendments: čl. 23 st. 1 (the mayor answers to the council) beside the deleted čl. 21. The enacting clause and the signature are left out.",
+        ],
+    },
+    "hbz": {
+        "slug": "zakon-o-lokalnoj-samoupravi",
+        "jurisdiction": "canton-10",
+        "title": "Zakon o lokalnoj samoupravi",
+        "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+        "source_urls": ["https://vstv.pravosudje.ba/vstvfo/H/10/article/162224"] + [HBZ_COURT + n for n in ("160771", "160770", "160769")]
+        + ["https://www.vladahbz.com/sadrzaj/slike/objave/2023/07/Zakon-o-lokalnoj-samoupravi.pdf"],
+        "base": "4/98",
+        "issues": {
+            "4/98": {"url": HBZ_COURT + "160771", "file": "nn-hbz-4-98-str-89-95.pdf",
+                     "sha256": "d425be90148a0ff469db80ececed262a36b766ae425db2be64bc93393aff4596"},
+            "13/00": {"url": HBZ_COURT + "160770", "file": "nn-hbz-13-00-str-242-243.pdf",
+                      "sha256": "b20c3050cc62f77751fd74ccba840a0e1c061567af99b3683f5d7dd415844d37"},
+            "10/05": {"url": HBZ_COURT + "160769", "file": "nn-hbz-10-05-str-307.pdf",
+                      "sha256": "ef72e047aaefd129b8af89b62ed3613642b84b2fb0783d0a0733a400650d0028"},
+        },
+        "first": "I. OSNOVNE ODREDBE",
+        "last": "Bosna i Hercegovina",
+        "titles": False,
+        "base_articles": 50,
+        "paragraphs_by_position": True,
+        "published": {"issue": "4/98", "date": "1998-03-27", "source": "the page headers of the issue ('27. ožujka 1998.', 'Str. 89 - Broj 4')"},
+        "fixes": [],
+        "notes": [
+            "Original text: Narodne novine Hercegbosanske županije 4/98 (27. 3. 1998, items 49 and 50, pp. 89-95; adopted by the Assembly on 11. 3. 1998, Broj: 01-4-12/98); in force on the eighth day after publication (čl. 50), 4. 4. 1998. "
+            "No official consolidated text was found, although 13/00 čl. 10 charges the Assembly's Zakonodavno-pravna komisija with one: the amending laws 13/00 (pp. 242-243; 25. 10. 2000, Broj: 01-02-91/2000; in force on the eighth day after publication, "
+            "čl. 11) and 10/05 (20. 11. 2005, item 200, p. 307; 12. 10. 2005, Broj: 01-02-66.2/05; in force on publication, čl. 2) are applied here. 13/00 is dated 31. 10. 2000 in its page headers but prints the proclamation of the law signed on 2. 11. 2000, "
+            "so its day of publication, and the entry into force counted from it (8. 11. 2000), are not certain. " + FRAMEWORK + ". No law bringing this one into line was found, so a provision contrary to 49/06 ended with that law's entry into force, although the text here still prints it.",
+            "Source: the three laws' gazette pages posted by the Cantonal Court in Livno (https://vstv.pravosudje.ba/vstvfo/H/10/article/162224; files 160771, 160770, 160769), transcribed in "
+            "scripts/corpus/transcribed/canton-10-zakon-o-lokalnoj-samoupravi-4-98.txt, -13-00.txt and -10-05.txt. 4/98 is a CCITT scan with a faulty recognised text layer: the retyped text of the canton's Ministry of Justice (Zakon-o-lokalnoj-samoupravi.pdf, "
+            "SHA-256 664e10a4..., read from the Wayback Machine's copy of 4. 8. 2024) was compared word by word with a machine reading of the scan and read against every page image, and corrected to the page in 24 places. 13/00 is a scan without a text layer, transcribed by hand. "
+            "10/05 has a text layer.",
+            "The act numbers no paragraph and cites them by position ('stavka 2. ovog članka').",
+            "Applying 13/00: čl. 1 (čl. 9 st. 1, new items 15 to 17), čl. 2 (čl. 20, new st. 2), čl. 3 (new čl. 24a), čl. 4 (čl. 35 st. 3, new eighth item before 'i drugi prihodi'), čl. 5 (čl. 41 st. 2 replaced: an appeal is now allowed), čl. 6 (čl. 44 st. 2 replaced, "
+            "new st. 3 and 4, the former st. 3 is st. 5 and cites 'stavka 4.'), čl. 7 (čl. 45 st. 1, first item replaced; new st. 2), čl. 8 (new čl. 47a). Its čl. 9 gave the municipal councils 90 days to adapt their statutes and general acts. "
+            "Applying 10/05 čl. 1: 'Župan' (printed 'župan' inside a sentence) is 'Predsjedatelj Skupštine' in čl. 44 st. 2, 3 and 4 and in čl. 45 st. 1, first item. The printed forms are kept: the new items end with full stops inside their lists, "
+            "čl. 41 st. 2 ends without one, and čl. 45 st. 2 begins with a small letter.",
+            "Left inconsistent by the amendments, and kept: čl. 44 st. 1 still sends the acts to the 'Župan' and st. 5 still names the 'Župan', whom 10/05 does not replace there; the first item of čl. 45 st. 1 cites 'stavka 2. i 3. prethodnog članka' for a suspension that čl. 44 st. 4 provides.",
+            "Kept as printed in 4/98: 'samourpave' (čl. 1), 'obavijanju' and 'općanama' (čl. 7), 'odluživanju' (čl. 8), 'humanitamih', 'uspostavija' and 'snabdjevanje' (čl. 9), 'obavija' (čl. 17), 'načeinik' and 'smjenjen' (čl. 21), 'načeinika' (čl. 22), 'naćelnik' (čl. 23), "
+            "'zemijišta' (čl. 26), 'tražii' (čl. 28), 'i imovinsko-pravnim' for 'u' (čl. 34), 'obavijanje' (čl. 35), 'utvrđenim' (čl. 43 st. 3); in 13/00 'prenesne' (čl. 35). Čl. 44 st. 1 abbreviates 'Hercegbosanske županije' as 'Županija' although čl. 1 has done so. "
+            "The space the page sets after an opening quotation mark is left out. The enacting clauses, the proclamations and the signatures are left out.",
+            "Amendment check (2026-12-25): the text layers of the canton's free gazette issues of 1996 to 2025 (300 files, copies of MH-1190) were searched for the law: the register of 2000 lists 13/00 (p. 242) and the issue 10/05 the law of p. 307; no other amendment, correction, "
+            "consolidated text or repeal was found. Not searched: 16 or 17 issues without a text layer (among them 13 to 15/99 and 1 to 3/01) and the issues of 2026, which need a subscription. The Ministry of Justice's list names '4/98, 13/00, 10/05', and the Court posts the same three.",
         ],
     },
 }

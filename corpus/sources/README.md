@@ -157,7 +157,7 @@ Every section of the source records in this directory and the files that hold it
 | Bosansko-podrinjski kanton: local self-government law (MH-1360, MH-1379) | `canton-bosansko-podrinjski` |
 | FBiH cantons: laws on local self-government (MH-1360) | `several` |
 | Hercegovačko-neretvanski kanton: local self-government law (MH-1360) | `canton-hercegovacko-neretvanski` |
-| Kanton 10: local self-government law (MH-1360, MH-1379) | `canton-10` |
+| Kanton 10: local self-government law (MH-1360, MH-1379, MH-1685) | `canton-10` |
 | Kanton Sarajevo: local self-government law (MH-1360) | `canton-sarajevo` |
 | Srednjobosanski kanton: local self-government law (MH-1360) | `canton-srednjobosanski` |
 | Tuzlanski kanton: local self-government law (MH-1360) | `canton-tuzlanski` |

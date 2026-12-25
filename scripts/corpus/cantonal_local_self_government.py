@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Ingests the laws on local self-government of five FBiH cantons (MH-1360, MH-1379).
+"""Ingests the laws on local self-government of six FBiH cantons (MH-1360, MH-1379, MH-1685).
 
-  python3 scripts/corpus/cantonal_local_self_government.py [--act usk|zp|zzh|ks|zdk] [--offline] [--dump]
+  python3 scripts/corpus/cantonal_local_self_government.py [--act usk|zp|zzh|ks|zdk|hbz] [--offline] [--dump]
 
   * usk: Zakon o lokalnoj samoupravi Unsko-sanskog kantona, 8/11 (the gazette's own archive);
   * zp:  Zakon o lokalnoj samoupravi Županije Posavske, 15/19 (the Government's Proton Drive share);
@@ -11,6 +11,8 @@
   * ks:  Zakon o lokalnoj samoupravi (prečišćeni tekst), 22/00 (Općina Centar Sarajevo's copy);
   * zdk: Zakon o lokalnoj samoupravi, Službene novine ZDK 13/98 with 8/00 and 2/05 applied (MH-1379): scans without a text
          layer, transcribed by hand (scripts/corpus/transcribed/); the recipe checks that the issues are the files transcribed.
+  * hbz: Zakon o lokalnoj samoupravi, Narodne novine Hercegbosanske županije 4/98 with 13/00 and 10/05 applied (MH-1685): the
+         Cantonal Court in Livno's copies of the gazette pages, transcribed (4/98 and 13/00 are scans).
 
 The text layers are read with the functions of the cantons' other recipes. FIXES sets the words a scan's recognition
 misread, or the breaks a layout step lost, to those of the rendered page; each fix is met the number of times it says.
@@ -41,8 +43,8 @@ from fetch_act import USER_AGENT, check_sequence, count_articles  # noqa: E402
 ARTICLE = re.compile(r"^(?:Član|Članaka?) (\d+)\.$")
 PART = re.compile(r"^(?:POGLAVLJE )?[IVX]+(?:\.| -) ?(?:- )?[A-ZČĆŽŠĐ]{4}")
 CAPS = re.compile(r"^[A-ZČĆŽŠĐ ]+$")
-DASH = re.compile(r"^- ")               # list items of the transcribed act
-SECTION = re.compile(r"^\d\. (?:Zajedničke odredbe|Općinsko vijeće|Općinski načelnik|Savjet općinskog načelnika)$")
+DASH = re.compile(r"^[-•] ")            # list items of the transcribed acts
+SECTION = re.compile(r"^\d\. (?:Zajedničke odredbe|Općinsko vijeće|Općinski načelnik|Savjet općinskog načelnika)$", re.I)
 ITEM = re.compile(r"^(?:[a-zčćžšđ]{1,2}\)|\d{1,2}[.)]) ")
 # Items labelled with a letter of two characters or a diacritic, which the layout step runs into the item before.
 RUN_IN = re.compile(r"(?<=[;,]) ((?:č|ć|dž|đ|lj|nj|š)\) )")
@@ -140,7 +142,7 @@ def split_act(act: dict, lines: list[str]) -> list[dict]:
             articles[-1]["heading"] = t
         elif not paragraphs:
             paragraphs.append(t)
-        elif ITEM.match(t) or (act["key"] == "zdk" and DASH.match(t)):
+        elif ITEM.match(t) or ("issues" in act and DASH.match(t)):
             paragraphs[-1] += "\n" + t
         elif m := re.match(r"^\((\d+)\) ", t):
             if int(m[1]) != len(paragraphs) + 1:
@@ -149,7 +151,7 @@ def split_act(act: dict, lines: list[str]) -> list[dict]:
         elif t[0].islower():
             # a list without labels (KS čl. 42), or a paragraph cut by the end of a column or page
             paragraphs[-1] += ("\n" if act["key"] == "ks" else " ") + t
-        elif act["key"] in ("ks", "zdk"):
+        elif act["key"] == "ks" or "issues" in act:
             paragraphs.append(t)        # no paragraph of the act is numbered
         else:
             raise SystemExit(f"{articles[-1]['article']}: a line of no known shape: {t[:80]!r}")

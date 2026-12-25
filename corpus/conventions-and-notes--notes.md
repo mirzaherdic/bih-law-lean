@@ -138,6 +138,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Decree on admission to public-sector employment (MH-974) | `notes/canton-10.md` |
 | Zakon o ustanovama (MH-1190) | `notes/canton-10.md` |
 | Decree on accessibility (MH-1211) | `notes/canton-10.md` |
+| Zakon o lokalnoj samoupravi (MH-1685) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
 | Preschool and adult education laws (MH-759) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |

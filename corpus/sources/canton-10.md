@@ -324,17 +324,24 @@ the gazette's is taken) and a stretch of čl. 44 st. (1) that the gazette's laye
 
 **Amendment check.** The text layers of the free issues 3/17 to 10/25 (123 files) name no later act on the decree. 2026 needs a subscription.
 
-## Kanton 10: local self-government law (MH-1360, MH-1379)
-Zakon o lokalnoj samoupravi, Narodne novine HBŽ 4/98 (27. 3. 1998, items 49 and 50, from p. 89), amended by 13/00 and 10/05 (20. 11. 2005, item 200, p. 307). **Gap** (2026-12-24, MH-1379): 4/98 and 10/05 can be read, 13/00 cannot, so the text in force cannot be built.
+## Kanton 10: local self-government law (MH-1360, MH-1379, MH-1685)
 
-- 13/00: the register of 2000 (`/sadrzaj/dokumenti/narodne-novine/registar/Registar_NN_2000.pdf`, text layer) lists the proclamation (item 8, p. 241) and 'Zakon o izmjenama i dopunama zakona o lokalnoj samoupravi' (item 20, p. 242; the next law begins on p. 243). The archive page lists
-  for 2000 that register alone and no issue; the names other years use (`NN_13_2000.pdf`, `broj%2013-00.pdf`, `Broj_13_2000.pdf` …) answer 404, and the Wayback Machine has nothing under `/2000/`.
-- The Ministry of Justice's copy (`/sadrzaj/slike/objave/2023/07/Zakon-o-lokalnoj-samoupravi.pdf`, 14 pages, text layer with diacritics, SHA-256 664e10a4…; its list of regulations names '4/98, 13/00, 10/05') holds 4/98 and 10/05 one after the other, and not 13/00. Two media
-  entries of 2015, 'Zakon o lokalnoj samoupravi i izmjene', which may have held it, answer with an HTML page and are not in the Wayback Machine.
-- 13/00 changed at least čl. 44 and 45: 10/05 čl. 1 replaces 'Župan' in čl. 44 st. 2, 3 and 4 and in čl. 45 st. 1 tač. 1, while čl. 44 of 4/98 has three paragraphs and čl. 45 has neither points nor the word 'Župan'. A text built from 4/98 and 10/05 alone would be wrong.
+Recipe: `scripts/corpus/cantonal_local_self_government.py --act hbz`; edit list `scripts/corpus/amendments/canton-10-zakon-o-lokalnoj-samoupravi.json`.
 
-Needed: pp. 241–242 of 13/00, from the Assembly or the Government. The base text is then ready to ingest from the Ministry's copy, checked against the scan of 4/98 (`/1998/NN_04_1998.pdf`, CCITT images, `scripts/corpus/g4.py`). Later issues with a text layer show no other amendment or repeal
-(MH-1360; 16 or 17 files, among them 13 to 15/99 and 1 to 3/01, have none). All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o lokalnoj samoupravi | Narodne novine Hercegbosanske županije 4/98 of 27. 3. 1998 (items 49 and 50, pp. 89–95), 13/00 of 31. 10. 2000 (pp. 242–243), 10/05 of 20. 11. 2005 (item 200, p. 307) | **Ingested** (MH-1685), 13/00 and 10/05 applied (16 edits); 52 articles |
+
+- **Where the texts are.** The Cantonal Court in Livno posts the gazette pages of all three on its page 'Zakon o lokalnoj samoupravi' (`https://vstv.pravosudje.ba/vstvfo/H/10/article/162224`; found in MH-1677), files
+  `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/<id>`: `160771` (4/98, CCITT scan with a faulty recognised text layer), `160770` (13/00, page images in JPEG strips, no text layer), `160769` (10/05, text layer).
+  MH-1379 had recorded 13/00 as a gap: the Government's archive has only the register of 2000, which lists it (proclamation p. 241, law p. 242). The gap is closed.
+- **How they were read.** All three are transcribed (`scripts/corpus/transcribed/canton-10-zakon-o-lokalnoj-samoupravi-*.txt`). For 4/98 the Ministry of Justice's retyped copy (`/sadrzaj/slike/objave/2023/07/Zakon-o-lokalnoj-samoupravi.pdf`,
+  SHA-256 664e10a4…; it holds 4/98 and 10/05, not 13/00) was compared word by word with a machine reading of the scan and with the page images: it silently corrects misprints of the gazette, which the corpus keeps.
+- vladahbz.com answers with a challenge page (2026-12-25); the Ministry's copy was read from the Wayback Machine (capture 20240804093040).
+- **13/00's date.** Its page headers say 31. 10. 2000, but it prints the proclamation signed on 2. 11. 2000: the day of publication is not certain.
+- **Amendment check** (2026-12-25): 300 text layers of the free archive, 1996–2025, name no other amendment or repeal; 16 or 17 issues have none (among them 13 to 15/99 and 1 to 3/01), 2026 needs a subscription.
+
+All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-1360)".
 
 ## Kanton 10: weapons and public order laws (MH-1649)
 
@@ -364,5 +371,5 @@ Zakon o oružju i streljivu Hercegbosanske županije, 7/26. Recipe: `scripts/cor
 - **Amendment check.** The court's list, with laws up to 12/26, names no later act on it. The newest capture of the Ministry's folder (14. 7. 2026) still holds the earlier law alone.
 - Leads: `documentation/leads/mh-1677-kanton-10-weapons.md`.
 
-**Met on the way** in the same list: 13/00 amending the local self-government law (id 160770, a scan; first page looked at), so the gap of MH-1379 above can be closed: MH-1685. Two laws of 10/26,
+**Met on the way** in the same list: 13/00 amending the local self-government law (id 160770, a scan; first page looked at), so the gap of MH-1379 above was closed in MH-1685. Two laws of 10/26,
 without a text layer and not read, that amend the laws on internal affairs (id 166690) and on police officials (id 166605): MH-1686.
