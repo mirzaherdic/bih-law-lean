@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2445",
+  "title": "Paid leave of a BPK police officer on the death of a member of the immediate family: up to seven working days in a calendar year and seven more (BPK police collective agreement 2/26 čl. 24 st. 1, 5) vs up to five working days in a calendar year (BPK Zakon o policijskim službenicima čl. 113 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 24 st. 1",
+      "quote": "Policijski službenik ima pravo plaćeno odsustvo u trajanju do sedam radnih dana u jednoj kalendarskoj godini u sljedećim slučajevima:\na) smrt člana uže porodice - do sedam radnih dana"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 24 st. 5",
+      "quote": "U slučaju da je policijski službenik iskoristio plaćeno odsustvo u trajanju od sedam dana može mu se odobriti dodatnih sedam dana plaćenog odsustva u slučaju smrti člana uže porodice."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 113 st. 1",
+      "quote": "Policijski službenik ima pravo na plaćeno odsustvo do pet radnih dana u jednoj kalendarskoj godini u sljedećim slučajevima: smrt člana uže porodice: do pet radna dana"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 108",
+      "quote": "Zakon o radu Federacije, ostali zakoni, drug propisi i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijskog službenika ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1825. Addressee: the policijski komesar, who approves paid leave under both texts (law čl. 113 st. 3, agreement čl. 24 st. 2). Witness: an officer whose parent dies, who has used no paid leave that year and asks for seven working days: the agreement gives a right to them, the law a right to at most five in the whole year. After seven used days the agreement allows seven more on such a death; by the law the year's leave is then long used up. The agreement also gives two days for a blood donation, apart from the seven (čl. 24 st. 4 b), where the law gives one within the five. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 108 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. 2 (the most favourable right applies) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Doubts: (1) 'do pet radnih dana' may be read as the measure of what the officer can demand by law, not as a ban on giving more; the figure is worded as an upper limit for the calendar year. (2) The Zakon o radu čl. 53 st. 1 has up to seven working days for the same event, and the agreement follows it; by čl. 108 that law too applies only where the police officials law does not provide otherwise. Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
+  "found_in": "MH-1825",
+  "found_at": "2026-12-25"
+}

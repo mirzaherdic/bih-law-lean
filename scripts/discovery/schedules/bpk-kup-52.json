@@ -1,0 +1,83 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+  "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+  "version": "2/26, not amended to 15/26; transcribed from page images",
+  "id": "bpk-kup-52",
+  "module": "BpkKup52",
+  "title": "BPK police collective agreement 2/26 čl. 52 st. 1: severance of a police officer declared surplus, by years of insurance service",
+  "situation": {
+    "name": "KupSurplusSeverance",
+    "doc": "The severance of one BPK police officer whose employment ends because of surplus (čl. 52 st. 1), by years of pension insurance service."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "penzijski staž osiguranja",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 52 st. 1 tač. a",
+        "quote": "Za penzijski staž osiguranja do 15 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "KupSeveranceSalaries",
+    "doc": "the number of net salaries of severance čl. 52 st. 1 gives",
+    "values": [
+      {
+        "ctor": "m6",
+        "label": "6"
+      },
+      {
+        "ctor": "m12",
+        "label": "12"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer whose employment ends because of surplus",
+    "evidence": {
+      "article": "čl. 52 st. 1",
+      "quote": "Policijski službenik kojem prestaje radni odnos zbog prekobrojnosti ima pravo na otpremninu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 52 st. 1 tač. a",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-52-1-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m6",
+      "evidence": "Za penzijski staž osiguranja do 15 godina, naknada iznosi 6 neto plaća policijskog službenika"
+    },
+    {
+      "cite": "čl. 52 st. 1 tač. b",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-52-1-tb",
+      "when": [
+        [
+          "gt",
+          "service",
+          15
+        ]
+      ],
+      "out": "m12",
+      "evidence": "Za penzijski staž osiguranja preko 15 godina i više naknada iznosi 12 neto plaća policijskog službenika"
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le). 'preko 15 godina i više' is above 15 (gt): 'i više' only repeats 'preko'. Read as 'at least 15' the two items would share exactly 15 years."
+  ],
+  "outside": [],
+  "known": []
+}

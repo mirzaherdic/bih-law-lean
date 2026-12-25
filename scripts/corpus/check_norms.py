@@ -27,6 +27,7 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   `Prilog 1 napomena 1.1.2` (a paragraph printed over the table's width after the rows of 1.1.2); ids
   `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`; a note under no numbered title is `Prilog napomena`, the next
   `Prilog napomena@2`, ids `#prilog-n`, `#prilog-n@2` (MH-1571); an examination programme without a number is `Program`, `#program` (MH-1093);
+  the criteria annexed to a collective agreement are `Kriteriji`, `#kriteriji` (MH-1825);
   a printed form of a rulebook is `Obrazac broj 3`, `#obrazac-broj-3` (MH-1739), or `Obrazac 1`, `#obrazac-1` (MH-1791). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
@@ -50,7 +51,7 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
 # (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791).
-ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program|Obrazac(?: broj)? \d+)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
+ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program|Kriteriji|Obrazac(?: broj)? \d+)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"

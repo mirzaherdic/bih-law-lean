@@ -1,0 +1,52 @@
+{
+  "id": "BIH-2453",
+  "title": "Surplus list in the BPK police: the criteria give points for the work assessments 'naročito uspješan', 'uspješan' and 'zadovoljava' only (BPK police collective agreement 2/26 Kriteriji II), so a police officer assessed 'dobar', 'vrlo dobar' or 'odličan' (BPK Zakon o policijskim službenicima čl. 93 st. 1) has no points by any rule",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "polazeći od stručne spreme, ocjene rada, dužine staža osiguranja, zdravstvenog stanja, socijalne situacije i invalidnosti, a prema Kriterijima."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "Kriteriji",
+      "quote": "II-OCJENE O RADU U POSLJEDNJE DVIJE GODINE\nOcjene:\na) naročito uspješan | 15 bodova\nb) uspješan | 10 bodova\nc) zadovoljava | 5 bodova"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 93 st. 1",
+      "quote": "Policijski službenik ocjenjuje se sljedećim ocjenama:\na) ne zadovoljava;\nb) zadovoljava;\nc) dobar;\nd) vrlo dobar;\ne) odličan."
+    }
+  ],
+  "explanation": "Found in MH-1825. The commissioner sets the list of surplus workers of the Uprava policije by, among others, the work assessment, 'a prema Kriterijima'. The criteria use a scale of three grades that is not the scale of the police officials law. Only 'zadovoljava' is in both, and there it is the lowest passing grade. Witness: two police officers of the same degree of qualification, equal in all else, one assessed 'odličan' in both years, the other 'zadovoljava': the second gets five points by item c), the first none by the words, though the better assessment. No other rule turns one scale into the other. Doubts: (1) the grades may be matched by sense ('odličan' as 'naročito uspješan'), but three passing grades above 'zadovoljava' stand against two in the criteria, and nothing says which goes where. (2) The scale may have been taken from the rules for civil servants, for whom it has an outcome; the criteria are written for all workers of the ministry and the police. (3) The Government's decree on surplus (law čl. 75 st. 11) may have a rule; it is not in corpus/. Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
+  "found_in": "MH-1825",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "Listu prekobrojnih utvrđuje ministar … i policijski komesar … polazeći od stručne spreme, ocjene rada, … a prema Kriterijima",
+    "domain_norm": 1,
+    "situation": "A police officer of the Uprava policije to be ranked for the surplus list, assessed 'odličan', 'vrlo dobar' or 'dobar' in the last two years: the criteria name no points for the grade.",
+    "searched": [
+      "the agreement, čl. 1 to 73 and the whole of the Kriteriji",
+      "BPK Zakon o policijskim službenicima čl. 75, 92 to 95, 141",
+      "FBiH Zakon o radu čl. 96 to 111 (no points or grades)",
+      "the Government's decree on surplus (police law čl. 75 st. 11): not in corpus/, not read"
+    ],
+    "not_discretion": "Čl. 10 st. 2 binds the commissioner to the criteria, which fix points for each grade and leave no assessment; no residual row ('other grades') and no clause of equivalence exists."
+  }
+}

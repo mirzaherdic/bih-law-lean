@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2444",
+  "title": "Basic salary of a BPK police officer when the point of the year is not 1: base times point times coefficient (BPK police collective agreement 2/26 čl. 32 st. 1, 31 st. 2) vs base times coefficient (BPK Zakon o policijskim službenicima čl. 98 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 32 st. 1",
+      "quote": "Osnovna plaća utvrđuje se množenjem osnovice za plaću iz člana 31. ovog Kolektivnog ugovora i boda za obračun plaće sa utvrđenim koeficijentom platnog razreda."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 31 st. 2",
+      "quote": "Pored osnovice za obračun plaće koristit će se i bod za obračun plaće koji se utvrđuje Zakonom o izvršavanju budžeta za svaku budžetsku godinu ili Odlukom o privremenom finansiranju"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 98 st. 1",
+      "quote": "Osnovnu plaću policijskog službenika određuje osnovica iz člana 97. Stav (1) ovog Zakona pomnožena sa vrijednošću koeficijenta platnog razreda iz člana 97. stav (3) ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 108",
+      "quote": "Zakon o radu Federacije, ostali zakoni, drug propisi i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijskog službenika ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1825. The Government's pay decree 6/22 čl. 6 st. 3 and 7 st. 1 has the same rule; the agreement repeats it for all workers of the ministry. Addressee: the Uprava policije, which calculates and pays the basic salary. The law determines it by two factors, the common base and the coefficient of the pay grade. The agreement multiplies by a third, the 'bod', set beside the base ('Pored osnovice'). Witness (figures for illustration): base 450 KM, point 1,03, rank policajac (2,70), no years of service or supplements: 1.215 KM by the law, 1.251,45 KM by the agreement. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 108 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. 2 (the most favourable right applies) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Doubts: (1) the point may be read as a part of the base, so that base times point is the law's 'osnovica'; čl. 31 st. 2 sets it 'pored osnovice', as something else. (2) With a point of 1 nothing collides. (3) The point is set by a yearly law, later than the police officials law and of the same rank; if that law itself orders the multiplication for police officers, it and not the agreement departs from čl. 98. (4) The law may be read as fixing the least the officer gets. Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
+  "found_in": "MH-1825",
+  "found_at": "2026-12-25"
+}

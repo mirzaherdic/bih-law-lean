@@ -283,6 +283,16 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#program", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog-1")])))
 
+    def test_annex_of_criteria(self):   # MH-1825: "Kriteriji" of the BPK police collective agreement; its rows are lettered
+        annex = {"article": "Kriteriji", "heading": "", "paragraphs": ["I-STRUČNA SPREMA\na) visoka | 30 bodova", "II-OCJENE\na) uspješan | 10 bodova"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Kriteriji", "kriteriji", "visoka | 30 bodova"), norm("Kriteriji", "kriteriji.2", "uspješan | 10 bodova")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("#kriteriji", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog")])))
+
     def test_notes_of_a_table_annex_without_numbered_titles(self):   # MH-1571: the FBiH Lista invaliditeta
         annex = {"article": "Prilog", "heading": "", "paragraphs": ["R.B. | OPIS | %", " | GLAVA I", "1. | Ruka | 90%",
                                                                     "DODATAK Prvi.", "2. | Šaka | 70%", "Napomena: Drugi."]}

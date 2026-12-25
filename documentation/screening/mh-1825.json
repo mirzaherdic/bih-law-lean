@@ -1,0 +1,356 @@
+{
+ "issue": "MH-1825",
+ "kind": "sweep",
+ "title": "Ingest the Bosansko-podrinjski kanton police collective agreement and compare it with the police officials law, the pay decree, the FBiH police pay law and the labour law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+   "fingerprint": "a8433a55e6e51b6d506541e773997c49a029ce581c30db5edb4cec0c8de13a76",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+   "fingerprint": "59df7a4c42284a9e1782113db97a3cb55070d0fc44ac016d396a2443179e2e18",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-strajku",
+   "fingerprint": "26011b9eb2878987e1c418156834090f434410af9b6948edd3bf48cf660b3dcb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "The agreement read whole against the five acts. Eleven pairs: seniority against each police law, the floor of 50%, the point as a third factor, paid and unpaid leave, the break, the surplus list, the transfer of a union representative, severance by insurance service, probation. The rest read and not added, with reasons in the leads file.",
+    "findings": [
+     "BIH-2441",
+     "BIH-2442",
+     "BIH-2443",
+     "BIH-2444",
+     "BIH-2445",
+     "BIH-2446",
+     "BIH-2447",
+     "BIH-2448",
+     "BIH-2449",
+     "BIH-2450",
+     "BIH-2451"
+    ],
+    "related": [
+     "BIH-0742",
+     "BIH-1411",
+     "BIH-1542",
+     "BIH-1543",
+     "BIH-1546",
+     "BIH-1547",
+     "BIH-2411",
+     "BIH-2419",
+     "BIH-2420",
+     "BIH-2421",
+     "BIH-2423",
+     "BIH-2424",
+     "BIH-2432"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police agreement čl. 34, Kriteriji",
+     "FBiH police pay law čl. 9"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "The categories are the rank (ten rows, čl. 34, the same coefficients as the decree and the federal table) and the grade of the work assessment (read, a gap: BIH-2453); no case has two values."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK police agreement čl. 22 st. 1 tač. e–l"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-kup-22.json",
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Annual leave by years of service: overlaps at 5, 7, 10, 12, 15 and 20 years, no gap from 3 years.",
+    "findings": [
+     "BIH-2452"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 52 st. 1"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-kup-52.json",
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Severance by years of insurance service: 'preko 15 godina i više' read as above 15, no overlap and no gap."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK police agreement čl. 11, 31, 32, 36–38, 42, 43, 48, 49, 51",
+     "BPK police law čl. 98–106",
+     "FBiH police pay law čl. 6, 7, 33"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Computed amounts: percentages times years with a ceiling, products of base, point and coefficient, shares of the average salary, years counted 16 for 12. No tool takes them; read and calculated by hand, the collisions are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Each exception and floor of the agreement has cases, unpaid leave to serve a sentence included (police law čl. 136 tač. i). References to conciliation and arbitration lost their old object, as in MH-1071."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Each duty of the agreement can be met alone: a payment, a calculation, a decision or a consultation."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "15 definitions in the agreement, the police law and the federal pay law; no term twice in one legal order. 'Penzijski staž osiguranja' (čl. 52) is an undefined mix of two terms of the pension law, told in BIH-2450; 'rukovodilac organa' (čl. 20, 38, 39) is undefined and is read as the minister.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK police agreement čl. 10 st. 2, Kriteriji II",
+     "BPK police law čl. 75, 92–95"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "The criteria for the surplus list give points for grades of work assessment that police officers do not get.",
+    "findings": [
+     "BIH-2453"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 1–73"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Leave, severance, increases, transport and the table of ranks leave no case of the agreement's own domain without an outcome; what it does not regulate for civil servants and employees goes to their rules (čl. 2, 33)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "Agreement of 2026 (to 31. 12. 2026 and at most 90 days, as Zakon o radu čl. 140 st. 3), police law of 2019, decree of 2022, federal law of 2010: all in force together. Applied from 1. 2. 2026, in force from 4. 2. 2026: three days back, in the workers' favour."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police agreement čl. 1–73 and Kriteriji",
+     "BPK police law čl. 69–75, 91–118, 136 against it",
+     "BPK pay decree čl. 3–29 against it",
+     "FBiH police pay law čl. 1–35 against it",
+     "FBiH Zakon o radu čl. 14, 19, 36–53, 95–111, 137–145 against it",
+     "FBiH Zakon o štrajku čl. 1–16 against it"
+    ],
+    "acts": [
+     "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-strajku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1825-bpk-police-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

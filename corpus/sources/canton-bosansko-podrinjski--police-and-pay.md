@@ -128,9 +128,23 @@ Government's archive (`bpkg.gov.ba`), text layer, Bosnian, Latin; SHA-256 in the
 | Uredba o plaćama, naknadama i platnoj listi policijskih službenika (Government, 135th session, 9. 6. 2022, Broj 03-11-1000/22; under čl. 141 f of the police officials law) | 6/22 (15. 7. 2022, item 522), pp. 1508–1518; in force 16. 7. 2022, applied from 1. 6. 2022 | `media/images/2011/07/novine-06-22.pdf` | **Ingested**; 113 norms |
 | Uredba o izmjeni (Broj 03-11-2646-1/23) | 16/23 (29. 12. 2023, item 1376), pp. 3368–3369; in force 30. 12. 2023 | `media/images/2024/01/Broj-16.pdf` | **Applied** (čl. 18 st. 2) |
 | Uredba o plaćama i naknadama policijskih službenika 11/07, 15/10, 13/12, 5/14, 17/16, 12/17, 5/19 | various | the archive | Not ingested: ended by 6/22 čl. 31 |
-| Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove BPK (Government, Sindikat policije BPK, Udruženje Sindikat Uprave policije; signed 30. 1. 2026, applied from 1. 2. 2026) | **2/26** (3. 2. 2026, item 154), pp. 450–468; before it 4/22 (item 349, pp. 1010–1026) and 6/25 (item 615, pp. 1442–1457); protocols on negotiations 2/24 (item 297), 6/25 (item 614), 13/25 (item 1328) | `media/images/2011/07/novine-2-26-1.pdf`, PDF pages 234–252 | **Not ingested**: printed as images without a text layer, 73 articles and an annex; MH-1825 (leads in `documentation/leads/mh-1816-bpk-police-pay-decree.md`) |
+| Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove BPK (Government, Sindikat policije BPK, Udruženje Sindikat Uprave policije; signed 30. 1. 2026, applied from 1. 2. 2026) | **2/26** (3. 2. 2026, item 154), pp. 450–468; before it 4/22 (item 349, pp. 1010–1026) and 6/25 (item 615, pp. 1442–1457); protocols on negotiations 2/24 (item 297), 6/25 (item 614), 13/25 (item 1328) | `media/images/2011/07/novine-2-26-1.pdf`, PDF pages 234–252 | 2/26 **ingested** (MH-1825, next section); the earlier agreements and the protocols not |
 | Laws on the execution of the budget (each sets the pay base and the point of the year; 2026: 13/25, 1/26) | yearly | the archive | Not ingested (yearly budget acts) |
 | Pravilnik on work at night, on weekends and holidays (under čl. 110 st. 5 of the police officials law) | 2/22 | the archive | Not ingested (bylaw) |
 
 Amendment check (2026-12-25): the archive's list was read again, newest issue 15/26. The text of the issues from 6/22 on, transliterated, was searched for the decree's title and number:
 2/24 cites it as 6/22, 8/25 as '6/22, 16/23'. No other amendment, correction or repeal. Not covered: pages printed as images only.
+
+## BPK Goražde: police collective agreement (MH-1825)
+
+Recipe: `scripts/corpus/bpk_police_agreement.py`, from the transcription `scripts/corpus/transcribed/bpk-kolektivni-ugovor-mup-2-26.txt`; it checks the SHA-256 of the issue and the running heads of pp. 450–468. The pages of the act
+are images (only the running heads have a text layer), typed by eye from page thirds; no OCR.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove (signed 30. 1. 2026, Broj 03-30-180-1/26, 14/26, 22/26) | 2/26 (3. 2. 2026, item 154), pp. 450–468; `media/images/2011/07/novine-2-26-1.pdf`, PDF pages 234–252 | **Ingested**, 73 articles and the annex; 261 norms |
+| The agreements before it | 4/22 (item 349), 6/25 (item 615), images too | Not ingested: replaced. Not compared with 2/26 |
+| Pravilnik on work at night, weekends and holidays | 2/22 | Not ingested: the rates of the agreement's čl. 37 were not compared with it |
+
+Amendment check (2026-12-25): the text of 3/26 to 15/26, in both scripts, was searched for 'kolektivn': no amendment, correction or repeal; 3/26 prints contract forms for cadets that refer to a collective agreement. Not covered: pages
+printed as images only; issues after 15/26.

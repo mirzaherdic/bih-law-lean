@@ -1,0 +1,227 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove",
+  "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+  "version": "2/26, not amended to 15/26; transcribed from page images",
+  "id": "bpk-kup-22",
+  "module": "BpkKup22",
+  "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: the increase of a police officer's annual leave by years of service",
+  "situation": {
+    "name": "KupLeaveIncrease",
+    "doc": "A police officer's annual leave for a year (čl. 22), by the officer's service (radni staž) in completed years, for the increase for service of st. 1 tač. e–l."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radni staž (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 22 st. 1 tač. e",
+        "quote": "radni staž od 3 do 5 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "KupIncrease",
+    "doc": "the number of working days by which st. 1 tač. e–l raise the starting number of days (čl. 16) for service",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "dva radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "četiri radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "pet radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "šest radnih dana"
+      },
+      {
+        "ctor": "d7",
+        "label": "sedam radnih dana"
+      },
+      {
+        "ctor": "d9",
+        "label": "devet radnih dana"
+      },
+      {
+        "ctor": "d11",
+        "label": "jedanaest radnih dana"
+      },
+      {
+        "ctor": "d12",
+        "label": "dvanaest radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of service: the bands for service begin at 3 years (tač. e); below that there is no increase for service, which is an outcome",
+    "evidence": {
+      "article": "čl. 22 st. 1",
+      "quote": "uvećava se prema sljedećim osnovama i mjerilima:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 22 st. 1 tač. e",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-te",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "radni staž od 3 do 5 godina - dva radna dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. f",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-tf",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d4",
+      "evidence": "radni staž od 5 do 7 godina - četiri radna dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. g",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-tg",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d5",
+      "evidence": "radni staž od 7 do 10 godina - pet radnih dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. h",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-th",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d6",
+      "evidence": "radni staž od 10 do 12 godina - šest radnih dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. i",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-ti",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d7",
+      "evidence": "radni staž od 12 do 15 godina - sedam radnih dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. j",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-tj",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d9",
+      "evidence": "radni staž od 15 do 20 godina - devet radnih dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. k",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-tk",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d11",
+      "evidence": "radni staž od 20 do 25 godina - jedanaest radnih dana"
+    },
+    {
+      "cite": "čl. 22 st. 1 tač. l",
+      "norm": "canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove#cl-22-1-tl",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d12",
+      "evidence": "radni staž preko 25 godina - dvanaest radnih dana"
+    }
+  ],
+  "readings": [
+    "'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above.",
+    "St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them."
+  ],
+  "outside": [],
+  "known": []
+}

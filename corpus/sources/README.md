@@ -247,6 +247,7 @@ Every section of the source records in this directory and the files that hold it
 | BPK Goražde: decree on police pay (MH-1816) | `canton-bosansko-podrinjski--police-and-pay` |
 | Unsko-sanski kanton: police pay decision and police collective agreement (MH-1817) | `canton-unsko-sanski` |
 | Županija Posavska: police pay decree and police collective agreement (MH-1818) | `canton-posavski` |
+| BPK Goražde: police collective agreement (MH-1825) | `canton-bosansko-podrinjski--police-and-pay` |
 | Unsko-sanski kanton: rulebook on the permanent police supplement and agreements on the police pay base (MH-1827) | `canton-unsko-sanski` |
 | BPK Goražde: regulation on the fund for building land (MH-1832) | `canton-bosansko-podrinjski` |
 | FBiH: base for police salaries, 2024 to 2026 (MH-1836) | `fbih--labour-and-civil-service` |

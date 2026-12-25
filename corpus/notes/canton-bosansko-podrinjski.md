@@ -222,5 +222,16 @@ Acts: `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-pol
   The coefficients are those of the federal law (45/10 čl. 9) for the same ten ranks. Seniority: 0,6 % for each completed year on the *whole* salary, with the award for results (čl. 13 st. 1, 4).
 - **Dates.** In force 16. 7. 2022, applied from 1. 6. 2022 (čl. 32); procedures open on 16. 7. 2022 end by the earlier decree (čl. 30). 16/23 took the words on official trips out of čl. 18 st. 2.
 - **Numbering.** Two divisions carry the number V; the articles run on.
-- **Collective agreement** of the ministry's employees (2/26, before it 4/22 and 6/25): not in the corpus, see the source record; it gives the more favourable right (its čl. 3).
+- **Collective agreement** of the ministry's employees (2/26): next section.
 - Compared with the police law and FBiH 45/10 in MH-1816: `documentation/leads/mh-1816-bpk-police-pay-decree.md`.
+
+## Police collective agreement (MH-1825)
+
+Acts: `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove`
+
+- **Who it binds.** Police officers, civil servants and employees of the Ministry and its Police Administration ('uposlenici'); čl. 9, 11, 22, 24–26, 34, 36, 37, 38 st. 1, 52 and 53 speak of police officers only, čl. 29, 33 and 38 st. 3 of the others.
+- **Place.** Below the law (ZR čl. 141 st. 1); the police officials law čl. 108 lets it in where that law does not provide otherwise. Its čl. 3 gives the more favourable right.
+- **Time.** 31. 12. 2026 is its last day (čl. 71), then at most 90 days. Look for a new agreement before using it for 2027.
+- **Text.** Page images, typed by eye; the articles that findings cite were read twice. Misprints are listed in `meta.json`. 'Rukovodilac organa' (čl. 20, 38, 39) is not defined.
+- **Annex.** `Kriteriji` (points for the surplus list, čl. 10); its three grades of work assessment are not the five of the police officials law čl. 93.
+- Compared in MH-1825: `documentation/leads/mh-1825-bpk-police-agreement.md`.

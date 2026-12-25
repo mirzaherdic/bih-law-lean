@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1825 · BPK police collective agreement (2/26, page images) transcribed and ingested: 73 articles, annex, 261 norms; 13 candidates against the police officials law, the FBiH police pay law and itself (BIH-2441 to 2453); certify batches MH-1838, MH-1839. Norms can cite `Kriteriji`
 - 2026-12-25 · MH-1524 · BIH-1714, BIH-1715 and BIH-1716 cross-checked and certified (periods counted from the entry into force of 'ovog zakona' in text inserted into the state residence and identity card laws)
 - 2026-12-25 · MH-1844 · FBiH rulebook on the conditions for private practice (104/13 with 16/14, 66/15, 1/26) ingested: 70 articles, 220 norms; BIH-2091 read again, its doubt on the rulebook settled, stays a candidate
 - 2026-12-25 · MH-1523 · Cross-checked BIH-1711, BIH-1712 and BIH-1713: second formalizations written blind prove all three; certified, with the differences in their explanations

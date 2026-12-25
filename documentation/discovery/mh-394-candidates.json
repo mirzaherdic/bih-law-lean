@@ -1230,6 +1230,325 @@
       }
     },
     {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. e",
+        "čl. 22 st. 1 tač. f"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_e_c22_1_f"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-2452",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. e and čl. 22 st. 1 tač. f both apply at radni staž (godina) = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. e",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 3 do 5 godina - dva radna dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. f",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 5 do 7 godina - četiri radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 5 godina both čl. 22 st. 1 tač. e and čl. 22 st. 1 tač. f apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. f",
+        "čl. 22 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_f_c22_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. f and čl. 22 st. 1 tač. g both apply at radni staž (godina) = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. f",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 5 do 7 godina - četiri radna dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. g",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 7 do 10 godina - pet radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 7 godina both čl. 22 st. 1 tač. f and čl. 22 st. 1 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. g",
+        "čl. 22 st. 1 tač. h"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_g_c22_1_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. g and čl. 22 st. 1 tač. h both apply at radni staž (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. g",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 7 do 10 godina - pet radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. h",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 10 do 12 godina - šest radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 10 godina both čl. 22 st. 1 tač. g and čl. 22 st. 1 tač. h apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. h",
+        "čl. 22 st. 1 tač. i"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_h_c22_1_i"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. h and čl. 22 st. 1 tač. i both apply at radni staž (godina) = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. h",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 10 do 12 godina - šest radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. i",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 12 do 15 godina - sedam radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 12 godina both čl. 22 st. 1 tač. h and čl. 22 st. 1 tač. i apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. i",
+        "čl. 22 st. 1 tač. j"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_i_c22_1_j"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. i and čl. 22 st. 1 tač. j both apply at radni staž (godina) = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. i",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 12 do 15 godina - sedam radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. j",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 15 do 20 godina - devet radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 15 godina both čl. 22 st. 1 tač. i and čl. 22 st. 1 tač. j apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-kup-22",
+      "pair": [
+        "čl. 22 st. 1 tač. j",
+        "čl. 22 st. 1 tač. k"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkKup22",
+        "theorem": "BihLaw.Discovery.BpkKup22.genuine_c22_1_j_c22_1_k"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: čl. 22 st. 1 tač. j and čl. 22 st. 1 tač. k both apply at radni staž (godina) = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. j",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 15 do 20 godina - devet radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+            "article": "čl. 22 st. 1 tač. k",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+            "quote": "radni staž od 20 do 25 godina - jedanaest radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-kup-22: at radni staž (godina) = 20 godina both čl. 22 st. 1 tač. j and čl. 22 st. 1 tač. k apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od N do M' takes in both ends ('od' at least, 'do' at most), as in bpk-zps-112, whose table the agreement repeats; 'preko' is above. St. 2 adds up the days of all items; the bands of service are read as steps of one ground, so an officer has one of them. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-upns-28",
       "pair": [
         "čl. 28 st. 2",

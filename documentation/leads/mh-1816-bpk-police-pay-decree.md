@@ -45,7 +45,9 @@ Acts: the Government's Uredba o plaćama, naknadama i platnoj listi policijskih 
 - definition_defect: `definitions.py` on the three acts, 11 definitions; one in the decree (distance, čl. 17 st. 4), clear; no pair of one term in one legal order; the circles in federal čl. 2 are names mentioned.
 - temporal_scope: ZPS čl. 98 (2019) is older than the decree (2022); all in force together.
 
-## The collective agreement: not in `corpus/`
+## The collective agreement: ingested and compared in MH-1825
+
+The text below is as MH-1816 left it; the result is in `mh-1825-bpk-police-agreement.md`.
 
 'Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde', 2/26 of 3. 2. 2026, item 154, pp. 450–468, applied from 1. 2. 2026 (before it 4/22, item 349, and
 6/25, item 615). Its pages are images without a text layer, so it needs a transcription by eye; follow-up: MH-1825. Read in part: čl. 3 (the more favourable right), 32 (floor 50%), 34 (the

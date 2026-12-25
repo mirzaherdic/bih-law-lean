@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2446",
+  "title": "Unpaid leave of a BPK police officer who serves a prison sentence that does not end the employment: at most six months (BPK police collective agreement 2/26 čl. 26 st. 1 tač. j, st. 2) vs at most 30 days in a calendar year (BPK Zakon o policijskim službenicima čl. 114)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 26 st. 2",
+      "quote": "Odsustvo iz stava (1) ovog člana, može trajati do 30 dana u toku jedne kalendarske godine, osim u slučaju iz tačke j) kada se neplaćeno odsustvo može odobriti najduže šest mjeseci. Pravo se ostvaruje donošenjem rješenja od strane policijskog komesara."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 26 st. 1 tač. j",
+      "quote": "izdržavanje kazne zatvora koje za posljedicu ne prouzrokuje prestanak radnog odnosa."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 114",
+      "quote": "Na zahtjev policijskog službenika policijski komesar može odobriti neplaćeno odsustvo u periodu od najduže 30 dana u jednoj kalendarskoj godini."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 108",
+      "quote": "Zakon o radu Federacije, ostali zakoni, drug propisi i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijskog službenika ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1825. Addressee: the policijski komesar, who decides on unpaid leave under both texts. Witness: an officer finally sentenced to three months of prison for a traffic offence, who keeps the job (čl. 136 tač. i of the law: a final prison sentence ends the employment, except one of up to six months for a traffic offence) and asks for unpaid leave for the three months, all in one calendar year: the agreement lets the commissioner approve it, the law only 30 days. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 108 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. 2 (the most favourable right applies) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Doubts: (1) the law's čl. 114 may be read as covering leave at the officer's own wish only, and absence to serve a sentence, which čl. 136 tač. i presupposes, as a case it does not regulate; then čl. 108 lets the agreement in. This is the main doubt; but čl. 114 names no grounds, and the agreement treats both as one unpaid leave on request. (2) A sentence of up to 30 days, or one split between two calendar years, can fit in both. Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
+  "found_in": "MH-1825",
+  "found_at": "2026-12-25"
+}

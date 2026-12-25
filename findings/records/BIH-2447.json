@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2447",
+  "title": "Break during the working day of a BPK police officer: does not count into working time (BPK police collective agreement 2/26 čl. 13 st. 2, 12 st. 3) vs the 40 hours of the week include it (BPK Zakon o policijskim službenicima čl. 109 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 13 st. 2",
+      "quote": "Odmor u toku rada ne ulazi u radno vrijeme."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Sedmično radno vrijeme uposlenika je 40 sati."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 109 st. 2",
+      "quote": "Sedmično radno vrijeme policijskog službenika u pravilu se raspoređuje na pet radnih dana i traje 40 sati, što uključuje odmor u toku radnog dana i sedmice propisan Zakonom o radu."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "article": "čl. 108",
+      "quote": "Zakon o radu Federacije, ostali zakoni, drug propisi i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijskog službenika ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1825. Addressee: the Uprava policije, which schedules and records working time. Both texts set 40 hours a week. The law counts the daily break into them, the agreement does not. Witness: an officer who works Monday to Friday, eight hours a day, with a break of 30 minutes each day (agreement čl. 13 st. 1): by the law the week is 40 hours from arrival to departure, 37,5 hours of work and 2,5 of breaks; by the agreement the breaks come on top and the officer is at work 42,5 hours. An officer who was at work 40 hours, breaks included, has done the full week by the law and owes 2,5 hours by the agreement. The agreement gives less than the law here, so its own čl. 3 st. 2 (the most favourable right) also points to the law; but čl. 13 st. 2 is written for every 'uposlenik', police officers included (čl. 1), with no exception. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law, and čl. 108 of the police officials law lets collective agreements in only 'ukoliko nije drugačije određeno ovim Zakonom'. That names the law's rule as the one to apply; read as in MH-1070 (docs/method/conflicts.md), the lower rule stays a finding. The agreement's own čl. 3 st. 2 (the most favourable right applies) stands in the lower act and does not settle it, and Zakon o radu čl. 19 lets an agreement give more than that law only. Doubts: (1) the Zakon o radu čl. 44 st. 3, to which the law refers for the break, does not count it into working time; the law's 'propisan Zakonom o radu' may refer to the length of the break only, or to its whole regime, and then the law would contradict itself. (2) 'Odmor u toku … sedmice' cannot lie inside 40 working hours, so 'uključuje' may be loose wording for 'the officer also has these rests'. (3) čl. 13 st. 2 may be read as meant for civil servants and employees only; its words do not say so. Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
+  "found_in": "MH-1825",
+  "found_at": "2026-12-25"
+}
