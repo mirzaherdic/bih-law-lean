@@ -107564,11 +107564,32 @@
         "article": "čl. 33 st. 4",
         "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
         "quote": "Poslove zaštite na radu poslodavac može da obavlja sam u djelatnostima trgovine, ugostiteljstva i turizma, finansijsko-tehničkih i poslovnih usluga, obrazovanja, nauke i informacija, zdravstvene i socijalne zaštite i u stambeno-komunalnim djelatnostima, ako ima do 30 radnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu i uvjetima obavljanja poslova zaštite na radu kod poslodavca",
+        "gazette": "Službene novine Federacije BiH 34/21",
+        "article": "čl. 6 st. 1",
+        "url": "https://feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-obavljanja-poslova-zastite-na-radu-kod-poslodavca.pdf",
+        "quote": "Ako se u nedostatku stručnog osoblja iz člana 5. ovog pravilnika poslovi iz oblasti zaštite na radu ne mogu organizovati kod poslodavca, poslodavac iz člana 5. ovog pravilnika će angažovati ovlaštenu organizaciju za zaštitu na radu."
       }
     ],
-    "explanation": "Who: a small employer in an activity čl. 33 st. 4 of the law does not list. Witness: a garment workshop with ten workers, no job with increased risk by its internal act, and nobody with professional training in safety. The law lets an employer do the safety work itself only in the listed activities; elsewhere, where professional staff is missing, it 'will engage' an authorised organisation (st. 2). The rulebook copies the list and adds 'kao i u drugim djelatnostima', so the list no longer limits anything: the workshop may do the work itself and engage nobody. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 33 st. 5 lets the minister regulate the manner and conditions of the work 'u zavisnosti od rizika, djelatnosti i broja radnika', which may be read as a power to widen st. 4; it speaks of how the work is done, not of who is freed from st. 2; (2) st. 2 has the condition that the work 'cannot be organised' at the employer's: the witness has no professional staff, and outside st. 4 the law knows no work without it; (3) that st. 4 is a closed list is an a contrario reading. The other condition the rulebook adds (no jobs with increased risk) concerns BIH-1994. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: a small employer in an activity čl. 33 st. 4 of the law does not list. Witness: a garment workshop with ten workers, no job with increased risk by its internal act, and nobody with professional training in safety. The law lets an employer do the safety work itself only in the listed activities; elsewhere, where professional staff is missing, it 'will engage' an authorised organisation (st. 2). The rulebook copies the list and adds 'kao i u drugim djelatnostima', so the list no longer limits anything: the workshop may do the work itself and engage nobody. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1441 (BihLaw.Findings.Bih2009.conflict), on an open term: the duty of st. 2 needs not only missing staff but that for want of it the work 'cannot be organised' at the employer's, which neither act defines. For it: if small employers without staff could organise the work in every activity, the list of st. 4 would have no effect. Readings: (1) čl. 6 st. 1 of the rulebook, which the candidate had not considered, repeats st. 2 of the law for 'the employer of čl. 5' that lacks 'the professional staff of čl. 5'. Čl. 5 asks for staff only in its st. 2 (more than 30 workers), so čl. 6 is read as not reaching the employers of st. 1; if it did, with the condition of the law, the acts would say the same and nothing would collide (no_conflict_if_article_6_reaches). (2) Čl. 33 st. 5 lets the minister regulate the manner and conditions of the work by risk, activity and number of workers. A condition added to st. 4 is within that power; freeing further employers from st. 2 is read as outside it. If it were within, nothing would collide (no_conflict_if_delegated). (3) In the listed activities the two acts agree (listed_no_conflict). Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2009",
+      "theorem": "BihLaw.Findings.Bih2009.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "poslovi zaštite i prevencije ne mogu organizovati kod poslodavca",
+        "article": "Zakon o zaštiti na radu čl. 33 st. 2",
+        "decided_by": "the labour inspectorate, under court review",
+        "why": "neither act says when the work cannot be organised at an employer that has no professional staff; the conflict holds only if it cannot in the case at hand"
+      }
+    ]
   },
   {
     "id": "BIH-2010",
@@ -107606,9 +107627,21 @@
         "quote": "federalni ministar izdaje dozvolu za obavljanje sljedećih stručnih poslova: … periodičnih pregleda i ispitivanja fizičkih, hemijskih i bioloških štetnosti … osposobljavanje radnika za siguran rad … procjenu rizika na mjestima rada i radne okoline iz člana 23. ovog zakona."
       }
     ],
-    "explanation": "Who: an employer with at least one job with increased risk that has no staff able to do the safety work. Witness: a sawmill with 20 workers whose safety worker has left and cannot be replaced at once. Čl. 33 st. 2 of the law orders every employer in that position to engage an authorised organisation for the work of protection and prevention, without an exception for risk. Čl. 9 of the rulebook allows engagement 'samo' for the tasks that need a licence (inspections, training, risk assessment, čl. 64 st. 1 of the law), so the rest (internal supervision, plans, instructions, čl. 35) may not be given to it. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 34 st. 1 of the law makes such an employer designate a worker of its own; it may be read as the special rule that shuts out čl. 33 st. 2, which would make čl. 9 its mere consequence. But designating a worker and engaging an organisation do not exclude each other, and čl. 20 st. 3 and 43 tač. d of the law speak of engagement without that limit; (2) the lack of staff may be read as an unlawful state the employer must end, which does not remove the duty of st. 2 while it lasts. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: an employer with at least one job with increased risk that has no staff able to do the safety work. Witness: a sawmill with 20 workers whose safety worker has left and cannot be replaced at once. Čl. 33 st. 2 of the law orders every employer in that position to engage an authorised organisation for the work of protection and prevention, without an exception for risk. Čl. 9 of the rulebook allows engagement 'samo' for the tasks that need a licence (inspections, training, risk assessment, čl. 64 st. 1 of the law), so the rest (internal supervision, plans, instructions, čl. 35) may not be given to it. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1441 (BihLaw.Findings.Bih2010.conflict), on an open term: that for want of staff the work 'cannot be organised' at the employer's, which the law does not define. Readings: (1) Čl. 34 st. 1 of the law makes such an employer designate a worker of its own. It does not shut out čl. 33 st. 2: st. 2 has no exception for risk, the conditions of the two cross (articles_33_34_cross), and an employer can designate a worker and engage an organisation (articles_33_34_compatible); čl. 20 st. 3 and 43 tač. d speak of engagement without that limit. If it did shut st. 2 out, čl. 9 of the rulebook would only draw the consequence and nothing would collide (no_conflict_if_article_34_special). (2) St. 2 is read as ordering engagement for the work that cannot be organised, as čl. 6 st. 1 and 3 of the rulebook read the same words for other employers; if engagement for any licensed task were enough, both could be honoured (no_conflict_if_any_engagement). (3) The power of čl. 33 st. 5 to set the manner and conditions of the work by risk is read as not covering a ban on what st. 2 orders. (4) That the lack of staff may itself be unlawful (čl. 34) does not end the duty of st. 2 while it lasts. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2010",
+      "theorem": "BihLaw.Findings.Bih2010.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "poslovi zaštite i prevencije ne mogu organizovati kod poslodavca",
+        "article": "Zakon o zaštiti na radu čl. 33 st. 2",
+        "decided_by": "the labour inspectorate, under court review",
+        "why": "the law does not say when the work cannot be organised at an employer that has no professional staff; the conflict holds only if it cannot in the case at hand"
+      }
+    ]
   },
   {
     "id": "BIH-2011",
@@ -107646,9 +107679,13 @@
         "quote": "radnik za zaštitu na radu je lice kojem poslodavac povjeri izvršavanje stručnih poslova sigurnosti i zaštite zdravlja na radu"
       }
     ],
-    "explanation": "Who: an employer with more than 30 workers whose internal act finds no job with increased risk, and the worker it entrusts with the safety work. Witness: a trading company with 50 workers and a technician with secondary education and six years in safety work, who has not passed the professional examination. The rulebook lets the company organise the work with that worker. The law calls whoever is entrusted with the professional safety work a 'radnik za zaštitu na radu', and čl. 34 st. 4 asks every such worker for the examination. The rulebook 83/21 on the conditions for safety workers (čl. 5 st. 1) asks for a degree, two years and the examination too. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 34 st. 1 speaks of employers with jobs with increased risk, and st. 4 may be read as limited to the workers of st. 1; its words and the definition have no such limit; (2) čl. 33 st. 5 lets the minister set the conditions for the 'stručno osoblje' of čl. 33 st. 2, which may be a second kind of staff; the law does not say how it would differ from the safety worker; (3) the worker of čl. 5 st. 2 is taken to be the one entrusted with the work, which the rulebook implies. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+    "explanation": "Who: an employer with more than 30 workers whose internal act finds no job with increased risk, and the worker it entrusts with the safety work. Witness: a trading company with 50 workers and a technician with secondary education and six years in safety work, who has not passed the professional examination. The rulebook lets the company organise the work with that worker. The law calls whoever is entrusted with the professional safety work a 'radnik za zaštitu na radu', and čl. 34 st. 4 asks every such worker for the examination. The rulebook 83/21 on the conditions for safety workers (čl. 5 st. 1) asks for a degree, two years and the examination too. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1441 (BihLaw.Findings.Bih2011.conflict). Readings: (1) Čl. 34 st. 1 speaks of employers with jobs with increased risk; st. 4 and the definition speak of the safety worker without that limit and are read so. If st. 4 were limited to the workers of st. 1, no employer would be under both (no_conflict_if_risk_only). (2) The list of čl. 5 st. 2 is read as complete, because čl. 8 st. 2 of the same rulebook does ask the safety workers of employers with increased risk for the examination; read as adding to the law's conditions, it collides with nothing (no_conflict_if_cumulative). (3) The minister sets conditions for the 'stručno osoblje' under čl. 33 st. 5, but by the definition whoever is entrusted with the professional safety work is the safety worker; only a rulebook under čl. 34 st. 6 may free from the examination. That rulebook (83/21, 78/23) frees, by decision, only persons with a degree or with VI stepen already in post, and its period of 48 months (čl. 20) is for employers with increased risk: the witness is under neither. (4) The worker of čl. 5 st. 2 is the one entrusted with the work, which the rulebook implies. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2011",
+      "theorem": "BihLaw.Findings.Bih2011.conflict"
+    }
   },
   {
     "id": "BIH-2012",
@@ -107933,7 +107970,7 @@
     "title": "Employer with its own professional staff: does the risk assessment itself (FBiH Zakon o zaštiti na radu čl. 23 st. 4, 33 st. 2) vs only an authorised organisation makes the risk assessment act (Pravila o procjeni rizika 23/21 čl. 5, 7, 8)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -107984,7 +108021,12 @@
     ],
     "explanation": "Who: any employer able to assess its risks with its own staff. Witness: a factory with a safety service of engineers and a contract with an occupational physician writes its own risk assessment act. The law says that the employer does the assessment (čl. 22 tač. b, 23 st. 4), gives the safety worker a part in it (čl. 35 st. 1 tač. a), and calls for an authorised organisation only where professional staff is missing (čl. 33 st. 2). Under the rules the act is made by a licensed organisation (čl. 5), and must hold the date of the request to it and its name (čl. 7 tač. a, 8 tač. e), so an act the employer made can never meet them. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Doubts for the certify session: (1) čl. 5 says 'može', and names no prohibition; the exclusion follows from čl. 6 st. 3, 7, 8 and 11 st. 2 read together; (2) čl. 64 st. 1 tač. d of the law makes the assessment of čl. 23 a licensed professional task, which may mean that the law itself reserves it; but it licenses training of workers too, which čl. 49 st. 2 lets the employer do with its own staff; (3) 'poslodavac vrši procjenu' may mean only that the employer has it done, and čl. 23 st. 4 binds the employer to the minister's rules. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
     "found_in": "MH-1094",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2018",
+      "theorem": "BihLaw.Findings.Bih2018.not_genuine"
+    },
+    "rejected_reason": "One conduct honours all the norms in every case, proved in Lean (MH-1441): BihLaw.Findings.Bih2018.not_genuine (all_met). Even if the rules are read as strictly as possible, so that only a licensed organisation makes the act, čl. 23 st. 4 of the law gives the employer a duty, to have the risks assessed on the basis of the minister's rules, and an employer that engages a licensed organisation meets it; the rules put the two side by side (čl. 4 st. 1, 5). Engaging one also meets čl. 33 st. 2 (not_genuine_engage). A conflict would need a right to do the assessment without an organisation, and the law states none: čl. 33 st. 2 is silent where staff is not missing, and where the law lets the employer do a licensed task with its own staff it says so (training, čl. 49 st. 2). Čl. 64 st. 1 tač. d counts the assessment of čl. 23 among the licensed professional tasks, čl. 3 st. 1 tač. i defines the organisations by it, and čl. 35 st. 1 tač. a gives the safety worker only a part in making the act; this does not by itself forbid the employer to do it, but the rules choose a way the law provides for. If čl. 23 st. 4 were also a permission, it would be one within the rules (no_conflict_if_permission_under_rules); only an unconditional right would collide (conflict_if_unconditional_right)."
   },
   {
     "id": "BIH-2019",

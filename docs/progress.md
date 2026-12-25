@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1441 · FBiH rulebooks on safety at work vs the law 79/20: BIH-2009, 2010 (each on the open term that the work 'cannot be organised' for want of staff) and BIH-2011 proved once; BIH-2018 rejected with a theorem (engaging a licensed organisation meets the duty of čl. 23 st. 4; the law states no right to assess without one)
 - 2026-12-25 · MH-1442 · BIH-2012, 2013, 2014 proved (FBiH rulebooks 83/21 on the professional examination for safety at work vs the Zakon o zaštiti na radu); BIH-2014 on an open term
 - 2026-12-25 · MH-1440 · Certify (MH-1090 batch 1): BIH-1997 (council or mayor consents to a city user's borrowing), BIH-1999 (notice 30 days ahead of a later inability), BIH-2005 (premium at exactly 10 or 15 years) proved; BIH-1998, 2006 rejected; cross-check MH-1777, the rest in MH-1776
 - 2026-12-25 · MH-1439 · BIH-1993, 1995, 1996 proved (FBiH law on safety at work: report on an occupational disease, fines for natural persons; await the cross-check); BIH-1994 rejected with a theorem (čl. 33 st. 5 and rulebook 34/21 čl. 5 st. 1 take employers with increased-risk jobs out of the permission)
