@@ -1,0 +1,41 @@
+{
+  "id": "BIH-2831",
+  "title": "'Ekološka mreža' means the European network of areas of interest to the EU (čl. 8) and the system of all connected ecologically significant areas (čl. 67 st. 3), FBiH Zakon o zaštiti prirode",
+  "kind": "definition_defect",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 8 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf",
+      "quote": "U ovom Zakonu u upotrebi su pojmovi sa sljedećim značenjem: … „ekološka mreža“ je koherentna evropska ekološka mreža sastavljena od područja u kojima se nalaze prirodni stanišni tipovi i staništa divljih vrsta od interesa za Evropsku uniju, a omogućuje održavanje određenih prirodnih stanišnih tipova i staništa vrsta ili, kad je to potrebno, njihov povrat u povoljno stanje očuvanosti u njihovom prirodnom području rasprostranjenosti;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 67 st. 3",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Sistem međusobno povezanih ili prostorno bliskih ekološki značajnih područja, koja uravnoteženom biogeografskom raspoređenošću značajno doprinose očuvanju prirodne ravnoteže i biološke raznolikosti, čini ekološku mrežu. Unutar ekološke mreže njeni dijelovi povezuju se prirodnim ili umjetnim ekološkim koridorima."
+    }
+  ],
+  "explanation": "čl. 8 (as replaced by 10/25 čl. 3) makes the ecological network a coherent European network of areas with habitat types and species of interest to the European Union. čl. 67 st. 3, left as it was in 2013, makes it the system of connected or neighbouring ecologically significant areas, and st. 1 counts among those also preserved forest complexes, migration routes and other areas with no link to EU interest; st. 2 treats the areas important to the EU as a separate kind. Witness: a preserved forest complex linked by a corridor to others, with no habitat or species of interest to the EU, belongs to the network under čl. 67 and not under čl. 8. čl. 67 st. 4 has the Government prescribe the network, so it matters which areas it must hold. Doubt: čl. 67 may be read as the domestic network and čl. 8 as Natura 2000, two things under one name. Until 10/25 the item of čl. 8 repeated čl. 67 st. 3 word for word; the amendment replaced one of the two texts.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "ekološka mreža",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "An area that is ecologically significant and connected with others but holds no habitat type or species of interest to the European Union is part of the network by čl. 67 st. 3 and is not by čl. 8. No single meaning satisfies both.",
+    "reading": "Both sentences are read as full definitions for the whole act, each saying what the network consists of; čl. 8 is not limited to the phrase 'Natura 2000' and čl. 67 not to its own article."
+  }
+}

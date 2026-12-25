@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2842",
+  "title": "Electric fishing with the Federal ministry's permit (Zakon o slatkovodnom ribarstvu čl. 32) vs a ban on electric killing or stunning devices for catching wild animals (Zakon o zaštiti prirode čl. 119 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "article": "čl. 32 st. 1",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "quote": "Ribolov pomoću električne struje (u daljem tekstu: elektroribolov) na ribolovnom području može se obavljati u slučaju:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … električne ubojite ili omamljujuće naprave;"
+    }
+  ],
+  "explanation": "Addressee: the user of a fishing area or a research institute. Witness: with the ministry's permit, trained staff count the fish of a river section by electric fishing. The fishing law allows it to catch fish for stocking, to remove less valuable species and to survey the stock; the nature law bans the use of electric stunning devices for catching wild animals and gives no exception. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 119 st. 1 of the nature law names fishing species among those it covers, so fish are not outside it. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the fishing law decide.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25"
+}

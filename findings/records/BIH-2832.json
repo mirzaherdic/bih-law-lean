@@ -1,0 +1,50 @@
+{
+  "id": "BIH-2832",
+  "title": "Endangered habitat types: those on the Red list, representative examples included (čl. 64 st. 2), and only those not in a favourable state and threatened with disappearance (čl. 65 st. 2), FBiH Zakon o zaštiti prirode",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 64 st. 2",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Tipovi ugroženih staništa su tipovi staništa koji su utvrđeni Crvenom listom staništa Federacije BiH, a odnose se na: … Staništa koja su specifični primjeri jedne ili više tipičnih prirodnih vrijednosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 65 st. 2",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Ugroženi tipovi staništa su oni koji nisu u povoljnom stanju te im prijeti nestanak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 65 st. 3",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Područja ugroženih i rijetkih tipova staništa su ekološki značajna područja u smislu ovog Zakona."
+    }
+  ],
+  "explanation": "Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. Doubt: a reader may take čl. 65 st. 2 as the test for entry on the list and the groups of čl. 64 st. 2 as mere description.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25",
+  "defect": {
+    "term": "Ugroženi tipovi staništa",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A habitat type in a favourable state listed as a specific example of a typical natural value satisfies čl. 64 st. 2 and fails both conditions of čl. 65 st. 2. No single meaning satisfies both.",
+    "reading": "'Tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) are read as one term, and the three groups of čl. 64 st. 2 as alternatives, each enough for entry on the list."
+  }
+}

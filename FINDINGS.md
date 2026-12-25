@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1115** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1134** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -16682,6 +16682,21 @@ Who: police officers in Tuzlanski kanton and a person who disturbed the peace. W
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
+### BIH-2843 · A person who fishes with explosives or poison: fined 200–1.000 KM (Zakon o slatkovodnom ribarstvu čl. 55 st. 1, sixth item) vs 2.000–5.000 KM (Zakon o zaštiti prirode čl. 232), no common amount
+
+Severity: high · Kind: duty conflict · Scope: law vs law
+
+Addressee: the misdemeanour court. Witness: a person fishes with dynamite in a river. Both laws forbid it, explosives being named in each, and fine it; no amount lies in both ranges. Until 10/25 the nature law's range began at 500 KM and the two overlapped. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. It is the same rule (forbidden means of catching fish). Doubts: the item of čl. 232 speaks of means used on protected animals and of means that can cause local disappearance or serious disturbance of a population, which explosives in a river can; a court may treat the breaches as two misdemeanours committed by one act; and serious cases may be the crime of the Krivični zakon čl. 320.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 46 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Na ribolovnom području i drugoj ribolovnoj vodi zabranjeno je: … loviti ribu eksplozivom i drugim rasprskavajućim sredstvima;
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 55 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Novčanom kaznom od 200,00 KM do 1.000,00 KM kazniće se za prekršaj građanin i ribič, ako: … ako postupi suprotno članu 46. tač. 1, 2, 3, 4, 5, 6, 11, 12, 13, 14, 15. i 16.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … eksplozivi;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … upotrebljava neselektivna sredstva hvatanja i ubijanja zaštićenih životinja te sredstva koja mogu prouzročiti lokalno nestajanje ili ozbiljno uznemiravanje populacije vrsta (čl. 119.);
+
 ### BIH-2844 · Ritual slaughter in a slaughterhouse without stunning (state Zakon o zaštiti i dobrobiti životinja): allowed (čl. 16 st. 1), forbidden without exception (čl. 17 st. 1 tač. d, st. 5)
 
 Severity: high · Kind: permission conflict · Scope: intra act
@@ -27008,6 +27023,190 @@ Found in MH-1970. Who: a woman on probation (up to three months, six by agreemen
 - **BiH (state)**, Evropska socijalna povelja (revidirana), Dodatak (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
   > Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.
 
+### BIH-2825 · Wild plants deliberately removed or destroyed (čl. 71 st. 1 al. 2): fined 2.000–5.000 KM (person) or 10.000–70.000 KM (legal person) by čl. 232 and 300–3.000 KM or 2.000–20.000 KM by čl. 234 of the FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the misdemeanour court (or the inspector issuing the order). Both items describe the same conduct, the deliberate removal or destruction of wild plants, and both cite čl. 71 st. 1 al. 2. Witness: a person deliberately uproots a stand of wild plants. A fine of 500 KM is allowed by čl. 234 and is below the floor of čl. 232; 4.000 KM is allowed by čl. 232 and is above the ceiling of čl. 234. For a legal person the two ranges meet only from 10.000 to 20.000 KM, and for its responsible person st. 2 gives 1.000–10.000 KM against 300–4.000 KM. One act, so posterior does not order them; no clause says which fine governs. Neither item is a special case of the other: čl. 232 adds the plants' habitats, čl. 234 adds fungi, and for plants the words are the same. Shape of BIH-0096 and BIH-0274. Doubt: both fines can be honoured by one amount in the overlap (2.000–3.000 KM), so the clash is between what one allows and the other forbids.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … namjerno uklanja divlje biljke i njihova staništa, smanjuje njihove populacije ili ih uništava (čl. 71. st.1. alineja.2.);
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 234 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 300 KM do 3000 KM kaznit će se fizičko lice, a pravno lice od 2000 KM do 20000 KM, ako: … namjerno uklanjati divlje biljke ili gljive iz njihovog staništa, smanjivati njihove populacije ili ih na bilo koji način uništavati (čl. 71. st.1. al.2.);
+
+### BIH-2826 · Habitats of wild species deliberately damaged or destroyed (čl. 71 st. 1 al. 3): fined 2.000–5.000 KM (person) or 10.000–70.000 KM (legal person) by čl. 232 and 300–3.000 KM or 2.000–20.000 KM by čl. 234 of the FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the misdemeanour court. Both items describe the deliberate damaging or destruction of the habitats of wild species in the same words and both cite čl. 71 st. 1 al. 3. Witness: a company drains a pond that is a habitat of wild amphibians. A fine of 5.000 KM is allowed by čl. 234 and is half the floor of čl. 232; 50.000 KM is allowed by čl. 232 and exceeds the ceiling of čl. 234. One act, so posterior does not order them; no clause says which fine governs. The scopes are equal, so lex specialis has nothing to work on. Shape of BIH-0096 and BIH-0274; the same doubling for wild plants is a separate candidate, since it is another duty. 10/25 raised both ranges and left both items in place.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … namjerno oštećuje ili uništava staništa divljih vrstasvojti (čl. 71. st.1. alineja.3.);
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 234 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 300 KM do 3000 KM kaznit će se fizičko lice, a pravno lice od 2000 KM do 20000 KM, ako: … namjerno oštećivati ili uništavati staništa divljih vrstevrsta/ podvrsta (čl. 71. st. 1. al. 3.);
+
+### BIH-2828 · Appeal against a nature-protection inspector's ruling: does not delay enforcement (čl. 214 st. 4, čl. 216 st. 3) and delays it (čl. 231 st. 6), FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the inspector and the person under the ruling. Witness: a federal inspector finds a breach of the law, orders work in a protected area to stop (čl. 216 st. 1, 2), and the company appeals within eight days. By čl. 216 st. 3 the appeal does not delay enforcement, so the inspector may enforce at once; by čl. 231 st. 6 the same appeal delays it, so they may not. The saving words of čl. 231 st. 6 are 'osim ako posebnim propisom nije drugačije određeno'. čl. 214 and 216 stand in the same law and give the inspector's ordinary measures, which are also those of čl. 231 st. 1 ('mjere propisane ovim Zakonom'), so they are hardly a 'posebni propis', and čl. 231 st. 6 would be left with nearly nothing to govern. Doubts: (1) čl. 214 and 216 may be read as narrower than čl. 231, which also covers conclusions (st. 5) and rulings under cantonal rules (st. 4), and then lex specialis settles it; (2) the later Zakon o inspekcijama (73/14) čl. 136 st. 2 lets the appeal delay enforcement unless it or a special federal law says otherwise, and its čl. 178 st. 3 ended the federal laws' own rules on the uniform inspection procedure, which may have ended one side or both.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 216 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Kada utvrdi da je povrijeđen ovaj Zakon, propis ili drugi akt donesen na osnovu ovog Zakona, federalni inspektor i kantonalni inspektor za zaštitu prirode (u daljem tekstu: nadležni inspektor) zapisnikom konstatuje nepravilnost ili nedostatak i rješenjem određuje mjere i rok za njihovo otklanjanje.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 216 st. 3 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Žalba na rješenja inspektora iz stava 1. i 2. ovog člana ne odlaže izvršenje rješenja.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 214 st. 4 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Žalba na rješenja inspektora iz stava 1. i stava 2. ovog člana ne odlaže izvršenje rješenja.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 231 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Protiv rješenja Federalnog inspektora žalba se izjavljuje Federalnom ministarstvu okoliša i turizma u roku od osam dana od dana uručenja rješenja.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 231 st. 6 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Žalba protiv rješenja, odnosno zaključka iz stava 2., 3., 4. i 5. ovog člana odgađa njegovo izvršenje, osim ako posebnim propisom nije drugačije određeno.
+
+### BIH-2829 · Appeal against the Federal ministry's permit for work in protected areas Ia, Ib and II: allowed (čl. 159 st. 4) and not allowed (čl. 188 st. 1), FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the party to the permit proceedings and the Federal ministry. Witness: the Federal ministry refuses by a ruling a permit for work in a national park (category II, čl. 159 st. 2). By čl. 159 st. 4 'žalba na rješenje može se izjaviti nadležnom ministarstvu'; by čl. 188 st. 1 no appeal is allowed against rulings the Federal ministry makes under this law, only an administrative dispute within 30 days. The choice matters: whoever appeals loses the 30 days if čl. 188 governs. One act, so posterior does not apply. The conditions cross: čl. 159 st. 4 covers permits of the Federal and of the cantonal ministries, čl. 188 st. 1 all rulings of the Federal ministry, so neither is strictly narrower. Doubt: st. 4 can be read as meaning only the cantonal permits of st. 3, whose appeal čl. 188 st. 2 sends to the Federal ministry; but its first sentence speaks of every permit of the article, and st. 6 lists st. 2, 3 and 4 together.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 159 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Dozvolu za dozvoljene zahvate i radnje u zaštićenim kategorijama Ia, Ib i II daje Federalno ministarstvo.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 159 st. 4 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Dozvola se daje rješenjem. Žalba na rješenje može se izjaviti nadležnom ministarstvu.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 188 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Na rješenja koja donosi Federalno ministarstvo na osnovu ovog Zakona žalba nije dopuštena, ali se može pokrenuti upravni spor u roku od 30 dana od dana dostavljanja rješenja.
+
+### BIH-2830 · Cave found during works and no ruling within 90 days: the works may go on (čl. 44 st. 8) and must stay stopped until a ruling allows them (čl. 44a st. 1, 4, 6), FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: whoever carries out the works. Witness: a contractor finds a cave while digging a tunnel, stops and reports it; the ministry sets up no commission and issues nothing for 90 days. čl. 44 st. 8 says it is then taken that research and protection are not needed and the person may go on with the works. čl. 44a st. 1 obliges them to stop the works at the site and lets them resume only when the ministry allows it by a ruling (st. 4, 6); it attaches no permission to silence. One amending law (10/25 čl. 13, 14) brought st. 8 into line with the new st. 7 and added čl. 44a, so neither is later. The conditions cross: čl. 44 st. 6 to 8 cover every find but only the case of silence, čl. 44a every stage but only finds during works. Doubt: čl. 44 st. 8 speaks itself of continuing works, so it can be read as the general answer to silence that čl. 44a leaves out; then the two fit together, and čl. 44a merely fails to say so.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 44 st. 7 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Za daljnje postupanje s otkrivenim speleološkim objektom iz stava 6. ovog člana Federalno ministarstvo donosi rješenje po službenoj dužnosti u roku od 90 dana od dana prijave otkrića koje sadrži mjere osiguranja i uslove zaštite speleološkog objekta, na osnovu izdatog mišljenja Federalnog zavoda ili kantonalnih zavoda o zaštiti prirode ili stručne komisije formirane od strane nadležnog ministarstva o stanju speleološkog objekta, uz preporuku za dalje postupanje.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 44 st. 8 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Ako nadležna ministarstva ne izdaju rješenje u roku iz stava 7. ovog člana smatra se da istraživanje i zaštita otkrivenog objekta nije potrebna, a pravna ili fizička osoba može nastaviti s izvođenjem radova ili zahvata u skladu sa posebnim propisom.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 44a st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Ako se otkriće speleološkog objekta dogodi tokom izvođenja građevinskih ili drugih radova koji se obavljaju na površini ili ispod površine tla, na kopnu, u vodi ili moru, osoba koja izvodi radove dužna je prekinuti radove na lokaciji otkrića i o otkriću, bez odgađanja, pisanim putem obavijestiti nadležno ministarstvo i jedinicu lokalne samouprave na čijem području se nalazi taj speleološki objekat.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 44a st. 4 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Nadležno ministarstvo po službenoj dužnosti rješenjem dozvoljava nosiocu zahvata, odnosno osobi koja izvodi druge radove iz stava 1. ovog člana, nastavak radova i određuje mjere osiguranja i zaštite speleološkog objekta ili donosi privremeno rješenje o obustavljanju radova u roku od deset dana od izrade stručnog nalaza iz stava 3. ovog člana.
+
+### BIH-2831 · 'Ekološka mreža' means the European network of areas of interest to the EU (čl. 8) and the system of all connected ecologically significant areas (čl. 67 st. 3), FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: definition defect · Scope: amendment
+
+čl. 8 (as replaced by 10/25 čl. 3) makes the ecological network a coherent European network of areas with habitat types and species of interest to the European Union. čl. 67 st. 3, left as it was in 2013, makes it the system of connected or neighbouring ecologically significant areas, and st. 1 counts among those also preserved forest complexes, migration routes and other areas with no link to EU interest; st. 2 treats the areas important to the EU as a separate kind. Witness: a preserved forest complex linked by a corridor to others, with no habitat or species of interest to the EU, belongs to the network under čl. 67 and not under čl. 8. čl. 67 st. 4 has the Government prescribe the network, so it matters which areas it must hold. Doubt: čl. 67 may be read as the domestic network and čl. 8 as Natura 2000, two things under one name. Until 10/25 the item of čl. 8 repeated čl. 67 st. 3 word for word; the amendment replaced one of the two texts.
+
+- Term: ekološka mreža
+- defined in: Zakon o zaštiti prirode, čl. 8 st. 1; Zakon o zaštiti prirode, čl. 67 st. 3
+- Failure: unsatisfiable
+- Why: An area that is ecologically significant and connected with others but holds no habitat type or species of interest to the European Union is part of the network by čl. 67 st. 3 and is not by čl. 8. No single meaning satisfies both.
+- Reading it rests on: Both sentences are read as full definitions for the whole act, each saying what the network consists of; čl. 8 is not limited to the phrase 'Natura 2000' and čl. 67 not to its own article.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 8 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > U ovom Zakonu u upotrebi su pojmovi sa sljedećim značenjem: … „ekološka mreža“ je koherentna evropska ekološka mreža sastavljena od područja u kojima se nalaze prirodni stanišni tipovi i staništa divljih vrsta od interesa za Evropsku uniju, a omogućuje održavanje određenih prirodnih stanišnih tipova i staništa vrsta ili, kad je to potrebno, njihov povrat u povoljno stanje očuvanosti u njihovom prirodnom području rasprostranjenosti;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 67 st. 3 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Sistem međusobno povezanih ili prostorno bliskih ekološki značajnih područja, koja uravnoteženom biogeografskom raspoređenošću značajno doprinose očuvanju prirodne ravnoteže i biološke raznolikosti, čini ekološku mrežu. Unutar ekološke mreže njeni dijelovi povezuju se prirodnim ili umjetnim ekološkim koridorima.
+
+### BIH-2833 · Sale of land in a protected area against the right of first refusal: annulled only by a suit within one and at most five years (čl. 166 st. 5) and void without effect from the start (čl. 166 st. 7), FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the seller, the buyer and the court. Witness: an owner sells land in a national park without offering it first to the Government, which learns of it at once and sues six years after the contract. By st. 5 it may ask for annulment within one year of learning and at most five years from the contract, so the contract stands and binds. By st. 7 contracts concluded 'na naprijed navedeni način' are void and produce no legal effects, with no time limit. One article, so no posterior; both paragraphs speak of the same contracts, so neither is narrower. Doubt: st. 7 can be read as covering only the sham contracts of st. 6, although st. 6 too speaks of annulment under st. 5.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 166 st. 5 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Ako vlasnik proda nekretninu u zaštićenoj prirodnoj vrijednosti, a nije prije toga postupio u skladu sa stavom 1. i 4. ovog člana, Vlada Federacije BiH ili Vlada kantona, odnosno nadležni organ kantona određen zakonom kantona imaju pravo tužbom protiv prodavca i kupca zahtijevati poništenje ugovora o kupoprodaji u roku do 1 godine od dana kada su saznali za sklapanje toga ugovora, ali najkasnije u roku pet godina od dana sklapanja ugovora o kupoprodaji.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 166 st. 7 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Ugovori sklopljeni na naprijed navedeni način su ništavi i ne proizvode pravne posljedice.
+
+### BIH-2834 · Red list of endangered species: to be revised every fifth year or sooner (čl. 239 st. 2) and every ten years, after five only if needed (čl. 108 st. 3), both written by 10/25, FBiH Zakon o zaštiti prirode
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+Addressee: the Federal minister. Witness: five years after the list was adopted its status is analysed and no need for change is found. čl. 108 st. 3 lets the minister leave the list until the tenth year; čl. 239 st. 2 has it revised every fifth year, or sooner if needed. One amending law wrote both texts (10/25 čl. 25 and čl. 79), so neither is later, and both cover the same list, so neither is narrower. Doubts: 'revidiranje' in čl. 239 may be read as the analysis of status that čl. 108 st. 3 orders after five years; čl. 239 is a transitional provision, though 'svake pete godine' looks past the first adoption.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 239 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Crvene liste će donijeti Federalni ministar u roku od jedne godine od dana stupanja na snagu ovoga Zakona s tim da se svake pete godine, a po potrebi i ranije, vrši njeno revidiranje.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 108 st. 3 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Crvena lista se revidira svakih 10 godina, a statusi ugroženosti pojedinih vrsta mogu se revidirati po potrebi, na osnovu stručnog elaborata. Nakon isteka perioda od pet godina, analizira se status vrsta na Crvenoj listi, te se, po potrebi, obavlja njihova revizija na način i u postupku kako je to propisano za njihovo donošenje.
+
+### BIH-2836 · Catching game with traps, nets or stupefying means approved by the federal minister of agriculture (Zakon o lovstvu čl. 59) vs a ban on every use of traps and stupefying baits (Zakon o zaštiti prirode čl. 119 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the user of a hunting ground. Witness: the minister approves the catching of live hares with traps to stock another hunting ground, and the user sets the traps. The hunting law allows it for science, breeding, moving game, zoos and export; the nature law bans 'upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja', traps first, and gives no exception (the exceptions of čl. 84 and 112 are from čl. 80 to 83 and from čl. 111). Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails: čl. 119 st. 1 says game is used and protected under this law and special regulations alike. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the hunting law decide.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 59 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Izuzetno od odredbe člana 57. stav 1. al. 2. i 4., federalni ministar može odobriti korisniku lovišta hvatanje divljači mrežama, klopkama i omamljujućim sredstvima, ali samo u naučne svrhe, za umjetni uzgoj, preseljenje u druga lovišta, kao i za potrebe zooloških vrtova i izvoz.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … zamke; … otrovi i otrovni ili omamljujući mamci;
+
+### BIH-2837 · Poisoning game with the federal minister's approval where it threatens protected game or domestic animals (Zakon o lovstvu čl. 29 st. 2) vs a ban on poisons for killing wild animals (Zakon o zaštiti prirode čl. 119 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the person named in the approval. Witness: the minister approves poisoning of jackals that threaten the survival of protected game, and the person responsible lays the poison. The nature law bans the use of poisons for killing wild animals without an exception for approval. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. The witness is a danger to protected game because čl. 7 of the nature law lifts that law while an immediate danger to human life or health or to property is averted; it does not name the survival of game. Doubt: 'posebnih propisa' in čl. 119 st. 1 may be read as letting the hunting law decide.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 29 st. 2 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Izuzetno od stava 1. ovog člana, federalni ministar može na zahtjev zainteresiranih lica (inspektora, lovačkog udruženja i dr.) odobriti trovanje određene vrste divljači u slučaju direktne opasnosti koja od te divljači zaprijeti životu ili zdravlju ljudi, zdravlju domaćih životinja ili opstanku zaštićene divljači.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … otrovi i otrovni ili omamljujući mamci;
+
+### BIH-2839 · A person who hunts with traps or poison: fined 1.000–1.500 KM (Zakon o lovstvu čl. 84 st. 1 tač. 8) vs 2.000–5.000 KM (Zakon o zaštiti prirode čl. 232), no common amount
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Addressee: the misdemeanour court. Witness: a poacher catches deer with snares. Both laws forbid hunting with snares and fine it, and every fine under one is outside the range of the other: at most 1.500 KM against at least 2.000 KM. Until 10/25 the nature law's range was 500 to 1.500 KM and the two could be met together; 10/25 čl. 75 raised it. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. It is the same rule (forbidden means of catching animals), so this is not two offences that add up. Doubts: the item of čl. 232 speaks of means used on protected animals and of means that can cause local disappearance or serious disturbance, so the witness needs protected game or snares set in number; and a court may treat the breaches as two misdemeanours committed by one act.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 57 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Divljač je zabranjeno uznemiravati i loviti: … otrovom, zamkama, gvožđama, klopkama i omamljujućim sredstvima
+- **Federation of BiH**, Zakon o lovstvu, čl. 84 st. 1 tač. 8 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Novčanom kaznom u iznosu od 1.000 KM do 1.500 KM kaznit će se za prekršaj fizičko lice ako. … 8. lovi divljač u slučajevima navedenim u članu 57. stav 1. al. 1. do 12., i st. 4. i 5.;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … zamke;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … upotrebljava neselektivna sredstva hvatanja i ubijanja zaštićenih životinja te sredstva koja mogu prouzročiti lokalno nestajanje ili ozbiljno uznemiravanje populacije vrsta (čl. 119.);
+
+### BIH-2840 · A legal person that settles a new species of game contrary to the rules: fined 5.000–10.000 KM (Zakon o lovstvu čl. 83 st. 1 tač. 4) vs 10.000–70.000 KM (Zakon o zaštiti prirode čl. 232)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the misdemeanour court. Witness: a hunting association releases a foreign species of deer into its hunting ground without a permit. čl. 26 of the hunting law sends the question to the nature law, whose čl. 77 bans the introduction, so both items sanction one rule. The ranges meet at one amount, 10.000 KM: 6.000 KM is allowed by the hunting law and is below the floor of the nature law, 30.000 KM the reverse. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. On the order in time: the hunting law's fine is from 8/10 and the nature law's from 10/25; 81/14 reworded čl. 26 of the hunting law, not the amount. Doubt: a court may hold that the hunting law, speaking of game, governs game alone.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 26 st. 1 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Unošenje u lovište nove vrste divljači i ponovno naseljavanje nestalih vrsta divljači provodi se u skladu sa planovima gazdovanja lovištem i Zakonom o zaštiti prirode ("Službene novine Federacije BiH", broj 66/13).
+- **Federation of BiH**, Zakon o lovstvu, čl. 83 st. 1 tač. 4 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Novčanom kaznom u iznosu od 5.000 KM do 10.000 KM kaznit će se za prekršaj pravno lice ako: … 4. vrši naseljavanje novih vrsta divljači suprotno odredbama člana 26;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 77 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Zabranjena je introdukcija (unošenje) stranih vrsta/podvrsta u prirodu na područje Federacije BiH.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … uvodi (introdukcija) divlju vrstu-svojtu u prirodu na području Federacije BiH, kao i u staništa u kojima vrsta-svojta prirodno ne boravi, suprotno odredbama Zakona i provedbenog propisa (čl. 77.);
+
+### BIH-2841 · A legal person that introduces a new fish species without approval: fined 1.000–5.000 KM (Zakon o slatkovodnom ribarstvu čl. 53 st. 1, seventh item) vs 10.000–70.000 KM (Zakon o zaštiti prirode čl. 232), no common amount
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Addressee: the misdemeanour court. Witness: a company releases a foreign species of fish into a fishing lake without asking anyone. Both laws fine the introduction, and no amount lies in both ranges (until 10/25 they met at 5.000 KM). The fishing law fines the same conduct a second time in čl. 52 (2.000–8.000 KM, see BIH-2771), which does not reach 10.000 KM either. For an association of anglers čl. 54 of the fishing law gives 1.000–3.000 KM, also below 10.000 KM. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails (10/25 changed other articles of the fishing law). Doubt: the fishing law punishes the lack of the minister's approval and the nature law an introduction that is banned outright for foreign fish (čl. 77 st. 2), so a court may see two rules and two misdemeanours.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 34 st. 3 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Unošenje novih vrsta ribe u ribolovnu vodu, nakon pribavljenog mišljenja naučno-stručne institucije iz člana 48. ovog zakona odobrava federalni ministar.
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 53 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kazniće se za prekršaj pravno lice, ako: … unese novu vrstu ribe u ribolovne vode bez odobrenja federalnog ministra (član 34. stav 3.);
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 77 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Zabranjena je introdukcija alohtonih vrsta riba u prirodne i doprirodne vode, kao i prenošenje takvih vrsta iz ribogojilišta u druga vlažna staništa.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … uvodi (introdukcija) divlju vrstu-svojtu u prirodu na području Federacije BiH, kao i u staništa u kojima vrsta-svojta prirodno ne boravi, suprotno odredbama Zakona i provedbenog propisa (čl. 77.);
+
+### BIH-2842 · Electric fishing with the Federal ministry's permit (Zakon o slatkovodnom ribarstvu čl. 32) vs a ban on electric killing or stunning devices for catching wild animals (Zakon o zaštiti prirode čl. 119 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the user of a fishing area or a research institute. Witness: with the ministry's permit, trained staff count the fish of a river section by electric fishing. The fishing law allows it to catch fish for stocking, to remove less valuable species and to survey the stock; the nature law bans the use of electric stunning devices for catching wild animals and gives no exception. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 119 st. 1 of the nature law names fishing species among those it covers, so fish are not outside it. Doubts: st. 2 may be read as banning only means that can cause local disappearance or serious disturbance; 'posebnih propisa' in st. 1 may be read as letting the fishing law decide.
+
+- **Federation of BiH**, Zakon o slatkovodnom ribarstvu, čl. 32 st. 1 (Službene novine Federacije BiH 64/04, 27/10, 10/25) [source](https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm)
+  > Ribolov pomoću električne struje (u daljem tekstu: elektroribolov) na ribolovnom području može se obavljati u slučaju:
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … električne ubojite ili omamljujuće naprave;
+
 ### BIH-2845 · Two ranges of fines on a legal person that keeps an animal for the same conduct (state Zakon o zaštiti i dobrobiti životinja): 30 to 10.000 KM (čl. 41) and 200 to 200.000 KM (čl. 42 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: intra act
@@ -32939,6 +33138,62 @@ The first-instance body is the municipal service (čl. 23, 50d), a part of the m
   > Jedinica lokalne samouprave ima svojstvo pravnog lica.
 - **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-2827 · Research on a site of minerals or fossils without the permit of čl. 130 st. 1: fined 600–3.000 KM (person) or 5.000–30.000 KM (legal person) by čl. 233 and 300–3.000 KM or 2.000–20.000 KM by čl. 234 of the FBiH Zakon o zaštiti prirode
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Addressee: the misdemeanour court. Witness: a company starts to research a fossil site and never asks for the permit. It has not obtained the permit (čl. 233) and has not asked for it at least 30 days before the start (čl. 234); both items cite čl. 130 st. 1. A fine of 3.000 KM is allowed by čl. 234 and is below the floor of čl. 233; 25.000 KM is allowed by čl. 233 and exceeds the ceiling of čl. 234. One act, so posterior does not order them; no clause says which fine governs. The items cross: one can ask in time and be refused (only čl. 233), or ask late (only čl. 234, unless the research also starts). Doubt: čl. 234 may be read as the late request only, so that no request at all falls under čl. 233 alone; čl. 234 has a further item for research 'bez dodatne dozvole' (čl. 129 st. 5).
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 130 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Ako pravno ili fizičko lice namjerava istraživati nalazišta minerala, sedre, fosila ili sirovina dužno je od Federalnog ministarstva zatražiti dozvolu najkasnije 30 dana prije namjeravanog početka istraživanja.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 233 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 600 KM do 3000 KM kaznit će se fizičko lice, a pravno lice od 5000 KM do 30000 KM, ako: … ne pribavi dozvolu za istraživanje minerala, sedre, sigovine i fosila (čl. 130. st. 1.);
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 234 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 300 KM do 3000 KM kaznit će se fizičko lice, a pravno lice od 2000 KM do 20000 KM, ako: … ne zatraži dozvolu za obavljanje istraživanja nalazišta minerala, sedre, sigovina i fosila u propisanom roku (čl. 130. st.1.);
+
+### BIH-2832 · Endangered habitat types: those on the Red list, representative examples included (čl. 64 st. 2), and only those not in a favourable state and threatened with disappearance (čl. 65 st. 2), FBiH Zakon o zaštiti prirode
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Two defining provisions with no scope of their own ('u smislu ovog člana' is absent). čl. 64 st. 2 defines endangered habitat types by the Red list and by three alternative groups, the third being habitats that are specific examples of typical natural values, whatever their state. čl. 65 st. 2 defines them as those not in a favourable state and threatened with disappearance. Witness: a stable and growing habitat type entered on the Red list as a specific example of a natural value is endangered under čl. 64 and not under čl. 65. čl. 65 st. 3 makes areas of endangered types ecologically significant areas, where čl. 68 restricts works, so the difference has effects. Doubt: a reader may take čl. 65 st. 2 as the test for entry on the list and the groups of čl. 64 st. 2 as mere description.
+
+- Term: Ugroženi tipovi staništa
+- defined in: Zakon o zaštiti prirode, čl. 64 st. 2; Zakon o zaštiti prirode, čl. 65 st. 2
+- Failure: unsatisfiable
+- Why: A habitat type in a favourable state listed as a specific example of a typical natural value satisfies čl. 64 st. 2 and fails both conditions of čl. 65 st. 2. No single meaning satisfies both.
+- Reading it rests on: 'Tipovi ugroženih staništa' (čl. 64) and 'ugroženi tipovi staništa' (čl. 65) are read as one term, and the three groups of čl. 64 st. 2 as alternatives, each enough for entry on the list.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 64 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Tipovi ugroženih staništa su tipovi staništa koji su utvrđeni Crvenom listom staništa Federacije BiH, a odnose se na: … Staništa koja su specifični primjeri jedne ili više tipičnih prirodnih vrijednosti.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 65 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Ugroženi tipovi staništa su oni koji nisu u povoljnom stanju te im prijeti nestanak.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 65 st. 3 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Područja ugroženih i rijetkih tipova staništa su ekološki značajna područja u smislu ovog Zakona.
+
+### BIH-2835 · Use of or research in a cave in protected areas I and II with the managing body's permit (čl. 46 st. 1): still a misdemeanour without the ministry's permit (čl. 232), FBiH Zakon o zaštiti prirode
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Addressee: a researcher or organiser of visits. Witness: a caving society explores a cave in a national park with a permit of the body that manages the park. čl. 46 st. 1 asks for that body's permit and no other; the fine item, which cites čl. 46, punishes whoever 'ne traži dozvolu ministarstva' for the same activities. The item on čl. 47 has the same mismatch (programme of the ministry against that of the managing body). One act; the scopes are equal, since the item refers to čl. 46. Doubt: the item enforces čl. 46 and can be read as meaning the permit čl. 46 requires, with the ministry named by mistake.
+
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 46 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > U cilju zaštite speleoloških objekata ili njihovih dijelova na području prirodnih vrijednosti iz kategorije I. i II., u skladu sa članom 134. ovog Zakona, od organa upravljanja zaštićenim područjem, je potrebno dobiti dozvolu za: … obavljanje naučnih i stručnih istraživanja;
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 232 st. 1 (Službene novine Federacije BiH 66/13, 10/25) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf)
+  > Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … ne traži dozvolu ministarstva za propisano korištenje, uređenje, istraživanje, ronjenje, snimanje i ostale djelatnosti i zahvate koji utiču na osnovne značajke, uslove i prirodnu floru i faunu u speleološkom objektu ili njegovom dijelu (čl. 46.);
+
+### BIH-2838 · Semi-automatic weapon for reared feathered game: exempt from the ban (Zakon o lovstvu čl. 54 st. 5) vs banned with a magazine of more than two rounds (Zakon o zaštiti prirode čl. 119 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+Addressee: the hunter. Witness: at a ground meant for rearing, a hunter shoots reared pheasants with a semi-automatic shotgun holding four rounds. čl. 54 st. 5 lifts the ban of st. 3 for reared feathered game, and čl. 57 st. 1 al. 5 bans only semi-automatic weapons with more than five rounds; čl. 119 st. 2 bans every magazine that can hold more than two. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. čl. 70 st. 1 of the nature law counts reared specimens among wild species. Doubts: st. 5 lifts a ban and does not say in words that the weapon is allowed; whether reared pheasants are a 'divlja vrsta' under čl. 119 rests on čl. 70.
+
+- **Federation of BiH**, Zakon o lovstvu, čl. 54 st. 3 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Zabranjen je lov divljači nabojima koji nisu lovački i lovačkom puškom sa glatkim cijevima, koja je izgrađena tako da sadrži više od dva metka istog kalibra, te poluautomatskim i automatskim oružjem sa glatkim ili užlijebljenim cijevima.
+- **Federation of BiH**, Zakon o lovstvu, čl. 54 st. 5 (Službene novine Federacije BiH 4/06, 8/10, 81/14) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf)
+  > Odredbe stava 3. ovog člana ne odnose se na lov pernate divljači koja se umjetno uzgaja na površinama koje su namijenjene takvom uzgoju.
+- **Federation of BiH**, Zakon o zaštiti prirode, čl. 119 st. 2 (Službene novine Federacije BiH 66/13, 10/25) [source](https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html)
+  > Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … poluautomatsko ili automatsko oružje sa okvirom koji može sadržavati više od dva punjenja;
 
 ### BIH-2846 · Who lays down the conditions for transport of animals (state Zakon o zaštiti i dobrobiti životinja): the Veterinary Office (čl. 18 st. 5), or the ministry on its proposal (čl. 40 tač. e)
 

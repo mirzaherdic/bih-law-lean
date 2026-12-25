@@ -344,8 +344,14 @@ def add(root: Path, value) -> list[str]:
         for f in new:
             if "id" in f:
                 claim(root, taken, f["id"], f["found_in"])
+        missing = [f for f in new if "id" not in f]
+        # one take for all: each scans every worktree and unmerged branch, with the ledger locked
+        free = iter(take(root, taken, len(missing), "") if missing else [])
         for f in new:
-            ready.append(f if "id" in f else {"id": take(root, taken, 1, f["found_in"])[0], **f})
+            if "id" not in f:
+                f = {"id": next(free), **f}
+                taken[f["id"]] = f["found_in"]
+            ready.append(f)
     for f in ready:
         write(root / RECORDS / f"{f['id']}.json", dump(f), new=True)
     return [f["id"] for f in ready]

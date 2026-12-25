@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2837",
+  "title": "Poisoning game with the federal minister's approval where it threatens protected game or domestic animals (Zakon o lovstvu čl. 29 st. 2) vs a ban on poisons for killing wild animals (Zakon o zaštiti prirode čl. 119 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 29 st. 2",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "quote": "Izuzetno od stava 1. ovog člana, federalni ministar može na zahtjev zainteresiranih lica (inspektora, lovačkog udruženja i dr.) odobriti trovanje određene vrste divljači u slučaju direktne opasnosti koja od te divljači zaprijeti životu ili zdravlju ljudi, zdravlju domaćih životinja ili opstanku zaštićene divljači."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 119 st. 2",
+      "url": "https://web.archive.org/web/20260415131601id_/https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/27bos.html",
+      "quote": "Zabranjena je upotreba svih sredstava za hvatanje i ubijanje divljih vrsta životinja te upotreba svih sredstava koja mogu prouzrokovati lokalno nestajanje ili ozbiljno uznemiravanje populacije tih vrsta, a posebno: … otrovi i otrovni ili omamljujući mamci;"
+    }
+  ],
+  "explanation": "Addressee: the person named in the approval. Witness: the minister approves poisoning of jackals that threaten the survival of protected game, and the person responsible lays the poison. The nature law bans the use of poisons for killing wild animals without an exception for approval. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. The witness is a danger to protected game because čl. 7 of the nature law lifts that law while an immediate danger to human life or health or to property is averted; it does not name the survival of game. Doubt: 'posebnih propisa' in čl. 119 st. 1 may be read as letting the hunting law decide.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25"
+}

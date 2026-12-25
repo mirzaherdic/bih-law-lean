@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2841",
+  "title": "A legal person that introduces a new fish species without approval: fined 1.000–5.000 KM (Zakon o slatkovodnom ribarstvu čl. 53 st. 1, seventh item) vs 10.000–70.000 KM (Zakon o zaštiti prirode čl. 232), no common amount",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "article": "čl. 34 st. 3",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "quote": "Unošenje novih vrsta ribe u ribolovnu vodu, nakon pribavljenog mišljenja naučno-stručne institucije iz člana 48. ovog zakona odobrava federalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slatkovodnom ribarstvu",
+      "gazette": "Službene novine Federacije BiH 64/04, 27/10, 10/25",
+      "article": "čl. 53 st. 1",
+      "url": "https://web.archive.org/web/20251124185935id_/https://www.fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/44bos.htm",
+      "quote": "Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kazniće se za prekršaj pravno lice, ako: … unese novu vrstu ribe u ribolovne vode bez odobrenja federalnog ministra (član 34. stav 3.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 77 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf",
+      "quote": "Zabranjena je introdukcija alohtonih vrsta riba u prirodne i doprirodne vode, kao i prenošenje takvih vrsta iz ribogojilišta u druga vlažna staništa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 232 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf",
+      "quote": "Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … uvodi (introdukcija) divlju vrstu-svojtu u prirodu na području Federacije BiH, kao i u staništa u kojima vrsta-svojta prirodno ne boravi, suprotno odredbama Zakona i provedbenog propisa (čl. 77.);"
+    }
+  ],
+  "explanation": "Addressee: the misdemeanour court. Witness: a company releases a foreign species of fish into a fishing lake without asking anyone. Both laws fine the introduction, and no amount lies in both ranges (until 10/25 they met at 5.000 KM). The fishing law fines the same conduct a second time in čl. 52 (2.000–8.000 KM, see BIH-2771), which does not reach 10.000 KM either. For an association of anglers čl. 54 of the fishing law gives 1.000–3.000 KM, also below 10.000 KM. Both are federal laws of one legislature. The Zakon o slatkovodnom ribarstvu (64/04) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails (10/25 changed other articles of the fishing law). Doubt: the fishing law punishes the lack of the minister's approval and the nature law an introduction that is banned outright for foreign fish (čl. 77 st. 2), so a court may see two rules and two misdemeanours.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25"
+}

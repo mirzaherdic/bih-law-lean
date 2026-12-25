@@ -1,0 +1,260 @@
+{
+ "issue": "MH-1653",
+ "kind": "sweep",
+ "title": "FBiH Zakon o zaštiti prirode (66/13, 10/25), within itself and against the Krivični zakon čl. 303–320 and the laws on hunting, freshwater fishing, environment, waters, inspections and concessions",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-prirode",
+   "fingerprint": "33798b72707be7df71d94d8747a24de05c056caa71f81bba5df1fa14ada59dcc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-lovstvu",
+   "fingerprint": "942f454d367dd3d4e6d066767a9000887b995f9be8a60147b2a192043acfe3e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-slatkovodnom-ribarstvu",
+   "fingerprint": "e9116ec82dd876066044e9c139f3f80535298ce2fe29fa2c1cd8318355409bbe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 232 / 234 (čl. 71 st. 1 al. 2)",
+     "čl. 232 / 234 (čl. 71 st. 1 al. 3)",
+     "čl. 233 / 234 (čl. 130 st. 1)",
+     "čl. 214 st. 4, 216 st. 3 / čl. 231 st. 6",
+     "čl. 159 st. 4 / čl. 188 st. 1",
+     "čl. 44 st. 8 / čl. 44a st. 1, 4",
+     "čl. 166 st. 5 / st. 7",
+     "čl. 239 st. 2 / čl. 108 st. 3",
+     "čl. 46 st. 1 / čl. 232",
+     "ZL čl. 59 / čl. 119 st. 2",
+     "ZL čl. 29 st. 2 / čl. 119 st. 2",
+     "ZL čl. 54 st. 5 / čl. 119 st. 2",
+     "ZL čl. 84 st. 1 tač. 8 / čl. 232",
+     "ZL čl. 83 st. 1 tač. 4 / čl. 232",
+     "ZSR čl. 53 st. 1 / čl. 232",
+     "ZSR čl. 32 / čl. 119 st. 2",
+     "ZSR čl. 55 st. 1 / čl. 232"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Two fines for one conduct, appeals, caves, Red list, first refusal; means of hunting and fishing and their fines.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode",
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu"
+    ],
+    "findings": [
+     "BIH-2825",
+     "BIH-2826",
+     "BIH-2827",
+     "BIH-2828",
+     "BIH-2829",
+     "BIH-2830",
+     "BIH-2833",
+     "BIH-2834",
+     "BIH-2835",
+     "BIH-2836",
+     "BIH-2837",
+     "BIH-2838",
+     "BIH-2839",
+     "BIH-2840",
+     "BIH-2841",
+     "BIH-2842",
+     "BIH-2843"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles",
+     "ZL and ZSR, all articles, against it",
+     "KZ čl. 303-320"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Read whole against each other. Beyond the candidates every lead of MH-1636 was settled with its reason in the leads file. ZL and ZSR were read against this law, not searched within themselves.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 232-234",
+     "ZL čl. 83, 84",
+     "ZSR čl. 53, 55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Which band of fines a conduct falls in: a schedule takes one act and one value, not two ranges with a floor and a ceiling that overlap. Not searched by the tool; read by hand.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode",
+     "fbih/zakon-o-lovstvu",
+     "fbih/zakon-o-slatkovodnom-ribarstvu"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 44 st. 7, 44a, 108 st. 3, 130, 176, 239 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Time limits for conduct and reports, and ranges of fines; no constant thresholds that sort cases inside one act. Not searched by the tool; compared by hand.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Read for conditions that exclude each other. čl. 158a cites a paragraph that is gone (lint), no rule is dead on its own terms.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "The limits for finds, permits and reports (čl. 44, 44a, 129, 130, 176) can be met. The bylaws and lists that were to exist by past dates (čl. 239 to 243) are duties not carried out, not impossible ones.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 8 / 67 st. 3",
+     "čl. 64 st. 2 / 65 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Two terms with two definitions each; both pairs were read by hand, since the tool does not read the list of čl. 8.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "findings": [
+     "BIH-2831",
+     "BIH-2832"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-prirode"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "definitions.py lists two definitions (čl. 86, čl. 146) and no circle or pair. The list of čl. 8 was read against the act; 'ugrožene vrste' there and čl. 108 are two terms.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Read for cases of an express domain without an outcome. The silence of čl. 44a on a ministry that does not decide is met by čl. 44 st. 8 and stands among the conflicts.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zaštiti prirode, all articles",
+     "10/25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "Both sides of each candidate are in force since 10/25. The law on forests (2002) and the decree (2009) had stopped applying before 66/13, so no pair with them was kept. The inspection law's čl. 178 st. 3 is named as a doubt where it matters.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "evidence": [
+     "documentation/leads/mh-1653-nature-protection-search.md"
+    ],
+    "note": "No shares or quotas of one whole.",
+    "acts": [
+     "fbih/zakon-o-zastiti-prirode"
+    ]
+   }
+  ]
+ }
+}

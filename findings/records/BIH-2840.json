@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2840",
+  "title": "A legal person that settles a new species of game contrary to the rules: fined 5.000–10.000 KM (Zakon o lovstvu čl. 83 st. 1 tač. 4) vs 10.000–70.000 KM (Zakon o zaštiti prirode čl. 232)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 26 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "quote": "Unošenje u lovište nove vrste divljači i ponovno naseljavanje nestalih vrsta divljači provodi se u skladu sa planovima gazdovanja lovištem i Zakonom o zaštiti prirode (\"Službene novine Federacije BiH\", broj 66/13)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o lovstvu",
+      "gazette": "Službene novine Federacije BiH 4/06, 8/10, 81/14",
+      "article": "čl. 83 st. 1 tač. 4",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Lovstvo/Lovstvo-zakoni/zakon-lov-406.pdf",
+      "quote": "Novčanom kaznom u iznosu od 5.000 KM do 10.000 KM kaznit će se za prekršaj pravno lice ako: … 4. vrši naseljavanje novih vrsta divljači suprotno odredbama člana 26;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 77 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf",
+      "quote": "Zabranjena je introdukcija (unošenje) stranih vrsta/podvrsta u prirodu na područje Federacije BiH."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti prirode",
+      "gazette": "Službene novine Federacije BiH 66/13, 10/25",
+      "article": "čl. 232 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20za%C5%A1titi%20prirode.pdf",
+      "quote": "Novčanom kaznom u iznosu od 2000 KM do 5000 KM kaznit će se fizičko lice, a pravno lice od 10000 KM do 70000 KM, ako: … uvodi (introdukcija) divlju vrstu-svojtu u prirodu na području Federacije BiH, kao i u staništa u kojima vrsta-svojta prirodno ne boravi, suprotno odredbama Zakona i provedbenog propisa (čl. 77.);"
+    }
+  ],
+  "explanation": "Addressee: the misdemeanour court. Witness: a hunting association releases a foreign species of deer into its hunting ground without a permit. čl. 26 of the hunting law sends the question to the nature law, whose čl. 77 bans the introduction, so both items sanction one rule. The ranges meet at one amount, 10.000 KM: 6.000 KM is allowed by the hunting law and is below the floor of the nature law, 30.000 KM the reverse. Both are federal laws of one legislature. The Zakon o lovstvu (4/06) is the earlier law and on this point the narrower one, the Zakon o zaštiti prirode (66/13) the later and broader one, so lex specialis and lex posterior point opposite ways, and neither act says which prevails. On the order in time: the hunting law's fine is from 8/10 and the nature law's from 10/25; 81/14 reworded čl. 26 of the hunting law, not the amount. Doubt: a court may hold that the hunting law, speaking of game, governs game alone.",
+  "found_in": "MH-1653",
+  "found_at": "2026-12-25"
+}
