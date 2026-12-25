@@ -1943,8 +1943,11 @@ import BihLaw.Findings.Bih1641
 import BihLaw.Findings.Bih1642
 import BihLaw.Findings.Bih1643
 import BihLaw.Findings.Bih1645
+import BihLaw.Findings.Bih1645CrossCheck
 import BihLaw.Findings.Bih1646
+import BihLaw.Findings.Bih1646CrossCheck
 import BihLaw.Findings.Bih1647
+import BihLaw.Findings.Bih1647CrossCheck
 import BihLaw.Findings.Bih1648
 import BihLaw.Findings.Bih1649
 import BihLaw.Findings.Bih1650

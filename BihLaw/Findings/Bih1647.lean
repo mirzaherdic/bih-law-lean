@@ -38,12 +38,14 @@ def greaterDegree : OpenTerm Ramp :=
     decidedBy := "the body that issues the building permit and the reviewer of the design, under court review"
     why := "the decree gives no measure of the degree; a wider ramp gives more room, a ramp of the exact width keeps both handrails within reach" }
 
-/-- K10 čl. 10 st. 2 tač. 2 (quoted above), the outdoor half. Conditions encoded: a building of the cantonal decree; an outdoor ramp.
+/-- K10 čl. 10 st. 2 tač. 2 (quoted above), the outdoor half. Conditions encoded: a building of the cantonal decree; an outdoor ramp, over at
+most 120 cm (čl. 10 st. 1) or over more where the conditions for it exist (st. 5; the height was added in MH-1497).
 Exceptions: čl. 49 st. 4, 52, 53. Compliant: at least 120 cm. -/
 def atLeast120 : Norm Ramp Width :=
   { source := cantonSrc "čl. 10 st. 2 tač. 2"
     enacted := 20170308
-    scope := fun r => r.building.covered ∧ r.building.cantonalPermit = true ∧ r.outdoor = true
+    scope := fun r => r.building.covered ∧ r.building.cantonalPermit = true ∧ r.outdoor = true ∧
+      (r.riseCm ≤ 120 ∨ r.highRampPossible = true)
     exceptions := departures cantonSrc Ramp.building
     overrides := fun src => src.act = (federalSrc "").act
     deontic := .duty fun _ w => 120 ≤ w }
@@ -62,7 +64,7 @@ def exactly90 : Norm Ramp Width :=
     deontic := .duty fun _ w => w = 90 }
 
 theorem collide (h : ¬ greaterDegree.Holds witness) : Collide atLeast120 exactly90 witness := by
-  refine ⟨⟨⟨Or.inl rfl, rfl, rfl⟩, no_departure rfl rfl rfl⟩, ⟨Or.inl rfl, ?_⟩, ?_⟩
+  refine ⟨⟨⟨Or.inl rfl, rfl, rfl, Or.inl (by decide)⟩, no_departure rfl rfl rfl⟩, ⟨Or.inl rfl, ?_⟩, ?_⟩
   · intro e he
     cases he with
     | head => exact h

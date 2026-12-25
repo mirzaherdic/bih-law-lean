@@ -124,11 +124,13 @@ structure Lift where
 
 /-- K10 čl. 67 with čl. 1 st. 2 (quoted above). Conditions encoded: a building of čl. 5, the permit cantonal or municipal. Content: the
 federal decree does not apply, so a lift that meets the cantonal decree may be built, whatever the federal conditions. `overrides`: the
-clause names the federal decree. -/
+clause names the federal decree. Exceptions: čl. 49 st. 4, 52, 53 of the cantonal decree, whose buildings need not meet it in full (added in
+MH-1497). -/
 def federalEnded : Norm Building Lift :=
   { source := cantonSrc "čl. 67"
     enacted := 20170308
     scope := fun b => b.covered ∧ b.cantonalPermit = true
+    exceptions := departures cantonSrc id
     overrides := fun src => src.act = (federalSrc "").act
     deontic := .permission fun _ l => l.cantonal = true }
 
@@ -142,7 +144,7 @@ def federalDuty : Norm Building Lift :=
     deontic := .duty fun _ l => l.stopMm ≤ 5 ∧ l.otherFederal = true }
 
 theorem collide : Collide federalEnded federalDuty school :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, rfl⟩, ⟨Or.inl rfl, no_departure rfl rfl rfl⟩,
+  ⟨⟨⟨Or.inl rfl, rfl⟩, no_departure rfl rfl rfl⟩, ⟨Or.inl rfl, no_departure rfl rfl rfl⟩,
     ⟨10, true, true⟩, rfl, fun h => absurd h.1 (by decide)⟩
 
 /-- Witness: a school in Livno, built on a municipal permit, has a lift that meets the cantonal decree and stops 1 cm off the floor. By

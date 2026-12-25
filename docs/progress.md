@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1497 · Cross-check: BIH-1645, BIH-1646 and BIH-1647 (accessibility decree of Kanton 10 against the federal one) certified; BIH-1647 on the open term of FBiH čl. 1 st. 2. The first modules got the cantonal departures and the ramp heights of K10 čl. 10 st. 1 and 5
 - 2026-12-25 · MH-1492 · FBiH building land law within itself: BIH-2064, 2066, 2070 proved once; BIH-2063, 2065, 2067, 2069 rejected (specialis within the act; 2069 also posterior, the planning law); BIH-2068 and 2071 stay candidates with the doubt written
 - 2026-12-25 · MH-1496 · BIH-1652, BIH-1653, BIH-1654, BIH-1655 and BIH-1657 cross-checked and certified (accessibility: Kanton Sarajevo decree 5/00 against the FBiH decree 48/09)
 - 2026-12-25 · MH-1480 · 62 more judgments, rulings and opinions of the Constitutional Court of FBiH read in cantonal and municipal gazettes; čl. 72a of the registers law ends with U-8/16 on 7. 12. 2016; 112 numbers still unread (MH-1822)

@@ -33,14 +33,17 @@ structure Ramp where
   /-- Height difference it covers, in cm. -/
   riseCm : Nat
   outdoor : Bool
+  /-- Outdoors, the conditions for a ramp over more than 120 cm exist ('kada za to postoje uvjeti', K10 čl. 10 st. 5; MH-1497). -/
+  highRampPossible : Bool
   deriving DecidableEq, Repr
 
 /-- K10 čl. 10 st. 4 (quoted above). Conditions encoded: a building of the cantonal decree (čl. 1 st. 2, čl. 5); a ramp over at most 76 cm.
-Allowed: a slope up to 8,30 %. -/
+Exceptions: čl. 49 st. 4, 52, 53 (added in MH-1497). Allowed: a slope up to 8,30 %. -/
 def steepAllowed : Norm Ramp (Qty .basisPoint) :=
   { source := cantonSrc "čl. 10 st. 4"
     enacted := 20170308
     scope := fun r => r.building.covered ∧ r.building.cantonalPermit = true ∧ r.riseCm ≤ 76
+    exceptions := departures cantonSrc Ramp.building
     overrides := fun src => src.act = (federalSrc "").act
     deontic := Patterns.mayUpTo fun _ => pct 8 30 }
 
@@ -54,10 +57,10 @@ def slopeCeiling : Norm Ramp (Qty .basisPoint) :=
     deontic := Patterns.atMost fun _ => pct 6 }
 
 /-- The ramp at the entrance of the school, over 60 cm. -/
-def witness : Ramp := { building := school, riseCm := 60, outdoor := true }
+def witness : Ramp := { building := school, riseCm := 60, outdoor := true, highRampPossible := true }
 
 theorem collide : Collide steepAllowed slopeCeiling witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, rfl, by decide⟩, ⟨Or.inl rfl, no_departure rfl rfl rfl⟩,
+  ⟨⟨⟨Or.inl rfl, rfl, by decide⟩, no_departure rfl rfl rfl⟩, ⟨Or.inl rfl, no_departure rfl rfl rfl⟩,
     Patterns.clash_mayUpTo_atMost (by decide)⟩
 
 /-- Witness: a school in Livno with a municipal permit has a ramp of 8 % over 60 cm. The cantonal decree allows it, the federal decree
