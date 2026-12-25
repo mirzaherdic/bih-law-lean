@@ -1752,9 +1752,12 @@ import BihLaw.Findings.Bih1511
 import BihLaw.Findings.Bih1512
 import BihLaw.Findings.Bih1513
 import BihLaw.Findings.Bih1520
+import BihLaw.Findings.Bih1520CrossCheck
 import BihLaw.Findings.Bih1524
 import BihLaw.Findings.Bih1526
+import BihLaw.Findings.Bih1526CrossCheck
 import BihLaw.Findings.Bih1527
+import BihLaw.Findings.Bih1527CrossCheck
 import BihLaw.Findings.Bih1528
 import BihLaw.Findings.Bih1528CrossCheck
 import BihLaw.Findings.Bih1529
