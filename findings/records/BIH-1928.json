@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Who: the head of a body who numbers its units for the distribution of post; the number goes into every act (federal čl. 51 st. 2, cantonal čl. 60 st. 3). In a body with a deputy head the federal rulebook gives 02 to the deputy and 03 to the first unit, the cantonal one 02 to the first unit. Witness: a body of the canton whose head has a deputy. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: (1) only a body with a deputy head is affected, and whether the canton's bodies have one was not checked; (2) the cantonal rulebook does not name the deputy, and 'a nakon toga slijede' can be read as leaving room for that post first. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1928",
+    "theorem": "BihLaw.Findings.Bih1928.not_genuine"
+  },
+  "rejected_reason": "Both provisions can be followed, proved in Lean (MH-1399): BihLaw.Findings.Bih1928.not_genuine (both_honoured). The cantonal čl. 46 st. 7 gives one number, 01 for the head; of the units it says that their numbers follow, in the order of the rulebook on internal organisation. It does not say that the first unit is 02 and does not mention a deputy head. Head 01, deputy 02 and units from 03 in that order, as the federal čl. 27 st. 5 wants, meets every word of both. Only if 'a nakon toga slijede' meant that the first unit is the very next number would they collide, in a body with a deputy head (conflict_if_units_start_at_02); the text does not say that, and silence on the deputy is no prohibition."
 }

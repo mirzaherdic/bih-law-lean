@@ -24,8 +24,12 @@
       "quote": "koja može biti jedna za sve ustrojbene jedinice ili radna mjesta kojima se pošta dostavlja u rad"
     }
   ],
-  "explanation": "Who: a registry that hands files to the units of its body. Witness: a cantonal ministry with four sectors keeps one internal delivery book for all of them: the cantonal rulebook allows it, the federal one asks for a book for each. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides; whether the federal minister may prescribe office work for cantonal bodies at all is the doubt of BIH-1455, and it applies here too. Doubts: the federal čl. 45 st. 4 has the head decide for which units the books are kept, which can be read as softening st. 3, but it speaks of units that get a book and not of one book for several. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "explanation": "Who: a registry that hands files to the units of its body. Witness: a cantonal ministry with four sectors keeps one internal delivery book for all of them. The cantonal rulebook allows it, the federal one asks for a book for each. Both bind: the federal rulebook čl. 1 covers cantonal bodies and municipal and city services, the cantonal čl. 1 the administration of the canton, cities and municipalities. Proved in MH-1399 for every body with two or more units for which the books are kept (collide_iff). 'Koja se vodi za svaku organizacionu jedinicu' is read as one book for each: the cantonal rule uses the same words for that and sets them against 'jedna za sve'. The federal čl. 45 st. 4 has the head decide for which units the books are kept; that is a choice of units, not of one book for several, and the cantonal čl. 16 st. 2 repeats it beside its separate rule on one book. If st. 4 did allow one book for several units, nothing would collide (no_collision_if_head_may_join). The printed forms were not in the corpus and were not read. Priority: rulebooks of two legal orders, so neither the later nor the more special one decides, and neither yields; whether the federal minister may prescribe office work for cantonal and municipal bodies at all is the doubt of BIH-1455, and it applies here too. Record: documentation/leads/mh-1385-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1385",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1927",
+    "theorem": "BihLaw.Findings.Bih1927.conflict"
+  }
 }

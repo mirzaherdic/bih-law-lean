@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1399 · BIH-1924 to 1927 proved (ŽZH vs FBiH office work rulebook: heading, opening post, joint registry, internal delivery book); BIH-1928 (unit numbers) rejected with a theorem
 - 2026-12-25 · MH-1398 · Office work rulebooks, Zapadnohercegovački kanton vs FBiH: BIH-1919 (seal), BIH-1920 (wrongly delivered item, open term) proved; BIH-1921 (registers, not dispatch books), BIH-1922 (two marks fit on one cover), BIH-1923 (the canton's form 14 is itself A-3) rejected with theorems
 - 2026-12-25 · MH-1397 · BIH-1915, BIH-1916 and BIH-1918 proved (unpaid submissions refused; misdelivered submissions returned), BIH-1917 rejected (handing in and delivery are two facts); cross-check filed
 - 2026-12-25 · MH-1719 · FBiH law on immunity (19/03) searched for candidates: BIH-2288 (the ministry sets the procedure and the court, competence); the rulebook of 1/03 not found on an official site; MH-1723 filed (law on the Constitutional Court of the Federation)
