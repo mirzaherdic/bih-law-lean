@@ -35,6 +35,32 @@ These are **not** conflicts:
 `competence` findings (a body regulating outside its constitutional competence) cannot be
 proved in this framework. Record them as `candidate` with kind `competence`, never `certified`.
 
+## A ban on using a power the same act gives
+
+One article lets someone do an act on stated grounds ('Poslodavac može otkazati ugovor o radu … u slučaju …'); another article of the same act
+forbids that act towards certain persons or for a time, with no exception. The conditions cross, so *lex specialis* does not order them. Decided
+in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1329):
+
+- **The ban is a limit on the power, and the pair is no finding**, when all four hold. Write the ban as an `Exception` of the permission, prove
+  `¬ GenuineConflict`, and reject with that theorem; keep the literal collision as a control.
+  1. Both stand in one act, and the ban names the very act the power allows ('otkazati ugovor o radu').
+  2. The act allows it only on listed grounds (FBiH and Kanton 10 Zakon o radu čl. 96, 97, 102; Brčko čl. 112, 113, 120). A dismissal without a
+     ground is unlawful anyway, so a ban that gave way to the grounds would forbid nothing new.
+  3. The ban's words reach the ground: it runs for a time or a person ('za vrijeme trudnoće', 'tokom trudnoće') and names no reason or ground.
+  4. Another ban of the act on the same conduct shows that such bans reach the ground unless they say otherwise: it writes the exception
+     ('osim ako je počinio teži prijestup ili težu povredu', FBiH and Kanton 10 čl. 71; Brčko čl. 85, narrower) or a way out by consent
+     (čl. 103; Brčko čl. 121).
+- **This is an inference from the act's words, not a clause**: say so in `rejected_reason`. The other reading of čl. 60 and 76, by their headings or
+  first limb (only a dismissal *because of* pregnancy), leaves no collision either. Only two articles read side by side, neither limiting the
+  other, collide.
+- **A ban worded by reason or ground** never meets the other grounds, so nothing collides: RS čl. 105 ('zbog trudnoće') and 183 st. 2 (only čl. 179
+  st. 1 t. 1, 3 and 4, so not the serious breach of st. 2), state čl. 34 ('zbog toga stanja'), Brčko čl. 112 st. 4 (only st. 1 a).
+- **It does not settle** where one of the four is missing. That a norm protects someone is no priority rule by itself: without point 4 the finding
+  stays a `candidate` with the doubt in `explanation`. A permission that names the protected person or the ban is read as an exception to the ban. Two acts, ranks
+  or legal orders follow the ordinary rules. A ban on acting only for a certain reason has its own rule (`formalizing.md`, "Priority data").
+- **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None on maternity protection was in `corpus/` when this was
+  decided; MH-1970 ingests them and checks the rule against them.
+
 ## Čl. 113 of the FBiH misdemeanour law
 
 The FBiH Zakon o prekršajima (63/14, 19/25) limits fines and protective measures (čl. 12, 22, 28–34) and says: "U slučaju da su drugi

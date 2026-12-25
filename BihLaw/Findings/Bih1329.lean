@@ -15,12 +15,15 @@ articles of the FBiH Zakon o radu), formalized with the same conditions so that 
   od poslodavca da nastavi radni odnos.' St. 4: the collective agreement or the work rules list the kinds of breach. Čl. 100: within
   60 days of learning of the fact and a year of the breach. Čl. 101: the worker is enabled to state a case.
 
-**The open question, the same as for BIH-0054.** The protection may be read as absolute, prevailing over čl. 97. Čl. 71 st. 1 writes
+**Decided in MH-1626: rejected** (`not_genuine`), with BIH-0054 and BIH-0066. The ban of čl. 60 st. 1 is a limit on the employer's
+power to dismiss, written as an exception to čl. 97 st. 1 (as in `BihLaw.Findings.Bih1327`); docs/method/conflicts.md, "A ban on using
+a power the same act gives", has the rule and its grounds. `conflict` stays as the literal reading.
+
+**The question that was open, the same as for BIH-0054.** The protection may be read as absolute, prevailing over čl. 97. Čl. 71 st. 1 writes
 'osim ako je počinio teži prijestup ili težu povredu radne obveze' for a worker injured at work, and čl. 60 has no such words: the
 law knew how to except a serious breach and did not. That supports the prohibition's reaching this case, and also the reading that it was
 meant to prevail. But no clause orders the two, and the four priority rules do not encode the priority of a protective norm. On the
-absolute reading the pair is settled (`settled_if_absolute`) and the finding falls. The theorem proves the collision as written;
-the finding stays a candidate with this doubt.
+absolute reading the pair is settled (`settled_if_absolute`). The theorem `conflict` proves the collision as written.
 
 Modelling choices.
 * 'za vrijeme' is read as a period, whatever the ground of the dismissal: the second limb of st. 1 has no 'zbog'.
@@ -141,5 +144,30 @@ theorem settled_if_absolute (h : unreasonable.Holds unprotected) : Settled absol
     rcases hp with h | ⟨h, _⟩
     · exact h
     · exact h
+
+/-- The ban of čl. 60 st. 1 as a limit on the power of Čl. 97 st. 1: an exception to it (docs/method/conflicts.md, "A ban on using a
+power the same act gives"). Čl. 71 st. 1 writes 'osim ako je počinio teži prijestup ili težu povredu radne obveze …' into
+the ban for a worker injured at work, and čl. 103 makes a ban give way to a consent: the act's bans on dismissal reach this ground
+unless they say otherwise, and čl. 60 says nothing. -/
+def ban : Exception Case :=
+  { source := k10Src "čl. 60 st. 1", holds := fun s => s.status ≠ .none ∧ s.specialLaw = false }
+
+/-- Čl. 97 st. 1 read with the act's ban: the same permission, except for a worker čl. 60 st. 1 protects. -/
+def limitedDismissal : Norm Case Bool :=
+  { seriousBreachDismissal with exceptions := ban :: seriousBreachDismissal.exceptions }
+
+/-- With the ban read as a limit on the power, the two never collide: wherever čl. 60 st. 1 governs, the permission does not. The
+finding is rejected on this theorem (MH-1626). -/
+theorem not_genuine : ¬ GenuineConflict limitedDismissal protection := by
+  intro ⟨s, ⟨hp, hd, _⟩, _⟩
+  exact hp.2 ban (List.Mem.head _) ⟨hd.1, by
+    cases h : s.specialLaw with
+    | false => rfl
+    | true => exact absurd h (hd.2 _ (List.Mem.head _))⟩
+
+/-- The limit takes only the protected workers out: the same theft by a worker with no protected status may still end in dismissal. -/
+theorem still_allows_unprotected (h : unreasonable.Holds unprotected) : limitedDismissal.applies unprotected := by
+  refine ⟨⟨rfl, h, by decide, by decide, rfl⟩, ?_⟩
+  simp [limitedDismissal, seriousBreachDismissal, ban, unprotected, witness, specialLaw]
 
 end BihLaw.Findings.Bih1329

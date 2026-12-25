@@ -13,14 +13,17 @@ forbids dismissing her during pregnancy. Neither article refers to the other, an
 contain the other's (one is limited by the person, the other by the ground), so no rule of
 `BihLaw.Defeasible` settles the collision.
 
-The doubt this finding turns on, as for the FBiH pair (BIH-0054, `BihLaw.Findings.Bih0054`): the
+**Decided in MH-1626: rejected** (`not_genuine`). The ban of čl. 76 st. 1 is a limit on the employer's power to dismiss, written as
+an exception to čl. 113 st. 1; docs/method/conflicts.md, "A ban on using a power the same act gives", has the rule and its grounds.
+`conflict` stays as the literal reading, with the two articles set side by side and no limit read into čl. 113.
+
+The doubt this finding turned on, as for the FBiH pair (BIH-0054, `BihLaw.Findings.Bih0054`): the
 protection of čl. 76 st. 1 may be read as absolute, an interpretive priority the four rules do not
 encode and the act does not write. The act argues for that reading: where it wants a serious-breach
 exception to a dismissal protection it writes one (čl. 85 st. 1, a worker injured at work, 'osim ako
 je počinio težu povredu radne obaveze, usljed koje je došlo do povrede'), and čl. 76 has none. Read so,
 čl. 113 does not reach a pregnant worker and the collision is settled (`settled_if_absolute`, encoded
-as an express override), and the finding is to be rejected; the argument is *a contrario*, not a
-clause, so the collision is proved and the doubt left to the cross-check.
+as an express override). MH-282 left that doubt to the cross-check.
 
 Modelling choices.
 * Situation: a worker's protected status (none, pregnancy, pregnancy sick leave, maternity leave) and
@@ -200,5 +203,27 @@ theorem settled_if_absolute (h : unreasonable.Holds unprotected) :
     rcases hp with h | ⟨h, _⟩
     · exact h
     · exact h
+
+/-- The ban of čl. 76 st. 1 as a limit on the power of Čl. 113 st. 1: an exception to it (docs/method/conflicts.md, "A ban on using a
+power the same act gives"). Čl. 85 st. 1 writes 'osim ako je počinio težu povredu radne obaveze, usljed koje je
+došlo do povrede' into the ban for a worker injured at work, and čl. 121 makes a ban give way to a consent: the act's bans on
+dismissal reach this ground unless they say otherwise, and čl. 76 says nothing. -/
+def ban : Exception Case :=
+  { source := src "čl. 76 st. 1", holds := fun s => s.status ≠ .none }
+
+/-- Čl. 113 st. 1 read with the act's ban: the same permission, except for a worker čl. 76 st. 1 protects. -/
+def limitedDismissal : Norm Case Bool :=
+  { seriousBreachDismissal with exceptions := ban :: seriousBreachDismissal.exceptions }
+
+/-- With the ban read as a limit on the power, the two never collide: wherever čl. 76 st. 1 governs, the permission does not. The
+finding is rejected on this theorem (MH-1626). -/
+theorem not_genuine : ¬ GenuineConflict limitedDismissal protection := by
+  intro ⟨s, ⟨hp, hd, _⟩, _⟩
+  exact hp.2 ban (List.Mem.head _) hd.1
+
+/-- The limit takes only the protected workers out: the same theft by a worker with no protected status may still end in dismissal. -/
+theorem still_allows_unprotected (h : unreasonable.Holds unprotected) : limitedDismissal.applies unprotected := by
+  refine ⟨⟨rfl, h, by decide, by decide, rfl⟩, ?_⟩
+  simp [limitedDismissal, seriousBreachDismissal, ban, unprotected, witness]
 
 end BihLaw.Findings.Bih0066

@@ -463,7 +463,8 @@ The cross-check settled it against the conflict or confirmed that the text leave
 - BIH-0041, BIH-0054, BIH-0066, BIH-0352 and BIH-0468 stay candidates. The modules prove the collision on one
   reading, at least one of them proves it absent on another, and the text does not decide between them. The open
   questions are a reading of 'ne može utvrditi', an unwritten priority for the protection of pregnancy (two findings),
-  the chapter in which an article sits, and an express priority clause in another law.
+  the chapter in which an article sits, and an express priority clause in another law. BIH-0054 and BIH-0066 were
+  rejected later, in a separate decision on the protection of pregnancy.
 - BIH-0351 was left a candidate on the same ground, the meaning of 'ravnopravna zastupljenost'. It was rejected later,
   in a separate decision on the six findings that rest on those words.
 

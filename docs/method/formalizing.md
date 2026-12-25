@@ -50,7 +50,8 @@ into `Norm`s with `.toNorm`, unchanged, and the original theorem reused).
 elsewhere ('osim ako', 'izuzetno', 'ne primjenjuje se na', a later article carving cases out) as
 an `Exception` in `exceptions`, with its `Source`. A norm an exception defeats in `s` collides with
 nothing in `s` (`not_genuine_of_defeated`). Do not fold an exception into `scope`: kept apart,
-it shows which article removes the case.
+it shows which article removes the case. A ban on using a power the same act gives, with no such words, is an
+exception of the permission only under the four conditions of `conflicts.md`, "A ban on using a power the same act gives".
 
 **Priority data.** Each `Norm` carries what the four rules need:
 

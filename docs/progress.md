@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1626 · Method: a ban on using a power the same act gives is a limit on that power under four conditions (docs/method/conflicts.md); BIH-0054, BIH-0066, BIH-1329 rejected alike (not_genuine); treaties on maternity protection to be ingested in MH-1970
 - 2026-12-25 · MH-1618 · FBiH Krivični zakon, čl. 149–224 (MH-1311 batch 4): BIH-2231, 2232, 2233, 2235 proved once, BIH-2219 rejected ('od deset godina' in čl. 166a is a minimum, so the punishments are equal).
 - 2026-12-25 · MH-1621 · BIH-2251, 2252, 2258, 2260 proved, BIH-2261 rejected (FBiH Krivični zakon čl. 303–398, batch 1: careless service, duty to report, go-between in bribery, bought breach of duty; čl. 392 is special to čl. 383). Cross-check filed.
 - 2026-12-25 · MH-1613 · BIH-2247, 2248 proved and BIH-2249 rejected in Lean (one act, two penalty bands in the FBiH Krivični zakon); BIH-2250 stays a candidate until the laws on bills, cheques and securities are ingested
