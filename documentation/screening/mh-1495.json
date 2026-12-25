@@ -1,0 +1,476 @@
+{
+ "issue": "MH-1495",
+ "kind": "sweep",
+ "title": "Find candidates: fee for the use of building land before the judgment U-64/17 (FBiH Zakon o građevinskom zemljištu, 67/05), against the cantonal planning laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+   "fingerprint": "df155dc5cf01053fb075a8e00bef71dc501bd77232e3bc25d0f1c73228c6d974",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+   "fingerprint": "27fee96956129790d239a93c46d8bb738240f8c17d750d661ea5354d8609402d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "ddbf626c521cc5fca8522c386a660b3309c21c7b47fc7124a739b30f21fb2d2d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-prostornom-uredjenju",
+   "fingerprint": "8fca3c575a8653381afa236363401a98d814ace1fb2699b82874bfd866af2fa9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+   "fingerprint": "786b5f51dd7d4288a39cd6de0086cee376f713ecddcb1bdd9cbbcef4f834bad4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ],
+    "note": "The four articles read against each other and against the rest of the act: nothing added; the pairs dropped are in the leads file.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-1495-fee-for-use.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZGZ čl. 63 st. 1–3, 73–75 as in 67/05",
+     "HNK čl. 65 st. 8, 66",
+     "Posavina čl. 61, 63, 127",
+     "Goražde čl. 59, 61, 115"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "The fee for use as in 67/05 against the cantonal provisions named: refund by waiver (čl. 63 st. 6), terms of payment (čl. 73 st. 3), the body that rules (čl. 73 st. 4).",
+    "evidence": [
+     "documentation/leads/mh-1495-fee-for-use.md"
+    ],
+    "findings": [
+     "BIH-2433",
+     "BIH-2434",
+     "BIH-2435",
+     "BIH-2436",
+     "BIH-2438",
+     "BIH-2439"
+    ],
+    "related": [
+     "BIH-0930",
+     "BIH-2072",
+     "BIH-2090"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Tuzla čl. 58, 60, 115",
+     "Srednja Bosna čl. 92",
+     "Kanton 10 čl. 93, 94",
+     "Sarajevo čl. 45, 46",
+     "Una-Sana čl. 59",
+     "Zenica-Doboj čl. 59, 120",
+     "Zapadna Hercegovina čl. 47–51, 66–68"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "Of these laws Tuzla, Srednja Bosna and Kanton 10 name the fee for use; only Srednja Bosna čl. 92 st. 6 differs from 67/05. The other four name no such fee.",
+    "evidence": [
+     "documentation/leads/mh-1495-fee-for-use.md"
+    ],
+    "findings": [
+     "BIH-2437"
+    ],
+    "related": [
+     "BIH-2085",
+     "BIH-2086",
+     "BIH-2087"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "No provisions that sort the same cases by features to different values; each pair turns on one question (exemption, act, body)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "Triage of the excerpt: 0 eligible groups; the one percentage (čl. 74) stands alone, and no cantonal law gives a rate for the fee for use.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ],
+    "note": "Read whether the conditions of a rule can never hold together: none.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 65 st. 8, 66",
+     "Posavina čl. 61, 63, 127",
+     "Goražde čl. 59, 61, 115",
+     "Tuzla čl. 58, 60, 115",
+     "Srednja Bosna čl. 92",
+     "Kanton 10 čl. 93, 94",
+     "Sarajevo čl. 45, 46",
+     "Una-Sana čl. 59",
+     "Zenica-Doboj čl. 59, 120",
+     "Zapadna Hercegovina čl. 47–51, 66–68"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "The provisions named were read for conditions that exclude each other in the time before the judgment: none."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ],
+    "note": "Every duty could be met while the articles applied. Čl. 74 names no base for its 0,01%; the council's decision could supply it.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 65 st. 8, 66",
+     "Posavina čl. 61, 63, 127",
+     "Goražde čl. 59, 61, 115",
+     "Tuzla čl. 58, 60, 115",
+     "Srednja Bosna čl. 92",
+     "Kanton 10 čl. 93, 94",
+     "Sarajevo čl. 45, 46",
+     "Una-Sana čl. 59",
+     "Zenica-Doboj čl. 59, 120",
+     "Zapadna Hercegovina čl. 47–51, 66–68"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "Before the judgment the refund by waiver had a fee to be waived; the time after it is BIH-2088 and BIH-2089 (MH-1197)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "The four articles define no term (definitions.py lists none); the cantonal provisions named define none of theirs.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05"
+    ],
+    "note": "Read against the domain of čl. 1 (fees for the use of the land): base, terms, ruling, debtor and enforcement each have a rule or are left to the council's decision.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 65 st. 8, 66",
+     "Posavina čl. 61, 63, 127",
+     "Goražde čl. 59, 61, 115",
+     "Tuzla čl. 58, 60, 115",
+     "Srednja Bosna čl. 92",
+     "Kanton 10 čl. 93, 94",
+     "Sarajevo čl. 45, 46",
+     "Una-Sana čl. 59",
+     "Zenica-Doboj čl. 59, 120",
+     "Zapadna Hercegovina čl. 47–51, 66–68"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "The provisions named were read for cases of their own express domain without an outcome: none."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75",
+     "HNK čl. 65 st. 8, 66",
+     "Posavina čl. 61, 63, 127",
+     "Goražde čl. 59, 61, 115",
+     "Tuzla čl. 58, 60, 115",
+     "Srednja Bosna čl. 92",
+     "Kanton 10 čl. 93, 94",
+     "Sarajevo čl. 45, 46",
+     "Una-Sana čl. 59",
+     "Zenica-Doboj čl. 59, 120",
+     "Zapadna Hercegovina čl. 47–51, 66–68"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "All cantonal laws compared were in force before 23. 11. 2018 (HNK 2004, Goražde 2009, Tuzla 2011, Srednja Bosna and Kanton 10 2014, Posavina 2016), so the windows overlap; Zenica-Doboj (17/23) and Zapadna Hercegovina (7/24) are later. The day the emptied provisions ceased to apply is not in corpus/; the findings claim only facts well before it. The repealing clause of čl. 63 st. 6 is weighed in BIH-2433 and BIH-2436.",
+    "evidence": [
+     "documentation/leads/mh-1495-fee-for-use.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZGZ 67/05 čl. 63, 73–75"
+    ],
+    "acts": [
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05",
+     "fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "No shares, quotas or composition rules on parts of one whole."
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # Leads for the FBiH Zakon o građevinskom zemljištu (MH-1195)
 
-Searched in MH-1197: results in `mh-1197-building-land.md`. Open: the note for BIH-0930 after its cross-check (MH-1495).
+Searched in MH-1197 (`mh-1197-building-land.md`) and, for the fee for use before the judgment, in MH-1495 (`mh-1495-fee-for-use.md`), which also added the note to BIH-0930.
 
 Noticed while extracting `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine` (67/05, with the judgment U-64/17, 94/18) and
 comparing its fees with the HNK Zakon o prostornom uređenju (ZPU) čl. 65 and 66. **Not checked as conflicts**: each needs the reading of

@@ -1,0 +1,46 @@
+{
+  "title": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 67/05",
+  "source_urls": [
+    "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm"
+  ],
+  "fetched_at": "2026-12-25T10:45:16Z",
+  "consolidated": false,
+  "articles": 4,
+  "notes": [
+    "EXCERPT, EARLIER WORDING KEPT FOR FACTS BEFORE A JUDGMENT: only čl. 63, 73, 74 and 75 are ingested, as published in 67/05 (30. 11. 2005) and applied until the Constitutional Court of FBiH's judgment U-64/17 of 23. 10. 2018 (94/18, 23. 11. 2018), which found the words on the fee for the use of town building land in čl. 63 st. 1-3 and the whole of čl. 73-75 contrary to the FBiH Constitution. The law with the judgment applied is fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine; every other article reads the same before and after it. Never cite this text for facts after the judgment. The gazette number in the title was added by the project to tell the two texts apart.",
+    "Text: the copy of 67/05 that the Kanton Sarajevo attorney's office posts (pb.ks.gov.ba), not a gazette page. MH-1195 compared the whole copy word by word with the Government of FBiH's old register of laws (the only different word: 'daljem'/'daljnjem', in none of these four articles); the register's page answered an automated request with a browser check on 2026-12-25 and was not read again. Check of the build (MH-1495): the judgment's edits (scripts/corpus/amendments/) applied to this čl. 63 give the čl. 63 of the act, and čl. 73-75 begin with the words the edits expect.",
+    "The day the four provisions ceased to apply is not established here: the judgment's text in amending_acts.jsonl of the act gives none.",
+    "As published: čl. 74 sets the fee 'u iznosu od 0,01%' and does not say of what; the mixed 'korišćenje'/'korištenje'.",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'): each entry of 'paragraphs' is one paragraph."
+  ],
+  "published": {
+    "issue": "67/05",
+    "date": "2005-11-30",
+    "source": "act list of Službene novine FBiH 67/05 on sluzbenilist.ba (gazette_toc.py, MH-1195)"
+  },
+  "excerpt": {
+    "chapters": [
+      "IX - NAKNADA"
+    ],
+    "left_out": [
+      [
+        1,
+        62
+      ],
+      [
+        64,
+        72
+      ],
+      [
+        76,
+        97
+      ]
+    ],
+    "note": "Only the four articles the judgment U-64/17 (94/18) changed or emptied, as they read before it; the others are in the act itself."
+  },
+  "paragraphs_by_position": true
+}

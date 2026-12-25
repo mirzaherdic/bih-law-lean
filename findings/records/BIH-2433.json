@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2433",
+  "title": "Refund to an investor in Hercegovačko-neretvanski kanton who developed land later used by others, before the judgment U-64/17: may be made by exempting him from the fee for the use of building land (Zakon o prostornom uređenju čl. 65 st. 8) vs nobody may be exempted from a fee of the federal law except in two other cases (FBiH Zakon o građevinskom zemljištu, 67/05, čl. 63 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-1495. Addressee: the municipality that owes the refund. The investor who developed a site on which others later build gets his money back through 'a reduction or exemption', for a time, of the fee for the use of building land; the municipality may thus exempt him. The federal law, which set that fee until the judgment (čl. 63 st. 1, 73–75), says nobody may be exempted from a fee it sets except under čl. 90 and 91 (revision of old allotments), and a refund for development is neither. Witness: a municipality of the canton, between 2006 and 2018, exempts such an investor, a user of town building land, from the fee for two years. Priority: the federal law is the higher one; that names the norm to apply without settling the conflict. Only facts before the judgment U-64/17 (94/18, published 23. 11. 2018) are claimed: it took the fee for use out of the federal law. The day the provisions ceased to apply is not in corpus/, so take a witness well before it. Doubts: (1) the exemption may be read as setting off two debts, so that the fee is paid with the municipality's own debt and nobody is freed of it; the cantonal text says 'osobađanje od obveze', not set-off. (2) The refund can also be made by a mere reduction; whether čl. 63 st. 6 forbids that too is open, so only the permission to exempt is claimed, no clash of two duties. (3) The words of čl. 63 st. 6 stand unchanged today, but no fee for use is among the fees of the federal law any more. (4) The canton names the fee in its own čl. 66 and does not refer to the federal law; it is read as the same fee (for the use of building land, paid to the local units), since a second one would have no other basis. (5) Čl. 63 st. 6 also puts out of force 'sve odluke, uredbe i drugi propisi' contrary to the federal law; the HNK law (2004) is older than 67/05 (2005), though younger than the text's own date of entry into force (16. 5. 2003, čl. 97). If the clause ended the cantonal rule, nothing collides after 67/05; it is read here like čl. 113 of the misdemeanour law, as a clause that names the norm to apply across two legal orders without settling (docs/method/conflicts.md). Text: čl. 63 and 73–75 as in 67/05 (corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05, an excerpt from Kanton Sarajevo's copy, not a gazette page).",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "article": "čl. 65 st. 8",
+      "quote": "Povrat sredstava iz prethodnog stavka obavit će se neposredno kada se uređenje lokaliteta okonča kroz umanjenje ili osobađanje od obveze uplate nadoknade za korištenje zemljišta za gradnju za određeno vremensko razdoblje."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "article": "čl. 65 st. 6",
+      "quote": "priznat će se pravo povrata uoženih sredstava"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 63 st. 6",
+      "quote": "Niko se ne može osloboditi obaveze plaćanja naknade utvrđene ovim zakonom, osim u slučajevima predviđenim čl. 90. i 91. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "i naknada za korištenje gradskog građevinskog zemljišta utvrđuje se prema osnovama i mjerilima propisanim ovim zakonom i odlukom općinskog vijeća"
+    }
+  ],
+  "found_in": "MH-1495",
+  "found_at": "2026-12-25"
+}

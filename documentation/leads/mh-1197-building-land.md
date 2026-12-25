@@ -64,7 +64,7 @@ made; a legislator's omission is no defect of the text. The findings of A have t
 | Srednja Bosna | čl. 91 st. 4: **BIH-2078** | čl. 91 st. 2: **BIH-2084** | čl. 92 st. 5: **BIH-2086** | – |
 | Kanton 10 | none; paid before the permit (čl. 93 st. 4) | čl. 93 st. 2: this law has a location permit, no urban planning consent; not added | čl. 94 st. 5: **BIH-2087** | – |
 | Una-Sana | none | čl. 59 st. 3, 4: a separate ruling only for the location information, where no consent exists; not added | čl. 59 st. 2: **BIH-2085** | – |
-| HNK | none; agrees (čl. 65 st. 3) | none; the consent holds it (čl. 55 st. 4) | čl. 66 st. 3: **BIH-2072** | čl. 65 st. 8: its own fee (čl. 66); MH-1495 |
+| HNK | none; agrees (čl. 65 st. 3) | none; the consent holds it (čl. 55 st. 4) | čl. 66 st. 3: **BIH-2072** | čl. 65 st. 8: its own fee (čl. 66); before the judgment: BIH-2433 (MH-1495) |
 | Zapadna Hercegovina | no rule in čl. 47–51, 66–68 | no rule there | – | – |
 
 Dropped: HNK čl. 66 st. 6 and Srednja Bosna čl. 92 st. 6 (the canton regulates the manner and conditions of payment; ZGZ čl. 46 st. 2, 63 st. 1 and JP čl. 13 st. 4

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2438",
+  "title": "Ruling that sets the fee for the use of building land in Županija Posavska, before the judgment U-64/17: issued by the municipal service that issues the permit in the building permit procedure (Zakon o prostornom uređenju i građenju Županije Posavske čl. 127 st. 7) vs issued by the municipal body for communal affairs or an organisation the council authorised (FBiH Zakon o građevinskom zemljištu, 67/05, čl. 73 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-1495. Question: which body rules on the fee for the use of building land that an investor owes. The cantonal law has the body that issues the building permit decide the fee for use as a preliminary question, set its amount and issue the ruling within 10 days. The federal law as in 67/05 gives the ruling on this fee to the municipal administrative body responsible for communal affairs, or to an organisation the council has authorised for those affairs. Witness: a municipality of the canton with one service for planning and another for communal affairs, between 26. 7. 2016 and the judgment: only one of them can issue the one ruling. Priority: the federal law is the higher one; that names the norm to apply without settling the conflict. Only facts before the judgment U-64/17 (94/18, published 23. 11. 2018) are claimed: it took the fee for use out of the federal law. The day the provisions ceased to apply is not in corpus/, so take a witness well before it. Doubts: (1) where one service does both jobs nothing collides; the cantonal law itself names them as two (čl. 61 st. 2, čl. 60 st. 3). (2) Resolving a preliminary question may be read as taking over the ruling of the body responsible; but the text has the permit service itself set the amounts and issue the ruling. (3) The council could have authorised the planning service, though čl. 73 st. 4 speaks of an 'organizacija'. (4) The words 'gradska/' came with 9/24; in 6/16 the text read 'nadležna općinska služba'. The cantonal law also has the investor prove payment within 10 days of the ruling, while čl. 73 st. 3 leaves the time limits to the council's decision; that collides only with a decision setting other terms, and none is in corpus/, so it is not claimed. Text: čl. 63 and 73–75 as in 67/05 (corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05, an excerpt from Kanton Sarajevo's copy, not a gazette page).",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 127 st. 7",
+      "quote": "nadležna gradska/općinska služba kao prethodno pitanje rješava naknadu za uređenje građevinskog zemljišta, te naknadu za pogodnost i korištenje građevinskog zemljišta. Odmah po prijemu kompletnog zahtjeva, služba je dužna da utvrdi iznose spomenutih naknada i da izda rješenje investitoru u roku od 10 dana"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 124",
+      "quote": "Odobrenje za građenje izdaje nadležna gradska/općinska služba koja je izdala lokacijsku informaciju, odnosno, urbanističku suglasnost"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 61 st. 2",
+      "quote": "Nadležna gradska/općinska služba i služba uprave nadležna za komunalne poslove grada/općine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 73 st. 4",
+      "quote": "Rješenje o određivanju naknade za korišćenje gradskog građevinskog zemljišta donosi općinski organ uprave nadležan za komunalne poslove, odnosno organizacija koju je općinsko vijeće ovlastilo za obavljanje tih poslova."
+    }
+  ],
+  "found_in": "MH-1495",
+  "found_at": "2026-12-25"
+}

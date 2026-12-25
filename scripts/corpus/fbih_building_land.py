@@ -2,17 +2,20 @@
 """Ingests the FBiH Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05, with the Constitutional Court of
 FBiH's judgment U-64/17, 94/18; MH-1195, gap found in MH-894).
 
-  python3 scripts/corpus/fbih_building_land.py [--offline] [--compare]
+  python3 scripts/corpus/fbih_building_land.py [--offline] [--compare | --before-judgment FILE.pdf]
 
 Text: the Government of FBiH's old register of laws (fbih_register.py), the Parliament's law of 2005. The judgment is applied
 by an edit list (scripts/corpus/amendments/): it removes the fee for the use of town building land from čl. 63 st. 1-3
 and empties čl. 73-75.
 
 --compare prints every word difference between the register's page and the canton's copy of 67/05 (before the judgment), and
-between the built text and the Municipality of Centar Sarajevo's consolidated text (after it). The build is procurement.py's
+between the built text and the Municipality of Centar Sarajevo's consolidated text (after it).
+--before-judgment writes the excerpt "… (67/05)": čl. 63, 73, 74 and 75 as they read before the judgment, from the canton's copy of
+67/05 (CANTON, downloaded to FILE.pdf; MH-1495), after checking that the judgment's edits turn it into the text of the act. The build is procurement.py's
 (build_act). Python 3 standard library and the vendored pypdf (pdf_text).
 """
 import argparse
+import datetime as dt
 import difflib
 import json
 import re
@@ -139,11 +142,68 @@ def compare() -> None:
     differences(squeeze("\n".join(ours)), pdf(CENTAR), "after U-64/17, Centar")
 
 
+EXCERPT_NOTES = [
+    "EXCERPT, EARLIER WORDING KEPT FOR FACTS BEFORE A JUDGMENT: only čl. 63, 73, 74 and 75 are ingested, as published in 67/05 (30. 11. 2005) and "
+    "applied until the Constitutional Court of FBiH's judgment U-64/17 of 23. 10. 2018 (94/18, 23. 11. 2018), which found the words on the fee for "
+    "the use of town building land in čl. 63 st. 1-3 and the whole of čl. 73-75 contrary to the FBiH Constitution. The law with the judgment "
+    "applied is fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine; every other article reads the same before and after it. Never "
+    "cite this text for facts after the judgment. The gazette number in the title was added by the project to tell the two texts apart.",
+    "Text: the copy of 67/05 that the Kanton Sarajevo attorney's office posts (pb.ks.gov.ba), not a gazette page. MH-1195 compared the "
+    "whole copy word by word with the Government of FBiH's old register of laws (the only different word: 'daljem'/'daljnjem', in none of these four "
+    "articles); the register's page answered an automated request with a browser check on 2026-12-25 and was not read again. Check of the build "
+    "(MH-1495): the judgment's edits (scripts/corpus/amendments/) applied to this čl. 63 give the čl. 63 of the act, and čl. 73-75 begin "
+    "with the words the edits expect.",
+    "The day the four provisions ceased to apply is not established here: the judgment's text in amending_acts.jsonl of the act gives none.",
+    "As published: čl. 74 sets the fee 'u iznosu od 0,01%' and does not say of what; the mixed 'korišćenje'/'korištenje'.",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'): each entry of 'paragraphs' is one paragraph.",
+]
+
+
+def before_judgment(pdf: Path) -> None:
+    """Writes the excerpt with the wording of 67/05 that the judgment removed (MH-1495)."""
+    lines = [re.sub(r"\s+", " ", x).strip() for x in pdf_lines(pdf.read_bytes(), labour_bylaws.PROTECT)]
+    act = {a["article"]: a for a in map(json.loads, (procurement.folder(ACT) / "articles.jsonl").open(encoding="utf8"))}
+    edits = json.loads((Path(__file__).parent / "amendments" / f"fbih-{ACT['slug']}.json").read_text(encoding="utf8"))
+    articles = []
+    for n in (63, 73, 74, 75):
+        start = lines.index(f"Član {n}.") + 1
+        end = next(i for i in range(start, len(lines)) if re.match(r"Član \d+\.$|[a-z]\) |[IVX]+ - ", lines[i]))
+        articles.append({**act[f"čl. {n}"], "paragraphs": lines[start:end]})
+    after = list(articles[0]["paragraphs"])
+    for e in edits:
+        if e["op"] == "replace":
+            i = e["paragraph"] - 1
+            if after[i].count(e["old"]) != 1:
+                raise SystemExit(f"čl. 63 st. {i + 1}: the judgment's words are not there once")
+            after[i] = after[i].replace(e["old"], e["new"])
+        elif not all(a["paragraphs"][0].startswith(x) for a, x in zip(articles[1:], e["expect"], strict=True)):
+            raise SystemExit("čl. 73-75 do not begin as the edits expect")
+    if after != act["čl. 63"]["paragraphs"]:
+        raise SystemExit("čl. 63 with the judgment applied is not the act's text")
+    meta = {
+        "title": ACT["title"] + " (67/05)", "jurisdiction": "fbih", "rank": "law", "gazette": "Službene novine Federacije BiH 67/05",
+        "source_urls": [CANTON, REGISTER], "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "consolidated": False, "articles": len(articles), "notes": EXCERPT_NOTES, "published": ACT["published"],
+        "excerpt": {"chapters": ["IX - NAKNADA"], "left_out": [[1, 62], [64, 72], [76, 97]],
+                    "note": "Only the four articles the judgment U-64/17 (94/18) changed or emptied, as they read before it; the others are in the act itself."},
+        "paragraphs_by_position": True,
+    }
+    base = procurement.folder(ACT).with_name(ACT["slug"] + "-67-05")
+    base.mkdir(exist_ok=True)
+    (base / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles), encoding="utf8")
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    print(f"{base.name}: {len(articles)} articles")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="split the original in raw/ instead of downloading")
     parser.add_argument("--compare", action="store_true", help="compare with the two PDF copies (raw/ must exist)")
+    parser.add_argument("--before-judgment", type=Path, metavar="FILE.pdf", help="write čl. 63, 73-75 as in 67/05 (excerpt)")
     args = parser.parse_args()
+    if args.before_judgment:
+        before_judgment(args.before_judgment)
+        return 0
     if args.compare:
         compare()
         return 0

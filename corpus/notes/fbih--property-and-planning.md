@@ -216,15 +216,16 @@ Acts: `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-
 
 ## Zakon o građevinskom zemljištu FBiH (MH-1195)
 
-Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
+Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`, `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05`
 
 - **Text.** 67/05 is the Parliament's law, the whole text again after the High Representative's 25/03; its čl. 97 keeps the old day of entry into force, 16. 5. 2003.
   Paragraphs are unnumbered (`st. P` by position, `paragraphs_by_position`). Items '1.', 'i.)' and dashes have no `tač.` form: one norm per item on the
   paragraph (`.2`, `.3`, …), the item named in `action`.
 - **Judgment U-64/17 (94/18).** Čl. 73, 74 and 75 have no text and no norm; the words on the fee for use are taken out of čl. 63 st. 1–3, and the
   norms say so in a condition. What the judgment did not name stands: čl. 1, čl. 83 and čl. 92 still speak of a fee for use. The rent of čl. 64–68 is
-  another thing: part of the fee for allotted land, not challenged. A finding on facts before the judgment needs the wording of 67/05 (the
-  Government's register, `corpus/sources/fbih.md`).
+  another thing: part of the fee for allotted land, not challenged. A finding on facts before the judgment cites the wording of 67/05 from the
+  excerpt `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05` (čl. 63, 73–75; title with '(67/05)'; MH-1495); the other
+  articles are cited from the act itself. Compared with the cantonal laws: `documentation/leads/mh-1495-fee-for-use.md`.
 - **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.
 - **Searched in MH-1197** (`documentation/leads/mh-1197-building-land.md`). The Zakon o stvarnim pravima ended its older, different rules on disposal of state-owned land (čl. 370
   st. 1) and prevails in every collision (čl. 371 st. 3), so such pairs are settled; a finding on allotment or rights of use needs a witness from before that law applied. Čl. 81 is printed

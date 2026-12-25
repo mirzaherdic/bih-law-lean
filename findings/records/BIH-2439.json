@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2439",
+  "title": "Ruling that sets the fee for the use of building land in Bosansko-podrinjski kanton, before the judgment U-64/17: issued by the cantonal Ministry, where it issues the permit, in the building permit procedure (Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde čl. 115 st. 7 with čl. 112 st. 1 and čl. 63 st. 2) vs issued by the municipal body for communal affairs or an organisation the council authorised (FBiH Zakon o građevinskom zemljištu, 67/05, čl. 73 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-1495. Question: which body rules on the fee for the use of building land that an investor owes. The cantonal law has the body that issues the building permit decide the fee for use as a preliminary question, set its amount and issue the ruling within 10 days. The federal law as in 67/05 gives the ruling on this fee to the municipal administrative body responsible for communal affairs, or to an organisation the council has authorised for those affairs. Witness: a building of special importance for the Canton (čl. 63 st. 2 tač. d) on town building land, between 2014 and the judgment: the Ministry issues the permit and so the ruling on the fee, while the federal law gives it to a municipal body. Priority: the federal law is the higher one; that names the norm to apply without settling the conflict. Only facts before the judgment U-64/17 (94/18, published 23. 11. 2018) are claimed: it took the fee for use out of the federal law. The day the provisions ceased to apply is not in corpus/, so take a witness well before it. Doubts: (1) where the municipality issues the permit nothing is claimed: its service for spatial planning is also the one for communal affairs (čl. 55 st. 4, čl. 58 st. 2). (2) Resolving a preliminary question may be read as taking over the municipality's ruling; but the text has the 'organ' itself set the amounts and issue the ruling, and čl. 60 st. 2 names the canton's authority beside the municipal service for the development fee. (3) Which buildings the Ministry permits is set by a decree of the Government (čl. 63 st. 3), not in corpus/. The cantonal law also has the investor prove payment within 10 days of the ruling, while čl. 73 st. 3 leaves the time limits to the council's decision; that collides only with a decision setting other terms, and none is in corpus/, so it is not claimed. Text: čl. 63 and 73–75 as in 67/05 (corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05, an excerpt from Kanton Sarajevo's copy, not a gazette page).",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "article": "čl. 115 st. 7",
+      "quote": "nadležni organ kao prethodno pitanje rješava naknadu za uređenje građevinskog zemljišta, te naknadu za pogodnost i korištenje građevinskog zemljišta. Odmah po prijemu kompletnog zahtjeva, organ je dužan da utvrdi iznose spomenutih naknada i da izda rješenje investitoru u roku od 10 dana"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "article": "čl. 112 st. 1",
+      "quote": "Odobrenje za građenje izdaje organ, odnosno služba koja je izdala lokacijsku informaciju, odnosno urbanističku saglasnost, kako je to definirano članom 63. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "article": "čl. 63 st. 2",
+      "quote": "Izuzetno od prethodnog stava, Ministarstvo na osnovu prethodno pribavljenog mišljenja nadležnog organa jedinice lokalne samouprave utvrđuje preduvjete za odobravanje planirane promjene u prostoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 73 st. 4",
+      "quote": "Rješenje o određivanju naknade za korišćenje gradskog građevinskog zemljišta donosi općinski organ uprave nadležan za komunalne poslove, odnosno organizacija koju je općinsko vijeće ovlastilo za obavljanje tih poslova."
+    }
+  ],
+  "found_in": "MH-1495",
+  "found_at": "2026-12-25"
+}

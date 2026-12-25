@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2436",
+  "title": "Manner and conditions of paying the fee for the use of building land in Hercegovačko-neretvanski kanton, before the judgment U-64/17: set by a regulation of the Canton (Zakon o prostornom uređenju čl. 66 st. 6) vs manner and time limits of payment set by the decision of the municipal council (FBiH Zakon o građevinskom zemljištu, 67/05, čl. 73 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "explanation": "Found in MH-1495. Question: which act says how and when the fee for the use of town building land is paid. The federal law as in 67/05: the decision of the municipal council that introduces the fee. The cantonal law: a regulation of the Canton. Witness: a municipality of the canton introduces the fee between 2006 and 2018; the terms of payment stand either in the council's decision or in the canton's regulation. MH-1197 dropped the pair for the fees that are left, because the provisions still in force leave only bases, criteria and amount to the council; čl. 73 st. 3 gave it the manner and time limits of payment too. Priority: the federal law is the higher one; that names the norm to apply without settling the conflict. Only facts before the judgment U-64/17 (94/18, published 23. 11. 2018) are claimed: it took the fee for use out of the federal law. The day the provisions ceased to apply is not in corpus/, so take a witness well before it. Doubts: (1) both acts could set terms side by side, the canton's as a framework for the council's; 'uredit će Županija svojim propisom' has no such words. (2) Near a question of competence: the claim is only about the one act in which the terms must stand. (3) Whether the Canton ever issued the regulation is not known (also open in BIH-0930). (4) Čl. 63 st. 6 also puts out of force 'sve odluke, uredbe i drugi propisi' contrary to the federal law; the HNK law (2004) is older than 67/05 (2005), though younger than the text's own date of entry into force (16. 5. 2003, čl. 97). If the clause ended the cantonal rule, nothing collides after 67/05; it is read here like čl. 113 of the misdemeanour law, as a clause that names the norm to apply across two legal orders without settling (docs/method/conflicts.md). Text: čl. 63 and 73–75 as in 67/05 (corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05, an excerpt from Kanton Sarajevo's copy, not a gazette page).",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "article": "čl. 66 st. 6",
+      "quote": "Način i uvjete plaćanja troškova uređenja zemljišta za gradnju i nadoknade za uporabu zemljišta za gradnju te organizaciju i djelatnost fonda uredit će Županija svojim propisom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 73 st. 3",
+      "quote": "Odlukom iz stava 1. ovog člana određuju se i način i rokovi plaćanja naknade za korišćenje gradskog građevinskog zemljišta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine (67/05)",
+      "gazette": "Službene novine Federacije BiH 67/05",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+      "article": "čl. 73 st. 1",
+      "quote": "Odlukom općinskog vijeća kojom se uvodi obaveza plaćanja naknade za korišćenje gradskog građevinskog zemljišta (renta)"
+    }
+  ],
+  "found_in": "MH-1495",
+  "found_at": "2026-12-25"
+}

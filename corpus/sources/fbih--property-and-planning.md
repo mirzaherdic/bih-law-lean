@@ -192,6 +192,8 @@ this court as 'PRESUDU' without the law's name; all archived judgments were matc
 | Judgment U-64/17 of 23. 10. 2018, 94/18 (23. 11. 2018) | a legal forum's full copy, `https://www.bih-pravo.org/presuda-ustavnog-suda-fbih-broj-u-64-17-od-23-10-2018-t2394.html` | **applied**; not an official page; operative part in `amending_acts.jsonl` |
 | 25/03 (12. 6. 2003), the High Representative's Decision 147/03 | `https://www.ohr.int/decisions/plipdec/doc/fed-construction-land-law-15-may-03-bos.doc` | compared, not ingested: 67/05 replaces it whole and changes words ('regulacioni plan' to 'prostorni plan', čl. 96 st. 1) |
 
+- **Wording before the judgment** (MH-1495): `corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05` keeps čl. 63 and 73–75 of
+  67/05, taken from Kanton Sarajevo's copy (row 2). On 2026-12-25 the register's pages (row 1) answered an automated request with a browser check; they were not read again.
 - **Not read**: the judgment on an official page (ustavnisudfbih.ba does not answer; the Internet Archive has many of the Court's pages,
   `bs/open_page_nw.php?l=bs&pid=N`, U-48/17 is pid 545, but not U-64/17: MH-1152 read them all); the gazette pages of 67/05 and 94/18; the correction 16/04
   (27. 3. 2004, of the translation of Decision 147/03; its text is not on ohr.int's search, and 67/05 came after it).
