@@ -191,3 +191,15 @@ The site still answered with a bot check on 2026-12-25 (one request); it was not
 | Agreements on the base before 2024 | 1/23 and others | 610 | Seen, not ingested |
 | Annex to the collective agreement 13/24 | none | | **Not found** to 28/26 |
 | Federal agreements on the police base (FBiH police pay law čl. 8) | Službene novine FBiH | | MH-1836: `corpus/sources/fbih--labour-and-civil-service.md` |
+
+## Unsko-sanski kanton: laws on public gatherings (MH-1977)
+
+Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapons_order.py`). File: gazette archive, `https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642` (whole issue, text layer).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o slobodi mirnog okupljanja | 4/24 (12. 2. 2024, item 123) | **Ingested**, as published |
+| Zakon o javnim priredbama Unsko-sanskog kantona | 4/24 (item 122) | **Ingested**, as published |
+| Zakon o javnom okupljanju | 8/10 | Not ingested: ended by the two laws of 4/24 (čl. 34 and čl. 26) |
+
+This section replaces the 'Not ingested' row of the internal affairs record above on 4/24. Amendment check (2026-12-25): the text of the archive's issues 5/24 to 29/26 (ids 643 to 739; ids 669 to 672 are older scans without a text layer); nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-1998).

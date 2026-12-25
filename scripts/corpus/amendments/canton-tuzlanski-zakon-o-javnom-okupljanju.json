@@ -1,0 +1,85 @@
+[
+ {
+  "op": "insert_article",
+  "by": "11/15 čl. 1",
+  "after": "čl. 11",
+  "article": {
+   "article": "čl. 11a",
+   "heading": "(Aktivnosti policijskih službenika nakon prijema prijave mirnog okupljanja i javnog protesta)",
+   "paragraphs": [
+    "(1) Ako prijava ne sadrži sve potrebne podatke propisane u članu 11. ovog zakona, nadležni organ obavezan je od lica koje je predalo prijavu tražiti da istu dopuni u roku od 24 sata od vremena podnošenja prijave.",
+    "(2) Ako se u navedenom roku ne izvrši dopuna prijave sa svim traženim podacima, smatrat će se da prijava nije ni podnesena.",
+    "(3) Mirno okupljanje, za koje prijava nije podnesena u skladu sa stavovima (1) i (2) ovog člana, smatrat će se kao mirno okupljanje bez prijave iz člana 15. ovog zakona, o čemu će biti upoznat podnosilac prijave."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "11/15 čl. 2",
+  "article": "čl. 13",
+  "after": 1,
+  "text": "(2) Ako se javno okupljanje prijavljuje za više lokacija, potrebno je za svaku lokaciju navesti vrijeme početka i završetka okupljanja."
+ },
+ {
+  "op": "insert_article",
+  "by": "11/15 čl. 3",
+  "after": "čl. 13",
+  "article": {
+   "article": "čl. 13a",
+   "heading": "(Vrijeme održavanja mirnog okupljanja)",
+   "paragraphs": [
+    "Mirno okupljanje se može održati u vremenu od 08,00 do 22,00 sata."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 4 st. (1)",
+  "article": "čl. 14",
+  "old": "bolnica,",
+  "new": "zdravstvenih ustanova,",
+  "added": "zdravstvenih ustanova"
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 4 st. (2)",
+  "article": "čl. 14",
+  "old": "red i mir većeg broja građana.",
+  "new": "red i mir većeg broja građana.\ng) u blizini objekata koji se posebno osiguravaju, na udaljenosti koju procijeni policijski organ nadležan za osiguranje tog objekta.",
+  "added": "g) u blizini objekata koji se posebno osiguravaju, na udaljenosti koju procijeni policijski organ nadležan za osiguranje tog objekta."
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 5",
+  "article": "čl. 15",
+  "old": "Općinsko vijeće",
+  "new": "Gradsko odnosno Općinsko vijeće",
+  "added": "Gradsko odnosno"
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 6",
+  "article": "čl. 26",
+  "old": "redari ne mogu održati red i mir.",
+  "new": "redari ne mogu održati red i mir.\ni) Ako se mirno okupljanje održava na prostoru suprotno odluci iz člana 15. Zakona.",
+  "added": "i) Ako se mirno okupljanje održava na prostoru suprotno odluci iz člana 15. Zakona"
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 7 st. (1)",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "čl. 11. stavak (1), 31.",
+  "new": "čl. 11. stavak (1), 13. stav (2), 13a., 31.",
+  "added": "13. stav (2), 13a.,"
+ },
+ {
+  "op": "replace",
+  "by": "11/15 čl. 7 st. (2)",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "(članak 32. stavak (2)).",
+  "new": "(članak 32. stavak (2)).\nk) održava ili održi javno okupljanje koje nije blagovremeno prijavljeno, kada je prijavljivanje obavezno (član 10. stavovi (4) i (5), član 31. stav (2) i član 36. stav (2)).",
+  "added": "k) održava ili održi javno okupljanje koje nije blagovremeno prijavljeno, kada je prijavljivanje obavezno (član 10. stavovi (4) i (5), član 31. stav (2) i član 36. stav (2))."
+ }
+]

@@ -345,3 +345,13 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: the Ministry of Inter
 This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
 
 Amendment check: the registers of 2001 to 2025 and the issues to 14/26 (MH-741). The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. Norms of the weapons law: MH-1645; of the public order law: MH-1646.
+
+## Tuzlanski kanton: law on public gatherings (MH-1977)
+
+Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapons_order.py`). Files: the Ministry of Interior (muptk.ba, `media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/`), one PDF per issue.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o javnom okupljanju | 1/12 (17. 2. 2012, item 1), 11/15 (7. 10. 2015, item 593) | **Ingested**, 11/15 applied (9 edits); ended 4/04 (čl. 44) |
+
+It covers peaceful assembly, public events and other gatherings in one law. This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the registers of 2011 to 2025 and the text of 1/26 to 14/26, searched for 'okupljanj': only 1/12 and 11/15. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-1998).

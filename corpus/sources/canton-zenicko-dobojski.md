@@ -305,3 +305,15 @@ Recipe: `scripts/corpus/cantonal_weapons_order.py`. Files: `https://zdk.ba/compo
 This section replaces what the 'Not ingested' row of the internal affairs record above says of weapons and public order.
 
 Amendment check (2026-12-24): the issues to 29/26. A new weapons law stands in the programmes of 2021 to 2024: not found published. The other cantons: `several.md`, "FBiH cantons: laws on weapons and on public order (MH-1625)". Leads: `documentation/leads/mh-1625-weapons-public-order.md`. Norms: the weapons law (MH-1644); none yet for the public order law.
+
+## Zeničko-dobojski kanton: laws on public gatherings (MH-1977)
+
+Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapons_order.py`). File: `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717` (Bosnian edition, text layer).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o mirnom okupljanju | 18/23 (12. 12. 2023, item 628) | **Ingested**, as published |
+| Zakon o javnim priredbama | 18/23 (item 629) | **Ingested**, as published |
+| Zakon o javnom okupljanju | 10/16 (9. 9. 2016, item 438) | Not ingested: ended by 18/23 item 628, čl. 33. Its čl. 46 ended the application of the republic law (`several.md`) |
+
+How found: the registers of 2007 to 2012 and 2015 to 2025 (those of 2004, 2005, 2013 and 2014 have no text layer). Amendment check (2026-12-25): the registers of 2023 to 2025 and the text of the issues of 2023 to 29/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". **No norms yet** (MH-1998).

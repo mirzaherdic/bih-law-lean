@@ -32767,7 +32767,7 @@ Addressee: the Parliamentary Assembly of BiH. The law was published on 21 Octobe
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **150** · reference to a deleted provision: **43** · repeated word: **60**
+Total: broken reference to another act: **3** · broken internal reference: **151** · reference to a deleted provision: **43** · repeated word: **60**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -33137,6 +33137,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00077 (probable, broken internal reference) čl. 91: “stava 1. tačka d) ovog člana” → čl. 91 st. 1 tač. d. canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice čl. 91 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOUvjetimaZaRadKantonalneBolnice.lint_00077`
+
+### corpus/canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona
+
+broken internal reference: 1
+
+- LINT-00301 (probable, broken internal reference) čl. 12: “stava (2) tačke b) ovog člana” → čl. 12 st. 2 tač. b. canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona čl. 12 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOJavnimPriredbamaUnskoSanskogKantona.lint_00301`
 
 ### corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih
 

@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o javnom okupljanju",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+  "source_urls": [
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+    "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/11%2015%20Zakon%20o%20javnom%20okupljanju%20TK.pdf"
+  ],
+  "fetched_at": "2026-12-25T18:05:06Z",
+  "consolidated": false,
+  "articles": 47,
+  "published": {
+    "issue": "1/12",
+    "date": "2012-02-17",
+    "source": "the issue's masthead ('GODINA 19 • TUZLA, PETAK, 17. VELJAČE 2012. GODINE • IZDANJE NA HRVATSKOM JEZIKU • BROJ 1')"
+  },
+  "notes": [
+    "No consolidated text: the law as published in 1/12 (item 1, Croatian edition; in force on the eighth day after publication, čl. 45) with the Zakon o izmjenama i dopunama 11/15 (7. 10. 2015, item 593, Bosnian edition; in force the day after publication, čl. 8) applied. Each edit is in scripts/corpus/amendments/ and was checked against the amending act: every inserted text was found word for word in it. It ended the law 4/04 (čl. 44).",
+    "Source: the cantonal Ministry of Interior (muptk.ba) posts each act as a PDF of the gazette pages that print it. Inserted text keeps the language of the issue that printed it, so one article may mix 'članak' and 'član'. Amendment check (2026-12-25): the Assembly's registers of 2011 to 2025 and the text of 1/26 to 14/26 were searched for 'okupljanj'; no other act amends the law.",
+    "Decisions: 11/15 čl. 2 adds a st. (2) to čl. 13 and does not number the sentence before it, which stays unnumbered. 11/15 čl. 4 st. (1) replaces 'bolnica' by 'zdravstvenih ustanova' in čl. 14 b). 11/15 čl. 5 puts 'Gradsko odnosno' before 'Općinsko' in čl. 15; čl. 43 is not changed and names only the 'općinsko vijeće'. 11/15 čl. 7 inserts its citation after 'čl. 11. stav (1),' (printed 'stavak (1)' in 1/12).",
+    "Correction: the number of čl. 3 st. (2) is printed '2)' and written '(2)', as čl. 4 st. (2) cites it. As printed: after 11/15 items g) of čl. 14, i) of čl. 26 and k) of čl. 38 st. (1) follow items that end with a full stop; čl. 16 st. (2) cites 'članka 17. stavak (1)', but čl. 17 numbers no paragraph; 'okuljanja' (čl. 41 b).",
+    "Text as extracted (scripts/corpus/cantonal_weapons_order.py, with the readers of the canton's earlier recipes): the issue's text layer, running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out. Lines rejoined where the layout broke a paragraph at a column or page end (4): 'storu iz članka 3. stavak' / '(2) ovog zakona, može se '; 'e, osim mirnih okupljanja' / 'koja imaju za cilj unapre'; 'nje privrednih, vjerskih,' / 'kulturnih, humanitarnih, '; 'a, za prekršaje iz stavka' / '(1) ovog članka.'.",
+    "Edits applied: 11/15 čl. 1: insert_article čl. 11a; 11/15 čl. 2: insert_paragraph čl. 13; 11/15 čl. 3: insert_article čl. 13a; 11/15 čl. 4 st. (1): replace čl. 14; 11/15 čl. 4 st. (2): replace čl. 14; 11/15 čl. 5: replace čl. 15; 11/15 čl. 6: replace čl. 26; 11/15 čl. 7 st. (1): replace čl. 38; 11/15 čl. 7 st. (2): replace čl. 38."
+  ]
+}
