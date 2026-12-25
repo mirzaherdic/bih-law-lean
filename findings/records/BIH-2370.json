@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2370",
+  "title": "Retirement age and immunity of the judges of cantonal and municipal courts: set by a law of the Federation (Ustav Federacije BiH čl. V.11 tač. 3, VI.7 tač. 4) vs set by the state law (Zakon o VSTV čl. 90, 87 st. 1)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.11 tač. 3",
+      "quote": "Navršenje starosne dobi propisane za obavezan odlazak u penziju za sudije kantonalnih sudova utvrđuje se zakonom Federacije. Uslovi obavljanja funkcije, uključujući i imunitet, za sudije kantonalnih sudova utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 90",
+      "quote": "Starosna dob za obavezan odlazak u penziju za sudije i tužioce imenovane od strane Vijeća je navršenih sedamdeset (70) godina života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. VI.7 tač. 4",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "Sudija ili tužilac ne može biti krivično gonjen, uhapšen ili zadržan u pritvoru niti može odgovarati u građanskom postupku za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti."
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Which legislature sets the retirement age and the immunity of cantonal and municipal judges. The federal Constitution names a law of the Federation; the matter is in fact regulated by a state law. No law of the Federation on either was found in the corpus: the Zakon o sudovima u FBiH sets neither, and the Zakon o imunitetu covers no judges (čl. 3). BIH-1562 and BIH-1818 are the same question between a cantonal and the federal Constitution. For the state law: čl. IV.C.4 st. 4 of the same Constitution has a law at the level of BiH set the composition and the further powers of the Council; it speaks of the Council, not of the age or the immunity. For municipal judges čl. VI.7 says only 'zakonom' for the age. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. A question of competence: no proof predicate, stays a candidate (docs/method/conflicts.md). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

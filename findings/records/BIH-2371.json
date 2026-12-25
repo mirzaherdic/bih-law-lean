@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2371",
+  "title": "Number of judges of the Supreme Court of the Federation: set by a law of the Federation (Ustav Federacije BiH čl. IV.C.14) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV čl. 17 tač. 25)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.C.14",
+      "quote": "Broj sudija Vrhovnog suda utvrđuje se zakonom Federacije prema potrebi, s tim da ne može biti manji od devet sudija."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 25",
+      "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Who decides how many judges the Supreme Court of the Federation has. The Constitution leaves it to a law of the Federation, with a floor of nine; the state law gives it to the Council, whose courts include the Supreme Court (čl. 18 tač. d) and does not mention the floor. The Zakon o sudovima u FBiH (38/05 to 85/21) sets no number. For the Council: čl. IV.C.4 st. 4 of the Constitution lets a law at the level of BiH set its further powers. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Each body can act, and a number the Council sets could repeat the law's, so the texts exclude each other only if the Constitution reserves the decision: a question of competence, which has no proof predicate and stays a candidate (docs/method/conflicts.md). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

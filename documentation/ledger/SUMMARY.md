@@ -14,13 +14,13 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 13 | 30 | 161 | 215 | 0 | 0 | 0 | 256 | 419 |
 | finite_case | 8 | 30 | 210 | 130 | 5 | 33 | 234 | 25 | 378 |
-| threshold_grid | 9 | 30 | 216 | 119 | 42 | 85 | 165 | 9 | 374 |
-| dead_rule | 13 | 30 | 88 | 260 | 0 | 0 | 11 | 273 | 391 |
-| impossible_duty | 13 | 30 | 88 | 265 | 0 | 0 | 11 | 268 | 396 |
-| definition_defect | 12 | 0 | 113 | 53 | 0 | 0 | 63 | 434 | 178 |
+| threshold_grid | 9 | 30 | 216 | 118 | 42 | 86 | 165 | 9 | 373 |
+| dead_rule | 13 | 30 | 88 | 259 | 0 | 0 | 11 | 274 | 390 |
+| impossible_duty | 13 | 30 | 88 | 264 | 0 | 0 | 11 | 269 | 395 |
+| definition_defect | 12 | 0 | 113 | 52 | 0 | 0 | 63 | 435 | 177 |
 | gap | 13 | 30 | 86 | 336 | 0 | 0 | 11 | 199 | 465 |
 | temporal_scope | 12 | 30 | 88 | 331 | 0 | 0 | 37 | 177 | 461 |
-| joint_compliance | 8 | 30 | 230 | 129 | 0 | 34 | 243 | 1 | 397 |
+| joint_compliance | 8 | 30 | 230 | 129 | 0 | 35 | 242 | 1 | 397 |
 | amendment_regression | 3 | 0 | 233 | 2 | 0 | 113 | 292 | 32 | 238 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 | health | 17 | 8 | 85 | 161 | 4 | 22 | 76 | 157 | 271 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 861 | 510 | 14 | 102 | 548 | 783 | 1433 |
+| other | 22 | 40 | 861 | 506 | 14 | 104 | 547 | 786 | 1429 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 100 | 138 | 0 | 7 | 27 | 48 | 238 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -60,7 +60,7 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
 | fbih | 34 | 88 | 525 | 438 | 12 | 75 | 290 | 398 | 1085 |
 | rs | 0 | 32 | 312 | 475 | 0 | 42 | 84 | 125 | 819 |
-| state | 29 | 40 | 302 | 378 | 0 | 35 | 244 | 372 | 749 |
+| state | 29 | 40 | 302 | 374 | 0 | 37 | 243 | 375 | 745 |
 
 ## Acts with recorded analysis
 
@@ -627,7 +627,7 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/zakon-o-strancima` | searched | partial | partial | searched | searched | partial | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
-| `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | unsupported |
+| `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | unsupported | unsupported |
 | `state/zakon-o-zastiti-licnih-podataka` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
 
@@ -715,6 +715,7 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 - `documentation/screening/mh-1414.json (MH-1414)`
 - `documentation/screening/mh-1424.json (MH-1424)`
 - `documentation/screening/mh-1427.json (MH-1427)`
+- `documentation/screening/mh-1437.json (MH-1437)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -872,4 +873,4 @@ Acts: 675 (645 with extracted norms). Techniques: 10. Pairs: 6750.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1702.
+Findings named by `searched` entries (new or related): 1718.

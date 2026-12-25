@@ -1,0 +1,214 @@
+{
+ "issue": "MH-1437",
+ "kind": "sweep",
+ "title": "State law on the High Judicial and Prosecutorial Council (25/04 to 50/24) within itself and against the constitutions of the entities and two cantons, the Brčko Statute, the FBiH law on courts and the state civil service and misdemeanour laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine",
+   "fingerprint": "8800fbb3da862823e41392c8349a4123f3ca226dee94b32b3802ea5dbbd39078",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–95, 6a, 10a, 57a, 61a, 61b, 86a–86k, 91a"
+    ],
+    "note": "Every article read, within the law and against the acts listed in the leads file (articles read, settled and dropped pairs there). Čl. 93 is named in each candidate against entity and Brčko law as a possible override.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ],
+    "findings": [
+     "BIH-2361",
+     "BIH-2362",
+     "BIH-2363",
+     "BIH-2364",
+     "BIH-2365",
+     "BIH-2366",
+     "BIH-2367",
+     "BIH-2368",
+     "BIH-2369",
+     "BIH-2370",
+     "BIH-2371",
+     "BIH-2372",
+     "BIH-2373",
+     "BIH-2374",
+     "BIH-2375",
+     "BIH-2376"
+    ],
+    "related": [
+     "BIH-0029",
+     "BIH-1559",
+     "BIH-1560",
+     "BIH-1561",
+     "BIH-1562",
+     "BIH-1814",
+     "BIH-1815",
+     "BIH-1816",
+     "BIH-1817",
+     "BIH-1818",
+     "BIH-2114"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 6a st. 9–11, 44 st. 4–6, 60 st. 7, 8, 61a st. 7, 79 st. 3 against the state law on administrative disputes",
+     "čl. 10, 10a, 82–86k against the state law on conflict of interest"
+    ],
+    "note": "Neither state law is in the corpus; ingest filed as MH-1778 and MH-1779.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ],
+    "issue": "MH-1780"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 23 st. 2, 25 st. 2, 26 st. 2, 27 st. 2, 28 st. 2, 29 st. 1, 30 st. 1, 31 st. 2, 32 st. 2"
+    ],
+    "note": "Term of office of court presidents, chief prosecutors and their deputies by office: each office has one term, none has two and none is left out.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-vstv-23.json",
+     "BihLaw/Discovery/BihVstv23.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-vstv-23"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 23–34 (years of experience)",
+     "čl. 56–57a (offences)",
+     "čl. 58"
+    ],
+    "note": "Requirements as minimum counts next to open terms ('drugo relevantno pravno iskustvo'), and lists of offences with open terms: no outcome values to compare. Read by hand, one rule for each office.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 72 st. 1",
+     "čl. 84 st. 1",
+     "čl. 86c st. 3"
+    ],
+    "note": "Time limits with different starting days and 'the later of the two'; a share of the yearly net pay with no second rule; a share of all reports. Not searched by the tool; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 83 st. 2",
+     "čl. 86 st. 2, 11",
+     "čl. 86j",
+     "the other articles"
+    ],
+    "note": "Each number stands once for its own thing: 10 and 5 working days for different activities, 5.000, 500, 1.000 and 25 KM for different entries of the report, one fine range for each kind of offender. No two rules sort the same measure.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95, 6a, 10a, 57a, 61a, 61b, 86a–86k, 91a"
+    ],
+    "note": "Every condition read: none contradicts itself. Čl. 91a and 94 are spent in time, not empty in their words.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95, 6a, 10a, 57a, 61a, 61b, 86a–86k, 91a"
+    ],
+    "note": "Every duty read with what starts its time limit: 30 days for the first report (čl. 86), eight days for the action and the reply (čl. 6a, 44, 61a), three months and ten days for notices on members (čl. 8) can be met. The pair čl. 58 st. 1 tač. a and 61a st. 7 is no duty (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95, 6a, 10a, 57a, 61a, 61b, 86a–86k, 91a"
+    ],
+    "note": "The tool lists one definition (financial inflow, čl. 86b st. 3) and four short names, no circle and no term defined twice. By reading: 'finansijski odlivi' (čl. 86b st. 4) and the conflict of interest (čl. 10a st. 1) are defined once each.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 st. 1 with čl. 17, 21–34, 54–81, 82–85, 88–90"
+    ],
+    "note": "The express domain of čl. 1 (appointment, discipline, suspension, incompatibility, end of the mandate) read against its chapters: every office has requirements, a term, a way of appointment and an end. Transfer of prosecutors is sent to the laws on prosecutors (čl. 53). The end of a suspension without disciplinary proceedings is left to the commission's review (čl. 80 st. 2), a power to decide.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 56, 57, 86–86e, 88, 91–95"
+    ],
+    "note": "Dates from meta.json: čl. 86 to 86e apply from 28. 2. 2025, the present čl. 56 and 57 to offences from 23. 12. 2023, čl. 88 st. 1 tač. g since 63/23. The norms of every candidate govern together today. Čl. IV.D.1a of the federal Constitution was deleted by Amendment CXXV, so its pair was dropped.",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 4 st. 1, 4",
+     "čl. 6a st. 5",
+     "čl. 11 st. 4",
+     "čl. 37, 38",
+     "čl. 60 st. 3–5",
+     "čl. 61a st. 3–5",
+     "čl. 61b"
+    ],
+    "note": "Composition rules by function, entity and people, not shares of one whole, so the tool does not take them. Read by hand: each can be met together with the others (five members of the Council come from each entity for čl. 38; four are neither judge nor prosecutor for čl. 61a st. 3).",
+    "evidence": [
+     "documentation/leads/mh-1437-judicial-council-law.md"
+    ]
+   }
+  ]
+ }
+}

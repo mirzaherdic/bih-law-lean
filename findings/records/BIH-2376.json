@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2376",
+  "title": "Evaluation of judges in the Federation: at least once a year, by the court president (Zakon o sudovima u FBiH čl. 41 st. 1, 2) vs by the procedure the High Judicial and Prosecutorial Council lays down (Zakon o VSTV čl. 17 tač. 22)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 41 st. 1",
+      "quote": "Rezultati rada sudija ocjenjuju se najmanje jednom godišnje u skladu sa kriterijima koje utvrdi Visoko sudsko i tužilačko vijeće."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 22",
+      "quote": "utvrđuje proceduru i kriterije za ocjenjivanje rada sudija i tužilaca"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 41 st. 2",
+      "quote": "Ocjenjivanje rezultata rada sudija vrši predsjednik suda. Rezultate rada predsjednika suda ocjenjuje predsjednik neposredno višeg suda."
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Who lays down the procedure for evaluating judges. The state law gives the Council both the procedure and the criteria; the law of the Federation leaves it the criteria only and fixes itself how often judges are evaluated and by whom. If the Council's act sets another interval or another evaluator, a court president cannot follow both; that act is not in the corpus. Override: čl. 93 of the state law ends provisions of laws in the Federation that do not agree with it, which would settle the question for the state law. But the law on courts is later (2005), and čl. 93 speaks of laws in force and of those to be brought into line, so whether it reaches a later law is open; and čl. 80 st. 2 of the law on courts gives priority to itself over other laws in the Federation. Doubt: 'procedura' may be read as the course of one evaluation, without its frequency or the evaluator. Recorded as competence because the two provisions divide a power and set no two opposed duties; no proof predicate, stays a candidate. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

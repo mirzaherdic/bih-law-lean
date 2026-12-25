@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1437 · State law on the High Judicial and Prosecutorial Council searched within itself and against the entity constitutions, two cantonal constitutions, the Brčko Statute and the FBiH law on courts; 16 candidates (BIH-2361 to BIH-2376), certify issues MH-1783, MH-1784; state laws on administrative disputes and conflict of interest not in the corpus (MH-1778, 1779, search MH-1780)
 - 2026-12-25 · MH-1441 · FBiH rulebooks on safety at work vs the law 79/20: BIH-2009, 2010 (each on the open term that the work 'cannot be organised' for want of staff) and BIH-2011 proved once; BIH-2018 rejected with a theorem (engaging a licensed organisation meets the duty of čl. 23 st. 4; the law states no right to assess without one)
 - 2026-12-25 · MH-1442 · BIH-2012, 2013, 2014 proved (FBiH rulebooks 83/21 on the professional examination for safety at work vs the Zakon o zaštiti na radu); BIH-2014 on an open term
 - 2026-12-25 · MH-1440 · Certify (MH-1090 batch 1): BIH-1997 (council or mayor consents to a city user's borrowing), BIH-1999 (notice 30 days ahead of a later inability), BIH-2005 (premium at exactly 10 or 15 years) proved; BIH-1998, 2006 rejected; cross-check MH-1777, the rest in MH-1776

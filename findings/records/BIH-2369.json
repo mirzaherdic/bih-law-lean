@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2369",
+  "title": "Which Council appoints and dismisses judges and prosecutors in Republika Srpska: 'Visoki sudski i tužilački savjet Republike Srpske' (Ustav Republike Srpske čl. 121a st. 2, 130) vs the state Council, which replaced it (Zakon o VSTV čl. 17 tač. 1, 2, čl. 91 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 121a st. 2",
+      "quote": "Visoki sudski i tužilački savjet Republike Srpske obezbjeđuje samostalnost, nezavisnost, nepristrasnost, stručnost i efikasnost sudstva i tužilačke funkcije u Republici Srpskoj. Nadležnosti Visokog sudskog i tužilačkog savjeta, između ostalog, uključuju imenovanje, sprovođenje disciplinskog postupka i razrješenje sudija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 1",
+      "quote": "imenuje sudije, uključujući predsjednike sudova, sudije porotnike i dodatne sudije u sve sudove na državnom, entitetskom, kantonalnom, okružnom, osnovnom i općinskom nivou u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 91 st. 1",
+      "quote": "Danom stupanja na snagu ovog zakona ukidaju se Visoka sudska i tužilačka vijeća"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 2",
+      "quote": "imenuje glavne tužioce, zamjenike glavnog tužioca i tužioce u sva tužilaštva na državnom, entitetskom, kantonalnom i okružnom nivou"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 130",
+      "quote": "Sudije, uključujući i predsjednike sudova, javne tužioce i zamjenike javnih tužilaca odabira, imenuje, provodi disciplinski postupak protiv i razrješava Visoki sudski i tužilački savjet u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: whoever fills a post of judge in Republika Srpska. Witness: a post at a basic court falls vacant. The Constitution gives the appointment to the Council of Republika Srpska; the state law gives it to the Council of BiH and abolished the other on 1. 6. 2004 (čl. 91, 92, 95). The twin of BIH-0029 for the Federation, whose Constitution was changed in one place to name the state Council; this one was not, in the text in the corpus. Doubts: (1) čl. 91 st. 2 makes the state Council the legal successor of the abolished ones, so the old name may be read as naming the successor; (2) čl. 121a leaves the composition of the Council to 'the law', which may be thought to allow a state law. Both make it a leftover of drafting: hence low. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

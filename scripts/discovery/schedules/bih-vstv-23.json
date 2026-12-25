@@ -1,0 +1,270 @@
+{
+ "act_dir": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine",
+ "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+ "version": "unofficial consolidated text of the Parliamentary Assembly, January 2025",
+ "id": "bih-vstv-23",
+ "module": "BihVstv23",
+ "title": "State law on the High Judicial and Prosecutorial Council čl. 23–32: term of the presidents of courts and of chief prosecutors and their deputies",
+ "situation": {
+  "name": "JudicialOffice",
+  "doc": "The appointment by the Council of a president of a court, a chief prosecutor or a deputy chief prosecutor, by office. Judges and prosecutors without a term, constitutional courts, additional and lay judges are left out."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "office",
+   "kind": "enum",
+   "type": "PresidingOffice",
+   "name": "the office filled",
+   "evidence": {
+    "article": "čl. 23 st. 2",
+    "quote": "Predsjednik Suda Bosne i Hercegovine"
+   },
+   "values": [
+    {
+     "ctor": "sudBih",
+     "label": "Predsjednik Suda Bosne i Hercegovine",
+     "evidence": {
+      "article": "čl. 23 st. 2",
+      "quote": "Predsjednik Suda Bosne i Hercegovine"
+     }
+    },
+    {
+     "ctor": "vrhovni",
+     "label": "Predsjednik vrhovnog suda",
+     "evidence": {
+      "article": "čl. 25 st. 2",
+      "quote": "Predsjednik vrhovnog suda"
+     }
+    },
+    {
+     "ctor": "apelacioni",
+     "label": "Predsjednik Apelacionog suda",
+     "evidence": {
+      "article": "čl. 26 st. 2",
+      "quote": "Predsjednik Apelacionog suda"
+     }
+    },
+    {
+     "ctor": "okruzni",
+     "label": "Predsjednik okružnog, odnosno kantonalnog suda",
+     "evidence": {
+      "article": "čl. 27 st. 2",
+      "quote": "Predsjednik okružnog, odnosno kantonalnog suda"
+     }
+    },
+    {
+     "ctor": "osnovni",
+     "label": "Predsjednik osnovnog, odnosno općinskog suda",
+     "evidence": {
+      "article": "čl. 28 st. 2",
+      "quote": "Predsjednik osnovnog, odnosno općinskog suda"
+     }
+    },
+    {
+     "ctor": "tuzilacBih",
+     "label": "Glavni tužilac i zamjenici glavnog tužioca Tužilaštva Bosne i Hercegovine",
+     "evidence": {
+      "article": "čl. 29 st. 1",
+      "quote": "Glavni tužilac i zamjenici glavnog tužioca Tužilaštva Bosne i Hercegovine"
+     }
+    },
+    {
+     "ctor": "tuzilacEnt",
+     "label": "Glavni tužilac Republike Srpske, glavni tužilac Federacije Bosne i Hercegovine, zamjenici glavnog tužioca Republike Srpske i zamjenici glavnog tužioca Federacije Bosne i Hercegovine",
+     "evidence": {
+      "article": "čl. 30 st. 1",
+      "quote": "Glavni tužilac Republike Srpske, glavni tužilac Federacije Bosne i Hercegovine, zamjenici glavnog tužioca Republike Srpske i zamjenici glavnog tužioca Federacije Bosne i Hercegovine"
+     }
+    },
+    {
+     "ctor": "tuzilacKan",
+     "label": "Okružni i kantonalni glavni tužioci, kao i zamjenici glavnog tužioca",
+     "evidence": {
+      "article": "čl. 31 st. 2",
+      "quote": "Okružni i kantonalni glavni tužioci, kao i zamjenici glavnog tužioca"
+     }
+    },
+    {
+     "ctor": "tuzilacBrcko",
+     "label": "Glavni tužilac i zamjenik glavnog tužioca",
+     "evidence": {
+      "article": "čl. 32 st. 2",
+      "quote": "Glavni tužilac i zamjenik glavnog tužioca"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "TermYears",
+  "doc": "the term of office",
+  "values": [
+   {
+    "ctor": "y4",
+    "label": "četiri (4) godine"
+   },
+   {
+    "ctor": "y5",
+    "label": "pet (5) godina"
+   },
+   {
+    "ctor": "y6",
+    "label": "šest (6) godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every office of a president of a court, a chief prosecutor or a deputy that the Council fills under čl. 17 tač. 1 and 2",
+  "evidence": {
+   "article": "čl. 1 st. 1",
+   "quote": "uslovi i mandat za vršenje sudijske i tužilačke funkcije"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 23 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-23-2",
+   "given": [
+    [
+     "office",
+     "sudBih",
+     "Predsjednik Suda Bosne i Hercegovine"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Predsjednik Suda Bosne i Hercegovine jedan je od sudija imenovanih u Sud Bosne i Hercegovine, koji ima dokazane rukovodne i organizacione sposobnosti bitne za rad tog suda.\nPredsjednik se imenuje na mandat od šest (6) godina i može biti ponovno imenovan."
+  },
+  {
+   "cite": "čl. 25 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-25-2",
+   "given": [
+    [
+     "office",
+     "vrhovni",
+     "Predsjednik vrhovnog suda"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Predsjednik vrhovnog suda jedan je od sudija imenovanih u vrhovni sud, koji posjeduje dokazane rukovodne i organizacione sposobnosti bitne za rad tog suda. Predsjednik se imenuje na mandat od šest (6) godina i može biti ponovo imenovan."
+  },
+  {
+   "cite": "čl. 26 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-26-2",
+   "given": [
+    [
+     "office",
+     "apelacioni",
+     "Predsjednik Apelacionog suda"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Predsjednik Apelacionog suda jedan je od sudija imenovanih u Apelacioni sud, koji ima dokazane rukovodne i organizacijske sposobnosti bitne za rad tog suda. Predsjednik se imenuje na mandat od šest (6) godina i može biti ponovo imenovan."
+  },
+  {
+   "cite": "čl. 27 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-27-2",
+   "given": [
+    [
+     "office",
+     "okruzni",
+     "Predsjednik okružnog, odnosno kantonalnog suda"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Predsjednik okružnog, odnosno kantonalnog suda jedan je od sudija imenovanih u taj sud, koji ima dokazane rukovodne i organizacione sposobnosti bitne za rad tog suda. Predsjednik se imenuje na mandat od šest (6) godina i može biti ponovo imenovan."
+  },
+  {
+   "cite": "čl. 28 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-28-2",
+   "given": [
+    [
+     "office",
+     "osnovni",
+     "Predsjednik osnovnog, odnosno općinskog suda"
+    ]
+   ],
+   "when": [],
+   "out": "y4",
+   "evidence": "Predsjednik osnovnog, odnosno općinskog suda jedan je od sudija imenovanih u taj sud, koji ima dokazane rukovodne i organizacione sposobnosti bitne za rad tog suda. Predsjednik se imenuje na mandat od četiri (4) godine i može biti ponovo imenovan."
+  },
+  {
+   "cite": "čl. 29 st. 1",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-29-1",
+   "given": [
+    [
+     "office",
+     "tuzilacBih",
+     "Glavni tužilac i zamjenici glavnog tužioca Tužilaštva Bosne i Hercegovine"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Glavni tužilac i zamjenici glavnog tužioca Tužilaštva Bosne i Hercegovine moraju imati najmanje osam (8) godina iskustva u radu kao sudije, tužioci, advokati ili drugo relevantno pravno iskustvo, nakon položenog pravosudnog ispita, kao i dokazane rukovodne i organizacijske sposobnosti bitne za rad tog tužilaštva. Glavni tužilac i zamjenici glavnog tužioca imenuju se na mandat od šest (6) godina"
+  },
+  {
+   "cite": "čl. 30 st. 1",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-30-1",
+   "given": [
+    [
+     "office",
+     "tuzilacEnt",
+     "Glavni tužilac Republike Srpske, glavni tužilac Federacije Bosne i Hercegovine, zamjenici glavnog tužioca Republike Srpske i zamjenici glavnog tužioca Federacije Bosne i Hercegovine"
+    ]
+   ],
+   "when": [],
+   "out": "y6",
+   "evidence": "Glavni tužilac Republike Srpske, glavni tužilac Federacije Bosne i Hercegovine, zamjenici glavnog tužioca Republike Srpske i zamjenici glavnog tužioca Federacije Bosne i Hercegovine moraju imati najmanje osam (8) godina iskustva u radu kao sudije, tužioci, advokati ili drugo relevantno pravno iskustvo, nakon položenog pravosudnog ispita, kao i dokazane rukovodne i organizacijske sposobnosti bitne za rad tog tužilaštva. Glavni tužilac i zamjenici glavnog tužioca imenuju se na mandat od šest (6) godina"
+  },
+  {
+   "cite": "čl. 31 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-31-2",
+   "given": [
+    [
+     "office",
+     "tuzilacKan",
+     "Okružni i kantonalni glavni tužioci, kao i zamjenici glavnog tužioca"
+    ]
+   ],
+   "when": [],
+   "out": "y5",
+   "evidence": "Okružni i kantonalni glavni tužioci, kao i zamjenici glavnog tužioca moraju imati dokazane rukovodne i organizacijske sposobnosti bitne za rad ovih tužilaštava. Glavni tužilac i zamjenici glavnog tužioca imenuju se na mandat od pet (5) godina"
+  },
+  {
+   "cite": "čl. 32 st. 2",
+   "norm": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine#cl-32-2",
+   "given": [
+    [
+     "office",
+     "tuzilacBrcko",
+     "Glavni tužilac i zamjenik glavnog tužioca"
+    ]
+   ],
+   "when": [],
+   "out": "y5",
+   "evidence": "Glavni tužilac i zamjenik glavnog tužioca imenuju se na mandat od pet (5) godina"
+  }
+ ],
+ "readings": [
+  "The end of the term by resignation, retirement or dismissal (čl. 88) and its prolongation until a successor is appointed (čl. 89) do not change the term itself."
+ ],
+ "outside": [
+  {
+   "article": "čl. 11 st. 2",
+   "quote": "Mandat predsjednika Vijeća traje četiri (4) godine ili do isteka ili prestanka njegovog mandata iz drugih razloga",
+   "status": "unsupported",
+   "why": "the earlier of two dates, one of them the end of another term: a computed value"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2373",
+  "title": "Criminal investigation of a judge of the Supreme Court of the Federation for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Ustav Federacije BiH čl. IV.C.5 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 2",
+      "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.C.5 st. 2",
+      "quote": "Sudije sudova Federacije neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The Constitution forbids criminal prosecution of the judges of the Federation's courts for any act done in office. Within the Constitution, čl. IV.C.7 st. 2 leaves the immunity of these judges to 'the law', which čl. 87 may be thought to be; it does not say that the law may narrow čl. IV.C.5. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

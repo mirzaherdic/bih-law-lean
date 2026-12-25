@@ -73,7 +73,7 @@ Acts: `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine`
 - **What it answers for judges in the cantons**: appointment of judges and court presidents čl. 17 tač. 1, 27, 28, 36; retirement at 70 čl. 90; end of
   the mandate čl. 88; cut in pay up to 50% for up to a year as a disciplinary measure čl. 58 st. 1 tač. c; immunity for opinions and decisions
   only čl. 87 (used in BIH-0029, 1562, 1816, 1817, 1818).
-- **Leads, not findings** (read at extraction, not searched): čl. 48 st. 2 sends the additional judge to čl. 46 for the solemn declaration, which is in
+- **Leads, not findings** (read at extraction; searched in MH-1437, `documentation/leads/mh-1437-judicial-council-law.md`): čl. 48 st. 2 sends the additional judge to čl. 46 for the solemn declaration, which is in
   čl. 47; čl. 86g tač. d cites čl. 86d st. 7 where the other bodies are in st. 8; čl. 87 (immunity for opinions and decisions) with cantonal
   constitutions that free judges from liability for any act done in office.
 

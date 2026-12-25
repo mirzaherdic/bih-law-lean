@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2374",
+  "title": "Criminal investigation of a judge in Zapadnohercegovački kanton for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Ustav Županije Zapadnohercegovačke čl. 55 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 2",
+      "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "article": "čl. 55 st. 2",
+      "quote": "Suci Županijskog i općinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u obavljanju svoje dužnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The canton's Constitution forbids criminal prosecution of the judges of the cantonal and municipal courts for any act done in office. BIH-1562 asks who may regulate this immunity; this finding is about its content. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Text of the cantonal Constitution: the text of 1996 with its amendments applied in the corpus (no official consolidated text). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

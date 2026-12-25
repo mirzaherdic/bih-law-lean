@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2372",
+  "title": "Paid work of a judge of a Brčko court beside the office: teaching, scientific and other activities allowed (Zakon o VSTV čl. 83 st. 1, 4) vs no other work of any kind (Statut Brčko distrikta čl. 73 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 83 st. 1",
+      "quote": "Sudija ili tužilac može, van radnog vremena, biti uključen u akademske, nastavne, naučne, stručne, kulturne i druge aktivnosti koje su spojive sa sudijskom ili tužilačkom funkcijom"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 73 st. 4",
+      "quote": "Sudije, tužioci, advokati Kancelarije za pravnu pomoć i pravobranioci ne mogu vršiti nikakvu drugu javnu funkciju niti obavljati bilo koji drugi posao."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 83 st. 4",
+      "quote": "Sudija ili tužilac može ostvariti prihod za vršenje dodatnih aktivnosti iz stava (1) ovog člana."
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge or prosecutor of the Brčko District. Witness: a judge of the Basic Court teaches at a law faculty in the evening and is paid for it. Čl. 83 st. 1 and 4 of the state law allow it, up to 40 % of the yearly net pay (čl. 84); the Statute forbids any other work. The ban on 'any other public function' also meets the state law where a Brčko judge or prosecutor sits on the Council (čl. 4 st. 1 tač. k) or in another body of the judiciary (čl. 83 st. 2 tač. c), and the Statute's own čl. 71 st. 3, which lets staff of the judicial institutions sit on the Judicial Commission. Priority: two legal orders. Čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District and asks that the District's laws conform to them: it names the norm to apply and does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the Statute may be called a law in force in the District, which čl. 93 would then end so far as it differs; (2) a rule that forbids more than a state law allows may be read as a permitted stricter rule, but čl. 83 gives judges a permission, not a minimum of restrictions; (3) 'posao' may be read as employment only, though 'bilo koji drugi posao' is broader. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

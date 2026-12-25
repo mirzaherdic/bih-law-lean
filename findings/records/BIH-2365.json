@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2365",
+  "title": "Pay of a judge in Republika Srpska found guilty at first instance of a criminal offence: may be stopped by the disciplinary commission (Zakon o VSTV čl. 81 st. 1) vs reduced only as a consequence of disciplinary proceedings (Ustav Republike Srpske čl. 127 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 81 st. 1",
+      "quote": "Prvostepena disciplinska komisija može narediti da se obustavi isplata plaće i drugih naknada sudiji ili tužiocu do donošenja odluke drugostepenog suda po žalbi"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 127 st. 1",
+      "quote": "Plata i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the first-instance disciplinary commission of the Council and whoever pays the judge. Witness: a trial court finds a judge guilty of a criminal offence; the commission orders that the pay be stopped until the appeal is decided. Čl. 81 st. 1 allows it on the criminal conviction alone, without disciplinary proceedings; the entity's Constitution lets pay be reduced only as a consequence of disciplinary proceedings. Čl. 138a st. 3 of the Constitution adds that no other reduction is allowed, 'na bilo koji način ili u bilo kojem obliku, direktno ili indirektno'. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) stopping payment for a time may be thought not to be a reduction, as čl. 81 st. 2 gives everything back when the appeal succeeds; when it fails nothing is paid back; (2) the order comes from a disciplinary commission, so it could be called a disciplinary consequence, though no disciplinary proceedings need be open; (3) a judge suspended from duty may be said not to be 'performing' the office, but čl. 81 does not ask for a suspension. As the finding on the Constitution of the Federation of the same session. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

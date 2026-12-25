@@ -123995,5 +123995,672 @@
     "explanation": "The instruction has the Ministry enter the personal number of every person in the central record, and says that this is the record of all citizens of BiH. The later law on personal numbers allows the number in a record of citizenship only where a law expressly provides for it. The citizenship law does so in čl. 35 st. 3 for the records of čl. 35 and 36: persons admitted under a treaty or as of special benefit, persons naturalised between 1992 and 2006, ends of citizenship, consents and later entries. A record of a person who is a citizen by birth is none of these, so for that person no law provides for the number. Doubts: (1) despite čl. 1 the title limits the record to naturalised persons, and for many of them čl. 35 st. 3 applies; (2) whether the instruction is still in force after the records rulebook 7/14; no act list shows its repeal. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
     "found_in": "MH-1427",
     "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2361",
+    "title": "Criteria for checking judges' property reports: published (Zakon o VSTV čl. 86b st. 7) vs confidential (čl. 86b st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 86b st. 7",
+        "quote": "Postupak provjere izvještaja zatvoren je za javnost, a kriteriji i rezultati provjere se objavljuju."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 86b st. 5",
+        "quote": "donosi i redovno revidira kriterije rizika koji su povjerljive prirode"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the Council and the Department of its Secretariat that checks the reports on property and interests. Witness: the Council adopts the risk criteria by which reports are chosen for the regular and the additional check. St. 7 has the criteria of the check published; st. 5 calls the risk criteria confidential. The act names no other criteria of the check: čl. 86c st. 1 tač. b and 86g st. 1 tač. b speak of the risk criteria too. Both paragraphs come from 63/23 and apply from 28. 2. 2025. Priority: one act, one date. Doubts: (1) 'kriteriji provjere' in st. 7 may mean something other than the risk criteria, for example what is compared in the check (st. 2); then st. 5 is about the special kind, and lex specialis settles the pair; (2) 'povjerljive prirode' states a quality, not a prohibition in so many words. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2362",
+    "title": "Allegations and evidence against a judge in disciplinary proceedings: made known to the judge (Zakon o VSTV čl. 68 tač. a) vs secret for everyone but the Council (čl. 71 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 68 tač. a",
+        "quote": "pravo da na propisan način bude upoznat s navodima o disciplinskom prekršaju i dokazima koji ukazuju na te navode"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 71 st. 1",
+        "quote": "kao i informacije prikupljene tokom istrage predstavljaju tajnu, izuzev za Vijeće, po njegovom zahtjevu"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the Office of the Disciplinary Counsel. Witness: the Office has filed the action; the evidence was gathered in its investigation, and the judge asks to be acquainted with it. Čl. 68 tač. a gives the judge that right during the proceedings; čl. 71 st. 1 makes the complaint and everything gathered in the investigation secret and names one exception, the Council at its request. Čl. 70 st. 1 ends confidentiality with the filing of the action, čl. 71 has no such end. Priority: one act, both articles of 25/04. Neither is narrower: čl. 68 also covers evidence that comes from elsewhere, čl. 71 every recipient and the time before the action. Doubts: (1) čl. 71 may be read as aimed at outsiders, with the rights of defence going first without saying so; (2) secrecy may be read as ending where čl. 70 ends it. A drafting gap rather than a practice: hence low. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2363",
+    "title": "Court president or chief prosecutor whose term ends because of age 70 or dismissal: goes on as judge or prosecutor (Zakon o VSTV čl. 88 st. 3) vs that mandate ends too (čl. 88 st. 4, 58 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 3",
+        "quote": "U slučaju prestanka mandata predsjednika suda, glavnog tužioca ili zamjenika glavnog tužioca, on bez obzira na to nastavlja vršiti dužnost sudije ili tužioca u istom sudu ili tužilaštvu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 4",
+        "quote": "Kada sudija ili tužilac navrši starosnu dob za obavezan odlazak u penziju, njegov mandat automatski prestaje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 1 tač. c",
+        "quote": "za glavnog tužioca i zamjenika glavnog tužioca kada navrše starosnu dob za obavezan odlazak u penziju ili nakon isteka perioda na koji su imenovani"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 58 st. 3",
+        "quote": "Sudiji ili tužiocu koji je prema ovom članu razriješen dužnosti nije dozvoljeno da dalje vrši dužnost sudije ili tužioca."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a chief prosecutor, a deputy or a court president. Witness: a chief prosecutor turns 70. By čl. 88 st. 1 tač. c the mandate of chief prosecutor ends for that reason, so st. 3 has them go on as prosecutor 'bez obzira na to'; by st. 4 the mandate of a prosecutor ends automatically on the same day. The same for a chief dismissed in disciplinary proceedings, whom čl. 58 st. 3 bars from the office. St. 3 is written for the end of the term of the leading post, but does not say so. Priority: one act; st. 3 covers only leading posts but every ground, st. 4 every judge and prosecutor but one ground, so neither is the special rule. Doubt: st. 3 may be read as limited to grounds that touch the leading post only (expiry, resignation, the measure of čl. 58 st. 1 tač. e); that reading leaves nothing to collide and is the likely practice, hence low. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2364",
+    "title": "Pay of a judge of a court of the Federation found guilty at first instance of a criminal offence: may be stopped by the disciplinary commission (Zakon o VSTV čl. 81 st. 1) vs reduced only as a consequence of disciplinary proceedings (Ustav Federacije BiH čl. IV.C.7 st. 1, V.11 tač. 3, VI.7 tač. 4)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 81 st. 1",
+        "quote": "Prvostepena disciplinska komisija može narediti da se obustavi isplata plaće i drugih naknada sudiji ili tužiocu do donošenja odluke drugostepenog suda po žalbi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.7 st. 1",
+        "quote": "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 3",
+        "quote": "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 4",
+        "quote": "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the first-instance disciplinary commission of the Council and whoever pays the judge. Witness: a trial court finds a judge guilty of a criminal offence; the commission orders that the pay be stopped until the appeal is decided. Čl. 81 st. 1 allows it on the criminal conviction alone, without disciplinary proceedings; the entity's Constitution lets pay be reduced only as a consequence of disciplinary proceedings. Čl. IX.11f tač. 3 of the Constitution adds that no other reduction is allowed, 'na bilo koji način ili u bilo kojem obliku, direktno ili indirektno'. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) stopping payment for a time may be thought not to be a reduction, as čl. 81 st. 2 gives everything back when the appeal succeeds; when it fails nothing is paid back; (2) the order comes from a disciplinary commission, so it could be called a disciplinary consequence, though no disciplinary proceedings need be open; (3) a judge suspended from duty may be said not to be 'performing' the office, but čl. 81 does not ask for a suspension. The cantonal constitutions of Hercegovačko-neretvanski (čl. 63 st. 3, 84) and Zapadnohercegovački kanton (čl. 53 st. 4) forbid reductions with no exception at all; their collision with disciplinary cuts is BIH-1817 and BIH-1561. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2365",
+    "title": "Pay of a judge in Republika Srpska found guilty at first instance of a criminal offence: may be stopped by the disciplinary commission (Zakon o VSTV čl. 81 st. 1) vs reduced only as a consequence of disciplinary proceedings (Ustav Republike Srpske čl. 127 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 81 st. 1",
+        "quote": "Prvostepena disciplinska komisija može narediti da se obustavi isplata plaće i drugih naknada sudiji ili tužiocu do donošenja odluke drugostepenog suda po žalbi"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 127 st. 1",
+        "quote": "Plata i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the first-instance disciplinary commission of the Council and whoever pays the judge. Witness: a trial court finds a judge guilty of a criminal offence; the commission orders that the pay be stopped until the appeal is decided. Čl. 81 st. 1 allows it on the criminal conviction alone, without disciplinary proceedings; the entity's Constitution lets pay be reduced only as a consequence of disciplinary proceedings. Čl. 138a st. 3 of the Constitution adds that no other reduction is allowed, 'na bilo koji način ili u bilo kojem obliku, direktno ili indirektno'. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) stopping payment for a time may be thought not to be a reduction, as čl. 81 st. 2 gives everything back when the appeal succeeds; when it fails nothing is paid back; (2) the order comes from a disciplinary commission, so it could be called a disciplinary consequence, though no disciplinary proceedings need be open; (3) a judge suspended from duty may be said not to be 'performing' the office, but čl. 81 does not ask for a suspension. As the finding on the Constitution of the Federation of the same session. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2366",
+    "title": "Judge of a court of the Federation finally convicted of an offence punishable by imprisonment: the mandate ends by law on that day (Zakon o VSTV čl. 88 st. 1 tač. g, st. 4) vs lasts for life unless the judge resigns, retires or is dismissed by the Council (Ustav Federacije BiH čl. IV.C.6 tač. 3, V.11 tač. 3, VI.7 tač. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 1 tač. g",
+        "quote": "kada je pravosnažnom presudom osuđen za krivično djelo za koje je zakonom predviđena kazna zatvora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 3",
+        "quote": "imenuju se doživotno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu s razlogom smijenjeni od strane Visokog sudskog i tužilačkog vijeća u skladu sa zakonom Federacije"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 4",
+        "quote": "a iz tačke g) stav (1) ovog člana na dan pravosnažnosti presude"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.6 tač. 3",
+        "quote": "imenuju se doživotno, ukoliko ovim ustavom nije drugačije utvrđeno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu s razlogom smijenjeni od strane Visokog sudskog i tužilačkog vijeća, u skladu sa zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 4",
+        "quote": "imenuju se doživotno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu smijenjeni od strane Visokog sudskog i tužilačkog vijeća u skladu sa zakonom"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge convicted by a final judgment of an offence punishable by imprisonment, and the court where they sit. Witness: the judgment becomes final and the Council has taken no decision. By čl. 88 st. 1 tač. g and st. 4 of the state law (tač. g added by 63/23) the mandate ends that day by law. The Constitution lets a judge stay for life and lists three ways out: resignation, retirement and dismissal by the Council. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the list may be read as naming the ways out in general, with the detailed grounds left to the law it refers to; (2) a judge convicted in this way would normally be dismissed anyway, so the collision is about the day and the need for a decision: hence low. In the text after Amendment CXXIII (79/22) čl. IV.C.6 tač. 3 is st. 5, unchanged. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2367",
+    "title": "Judge in Republika Srpska finally convicted of an offence punishable by imprisonment: the mandate ends by law on that day (Zakon o VSTV čl. 88 st. 1 tač. g, st. 4) vs lasts for life unless the judge resigns, retires or is dismissed by the Council (Ustav Republike Srpske čl. 127 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 1 tač. g",
+        "quote": "kada je pravosnažnom presudom osuđen za krivično djelo za koje je zakonom predviđena kazna zatvora"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 127 st. 1",
+        "quote": "imenuju se doživotno, ukoliko ovim ustavom nije drugačije utvrđeno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu razrješeni s razlogom od strane Visokog sudskog i tužilačkog savjeta u skladu sa zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 4",
+        "quote": "a iz tačke g) stav (1) ovog člana na dan pravosnažnosti presude"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge convicted by a final judgment of an offence punishable by imprisonment, and the court where they sit. Witness: the judgment becomes final and the Council has taken no decision. By čl. 88 st. 1 tač. g and st. 4 of the state law (tač. g added by 63/23) the mandate ends that day by law. The Constitution lets a judge stay for life and lists three ways out: resignation, retirement and dismissal by the Council. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the list may be read as naming the ways out in general, with the detailed grounds left to the law it refers to; (2) a judge convicted in this way would normally be dismissed anyway, so the collision is about the day and the need for a decision: hence low. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2368",
+    "title": "Judge of a Brčko court who has permanently lost the capacity to work or is finally convicted: the mandate ends (Zakon o VSTV čl. 88 st. 1 tač. f, g) vs lasts for life save for resignation, retirement at 70 or dismissal for a proven breach of duty (Statut Brčko distrikta čl. 73 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 1 tač. f",
+        "quote": "ako se dokaže na osnovu medicinske dokumentacije da je trajno izgubio radnu sposobnost za vršenje dužnosti sudije ili tužioca"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 73 st. 1",
+        "quote": "Svako imenovanje sudija u Distriktu je doživotno, osim u slučaju ostavke ili obaveznog penzionisanja s navršenih sedamdeset (70) godina života ili ukoliko su smijenjeni zbog dokazanog kršenja dužnosti."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 88 st. 1 tač. g",
+        "quote": "kada je pravosnažnom presudom osuđen za krivično djelo za koje je zakonom predviđena kazna zatvora"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge of the Basic or the Appellate Court of Brčko and the Council. Witness: medical evidence proves that a judge of 55 has lost the capacity to work for good; the judge does not resign and has breached no duty. The state law ends the mandate on the day the Council sets (čl. 88 st. 1 tač. f, st. 4); the Statute lets the judge stay for life and names three ways out, none of which is met: retirement only at 70, dismissal only for a proven breach of duty. The same for a final conviction for an offence outside the office (tač. g). Priority: čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District and asks that the District's laws conform to them, and čl. 70 has the Council act under the Statute and the laws of BiH; both name the norm to apply across two legal orders, which does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the Statute may be called a law in force in the District, which čl. 93 would then end so far as it differs; (2) the list may be read as not closed. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2369",
+    "title": "Which Council appoints and dismisses judges and prosecutors in Republika Srpska: 'Visoki sudski i tužilački savjet Republike Srpske' (Ustav Republike Srpske čl. 121a st. 2, 130) vs the state Council, which replaced it (Zakon o VSTV čl. 17 tač. 1, 2, čl. 91 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 121a st. 2",
+        "quote": "Visoki sudski i tužilački savjet Republike Srpske obezbjeđuje samostalnost, nezavisnost, nepristrasnost, stručnost i efikasnost sudstva i tužilačke funkcije u Republici Srpskoj. Nadležnosti Visokog sudskog i tužilačkog savjeta, između ostalog, uključuju imenovanje, sprovođenje disciplinskog postupka i razrješenje sudija"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 1",
+        "quote": "imenuje sudije, uključujući predsjednike sudova, sudije porotnike i dodatne sudije u sve sudove na državnom, entitetskom, kantonalnom, okružnom, osnovnom i općinskom nivou u Bosni i Hercegovini"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 91 st. 1",
+        "quote": "Danom stupanja na snagu ovog zakona ukidaju se Visoka sudska i tužilačka vijeća"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 2",
+        "quote": "imenuje glavne tužioce, zamjenike glavnog tužioca i tužioce u sva tužilaštva na državnom, entitetskom, kantonalnom i okružnom nivou"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 130",
+        "quote": "Sudije, uključujući i predsjednike sudova, javne tužioce i zamjenike javnih tužilaca odabira, imenuje, provodi disciplinski postupak protiv i razrješava Visoki sudski i tužilački savjet u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: whoever fills a post of judge in Republika Srpska. Witness: a post at a basic court falls vacant. The Constitution gives the appointment to the Council of Republika Srpska; the state law gives it to the Council of BiH and abolished the other on 1. 6. 2004 (čl. 91, 92, 95). The twin of BIH-0029 for the Federation, whose Constitution was changed in one place to name the state Council; this one was not, in the text in the corpus. Doubts: (1) čl. 91 st. 2 makes the state Council the legal successor of the abolished ones, so the old name may be read as naming the successor; (2) čl. 121a leaves the composition of the Council to 'the law', which may be thought to allow a state law. Both make it a leftover of drafting: hence low. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2370",
+    "title": "Retirement age and immunity of the judges of cantonal and municipal courts: set by a law of the Federation (Ustav Federacije BiH čl. V.11 tač. 3, VI.7 tač. 4) vs set by the state law (Zakon o VSTV čl. 90, 87 st. 1)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 3",
+        "quote": "Navršenje starosne dobi propisane za obavezan odlazak u penziju za sudije kantonalnih sudova utvrđuje se zakonom Federacije. Uslovi obavljanja funkcije, uključujući i imunitet, za sudije kantonalnih sudova utvrđuju se zakonom Federacije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 90",
+        "quote": "Starosna dob za obavezan odlazak u penziju za sudije i tužioce imenovane od strane Vijeća je navršenih sedamdeset (70) godina života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 4",
+        "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se zakonom Federacije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "Sudija ili tužilac ne može biti krivično gonjen, uhapšen ili zadržan u pritvoru niti može odgovarati u građanskom postupku za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Which legislature sets the retirement age and the immunity of cantonal and municipal judges. The federal Constitution names a law of the Federation; the matter is in fact regulated by a state law. No law of the Federation on either was found in the corpus: the Zakon o sudovima u FBiH sets neither, and the Zakon o imunitetu covers no judges (čl. 3). BIH-1562 and BIH-1818 are the same question between a cantonal and the federal Constitution. For the state law: čl. IV.C.4 st. 4 of the same Constitution has a law at the level of BiH set the composition and the further powers of the Council; it speaks of the Council, not of the age or the immunity. For municipal judges čl. VI.7 says only 'zakonom' for the age. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. A question of competence: no proof predicate, stays a candidate (docs/method/conflicts.md). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2371",
+    "title": "Number of judges of the Supreme Court of the Federation: set by a law of the Federation (Ustav Federacije BiH čl. IV.C.14) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV čl. 17 tač. 25)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.14",
+        "quote": "Broj sudija Vrhovnog suda utvrđuje se zakonom Federacije prema potrebi, s tim da ne može biti manji od devet sudija."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 25",
+        "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Who decides how many judges the Supreme Court of the Federation has. The Constitution leaves it to a law of the Federation, with a floor of nine; the state law gives it to the Council, whose courts include the Supreme Court (čl. 18 tač. d) and does not mention the floor. The Zakon o sudovima u FBiH (38/05 to 85/21) sets no number. For the Council: čl. IV.C.4 st. 4 of the Constitution lets a law at the level of BiH set its further powers. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Each body can act, and a number the Council sets could repeat the law's, so the texts exclude each other only if the Constitution reserves the decision: a question of competence, which has no proof predicate and stays a candidate (docs/method/conflicts.md). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2372",
+    "title": "Paid work of a judge of a Brčko court beside the office: teaching, scientific and other activities allowed (Zakon o VSTV čl. 83 st. 1, 4) vs no other work of any kind (Statut Brčko distrikta čl. 73 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 83 st. 1",
+        "quote": "Sudija ili tužilac može, van radnog vremena, biti uključen u akademske, nastavne, naučne, stručne, kulturne i druge aktivnosti koje su spojive sa sudijskom ili tužilačkom funkcijom"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 73 st. 4",
+        "quote": "Sudije, tužioci, advokati Kancelarije za pravnu pomoć i pravobranioci ne mogu vršiti nikakvu drugu javnu funkciju niti obavljati bilo koji drugi posao."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 83 st. 4",
+        "quote": "Sudija ili tužilac može ostvariti prihod za vršenje dodatnih aktivnosti iz stava (1) ovog člana."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge or prosecutor of the Brčko District. Witness: a judge of the Basic Court teaches at a law faculty in the evening and is paid for it. Čl. 83 st. 1 and 4 of the state law allow it, up to 40 % of the yearly net pay (čl. 84); the Statute forbids any other work. The ban on 'any other public function' also meets the state law where a Brčko judge or prosecutor sits on the Council (čl. 4 st. 1 tač. k) or in another body of the judiciary (čl. 83 st. 2 tač. c), and the Statute's own čl. 71 st. 3, which lets staff of the judicial institutions sit on the Judicial Commission. Priority: two legal orders. Čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District and asks that the District's laws conform to them: it names the norm to apply and does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the Statute may be called a law in force in the District, which čl. 93 would then end so far as it differs; (2) a rule that forbids more than a state law allows may be read as a permitted stricter rule, but čl. 83 gives judges a permission, not a minimum of restrictions; (3) 'posao' may be read as employment only, though 'bilo koji drugi posao' is broader. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2373",
+    "title": "Criminal investigation of a judge of the Supreme Court of the Federation for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Ustav Federacije BiH čl. IV.C.5 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.5 st. 2",
+        "quote": "Sudije sudova Federacije neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The Constitution forbids criminal prosecution of the judges of the Federation's courts for any act done in office. Within the Constitution, čl. IV.C.7 st. 2 leaves the immunity of these judges to 'the law', which čl. 87 may be thought to be; it does not say that the law may narrow čl. IV.C.5. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2374",
+    "title": "Criminal investigation of a judge in Zapadnohercegovački kanton for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Ustav Županije Zapadnohercegovačke čl. 55 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "constitution",
+        "act": "Ustav Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+        "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+        "article": "čl. 55 st. 2",
+        "quote": "Suci Županijskog i općinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u obavljanju svoje dužnosti."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The canton's Constitution forbids criminal prosecution of the judges of the cantonal and municipal courts for any act done in office. BIH-1562 asks who may regulate this immunity; this finding is about its content. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Text of the cantonal Constitution: the text of 1996 with its amendments applied in the corpus (no official consolidated text). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2375",
+    "title": "Criminal investigation of a judge or prosecutor of the Brčko District for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no criminal liability for acts in office (Statut Brčko distrikta čl. 74)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 74",
+        "quote": "Sudije, advokati Kancelarije za pravnu pomoć, pravobranioci i tužioci ne mogu biti krivično ni građanskopravno odgovorni za djela počinjena i mišljenja izražena u vršenju svojih dužnosti."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The Statute excludes criminal and civil liability for acts done in office, not only for opinions. Čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District: it names the norm to apply and does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Here (2) weighs more: the Statute speaks of liability, not of prosecution, so an investigation that ends without charges would honour both. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2376",
+    "title": "Evaluation of judges in the Federation: at least once a year, by the court president (Zakon o sudovima u FBiH čl. 41 st. 1, 2) vs by the procedure the High Judicial and Prosecutorial Council lays down (Zakon o VSTV čl. 17 tač. 22)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 41 st. 1",
+        "quote": "Rezultati rada sudija ocjenjuju se najmanje jednom godišnje u skladu sa kriterijima koje utvrdi Visoko sudsko i tužilačko vijeće."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 22",
+        "quote": "utvrđuje proceduru i kriterije za ocjenjivanje rada sudija i tužilaca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 41 st. 2",
+        "quote": "Ocjenjivanje rezultata rada sudija vrši predsjednik suda. Rezultate rada predsjednika suda ocjenjuje predsjednik neposredno višeg suda."
+      }
+    ],
+    "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Who lays down the procedure for evaluating judges. The state law gives the Council both the procedure and the criteria; the law of the Federation leaves it the criteria only and fixes itself how often judges are evaluated and by whom. If the Council's act sets another interval or another evaluator, a court president cannot follow both; that act is not in the corpus. Override: čl. 93 of the state law ends provisions of laws in the Federation that do not agree with it, which would settle the question for the state law. But the law on courts is later (2005), and čl. 93 speaks of laws in force and of those to be brought into line, so whether it reaches a later law is open; and čl. 80 st. 2 of the law on courts gives priority to itself over other laws in the Federation. Doubt: 'procedura' may be read as the course of one evaluation, without its frequency or the evaluator. Recorded as competence because the two provisions divide a power and set no two opposed duties; no proof predicate, stays a candidate. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+    "found_in": "MH-1437",
+    "found_at": "2026-12-25"
   }
 ]

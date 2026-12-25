@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2375",
+  "title": "Criminal investigation of a judge or prosecutor of the Brčko District for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no criminal liability for acts in office (Statut Brčko distrikta čl. 74)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 2",
+      "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 74",
+      "quote": "Sudije, advokati Kancelarije za pravnu pomoć, pravobranioci i tužioci ne mogu biti krivično ni građanskopravno odgovorni za djela počinjena i mišljenja izražena u vršenju svojih dužnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The Statute excludes criminal and civil liability for acts done in office, not only for opinions. Čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District: it names the norm to apply and does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Here (2) weighs more: the Statute speaks of liability, not of prosecution, so an investigation that ends without charges would honour both. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}

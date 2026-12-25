@@ -398,6 +398,52 @@
       "known": []
     },
     {
+      "id": "bih-vstv-23",
+      "title": "State law on the High Judicial and Prosecutorial Council čl. 23–32: term of the presidents of courts and of chief prosecutors and their deputies",
+      "module": "BihLaw.Discovery.BihVstv23",
+      "rules": 9,
+      "features": [
+        {
+          "field": "office",
+          "kind": "enum",
+          "values": [
+            "sudBih",
+            "vrhovni",
+            "apelacioni",
+            "okruzni",
+            "osnovni",
+            "tuzilacBih",
+            "tuzilacEnt",
+            "tuzilacKan",
+            "tuzilacBrcko"
+          ],
+          "article": "čl. 23 st. 2"
+        }
+      ],
+      "assignments": 9,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 11 st. 2",
+          "status": "unsupported",
+          "why": "the earlier of two dates, one of them the end of another term: a computed value"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-zosbs-185",
       "title": "State Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 13: the driving licence category of a goods vehicle by its highest permitted mass",
       "module": "BihLaw.Discovery.BihZosbs185",

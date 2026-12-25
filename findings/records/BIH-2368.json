@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2368",
+  "title": "Judge of a Brčko court who has permanently lost the capacity to work or is finally convicted: the mandate ends (Zakon o VSTV čl. 88 st. 1 tač. f, g) vs lasts for life save for resignation, retirement at 70 or dismissal for a proven breach of duty (Statut Brčko distrikta čl. 73 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 88 st. 1 tač. f",
+      "quote": "ako se dokaže na osnovu medicinske dokumentacije da je trajno izgubio radnu sposobnost za vršenje dužnosti sudije ili tužioca"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 73 st. 1",
+      "quote": "Svako imenovanje sudija u Distriktu je doživotno, osim u slučaju ostavke ili obaveznog penzionisanja s navršenih sedamdeset (70) godina života ili ukoliko su smijenjeni zbog dokazanog kršenja dužnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 88 st. 1 tač. g",
+      "quote": "kada je pravosnažnom presudom osuđen za krivično djelo za koje je zakonom predviđena kazna zatvora"
+    }
+  ],
+  "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a judge of the Basic or the Appellate Court of Brčko and the Council. Witness: medical evidence proves that a judge of 55 has lost the capacity to work for good; the judge does not resign and has breached no duty. The state law ends the mandate on the day the Council sets (čl. 88 st. 1 tač. f, st. 4); the Statute lets the judge stay for life and names three ways out, none of which is met: retirement only at 70, dismissal only for a proven breach of duty. The same for a final conviction for an offence outside the office (tač. g). Priority: čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District and asks that the District's laws conform to them, and čl. 70 has the Council act under the Statute and the laws of BiH; both name the norm to apply across two legal orders, which does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) the Statute may be called a law in force in the District, which čl. 93 would then end so far as it differs; (2) the list may be read as not closed. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
+  "found_in": "MH-1437",
+  "found_at": "2026-12-25"
+}
