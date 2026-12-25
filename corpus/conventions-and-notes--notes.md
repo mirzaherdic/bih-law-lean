@@ -249,6 +249,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-srednjobosanski.md` |
 | Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058) | `notes/canton-srednjobosanski.md` |
 | Uredba on working bodies and the fees for work in them (MH-2073) | `notes/canton-srednjobosanski.md` |
+| Zakon o platama i naknadama u organima vlasti (MH-2078) | `notes/canton-srednjobosanski.md` |
 | Ustav Srednjobosanskog kantona (MH-2074) | `notes/canton-srednjobosanski.md` |
 | Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168) | `notes/canton-tuzlanski.md` |
 | Zakon o prostornom uređenju i građenju (MH-172) | `notes/canton-tuzlanski.md` |

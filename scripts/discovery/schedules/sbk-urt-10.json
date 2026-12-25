@@ -1,0 +1,232 @@
+{
+  "act_dir": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela",
+  "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+  "version": "4/26 as published (corpus/, MH-2073)",
+  "id": "sbk-urt-10",
+  "module": "SbkUrt10",
+  "title": "SBK decree on working bodies čl. 10 st. 1–6: how the fee of a member is paid (monthly, quarterly, once or per case), by the kind of body",
+  "situation": {
+    "name": "BodyMember",
+    "doc": "A member of a working body, by the kind of body, whether a permanent body of the Government was set up under a special regulation, and whether it is a coordination body of the canton in a project implementation team."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "tijelo",
+      "kind": "enum",
+      "type": "Body",
+      "name": "vrsta radnog tijela",
+      "evidence": {
+        "article": "čl. 10 st. 1",
+        "quote": "Član stalnog radnog tijela Vlade"
+      },
+      "values": [
+        {
+          "ctor": "stalnoVlade",
+          "label": "stalnog radnog tijela Vlade",
+          "evidence": {
+            "article": "čl. 10 st. 1",
+            "quote": "stalnog radnog tijela Vlade"
+          }
+        },
+        {
+          "ctor": "povremenoVlade",
+          "label": "povremenog radnog tijela Vlade",
+          "evidence": {
+            "article": "čl. 10 st. 4",
+            "quote": "povremenog radnog tijela Vlade"
+          }
+        },
+        {
+          "ctor": "stalnoOrgana",
+          "label": "stalnog radnog tijela kantonalnog tijela ili službe",
+          "evidence": {
+            "article": "čl. 10 st. 5",
+            "quote": "stalnog radnog tijela kantonalnog tijela ili službe"
+          }
+        },
+        {
+          "ctor": "povremenoOrgana",
+          "label": "povremenog radnog tijela kantonalnog organa ili službe",
+          "evidence": {
+            "article": "čl. 10 st. 6",
+            "quote": "povremenog radnog tijela kantonalnog organa ili službe"
+          }
+        }
+      ]
+    },
+    {
+      "field": "poseban",
+      "kind": "bool",
+      "name": "radno tijelo je osnovano u skladu sa posebnim propisom",
+      "evidence": {
+        "article": "čl. 10 st. 2",
+        "quote": "osnovano u skladu sa posebnim propisom"
+      }
+    },
+    {
+      "field": "koordinacija",
+      "kind": "bool",
+      "name": "koordinaciono tijelo na nivou kantona u implementacionom timu projekta",
+      "evidence": {
+        "article": "čl. 10 st. 3",
+        "quote": "koordinacionog tijela na nivou Srednjobosanskog kantona, kao član implementacionog tima projekta"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "FeeBasis",
+    "doc": "what the fee is paid for: a month, a quarter, the finished task or a completed case",
+    "values": [
+      {
+        "ctor": "mjesecno",
+        "label": "mjesečnu naknadu"
+      },
+      {
+        "ctor": "poPredmetu",
+        "label": "po završenom predmetu"
+      },
+      {
+        "ctor": "tromjesecno",
+        "label": "tromjesečno"
+      },
+      {
+        "ctor": "jednokratno",
+        "label": "jednokratnom iznosu"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every member of a working body: čl. 10 gives the fee for the four kinds of body of čl. 3",
+    "evidence": {
+      "article": "čl. 9 st. 1",
+      "quote": "članovima radnih tijela pripada naknada"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 10 st. 1",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-1",
+      "given": [
+        [
+          "tijelo",
+          "stalnoVlade",
+          "stalnog radnog tijela Vlade"
+        ]
+      ],
+      "when": [],
+      "out": "mjesecno",
+      "evidence": "Član stalnog radnog tijela Vlade ostvaruje pravo na mjesečnu naknadu za rad u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka), pod uslovima da je u toku mjeseca održana najmanje jedna sjednica radnog tijela i da je toj sjednici prisustvovao.",
+      "unless": [
+        {
+          "field": "poseban",
+          "is": true,
+          "cite": "čl. 10 st. 2",
+          "words": "Izuzetno, za stalno radno tijelo Vlade osnovano u skladu sa posebnim propisom",
+          "reading": "st. 2 opens with 'Izuzetno' and takes the bodies set up under a special regulation out of the monthly fee"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 10 st. 2",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-2",
+      "given": [
+        [
+          "tijelo",
+          "stalnoVlade",
+          "stalno radno tijelo Vlade"
+        ],
+        [
+          "poseban",
+          true,
+          "osnovano u skladu sa posebnim propisom"
+        ]
+      ],
+      "when": [],
+      "out": "poPredmetu",
+      "evidence": "Izuzetno, za stalno radno tijelo Vlade osnovano u skladu sa posebnim propisom naknada za rad ostvaruje se po završenom predmetu."
+    },
+    {
+      "cite": "čl. 10 st. 3",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-3",
+      "given": [
+        [
+          "tijelo",
+          "stalnoVlade",
+          "koordinacionog tijela"
+        ],
+        [
+          "koordinacija",
+          true,
+          "koordinacionog tijela na nivou Srednjobosanskog kantona, kao član implementacionog tima projekta"
+        ]
+      ],
+      "when": [],
+      "out": "tromjesecno",
+      "evidence": "Član/zamjenik člana koordinacionog tijela na nivou Srednjobosanskog kantona, kao član implementacionog tima projekta koji se provode na nivou Srednjobosanskog kantona, koji je na tu poziciju imenovan aktom Vlade Srednjobosanskog kantona, ostvaruje pravo na naknadu u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka) tromjesečno, pod uslovom da je u tom periodu održana najmanje jedna sjednica tijela u koje je imenovan i da je toj sjednici prisustvovao, kao i da je rukovodiocu tijela ili Vladi podnio izvještaj (tromjesečni/polugodišnji/godišnji) o stanju u oblasti iz djelokruga tijela u koje su imenovani."
+    },
+    {
+      "cite": "čl. 10 st. 4",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-4",
+      "given": [
+        [
+          "tijelo",
+          "povremenoVlade",
+          "povremenog radnog tijela Vlade"
+        ]
+      ],
+      "when": [],
+      "out": "jednokratno",
+      "evidence": "Član povremenog radnog tijela Vlade ostvaruje pravo na naknadu, nakon usvajanja izvještaja iz člana 7. ove Uredbe, u jednokratnom iznosu, koji ne može biti veći od 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka), što utvrđuje Vlada, na prijedlog predsjednika radnog tijela, zavisno od složenosti oblasti za koju je obrazovano radno tijelo, potrebe rada na terenu, opseg različitih oblasti, opsega poslova i broja održanih sjednica."
+    },
+    {
+      "cite": "čl. 10 st. 5",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-5",
+      "given": [
+        [
+          "tijelo",
+          "stalnoOrgana",
+          "stalnog radnog tijela kantonalnog tijela ili službe"
+        ]
+      ],
+      "when": [],
+      "out": "mjesecno",
+      "evidence": "Član stalnog radnog tijela kantonalnog tijela ili službe ostvaruje pravo na mjesečnu naknadu za rad u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka), pod uslovima da je tokom mjeseca održana najmanje jedna sjednica radnog tijela i da je toj sjednici prisustvovao."
+    },
+    {
+      "cite": "čl. 10 st. 6",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-10-6",
+      "given": [
+        [
+          "tijelo",
+          "povremenoOrgana",
+          "povremenog radnog tijela kantonalnog organa ili službe"
+        ]
+      ],
+      "when": [],
+      "out": "jednokratno",
+      "evidence": "Član povremenog radnog tijela kantonalnog organa ili službe ostvaruje pravo na naknadu, nakon usvajanja izvještaja iz člana 7. ove Uredbe, u jednokratnom iznosu koji ne može biti veći od 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka), što utvrđuje rukovodilac, na prijedlog predsjednika radnog tijela, zavisno od složenosti oblasti za koju je obrazovano radno tijelo, opsega poslova, broja održanih sjednica, vremena provedenog na pripremi materijala iz nadležnosti komisije u prekovremenom radu ili u dane kada se ne radi."
+    }
+  ],
+  "readings": [
+    "A member is paid for the work in one body on one basis; two bases for the same body clash (Outcomes.exact).",
+    "St. 3 is read as about a permanent body of the Government: čl. 3 item 1 lists 'koordinacije' among those bodies, and st. 3 asks for an appointment by the Government.",
+    "The ceiling is 320 KM in every paragraph that has one (st. 1, 3, 4, 5, 6), so only the basis can differ."
+  ],
+  "outside": [
+    {
+      "article": "čl. 10 st. 7",
+      "quote": "pripada pravo na naknadu u visini od 50 % od visine naknade za člana radnog tijela",
+      "status": "unsupported",
+      "why": "a share of another person's fee, not a basis; compared by hand (BIH-2991)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

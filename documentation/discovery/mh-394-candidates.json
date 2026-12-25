@@ -20114,6 +20114,220 @@
       }
     },
     {
+      "schedule": "sbk-urt-10",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 10 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "tijelo": "stalnoVlade",
+          "poseban": false,
+          "koordinacija": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkUrt10",
+        "theorem": "BihLaw.Discovery.SbkUrt10.settled_c10_1_c10_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "SBK decree on working bodies čl. 10 st. 1–6: čl. 10 st. 1 and čl. 10 st. 3 both apply at  (tijelo = stalnoVlade, poseban = false, koordinacija = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 10 st. 1",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "Član stalnog radnog tijela Vlade ostvaruje pravo na mjesečnu naknadu za rad u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka), pod uslovima da je u toku mjeseca održana najmanje jedna sjednica radnog tijela i da je toj sjednici prisustvovao."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 10 st. 3",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "Član/zamjenik člana koordinacionog tijela na nivou Srednjobosanskog kantona, kao član implementacionog tima projekta koji se provode na nivou Srednjobosanskog kantona, koji je na tu poziciju imenovan aktom Vlade Srednjobosanskog kantona, ostvaruje pravo na naknadu u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka) tromjesečno, pod uslovom da je u tom periodu održana najmanje jedna sjednica tijela u koje je imenovan i da je toj sjednici prisustvovao, kao i da je rukovodiocu tijela ili Vladi podnio izvještaj (tromjesečni/polugodišnji/godišnji) o stanju u oblasti iz djelokruga tijela u koje su imenovani."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-urt-10: at  (tijelo = stalnoVlade, poseban = false, koordinacija = true) both čl. 10 st. 1 and čl. 10 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 10 st. 3 is strictly narrower): not a candidate. Readings taken as input: A member is paid for the work in one body on one basis; two bases for the same body clash (Outcomes.exact). St. 3 is read as about a permanent body of the Government: čl. 3 item 1 lists 'koordinacije' among those bodies, and st. 3 asks for an appointment by the Government. The ceiling is 320 KM in every paragraph that has one (st. 1, 3, 4, 5, 6), so only the basis can differ. Exceptions read: čl. 10 st. 1 unless čl. 10 st. 2 (st. 2 opens with 'Izuzetno' and takes the bodies set up under a special regulation out of the monthly fee). Not modelled: čl. 10 st. 7 (a share of another person's fee, not a basis; compared by hand (BIH-2991)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-urt-10",
+      "pair": [
+        "čl. 10 st. 2",
+        "čl. 10 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "tijelo": "stalnoVlade",
+          "poseban": true,
+          "koordinacija": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkUrt10",
+        "theorem": "BihLaw.Discovery.SbkUrt10.genuine_c10_2_c10_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "SBK decree on working bodies čl. 10 st. 1–6: čl. 10 st. 2 and čl. 10 st. 3 both apply at  (tijelo = stalnoVlade, poseban = true, koordinacija = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 10 st. 2",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "Izuzetno, za stalno radno tijelo Vlade osnovano u skladu sa posebnim propisom naknada za rad ostvaruje se po završenom predmetu."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 10 st. 3",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "Član/zamjenik člana koordinacionog tijela na nivou Srednjobosanskog kantona, kao član implementacionog tima projekta koji se provode na nivou Srednjobosanskog kantona, koji je na tu poziciju imenovan aktom Vlade Srednjobosanskog kantona, ostvaruje pravo na naknadu u visini do 320 KM (slovima: tri stotine dvadeset konvertibilnih maraka) tromjesečno, pod uslovom da je u tom periodu održana najmanje jedna sjednica tijela u koje je imenovan i da je toj sjednici prisustvovao, kao i da je rukovodiocu tijela ili Vladi podnio izvještaj (tromjesečni/polugodišnji/godišnji) o stanju u oblasti iz djelokruga tijela u koje su imenovani."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-urt-10: at  (tijelo = stalnoVlade, poseban = true, koordinacija = true) both čl. 10 st. 2 and čl. 10 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A member is paid for the work in one body on one basis; two bases for the same body clash (Outcomes.exact). St. 3 is read as about a permanent body of the Government: čl. 3 item 1 lists 'koordinacije' among those bodies, and st. 3 asks for an appointment by the Government. The ceiling is 320 KM in every paragraph that has one (st. 1, 3, 4, 5, 6), so only the basis can differ. Exceptions read: čl. 10 st. 1 unless čl. 10 st. 2 (st. 2 opens with 'Izuzetno' and takes the bodies set up under a special regulation out of the monthly fee). Not modelled: čl. 10 st. 7 (a share of another person's fee, not a basis; compared by hand (BIH-2991)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-urt-11",
+      "pair": [
+        "čl. 11 st. 1 tač. a",
+        "čl. 11 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "cije": "vladaPoslovnik",
+          "koordinacija": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkUrt11",
+        "theorem": "BihLaw.Discovery.SbkUrt11.genuine_c11_1_a_c11_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "SBK decree on working bodies čl. 11 st. 1: čl. 11 st. 1 tač. a and čl. 11 st. 1 tač. c both apply at  (cije = vladaPoslovnik, koordinacija = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 11 st. 1 tač. a",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "za članove stalnih i povremenih radnih tijela Vlade Srednjobosanskog kantona osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona - iz sredstava Stručne službe Vlade Srednjobosanskog kantona"
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 11 st. 1 tač. c",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "za članove koordinacionih tijela na nivou Srednjobosanskog kantona kao članove implementacionih timova projekata koji se provode na nivou Srednjobosanskog kantona - iz sredstava tijela državne službe ili službe, na čiji je prijedlog lice imenovano za člana radnog tijela"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-urt-11: at  (cije = vladaPoslovnik, koordinacija = true) both čl. 11 st. 1 tač. a and čl. 11 st. 1 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A fee is paid once, from one body's funds; two payers clash (Outcomes.exact). Item b) covers the bodies set up by a Government decision whoever proposed the decision: it names the prime minister and the heads of bodies. Item c) is about coordination bodies whatever act set them up. Not modelled: čl. 11 st. 2 (the fee of the secretary, another person; read: its two paragraphs divide the bodies as items a) and b)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-urt-11",
+      "pair": [
+        "čl. 11 st. 1 tač. c",
+        "čl. 11 st. 1 tač. d"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "cije": "organ",
+          "koordinacija": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkUrt11",
+        "theorem": "BihLaw.Discovery.SbkUrt11.genuine_c11_1_c_c11_1_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "SBK decree on working bodies čl. 11 st. 1: čl. 11 st. 1 tač. c and čl. 11 st. 1 tač. d both apply at  (cije = organ, koordinacija = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 11 st. 1 tač. c",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "za članove koordinacionih tijela na nivou Srednjobosanskog kantona kao članove implementacionih timova projekata koji se provode na nivou Srednjobosanskog kantona - iz sredstava tijela državne službe ili službe, na čiji je prijedlog lice imenovano za člana radnog tijela"
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "bylaw",
+            "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+            "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+            "article": "čl. 11 st. 1 tač. d",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf",
+            "quote": "za članove radnih tijela kantonalnih organa i službi - iz sredstava tijela državne službe ili službe."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-urt-11: at  (cije = organ, koordinacija = true) both čl. 11 st. 1 tač. c and čl. 11 st. 1 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A fee is paid once, from one body's funds; two payers clash (Outcomes.exact). Item b) covers the bodies set up by a Government decision whoever proposed the decision: it names the prime minister and the heads of bodies. Item c) is about coordination bodies whatever act set them up. Not modelled: čl. 11 st. 2 (the fee of the secretary, another person; read: its two paragraphs divide the bodies as items a) and b)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "sbk-zg-59",
       "pair": [
         "čl. 59 st. 2",

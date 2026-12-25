@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3012",
+  "title": "Length of sick pay of a Srednjobosanski kanton elected official, member of the Government, adviser or Attorney: at most 12 months (cantonal law on pay and fees in the bodies of government čl. 10 st. 2) vs as long as the inability to work lasts, to 14 months at least (FBiH Zakon o zdravstvenom osiguranju čl. 43 st. 1, 60 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "Lice iz stava (1) ovog člana ima pravo na naknadu plate u iznosu od 70 % plate koju je ostvarilo za prethodni mjesec prije odsutnosti s posla zbog bolesti ili ozljede, za odsutnost s posla duže od 42 dana, a najduže 12 mjeseci, odnosno do kraja mandata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 43 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće u slučajevima iz člana 42. ovog zakona pripada osiguraniku od prvog dana privremene spriječenosti za rad i dok ta spriječenost traje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 60 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Osiguranik ima pravo na naknadu plaće na teret sredstava kantonalnog zavoda osiguranja odnosno na teret sredstava pravnog ili fizičkog lica u slučaju iz člana 58. ovog zakona, do navršenih 14 mjeseci neprekidnog trajanja privremene spriječenosti za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 19 tač. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "lica koja su izabrana ili imenovana na stalne dužnosti u određenim organima državne ili sudske uprave u Federaciji ili kantonu, ako za taj rad primaju plaću"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 56 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pravna i fizička lica iz stava 1. ovog člana obračunavaju i isplaćuju osiguraniku naknadu plaće i istekom 42 odnosno sedam dana bolovanja na teret sredstava kantonalnog zavoda osiguranja."
+    }
+  ],
+  "explanation": "Twin of BIH-1527 (Županija Posavska, certified), whose explanation gives the reasoning in full. Addressee: the cantonal body that works out and pays the sick pay (health insurance law čl. 56 st. 3). The cantonal law pays it for absence over 42 days 'a najduže 12 mjeseci, odnosno do kraja mandata'; the federal law gives it as long as the inability to work lasts (čl. 43 st. 1), up to 14 months without interruption (čl. 60 st. 2). Witness: the deputy cantonal Attorney, in office throughout, has been ill without interruption since 1 October 2025, no decision on working ability having been given; on 19 November 2026, the 415th day, the cantonal law gives nothing and the federal law still gives the compensation. On that day the 12 months have passed whether counted from the start of the illness or from the 43rd day, and the 14 months have not. The cantonal law is in force from 4 December 2025; it is read as governing each month's pay from then on, with the whole illness counted. If only months under the new law counted, the same case arises with an illness that begins on 1 January 2026, on 19 February 2027. Priority: two laws of different legal orders; the cantonal law is later and narrower in persons and does not mention the federal rule. Doubts, as in BIH-1527: (1) the limit may cover only what the pay law itself gives, after which the insured person goes on under the federal law; this reading would settle the pair. (2) The end of the term of office is another matter: the federal right after the end of employment (čl. 44) was not compared. (3) 'stalne dužnosti' in čl. 19 tač. 3, as in BIH-3011. Severity low: rare. Record: documentation/leads/mh-2078-sbk-pay-law.md.",
+  "status": "candidate",
+  "found_in": "MH-2078",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,255 @@
+{
+  "act_dir": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela",
+  "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+  "version": "4/26 as published (corpus/, MH-2073)",
+  "id": "sbk-urt-8",
+  "module": "SbkUrt8",
+  "title": "SBK decree on working bodies čl. 8: when and to whom the president of a working body reports, by the kind of body and how it was set up",
+  "situation": {
+    "name": "ReportingBody",
+    "doc": "A working body, by its kind, by the act that set it up and who proposed it, and whether that was done under a special law, an international agreement or a bylaw."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "tijelo",
+      "kind": "enum",
+      "type": "Body",
+      "name": "vrsta radnog tijela",
+      "evidence": {
+        "article": "čl. 8 tač. 1",
+        "quote": "stalna radna tijela Vlade"
+      },
+      "values": [
+        {
+          "ctor": "stalnoVlade",
+          "label": "stalna radna tijela Vlade",
+          "evidence": {
+            "article": "čl. 8 tač. 1",
+            "quote": "stalna radna tijela Vlade"
+          }
+        },
+        {
+          "ctor": "povremenoVlade",
+          "label": "povremena radna tijela Vlade",
+          "evidence": {
+            "article": "čl. 8 tač. 3",
+            "quote": "povremena radna tijela Vlade"
+          }
+        },
+        {
+          "ctor": "stalnoOrgana",
+          "label": "stalna radna tijela kantonalnih organa i službi",
+          "evidence": {
+            "article": "čl. 8 tač. 4",
+            "quote": "stalna radna tijela kantonalnih organa i službi"
+          }
+        },
+        {
+          "ctor": "povremenoOrgana",
+          "label": "povremena radna tijela kantonalnih organa i službi",
+          "evidence": {
+            "article": "čl. 8 tač. 5",
+            "quote": "povremena radna tijela kantonalnih organa i službi"
+          }
+        }
+      ]
+    },
+    {
+      "field": "akt",
+      "kind": "enum",
+      "type": "Founding",
+      "name": "akt o osnivanju i predlagač",
+      "evidence": {
+        "article": "čl. 8 tač. 1",
+        "quote": "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona ili odlukom Vlade Srednjobosanskog kantona"
+      },
+      "values": [
+        {
+          "ctor": "poslovnik",
+          "label": "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona",
+          "evidence": {
+            "article": "čl. 8 tač. 1",
+            "quote": "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona"
+          }
+        },
+        {
+          "ctor": "odlukaPremijer",
+          "label": "odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona",
+          "evidence": {
+            "article": "čl. 8 tač. 1",
+            "quote": "odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona"
+          }
+        },
+        {
+          "ctor": "odlukaRukovodilac",
+          "label": "na prijedlog rukovodioca resornog kantonalnog organa ili službe",
+          "evidence": {
+            "article": "čl. 8 tač. 2",
+            "quote": "na prijedlog rukovodioca resornog kantonalnog organa ili službe"
+          }
+        }
+      ]
+    },
+    {
+      "field": "poseban",
+      "kind": "bool",
+      "name": "osnovano u skladu s posebnim zakonom, međunarodnim sporazumom ili podzakonskim aktom",
+      "evidence": {
+        "article": "čl. 8 tač. 2",
+        "quote": "osnovana odlukom Vlade u skladu s posebnim zakonom, međunarodnim sporazumom ili podzakonskim aktom"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Reporting",
+    "doc": "the reports the president owes",
+    "values": [
+      {
+        "ctor": "godisnjeVladi",
+        "label": "godišnje Vladi"
+      },
+      {
+        "ctor": "resorniIVlada",
+        "label": "rukovodiocu resornog kantonalnog organa ili službe"
+      },
+      {
+        "ctor": "poZadatkuVladi",
+        "label": "po okončanju zadatka radi kojeg je radno tijelo osnovano - Vladi"
+      },
+      {
+        "ctor": "mjesecnoRukovodiocu",
+        "label": "mjesečno rukovodiocu"
+      },
+      {
+        "ctor": "poZadatkuRukovodiocu",
+        "label": "po okončanju zadatka radi kojeg je radno tijelo osnovano - rukovodiocu"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every working body: the lead-in has the presidents of working bodies hand in the report of čl. 7",
+    "evidence": {
+      "article": "čl. 8",
+      "quote": "Izvještaj iz člana 7. ove Uredbe podnose predsjednici radnih tijela"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 8 tač. 1",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-8-t1",
+      "given": [
+        [
+          "tijelo",
+          "stalnoVlade",
+          "stalna radna tijela Vlade"
+        ],
+        [
+          "akt",
+          "poslovnik",
+          "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona"
+        ]
+      ],
+      "when": [],
+      "out": "godisnjeVladi",
+      "evidence": "za stalna radna tijela Vlade osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona ili odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona - godišnje Vladi, najkasnije do 15. januara naredne godine za prethodnu godinu",
+      "or": [
+        {
+          "given": [
+            [
+              "tijelo",
+              "stalnoVlade",
+              "stalna radna tijela Vlade"
+            ],
+            [
+              "akt",
+              "odlukaPremijer",
+              "odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona"
+            ]
+          ],
+          "when": [],
+          "evidence": "za stalna radna tijela Vlade osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona ili odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona - godišnje Vladi, najkasnije do 15. januara naredne godine za prethodnu godinu"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 8 tač. 2",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-8-t2",
+      "given": [
+        [
+          "tijelo",
+          "stalnoVlade",
+          "stalna radna tijela Vlade"
+        ],
+        [
+          "akt",
+          "odlukaRukovodilac",
+          "na prijedlog rukovodioca resornog kantonalnog organa ili službe"
+        ],
+        [
+          "poseban",
+          true,
+          "osnovana odlukom Vlade u skladu s posebnim zakonom, međunarodnim sporazumom ili podzakonskim aktom"
+        ]
+      ],
+      "when": [],
+      "out": "resorniIVlada",
+      "evidence": "za stalna radna tijela Vlade osnovana odlukom Vlade u skladu s posebnim zakonom, međunarodnim sporazumom ili podzakonskim aktom, na prijedlog rukovodioca resornog kantonalnog organa ili službe – mjesečno, odnosno tromjesečno, odnosno polugodišnje - rukovodiocu resornog kantonalnog organa ili službe, najkasnije do 5. radnog dana narednog mjeseca u odnosu na mjesec, odnosno tromjesečje, odnosno polugodište za koje se podnosi izvještaj, a godišnje - Vladi, najkasnije do 15. januara naredne godine za prethodnu godinu"
+    },
+    {
+      "cite": "čl. 8 tač. 3",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-8-t3",
+      "given": [
+        [
+          "tijelo",
+          "povremenoVlade",
+          "povremena radna tijela Vlade"
+        ]
+      ],
+      "when": [],
+      "out": "poZadatkuVladi",
+      "evidence": "za povremena radna tijela Vlade, po okončanju zadatka radi kojeg je radno tijelo osnovano - Vladi"
+    },
+    {
+      "cite": "čl. 8 tač. 4",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-8-t4",
+      "given": [
+        [
+          "tijelo",
+          "stalnoOrgana",
+          "stalna radna tijela kantonalnih organa i službi"
+        ]
+      ],
+      "when": [],
+      "out": "mjesecnoRukovodiocu",
+      "evidence": "za stalna radna tijela kantonalnih organa i službi - mjesečno rukovodiocu, najkasnije do 5. radnog dana narednog mjeseca u odnosu na mjesec za koji se podnosi izvještaj, a godišnje - rukovodiocu, najkasnije do 15. januara naredne godine za prethodnu godinu"
+    },
+    {
+      "cite": "čl. 8 tač. 5",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-8-t5",
+      "given": [
+        [
+          "tijelo",
+          "povremenoOrgana",
+          "povremena radna tijela kantonalnih organa i službi"
+        ]
+      ],
+      "when": [],
+      "out": "poZadatkuRukovodiocu",
+      "evidence": "za povremena radna tijela kantonalnih organa i službi, po okončanju zadatka radi kojeg je radno tijelo osnovano - rukovodiocu"
+    }
+  ],
+  "readings": [
+    "Each item is read as the whole set of reports its bodies owe; items 2 and 4 name a periodic and a yearly report, which add up.",
+    "The feature 'akt' sorts the bodies of the Government; for the bodies of the cantonal authorities it has no effect."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

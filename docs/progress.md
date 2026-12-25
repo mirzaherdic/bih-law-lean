@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2078 · Srednjobosanski kanton law on pay and fees in the bodies of government (12/25) ingested, 181 norms; its čl. 38 compared with the decree on working bodies and the commission for appeals (BIH-2991 to 2993 updated); deferred searches of the decree done; 3 candidates (BIH-3010 to 3012); MH-2090, MH-2091 filed
 - 2026-12-25 · MH-1718 · BIH-2287 proved once (HNK, prosecution of ministers without the Assembly's approval), on the reading that čl. 8 of the FBiH law on immunity ended the approval for the federal prosecutor; the reading by ZKP čl. 223 is a control
 - 2026-12-25 · MH-1721 · State law on the Agency for identification documents (56/08) and its four bylaws searched within themselves and against the travel documents, identity card, personal number, residence, data protection, misdemeanour and road traffic laws: 11 candidates (BIH-3027 to 3037).
 - 2026-12-25 · MH-2105 · FBiH Zakon o arhivskoj građi (45/02) ingested, 48 articles, 136 norms, no amending act found; the lead note on BIH-1889 confirmed: no provision names the form of a cantonal archive. Filed MH-2106 (candidate search), MH-2107 (decrees and cantonal archive laws)

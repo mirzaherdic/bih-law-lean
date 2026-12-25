@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3010",
+  "title": "Fee of a member of the Srednjobosanski kanton Commission for appeals in a month with eight or more completed cases: 100 KM for each case (decision on the Commission 7/26 čl. 8 st. 2) vs a monthly fee of at most one and a half pay bases, 750 KM (cantonal law on pay and fees in the bodies of government 12/25 čl. 38 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Odluka o osnivanju Komisije za drugostepeno upravno rješavanje",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/NOVINE%207-26.pdf",
+      "article": "čl. 8 st. 2",
+      "quote": "Predsjednik i članovi Komisije za rad u Komisiji imaju pravo na naknadu u neto iznosu od po 100 KM za svakog člana, po urađenom predmetu."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "article": "čl. 38 st. 1",
+      "quote": "imaju pravo na mjesečnu naknadu za rad u komisijama maksimalno do iznosa jedne i po (1,5) osnovice iz člana 5. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%209-26_compressed.pdf",
+      "article": "čl. 21 st. 2",
+      "quote": "utvrđuje se osnovica u iznosu od 500,00 KM i bod za obračun plate u visini 1,0 a primjenjuje se od 1. jula 2026. godine"
+    }
+  ],
+  "explanation": "Witness: in October 2026 the Commission completes eight cases, all outside working hours; a member took part in each. The decision gives the member 800 KM net for that month. The law caps the monthly fee at 1.5 × the base of its čl. 5; the base is 500 KM from 1 July 2026 (budget execution law čl. 21 st. 2), so 750 KM. Before July the base was 480 KM and the cap 720 KM; eight cases pass it too. Common period: the law from 4 December 2025, the decision from 21 May 2026. Applicability: the Commission was set up by the Government, which appoints its members by a rješenje (decision čl. 1, 4); čl. 38 st. 1 speaks of 'komisija koje se osnivaju na osnovu rješenja Vlade Kantona'. The exemption of st. 3 (commissions financed by payments of persons) does not fit: the fee is paid from the funds of the member's body (decision čl. 8 st. 4). Priority: the law is higher, the decision later and special; the pair is reported as law_vs_bylaw and rank is not used to settle it. Čl. 38 st. 2 leaves the exact amount for each commission to the Government's own act, but within the maximum of st. 1. Doubts: (1) a fee per completed case may be read as another thing than a 'mjesečna naknada', so that st. 1 would not reach it; against that, st. 1 is the only rule of the law on commission fees and st. 3 calls its maximum a limit on 'naknade za rad u komisijama'. The decree on working bodies (4/26 čl. 10 st. 2), made on the basis of this article, also has a fee per case without a ceiling for bodies set up under a special regulation. (2) The decision can be applied up to the maximum only; its text gives 100 KM for every case and names no limit. (3) The decision's amount is net; the law does not say net or gross. If the cap were gross, it would be passed sooner. (4) How many cases the Commission completes in a month is not known. BIH-2992 is the same fee against the 320 KM of the decree. Record: documentation/leads/mh-2078-sbk-pay-law.md.",
+  "status": "candidate",
+  "found_in": "MH-2078",
+  "found_at": "2026-12-25"
+}

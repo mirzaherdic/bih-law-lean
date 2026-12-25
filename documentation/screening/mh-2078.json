@@ -1,0 +1,259 @@
+{
+ "issue": "MH-2078",
+ "kind": "sweep",
+ "title": "Find candidates: Srednjobosanski kanton law on pay and fees in the bodies of government (12/25), its čl. 38 against the decree on working bodies (4/26) and the commission for appeals (7/26), and the law and the decree against the FBiH laws",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona",
+   "fingerprint": "2111bf08b433bbeb2c3875e112f4a33eb15bd92c0de4df28b46544df1c2e57d3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela",
+   "fingerprint": "3e472668ac98e6e3972e0a35903f0f3e30d79baf7c6e8cc12a8b39bf14a9dbb7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje",
+   "fingerprint": "6836d1013ff58c6ff2199a3ed619f125b2640fec96241ab3f2179bac4cb1d136",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–52 (all)",
+     "decision čl. 8 st. 2",
+     "decree čl. 10, 11, 13"
+    ],
+    "note": "The law read whole, within itself, against the decree, the decision and the budget execution law for 2026, and against the FBiH laws on health insurance, labour, civil service, employees and pay. The objection of decree čl. 10 st. 8 was dropped (a prigovor is not the appeal).",
+    "findings": [
+     "BIH-3010",
+     "BIH-3011",
+     "BIH-3012"
+    ],
+    "related": [
+     "BIH-2991",
+     "BIH-2992",
+     "BIH-2993"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "replaces": [
+     "MH-2073"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decree čl. 8",
+     "decree čl. 10 st. 1–6",
+     "decree čl. 11 st. 1"
+    ],
+    "note": "Three schedules by kind of body and founding act. Collisions of čl. 10 st. 2–3 and čl. 11 st. 1 a, c, d were read and dropped (leads file).",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-urt-8.json",
+     "scripts/discovery/schedules/sbk-urt-10.json",
+     "scripts/discovery/schedules/sbk-urt-11.json",
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-urt-8 sbk-urt-10 sbk-urt-11"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela"
+    ],
+    "replaces": [
+     "MH-2073"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 9, 20, 21"
+    ],
+    "note": "The tables give one coefficient to each named post; a post is a name, not a feature. Read: no post stands in two rows.",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The decision sorts cases by one rule only; see mh-2065.json.",
+    "acts": [
+     "canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 37"
+    ],
+    "note": "Completed years of service: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-zpnov-37.json",
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-zpnov-37"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decree čl. 10 st. 1, 3–6"
+    ],
+    "note": "The ceiling is 320 KM in each paragraph that has one, so only the basis (month, quarter, task, case) can differ; that was searched as an outcome in sbk-urt-10.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-urt-10.json",
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-urt-10"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela"
+    ],
+    "replaces": [
+     "MH-2073"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 38 st. 1",
+     "decision čl. 8 st. 2"
+    ],
+    "note": "A fee per case times the number of cases against a multiple of the base is a computed value. Compared by hand: BIH-3010 (semantic).",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona",
+     "canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 10 st. 1–2"
+    ],
+    "note": "'Za prvih 42 dana' is no endpoint the grid reads. Read: 42 days and over 42 days meet without overlap or gap.",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–52 (all)"
+    ],
+    "note": "Conditions read: each can be met. Čl. 47 a names čl. 6 for čl. 19, a slip. The decree and the decision: mh-2073.json, mh-2065.json.",
+    "evidence": [
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 5, 38, 48–52"
+    ],
+    "note": "Duties with dates and time limits (base, bylaws, alignment) read: none is due before it can be met.",
+    "evidence": [
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 2"
+    ],
+    "note": "Four definitions found; the one question (čl. 2 e repeats its own term) is no defect. Items a) to d) and i) read.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1, 37",
+     "decree čl. 8, 10, 11"
+    ],
+    "note": "Domains of the four schedules. The one gap (decree čl. 8: a permanent body set up on a head's proposal without a special law) is filled by čl. 6, which has the founding act name the time limit and addressee.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-urt-8.json",
+     "scripts/discovery/schedules/sbk-urt-10.json",
+     "scripts/discovery/schedules/sbk-urt-11.json",
+     "scripts/discovery/schedules/sbk-zpnov-37.json",
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona",
+     "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 48–52",
+     "decree čl. 16",
+     "decision čl. 11"
+    ],
+    "note": "The law governs from 4. 12. 2025, the decree from 19. 3. 2026, the decision from 21. 5. 2026: a common period from 21. 5. 2026. The law ends the earlier one of 2012 (čl. 50).",
+    "evidence": [
+     "documentation/leads/mh-2078-sbk-pay-law.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}

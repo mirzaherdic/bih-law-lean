@@ -16,7 +16,9 @@ Acts: `corpus/canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-vi
 
 **Priority**, the same in all three: the decision is later and special; the decree is the general rule for founding acts and wants their fee clause 'u skladu sa ovom Uredbom'. Left open.
 
-## The pay law, not in the corpus yet (MH-2078)
+## The pay law
+
+Ingested and compared since then: `mh-2078-sbk-pay-law.md`. What follows is the state in MH-2073.
 
 The decree rests on čl. 38 st. (2) of the Zakon o platama i naknadama u organima vlasti (12/25). The article was looked at in the gazette to see whether an ingest is worth it; it is no evidence for a finding yet.
 

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3011",
+  "title": "Sick pay of a Srednjobosanski kanton elected official, member of the Government, adviser or Attorney after 42 days of illness: 70 % of the previous month's salary (cantonal law on pay and fees in the bodies of government čl. 10 st. 2) vs at least 80 % of it (FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1, 46 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "Lice iz stava (1) ovog člana ima pravo na naknadu plate u iznosu od 70 % plate koju je ostvarilo za prethodni mjesec prije odsutnosti s posla zbog bolesti ili ozljede, za odsutnost s posla duže od 42 dana, a najduže 12 mjeseci, odnosno do kraja mandata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 47 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće određuje se u visini od najmanje 80% osnovice za naknadu s tim da ne može biti niža od iznosa minimalne plaće važeće za mjesec za koji se utvrđuje naknada."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 46 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće utvrđuje se od osnovice za naknadu koju čini plaća isplaćena osiguraniku za mjesec koji prethodi mjesecu u kojem nastupi slučaj na osnovu kojeg se stiče pravo na naknadu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 19 tač. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "lica koja su izabrana ili imenovana na stalne dužnosti u određenim organima državne ili sudske uprave u Federaciji ili kantonu, ako za taj rad primaju plaću"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 56 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pravna i fizička lica iz stava 1. ovog člana obračunavaju i isplaćuju osiguraniku naknadu plaće i istekom 42 odnosno sedam dana bolovanja na teret sredstava kantonalnog zavoda osiguranja."
+    }
+  ],
+  "explanation": "Twin of BIH-1520 (Bosansko-podrinjski kanton, certified), whose explanation gives the reasoning in full. Addressee: the cantonal body that works out and pays the sick pay (health insurance law čl. 56 st. 3: also after 42 days, on the health fund's account). Witness: the deputy cantonal Attorney, paid for a permanent office, is ill, not from an injury at work, through the calendar month that begins on the 45th day: 70 % against at least 80 % of the same salary. The federal law insures persons elected or appointed to permanent duties in cantonal bodies who are paid for them (čl. 19 tač. 3) and gives them sick pay (čl. 42). For illness caused by pregnancy or childbirth, an occupational disease or the donation of tissue or organs it gives 100 % (čl. 47 st. 2), and čl. 10 st. 3 of the cantonal law excepts only an injury at work: the same shape as BIH-1526, not filed apart. Priority: two laws of different legal orders; the cantonal law is later and narrower in persons and does not mention the federal rule. Doubts, as in BIH-1520: (1) the FBiH pay law of the authorities (45/10) has the same 70 % for federal officials; it speaks of them only, and allowances in cantonal bodies are outside that law (U-25/17). (2) Čl. 10 st. 2 may be read as what the body owes beside the fund's payment; its words do not say so. (3) 'stalne dužnosti u određenim organima' may not cover a member of the Assembly or the Government; the witness is the deputy Attorney. (4) The health fund's board may set a maximum it bears (čl. 47 st. 3); no such act was looked for. Civil servants and employees are not touched by čl. 10. Record: documentation/leads/mh-2078-sbk-pay-law.md.",
+  "status": "candidate",
+  "found_in": "MH-2078",
+  "found_at": "2026-12-25"
+}

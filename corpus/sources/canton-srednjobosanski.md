@@ -358,10 +358,18 @@ Recipe: `scripts/corpus/sbk_working_bodies.py`. Searched on 2026-12-25.
 |---|---|---|
 | Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela … | 4/26 (18. 3. 2026, item 305, pp. 1537–1540) | **Ingested**, Bosnian edition, as published |
 | The decision of 2005 it replaces | 3/05, 12/05; ended by 4/26 item 366 (p. 1606) | Not ingested, not looked for |
-| Zakon o platama i naknadama u organima vlasti (its basis, čl. 38) | 12/25 (26. 11. 2025) | Not ingested yet: MH-2078 |
+| Zakon o platama i naknadama u organima vlasti (its basis, čl. 38) | 12/25 (26. 11. 2025) | **Ingested** in MH-2078, next section |
 
 - **4/26**: the whole issue, `https://www.sbk-ksb.gov.ba/media/documents/NOVINEE%204-26.pdf` (SHA-256 `b02b475a…d6eb23`), 436 pages with a text layer; the decree is on 0-based pages 286 to 289.
 - **Amendment check**: the text of all eleven issues 5/26 to 15/26 was searched for the title and for '4/26'; they cite the decree, none amends it. The file of 14/26 is named only `images/NOVINE/Binder1.pdf`.
+
+## SBK: law on pay and fees in the bodies of government (MH-2078)
+
+Recipe: `scripts/corpus/sbk_pay.py`. Searched on 2026-12-25.
+
+- **12/25** (26. 11. 2025, item 1225): the whole issue, `https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf` (SHA-256 `b2a1c5c9…ca499e4`), Bosnian edition on 0-based pages 2 to 10. As published.
+- **Amendment check**: the texts of 13/25 and 1/26 to 15/26 (12/26 is at `/files/SN%20-%20br.%2012.pdf`) were searched for the title in the three languages, for '12/25' and for corrections. Acts cite the law; none amends, corrects or ends it. 2/26 has two and 7/26 one page with almost no text layer; they were not read.
+- **Not ingested**: the earlier law it ends (2/12, 3/12, 5/14, 7/14, 12/15, 15/17, 2/19, 5/24); three acts of 2/26 made under it or beside it (item 27, decision on the flat payment; item 29, Uredba o naknadama koje nemaju karakter plate i dodatku na platu, basis čl. 39; the decree on official travel costs).
 
 ## Srednjobosanski kanton: Constitution (MH-2074)
 

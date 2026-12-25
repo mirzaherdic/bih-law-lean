@@ -26673,6 +26673,452 @@
       "known": []
     },
     {
+      "id": "sbk-urt-10",
+      "title": "SBK decree on working bodies čl. 10 st. 1–6: how the fee of a member is paid (monthly, quarterly, once or per case), by the kind of body",
+      "module": "BihLaw.Discovery.SbkUrt10",
+      "rules": 6,
+      "features": [
+        {
+          "field": "tijelo",
+          "kind": "enum",
+          "values": [
+            "stalnoVlade",
+            "povremenoVlade",
+            "stalnoOrgana",
+            "povremenoOrgana"
+          ],
+          "article": "čl. 10 st. 1"
+        },
+        {
+          "field": "poseban",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 10 st. 2"
+        },
+        {
+          "field": "koordinacija",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 10 st. 3"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [
+        {
+          "rule": "čl. 10 st. 1",
+          "exception": "čl. 10 st. 2",
+          "when": {
+            "poseban": true
+          },
+          "reading": "st. 2 opens with 'Izuzetno' and takes the bodies set up under a special regulation out of the monthly fee"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 10 st. 7",
+          "status": "unsupported",
+          "why": "a share of another person's fee, not a basis; compared by hand (BIH-2991)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 10 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 10 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 2",
+                "čl. 10 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": true,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": true,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 10 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 10 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 10 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": true,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 10 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 2",
+                "čl. 10 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": true,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": true,
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tijelo": "stalnoVlade",
+                  "poseban": false,
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 10 st. 1",
+            "čl. 10 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "tijelo": "stalnoVlade",
+              "poseban": true,
+              "koordinacija": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "sbk-urt-11",
+      "title": "SBK decree on working bodies čl. 11 st. 1: from whose funds the fee of a member is paid, by the kind of body and the act that set it up",
+      "module": "BihLaw.Discovery.SbkUrt11",
+      "rules": 4,
+      "features": [
+        {
+          "field": "cije",
+          "kind": "enum",
+          "values": [
+            "vladaPoslovnik",
+            "vladaOdluka",
+            "organ"
+          ],
+          "article": "čl. 11 st. 1 tač. a"
+        },
+        {
+          "field": "koordinacija",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 11 st. 1 tač. c"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 11 st. 2",
+          "status": "unsupported",
+          "why": "the fee of the secretary, another person; read: its two paragraphs divide the bodies as items a) and b)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 11 st. 1 tač. a",
+                "čl. 11 st. 1 tač. c"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "cije": "vladaPoslovnik",
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "cije": "vladaPoslovnik",
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "cije": "vladaOdluka",
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 11 st. 1 tač. c",
+                "čl. 11 st. 1 tač. d"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "cije": "organ",
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "cije": "vladaPoslovnik",
+                  "koordinacija": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "cije": "organ",
+                  "koordinacija": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "sbk-urt-8",
+      "title": "SBK decree on working bodies čl. 8: when and to whom the president of a working body reports, by the kind of body and how it was set up",
+      "module": "BihLaw.Discovery.SbkUrt8",
+      "rules": 5,
+      "features": [
+        {
+          "field": "tijelo",
+          "kind": "enum",
+          "values": [
+            "stalnoVlade",
+            "povremenoVlade",
+            "stalnoOrgana",
+            "povremenoOrgana"
+          ],
+          "article": "čl. 8 tač. 1"
+        },
+        {
+          "field": "akt",
+          "kind": "enum",
+          "values": [
+            "poslovnik",
+            "odlukaPremijer",
+            "odlukaRukovodilac"
+          ],
+          "article": "čl. 8 tač. 1"
+        },
+        {
+          "field": "poseban",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 tač. 2"
+        }
+      ],
+      "assignments": 24,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 4,
+              "features": {
+                "tijelo": "stalnoVlade",
+                "akt": "odlukaRukovodilac",
+                "poseban": false
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zg-59",
       "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
       "module": "BihLaw.Discovery.SbkZg59",
@@ -26772,6 +27218,29 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "sbk-zpnov-37",
+      "title": "SBK Zakon o platama i naknadama u organima vlasti čl. 37: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
+      "module": "BihLaw.Discovery.SbkZpnov37",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],

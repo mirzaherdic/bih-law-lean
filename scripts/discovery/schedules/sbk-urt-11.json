@@ -1,0 +1,164 @@
+{
+  "act_dir": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela",
+  "act": "Uredba o načinu osnivanja i utvrđivanju visine naknade za rad radnih tijela osnovanih od strane Vlade Srednjobosanskog kantona i rukovodilaca kantonalnih organa državne službe",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 4/26",
+  "version": "4/26 as published (corpus/, MH-2073)",
+  "id": "sbk-urt-11",
+  "module": "SbkUrt11",
+  "title": "SBK decree on working bodies čl. 11 st. 1: from whose funds the fee of a member is paid, by the kind of body and the act that set it up",
+  "situation": {
+    "name": "BodyMember",
+    "doc": "A member of a working body, by whose body it is, the act that set it up, and whether it is a coordination body in a project implementation team."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "cije",
+      "kind": "enum",
+      "type": "Body",
+      "name": "čije je radno tijelo i kojim je aktom osnovano",
+      "evidence": {
+        "article": "čl. 11 st. 1 tač. a",
+        "quote": "radnih tijela Vlade Srednjobosanskog kantona"
+      },
+      "values": [
+        {
+          "ctor": "vladaPoslovnik",
+          "label": "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona",
+          "evidence": {
+            "article": "čl. 11 st. 1 tač. a",
+            "quote": "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona"
+          }
+        },
+        {
+          "ctor": "vladaOdluka",
+          "label": "osnovana odlukom Vlade Srednjobosanskog kantona",
+          "evidence": {
+            "article": "čl. 11 st. 1 tač. b",
+            "quote": "osnovana odlukom Vlade Srednjobosanskog kantona"
+          }
+        },
+        {
+          "ctor": "organ",
+          "label": "radnih tijela kantonalnih organa i službi",
+          "evidence": {
+            "article": "čl. 11 st. 1 tač. d",
+            "quote": "radnih tijela kantonalnih organa i službi"
+          }
+        }
+      ]
+    },
+    {
+      "field": "koordinacija",
+      "kind": "bool",
+      "name": "koordinaciono tijelo na nivou kantona u implementacionom timu projekta",
+      "evidence": {
+        "article": "čl. 11 st. 1 tač. c",
+        "quote": "koordinacionih tijela na nivou Srednjobosanskog kantona kao članove implementacionih timova projekata"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Payer",
+    "doc": "whose funds pay the fee",
+    "values": [
+      {
+        "ctor": "strucnaSluzba",
+        "label": "iz sredstava Stručne službe Vlade Srednjobosanskog kantona"
+      },
+      {
+        "ctor": "predlagac",
+        "label": "na čiji je prijedlog lice imenovano za člana radnog tijela"
+      },
+      {
+        "ctor": "svojOrgan",
+        "label": "iz sredstava tijela državne službe ili službe"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every member of a working body: st. 1 says from which funds the fees of čl. 10 are paid",
+    "evidence": {
+      "article": "čl. 11 st. 1",
+      "quote": "Naknade za rad iz člana 10. ove Uredbe isplaćuju se:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 11 st. 1 tač. a",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-11-1-ta",
+      "given": [
+        [
+          "cije",
+          "vladaPoslovnik",
+          "osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona"
+        ]
+      ],
+      "when": [],
+      "out": "strucnaSluzba",
+      "evidence": "za članove stalnih i povremenih radnih tijela Vlade Srednjobosanskog kantona osnovana Poslovnikom o radu Vlade Srednjobosanskog kantona - iz sredstava Stručne službe Vlade Srednjobosanskog kantona"
+    },
+    {
+      "cite": "čl. 11 st. 1 tač. b",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-11-1-tb",
+      "given": [
+        [
+          "cije",
+          "vladaOdluka",
+          "osnovana odlukom Vlade Srednjobosanskog kantona"
+        ]
+      ],
+      "when": [],
+      "out": "predlagac",
+      "evidence": "za članove stalnih i povremenih radnih tijela Vlade Srednjobosanskog kantona osnovana odlukom Vlade Srednjobosanskog kantona, na prijedlog premijera Srednjobosanskog kantona ili na prijedlog rukovodioca resornog kantonalnog organa državne službe ili službe - iz sredstava organa državne službe ili službe na čiji je prijedlog lice imenovano za člana radnog tijela"
+    },
+    {
+      "cite": "čl. 11 st. 1 tač. c",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-11-1-tc",
+      "given": [
+        [
+          "koordinacija",
+          true,
+          "koordinacionih tijela na nivou Srednjobosanskog kantona kao članove implementacionih timova projekata"
+        ]
+      ],
+      "when": [],
+      "out": "predlagac",
+      "evidence": "za članove koordinacionih tijela na nivou Srednjobosanskog kantona kao članove implementacionih timova projekata koji se provode na nivou Srednjobosanskog kantona - iz sredstava tijela državne službe ili službe, na čiji je prijedlog lice imenovano za člana radnog tijela"
+    },
+    {
+      "cite": "čl. 11 st. 1 tač. d",
+      "norm": "canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela#cl-11-1-td",
+      "given": [
+        [
+          "cije",
+          "organ",
+          "radnih tijela kantonalnih organa i službi"
+        ]
+      ],
+      "when": [],
+      "out": "svojOrgan",
+      "evidence": "za članove radnih tijela kantonalnih organa i službi - iz sredstava tijela državne službe ili službe."
+    }
+  ],
+  "readings": [
+    "A fee is paid once, from one body's funds; two payers clash (Outcomes.exact).",
+    "Item b) covers the bodies set up by a Government decision whoever proposed the decision: it names the prime minister and the heads of bodies.",
+    "Item c) is about coordination bodies whatever act set them up."
+  ],
+  "outside": [
+    {
+      "article": "čl. 11 st. 2",
+      "quote": "iz sredstava Stručne službe Vlade Srednjobosanskog kantona",
+      "status": "unsupported",
+      "why": "the fee of the secretary, another person; read: its two paragraphs divide the bodies as items a) and b)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

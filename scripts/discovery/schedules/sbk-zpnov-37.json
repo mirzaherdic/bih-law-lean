@@ -1,0 +1,106 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona",
+  "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+  "version": "12/25 as published (corpus/, MH-2078)",
+  "id": "sbk-zpnov-37",
+  "module": "SbkZpnov37",
+  "title": "SBK Zakon o platama i naknadama u organima vlasti čl. 37: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
+  "situation": {
+    "name": "SurplusAllowance",
+    "doc": "The allowance of one civil servant or employee whose employment ends because of surplus (čl. 37), by completed years of service."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "radni staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 37 tač. a",
+        "quote": "za radni staž do 10 godina, naknada iznosi tri neto plate državnog službenika, odnosno namještenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SurplusSalaries",
+    "doc": "the number of net salaries čl. 37 gives",
+    "values": [
+      {
+        "ctor": "m3",
+        "label": "tri"
+      },
+      {
+        "ctor": "m6",
+        "label": "šest"
+      },
+      {
+        "ctor": "m10",
+        "label": "deset"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every civil servant or employee whose employment ends because of surplus: the lead-in gives each of them the allowance",
+    "evidence": {
+      "article": "čl. 37",
+      "quote": "U slučaju prestanka radnog odnosa državnog službenika, odnosno namještenika zbog prekobrojnosti, taj državni službenik, odnosno namještenik ima pravo na naknadu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 37 tač. a",
+      "norm": "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona#cl-37-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          10
+        ]
+      ],
+      "out": "m3",
+      "evidence": "za radni staž do 10 godina, naknada iznosi tri neto plate državnog službenika, odnosno namještenika"
+    },
+    {
+      "cite": "čl. 37 tač. b",
+      "norm": "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona#cl-37-tb",
+      "when": [
+        [
+          "ge",
+          "service",
+          11
+        ],
+        [
+          "le",
+          "service",
+          30
+        ]
+      ],
+      "out": "m6",
+      "evidence": "za radni staž od 11 do 30 godina, naknada iznosi šest neto plata državnog službenika, odnosno namještenika"
+    },
+    {
+      "cite": "čl. 37 tač. c",
+      "norm": "canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona#cl-37-tc",
+      "when": [
+        [
+          "gt",
+          "service",
+          30
+        ]
+      ],
+      "out": "m10",
+      "evidence": "za radni staž preko 30 godina, naknada iznosi deset neto plata državnog službenika, odnosno namještenika"
+    }
+  ],
+  "readings": [
+    "'do 10 godina' is at most 10 (le), 'od 11 do 30' is 11 to 30 inclusive, 'preko 30' is above 30 (gt).",
+    "The measure is service in completed years, so no value lies between 10 and 11. On a finer count (10 years and some months) the words leave a stretch open; there FBiH Zakon o radu čl. 111 applies, so it is not recorded as a gap (documentation/leads/mh-2078-sbk-pay-law.md)."
+  ],
+  "outside": [],
+  "known": []
+}
