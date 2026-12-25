@@ -36,3 +36,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     a norm per paragraph and table row; premium matrices use `percent_term_under_5_years`, `percent_term_5_to_10_years`, … . 'Active on 15 July' is `reference_date`.
 - Yearly laws on the execution of the budget (MH-1836, MH-1842; the Federation and the cantons): where only the salaries were needed, `norms_partial` names the articles read. In the cantonal laws the base is a
   `definition` norm of `base for the calculation of salary (osnovica za obračun plaće)` with `amount_km`, `point`, `applies_from`, `applies_to`; an amount an amendment replaced is named in `conditions` and `meta.json`, never a norm of its own.
+  - Whole cantonal laws (MH-1854; ZDK and SBK for 2026): addressees `government (Vlada Kantona)`, `minister of finance (ministar finansija)`, `Ministry of Finance (Ministarstvo finansija)`, `budget users (budžetski korisnici)` and the
+    line ministries by their full names. A budget position with its transfers is a `definition` norm of `budget division N (…)` with `budget_division`; who allocates it (government, minister, programme, public call) is a `competence` or
+    `obligation` norm of its own. Items 'aa)' to 'hh)' have no `tač.` form: one norm each on the paragraph, the item named in `addressee`, and a `coverage.jsonl` line where the quote is ambiguous. What an amendment changed
+    is said in `conditions` with the day it came into force.

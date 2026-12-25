@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2491",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Who may approve spending from the budget reserve of Srednjobosanski kanton: also the minister of finance, up to 150.950 KM (SBK 2026 budget execution law čl. 13 st. 3) vs the Government, the prime minister and the deputy prime ministers (FBiH budgets law čl. 61 st. 1, applied to the cantons by čl. 66)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 13 st. 3",
+      "quote": "Ministar finansija odobrava sredstva Tekuće rezerve Budžeta u iznosu do 150.950,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 61 st. 1",
+      "quote": "Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 66",
+      "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 57",
+      "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 105",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: in 2026 the minister of finance of the canton, who is not a deputy prime minister, alone approves 40.000 KM from the current reserve. Čl. 13 st. 3 of the cantonal law allows it up to 150.950 KM. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies čl. 61 to the execution of cantonal budgets. The same clash as BIH-1588 (certified, Zapadnohercegovački kanton), here in one law and with another amount. Priority: čl. 57 of the cantonal law puts it before other laws on the execution of the budget, čl. 105 of the budgets law puts that law before contrary laws; the laws belong to two legal orders, so neither the later nor the more special one displaces the other, and čl. 105 makes the cantonal rule unlawful where they collide without removing the clash. Doubts: (1) the federal list does not say 'only'; it is read as closed because it gives a power over public money to named holders and leaves only the amounts to the yearly law; (2) 'shodno' in čl. 66 could let a canton name other holders; (3) a minister of finance who is also a deputy prime minister is on the list. Not checked: whether the constitution of the canton provides for deputy prime ministers."
+}

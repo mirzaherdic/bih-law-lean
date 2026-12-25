@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2497",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Holiday allowance (regres) of a police officer of Srednjobosanski kanton: the amount the Government sets for all budget users (SBK 2026 budget execution law čl. 21 st. 3) vs 50% of the average net pay in the Federation (SBK police pay law čl. 25 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 21 st. 3",
+      "quote": "Visinu naknade za korištenje godišnjeg odmora (regresa) za sve korisnike Budžeta utvrđuje Vlada Kantona, na prijedlog Ministarstva finansija."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+      "article": "čl. 25 st. 1",
+      "quote": "Policijski službenik ima pravo na naknadu za regres za korištenje godišnjega odmora u iznosu od 50% prosječne netoplaće isplaćene u Federaciji, prema posljednjem objavljenom statističkom podatku Federalnog zavoda za statistiku."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 57",
+      "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+    }
+  ],
+  "explanation": "Witness: for 2026 the Government of the canton sets the allowance for all budget users at an amount below 50% of the average net pay; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law fixes it. Both laws are cantonal and of equal rank. Priority is the main doubt: čl. 57 of the budget execution law puts it before other laws with contrary provisions 'o pravima i obavezama korisnika budžetskih sredstava'. If a police officer's allowance is such a right, čl. 57 settles the pair for the budget law; it is left open because the 'korisnici' are the bodies that use the budget, not their employees, and because the pay law is the more special one. The pay law was amended in 8/26, after the budget law of 1/26 and before its amendment 9/26. Second doubt: the Government may set 50% for the police and another amount for the rest; read so, both are met. No decision of the Government on the allowance for 2026 was looked for. The same pair in Zeničko-dobojski kanton is a finding of its own."
+}

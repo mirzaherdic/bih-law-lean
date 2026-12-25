@@ -131369,6 +131369,434 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2491",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Who may approve spending from the budget reserve of Srednjobosanski kanton: also the minister of finance, up to 150.950 KM (SBK 2026 budget execution law čl. 13 st. 3) vs the Government, the prime minister and the deputy prime ministers (FBiH budgets law čl. 61 st. 1, applied to the cantons by čl. 66)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 13 st. 3",
+        "quote": "Ministar finansija odobrava sredstva Tekuće rezerve Budžeta u iznosu do 150.950,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 61 st. 1",
+        "quote": "Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 66",
+        "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 105",
+        "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Witness: in 2026 the minister of finance of the canton, who is not a deputy prime minister, alone approves 40.000 KM from the current reserve. Čl. 13 st. 3 of the cantonal law allows it up to 150.950 KM. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; čl. 66 applies čl. 61 to the execution of cantonal budgets. The same clash as BIH-1588 (certified, Zapadnohercegovački kanton), here in one law and with another amount. Priority: čl. 57 of the cantonal law puts it before other laws on the execution of the budget, čl. 105 of the budgets law puts that law before contrary laws; the laws belong to two legal orders, so neither the later nor the more special one displaces the other, and čl. 105 makes the cantonal rule unlawful where they collide without removing the clash. Doubts: (1) the federal list does not say 'only'; it is read as closed because it gives a power over public money to named holders and leaves only the amounts to the yearly law; (2) 'shodno' in čl. 66 could let a canton name other holders; (3) a minister of finance who is also a deputy prime minister is on the list. Not checked: whether the constitution of the canton provides for deputy prime ministers."
+  },
+  {
+    "id": "BIH-2492",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Short-term debt of Srednjobosanski kanton for a cash-flow deficit: repaid within one year (SBK 2026 budget execution law čl. 42 st. 1) vs in the fiscal year in which it arose (FBiH debt law čl. 10 st. 1; FBiH budgets law čl. 69 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 42 st. 1",
+        "quote": "Kratkoročni dug nastao zaduženjem radi privremenog finansiranja deficita nastalog iz gotovinskog toka otplaćuje se u periodu od jedne godine i ni u jednom periodu tokom fiskalne godine ne može preći 5 % ostvarenih prihoda, bez primitaka, u prethodnoj fiskalnoj godini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 10 st. 1",
+        "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo, te ni u kom vremenskom periodu tokom te fiskalne godine ne smije preći 15% redovnih prihoda budžeta ostvarenih u prethodnoj fiskalnoj godini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 69 st. 2",
+        "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo te ni u kom vremenskom periodu u toku te fiskalne godine ne smije preći 15% redovnih prihoda budžeta ostvarenih u prethodnoj fiskalnoj godini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 71",
+        "quote": "Odredbe čl. od 67. do 70. ovog zakona shodno primjenjuju kantoni, gradovi i općine."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 105",
+        "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Witness: on 1 October 2026 the canton borrows for a cash-flow deficit, within both ceilings, and repays on 1 June 2027. Čl. 42 st. 1 of the cantonal law gives it one year; both federal laws require repayment by 31 December 2026. The debt law speaks of the debt of the Federation, the cantons, cities and municipalities; čl. 71 of the budgets law applies its čl. 69 to the cantons. The ceilings (5% and 15%) do not clash: the stricter one meets both. Priority: čl. 57 of the cantonal law and čl. 105 of the budgets law point opposite ways; the laws belong to two legal orders, so later and more special do not decide. Main doubt: 'otplaćuje se u periodu od jedne godine' can be read as the longest term, within which the federal rule still applies; it is a permission to use the whole year only if read by itself, and a canton that repays by 31 December meets both. If 'jedne godine' means the fiscal year, nothing collides."
+  },
+  {
+    "id": "BIH-2493",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Ceiling for the yearly servicing of the debt of Srednjobosanski kanton: 10% of the revenue of the previous fiscal year (SBK 2026 budget execution law čl. 41 st. 1) vs 10% of the average regular revenue of the last three fiscal years (FBiH debt law čl. 75 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 41 st. 1",
+        "quote": "ne prelazi 10 % prihoda ostvarenih u prethodnoj fiskalnoj godini i u okvirima ukupnih ograničenja u skladu sa procedurom definisanom u članu 7. stavu (5) Zakona o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 75 st. 3",
+        "quote": "U okviru ograničenja iz stava (2) ovog člana iznos servisiranja duga koji je alociran ili se alocira na budžet kantona može iznositi najviše do 10% prosječnih redovnih prihoda kantona ostvarenih u posljednje tri fiskalne godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 75 st. 2",
+        "quote": "Kanton se može zadužiti ili izdati garanciju u okvirima ukupnih ograničenja iz stava (1) ovog člana ukoliko u vrijeme odobrenja zaduženja ili izdavanja garancije iznos servisiranja duga i potencijalnog duga koji dospijeva u svakoj narednoj godini, uključujući i servisiranje za predloženo novo zaduženje ili izdavanje garancije ne prelazi 15% prosječnih redovnih prihoda kantona ostvarenih u posljednje tri fiskalne godine."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      }
+    ],
+    "explanation": "Witness: regular revenues of 200, 220 and 300 million KM in the last three years, all revenue being regular; the average is 240 million. A new long-term loan brings the yearly servicing of the debt allocated to the canton's budget to 28 million KM, with no guarantees. Čl. 41 st. 1 allows it (10% of 300 million is 30 million); čl. 75 st. 3 of the debt law stops at 24 million. The collision needs revenue that grows, which the figures of the witness assume and no source here shows. Priority: čl. 57 of the cantonal law cannot bind the federal legislator; the laws belong to two legal orders. Main doubt: čl. 41 st. 1 adds 'i u okvirima ukupnih ograničenja' under the debt law. If that brings in every limit of čl. 75, both are met by the lower one and nothing collides. It names 'član 7. stav (5)', which does not exist in the debt law in force (45/25, whose čl. 7 has three paragraphs, on void debt), so what it refers to is not clear; 'ukupna ograničenja' are in čl. 75 st. 1 the limits on the total debt, not on its servicing. Second doubt: the cantonal ceiling also counts guarantees, the federal one of st. 3 only the debt on the budget; the witness has none."
+  },
+  {
+    "id": "BIH-2494",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Reallocation within the budget of a user in Zeničko-dobojski kanton: by exception the Government decides, with no ceiling (ZDK 2026 budget execution law čl. 15 st. 5) vs at most 10% of the user's approved expenses (FBiH budgets law čl. 59 st. 1, applied to the cantons by čl. 66)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Zeničko-dobojskog kantona za 2026. godinu",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 24/25, 19/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7830",
+        "article": "čl. 15 st. 5",
+        "quote": "Izuzetno, preraspodjela sredstava na zahtjev budžetskog korisnika, u okviru ukupnog iznosa odobrenog za budžetskog korisnika je dozvoljena na svim ekonomskim kodovima u okviru odobrenog Budžeta, kao i umanjenje na ekonomskim kodovima 611000 i 612000, o čemu odlučuje Vlada Kantona na prijedlog Ministarstva finansija."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Zeničko-dobojskog kantona za 2026. godinu",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 24/25, 19/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7830",
+        "article": "čl. 15 st. 1",
+        "quote": "Ministar finansija, na prijedlog budžetskog korisnika, jednom kvartalno, može donijeti odluku o preraspodjeli sredstava u okviru ukupnog iznosa odobrenog za budžetskog korisnika, najviše do 10% ukupno odobrenih rashoda i izdataka za budžetskog korisnika na nivou godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 59 st. 1",
+        "quote": "Preraspodjela sredstava na budžetskim stavkama na zahtjev budžetskog korisnika može se izvršiti najviše do 10% ukupno odobrenih rashoda i izdataka za tog budžetskog korisnika na osnovu rješenja ministra finansija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 59 st. 2",
+        "quote": "Zakonom o izvršavanju budžeta regulirat će se obim i vrste rashoda za preraspodjelu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 59 st. 5",
+        "quote": "Budžetska sredstva ne mogu se preraspodijeliti, osim pod uvjetima i na način kako je utvrđeno ovim zakonom i zakonom o izvršavanju budžeta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 66",
+        "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "article": "čl. 105",
+        "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Witness: at the request of a budget user the Government of the canton, on the proposal of the Ministry of Finance, moves 15% of the user's approved expenses between its own items in 2026. Čl. 15 st. 5 of the cantonal law allows it 'izuzetno', beside the 10% that its st. 1 leaves to the minister. Čl. 59 st. 1 of the budgets law allows a reallocation at the user's request of at most 10%, on a decision of the minister of finance; the only exception for the Government (st. 3) is a reallocation between users. The cantonal law has no conflict clause of its own; čl. 105 of the budgets law names that law as the one to apply, which makes the cantonal rule unlawful where they collide without removing the clash. A related pair at the federal level is BIH-2479. Main doubt: čl. 59 st. 2 leaves 'obim i vrste rashoda za preraspodjelu' to the yearly law; if 'obim' lets it go above 10%, nothing collides. It is read as the extent within the ceiling, since st. 1 says 'najviše' and st. 5 asks for the conditions of both laws. Second doubt: čl. 15 st. 5 may only lift the limits on economic codes (st. 2 to 4) and leave the 10% of st. 1; it says 'na svim ekonomskim kodovima' and does not name the amount."
+  },
+  {
+    "id": "BIH-2495",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Salary of an employee of Srednjobosanski kanton whose decision on salary was not delivered by the end of the month: the Ministry of Finance does not calculate it (SBK 2026 budget execution law čl. 21 st. 9) vs salary paid at intervals of at most 30 days (FBiH Zakon o radu čl. 79 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 21 st. 9",
+        "quote": "Ako se u roku iz stava (6) ovog člana rješenje ne dostavi, Ministarstvo finansija neće zaposleniku obračunati platu i naknade."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 21 st. 6",
+        "quote": "kao i rješenje o plati i rješenje o prekovremenom radu, do kraja tekućeg mjeseca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 79 st. 1",
+        "quote": "Plaća se isplaćuje nakon obavljenog rada, u periodima isplate koji ne mogu biti duži od 30 dana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 1",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      }
+    ],
+    "explanation": "Witness: an employee of a budget user of the canton works the whole of a month; the head of the user delivers the decision on salary to the Ministry of Finance after the end of that month. Čl. 21 st. 9 forbids the Ministry to calculate the salary, so it is not paid within 30 days; čl. 79 st. 1 of the labour law requires payment at intervals of at most 30 days. The employee has done the work and has no part in the delay. Doubts: (1) the addressees differ: the labour law binds the employer, the cantonal law the Ministry that runs the payroll. The canton pays both ways here, but an employer with its own legal personality could pay from other funds, or the head could deliver in time, and then both are met; (2) čl. 1 of the labour law steps back where 'drugim zakonom' says otherwise. Whether that includes a cantonal law, and whether a rule on calculation is one on payment, is open; if it does, the pair is settled; (3) the text does not say whether the salary is lost or only calculated later: only the delay is used here. Civil servants have their own law, so the witness is an employee under the labour law."
+  },
+  {
+    "id": "BIH-2496",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Holiday allowance (regres) of a police officer of Zeničko-dobojski kanton: the amount the Government sets for all budget users (ZDK 2026 budget execution law čl. 18) vs 50% of the average net pay in the Federation (ZDK police pay law čl. 25 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Zeničko-dobojskog kantona za 2026. godinu",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 24/25, 19/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7830",
+        "article": "čl. 18",
+        "quote": "Visinu regresa za sve korisnike Budžeta, utvrđuje Vlada Kantona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+        "article": "čl. 25 st. 1",
+        "quote": "Policijski službenik ima pravo na naknadu na ime regresa za korištenje godišnjeg odmora u visini od 50% prosječne neto plaće isplaćene u Federaciji prema posljednjem objavljenom statističkom podatku."
+      }
+    ],
+    "explanation": "Witness: for 2026 the Government of the canton sets the allowance for all budget users at an amount below 50% of the average net pay; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law fixes it. The provision is the paragraph of čl. 18 printed as a second '(2)', after the three on the base. Both laws are cantonal and of equal rank. The budget law is later (24/25; the last amendment of the pay law is in 16/25), the pay law more special as to the person, the budget law as to the year; neither has a clause on the other, so the pair is left open: if the special law prevails, it is settled for the 50%. Main doubt: the Government may 'utvrditi' the amount by applying the 50% for the police and another amount for the rest; read so, both are met. No decision of the Government on the allowance for 2026 was looked for, so whether it differs in fact is not known."
+  },
+  {
+    "id": "BIH-2497",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Holiday allowance (regres) of a police officer of Srednjobosanski kanton: the amount the Government sets for all budget users (SBK 2026 budget execution law čl. 21 st. 3) vs 50% of the average net pay in the Federation (SBK police pay law čl. 25 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 21 st. 3",
+        "quote": "Visinu naknade za korištenje godišnjeg odmora (regresa) za sve korisnike Budžeta utvrđuje Vlada Kantona, na prijedlog Ministarstva finansija."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+        "article": "čl. 25 st. 1",
+        "quote": "Policijski službenik ima pravo na naknadu za regres za korištenje godišnjega odmora u iznosu od 50% prosječne netoplaće isplaćene u Federaciji, prema posljednjem objavljenom statističkom podatku Federalnog zavoda za statistiku."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      }
+    ],
+    "explanation": "Witness: for 2026 the Government of the canton sets the allowance for all budget users at an amount below 50% of the average net pay; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law fixes it. Both laws are cantonal and of equal rank. Priority is the main doubt: čl. 57 of the budget execution law puts it before other laws with contrary provisions 'o pravima i obavezama korisnika budžetskih sredstava'. If a police officer's allowance is such a right, čl. 57 settles the pair for the budget law; it is left open because the 'korisnici' are the bodies that use the budget, not their employees, and because the pay law is the more special one. The pay law was amended in 8/26, after the budget law of 1/26 and before its amendment 9/26. Second doubt: the Government may set 50% for the police and another amount for the rest; read so, both are met. No decision of the Government on the allowance for 2026 was looked for. The same pair in Zeničko-dobojski kanton is a finding of its own."
+  },
+  {
+    "id": "BIH-2498",
+    "status": "candidate",
+    "found_in": "MH-1854",
+    "found_at": "2026-12-25",
+    "title": "Overtime of a police officer of Srednjobosanski kanton: at most 8 hours a week (SBK 2026 budget execution law čl. 21 st. 8) vs up to 4 hours a day and 20 hours a week (SBK Zakon o policijskim službenicima čl. 100 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 21 st. 8",
+        "quote": "Prekovremeni rad zaposlenika može trajati najviše osam sati sedmično, o čemu rješenjem odlučuje rukovodilac."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+        "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+        "article": "čl. 100 st. 2",
+        "quote": "Prekovremeni rad iz stavka (1) ovoga članka može trajati do četiri sata dnevno i ne više od 20 sati tjedno."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+        "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+        "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+        "article": "čl. 100 st. 1",
+        "quote": "Ako je potrebno obaviti hitan posao ili zadatak do određenoga roka ili u određenome vremenskom razdoblju, izdat će se naredba policijskim službenicima za prekovremeni rad."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+        "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+        "article": "čl. 57",
+        "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+      }
+    ],
+    "explanation": "Witness: for an urgent task police officers of the canton are ordered to work 15 hours of overtime in one week of 2026, 3 hours a day on 5 days. The police officers law allows it; the budget execution law allows 8 hours a week to every employee. Both laws are cantonal and of equal rank. Priority is the main doubt: (1) the police officers law is the more special one as to the person, and would settle the pair for the 20 hours; (2) the budget execution law is later and has čl. 57, which puts it before contrary provisions on the execution of the budget and 'o pravima i obavezama korisnika budžetskih sredstava'. They point opposite ways, so the pair is left open; whether the length of overtime is within čl. 57 is itself doubtful. Third doubt: 'zaposlenik' in čl. 21 may mean the employees under the general pay law only; st. 2 of the article names the police pay law among those whose salaries it governs, so police officers are read as covered. The 8 hours agree with the FBiH labour law čl. 38 st. 1."
+  },
+  {
     "id": "BIH-2499",
     "status": "candidate",
     "found_in": "MH-1861",

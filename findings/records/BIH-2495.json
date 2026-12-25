@@ -1,0 +1,58 @@
+{
+  "id": "BIH-2495",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Salary of an employee of Srednjobosanski kanton whose decision on salary was not delivered by the end of the month: the Ministry of Finance does not calculate it (SBK 2026 budget execution law čl. 21 st. 9) vs salary paid at intervals of at most 30 days (FBiH Zakon o radu čl. 79 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 21 st. 9",
+      "quote": "Ako se u roku iz stava (6) ovog člana rješenje ne dostavi, Ministarstvo finansija neće zaposleniku obračunati platu i naknade."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 21 st. 6",
+      "quote": "kao i rješenje o plati i rješenje o prekovremenom radu, do kraja tekućeg mjeseca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 79 st. 1",
+      "quote": "Plaća se isplaćuje nakon obavljenog rada, u periodima isplate koji ne mogu biti duži od 30 dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 57",
+      "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+    }
+  ],
+  "explanation": "Witness: an employee of a budget user of the canton works the whole of a month; the head of the user delivers the decision on salary to the Ministry of Finance after the end of that month. Čl. 21 st. 9 forbids the Ministry to calculate the salary, so it is not paid within 30 days; čl. 79 st. 1 of the labour law requires payment at intervals of at most 30 days. The employee has done the work and has no part in the delay. Doubts: (1) the addressees differ: the labour law binds the employer, the cantonal law the Ministry that runs the payroll. The canton pays both ways here, but an employer with its own legal personality could pay from other funds, or the head could deliver in time, and then both are met; (2) čl. 1 of the labour law steps back where 'drugim zakonom' says otherwise. Whether that includes a cantonal law, and whether a rule on calculation is one on payment, is open; if it does, the pair is settled; (3) the text does not say whether the salary is lost or only calculated later: only the delay is used here. Civil servants have their own law, so the witness is an employee under the labour law."
+}

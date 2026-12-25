@@ -14,12 +14,12 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 14 | 30 | 167 | 237 | 0 | 0 | 0 | 276 | 448 |
 | finite_case | 9 | 30 | 205 | 146 | 5 | 34 | 270 | 25 | 390 |
-| threshold_grid | 13 | 30 | 223 | 147 | 43 | 87 | 172 | 9 | 413 |
-| dead_rule | 15 | 30 | 95 | 285 | 0 | 0 | 11 | 288 | 425 |
-| impossible_duty | 15 | 30 | 95 | 290 | 0 | 0 | 11 | 283 | 430 |
-| definition_defect | 13 | 0 | 120 | 74 | 0 | 0 | 69 | 448 | 207 |
-| gap | 15 | 30 | 95 | 363 | 0 | 0 | 11 | 210 | 503 |
-| temporal_scope | 14 | 30 | 95 | 366 | 0 | 0 | 37 | 182 | 505 |
+| threshold_grid | 15 | 30 | 223 | 145 | 43 | 87 | 172 | 9 | 413 |
+| dead_rule | 15 | 30 | 95 | 283 | 0 | 0 | 11 | 290 | 423 |
+| impossible_duty | 15 | 30 | 95 | 288 | 0 | 0 | 11 | 285 | 428 |
+| definition_defect | 13 | 0 | 120 | 72 | 0 | 0 | 69 | 450 | 205 |
+| gap | 15 | 30 | 95 | 361 | 0 | 0 | 11 | 212 | 501 |
+| temporal_scope | 14 | 30 | 95 | 364 | 0 | 0 | 37 | 184 | 503 |
 | joint_compliance | 9 | 30 | 222 | 128 | 0 | 37 | 297 | 1 | 389 |
 | amendment_regression | 3 | 0 | 254 | 2 | 0 | 113 | 320 | 32 | 259 |
 
@@ -36,7 +36,7 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 | health | 17 | 8 | 75 | 163 | 4 | 22 | 84 | 157 | 263 |
 | internal-affairs | 14 | 0 | 23 | 214 | 16 | 11 | 101 | 41 | 251 |
 | labour | 9 | 24 | 54 | 72 | 0 | 7 | 12 | 32 | 159 |
-| other | 43 | 80 | 900 | 620 | 14 | 105 | 616 | 842 | 1643 |
+| other | 45 | 80 | 900 | 608 | 14 | 105 | 616 | 852 | 1633 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 98 | 138 | 0 | 7 | 29 | 48 | 236 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -53,11 +53,11 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 | canton-hercegovacko-neretvanski | 0 | 0 | 28 | 32 | 0 | 13 | 50 | 47 | 60 |
 | canton-posavski | 0 | 0 | 34 | 43 | 2 | 5 | 54 | 112 | 77 |
 | canton-sarajevo | 0 | 32 | 34 | 61 | 5 | 13 | 44 | 71 | 127 |
-| canton-srednjobosanski | 0 | 0 | 42 | 53 | 3 | 6 | 46 | 60 | 95 |
+| canton-srednjobosanski | 1 | 0 | 42 | 47 | 3 | 6 | 46 | 65 | 90 |
 | canton-tuzlanski | 0 | 0 | 37 | 29 | 7 | 12 | 42 | 113 | 66 |
 | canton-unsko-sanski | 0 | 0 | 29 | 156 | 1 | 10 | 45 | 29 | 185 |
 | canton-zapadnohercegovacki | 21 | 0 | 42 | 79 | 2 | 24 | 94 | 138 | 142 |
-| canton-zenicko-dobojski | 0 | 0 | 34 | 57 | 3 | 8 | 36 | 72 | 91 |
+| canton-zenicko-dobojski | 1 | 0 | 34 | 51 | 3 | 8 | 36 | 77 | 86 |
 | fbih | 49 | 128 | 516 | 459 | 12 | 75 | 320 | 421 | 1152 |
 | rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
 | state | 27 | 0 | 372 | 391 | 1 | 40 | 254 | 395 | 790 |
@@ -186,7 +186,7 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 | `canton-srednjobosanski/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -287,7 +287,7 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 | `canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -811,6 +811,7 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 - `documentation/screening/mh-1848.json (MH-1848)`
 - `documentation/screening/mh-185.json (MH-185)`
 - `documentation/screening/mh-1853.json (MH-1853)`
+- `documentation/screening/mh-1854.json (MH-1854)`
 - `documentation/screening/mh-1859.json (MH-1859)`
 - `documentation/screening/mh-1861.json (MH-1861)`
 - `documentation/screening/mh-1862.json (MH-1862)`
@@ -940,4 +941,4 @@ Acts: 724 (694 with extracted norms). Techniques: 10. Pairs: 7240.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1852.
+Findings named by `searched` entries (new or related): 1860.

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2498",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Overtime of a police officer of Srednjobosanski kanton: at most 8 hours a week (SBK 2026 budget execution law čl. 21 st. 8) vs up to 4 hours a day and 20 hours a week (SBK Zakon o policijskim službenicima čl. 100 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 21 st. 8",
+      "quote": "Prekovremeni rad zaposlenika može trajati najviše osam sati sedmično, o čemu rješenjem odlučuje rukovodilac."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "article": "čl. 100 st. 2",
+      "quote": "Prekovremeni rad iz stavka (1) ovoga članka može trajati do četiri sata dnevno i ne više od 20 sati tjedno."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "article": "čl. 100 st. 1",
+      "quote": "Ako je potrebno obaviti hitan posao ili zadatak do određenoga roka ili u određenome vremenskom razdoblju, izdat će se naredba policijskim službenicima za prekovremeni rad."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 57",
+      "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+    }
+  ],
+  "explanation": "Witness: for an urgent task police officers of the canton are ordered to work 15 hours of overtime in one week of 2026, 3 hours a day on 5 days. The police officers law allows it; the budget execution law allows 8 hours a week to every employee. Both laws are cantonal and of equal rank. Priority is the main doubt: (1) the police officers law is the more special one as to the person, and would settle the pair for the 20 hours; (2) the budget execution law is later and has čl. 57, which puts it before contrary provisions on the execution of the budget and 'o pravima i obavezama korisnika budžetskih sredstava'. They point opposite ways, so the pair is left open; whether the length of overtime is within čl. 57 is itself doubtful. Third doubt: 'zaposlenik' in čl. 21 may mean the employees under the general pay law only; st. 2 of the article names the police pay law among those whose salaries it governs, so police officers are read as covered. The 8 hours agree with the FBiH labour law čl. 38 st. 1."
+}

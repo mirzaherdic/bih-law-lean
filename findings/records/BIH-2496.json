@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2496",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Holiday allowance (regres) of a police officer of Zeničko-dobojski kanton: the amount the Government sets for all budget users (ZDK 2026 budget execution law čl. 18) vs 50% of the average net pay in the Federation (ZDK police pay law čl. 25 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Zeničko-dobojskog kantona za 2026. godinu",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 24/25, 19/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7830",
+      "article": "čl. 18",
+      "quote": "Visinu regresa za sve korisnike Budžeta, utvrđuje Vlada Kantona."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "article": "čl. 25 st. 1",
+      "quote": "Policijski službenik ima pravo na naknadu na ime regresa za korištenje godišnjeg odmora u visini od 50% prosječne neto plaće isplaćene u Federaciji prema posljednjem objavljenom statističkom podatku."
+    }
+  ],
+  "explanation": "Witness: for 2026 the Government of the canton sets the allowance for all budget users at an amount below 50% of the average net pay; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law fixes it. The provision is the paragraph of čl. 18 printed as a second '(2)', after the three on the base. Both laws are cantonal and of equal rank. The budget law is later (24/25; the last amendment of the pay law is in 16/25), the pay law more special as to the person, the budget law as to the year; neither has a clause on the other, so the pair is left open: if the special law prevails, it is settled for the 50%. Main doubt: the Government may 'utvrditi' the amount by applying the 50% for the police and another amount for the rest; read so, both are met. No decision of the Government on the allowance for 2026 was looked for, so whether it differs in fact is not known."
+}

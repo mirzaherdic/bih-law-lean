@@ -1,0 +1,218 @@
+{
+ "issue": "MH-1854",
+ "kind": "sweep",
+ "title": "Laws on the execution of the budget of Zeničko-dobojski and Srednjobosanski kanton for 2026, read whole",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+   "fingerprint": "ac6e8311e691c24b74ebc69f5e51d802623608e98ea2d3799e5ed3344c3f3ce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu",
+   "fingerprint": "a3d8c57af0afe51bcabedf11637ac98df55883a20bd864708e18a38587d8a691",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "Every article read against the budgets law, the debt law 45/25, the FBiH labour law, the police pay laws of both cantons and the SBK law on police officers. Eight pairs recorded; the dropped ones are in the leads file with reasons.",
+    "findings": [
+     "BIH-2491",
+     "BIH-2492",
+     "BIH-2493",
+     "BIH-2494",
+     "BIH-2495",
+     "BIH-2496",
+     "BIH-2497",
+     "BIH-2498"
+    ],
+    "related": [
+     "BIH-1582",
+     "BIH-1585",
+     "BIH-1586",
+     "BIH-1588",
+     "BIH-2472",
+     "BIH-2475"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-1863",
+    "provisions": [
+     "the articles of the ZDK and SBK laws for 2024 and 2025 and of the Kanton 10 law for 2024 that MH-1842 did not read"
+    ],
+    "note": "Deferred by MH-1842 to this issue; the 2026 laws are done here, the earlier ones are MH-1863 (norms still partial)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "triage.py finds one feature group (SBK čl. 20 st. 3): one ceiling per subcategory, no two values for one case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 9, 15, 16, 18, 41",
+     "SBK budget execution law for 2026 čl. 13, 20, 21, 41, 42"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "The limits (10% reallocation, 10% debt service, 5% short-term debt, 3% reserve) are shares of computed bases, which the grid does not take; the amounts of SBK čl. 13 and ZDK čl. 18 are for different persons and periods. Compared by reading with the budgets law and the debt law."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "Read: no rule has conditions that exclude each other; triage.py gives no lead.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "Every time limit compared with the day of entry into force: the first plan due in ZDK is that for February, and SBK čl. 9 st. 4 makes the exception for the first period.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "definitions.py finds one definition (gender-neutral wording, ZDK čl. 66), no circle and no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu corpus/canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "Read: the procedures name who decides; SBK čl. 36 k) is not named in st. 2 to 4 but čl. 37 covers it.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "Each law governs the fiscal year 2026. The amendments 19/26 (ZDK) and 9/26 (SBK) say from when they apply. SBK čl. 41 cites a paragraph the debt law in force does not have: said in BIH-2493.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK budget execution law for 2026 čl. 1–67",
+     "SBK budget execution law for 2026 čl. 1–58"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu",
+     "canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1854-cantonal-budget-execution-laws.md"
+    ],
+    "note": "The one set of shares of a whole (ZDK čl. 22 st. 1: 30, 60 and 10%) is exact and sums to 100%; the ceilings of SBK čl. 20 st. 4 are upper bounds only."
+   }
+  ]
+ }
+}

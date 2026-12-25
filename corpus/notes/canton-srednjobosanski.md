@@ -300,7 +300,9 @@ Act: `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu`
 
 Acts: `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu`
 
-- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **2024 and 2025 in `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule. **2026 is read whole** (MH-1854).
+- **Slips printed in 2026, said in the norms**: čl. 25 st. 3 and 4 cite their own number, čl. 26 st. 2 has no verb, čl. 32 st. 5 says 'na osnovu Vlade', čl. 41 st. 1 cites čl. 7 st. 5 of the debt law (45/25 has three paragraphs there).
+  Leads: `documentation/leads/mh-1854-cantonal-budget-execution-laws.md`.
 - **The base of the first half-year is not in the text**: each amendment of July replaces the amount in čl. 21 st. 2. From 1 January to 30 June it was 385 KM (2024), 425 KM (2025), 480 KM (2026): `meta.json`.
 - **Conflict clause**: čl. 57 puts the law before other laws and rules on the rights of budget users; it is a cantonal law, so this does not reach federal law.
 - **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.

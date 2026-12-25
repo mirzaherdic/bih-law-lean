@@ -266,7 +266,8 @@ Acts: `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi`
 
 Acts: `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu`, `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu`
 
-- **In `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule.
+- **2024 and 2025 in `corpus/` for the salaries only** (`norms_partial`): the subject, the salary article and the last ones. Do not take an absent norm for an absent rule. **2026 is read whole** (MH-1854).
+- **2026, amended by 19/26** (in force 5. 9. 2026): only čl. 9 st. 3, 39 st. 5, 44 st. 2 and 51 st. 2 differ from 24/25. The law has no conflict clause. Leads: `documentation/leads/mh-1854-cantonal-budget-execution-laws.md`.
 - **Three bases in čl. 18**: police (st. 1), education (st. 2), the authorities and other users (st. 3). The police base has no point ('bod').
 - **2024**: 4/24 put 415 KM for the whole year in place of the 379,50 KM first published.
 - **Citing**: the 2026 law numbers the last three paragraphs of čl. 18 '(1)', '(2)', '(3)' again; their norms cite 'čl. 18' and name the place in `conditions`.

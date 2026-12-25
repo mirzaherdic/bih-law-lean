@@ -1,0 +1,67 @@
+{
+  "id": "BIH-2492",
+  "status": "candidate",
+  "found_in": "MH-1854",
+  "found_at": "2026-12-25",
+  "title": "Short-term debt of Srednjobosanski kanton for a cash-flow deficit: repaid within one year (SBK 2026 budget execution law čl. 42 st. 1) vs in the fiscal year in which it arose (FBiH debt law čl. 10 st. 1; FBiH budgets law čl. 69 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 42 st. 1",
+      "quote": "Kratkoročni dug nastao zaduženjem radi privremenog finansiranja deficita nastalog iz gotovinskog toka otplaćuje se u periodu od jedne godine i ni u jednom periodu tokom fiskalne godine ne može preći 5 % ostvarenih prihoda, bez primitaka, u prethodnoj fiskalnoj godini."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 10 st. 1",
+      "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo, te ni u kom vremenskom periodu tokom te fiskalne godine ne smije preći 15% redovnih prihoda budžeta ostvarenih u prethodnoj fiskalnoj godini."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 69 st. 2",
+      "quote": "Kratkoročni dug nastao radi finansiranja budžetskog deficita proizašlog iz gotovinskog toka mora se otplatiti u fiskalnoj godini u kojoj je zaduženje i nastalo te ni u kom vremenskom periodu u toku te fiskalne godine ne smije preći 15% redovnih prihoda budžeta ostvarenih u prethodnoj fiskalnoj godini."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 71",
+      "quote": "Odredbe čl. od 67. do 70. ovog zakona shodno primjenjuju kantoni, gradovi i općine."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
+      "article": "čl. 57",
+      "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "article": "čl. 105",
+      "quote": "U slučaju da su odredbe drugih zakona i propisa u suprotnosti sa ovim zakonom, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: on 1 October 2026 the canton borrows for a cash-flow deficit, within both ceilings, and repays on 1 June 2027. Čl. 42 st. 1 of the cantonal law gives it one year; both federal laws require repayment by 31 December 2026. The debt law speaks of the debt of the Federation, the cantons, cities and municipalities; čl. 71 of the budgets law applies its čl. 69 to the cantons. The ceilings (5% and 15%) do not clash: the stricter one meets both. Priority: čl. 57 of the cantonal law and čl. 105 of the budgets law point opposite ways; the laws belong to two legal orders, so later and more special do not decide. Main doubt: 'otplaćuje se u periodu od jedne godine' can be read as the longest term, within which the federal rule still applies; it is a permission to use the whole year only if read by itself, and a canton that repays by 31 December meets both. If 'jedne godine' means the fiscal year, nothing collides."
+}
