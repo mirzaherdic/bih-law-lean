@@ -4,7 +4,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 
 ## Zakon o obligacionim odnosima (MH-1994, MH-2009)
 
-`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010, `norms_partial`), not yet for čl. 262-1109.
+`corpus/fbih/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles listed in `meta.json` `excerpt`; norms extracted for čl. 16-261 (MH-2010) and 262-453 (MH-2026, `norms_partial`), not yet for čl. 454-1109.
 
 - **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body; the texts used in BiH are ijekavian ('hartija od vrijednosti'). Quotes are
   ekavian: say so in a finding, and do not certify one that turns on a single word without the gazette.
@@ -20,6 +20,11 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Reading the norms** (MH-2010): a norm that refers to a left-out article keeps only what the ingested text says: čl. 96 applies the rules on
   the commercial power of attorney, which stand in the missing čl. 95. Čl. 42 st. 5 says 'iz prethodnog stava' but names both the order of st. 4 and an offer ('ponuda'), which st. 3 deals with.
   Čl. 23 and 25 keep the federal words ('savezni zakon', 'ugovori u privredi').
+- **Reading čl. 262-453** (MH-2026): kept as printed, to be checked in the gazette before a finding relies on them: čl. 359 'lične osobine koje od ugovornih strana' (read as 'neke od'), čl. 390 st. 2
+  'uputio dužniku da svoje prijavljeno potraživanje ostvaruje' (a claim is the creditor's), čl. 326 st. 3 'u donjci'. Čl. 321 st. 1 'o svom trošku' does not say clearly whether the
+  payer or the creditor bears the expense of the receipt. Čl. 437 st. 3 (29/03) calls the assignee 'primalac', the rest of the law 'prijemnik'.
+- **Limitation without its general period**: čl. 371 is missing, so no norm gives the general period. Čl. 376 st. 1 and 2 (three and five years for damage), 377, 379 (ten years) are there.
+- **Default interest**: čl. 277 is missing; čl. 278 and 279 presuppose the interest but say neither when it is owed nor at what rate. Čl. 289, 319, 395, 396, 399 and 452 are missing too: no norm stands for them.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

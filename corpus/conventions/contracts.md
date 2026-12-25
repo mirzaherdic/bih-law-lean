@@ -25,3 +25,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   određeno') are always a condition ('unless …'); compare a special law with such a norm only after reading it. A rule without these words has no such condition.
 - Value keys of obligations laws (MH-2010), besides `deadline_*` with `deadline_from`: `age_years_min` / `age_years_below` (an age completed / not yet completed), `deadline_working_days`,
   `multiple` (the earnest money returned twofold), `interval_months`, `count_witnesses`. The end of a right after a period is a `definition` with the period as `deadline_*`.
+- Effects, end and change of obligations (MH-2026, čl. 262-453) adds these addressees: `assignor (ustupilac)` / `assignee (prijemnik)` of a claim and `debtor of the assigned claim`,
+  `new debtor (preuzimalac)` / `former debtor`, `surety (jemac)`, `person fulfilling (ispunilac)` (who fulfils another's obligation), `joint and several debtor (solidarni dužnik)` /
+  `joint and several creditor (solidarni poverilac)`, `parties` (both sides, where the act names none).
+- Limitation (MH-2026): 'zastareva za N godina' is a `definition` with the claim as addressee, the period as `deadline_*` and its start as `deadline_from` (left out where the paragraph names none:
+  čl. 361 st. 1 then gives it). One paragraph with two periods (life and other insurance, čl. 380) gives one norm for each. Suspension, interruption and running anew are `definition`s of `limitation (zastarevanje)`.
+  A ban on changing limitation by contract is a `prohibition` of the parties, 'sud se ne može obazirati' one of the court.
+- Refs (MH-2026): `refs` also names the article a rule points to by its subject ('pravila koja važe za uračunavanje ispunjenja', čl. 343: čl. 312, 313), where only one place of the act fits.

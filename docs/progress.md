@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2026 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 262 to 453 (effects and end of obligations, limitation, kinds of obligations, assignment): 427 norms on 183 articles, 923 in the act, no unread unit in the general part; conventions and notes; filed the norms of the laws on bills, cheques and the securities market and two candidate searches
 - 2026-12-25 · MH-2054 · Kanton Sarajevo: Constitution (1/96 with Amendments I to LVII applied, 67 articles) and law on the Government (official consolidated text 36/14 with correction 37/14, 38 articles) ingested; no linter entry; extraction and candidate search filed (MH-2063, MH-2064)
 - 2026-12-25 · MH-2022 · Norms of the FBiH Zakon o parničnom postupku, part 3 (čl. 236–356: revision, reopening, security measures, parties and proxies, time limits, submissions, delivery): 478 norms, 1189 in all; every paragraph and list item linked; oddities noted for the search (MH-2024)
 - 2026-12-25 · MH-2066 · Norms of the FBiH Zakon o mjenici (424 norms, 113 articles) and Zakon o čeku (132 norms, 32 articles): every paragraph and list item linked or reviewed; conventions for bills and cheques in corpus/conventions/contracts.md, reading notes in corpus/notes/fbih--obligations.md; candidates are searched in MH-2069
