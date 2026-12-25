@@ -144,6 +144,7 @@ Acts: `state/zakon-o-drzavljanstvu-bosne-i-hercegovine`, `state/pravilnik-o-izda
 - **Two doubts of MH-1056** (for MH-1414). BIH-1936: čl. 28 st. 2 tač. a gives a child of parents with different entity citizenships that of the
   entity of birth; agreement counts only for a birth abroad (tač. b). BIH-1942: the rulebook's čl. 5 st. 1 frees stateless persons, refugees and
   returned emigrants from the guarantee; the law's čl. 12 and 13 st. 1 do not list čl. 9 st. 1 tač. l among the conditions they are freed from.
+- **Searched in MH-1414** (`documentation/leads/mh-1414-state-citizenship-law.md`): 23 candidates, BIH-2317 to 2339; the two doubts above are settled there, and the leads below decided.
 - **Leads, not findings** (read at extraction, not searched):
   - law: čl. 27 (loss of the entity citizenship ends that of BiH) with čl. 17 (nobody may become stateless); čl. 19 st. 3 (renunciation takes effect
     when the ruling is sent by post) with čl. 24 st. 1 (when it is served); čl. 22 st. 2 (no consent of a child over 14 on the adopter's request) with

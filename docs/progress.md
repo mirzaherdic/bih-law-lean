@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1414 · State law on citizenship of BiH (22/16) and guarantee rulebook (7/14) searched within themselves and against the FBiH citizenship law and rulebook: 23 candidates (BIH-2317 to 2339); the doubts of BIH-1936 and 1942 settled (MH-1401, MH-1402)
 - 2026-12-25 · MH-1413 · Laws on administrative fees of the FBiH and Zapadnohercegovački kanton searched against the procedure, Tax Administration and misdemeanour laws; 3 candidates (BIH-2314 to 2316), the MH-1395 leads settled; certify batch MH-1756; discovery endpoint 'iznosi više od' read as above
 - 2026-12-25 · MH-1416 · Cross-check: BIH-1502 to BIH-1506 certified (Zapadnohercegovački kanton law on inspections against the FBiH law on inspections and the ZUP)
 - 2026-12-25 · MH-1407 · Municipal budgets in the cantonal laws on local self-government: BIH-1958, 1959, 1966 (arbitration body) and BIH-1962, 1963 (who decides on temporary financing, since 7/25) proved; BIH-1960, 1961 rejected with theorems (budget laws čl. 105 and čl. 102 prevail)

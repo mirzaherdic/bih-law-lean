@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2326",
+  "title": "Release of a citizen prosecuted under the criminal code of Republika Srpska: allowed (FBiH Zakon o državljanstvu čl. 20 tač. b counts only proceedings under the FBiH and BiH codes) vs excluded by any proceedings prosecuted ex officio (Zakon o državljanstvu BiH čl. 21 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 20 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "da protiv tog lica nije pokrenut krivični postupak zbog učinjenog krivičnog djela u skladu s Krivičnim zakonom Federacije i Krivičnim zakonom Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 21 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "da se protiv njega ne vodi krivični postupak zbog učinjenog krivičnog djela koje se goni po službenoj dužnosti"
+    }
+  ],
+  "explanation": "A citizen of the Federation living in Sarajevo is on trial in Banja Luka for robbery under the criminal code of Republika Srpska. He applies for release and has a guarantee of German citizenship. The FBiH law asks only that no proceedings run under the codes of the Federation and of BiH, so he meets its conditions and release may be granted. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for the code of the Brčko Distrikt, and for one sentenced outside the Federation who has not served the sentence. Doubts: (1) release may be granted, not must, so the Federal Ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25"
+}

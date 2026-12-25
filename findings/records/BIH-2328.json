@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2328",
+  "title": "Citizen of the Federation living in Republika Srpska or the Brčko Distrikt who has acquired a foreign citizenship: release only for residents of the Federation (FBiH Zakon o državljanstvu čl. 20) vs for anyone living in BiH (Zakon o državljanstvu BiH čl. 21)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljaninu Federacije koji živi na teritoriji Federacije može biti odobren otpust iz državljanstva Federacije na osnovu zahtjeva za otpust i koji ispunjava sljedeće uvjete"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 69 st. 2",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "Federalno ministarstvo donosi rješenje kojim zahtjev može biti uvažen ili odbijen, što zavisi od utvrđenog činjeničnog stanja i ispunjenja uvjeta utvrđenih u članu 20. ili članu 21."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 21",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Otpust iz državljanstva BiH može biti odobren na osnovu zahtjeva lica koje živi na teritoriji Bosne i Hercegovine, koje ispunjava slijedeće uslove"
+    }
+  ],
+  "explanation": "A citizen of the Federation living in Brčko has acquired Croatian citizenship and asks for release. The state law allows release to whoever lives in BiH and has the authorities of the entity decide (čl. 31 st. 2). The FBiH law allows it only to one who lives in the territory of the Federation, and the rulebook has the request refused when the conditions of čl. 20 are not met. She cannot renounce either: that is for those living abroad (čl. 18 st. 1, state law čl. 19 st. 1). This is the state law's answer to the gap recorded as BIH-1955. Doubts: (1) the other entity might be thought competent for its residents, but it would then end a citizenship of the Federation, and Brčko has no such authority (state law čl. 31); the RS law is not in the corpus; (2) 'može biti odobren' gives no right to release. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16, the rulebook 85/16 with 38/22 and 26/25. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25"
+}

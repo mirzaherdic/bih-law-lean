@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2332",
+  "title": "Child of parents who are citizens of Republika Srpska: acquires citizenship of the Federation if they agree (FBiH Zakon o državljanstvu čl. 6 st. 2 and 3, čl. 26) vs the citizenship of the parents' entity (Zakon o državljanstvu BiH čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 6 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Državljanstvo Federacije stiče dijete rođeno na teritoriji Federacije nakon stupanja na snagu Ustava Bosne i Hercegovine čiji roditelji u vrijeme rođenja djeteta imaju državljanstvo Bosne i Hercegovine i Republike Srpske"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "stiče državljanstvo Federacije na zahtjev roditelja koji ima državljanstvo Republike Srpske i prebivalište u Federaciji."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 26 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "Dijete rođeno u inozemstvu, čiji roditelji u trenutku rođenja djeteta imaju državljanstvo Republike Srpske i prebivalište na teritoriji Federacije, stiče državljanstvo Federacije ukoliko su roditelji djeteta sa tim saglasni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH."
+    }
+  ],
+  "explanation": "A child is born in Sarajevo to two citizens of Republika Srpska who live there and declare that they want it to be a citizen of the Federation. The FBiH law gives it that citizenship from birth (čl. 29 st. 1). The state law gives a child who acquires citizenship of BiH by descent the citizenship of its parents' entity; both are of Republika Srpska, so it is a citizen of Republika Srpska. An agreement of the parents counts only where they are of different entities and the birth was abroad (st. 2 tač. b). The registrar must enter one or the other. Doubts: (1) the state law lets a person change the entity citizenship after moving (čl. 29), which could reach the same end by another way, but the FBiH law gives the citizenship at birth, not by change; (2) nothing says outright that a person cannot hold both entity citizenships, but the state law speaks throughout of one (čl. 25, 27 to 30). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25"
+}

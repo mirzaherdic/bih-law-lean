@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2339",
+  "title": "Certificate of citizenship for a person in the Federal Ministry's records entered only in a register of Brčko: issued by the Federal Ministry (FBiH Zakon o matičnim knjigama čl. 63 st. 6) vs by the body keeping the register (Zakon o državljanstvu BiH čl. 39 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)",
+      "article": "čl. 63 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "uvjerenje o državljanstvu Federacije za lica o kojima evidencije, prema Zakonu o državljanstvu Federacije, vodi Federalno ministarstvo izdaje to ministarstvo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 39 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Uvjerenje o državljanstvu BiH i državljanstvu entiteta izdaje organ koji vodi matičnu knjigu rođenih, odnosno knjigu državljana."
+    }
+  ],
+  "explanation": "A woman living in Brčko chose the citizenship of the Federation (FBiH citizenship law čl. 28). The Federal Ministry decided and keeps her in its records (čl. 41, 33 tač. b); the entry is in a register in Brčko (rulebook 85/16 čl. 67 st. 2). For her certificate of citizenship of the Federation the registers law names the Federal Ministry, the state law the body that keeps the register, with the entity ministry stepping in only after an unfounded refusal (čl. 39 st. 3). Each can send her to the other. For persons entered in a register of the Federation the later FBiH citizenship law čl. 43 already names the registry (BIH-1954, MH-1406); it does not reach registers outside the Federation. Doubts: (1) the state law speaks of one certificate of both citizenships, the registers law of that of the Federation alone, and two certificates might stand side by side; (2) which register of Brčko holds the entry depends on the law of the Distrikt, which is not in the corpus. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the registers law 37/12 with 80/14. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "BIH-2338",
+  "title": "Child born in the Brčko Distrikt of parents with different entity citizenships who live elsewhere: no rule on its entity citizenship (Zakon o državljanstvu BiH čl. 28 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 25",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Za lica koja imaju državljanstvo BiH u skladu sa čl. 6., 7. i 8. smatra se da već imaju državljanstvo jednog od entiteta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 2 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "steći državljanstvo entiteta u kojem je rođeno"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "ako je rođeno u inostranstvu, dijete će"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Dijete koje stiče državljanstvo BiH prema članu 7. stiče državljanstvo entiteta u kojem je rođeno ili nađeno."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Državljanin Bosne i Hercegovine koji ima prijavljeno prebivalište u Brčko Distriktu Bosne i Hercegovine, a koji nema izjavljeno entitetsko državljanstvo, ima pravo da izabere svoje entitetsko državljanstvo."
+    }
+  ],
+  "explanation": "A family lives in Orašje; the father is a citizen of the Federation, the mother of Republika Srpska. Their child is born in the hospital in Brčko. Čl. 28 st. 2 gives it the citizenship of the entity where it was born, or, for a birth abroad, that agreed by the parents. The Distrikt is neither one entity nor abroad. The choice of čl. 30 is only for those who reside in the Distrikt. Čl. 25 deems the child to have the citizenship of an entity, and no article says which. The same holds for a child of unknown parents found in the Distrikt (st. 3) unless it resides there. Doubts: (1) the Distrikt is held by both entities together, so it may be read as territory of either, which still does not say which citizenship; (2) the parents may settle it by later acts of the entity bodies; (3) the RS law and any rule of the Distrikt on citizenship are not in the corpus. BIH-1957 concerned the FBiH law and a foreign second parent, a case čl. 28 st. 1 answers. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25",
+  "defect": {
+    "domain": "which entity citizenship a person has who is a citizen of BiH by descent, birth or adoption",
+    "domain_norm": 1,
+    "situation": "a child born in the Brčko Distrikt, one parent a citizen of the Federation, the other of Republika Srpska, the family resident outside the Distrikt",
+    "searched": [
+      "state Zakon o državljanstvu čl. 1 to 50 (all); on entity citizenship čl. 2, 25 to 30, 42",
+      "FBiH Zakon o državljanstvu čl. 5 to 7, 26 to 28 (all of it read): čl. 5 st. 1 tač. e and f cover births abroad and in the Federation",
+      "FBiH citizenship rulebook 85/16 (all)",
+      "not read: the RS citizenship law and any rule of the Brčko Distrikt, which are not in the corpus"
+    ],
+    "not_discretion": "entity citizenship by descent follows from the law on fixed facts (parents, place of birth); no body is given a power to choose it, and the choice of čl. 30 needs residence in the Distrikt"
+  }
+}

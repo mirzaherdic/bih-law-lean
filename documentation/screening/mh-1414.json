@@ -1,0 +1,302 @@
+{
+ "issue": "MH-1414",
+ "kind": "sweep",
+ "title": "State law on citizenship of BiH (22/16) and guarantee rulebook (7/14): within themselves and against the FBiH citizenship law and rulebook",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+   "fingerprint": "0b3c399b8877c095136d1de62e47986ef0f44fca4c10688336b5cd5dbefff703",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "dd0c74714e1285a91a5f2a265d85530e57960e2a2b0805f36af0fd738164a9dd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+   "fingerprint": "72f2cc55ccd3365081502ea5701fd6c0b151e44c08aa05293e807b365597a279",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+   "fingerprint": "c2e2b04d3e74432b91071bcecce3e8f0a4f832925658f425441c7e5ec9318697",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "The two state acts read whole, within themselves and against each other; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2317",
+     "BIH-2318",
+     "BIH-2319",
+     "BIH-2320",
+     "BIH-2322"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)",
+     "FBiH citizenship law čl. 1–51 (all)",
+     "FBiH citizenship rulebook čl. 1–86 (all, without the printed forms)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "State against FBiH acts. Also read: the state instruction 30/16 (whole), the FBiH registers law čl. 22 and 63, and the citizenship provisions of the state laws on aliens, asylum, residence, personal number, travel documents and identity cards (by search, not whole). The RS citizenship law, the treaties and the rules of the Brčko Distrikt are not in the corpus.",
+    "findings": [
+     "BIH-2323",
+     "BIH-2324",
+     "BIH-2325",
+     "BIH-2326",
+     "BIH-2327",
+     "BIH-2328",
+     "BIH-2329",
+     "BIH-2330",
+     "BIH-2331",
+     "BIH-2332",
+     "BIH-2333",
+     "BIH-2334",
+     "BIH-2335",
+     "BIH-2336",
+     "BIH-2337",
+     "BIH-2339"
+    ],
+    "related": [
+     "BIH-1936",
+     "BIH-1942"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "State citizenship law čl. 28, 30 with FBiH citizenship law čl. 5–7, 26"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Entity citizenship by place of birth and the parents' citizenship is a finite case, but across two acts of two legal orders; a schedule takes one act. Read by hand (semantic, gap); no tool searched it."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "Within each state act no two rules give one case different outcomes; triage.py names no finite-case group."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "triage.py names čl. 9 to 12, 14 and 41 of the law. Read by hand: ages, years of residence and marriage and dates are conditions of separate grounds with one outcome; the rulebook has no group.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "State citizenship law čl. 32 st. 2 with FBiH citizenship law čl. 36 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Two months from sending against 60 days from delivery: units are never converted and the days are counted from different events. Read by hand: BIH-2323."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; one cannot hold as printed.",
+    "findings": [
+     "BIH-2321"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and time limit read, among them the 60 days of čl. 34 and rulebook čl. 2 beside the two years of rulebook čl. 4.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: no definition listed in either act, no circle, no term defined twice; čl. 2, 25 and 42 (who is deemed a citizen) read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-drzavljanstvu-bosne-i-hercegovine corpus/state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine corpus/fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "Domains: čl. 1 (acquisition and loss of citizenship of BiH) and čl. 25 (entity citizenship of its citizens).",
+    "findings": [
+     "BIH-2338"
+    ],
+    "related": [
+     "BIH-1955",
+     "BIH-1956",
+     "BIH-1957"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "State citizenship law čl. 41–50",
+     "Guarantee rulebook čl. 7",
+     "FBiH citizenship law čl. 47–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "One consolidated version of the law; the rulebook (2014) and the FBiH acts (2016) govern beside it. The rulebook cites the numbers before the consolidation; mapped with corpus/notes."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "State citizenship law čl. 1–50 (all)",
+     "Guarantee rulebook čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1414-state-citizenship-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **727** (cross-checked: **727**) · Candidates: **807** · Rejected: **523**
+Certified: **727** (cross-checked: **727**) · Candidates: **830** · Rejected: **523**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -13465,6 +13465,36 @@ Who: a cantonal body that has opened the proceeding on a request sent by post wi
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
 
+### BIH-2325 · Citizenship acquired or lost under an international agreement: decided by the Federal Ministry of the Interior (FBiH citizenship rulebook 85/16 čl. 59, čl. 68 st. 1) vs by the Ministry of Civil Affairs (Zakon o državljanstvu BiH čl. 31 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: entity vs state
+
+A citizen of Serbia living in Tuzla applies under the treaty on dual citizenship. The rulebook has the Federal Ministry decide, does not send its decision to the Ministry of Civil Affairs (čl. 59 st. 5) and records him as having acquired the citizenship of BiH and of the Federation by it (čl. 80 st. 1 tač. b). The state law gives every decision on acquiring or losing citizenship of BiH to the Ministry of Civil Affairs except those under the articles it lists; acquisition and loss by international agreement (čl. 5 tač. e, čl. 18 tač. d) are not listed, and čl. 35 st. 1 has that Ministry keep the record of them. The FBiH law čl. 33 tač. a gives these cases to the Federal Ministry only 'ako propisom Bosne i Hercegovine nije drugačije određeno', so for them the law gives way and the rulebook does not. For loss, tač. d of the same article names only renunciation and withdrawal as the state Ministry's. Doubts: (1) the treaties are not in the corpus and may name the body that decides; (2) the federal decision may be read as one on the citizenship of the Federation alone, but whoever has it is a citizen of BiH (state law čl. 2 st. 1). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the rulebook is 85/16 with 38/22 and 26/25; the state law is the official consolidated text 22/16. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 59 st. 1 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > U postupku rješavanja zahtjeva za sticanje državljanstva Federacije prema zahtjevu iz člana 58. stav (1) ovog pravilnika u obzir se uzimaju uvjeti utvrđeni u čl. 8. do 13. i članu 15. Zakona
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 59 st. 2 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > Federalno ministarstvo donosi odgovarajuće rješenje kojim zahtjev može biti uvažen ili odbijen.
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 68 st. 1 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > Federalno ministarstvo je nadležno za rješavanje zahtjeva za prestanak državljanstva Federacije po osnovu otpusta i međunarodnog sporazuma
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 31 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Odluke o sticanju ili prestanku državljanstva BiH donosi Ministarstvo civilnih poslova Bosne i Hercegovine (u daljem tekstu: Ministarstvo), osim odluka iz čl. 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 21., 22. i 42.
+
+### BIH-2332 · Child of parents who are citizens of Republika Srpska: acquires citizenship of the Federation if they agree (FBiH Zakon o državljanstvu čl. 6 st. 2 and 3, čl. 26) vs the citizenship of the parents' entity (Zakon o državljanstvu BiH čl. 28 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: entity vs state
+
+A child is born in Sarajevo to two citizens of Republika Srpska who live there and declare that they want it to be a citizen of the Federation. The FBiH law gives it that citizenship from birth (čl. 29 st. 1). The state law gives a child who acquires citizenship of BiH by descent the citizenship of its parents' entity; both are of Republika Srpska, so it is a citizen of Republika Srpska. An agreement of the parents counts only where they are of different entities and the birth was abroad (st. 2 tač. b). The registrar must enter one or the other. Doubts: (1) the state law lets a person change the entity citizenship after moving (čl. 29), which could reach the same end by another way, but the FBiH law gives the citizenship at birth, not by change; (2) nothing says outright that a person cannot hold both entity citizenships, but the state law speaks throughout of one (čl. 25, 27 to 30). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 6 st. 2 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Državljanstvo Federacije stiče dijete rođeno na teritoriji Federacije nakon stupanja na snagu Ustava Bosne i Hercegovine čiji roditelji u vrijeme rođenja djeteta imaju državljanstvo Bosne i Hercegovine i Republike Srpske
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 6 st. 3 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > stiče državljanstvo Federacije na zahtjev roditelja koji ima državljanstvo Republike Srpske i prebivalište u Federaciji.
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 26 st. 1 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Dijete rođeno u inozemstvu, čiji roditelji u trenutku rođenja djeteta imaju državljanstvo Republike Srpske i prebivalište na teritoriji Federacije, stiče državljanstvo Federacije ukoliko su roditelji djeteta sa tim saglasni.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -21263,6 +21293,233 @@ Who: the body or court that has to punish a person who did not pay a federal adm
 - **Federation of BiH**, Zakon o prekršajima, čl. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > Niko ne može biti kažnjen za prekršaj, niti se prema njemu mogu primijeniti prekršajne sankcije ako radnja koja mu se stavlja na teret prije nego što je bila izvršena nije bila zakonom, ili na zakonu osnovanom propisu određena kao prekršaj i za koju zakonom ili drugom na zakonu osnovanom propisu nije propisana vrsta i visina sankcije za učinitelja.
 
+### BIH-2317 · Stateless persons, refugees and returned emigrants: no guarantee of citizenship (state guarantee rulebook 7/14 čl. 5 st. 1) vs a valid guarantee among the conditions the law does not free them from (Zakon o državljanstvu BiH čl. 9 st. 1 tač. l with čl. 12 and 13)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A recognised refugee who has lived in Sarajevo for six years applies for citizenship without a guarantee. The rulebook says she does not obtain one, and its čl. 3 st. 1 gives her none. The law lists the conditions refugees and stateless persons are freed from (tač. b, c, f, i, j), those for returned emigrants (b, f) and those for persons of special benefit (čl. 15: a, b, f); the guarantee of tač. l is in none of the lists, so without it she does not meet čl. 9, and citizenship acquired without its conditions may be withdrawn (čl. 23 tač. c). The rulebook also frees citizens of states with a dual citizenship treaty, whom tač. f frees from giving up their citizenship and tač. l does not mention. The FBiH pair of the same content (BIH-1942) turns on a reference in the FBiH law to the state regulation; the state law's tač. l has no such reference. Doubts: (1) the guarantee serves only the release from another citizenship (rulebook čl. 4 st. 1), which these persons need not give up, so the condition may be read as following tač. f; (2) čl. 49 has the Ministry specify the issue of the guarantee by a bylaw, which may be read as covering who needs one. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **BiH (state)**, Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine, čl. 5 st. 1 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=)
+  > stranac koji je podnio zahtjev za sticanje državljanstva BiH u smislu odredaba čl. 11a., 12. stav 1. i 13. Zakona, ne pribavlja garanciju
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. l (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da ima važeću garanciju o sticanju državljanstva BiH.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 12 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > bez ispunjavanja uslova iz člana 9. stav (1) tač. b), c), f), i) i j)
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 13 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > bez ispunjavanja uslova iz člana 9. stav (1), tač. b) i f).
+
+### BIH-2318 · Minor child of a person who acquired citizenship: procedure discontinued without proof that the foreign citizenship ended (state guarantee rulebook 7/14 čl. 2 st. 3, čl. 3) vs a right to citizenship on residence alone (Zakon o državljanstvu BiH čl. 11 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A Turkish woman has become a citizen of BiH; her ten-year-old son, a citizen of Turkey, has permanent residence in Zenica. The law gives him a right to citizenship on two facts, a parent who acquired it and a permit to stay; unlike čl. 9 and 10 it does not ask him to give up his citizenship. The rulebook treats him like the applicants of čl. 9: his submission must hold a request for the guarantee or for exemption from it, the guarantee is given on the terms that he gives up his citizenship, and if he shows no proof of its end in two years the procedure is discontinued. The body must grant under the one and discontinue under the other. Doubts: (1) čl. 11 calls the acquisition 'naturalizacijom', which may bring in the general conditions of čl. 9; but čl. 12 to 15 say so expressly where they rely on čl. 9, and čl. 11 does not; (2) čl. 3 st. 1 gives the guarantee 'na njegov zahtjev', so a child might apply without one; st. 2 says what the submission holds. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **BiH (state)**, Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine, čl. 2 st. 3 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=)
+  > ne dostavi dokaz o prestanku stranog državljanstva u roku važenja garancije postupak se obustavlja, osim u slučaju iz člana 5. stav 2. Pravilnika.
+- **BiH (state)**, Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine, čl. 3 st. 1 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=)
+  > u smislu odredaba čl. 9., 10., 11., 12. stav 2. i 12a. Zakona, ako ispuni Zakonom propisane uvjete, može se na njegov zahtjev izdati garancija da će steći državljanstvo BiH, ako se odrekne stranog državljanstva
+- **BiH (state)**, Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine, čl. 3 st. 2 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=)
+  > Podnesak iz stava 1. ovog člana sadrži dva zahtjeva: zahtjev za sticanje državljanstva i zahtjev za izdavanje garancije, odnosno za oslobađanje od pribavljanja iste.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 11 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Dijete mlađe od 18 godina čiji je jedan roditelj stekao državljanstvo BiH ima pravo da dobije državljanstvo BiH naturalizacijom ako ono ima odobren privremeni ili stalni boravak na teritoriji Bosne i Hercegovine.
+
+### BIH-2319 · Citizen with only a guarantee of a foreign citizenship: may renounce or be released (Zakon o državljanstvu BiH čl. 19 st. 1, čl. 21 tač. d) vs citizenship cannot be lost if the person is left without one (čl. 17)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A man living in Vienna has a written guarantee that he will get Austrian citizenship once he gives up his own. Čl. 19 st. 1 gives him the right to renounce, čl. 21 tač. d allows release on the same ground for those living in BiH. Citizenship ends when the ruling reaches him (čl. 19 st. 3, 24); until Austria grants its own he has none. Čl. 17 forbids a loss that leaves a person without citizenship, and its only exception is fraud (čl. 23 tač. a). The FBiH law repeats the three rules (BIH-1953); this is the state law's own pair, and the one the Ministry of Civil Affairs applies, as it decides on renunciation (čl. 31 st. 1). Doubts: (1) čl. 19 and 21 may be read as special rules which treat a guarantee as enough, with the annulment of čl. 20 as the remedy when it fails; but čl. 17 names its exception and leaves them out, and čl. 20 covers renunciation only; (2) 'ostalo bez državljanstva' may mean lasting statelessness. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 19 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > ili mu je zagarantirano sticanje državljanstva druge države, ima pravo da se odrekne državljanstva BiH.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 21 tač. d (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da je stekao ili mu je garantirano državljanstvo druge države
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 17 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Državljanstvo BiH se ne može izgubiti ako bi lice koje je u pitanju time ostalo bez državljanstva (apatrid), osim u slučaju utvrđenim članom 23. tačka a).
+
+### BIH-2320 · Release from citizenship: citizenship of BiH ends on the day the ruling is served (Zakon o državljanstvu BiH čl. 24 st. 1) vs the entity's decision enters into force two months after it is sent to the Ministry (čl. 32 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+An entity ministry releases a woman from citizenship under čl. 21, serves the ruling on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 24 st. 1 her citizenship ended on 1 March; by čl. 32 st. 2 the decision has no force until 10 May, and the Ministry may still send it back. In April one rule makes her a foreigner, the other a citizen entitled to a passport. The FBiH law has the same pair (BIH-1952); this one binds the bodies of both entities. Doubts: (1) nothing collides if the ruling is served only once it is in force, but no article orders that; (2) čl. 32 may be read as special for decisions of the entities, but čl. 24 names release, which only the entities decide (čl. 31 st. 2). Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 24 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Državljanstvo BiH prestaje otpustom, odricanjem ili oduzimanjem, danom dostavljanja rješenja o prestanku državljanstva BiH licu na koje se ono odnosi.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 32 st. 2 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu, ukoliko Ministarstvo ne odredi da nisu ispunjeni uslovi iz čl. 9., 10., 11., 12., 13., 14., 21. i 22.
+
+### BIH-2321 · Naturalisation: no expulsion or removal imposed 'and that this decision is still in force' (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d)
+
+Severity: medium · Kind: dead rule · Scope: intra act
+
+A foreigner who was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions to be met ('ako ispunjava slijedeće uslove'), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody meets tač. d. What was meant is that no such measure is in force. The FBiH law has the same words in čl. 8 st. 1 tač. d (BIH-1950). Doubts: (1) a court or the authority would read the point as it was meant, since the literal text empties čl. 9; (2) 'ova odluka' has no other decision in the point to refer to. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- Condition no situation meets: i da je ova odluka još uvijek na snazi
+- in: Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. d
+- Why: the point asks at once that no measure was imposed and that the decision imposing it is still in force; a decision that was never made cannot be in force
+
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. d (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da mu nije izrečena mjera sigurnosti protjerivanja stranaca iz zemlje ili zaštitna mjera udaljivanja stranaca sa teritorije Bosne i Hercegovine od strane organa čiji je legalitet uspostavljen Ustavom i da je ova odluka još uvijek na snazi
+
+### BIH-2322 · Naturalised person who does not send the information asked for in the review: citizenship may be withdrawn (Zakon o državljanstvu BiH čl. 44 st. 3) vs it cannot be lost if the person becomes stateless (čl. 17)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A man naturalised in 1994 gave up his earlier citizenship and has no other. The Ministry reviews his status and asks for information; he does not answer in time. Čl. 44 st. 3 lets the Ministry withdraw his citizenship for that alone. Čl. 17 forbids a loss that leaves a person stateless and excepts only fraud under čl. 23 tač. a. St. 4 of čl. 44 opens with the condition that the person does not become stateless; st. 3 has none. Doubts: (1) čl. 44 may be read as a special and later rule for persons naturalised from 1992 to 2006, but neither rule's cases lie within the other's, and čl. 17 names its only exception; (2) st. 3 may be read with the condition of st. 4, which would remove the clash. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 44 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Ako se lice o kome se radi ne povinuje zahtjevu za dostavom informacija iz stava (2), Ministarstvo mu može oduzeti državljanstvo BiH.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 17 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Državljanstvo BiH se ne može izgubiti ako bi lice koje je u pitanju time ostalo bez državljanstva (apatrid), osim u slučaju utvrđenim članom 23. tačka a).
+
+### BIH-2324 · Renunciation by a citizen living abroad: citizenship of the Federation ends when the ruling is handed over (FBiH Zakon o državljanstvu čl. 18 st. 4, čl. 25 st. 1) vs citizenship of BiH, and with it that of the entity, ends when the mission posts the ruling (Zakon o državljanstvu BiH čl. 19 st. 3, čl. 27)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+The embassy in Vienna posts the ruling on renunciation on 1 March; the woman receives it on 9 March. By the state law she stopped being a citizen of BiH, and so of the Federation, on 1 March. By the FBiH law she was a citizen of the Federation until 9 March. A child born to her on 5 March is born to a citizen under the one and to a foreigner under the other. The FBiH law itself has the two citizenships end together (čl. 2 st. 3). Doubts: (1) renunciation is decided by the Ministry of Civil Affairs alone (state law čl. 31 st. 1, FBiH law čl. 33 tač. d), so čl. 18 st. 4 may be read as only echoing the state rule; (2) the state law's own čl. 24 st. 1 also speaks of service, but čl. 19 st. 3 is the narrower rule for renunciation. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 18 st. 4 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > državljanstvo Federacije prestaje licu kada nadležni organ utvrdi da su ispunjeni potrebni uvjeti iz st. (1) i (2) ovog člana i stranci uruči rješenje o prestanku državljanstva Federacije.
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 25 st. 1 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Državljanstvo Federacije prestaje danom uručenja (dostave) rješenja o prestanku državljanstva Federacije licu na koje se rješenje odnosi.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 19 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > ili kad joj ga nadležno diplomatsko-konzularno predstavništvo Bosne i Hercegovine u inostranstvu uputi poštom.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 27 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Lice koje izgubi državljanstvo BiH istovremeno gubi i državljanstvo entiteta.
+
+### BIH-2326 · Release of a citizen prosecuted under the criminal code of Republika Srpska: allowed (FBiH Zakon o državljanstvu čl. 20 tač. b counts only proceedings under the FBiH and BiH codes) vs excluded by any proceedings prosecuted ex officio (Zakon o državljanstvu BiH čl. 21 tač. b)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A citizen of the Federation living in Sarajevo is on trial in Banja Luka for robbery under the criminal code of Republika Srpska. He applies for release and has a guarantee of German citizenship. The FBiH law asks only that no proceedings run under the codes of the Federation and of BiH, so he meets its conditions and release may be granted. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for the code of the Brčko Distrikt, and for one sentenced outside the Federation who has not served the sentence. Doubts: (1) release may be granted, not must, so the Federal Ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 20 tač. b (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > da protiv tog lica nije pokrenut krivični postupak zbog učinjenog krivičnog djela u skladu s Krivičnim zakonom Federacije i Krivičnim zakonom Bosne i Hercegovine
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 21 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da se protiv njega ne vodi krivični postupak zbog učinjenog krivičnog djela koje se goni po službenoj dužnosti
+
+### BIH-2328 · Citizen of the Federation living in Republika Srpska or the Brčko Distrikt who has acquired a foreign citizenship: release only for residents of the Federation (FBiH Zakon o državljanstvu čl. 20) vs for anyone living in BiH (Zakon o državljanstvu BiH čl. 21)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A citizen of the Federation living in Brčko has acquired Croatian citizenship and asks for release. The state law allows release to whoever lives in BiH and has the authorities of the entity decide (čl. 31 st. 2). The FBiH law allows it only to one who lives in the territory of the Federation, and the rulebook has the request refused when the conditions of čl. 20 are not met. She cannot renounce either: that is for those living abroad (čl. 18 st. 1, state law čl. 19 st. 1). This is the state law's answer to the gap recorded as BIH-1955. Doubts: (1) the other entity might be thought competent for its residents, but it would then end a citizenship of the Federation, and Brčko has no such authority (state law čl. 31); the RS law is not in the corpus; (2) 'može biti odobren' gives no right to release. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16, the rulebook 85/16 with 38/22 and 26/25. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 20 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Državljaninu Federacije koji živi na teritoriji Federacije može biti odobren otpust iz državljanstva Federacije na osnovu zahtjeva za otpust i koji ispunjava sljedeće uvjete
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 69 st. 2 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > Federalno ministarstvo donosi rješenje kojim zahtjev može biti uvažen ili odbijen, što zavisi od utvrđenog činjeničnog stanja i ispunjenja uvjeta utvrđenih u članu 20. ili članu 21.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 21 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Otpust iz državljanstva BiH može biti odobren na osnovu zahtjeva lica koje živi na teritoriji Bosne i Hercegovine, koje ispunjava slijedeće uslove
+
+### BIH-2329 · Release of a child whose other parent is a citizen of Republika Srpska and agrees: not among the cases (FBiH Zakon o državljanstvu čl. 21 st. 1 tač. c, a parent who is a citizen of the Federation) vs citizenship ends (Zakon o državljanstvu BiH čl. 22 st. 1 tač. c, a parent who is a citizen of BiH)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+A father in Mostar was released from citizenship and is now a citizen of Croatia, as is his child, who still has the citizenship of the Federation; the mother is a citizen of Republika Srpska and agrees to the child's release. Under the state law the child's citizenship ends on the father's request. Under the FBiH law the consenting parent must be a citizen of the Federation; the mother is not, and she is neither dead nor a foreigner nor without parental rights (tač. b), so the conditions fail and the request is refused. For renunciation the two laws differ in the same way (čl. 18 st. 2 tač. b; state law čl. 19 st. 2), but there the Ministry of Civil Affairs decides. This is the state law's answer to the gap recorded as BIH-1956. Doubt: the consent of the parent from Republika Srpska might be accepted by reading the FBiH law in line with the state law. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16, the rulebook 85/16 with 38/22 and 26/25. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 21 st. 1 tač. c (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > jednog roditelja koji izvršava roditeljske dužnosti i čije je državljanstvo Federacije prestalo otpustom, a drugi roditelj koji je državljanin Federacije se s tim složi
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 69 st. 2 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > Federalno ministarstvo donosi rješenje kojim zahtjev može biti uvažen ili odbijen, što zavisi od utvrđenog činjeničnog stanja i ispunjenja uvjeta utvrđenih u članu 20. ili članu 21.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 22 st. 1 tač. c (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > jednog roditelja, koji izvršava roditeljske dužnosti i čije državljanstvo BiH je izgubljeno otpustom a drugi roditelj, koji je državljanin Bosne i Hercegovine, se slaže
+
+### BIH-2330 · Foreigner with permanent residence in the Brčko Distrikt: naturalisation in the Federation closed (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. b, čl. 9 tač. c) vs a choice of either entity citizenship (Zakon o državljanstvu BiH čl. 30 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A Chinese trader has had permanent residence in Brčko for five years and applies for citizenship. The state law lets persons from Brčko who are naturalised choose their entity citizenship; he chooses the Federation. Naturalisation is decided by the authorities of an entity (čl. 31 st. 2), so he must apply to the Federal Ministry, and the FBiH law requires permanent residence in the territory of the Federation on the day of filing. He is refused. The way of čl. 28 for residents of Brčko is only for those who already are citizens of BiH. Doubts: (1) he could choose Republika Srpska if its law is open to him, but then the choice is not one; that law is not in the corpus; (2) the Distrikt is held by both entities together and might be read as territory of the Federation, but čl. 28 st. 1 and 5 of the FBiH law set the two apart. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 8 st. 1 tač. b (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > s tim da u momentu podnošenja zahtjeva ima stalni boravak na teritoriji Federacije
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 9 tač. c (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > s tim da u momentu podnošenja zahtjeva ima stalni boravak na teritoriji Federacije
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 30 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Lica sa prebivalištem u Brčko Distriktu Bosne i Hercegovine koja stiču državljanstvo BiH naturalizacijom, biraju svoje entitetsko državljanstvo.
+
+### BIH-2331 · Child of a parent who acquired citizenship otherwise than by naturalisation: no facilitated naturalisation (FBiH Zakon o državljanstvu čl. 10 st. 1 tač. a) vs a right to it (Zakon o državljanstvu BiH čl. 11 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A woman acquired the citizenship of BiH and of the Federation under the treaty with Sweden; her twelve-year-old son has a permit to stay in Sarajevo. The state law gives a right to the child of a parent who acquired citizenship, whatever the ground. The FBiH law asks that the parent acquired it by naturalisation, which it lists as another ground than international agreement (čl. 4 tač. d, e), and the rulebook 85/16 čl. 26 st. 1 tač. c asks for proof of that. The Federal Ministry must refuse the son what the state law gives him a right to. Doubts: (1) the treaties, which are not in the corpus, may provide for children (the rulebook čl. 31 st. 4 says so for the one with Serbia); (2) 'stekao' in the state law may be meant for naturalised parents only, but čl. 5 uses 'stiče' for every ground. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 10 st. 1 tač. a (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > da je jedan roditelj stekao državljanstvo Federacije naturalizacijom
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 11 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Dijete mlađe od 18 godina čiji je jedan roditelj stekao državljanstvo BiH ima pravo da dobije državljanstvo BiH naturalizacijom ako ono ima odobren privremeni ili stalni boravak na teritoriji Bosne i Hercegovine.
+
+### BIH-2333 · Child born in Republika Srpska with one parent a citizen of the Federation and the other a foreigner: citizenship of the Federation only on that parent's request (FBiH Zakon o državljanstvu čl. 5 st. 2) vs by descent without one (Zakon o državljanstvu BiH čl. 28 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+A child is born in Doboj; the mother is a citizen of the Federation, the father of Serbia. The mother files no request. By the state law the child is a citizen of BiH by descent (čl. 6 tač. b) and has the citizenship of the entity of the parent who is a citizen, the Federation, from birth and without any act. By the FBiH law it has it only if the mother asks. Without a request it is a citizen of BiH with no entity citizenship, which the state law excludes (čl. 25). Doubts: (1) 'na zahtjev' may be read as how the citizenship is entered, not as a condition of it; but čl. 5 st. 1 gives the citizenship in its other cases without one, and tač. d words a registration duty differently; (2) in fact a parent will nearly always ask. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 5 st. 2 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > dijete stiče državljanstvo Federacije na zahtjev roditelja koji ima državljanstvo Federacije.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 6 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > čiji je jedan roditelj bio državljanin Bosne i Hercegovine u vrijeme rođenja djeteta i dijete je rođeno na teritoriji Bosne i Hercegovine
+
+### BIH-2335 · Child adopted by one FBiH and one RS adopter: citizenship of the Federation by agreement or on the FBiH adopter's request (FBiH Zakon o državljanstvu čl. 7 st. 2, 3) vs that of the entity of birth, or of residence (Zakon o državljanstvu BiH čl. 28 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+A couple in Banja Luka, the husband a citizen of the Federation, the wife of Republika Srpska, adopt a child born in Ukraine who lives with them. They do not agree on its entity citizenship, and the husband applies to the Federation. By the FBiH law the child, having no residence in the Federation, acquires its citizenship on his request. By the state law it acquires the citizenship of the entity where it resides, Republika Srpska; who applied counts only for a child without residence in BiH. The two also differ for a foreign child born in Republika Srpska whose adopters agree on the Federation: the FBiH law follows the agreement (st. 2), the state law the place of birth (tač. a). Doubt: the numbering of st. 2 of the state law is poor (tač. b repeats 'dijete će'), but its cases are clear. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 7 st. 2 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Ako je jedan od usvojilaca državljanin Republike Srpske a drugi je državljanin Federacije, dijete stiče državljanstvo Federacije ako se o tome saglase oba usvojioca.
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 7 st. 3 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > ukoliko dijete nema prebivalište na teritoriji Federacije, stiče državljanstvo Federacije ako je usvojilac koji je državljanin Federacije podnio zahtjev za sticanje državljanstva Federacije.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 2 tač. a (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > steći državljanstvo entiteta u kojem je rođeno
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 2 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > u slučaju sticanja potpunim usvajanjem, državljanstvo entiteta u kojem ima prebivalište u Bosni i Hercegovini
+
+### BIH-2336 · Resident of the Brčko Distrikt who has already changed entity citizenship once: no second change (FBiH Zakon o državljanstvu čl. 28 st. 4) vs a change on request without limit (Zakon o državljanstvu BiH čl. 30 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+A man living in Brčko chose the citizenship of the Federation, later changed it to that of Republika Srpska, and now wants the Federation's back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The FBiH law allows it once on the basis of residence in Brčko and so refuses him. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to the Federation and change there under čl. 27. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 28 st. 4 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Pravo državljanina Bosne i Hercegovine na sticanje, odnosno promjenu entitetskog državljanstva iz st. (1), (2) i (3) ovog člana može se ostvariti samo jednom na osnovu prebivališta u Brčko Distriktu BiH.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 30 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo.
+
+### BIH-2337 · Citizenship entered in the birth register after the first entry is closed: only on a final decision (FBiH Zakon o državljanstvu čl. 39 st. 2) vs without a separate decision (Zakon o državljanstvu BiH čl. 39 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+A woman born in Zenica in 2001 to two citizens of the Federation finds that her citizenship was never entered. The registrar establishes that she meets the conditions of descent. The state law has the citizenship entered then, without a separate decision, whenever that is. The FBiH law does the same only as part of the first entry; later the registrar needs a decision that has become final, and is fined for entering without one (čl. 46 st. 1 tač. a). Doubts: (1) the state law itself speaks of decisions under čl. 6 to 8 (čl. 31 st. 2, čl. 32 st. 2), so 'bez posebne odluke' may only say that none is needed, not that none may be asked for; (2) it may have only the first entry in mind, but it does not say so. Persons whose citizenship dates from before 1998 fall under the state instruction 30/16, which asks for a decision. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 39 st. 2 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Kada se državljanstvo Federacije iz stava (1) ovog člana upisuje u matičnu knjigu rođenih poslije zaključenog osnovnog upisa u toj knjizi, taj upis se vrši na osnovu pravomoćnog rješenja nadležnog organa o naknadnom upisu.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 39 st. 2 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Državljanstvo se upisuje u matičnu knjigu rođenih bez posebne odluke kada se utvrdi da to lice ispunjava uslove sticanja prema čl. 6., 7. i 8.
+
+### BIH-2338 · Child born in the Brčko Distrikt of parents with different entity citizenships who live elsewhere: no rule on its entity citizenship (Zakon o državljanstvu BiH čl. 28 st. 2)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+A family lives in Orašje; the father is a citizen of the Federation, the mother of Republika Srpska. Their child is born in the hospital in Brčko. Čl. 28 st. 2 gives it the citizenship of the entity where it was born, or, for a birth abroad, that agreed by the parents. The Distrikt is neither one entity nor abroad. The choice of čl. 30 is only for those who reside in the Distrikt. Čl. 25 deems the child to have the citizenship of an entity, and no article says which. The same holds for a child of unknown parents found in the Distrikt (st. 3) unless it resides there. Doubts: (1) the Distrikt is held by both entities together, so it may be read as territory of either, which still does not say which citizenship; (2) the parents may settle it by later acts of the entity bodies; (3) the RS law and any rule of the Distrikt on citizenship are not in the corpus. BIH-1957 concerned the FBiH law and a foreign second parent, a case čl. 28 st. 1 answers. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- Intended domain: which entity citizenship a person has who is a citizen of BiH by descent, birth or adoption
+- declared in: Zakon o državljanstvu Bosne i Hercegovine, čl. 25
+- Situation with no applicable outcome: a child born in the Brčko Distrikt, one parent a citizen of the Federation, the other of Republika Srpska, the family resident outside the Distrikt
+- Provisions read: state Zakon o državljanstvu čl. 1 to 50 (all); on entity citizenship čl. 2, 25 to 30, 42; FBiH Zakon o državljanstvu čl. 5 to 7, 26 to 28 (all of it read): čl. 5 st. 1 tač. e and f cover births abroad and in the Federation; FBiH citizenship rulebook 85/16 (all); not read: the RS citizenship law and any rule of the Brčko Distrikt, which are not in the corpus
+- Why not silence or a discretion: entity citizenship by descent follows from the law on fixed facts (parents, place of birth); no body is given a power to choose it, and the choice of čl. 30 needs residence in the Distrikt
+
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 25 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Za lica koja imaju državljanstvo BiH u skladu sa čl. 6., 7. i 8. smatra se da već imaju državljanstvo jednog od entiteta.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 2 tač. a (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > steći državljanstvo entiteta u kojem je rođeno
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 2 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > ako je rođeno u inostranstvu, dijete će
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Dijete koje stiče državljanstvo BiH prema članu 7. stiče državljanstvo entiteta u kojem je rođeno ili nađeno.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 30 st. 2 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Državljanin Bosne i Hercegovine koji ima prijavljeno prebivalište u Brčko Distriktu Bosne i Hercegovine, a koji nema izjavljeno entitetsko državljanstvo, ima pravo da izabere svoje entitetsko državljanstvo.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -25904,6 +26161,50 @@ Who: a cantonal body that conducts an administrative proceeding, and a party exe
   > Službena osoba koja vodi postupak obavezna je pribaviti po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi organ nadležan za rješavanje. Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
+### BIH-2323 · Decisions on naturalisation and release: in force 60 days after delivery to the Ministry of Civil Affairs (FBiH Zakon o državljanstvu čl. 36 st. 1) vs two months after sending (Zakon o državljanstvu BiH čl. 32 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: entity vs state
+
+The Federal Ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the FBiH law it is in force on 30 August, by the state law on 1 September. In between the Federal Ministry must, under the one, put the clause on its entry into force and serve it (rulebook 85/16 čl. 60 st. 1, 2); under the other the Ministry of Civil Affairs can still find that the conditions are not met. Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms also start from different events, sending and delivery, so where the post takes long the federal term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 36 st. 1 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Ta rješenja stupaju na snagu 60 dana nakon što se dostave Ministarstvu civilnih poslova.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 32 st. 2 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu
+
+### BIH-2327 · Release of a citizen who has not fulfilled military obligations: allowed (FBiH Zakon o državljanstvu čl. 20) vs excluded (Zakon o državljanstvu BiH čl. 21 tač. e)
+
+Severity: low · Kind: permission conflict · Scope: entity vs state
+
+Both laws list the conditions of release. The state law has five, the last that the applicant has fulfilled his military obligations; the FBiH law has the first four and leaves that one out, and the rulebook 85/16 čl. 35 asks for no evidence of it. An applicant with an unmet military obligation may be released under the one and not under the other. Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) the FBiH law says at its start that it follows the state law (čl. 1), so the missing condition might be read in. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 20 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > Državljaninu Federacije koji živi na teritoriji Federacije može biti odobren otpust iz državljanstva Federacije na osnovu zahtjeva za otpust i koji ispunjava sljedeće uvjete
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 21 tač. e (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da je ispunio svoje vojne obaveze.
+
+### BIH-2334 · Child born abroad of one FBiH and one RS parent who disagree: the parent who applied to an authority in the Federation decides (FBiH Zakon o državljanstvu čl. 5 st. 1 tač. e) vs the parent who had the child entered at the mission (Zakon o državljanstvu BiH čl. 28 st. 2 tač. b)
+
+Severity: low · Kind: duty conflict · Scope: entity vs state
+
+A child is born in Stuttgart; the father is a citizen of the Federation, the mother of Republika Srpska, and they do not agree. The mother has the child entered at the consulate; the father applies directly to the registry in Tuzla, as čl. 30 st. 3 of the FBiH law allows. By the state law the child is a citizen of Republika Srpska, by the FBiH law of the Federation. Doubts: (1) the case needs two applications; with one, made at the consulate, the two rules agree if the mission counts as the way to the federal registry (rulebook 85/16 čl. 15 st. 1 tač. e names both); (2) a child entered in one register should not be entered again, which makes the case rare. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 5 st. 1 tač. e (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > ako nisu saglasni, da je roditelj koji je podnio prijavu za upis djeteta u matičnu knjigu rođenih nadležnom organu u Federaciji u to vrijeme imao državljanstvo Federacije
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 2 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > u slučaju sticanja porijeklom, državljanstvo entiteta roditelja koji je u diplomatsko-konzularnom predstavništvu Bosne i Hercegovine upisao dijete u matičnu knjigu rođenih
+
+### BIH-2339 · Certificate of citizenship for a person in the Federal Ministry's records entered only in a register of Brčko: issued by the Federal Ministry (FBiH Zakon o matičnim knjigama čl. 63 st. 6) vs by the body keeping the register (Zakon o državljanstvu BiH čl. 39 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: entity vs state
+
+A woman living in Brčko chose the citizenship of the Federation (FBiH citizenship law čl. 28). The Federal Ministry decided and keeps her in its records (čl. 41, 33 tač. b); the entry is in a register in Brčko (rulebook 85/16 čl. 67 st. 2). For her certificate of citizenship of the Federation the registers law names the Federal Ministry, the state law the body that keeps the register, with the entity ministry stepping in only after an unfounded refusal (čl. 39 st. 3). Each can send her to the other. For persons entered in a register of the Federation the later FBiH citizenship law čl. 43 already names the registry (BIH-1954, MH-1406); it does not reach registers outside the Federation. Doubts: (1) the state law speaks of one certificate of both citizenships, the registers law of that of the Federation alone, and two certificates might stand side by side; (2) which register of Brčko holds the entry depends on the law of the Distrikt, which is not in the corpus. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the registers law 37/12 with 80/14. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 63 st. 6 (Službene novine Federacije BiH 37/12, 80/14, 40/19 (presuda Ustavnog suda FBiH U-27/18)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > uvjerenje o državljanstvu Federacije za lica o kojima evidencije, prema Zakonu o državljanstvu Federacije, vodi Federalno ministarstvo izdaje to ministarstvo.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 39 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Uvjerenje o državljanstvu BiH i državljanstvu entiteta izdaje organ koji vodi matičnu knjigu rođenih, odnosno knjigu državljana.
 
 ## Rejected candidates
 

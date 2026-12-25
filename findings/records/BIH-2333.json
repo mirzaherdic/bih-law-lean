@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2333",
+  "title": "Child born in Republika Srpska with one parent a citizen of the Federation and the other a foreigner: citizenship of the Federation only on that parent's request (FBiH Zakon o državljanstvu čl. 5 st. 2) vs by descent without one (Zakon o državljanstvu BiH čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 5 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "dijete stiče državljanstvo Federacije na zahtjev roditelja koji ima državljanstvo Federacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 6 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "čiji je jedan roditelj bio državljanin Bosne i Hercegovine u vrijeme rođenja djeteta i dijete je rođeno na teritoriji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "A child is born in Doboj; the mother is a citizen of the Federation, the father of Serbia. The mother files no request. By the state law the child is a citizen of BiH by descent (čl. 6 tač. b) and has the citizenship of the entity of the parent who is a citizen, the Federation, from birth and without any act. By the FBiH law it has it only if the mother asks. Without a request it is a citizen of BiH with no entity citizenship, which the state law excludes (čl. 25). Doubts: (1) 'na zahtjev' may be read as how the citizenship is entered, not as a condition of it; but čl. 5 st. 1 gives the citizenship in its other cases without one, and tač. d words a registration duty differently; (2) in fact a parent will nearly always ask. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "found_in": "MH-1414",
+  "found_at": "2026-12-25"
+}
