@@ -35,7 +35,8 @@ theorem over_limit (d : Measure) (hd : OneToThreeYears d) : ¬ WithinSixMonths d
 `enacted` is left 0 as in BIH-1768. -/
 def cantonal : Norm Case Measure := mandatoryBan cantonalSource 0 1 OneToThreeYears
 
-/-- The witness in words: an association, a legal person, keeps no records (čl. 58a st. 1 tač. f). TK čl. 58a st. 3 orders the court to ban it from
+/-- The witness in words: an association, a legal person, runs a publicly valid non-formal programme and keeps no records
+(čl. 58a st. 1 tač. f; čl. 15 st. 8 frees only programmes that are not publicly valid from the records). TK čl. 58a st. 3 orders the court to ban it from
 running programmes for at least one year; ZP čl. 32 st. 4 allows at most six months. No measure honours both. -/
 theorem conflict : GenuineConflict cantonal limitWithPermanent :=
   genuine_of_mandatory "Tuzlanski" rfl over_limit

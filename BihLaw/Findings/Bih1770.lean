@@ -15,6 +15,9 @@ question and the readings not taken; the federal provisions are quoted in the mo
 * čl. 16 st. 1: 'Organizator obrazovanja odraslih mogu biti ustanove, organizacije i drugi pravni subjekti, …' St. 2 tač. f also names
   entrepreneurs and craftsmen, who may be natural persons; the federal limit asks for a legal person, and the witness is one.
 
+Čl. 72 ends proceedings begun before 15. 6. 2021 under the earlier law. A `Case` is an offence of the present law's čl. 65, so they are outside it;
+the cross-check module writes čl. 72 as an exception (MH-1582).
+
 The deletion from the Register is an administrative consequence and is not modelled. BIH-0274 is the clash of čl. 65 and 66 within the cantonal
 law; the witness is an offence of čl. 65 st. 1 tač. c, which čl. 66 does not repeat, so that clash does not bear on this one.
 -/

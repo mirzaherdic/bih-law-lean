@@ -96,8 +96,9 @@ def cantonalSource : Source :=
 5/22 entered into force is not recorded in `corpus/`, so `enacted` is left 0; between two legal orders it has no effect. -/
 def cantonal : Norm Case Measure := mandatoryBan cantonalSource 0 1 (· = .permanentBan)
 
-/-- The witness in words: an association, a legal person, runs a retraining programme in four months instead of at least six (čl. 58 st. 1 tač. e
-with čl. 32 st. 3). TK čl. 58 st. 3 orders the court to ban it from running programmes permanently; ZP čl. 32 st. 4 allows a ban of at most six
+/-- The witness in words: a centre for adult education, a legal person, runs a retraining programme in four months instead of at least six (čl. 58
+st. 1 tač. e with čl. 32 st. 3). Retraining is formal education (čl. 15 st. 2 tač. e), which čl. 10 st. 1 leaves to institutions, so an association
+could not be the organiser here (corrected in MH-1582). TK čl. 58 st. 3 orders the court to ban it from running programmes permanently; ZP čl. 32 st. 4 allows a ban of at most six
 months. No ban at all breaches the first, a ban of some months too, and the permanent ban breaches the second. -/
 theorem conflict : GenuineConflict cantonal limitWithPermanent :=
   genuine_of_mandatory "Tuzlanski" rfl fun d (hd : d = .permanentBan) h => by subst hd; exact h
