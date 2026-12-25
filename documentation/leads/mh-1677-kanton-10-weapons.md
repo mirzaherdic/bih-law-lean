@@ -41,3 +41,19 @@ cantons: `mh-1625-weapons-public-order.md`, `mh-1648-weapons-public-order-zp-zzh
 - **The database twice.** Čl. 74 st. (1) and čl. 89 both set one year from entry into force.
 - **Overlapping categories.** Čl. 6 a) 11 (semi-automatic civil weapons resembling automatic ones, except those in points 6 to 8) and b) 9 describe the
   same weapon: banned in A, allowed with an approval in B. Čl. 6 a) 13 puts every firearm not covered elsewhere in A.
+
+## Noticed while extracting the norms (MH-1684)
+
+Not checked as conflicts either.
+
+- **Activities without an approval that no item punishes.** Čl. 54 st. (1) (trade), čl. 54 st. (4) (over the internet) and čl. 59 st. (1) (brokering) have no misdemeanour item for a dealer or broker without the approval, while repair,
+  deactivation and a range without it do (čl. 78 st. (1) u), z), bb)); s) covers only acquiring for sale, k) a buyer without an approval.
+- **Category C stricter than B.** Čl. 9 st. (4) lets hunters and sports shooters of 18 acquire category B firearms; čl. 7 st. (8) allows category C only from 21, without an exception.
+- **May or must.** Čl. 68 st. (4): the owner of a firearm whose trace cannot be taken 'može' deactivate it or hand it over; čl. 75 st. (1) jj) fines whoever does not.
+- **A period the duty does not set.** Čl. 76 st. (1) l) fines not returning the lent weapon 'u propisanom roku'; čl. 40 st. (9) sets none.
+- **Sports competition.** Čl. 34 st. (6) excepts it from the ban on carrying at gatherings; čl. 75 st. (1) p) fines the carrying without the exception.
+- **Leaving home.** Čl. 37 st. (2) allows handing the weapon to an organisation or a dealer; čl. 77 st. (1) f) fines whoever does not hand it to a natural person.
+- **Shooting without a document.** Čl. 66 st. (1) allows only holders of a document to shoot, st. (3) others under supervision; čl. 78 st. (1) cc) fines the range for handing a weapon to anyone without a document.
+- **Tests.** Čl. 34 st. (9) obliges to undergo tests for drugs, medicines and other intoxicants and does not name alcohol, which st. (7) and (8) limit.
+- **Supervision.** Čl. 70 st. (3) binds legal persons and registered natural persons; čl. 75 st. (1) kk) fines any natural person for it.
+- **Old documents of indefinite validity.** Čl. 85 st. (1) keeps earlier documents valid until their period expires; st. (2) makes holders of documents without a period ask for new ones within three months. No item punishes missing it.

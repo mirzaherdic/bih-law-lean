@@ -173,6 +173,22 @@ Acts: `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanj
   first of two paragraphs printed '(2)' is `st. 1`. čl. 44 st. 1 has one norm per kind of building; the items of čl. 56 and 57 are `(item a)`.
 - Leads and the comparison with the FBiH decree: `documentation/leads/mh-1211-accessibility-cantons.md`.
 
+## Zakon o oružju i streljivu (MH-1684)
+
+Acts: `canton-10/zakon-o-oruzju-i-streljivu`
+
+881 norms for all 93 articles (7/26, as published), every paragraph and list item linked, no review record. Conventions: `corpus/conventions/weapons.md`.
+
+- **Citing.** Items with two or three letters have no `tač.` form in norms: they are further norms on the article or paragraph (čl. 3 aa) to nnn), čl. 72, 75 and 78 st. 1 aa) and on), and `action` opens with `item aa):`; `refs`
+  still write `čl. 75 st. 1 tač. aa`. The items printed 'II)', 'nj' and 'III)' in čl. 3 are cited the same way, under the label as printed.
+- **Čl. 6** repeats the labels a) and b) inside category A item 7), so `čl. 6 tač. a` reaches only to that item and `tač. b` is not category B. Category A items 1) to 7) (a) are on `čl. 6 tač. a`, the rest of A and all of B on
+  `čl. 6`, C on `čl. 6 tač. c`; `action` opens with `category B item 4):`.
+- **Čl. 46** has no st. 2. `refs` name the paragraph meant (the heir's ways are st. 6, deregistration st. 9); the number printed is said in `conditions` (čl. 46 st. 7 and 8, čl. 47 st. 2, čl. 77 st. 1 m).
+- **Who decides.** The police station decides on approvals to acquire, documents and seizure; Uprava policije on training, making ammunition, explosives, trade, repair, brokering, deactivation and civilian ranges (čl. 8 st. 1 and 2).
+  Where the text is silent, the norm names the body of čl. 8 with 'the text names no actor'.
+- All offences are misdemeanours; category A has none of its own (čl. 81 speaks of criminal proceedings).
+- **Leads** for MH-1680: `documentation/leads/mh-1677-kanton-10-weapons.md`, "Noticed while extracting the norms".
+
 ## Zakon o lokalnoj samoupravi (MH-1685)
 
 Acts: `canton-10/zakon-o-lokalnoj-samoupravi`

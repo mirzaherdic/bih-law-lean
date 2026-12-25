@@ -100,3 +100,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     kinds; verbs joined in one item ('nabavi, drži i nosi') stay one norm, except in the criminal offence of čl. 65 st. (1) a).
   - Items with two letters ('aa)', 'ab)') are further norms on the paragraph, the item named in `action` ('(tač. aa) …').
   - Value keys beside those above: `pistols_max`, `hunting_weapons_max`, `deadline_days_before`, `age_until`, `retention` and `validity` (words), `in_force_days_after_publication`.
+
+- Kanton 10 weapons law (MH-1684, the Zakon o oružju i streljivu Hercegbosanske županije 7/26; Croatian) follows the TK law (MH-1645) closely and uses its words, with other bodies: `competent police station (nadležna policijska postaja)`
+  does what the TK police department does, `Police Administration (Uprava policije)` decides on approvals for activities, and appeals go to the `Ministry (…)`. Further addressees: `police commissioner (policijski komesar)`,
+  `commission (povjerenstvo prema pravilniku iz čl. 8 st. 6)`, `supervision commission (Povjerenstvo za nadzor)`, `weapons inspector (Inspektor za oružje)`, `organisation managing a hunting ground (…)`, `foreigner (stranac)`,
+  `authorised repairer (person of čl. 57)`, `authorised deactivator (person of čl. 61)`, `holder of the approval for old weapons or of a collector's permit`.
+  - 'Mogu se baviti … koje dobiju odobrenje' (čl. 54, 57, 59, 61, 65) is a `prohibition` of the activity without the approval. A misdemeanour item that joins conducts breaching different provisions has one norm per conduct; the
+    paragraph has a `definition` with the range of the fine.
+  - Further value keys: `alcohol_over_g_kg`, `validity_hours`, `magazine_over_long`, `count_max`, `access_years_max`, `retention` ("permanent"), `validity` ("indefinite").
