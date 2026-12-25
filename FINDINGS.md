@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **883** (cross-checked: **883**) · Candidates: **1044** · Rejected: **604**
+Certified: **883** (cross-checked: **883**) · Candidates: **1047** · Rejected: **604**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26350,6 +26350,36 @@ Found in MH-1641 (documentation/leads/mh-1641-hunting-fishing-veterinary-monumen
 - **Federation of BiH**, Zakon o veterinarstvu, čl. 75 st. 3 (Službene novine Federacije BiH 46/00) [source](https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf)
   > Klanje kopitara i papkara oboljelih od bolesti zbog kojih klanje nije zabranjeno, dopušteno je samo u klaonici, bez obzira da li je njihovo meso namijenjeno javnoj potrošnji ili potrošnji u vlastitom domaćinstvu.
 
+### BIH-2791 · Dismissal of a pregnant employee of the institutions of BiH for an unsatisfactory probation, two negative ratings or a failed exam: allowed by the state labour law (čl. 71 st. 1 f) vs unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1970. Who: an employee of an institution of BiH who has told her employer that she is pregnant, or is on maternity leave, and whose probation was unsatisfactory, who got two negative ratings, or who did not pass the professional exam in time. The labour law lets the employer dismiss her on each of these grounds (čl. 71 st. 1 f). Its čl. 34 forbids only a dismissal because of the pregnancy, so it does not reach them. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires such a notice to be treated as unlawful from the day she tells the employer until the end of the leave, whatever its reason. The Dodatak allows exceptions and names three: misconduct, the undertaking ceasing to operate, the end of a fixed term. None is a poor result at work. The other grounds of čl. 71 st. 1 f are misconduct, or a refusal by the employee, and are left out here. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (3) Priority: the two provisions cross in scope (the law covers all employees and grounds, the Charter all employers and one group), so neither is lex specialis. The Charter is later than the law of 2004, but čl. 71 was replaced whole by 60/10 of 2010, after the Charter. No provision read in this issue ranks such a treaty above a law. ILO Convention 183 čl. 8 st. 1 is not broken by these grounds, as they are unrelated to pregnancy (the employer must prove it).
+
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 71 st. 1 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > f) otkazom ugovora o radu od poslodavca, ako za to postoje opravdani razlozi koji se odnose na radnu sposobnost zaposlenika, njegovo ponašanje na radu i potrebe poslodavca, i to: … • ako zaposlenik ne pokaže odgovarajuće rezultate na probnom radu; • ako zaposlenik dobije dvije negativne ocjene o radu … • ako zaposlenik ne položi stručni, odnosno stručni upravni ispit, u utvrđenom roku;
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 34 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu
+- **BiH (state)**, Evropska socijalna povelja (revidirana), čl. 8 st. 2 (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > 2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;
+- **BiH (state)**, Evropska socijalna povelja (revidirana), Dodatak (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.
+
+### BIH-2792 · Employment of a pregnant employee of the institutions of BiH whose post was abolished: ends with 15 days' notice after the time at disposal (state labour law čl. 88 st. 4) vs a notice in pregnancy or maternity leave is unlawful under the revised European Social Charter (čl. 8 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1970. Who: an employee of an institution of BiH who has told her employer that she is pregnant, or is on maternity leave, when the institution's rulebook abolishes her post. She is put at disposal for two, four or six months by her years of work (čl. 88 st. 1). If no other post is found, her employment ends with 15 days' notice (st. 4). With up to 15 years of work this can fall within the pregnancy or the leave of twelve months, and no provision of the law postpones it: čl. 34 forbids only a dismissal because of the pregnancy. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given in that time, or one that expires in it, to be treated as unlawful. The Dodatak names as an exception that the undertaking ceases to operate, not that one post is abolished while the institution goes on; where the institution itself is abolished, the exception covers the case. Doubts to decide before a proof. (1) The exceptions are examples ('na primjer'). (2) Čl. 88 st. 4 says that the employment ends ('prestaje mu radni odnos'), so it may be an ending by law and no notice by the employer, though it has an 'otkazni rok'. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the scopes cross, so neither is lex specialis; the Charter (2008) is later than čl. 88, which no amending act read in this issue was found to change, so lex posterior may settle the pair for the Charter. ILO Convention 183 čl. 8 st. 1 allows a dismissal on a ground unrelated to pregnancy.
+
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 88 st. 4 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Ako zaposlenik na raspolaganju ne bude preuzet od drugog poslodavca, u smislu člana 87. stav 1., ili ako ne bude postavljen na upražnjeno radno mjesto kod drugog poslodavca, u smislu člana 87. stav 2. ovog zakona, prestaje mu radni odnos, uz otkazni rok od 15 dana.
+- **BiH (state)**, Zakon o radu u institucijama Bosne i Hercegovine, čl. 87 st. 1 (Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs)
+  > Zaposlenik može biti stavljen na raspolaganje u slučaju ukidanja poslodavca ili u slučaju kada se Pravilnikom poslodavca, iz bilo kojih razloga, ukine radno mjesto
+- **BiH (state)**, Evropska socijalna povelja (revidirana), čl. 8 st. 2 (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > 2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;
+- **BiH (state)**, Evropska socijalna povelja (revidirana), Dodatak (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > b ako odnosno poduzeće prestane djelovati;
+
 ### BIH-2803 · Import of a veterinary medicine with a permit of the state Veterinary Office but without the federal Ministry's consent: allowed (FBiH law on veterinary medicines čl. 44) vs fined 5,000 to 15,000 KM (čl. 58 st. 1 item 8)
 
 Severity: medium · Kind: permission conflict · Scope: amendment
@@ -26412,6 +26442,23 @@ Who: the Regulatory Agency for Communications and any licence holder in breach. 
   > Prekršajni nalog se može izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči da izrekne minimalnu novčanu kaznu
 - **BiH (state)**, Zakon o prekršajima, čl. 26 st. 1 tač. b (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
   > podnošenjem zahtjeva za pokretanje prekršajnog postupka nadležnom sudu.
+
+### BIH-2824 · Dismissal of a pregnant worker during probation in Republika Srpska: the employer may end the probation contract early with seven days' notice (Zakon o radu čl. 37 st. 7) vs unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Found in MH-1970. Who: a woman on probation (up to three months, six by agreement: čl. 37 st. 1 and 2) who has told her employer that she is pregnant. The labour law lets the employer end the probation contract before its term with seven days' notice (st. 7). The notice must state reasons (st. 8), but the law names no grounds it must rest on. Čl. 105 forbids only a dismissal because of the pregnancy, and čl. 183 st. 2 forbids during pregnancy only a dismissal under čl. 179 st. 1 t. 1, 3 and 4, not one under čl. 37. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; ending probation early for poor results is none of them. When probation runs out and she did not satisfy, the employment ends by its term (čl. 38 st. 2), which exception c covers: that case is left out. Doubts to decide before a proof. (1) The exceptions are examples ('na primjer'). (2) Čl. 183 st. 2 may be read to reach probation too, if a notice for poor results in probation is seen as one under čl. 179 st. 1 t. 1; the words of čl. 37 st. 7 do not send there. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the two are of different legal orders, and their scopes cross. The Dodatak to čl. 24 lets a state leave probation out of čl. 24, but says nothing of the kind for čl. 8, and BiH did not accept čl. 24.
+
+- **Republika Srpska**, Zakon o radu, čl. 37 st. 7 (Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip)
+  > Poslodavac, kao i radnik, imaju pravo da otkažu ugovor o probnom radu i prije isteka roka na koji je ugovor zaključen, uz otkazni rok od sedam dana.
+- **Republika Srpska**, Zakon o radu, čl. 183 st. 2 (Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip)
+  > Poslodavac ne može radniku da otkaže ugovor o radu u smislu člana 179. stav 1. t. 1), 3) i 4) za vrijeme trudnoće, porodiljskog odsustva, roditeljskog odsustva i skraćenog rada radi njege djeteta.
+- **Republika Srpska**, Zakon o radu, čl. 105 (Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip)
+  > niti joj može otkazati ugovor o radu zbog trudnoće ili zbog toga što žena koristi porodiljsko odsustvo.
+- **BiH (state)**, Evropska socijalna povelja (revidirana), čl. 8 st. 2 (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > 2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;
+- **BiH (state)**, Evropska socijalna povelja (revidirana), Dodatak (Službeni glasnik BiH – Međunarodni ugovori 8/08) [source](https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008)
+  > Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
@@ -32556,7 +32603,7 @@ Addressee: the Parliamentary Assembly of BiH. The law was published on 21 Octobe
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **150** · reference to a deleted provision: **43** · repeated word: **59**
+Total: broken reference to another act: **3** · broken internal reference: **150** · reference to a deleted provision: **43** · repeated word: **60**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -33410,6 +33457,12 @@ broken internal reference: 4 · repeated word: 1
 - LINT-00055 (probable, broken internal reference) čl. 226: “(član 157. stav 13)” → čl. 157 st. 13. rs/zakon-o-zdravstvenoj-zastiti čl. 157 has 12 paragraph(s) (numbered 1 to 12). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00055`
 - LINT-00056 (probable, broken internal reference) čl. 226a: “(član 175. stav 11)” → čl. 175 st. 11. rs/zakon-o-zdravstvenoj-zastiti čl. 175 has 10 paragraph(s) (numbered 1 to 10). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00056`
 - LINT-00057 (certain, repeated word) čl. 203: “donosi donosi”. 'donosi donosi' in čl. 203 st. 12, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 57/22 prints 'уз сагласност министра, доноси доноси Правилник о поступку акредитације' (Health Insurance Fund of RS, '2022-057_Zakon-o-ZdrZastiti.pdf', read in MH-342). Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00057`
+
+### corpus/state/evropska-socijalna-povelja-revidirana
+
+repeated word: 1
+
+- LINT-00271 (probable, repeated word) čl. D: “se se”. 'se se' in čl. D st. 25, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateEvropskaSocijalnaPoveljaRevidirana.lint_00271`
 
 ### corpus/state/izborni-zakon-bosne-i-hercegovine
 

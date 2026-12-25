@@ -58,8 +58,11 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 - **It does not settle** where one of the four is missing. That a norm protects someone is no priority rule by itself: without point 4 the finding
   stays a `candidate` with the doubt in `explanation`. A permission that names the protected person or the ban is read as an exception to the ban. Two acts, ranks
   or legal orders follow the ordinary rules. A ban on acting only for a certain reason has its own rule (`formalizing.md`, "Priority data").
-- **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None on maternity protection was in `corpus/` when this was
-  decided; MH-1970 ingests them and checks the rule against them.
+- **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None does (MH-1970, `documentation/leads/mh-1970-maternity-treaties.md`): the
+  revised European Social Charter čl. 8 st. 2 forbids the dismissal too, and its Dodatak lets a state lay down an exception for misconduct but makes none; ILO
+  Convention 183 čl. 8 and CEDAW čl. 11 st. 2 a are minimum standards, and more favourable national law is kept (Charter čl. H, CEDAW čl. 23). Going below the
+  Charter is another matter: state čl. 34, a ban by reason, leaves grounds the Charter forbids (BIH-2791, 2792), and so does RS
+  čl. 37 st. 7 on probation (BIH-2824).
 
 ## Čl. 113 of the FBiH misdemeanour law
 

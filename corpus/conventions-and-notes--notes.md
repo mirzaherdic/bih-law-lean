@@ -26,6 +26,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
+| Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on allowances and rewards in the institutions of BiH (MH-1890) | `notes/state--pay.md` |

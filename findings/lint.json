@@ -4040,6 +4040,21 @@
   "found_in": "MH-1906"
  },
  {
+  "id": "LINT-00271",
+  "category": "repeated_word",
+  "act": "state/evropska-socijalna-povelja-revidirana",
+  "article": "čl. D",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 25,
+  "offset": 62,
+  "evidence": "'se se' in čl. D st. 25, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateEvropskaSocijalnaPoveljaRevidirana.lint_00271",
+  "found_in": "MH-1970"
+ },
+ {
   "id": "LINT-00298",
   "category": "repeated_word",
   "act": "fbih/zakon-o-mjenici",

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1970 · Ingested the treaties on maternity protection that bind BiH: revised European Social Charter (8/08, 7 norms), ILO Convention 183 (8/09, 19) and CEDAW (6), norms partial. The rule of MH-1626 stands: no treaty requires that a pregnant worker may be dismissed for a serious breach. 3 candidates where a law allows what Charter čl. 8 st. 2 forbids: BIH-2791, BIH-2792 (state labour law), BIH-2824 (RS probation)
 - 2026-12-25 · MH-1660 · Candidate search of the state Zakon o komunikacijama (31/03 to 98/12) within itself and against KZ FBiH čl. 363, ZUP, ZUS, Zakon o prekršajima and Zakon o državnoj službi: 5 candidates (fines of the Communications Agency outside the misdemeanour law's limits and procedure; two time limits counted from 'ovog zakona' in inserted paragraphs); schedule state-zkom-20
 - 2026-12-25 · MH-1964 · FBiH Zakon o mjenici (32/00, 28/03), Zakon o čeku (32/00, 77/15) and Zakon o tržištu vrijednosnih papira (85/08 to 25/17) ingested; linter rule for a list of another law's provisions; the law on obligations is MH-1994, certifying BIH-2250 is MH-1997
 - 2026-12-25 · MH-1658 · FBiH laws on veterinary medicines (15/98, 70/08) and on secondary raw materials (35/98 to 15/16) searched, also against the waste and veterinary laws; 8 candidates (BIH-2803 to 2810)

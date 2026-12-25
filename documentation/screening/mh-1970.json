@@ -1,0 +1,202 @@
+{
+ "issue": "MH-1970",
+ "kind": "sweep",
+ "title": "Ingest the treaties on maternity protection at work that bind BiH and compare the dismissal protection of the labour laws with them",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/evropska-socijalna-povelja-revidirana",
+   "fingerprint": "735eb304a266b29bf628cb2b2d3d416b31a29aa72c357dbd57bd6d1950fbe991",
+   "coverage": {
+    "paragraphs_unread": 226,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Norms only from čl. 8, 20 and the Dodatak (norms_partial): the other articles do not concern maternity. Čl. 24, 27 and A–O were read, not extracted or searched."
+  },
+  {
+   "dir": "state/konvencija-mor-broj-183-o-zastiti-materinstva",
+   "fingerprint": "e7c457e3cec3bc217682dc9b1a518f434a81f05057634058454e1145db089d3c",
+   "coverage": {
+    "paragraphs_unread": 26,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 4,
+    "items_ambiguous": 2
+   },
+   "coverage_note": "Read whole. Norms left out: čl. 3, 6 st. 2, 4–8, 7, 11, 12, 14–21 (health at work, benefit details, reports, final clauses); not searched against the laws."
+  },
+  {
+   "dir": "state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena",
+   "fingerprint": "d360f6e63f7bc1141f1998b54eb155aa0b7d6550ef61ef54d3cbd334fa62fc3f",
+   "coverage": {
+    "paragraphs_unread": 57,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 48,
+    "items_ambiguous": 2
+   },
+   "coverage_note": "Read whole. Norms only from čl. 4, 11, 12, 23 (norms_partial): the other articles do not concern maternity at work and were not searched."
+  },
+  {
+   "dir": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "0bab213bab51bdf8f55e077410003ce9e0cf7292b6e5aca326adff599b5834e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "CEDAW čl. 4, 11, 12, 23",
+     "FBiH Zakon o radu čl. 60, 62",
+     "RS Zakon o radu čl. 37, 38, 105, 107, 108, 176, 179, 183",
+     "Brčko Zakon o radu čl. 27, 76",
+     "Kanton 10 and ŽZH Zakon o radu čl. 60",
+     "Zakon o radu u institucijama BiH čl. 34, 36, 71, 87, 88"
+    ],
+    "note": "The dismissal protection of each labour law read against the three treaties. The full bans of the FBiH, Kanton 10, ŽZH and Brčko go further than the treaties; the bans by reason leave grounds the Charter does not name as exceptions. Dropped pairs are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ],
+    "findings": [
+     "BIH-2791",
+     "BIH-2792",
+     "BIH-2824"
+    ],
+    "related": [
+     "BIH-0054",
+     "BIH-0066",
+     "BIH-1329"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o državnoj službi u institucijama BiH",
+     "Zakon o policijskim službenicima BiH",
+     "the civil service and police laws of the entities, cantons and Brčko"
+    ],
+    "note": "Whether special laws on public employment that end it on grounds other than misconduct protect pregnant women.",
+    "issue": "MH-1995",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "FBiH Zakon o radu čl. 60, 62",
+     "RS Zakon o radu čl. 37, 38, 105, 107, 108, 176, 179, 183",
+     "Brčko Zakon o radu čl. 27, 76",
+     "Kanton 10 and ŽZH Zakon o radu čl. 60",
+     "Zakon o radu u institucijama BiH čl. 34, 36, 71, 87, 88"
+    ],
+    "note": "The grounds of dismissal were sorted by hand (misconduct, end of term, end of the employer, other) for the semantic search; the decision table over all laws on employment, special laws included, is left to that issue.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ],
+    "issue": "MH-1995"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Konvencija MOR-a 183 čl. 4, 6",
+     "Evropska socijalna povelja (revidirana) čl. 8 st. 1",
+     "FBiH Zakon o radu čl. 62",
+     "RS Zakon o radu čl. 107, 108",
+     "Zakon o radu u institucijama BiH čl. 36"
+    ],
+    "note": "By reading, the leave of the laws (one year; 42 or 60 days after birth) exceeds the 14 and six weeks of Convention 183. No schedule was run; cash benefits (two thirds of earnings, čl. 6 st. 3) stand in cantonal laws and were not compared.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ],
+    "issue": "MH-1995"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "CEDAW čl. 4, 11, 12, 23"
+    ],
+    "note": "By reading; no conditions that exclude each other.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "CEDAW čl. 4, 11, 12, 23"
+    ],
+    "note": "By reading; none.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The treaties define only \"woman\" and \"child\" (Convention 183 čl. 1) and \"discrimination against women\" (CEDAW čl. 1); no term is defined twice in one scope."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "CEDAW čl. 4, 11, 12, 23"
+    ],
+    "note": "By reading. A notice given before the pregnancy that expires in it (Charter čl. 8 st. 2, second limb) is regulated by no labour law; noted as a lead, since the laws state no express domain that includes it.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evropska socijalna povelja (revidirana) čl. 8, 20, H, N, Dodatak",
+     "Konvencija MOR-a 183 čl. 1–21",
+     "CEDAW čl. 4, 11, 12, 23",
+     "Zakon o radu u institucijama BiH čl. 71, 87, 88"
+    ],
+    "note": "The treaties are in force (2008, 2011, succession 1993), and the laws read are in force beside them. The order of čl. 71 (rewritten by 60/10) and čl. 88 (2004) to the Charter is stated in the candidates.",
+    "evidence": [
+     "documentation/leads/mh-1970-maternity-treaties.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas, shares or composition rules on one whole."
+   }
+  ]
+ }
+}

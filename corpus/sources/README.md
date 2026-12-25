@@ -281,3 +281,4 @@ Every section of the source records in this directory and the files that hold it
 | Per diem amounts for official travel in the institutions (MH-1916) | `state--courts-and-officials` |
 | The law on the Institute for medical assessment (70/07 to 25/22) (MH-1954) | `fbih--social-protection` |
 | Bills of exchange, cheques, securities market, obligations (MH-1964) | `fbih--business` |
+| Treaties on maternity protection at work (MH-1970) | `state--labour` |

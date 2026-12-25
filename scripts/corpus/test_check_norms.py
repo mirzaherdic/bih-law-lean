@@ -293,6 +293,14 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#kriteriji", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog")])))
 
+    def test_paragraphs_numbered_without_a_stop(self):   # MH-1970: the European Social Charter prints "1 predvide …", "2 smatra …" under a lead-in
+        charter = ["Zemlje potpisnice preuzimaju obavezu da:", "1 predvide dopust;", "2 smatra nezakonitim otkaz;"]
+        self.assertEqual(check_norms.paragraph_index(charter, "2"), 2)
+        self.assertIsNone(check_norms.paragraph_index(charter, "3"))
+        # a paragraph that begins with a bare "1" and no "2 …" beside it is no numbering (a table row, FBiH Zakon o veterinarstvu čl. 8)
+        self.assertEqual(check_norms.paragraph_index(["1 Zarazne bolesti", "Mjere", "Nadzor"], "2"), 1)
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Dodatak")), "dodatak")
+
     def test_notes_of_a_table_annex_without_numbered_titles(self):   # MH-1571: the FBiH Lista invaliditeta
         annex = {"article": "Prilog", "heading": "", "paragraphs": ["R.B. | OPIS | %", " | GLAVA I", "1. | Ruka | 90%",
                                                                     "DODATAK Prvi.", "2. | Šaka | 70%", "Napomena: Drugi."]}

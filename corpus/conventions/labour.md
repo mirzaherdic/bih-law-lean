@@ -70,3 +70,5 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   Prilog III are norms on the annex entry, one per risk (two where the limit depends on age, exposure or asbestos), the risk's number in
   `conditions` and in `refs`. Value keys: `interval_months_max`, `interval_years_max`, `validity_years`, `waiting_months`, `break_months_min`,
   `age_years_max` of a finding, `workers_min`, `area_m2_min`, `rooms_min`, `accuracy_mg`, `deadline_date` ('01-15' for 15 January of each year).
+- Treaties on maternity protection (MH-1970): the addressee is the one the treaty commands: `contracting state (zemlja potpisnica)`, `member state of the ILO (članica)`, `state party (država članica)`, and
+  `employer (poslodavac)` or `woman worker (žena)` where the text speaks of them directly. The appendix of the Charter is cited `Dodatak`, id `#dodatak`. Value key: `leave_weeks`.
