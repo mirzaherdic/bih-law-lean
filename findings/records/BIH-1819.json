@@ -3,7 +3,7 @@
   "title": "Leadership of the Assembly of Hercegovačko-neretvanski kanton: a president and one deputy president (Ustav HNK čl. 30 st. 1) vs a chair and two deputies, one from each constituent people's club (Ustav Federacije BiH čl. V.7 st. 3 to 5)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "Kandidata za mjesto predsjednika Vlade imenuje predsjedavajući Skupštine Kantona uz konsultacije sa zamjenicima predsjedavajućeg."
     }
   ],
-  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330 for every Assembly with deputies of all three peoples; with two clubs only, nothing collides (no_collision_with_two_clubs). Reading: 'zamjenika predsjednika' is one deputy, as čl. 30 st. 2 and čl. 53 also name one president and one deputy; read as 'at least one' both texts can be met (no_collision_if_at_least_one). Čl. 30 does not say who decides which candidate presides, so only the number of offices is claimed. Čl. 30 was not before the Constitutional Court of FBiH in U-48/17 (56/18). Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+  "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330 for every Assembly with deputies of all three peoples; with two clubs only, nothing collides (no_collision_with_two_clubs). Reading: 'zamjenika predsjednika' is one deputy, as čl. 30 st. 2 and čl. 53 also name one president and one deputy; read as 'at least one' both texts can be met (no_collision_if_at_least_one). Čl. 30 does not say who decides which candidate presides, so only the number of offices is claimed. Čl. 30 was not before the Constitutional Court of FBiH in U-48/17 (56/18). Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Cross-checked in MH-1692, where a second formalization written blind proves the same conflict and each module's witness falls under the other's norms. Differences: (1) The first module asks of the federal rule only that each people with a club holds one of the offices; the second also fixes two places of deputy, filled or empty (čl. V.7 st. 4 and 5), and lets nobody from outside the clubs hold one. So with clubs of two peoples only the first finds no collision, counting persons in office, and the second still finds one place of deputy against two. The finding rests on the case both prove, an Assembly with deputies of all three peoples, where at least two deputies must be in office whichever way one counts (two_deputies_in_office). (2) The second applies the federal rule only once the Assembly has confirmed the candidates, a condition that st. 3 to 5 state; the witness meets it. (3) The first puts čl. 30 st. 1 and 2 into one norm; the second keeps them apart and shows that st. 2 alone collides with nothing. Both read 'zamjenika predsjednika' as one deputy and prove that 'at least one' would remove the conflict.",
   "found_in": "MH-1329",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1819",
-    "theorem": "BihLaw.Findings.Bih1819.conflict"
+    "theorem": "BihLaw.Findings.Bih1819.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1819CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1819CrossCheck.conflict",
+      "issue": "MH-1692"
+    }
   }
 }

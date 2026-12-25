@@ -98994,7 +98994,7 @@
     "title": "Leadership of the Assembly of Hercegovačko-neretvanski kanton: a president and one deputy president (Ustav HNK čl. 30 st. 1) vs a chair and two deputies, one from each constituent people's club (Ustav Federacije BiH čl. V.7 st. 3 to 5)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -99043,12 +99043,17 @@
         "quote": "Kandidata za mjesto predsjednika Vlade imenuje predsjedavajući Skupštine Kantona uz konsultacije sa zamjenicima predsjedavajućeg."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330 for every Assembly with deputies of all three peoples; with two clubs only, nothing collides (no_collision_with_two_clubs). Reading: 'zamjenika predsjednika' is one deputy, as čl. 30 st. 2 and čl. 53 also name one president and one deputy; read as 'at least one' both texts can be met (no_collision_if_at_least_one). Čl. 30 does not say who decides which candidate presides, so only the number of offices is claimed. Čl. 30 was not before the Constitutional Court of FBiH in U-48/17 (56/18). Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Assembly at its constitution. Witness: an Assembly with Bosniak, Croat and Serb deputies: the federal Constitution gives three offices, one for each club; the cantonal one two, so that one people is left out. Where one people has no deputies one place of deputy stays empty (čl. V.7 st. 4) and the two can agree in number. The canton's own Zakon o Vladi speaks of 'zamjenici predsjedavajućeg' in the plural. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330 for every Assembly with deputies of all three peoples; with two clubs only, nothing collides (no_collision_with_two_clubs). Reading: 'zamjenika predsjednika' is one deputy, as čl. 30 st. 2 and čl. 53 also name one president and one deputy; read as 'at least one' both texts can be met (no_collision_if_at_least_one). Čl. 30 does not say who decides which candidate presides, so only the number of offices is claimed. Čl. 30 was not before the Constitutional Court of FBiH in U-48/17 (56/18). Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Cross-checked in MH-1692, where a second formalization written blind proves the same conflict and each module's witness falls under the other's norms. Differences: (1) The first module asks of the federal rule only that each people with a club holds one of the offices; the second also fixes two places of deputy, filled or empty (čl. V.7 st. 4 and 5), and lets nobody from outside the clubs hold one. So with clubs of two peoples only the first finds no collision, counting persons in office, and the second still finds one place of deputy against two. The finding rests on the case both prove, an Assembly with deputies of all three peoples, where at least two deputies must be in office whichever way one counts (two_deputies_in_office). (2) The second applies the federal rule only once the Assembly has confirmed the candidates, a condition that st. 3 to 5 state; the witness meets it. (3) The first puts čl. 30 st. 1 and 2 into one norm; the second keeps them apart and shows that st. 2 alone collides with nothing. Both read 'zamjenika predsjednika' as one deputy and prove that 'at least one' would remove the conflict.",
     "found_in": "MH-1329",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1819",
-      "theorem": "BihLaw.Findings.Bih1819.conflict"
+      "theorem": "BihLaw.Findings.Bih1819.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1819CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1819CrossCheck.conflict",
+        "issue": "MH-1692"
+      }
     }
   },
   {
@@ -99212,10 +99217,10 @@
   },
   {
     "id": "BIH-1823",
-    "title": "Majority for decrees with the force of law of the Government of Hercegovačko-neretvanski kanton: two thirds with majorities of the Croat, Bosniak and Serb members (Ustav HNK čl. 52 st. 4) vs a simple majority of those present and voting for all decisions (Ustav Federacije BiH čl. V.9 tač. f; Zakon o Vladi HNK čl. 12 st. 3)",
+    "title": "Majority for decrees with the force of law of the Government of Hercegovačko-neretvanski kanton: two thirds with majorities of the Croat, Bosniak and Serb members (Ustav HNK čl. 52 st. 4) vs a simple majority of those present and voting for all decisions (Ustav Federacije BiH čl. V.9 tač. f)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -99255,12 +99260,17 @@
         "quote": "Vlada donosi uredbe sa zakonskom snagom u skladu sa Ustavom Kantona."
       }
     ],
-    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Government and whoever counts the votes. Witness: the Assembly cannot act in an emergency and seven of twelve members of the Government vote for a decree with the force of law, five against: adopted under čl. V.9 f), not adopted under čl. 52 st. 4. Inside the canton there is no separate conflict: the Zakon o Vladi sends decrees with the force of law to the Constitution (čl. 16 st. 2). Whether a canton may give its Government such decrees at all is not claimed as a defect: čl. V.9 e) leaves the Government further powers set by the cantonal constitution. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330, whether the two thirds are taken of all members or of the votes cast, which čl. 52 does not say. A second case: ten of twelve for, the only Serb member against (conflict_peoples). Readings: (1) 'sve odluke vlade' takes in these decrees: 'sve' leaves none out and čl. V.9 has no other rule for a decree; the Constitutional Court of FBiH calls the subject of čl. 52 'donošenje odluka Vlade u vanrednim okolnostima' (U-48/17, 56/18). Read as naming only the acts called 'odluka', nothing collides (no_collision_if_not_decisions). (2) The federal rule fixes the majority; read as a least majority both can be met (no_collision_if_least). (3) That judgment found the earlier čl. 52 st. 4 contrary to the federal Constitution because it left out the Serb members, and the canton then added them; it kept to the request before it and does not discuss čl. V.9, so it neither upholds nor strikes down the two thirds. The stricter majority may be defended as a safeguard for the constituent peoples, but the federal text sets no exception. The opinions the Government gives by consensus on the governor (čl. 43 st. 1, 2) raise the same question and are not claimed apart. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed.",
+    "explanation": "Found in MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Addressee: the Government and whoever counts the votes. Witness: the Assembly cannot act in an emergency and seven of twelve members of the Government vote for a decree with the force of law, five against: adopted under čl. V.9 f), not adopted under čl. 52 st. 4. Inside the canton there is no separate conflict: the Zakon o Vladi sends decrees with the force of law to the Constitution (čl. 16 st. 2). Whether a canton may give its Government such decrees at all is not claimed as a defect: čl. V.9 e) leaves the Government further powers set by the cantonal constitution. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Proved once in MH-1330, whether the two thirds are taken of all members or of the votes cast, which čl. 52 does not say. A second case: ten of twelve for, the only Serb member against (conflict_peoples). Readings: (1) 'sve odluke vlade' takes in these decrees: 'sve' leaves none out and čl. V.9 has no other rule for a decree; the Constitutional Court of FBiH calls the subject of čl. 52 'donošenje odluka Vlade u vanrednim okolnostima' (U-48/17, 56/18). Read as naming only the acts called 'odluka', nothing collides (no_collision_if_not_decisions). (2) The federal rule fixes the majority; read as a least majority both can be met (no_collision_if_least). (3) That judgment found the earlier čl. 52 st. 4 contrary to the federal Constitution because it left out the Serb members, and the canton then added them; it kept to the request before it and does not discuss čl. V.9, so it neither upholds nor strikes down the two thirds. The stricter majority may be defended as a safeguard for the constituent peoples, but the federal text sets no exception. The opinions the Government gives by consensus on the governor (čl. 43 st. 1, 2) raise the same question and are not claimed apart. Text: the cantonal Constitution was read in the Assembly's retyped copy with its amendments applied in the corpus, not in the gazette; Amendments XIII to XVIII are of 2. 8. 2021 and their gazette issue is not confirmed. Cross-checked in MH-1692, where a second formalization written blind proves the same conflict and each module's witness falls under the other's norms. Differences: (1) The second first took only 'vanrednim okolnostima' as the open term and the Assembly's inability to act as a fact; that hid a determination, so it now uses the whole phrase as the first does. (2) The second counts the two thirds of all members only, the first of both bases; in the witnesses all members vote, so the bases are equal. (3) For a people with no member in the Government the first asks for no majority, the second lets the condition fail; čl. 52 does not say, and the witnesses have members of all three peoples. (4) The second proves that the canton's Zakon o Vladi čl. 12 st. 3, read with čl. 16 st. 2, never collides with čl. 52 (law_no_conflict), as the first module says in prose; the title therefore no longer names that article. Were čl. 16 st. 2 only about when such decrees may be adopted, the law would collide with čl. 52 too (law_conflict_if_no_exception). Both read the federal rule as fixing the majority and as covering these decrees.",
     "found_in": "MH-1329",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1823",
-      "theorem": "BihLaw.Findings.Bih1823.conflict"
+      "theorem": "BihLaw.Findings.Bih1823.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1823CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1823CrossCheck.conflict",
+        "issue": "MH-1692"
+      }
     },
     "open_terms": [
       {
