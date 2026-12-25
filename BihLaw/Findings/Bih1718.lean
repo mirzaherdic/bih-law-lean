@@ -77,6 +77,8 @@ structure Founder where
   application : Application
   /-- The research staff the institute employs on the day of the application. -/
   employed : Staff
+  /-- The founding was begun, or the institute founded, before the law entered into force (čl. 43 st. 3 and 9). -/
+  beforeLaw : Bool
   deriving Repr
 
 /-- What the founder files to prove the number of researchers. -/
@@ -112,25 +114,27 @@ def intentsProve : Norm Founder File :=
     deontic := .permission fun _ f => Enough (f.contracts.add f.intents) ∧ f.biographies = true }
 
 /-- Čl. 23 st. 1 tač. d. Condition: an application of the founder for the check of the conditions 'za početak rada'. Duty: to file
-proof that the institute has the ten employees. In force on the eighth day after publication on 29 September 2017 (čl. 45);
-16/22 changed only čl. 14. -/
+proof that the institute has the ten employees. Exceptions, added in the cross-check (MH-1540): čl. 43 st. 3, procedures begun
+under the earlier law end under it; st. 9, institutes founded before the law are checked only three years after it (left out here altogether, also
+once those years have passed). In force on the eighth day after publication on 29 September 2017 (čl. 45); 16/22 changed only čl. 14. -/
 def employeesProof : Norm Founder File :=
   { source := cantonSource
     enacted := 20171007
     scope := fun s => s.application = .startOfWork
+    exceptions := [{ source := { cantonSource with article := "čl. 43 st. 3, 9" }, holds := fun s => s.beforeLaw = true }]
     deontic := .duty fun _ f => Enough f.contracts }
 
 def nobody : Staff := { doctors := 0, masters := 0, others := 0 }
 
 /-- The founder of a new institute that employs no researcher yet. -/
-def newInstitute : Founder := { application := .startOfWork, employed := nobody }
+def newInstitute : Founder := { application := .startOfWork, employed := nobody, beforeLaw := false }
 
 /-- The file holds statements of intent of four doctors, three masters and three other researchers. -/
 def statements : File :=
   { contracts := nobody, intents := { doctors := 4, masters := 3, others := 3 }, biographies := true }
 
 theorem collide : Collide intentsProve employeesProof newInstitute := by
-  refine ⟨Norm.applies_of_no_exceptions rfl (Or.inl rfl), Norm.applies_of_no_exceptions rfl rfl, statements, ?_, ?_⟩
+  refine ⟨Norm.applies_of_no_exceptions rfl (Or.inl rfl), ⟨rfl, by simp [employeesProof, newInstitute]⟩, statements, ?_, ?_⟩
   · exact ⟨by simp [Enough, statements, nobody, Staff.add, Staff.total], rfl⟩
   · simp [employeesProof, Enough, statements, nobody, Staff.total]
 

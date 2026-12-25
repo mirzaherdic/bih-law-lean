@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1540 · Cross-check: BIH-1717 and BIH-1718 (statements of intent as proof of an institute's researchers, Unsko-sanski and Zeničko-dobojski kanton) certified; the transitional exceptions added to both first modules
 - 2026-12-25 · MH-1848 · Disciplinary rulebook of the Indirect Taxation Authority (6/20) ingested, 335 norms; searched within itself and against the law on the Authority, labour, civil service, administrative procedure and disputes laws: 13 candidates (BIH-2457 to BIH-2469), one mechanical error (LINT-00258); certify MH-1850, MH-1851
 - 2026-12-25 · MH-1853 · BPK budget execution laws for 2024 to 2026 and the decision on temporary financing 12/24 ingested (30 norms): police base 371, 400, 450 KM, under the 90% cap; 1 gap candidate (BIH-2490). Kanton 10, ŽZH and KS agreements not reachable, sources tried recorded (MH-1862)
 - 2026-12-25 · MH-1538 · Cross-check of BIH-1742 (floor of 70% of the average net salary against the cap of 90% of the federal salary, FBiH police pay law): second module proves the conflict only on the reading of 'usklađen' (čl. 31 st. 1) that the first keeps open; stays a candidate, as BIH-1432
