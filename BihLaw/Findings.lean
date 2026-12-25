@@ -1893,6 +1893,7 @@ import BihLaw.Findings.Bih1600
 import BihLaw.Findings.Bih1600CrossCheck
 import BihLaw.Findings.Bih1601
 import BihLaw.Findings.Bih1602
+import BihLaw.Findings.Bih1602CrossCheck
 import BihLaw.Findings.Bih1603
 import BihLaw.Findings.Bih1604
 import BihLaw.Findings.Bih1605
