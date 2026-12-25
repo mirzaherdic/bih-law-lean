@@ -33,6 +33,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   'Komisija će' an `obligation`. A licence or consent given 'pod uvjetom' a), b) … is one norm per item with the condition 'together with the other items …': no item is enough alone. 'X može … samo' is a `prohibition` of the
   rest, or a `permission` with 'only' in `action`. Values: `capital_km_min`, `percent_1` … `percent_4` (thresholds of a qualifying holding), `deadline_days_before`, `waiting_period_days` (a right that arises only after the
   days have passed), `inactivity_months_min`, `retention_years_min`.
+- Markets, registry and supervision of securities (MH-2068, čl. 133-272) add: `stock exchange (burza)`, `other regulated public market (drugo uređeno javno tržište)`, both together where the text names both, `member of the Registry (član Registra)`,
+  `professional association of authorised participants (strukovna udruga)`, `persons of Article 224 (bound by the rules on inside information)`. What a statute, rules or general acts 'uređuju' in a list is one norm with every item in `action`; each element of a
+  report or publication is a norm on its item. The fined conduct is a `prohibition` that opens `action` with '(fined)', the article breached in `refs`; a criminal offence one that opens with 'criminal offence:', with `prison_min_days` / `prison_max_years`.
+  Values: `share_1` … `share_6` (fractions of the voting shares, as strings, čl. 248), `percent_above`, `period_days_max`, `inactivity_days_min`, `deadline_days_before`.
 - Effects, end and change of obligations (MH-2026, čl. 262-453) adds these addressees: `assignor (ustupilac)` / `assignee (prijemnik)` of a claim and `debtor of the assigned claim`,
   `new debtor (preuzimalac)` / `former debtor`, `surety (jemac)`, `person fulfilling (ispunilac)` (who fulfils another's obligation), `joint and several debtor (solidarni dužnik)` /
   `joint and several creditor (solidarni poverilac)`, `parties` (both sides, where the act names none).

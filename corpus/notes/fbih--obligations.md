@@ -47,9 +47,9 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Unlabelled lists** in čl. 4 b), 7 st. 2 and 10 st. 1: one norm each. The third item of čl. 7 st. 1 is printed '(c)' and has no `tač.` form: it is on `čl. 7 st. 1`, `(item c)` in `action`.
 - **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. The rest is searched in MH-2040.
 
-## Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067)
+## Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067, MH-2068)
 
-`corpus/fbih/zakon-o-trzistu-vrijednosnih-papira` (85/08, 109/12, 86/15, 25/17), Croatian; norms extracted for čl. 1-131 (`norms_partial`), čl. 133 to the end in MH-2068. The text is the Commission's unofficial consolidation.
+`corpus/fbih/zakon-o-trzistu-vrijednosnih-papira` (85/08, 109/12, 86/15, 25/17), Croatian; norms extracted in full (1148; čl. 1-131 in MH-2067, čl. 133-272 in MH-2068). The text is the Commission's unofficial consolidation.
 
 - **What a security is here**: only a dematerialised one, issued in a series and made out to a name (čl. 2 a), 4 st. 1, 6 st. 1 and 6), 'u smislu ovoga Zakona'. The obligations law defines a written document that may also be to bearer
   or to order (čl. 234, 236). The definition limits this Act's scope, so the difference alone is no conflict; the list of elements (čl. 8) goes with čl. 235 of that law, whose st. 2 lets a special law add to it.
@@ -60,6 +60,13 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   client is creditor or debtor. In čl. 7 st. 6 and 22 'ako je tako predviđeno njihovim propisima' may go with the last level of government only.
 - **'Profesionalni posrednik' includes banks** after čl. 71, correspondingly; čl. 76a st. 9 applies only čl. 76b to them, and čl. 72 st. 6 leaves their capital to a special law.
 - **Čl. 94 st. 1 and 2**: a licence from the RS or Brčko 'važi i na području Federacije', yet its holder applies for an approval; read them together (the approval is what čl. 100 suspends).
+- **Numbers of čl. 133**: two paragraphs are printed (2). The first (OTC) is `st. 2`; the second (only a stock exchange or other regulated public market may link supply and demand) is cited `čl. 133` (`#cl-133`). The next are printed (3) and (4).
+  Čl. 262 st. 1 tač. 53 fines a breach of 'st. 3. i 4.': as printed the ban on trade in securities of an issuer in liquidation and a duty of the Commission; by the count of 109/12 čl. 10 the exclusive right to link and that ban.
+- **Penal references that do not fit as printed** (the doubt stands in `action`): čl. 262 st. 1 tač. 14 'članak 51. stavak 2.' (one paragraph), tač. 48 čl. 122 for the 'investment manager' (it concerns investment advice), tač. 52 čl. 132 (deleted);
+  čl. 263 tač. 9 fines the account holder under čl. 206 st. 2, which only says what the Registry's confirmation covers. Tač. 13 cites čl. 44, which has no period of its own but sends to čl. 19 and 21.
+- **Leads for the candidate search (MH-2070)**, not checked further: čl. 133 (second (2)) against the OTC and direct trade of čl. 133 st. 2 and 179 st. 1 and 4; the share of a class issued by public offer needed for listing (čl. 159) against the duty to trade of čl. 179 st. 2 b and c;
+  official secrecy of the Registry's data (čl. 204) against the access of čl. 205 to 209; the strict liability of čl. 188 and 202 and the void guarantee of čl. 217 st. 2 against the obligations law; the criminal offences of čl. 257 to 261 against the Krivični zakon FBiH.
+  The fines of čl. 262 and 263 stay within the limits of the Zakon o prekršajima čl. 22 st. 5 (200,000, 20,000 and 10,000 KM).
 
 ## Zakon o mjenici and Zakon o čeku (MH-2066)
 

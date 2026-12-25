@@ -32,6 +32,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Value keys of obligations laws (MH-2010) | `conventions/contracts.md` |
 | Securities market laws (MH-2067, the FBiH Zakon o tržištu vrijednosnih papira čl. 1-131) | `conventions/contracts.md` |
 | Securities market laws (MH-2067) | `conventions/contracts.md` |
+| Markets, registry and supervision of securities (MH-2068, čl. 133-272) | `conventions/contracts.md` |
 | Effects, end and change of obligations (MH-2026, čl. 262-453) | `conventions/contracts.md` |
 | Limitation (MH-2026) | `conventions/contracts.md` |
 | Refs (MH-2026) | `conventions/contracts.md` |
