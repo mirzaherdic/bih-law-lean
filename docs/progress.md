@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1333 · Hercegovačko-neretvanski kanton Constitution, judges: BIH-1814, 1815, 1816, 1817 proved once (cross-check filed); BIH-1818 changed to competence, stays a candidate
 - 2026-12-25 · MH-1332 · Hercegovačko-neretvanski kanton, Constitution, publication and elections: BIH-1824, 1825 (open terms 'po pravilu', 'u pravilu') and BIH-1826 proved once; BIH-1827 rejected (the state range of councillors is a limit, not a permission of every number in it)
 - 2026-12-25 · MH-1670 · Norms of the Kanton Sarajevo weapons law (18/26): 729, all 92 articles, every paragraph and item covered; conventions, note, leads for MH-1673
 - 2026-12-25 · MH-1679 · Norms of the Hercegovačko-neretvanski weapons law (5/17, 5/20): 589 norms, all 84 articles, every paragraph and list item linked; leads for MH-1680
