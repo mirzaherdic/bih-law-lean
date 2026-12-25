@@ -12,15 +12,15 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 13 | 30 | 165 | 214 | 0 | 0 | 0 | 252 | 422 |
-| finite_case | 8 | 30 | 214 | 130 | 5 | 33 | 228 | 26 | 382 |
-| threshold_grid | 9 | 30 | 220 | 119 | 42 | 83 | 162 | 9 | 378 |
-| dead_rule | 13 | 30 | 92 | 259 | 0 | 0 | 12 | 268 | 394 |
-| impossible_duty | 13 | 30 | 92 | 264 | 0 | 0 | 12 | 263 | 399 |
-| definition_defect | 12 | 0 | 117 | 52 | 0 | 0 | 64 | 429 | 181 |
-| gap | 13 | 30 | 90 | 335 | 0 | 0 | 12 | 194 | 468 |
-| temporal_scope | 12 | 30 | 92 | 330 | 0 | 0 | 38 | 172 | 464 |
-| joint_compliance | 8 | 30 | 234 | 129 | 0 | 34 | 238 | 1 | 401 |
+| semantic | 13 | 30 | 161 | 214 | 0 | 0 | 0 | 256 | 418 |
+| finite_case | 8 | 30 | 210 | 130 | 5 | 33 | 232 | 26 | 378 |
+| threshold_grid | 9 | 30 | 216 | 119 | 42 | 83 | 166 | 9 | 374 |
+| dead_rule | 13 | 30 | 88 | 259 | 0 | 0 | 12 | 272 | 390 |
+| impossible_duty | 13 | 30 | 88 | 264 | 0 | 0 | 12 | 267 | 395 |
+| definition_defect | 12 | 0 | 113 | 52 | 0 | 0 | 64 | 433 | 177 |
+| gap | 13 | 30 | 86 | 335 | 0 | 0 | 12 | 198 | 464 |
+| temporal_scope | 12 | 30 | 88 | 330 | 0 | 0 | 38 | 176 | 460 |
+| joint_compliance | 8 | 30 | 230 | 129 | 0 | 34 | 242 | 1 | 397 |
 | amendment_regression | 3 | 0 | 233 | 2 | 0 | 113 | 291 | 32 | 238 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 | health | 17 | 8 | 85 | 161 | 4 | 22 | 76 | 157 | 271 |
 | internal-affairs | 14 | 0 | 20 | 128 | 16 | 12 | 69 | 41 | 162 |
 | labour | 11 | 24 | 55 | 72 | 0 | 7 | 10 | 31 | 162 |
-| other | 22 | 40 | 897 | 504 | 14 | 100 | 538 | 755 | 1463 |
+| other | 22 | 40 | 861 | 504 | 14 | 100 | 550 | 779 | 1427 |
 | pensions | 0 | 0 | 26 | 40 | 0 | 4 | 11 | 9 | 66 |
 | procurement | 0 | 0 | 100 | 138 | 0 | 7 | 27 | 48 | 238 |
 | property | 18 | 0 | 87 | 134 | 0 | 20 | 48 | 53 | 239 |
@@ -60,7 +60,7 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 | canton-zenicko-dobojski | 0 | 0 | 31 | 37 | 3 | 8 | 30 | 71 | 68 |
 | fbih | 34 | 88 | 525 | 438 | 12 | 74 | 295 | 394 | 1085 |
 | rs | 0 | 32 | 312 | 475 | 0 | 42 | 84 | 125 | 819 |
-| state | 29 | 40 | 338 | 372 | 0 | 34 | 229 | 348 | 779 |
+| state | 29 | 40 | 302 | 372 | 0 | 34 | 241 | 372 | 743 |
 
 ## Acts with recorded analysis
 
@@ -551,8 +551,10 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/pravilnik-o-postupku-izdavanja-pasosa-drzavljaninu-kojemu-pasos-nije-izdao-entitet` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-postupaka-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -567,6 +569,7 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 | `state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke` | searched | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-vrsenju-nadzora-nad-provedbom-zakona-o-jedinstvenom-maticnom-broju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-vrsenju-nadzora-nad-provodjenjem-zakona-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -597,6 +600,7 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 | `state/uputstvo-o-tehnickim-uslovima-za-zastitu-podataka-kod-nadleznih-organa-za-izdavanje-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | searched | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/ustav-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | stale | blocked | blocked | blocked | pending |
@@ -708,6 +712,7 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 - `documentation/screening/mh-1404.json (MH-1404)`
 - `documentation/screening/mh-1413.json (MH-1413)`
 - `documentation/screening/mh-1414.json (MH-1414)`
+- `documentation/screening/mh-1427.json (MH-1427)`
 - `documentation/screening/mh-1462.json (MH-1462)`
 - `documentation/screening/mh-1469.json (MH-1469)`
 - `documentation/screening/mh-1473.json (MH-1473)`
@@ -865,4 +870,4 @@ Acts: 674 (644 with extracted norms). Techniques: 10. Pairs: 6740.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 1683.
+Findings named by `searched` entries (new or related): 1695.

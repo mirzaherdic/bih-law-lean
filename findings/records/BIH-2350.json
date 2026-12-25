@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2350",
+  "title": "Refugee or stateless person expelled before the status was recognised: the expulsion does not affect naturalisation (FBiH citizenship rulebook 85/16 čl. 27 st. 3) vs no expulsion in force among the conditions the law keeps for them (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. d with čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana",
+      "gazette": "Službene novine Federacije BiH 85/16, 38/22, 26/25",
+      "article": "čl. 27 st. 3",
+      "url": "https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf",
+      "quote": "prije priznavanja izbjegličkog statusa ili privremenog boravka iz humanitarnih razloga za lice bez državljanstva neće uticati na njegovu naturalizaciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 8 st. 1 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranca iz Bosne i Hercegovine, odnosno Federacije ili zaštitna mjera udaljavanja stranca sa teritorije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 11 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "bez ispunjavanja uvjeta iz člana 8. stav (1) tač. b), c), f), i) i j) ovog zakona"
+    }
+  ],
+  "explanation": "The FBiH twin of the state pair of the same content (state evidence rulebook 7/14 čl. 7 st. 2). A recognised refugee living in Sarajevo, expelled with a permanent ban before the status was recognised, applies to the Federal Ministry. The FBiH rulebook repeats the state rulebook: the earlier expulsion does not affect the naturalisation. The FBiH law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 8 st. 1 and leaves tač. d, no expulsion still in force. Unlike tač. i, j and l of čl. 8, tač. d does not refer to a regulation of BiH, so the state rulebook does not enter the law through it (compare BIH-1942). Tač. d is read as it was meant; as printed no one meets it (BIH-1950). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; (2) čl. 48 of the law lets the minister regulate the evidence, though this rule waives a condition. Text: the rulebook is 85/16 with 38/22 and 26/25; the law is 34/16 (no amending act found). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "found_in": "MH-1427",
+  "found_at": "2026-12-25"
+}

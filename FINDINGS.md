@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **750** (cross-checked: **750**) · Candidates: **810** · Rejected: **530**
+Certified: **750** (cross-checked: **750**) · Candidates: **822** · Rejected: **530**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -13837,6 +13837,19 @@ A child is born in Sarajevo to two citizens of Republika Srpska who live there a
 - **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 28 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
   > Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH.
 
+### BIH-2352 · Refusal of citizenship to a person of special benefit: the decision of the Council of Ministers needs no reasons (state rulebook 67/09 čl. 3 st. 4) vs decisions refusing citizenship must give reasons in writing (Zakon o državljanstvu BiH čl. 34 st. 1)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A scientist asks for citizenship as a person of special benefit and the Council of Ministers refuses. The rulebook frees the decision from reasons and has the Ministry only inform the applicant. The law says that decisions refusing an application for citizenship must contain written reasons and names no exception; čl. 34 st. 2 opens an administrative dispute against them, which reasons serve. Doubts: (1) the first sentence of čl. 34 st. 1 speaks of the bodies of čl. 31 st. 1 and 2, not of the Council of Ministers of st. 3; the second sentence speaks of decisions without naming a body; (2) 'posebno obrazloženje' may be read as a special statement of reasons beyond the ordinary one; (3) the procedure law (ZUP čl. 200 st. 3 and 4) lets a regulation excuse the reasons of a discretionary decision in the public interest, but the citizenship law is the special law and a law. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 3 st. 4 (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > odluka Vijeće ministara Bosne i Hercegovine je diskrecionog karaktera i ne podliježe posebnom obrazloženju.
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 3 st. 5 (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > U slučaju da se ne prihvati zahtjev za dodjelu državljanstva, Ministarstvo civilnih poslova Bosne i Hercegovine će o tome obavijestiti podnosioca zahtjeva.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 34 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Odluke o odbijanju prijave za sticanje ili otpust ili odluke da se oduzme državljanstvo BiH, moraju sadržavati razloge u pisanoj formi.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -21729,6 +21742,86 @@ A Turkish woman has been married for six years to a citizen of Republika Srpska;
 - **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 10 tač. c (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
   > da ima odobren stalni boravak na teritoriji Bosne i Hercegovine
 
+### BIH-2349 · Refugee or stateless person expelled before the status was recognised: the expulsion does not affect naturalisation (state evidence rulebook 7/14 čl. 7 st. 2) vs no expulsion in force among the conditions the law keeps for them (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d with čl. 12 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A foreigner was expelled from BiH with a permanent ban on entry, was then recognised as a refugee, and has lived in BiH for five years since. The expulsion was never lifted. The rulebook says that it does not affect the naturalisation. The law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 9 st. 1; tač. d, the condition on expulsion, stays, so while the measure is in force they do not meet it. The body may naturalise under the one and may not under the other. Tač. d is read as it was meant (no such measure in force); as printed no one meets it (BIH-2321). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; the asylum law does not say so in the articles read, and the aliens law bars only its execution against the ban on return (čl. 108 st. 2); (2) čl. 49 of the law has the Ministry specify the evidence for čl. 12, which may be read as covering this rule, though it waives a condition and not a proof. The FBiH pair is a candidate of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva Bosne i Hercegovine naturalizacijom i olakšanom naturalizacijom, čl. 7 st. 2 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/KZPVK4yUqBE=)
+  > prije priznavanja izbjegličkog statusa ili privremenog boravka iz humanitarnih razloga za lice bez državljanstva, neće uticati na njegovu naturalizaciju.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. d (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da mu nije izrečena mjera sigurnosti protjerivanja stranaca iz zemlje ili zaštitna mjera udaljivanja stranaca sa teritorije Bosne i Hercegovine od strane organa čiji je legalitet uspostavljen Ustavom i da je ova odluka još uvijek na snazi
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 12 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > bez ispunjavanja uslova iz člana 9. stav (1) tač. b), c), f), i) i j)
+
+### BIH-2350 · Refugee or stateless person expelled before the status was recognised: the expulsion does not affect naturalisation (FBiH citizenship rulebook 85/16 čl. 27 st. 3) vs no expulsion in force among the conditions the law keeps for them (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. d with čl. 11 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The FBiH twin of the state pair of the same content (state evidence rulebook 7/14 čl. 7 st. 2). A recognised refugee living in Sarajevo, expelled with a permanent ban before the status was recognised, applies to the Federal Ministry. The FBiH rulebook repeats the state rulebook: the earlier expulsion does not affect the naturalisation. The FBiH law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 8 st. 1 and leaves tač. d, no expulsion still in force. Unlike tač. i, j and l of čl. 8, tač. d does not refer to a regulation of BiH, so the state rulebook does not enter the law through it (compare BIH-1942). Tač. d is read as it was meant; as printed no one meets it (BIH-1950). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; (2) čl. 48 of the law lets the minister regulate the evidence, though this rule waives a condition. Text: the rulebook is 85/16 with 38/22 and 26/25; the law is 34/16 (no amending act found). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **Federation of BiH**, Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana, čl. 27 st. 3 (Službene novine Federacije BiH 85/16, 38/22, 26/25) [source](https://www.fmup.gov.ba/files/Pravinik%20o%20postupku%2C%20dokaznim%20sredstvima%20i%20na%C4%8Dinu%20upisa%20dr%C5%BEavljanstva%20FBiH%20u%20mati%C4%8Dnu%20knjigu%20ro%C4%91enih%20i%20mati%C4%8Dnu%20knjigu%20dr%C5%BEavljana.pdf)
+  > prije priznavanja izbjegličkog statusa ili privremenog boravka iz humanitarnih razloga za lice bez državljanstva neće uticati na njegovu naturalizaciju.
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 8 st. 1 tač. d (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > da mu nije izrečena mjera sigurnosti protjerivanja stranca iz Bosne i Hercegovine, odnosno Federacije ili zaštitna mjera udaljavanja stranca sa teritorije Bosne i Hercegovine
+- **Federation of BiH**, Zakon o državljanstvu Federacije Bosne i Hercegovine, čl. 11 st. 1 (Službene novine Federacije BiH 34/16) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html)
+  > bez ispunjavanja uvjeta iz člana 8. stav (1) tač. b), c), f), i) i j) ovog zakona
+
+### BIH-2351 · Foreigner who can support himself or herself from savings: proof only by a constant source of income (state evidence rulebook 7/14 čl. 6) vs reliable proof of financial resources suffices (Zakon o državljanstvu BiH čl. 9 st. 1 tač. i)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second. The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. Savings are not a source of income, so the foreigner cannot prove the second way, which is left without content of its own. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included; (2) čl. 49 of the law has the Ministry specify the evidence, which may be read as letting it narrow the proof but hardly the condition. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva Bosne i Hercegovine naturalizacijom i olakšanom naturalizacijom, čl. 6 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/KZPVK4yUqBE=)
+  > stranac osigurava potvrdom o radnom odnosu na neodređeno vrijeme i visini plaće, ili dokazom o visini penzije, ili dokazom o drugim stalnim izvorima prihoda.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. i (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje;
+
+### BIH-2353 · Person of special benefit who has no stay in Bosnia and Herzegovina: proof of a registered stay must be enclosed (state rulebook 67/09 čl. 4 st. 2 tač. d) vs citizenship without the condition of residence (Zakon o državljanstvu BiH čl. 15)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A footballer who lives in Germany and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. The rulebook has every applicant enclose proof of a registered stay in BiH; the footballer has none. The rulebook itself does not ask it of persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c). Doubts: (1) the law frees from an approved permanent stay of three years, and a short registered stay is less than that, so the rulebook may be read as adding a formality and not the condition; (2) acquisition under čl. 15 is discretionary ('može'); (3) a stay can be registered on a visit. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page; a Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2 tač. d (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > dokaz o prijavljenom boravku u Bosni i Hercegovini;
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 15 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > lice može steći državljanstvo BiH bez ispunjavanja uslova iz člana 9. stav (1) tač. a), b) i f).
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 9 st. 1 tač. b (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva;
+
+### BIH-2354 · Person of special benefit registered in Bosnia and Herzegovina: the applicant must enclose proof of the registered stay (state rulebook 67/09 čl. 4 st. 2 tač. d) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (proved): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay. The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but it concerns čl. 9, 10, 12 and 14 of the law. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page; the procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2 tač. d (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > dokaz o prijavljenom boravku u Bosni i Hercegovini;
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2 (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > Uz zahtjev se prilaže:
+- **BiH (state)**, Zakon o upravnom postupku, čl. 127 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba.
+
+### BIH-2357 · Data from the central record of citizens may be given only on the authorisation of the minister and two deputy ministers (Uputstvo 27/00 čl. 5), although a citizen has a right to them (čl. 7 st. 1) and a minister has one deputy (state Zakon o ministarstvima čl. 20 st. 3)
+
+Severity: medium · Kind: impossible duty · Scope: law vs bylaw
+
+A naturalised citizen asks the Ministry of Civil Affairs for the data the central record holds on them. The instruction gives the citizen a right to receive them, so the Ministry has to give them; it may give data only on the authorisation of the minister and two deputies. The law on ministries, later than the instruction, gives each minister one deputy, so the second authorisation cannot be had and no data can be given to anyone. The instruction was written for the ministry of 2000 (civil affairs and communications). Doubts: (1) čl. 5 may be read with the later law as asking for the minister and the one deputy there is; (2) čl. 5 may be read as limiting only access by others, though it says 'samo' and names no exception for the citizen; (3) whether the instruction is still in force after the records rulebook 7/14; no act list shows its repeal, and 67/09 čl. 6 relied on it in 2009. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position; the law on ministries is an unofficial consolidated text of the Parliamentary Assembly. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- Duty: Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 7 st. 1
+- Situation in its scope: a citizen whose data are in the central record asks the Ministry for them under čl. 7 st. 1
+- Why it cannot be met: the data may be given only on the authorisation of the minister and two deputy ministers (čl. 5), and by law the minister has one deputy (law on ministries čl. 20 st. 3), so the required authorisation cannot exist
+
+- **BiH (state)**, Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 7 st. 1 (Službeni glasnik BiH 27/00) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf)
+  > kao i pravo da dobiju te podatke u jasnoj formi.
+- **BiH (state)**, Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 5 (Službeni glasnik BiH 27/00) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf)
+  > Podaci iz centralne evidencije daju se samo na osnovu ovlaštenja ministra i dva zamjenika ministra.
+- **BiH (state)**, Zakon o ministarstvima i drugim organima uprave Bosne i Hercegovine, čl. 20 st. 3 (Službeni glasnik BiH 5/03, 42/03, 26/04, 42/04, 45/06, 88/07, 35/09, 59/09, 103/09, 87/12, 6/13, 19/16, 83/17) [source](https://www.parlament.ba/law/LawDetails?lawId=1153)
+  > Ministar ima jednog zamjenika ministra koji se imenuje na isti način kao i ministar
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -26266,6 +26359,75 @@ A woman living in Brčko chose the citizenship of the Federation (FBiH citizensh
   > uvjerenje o državljanstvu Federacije za lica o kojima evidencije, prema Zakonu o državljanstvu Federacije, vodi Federalno ministarstvo izdaje to ministarstvo.
 - **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 39 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
   > Uvjerenje o državljanstvu BiH i državljanstvu entiteta izdaje organ koji vodi matičnu knjigu rođenih, odnosno knjigu državljana.
+
+### BIH-2355 · Stateless person of special benefit must enclose proof of the citizenship of the country of origin (state rulebook 67/09 čl. 4 st. 2 tač. b)
+
+Severity: low · Kind: impossible duty · Scope: law vs bylaw
+
+A stateless scientist asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). No state issues such proof to someone it does not regard as its citizen. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups, and here no item is for a stateless person; (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- Duty: Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2
+- Situation in its scope: a stateless person whose naturalisation would be of special benefit to Bosnia and Herzegovina files the request of čl. 4
+- Why it cannot be met: the list asks for proof of the citizenship of the country of origin; a stateless person is by definition regarded by no state as its citizen, so no state can issue that proof
+
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2 (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > Uz zahtjev se prilaže:
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 4 st. 2 tač. b (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > dokaz o državljanstvu zemlje porijekla;
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 15 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Ako se u pojedinačnim slučajevima naturalizacija lica smatra od naročite koristi za Bosnu i Hercegovinu, lice može steći državljanstvo BiH
+
+### BIH-2356 · Record of a person of special benefit: only the twelve data of the instruction on the central record (state rulebook 67/09 čl. 6 with Uputstvo 27/00 čl. 2 st. 3) vs also sex, former name, residence and date of acquisition (state records rulebook 7/14 čl. 7)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+The Council of Ministers admits a conductor as a person of special benefit and the Ministry of Civil Affairs enters the case. The rulebook 67/09 has the records of these persons kept under the instruction 27/00, which lists twelve data in čl. 3 (one parent, no sex, former name, residence or date of acquisition) and forbids any other. The records rulebook 7/14 puts the same persons into its record of acquisition and prescribes those further data. Neither names the other: 7/14 is the later act on the content of the Ministry's records, 67/09 the narrower one on these persons, so posterior and specialis point opposite ways. Doubts: (1) the central record and the record of 7/14 may be two records, and then both can be obeyed; 67/09 čl. 6 st. 1 speaks of 'evidencije' of these persons without a second one; (2) the instruction may have lost force when the Ministry regulated its records anew in 2014; no act list shows its repeal; (3) all are acts of state bodies below the law, 67/09 of the Council of Ministers and the two others of the Ministry. Text: 67/09 and 27/00 are each quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o postupku prijema u državljanstvo Bosne i Hercegovine lica koja se smatraju od naročite koristi za Bosnu i Hercegovinu, čl. 6 st. 1 (Službeni glasnik BiH 67/09) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_post.prij_._u_drz._bih_lica_koja_se_smatraju_od_narochite_koristi_za_bih.pdf)
+  > Evidencije lica koja su stekla državljanstvo Bosne i Hercegovine na osnovu odluka Vijeća ministara Bosne i Hercegovine vode se u skladu sa Uputstvom o vođenju centralne evidencije
+- **BiH (state)**, Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 2 st. 3 (Službeni glasnik BiH 27/00) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf)
+  > Osim podataka predviđenih ovim uputstvom u centralnu evidenciju se ne mogu unositi drugi podaci.
+- **BiH (state)**, Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva Bosne i Hercegovine, čl. 2 tač. c (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/6EqXm2zVpMA=)
+  > lica od naročite koristi za BiH iz člana 13. Zakona.
+- **BiH (state)**, Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva Bosne i Hercegovine, čl. 7 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/6EqXm2zVpMA=)
+  > Evidencija sticanja državljanstva BiH iz člana 2. sadrži sljedeće podatke: prezime i ime, JMB ako je određen, pređašnje prezime i ime, spol, datum, mjesto i država rođenja, prezime i ime roditelja, prebivalište/boravište ako ga lice ima
+
+### BIH-2358 · Renunciation by a citizen living abroad: the record gives as the day citizenship ended the day the ruling was served or published (state records rulebook 7/14 čl. 8) vs it ends when the mission posts the ruling (Zakon o državljanstvu BiH čl. 19 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A citizen living in Vienna renounces citizenship. The embassy posts the ruling on 3 March and it is served on 10 March. By the law citizenship ends on 3 March. The rulebook has the Ministry record the day of the end and says in brackets which day that is: the day the ruling was served, or published. The two bracketed days follow čl. 24 of the law, the general rule; čl. 19 st. 3 is the special rule for renunciation and is missing. A record of 10 March is false under the law, one of 3 March is not what the rulebook names. The FBiH pair on the same day is BIH-2324. Doubts: (1) the bracket may be read as examples; (2) 'datum dostave' may be read loosely as the day of dispatch; (3) čl. 24 st. 1 also names renunciation and the day of service, so the law itself needs the special rule to be read first. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva Bosne i Hercegovine, čl. 8 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/6EqXm2zVpMA=)
+  > datum prestanka državljanstva (datum dostave rješenja, datum objave rješenja u "Službenom glasniku BiH")
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 19 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > ili kad joj ga nadležno diplomatsko-konzularno predstavništvo Bosne i Hercegovine u inostranstvu uputi poštom.
+
+### BIH-2359 · Record of the Ministry's consents to naturalisation: content without the personal number (state records rulebook 7/14 čl. 9) vs the record contains it if assigned (Zakon o državljanstvu BiH čl. 35 st. 3 with čl. 36)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner with permanent residence, to whom a personal number was assigned as such (law on personal numbers čl. 30), is naturalised by the Federal Ministry, and the Ministry of Civil Affairs records its consent. The law has the records of čl. 36, this one among them, contain the personal number if there is one. The rulebook lists the content of this record without it, while its lists for the other three records (čl. 7, 8, 10) each have 'JMB ako je određen'. Read as closed, the list leaves out what the law orders. Doubts: (1) nothing in čl. 9 forbids a further entry, so an official can add the number and obey both, unless the list is closed ('sadrži sljedeće podatke'); (2) the omission may be a slip. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva Bosne i Hercegovine, čl. 9 (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/6EqXm2zVpMA=)
+  > Evidencija o predmetima saglasnosti iz člana 4. sadrži sljedeće podatke: prezime i ime, spol, datum, mjesto i država rođenja
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 35 st. 3 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Evidencije iz ovog člana i evidencije iz člana 36. sadrže jedinstveni matični broj, ako je određen.
+- **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 36 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
+  > Ministarstvo vodi evidencije o predmetima davanja svoje saglasnosti na rješenja nadležnih entiteskih organa o naturalizaciji stranih državljana
+
+### BIH-2360 · Personal number of a citizen by birth in the central record of citizens: entered (Uputstvo 27/00 čl. 3 with čl. 1) vs entered in records of citizenship only where a law expressly says so (state Zakon o jedinstvenom matičnom broju čl. 18)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+The instruction has the Ministry enter the personal number of every person in the central record, and says that this is the record of all citizens of BiH. The later law on personal numbers allows the number in a record of citizenship only where a law expressly provides for it. The citizenship law does so in čl. 35 st. 3 for the records of čl. 35 and 36: persons admitted under a treaty or as of special benefit, persons naturalised between 1992 and 2006, ends of citizenship, consents and later entries. A record of a person who is a citizen by birth is none of these, so for that person no law provides for the number. Doubts: (1) despite čl. 1 the title limits the record to naturalised persons, and for many of them čl. 35 st. 3 applies; (2) whether the instruction is still in force after the records rulebook 7/14; no act list shows its repeal. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).
+
+- **BiH (state)**, Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 3 (Službeni glasnik BiH 27/00) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf)
+  > Ministarstvo civilnih poslova i komunikacija upisuje u centralnu evidenciju slijedeće podatke: … jedinstveni matični broj (JMBG).
+- **BiH (state)**, Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije, čl. 1 st. 2 (Službeni glasnik BiH 27/00) [source](https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf)
+  > Ovim uputstvom se utvrđuje način i postupak vođenja centralne evidencije svih državljana BiH.
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 18 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Samo ako je to zakonom izričito propisano, JMB se upisuje u ličnu kartu, izvod iz matične knjige rođenih, vjenčanih i umrlih, radnu knjižicu, zdravstvenu legitimaciju, putnu ispravu, vozačku dozvolu, oružani list, evidenciju o državljanstvu
 
 ## Rejected candidates
 

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-2357",
+  "title": "Data from the central record of citizens may be given only on the authorisation of the minister and two deputy ministers (Uputstvo 27/00 čl. 5), although a citizen has a right to them (čl. 7 st. 1) and a minister has one deputy (state Zakon o ministarstvima čl. 20 st. 3)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije",
+      "gazette": "Službeni glasnik BiH 27/00",
+      "article": "čl. 7 st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf",
+      "quote": "kao i pravo da dobiju te podatke u jasnoj formi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o vođenju centralne evidencije lica koja su stekla državljanstvo BiH putem naturalizacije",
+      "gazette": "Službeni glasnik BiH 27/00",
+      "article": "čl. 5",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/uputstvo_o_vodjenju_centr._ev._lica_koja_su_stekla_drz._bih_naturalizacijom.pdf",
+      "quote": "Podaci iz centralne evidencije daju se samo na osnovu ovlaštenja ministra i dva zamjenika ministra."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ministarstvima i drugim organima uprave Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 5/03, 42/03, 26/04, 42/04, 45/06, 88/07, 35/09, 59/09, 103/09, 87/12, 6/13, 19/16, 83/17",
+      "article": "čl. 20 st. 3",
+      "url": "https://www.parlament.ba/law/LawDetails?lawId=1153",
+      "quote": "Ministar ima jednog zamjenika ministra koji se imenuje na isti način kao i ministar"
+    }
+  ],
+  "explanation": "A naturalised citizen asks the Ministry of Civil Affairs for the data the central record holds on them. The instruction gives the citizen a right to receive them, so the Ministry has to give them; it may give data only on the authorisation of the minister and two deputies. The law on ministries, later than the instruction, gives each minister one deputy, so the second authorisation cannot be had and no data can be given to anyone. The instruction was written for the ministry of 2000 (civil affairs and communications). Doubts: (1) čl. 5 may be read with the later law as asking for the minister and the one deputy there is; (2) čl. 5 may be read as limiting only access by others, though it says 'samo' and names no exception for the citizen; (3) whether the instruction is still in force after the records rulebook 7/14; no act list shows its repeal, and 67/09 čl. 6 relied on it in 2009. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position; the law on ministries is an unofficial consolidated text of the Parliamentary Assembly. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "found_in": "MH-1427",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a citizen whose data are in the central record asks the Ministry for them under čl. 7 st. 1",
+    "why_impossible": "the data may be given only on the authorisation of the minister and two deputy ministers (čl. 5), and by law the minister has one deputy (law on ministries čl. 20 st. 3), so the required authorisation cannot exist"
+  }
+}

@@ -1,0 +1,340 @@
+{
+ "issue": "MH-1427",
+ "kind": "sweep",
+ "title": "State rulebooks on evidence for naturalisation, citizenship records (7/14) and persons of special benefit (67/09) and the Uputstvo on the central record (27/00): within themselves and against the citizenship law, the guarantee rulebook and the FBiH citizenship acts",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "b5631fed7bea4ee41a9de01bb7414e0296e04434a571f28019ad8d4d7daa605a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "7266a692a58fea2f3af962d21c6e6e60500910651f237d558fcc6eafabd763b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+   "fingerprint": "ab024d3b1c031145b4edabe4c568f234da8f4bd0aa33ad24e04a04e72e9ae3d1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije",
+   "fingerprint": "b1a12ba9ab39279c55019e85a527bc7ae3041e009bb2f2a870a5434be37d2fee",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+   "fingerprint": "0b3c399b8877c095136d1de62e47986ef0f44fca4c10688336b5cd5dbefff703",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "dd0c74714e1285a91a5f2a265d85530e57960e2a2b0805f36af0fd738164a9dd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+   "fingerprint": "72f2cc55ccd3365081502ea5701fd6c0b151e44c08aa05293e807b365597a279",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+   "fingerprint": "c2e2b04d3e74432b91071bcecce3e8f0a4f832925658f425441c7e5ec9318697",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "The four acts read whole, within themselves, against each other and against the state citizenship law. Also read by provision: the state ZUP and the laws on ministries, personal numbers, aliens and asylum. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-2349",
+     "BIH-2351",
+     "BIH-2352",
+     "BIH-2353",
+     "BIH-2354",
+     "BIH-2356",
+     "BIH-2358",
+     "BIH-2359",
+     "BIH-2360"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)",
+     "State citizenship law čl. 1–50",
+     "Guarantee rulebook čl. 1–7",
+     "FBiH citizenship law čl. 1–51",
+     "FBiH citizenship rulebook čl. 1–19, 22–42, 45, 47, 56–77, 79–86"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "note": "The four acts against the guarantee rulebook and the FBiH acts. Of the FBiH rulebook čl. 20, 21, 43, 44, 46, 48–55 and 78 were only searched by keyword. The pairs of the law, the guarantee rulebook and the FBiH acts among themselves are MH-1414, MH-1056 and MH-1404. The RS citizenship law and the dual citizenship treaties are not in the corpus.",
+    "findings": [
+     "BIH-2350"
+    ],
+    "related": [
+     "BIH-2317",
+     "BIH-2325"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "No two rules of one act give a case different outcomes by a category; triage.py names no finite-case group.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "triage.py names two groups, evidence rulebook čl. 7 and Uputstvo čl. 1, neither eligible: one provision each, nothing in the act to compare.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "Every condition read. Uputstvo čl. 5 (authorisation of two deputies) is recorded once, as an impossible duty.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "Every duty and enclosure read.",
+    "findings": [
+     "BIH-2355",
+     "BIH-2357"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "definitions.py lists no definition, circle or term defined twice; special benefit rulebook čl. 2 (who is of special benefit) read by hand: st. 3 names sufficient cases of st. 1 and 2.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine corpus/state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine corpus/state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi corpus/state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "Domains: čl. 1 of each act. No case of them left without an outcome; the entity citizenship of a person of special benefit without a stay in BiH is outside them and waits for the RS law (leads file).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "In force since 29. 1. 2014 (evidence, records), 26. 8. 2009 (special benefit) and 27. 10. 2000 (Uputstvo). No act list shows a repeal; whether the records rulebook replaced the Uputstvo is a doubt written in BIH-2356, 2357 and 2360. The acts cite the law by the numbers before 22/16, mapped with corpus/notes.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Evidence rulebook 7/14 čl. 1–8 (all)",
+     "Records rulebook 7/14 čl. 1–11 (all)",
+     "Special benefit rulebook 67/09 čl. 1–8 (all)",
+     "Uputstvo 27/00 čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1427-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-postupku-prijema-u-drzavljanstvo-bosne-i-hercegovine-lica-od-narocite-koristi",
+     "state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

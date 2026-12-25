@@ -162,6 +162,7 @@ Acts: `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-d
 - **Text of 67/09.** It is a ministry's copy, not compared with the gazette page. A Croatian text on a law firm's site has a bracketed remark after čl. 4
   st. 2 (evidence of no conviction and no proceedings), which reads like an editor's comment. Check čl. 4 in the gazette before a finding relies on its list.
 - **čl. 3 of the evidence rulebook** prints an exemption (citizens of Srbija, Hrvatska, Crna Gora) as item d) of a list of proofs; its norm is a `permission`.
+- **Searched in MH-1427** (`documentation/leads/mh-1427-citizenship-rulebooks.md`): 12 candidates, BIH-2349 to 2360; the leads below are decided there.
 - **Leads, not findings** (read at extraction, not searched):
   - evidence: čl. 3 tač. d frees the citizens of three states from the proof, while the law's čl. 9 st. 1 tač. c keeps the condition for every foreigner; čl. 7 st. 2
     (an expulsion before the refugee status does not matter) with the law's čl. 12 st. 1, which does not free refugees from čl. 9 st. 1 tač. d; čl. 4 (evidence from
@@ -183,6 +184,7 @@ Acts: `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavl
   unresolved ('Uputstva' alone is no anchor).
 - **Is it still in force?** No act list shows a repeal. The records rulebook 7/14, issued under other articles of the law (33c and 43b, now 37 and 49), sets the Ministry's
   records on acquisition without naming the Uputstvo; 67/09 čl. 6 relies on it. A finding has to say how it reads this (a later act on the same subject may have replaced it).
+- **Searched in MH-1427** (`documentation/leads/mh-1427-citizenship-rulebooks.md`): 12 candidates, BIH-2349 to 2360; the leads below are decided there.
 - **Leads, not findings** (read at extraction, not searched; for MH-1427):
   - data: čl. 2 st. 3 forbids any datum outside the Uputstvo, and čl. 3 lists one parent and no sex, former name, residence, state of birth, date of acquisition or
     protocol number, all of which 7/14 čl. 7 has in the record of acquisition. They collide only if the central record and the record of 7/14 čl. 2 are the same;
