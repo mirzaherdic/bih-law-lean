@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2067 · Norms of the FBiH Zakon o tržištu vrijednosnih papira, part 1 (čl. 1–131, čl. 132 deleted): 536 norms, no unread or ambiguous unit; conventions for securities market laws and notes on the act (five references that do not fit as printed).
 - 2026-12-25 · MH-2071 · Norms of the Covenant on Civil and Political Rights (238), the European Convention (189) and Protocols 1, 4, 7, 12 and 16 (16, 20, 29, 20, 25): 530 new norms, every paragraph and item covered; conventions for human rights treaties; candidate searches filed (MH-2084, MH-2085)
 - 2026-12-25 · MH-2027 · Norms of the FBiH Zakon o obligacionim odnosima, čl. 456 to 685 (sale, exchange, sales order, loan, lease, work, construction, carriage): 520 norms, every paragraph and item linked; čl. 686 to 1109 remain (MH-2028, MH-2029); candidate search filed.
 - 2026-12-25 · MH-2053 · Kanton Sarajevo law on the ministries and other administrative bodies (40/22) searched against 35/05 and the laws that name a body: no candidate; the fire inspection of čl. 12 and 21 is divided by the FBiH fire protection law (as BIH-1886), the water inspection is settled by FBiH law on waters čl. 216 st. 2; schedule ks-min-insp

@@ -127,6 +127,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o notarima (MH-1981) | `notes/fbih--legal-profession.md` |
 | Zakon o obligacionim odnosima (MH-1994, MH-2009) | `notes/fbih--obligations.md` |
 | Zakon o zaštiti od klevete Federacije BiH (MH-2030) | `notes/fbih--obligations.md` |
+| Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067) | `notes/fbih--obligations.md` |
 | Zakon o mjenici and Zakon o čeku (MH-2066) | `notes/fbih--obligations.md` |
 | Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
 | Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |

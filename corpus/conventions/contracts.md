@@ -25,6 +25,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   određeno') are always a condition ('unless …'); compare a special law with such a norm only after reading it. A rule without these words has no such condition.
 - Value keys of obligations laws (MH-2010), besides `deadline_*` with `deadline_from`: `age_years_min` / `age_years_below` (an age completed / not yet completed), `deadline_working_days`,
   `multiple` (the earnest money returned twofold), `interval_months`, `count_witnesses`. The end of a right after a period is a `definition` with the period as `deadline_*`.
+- Securities market laws (MH-2067, the FBiH Zakon o tržištu vrijednosnih papira čl. 1-131) use, with the act's own term in parentheses: `issuer (izdavatelj)`, `foreign issuer`, `holder of the security (vlasnik
+  vrijednosnog papira)` (the owner, where the obligations law has 'imalac'), `Securities Commission of FBiH (Komisija za vrijednosne papire)`, `Securities Registry (Registar vrijednosnih papira)`, `authorised participant
+  (ovlašteni sudionik)`, `professional intermediary (profesionalni posrednik)` (also a bank doing securities business), `depositary bank (banka depozitar)`, `depositary (depozitar)`, `custodian bank (banka skrbnik)`, `client
+  (klijent)`, `broker, investment manager or investment adviser`, `holder of a qualifying holding`, `pledgee (zalogoprimatelj)`, `holder of the call option (imatelj prava otkupa)`.
+- Securities market laws (MH-2067): each mandatory element of a security, a decision on issue, an application or a prospectus is an `obligation` of the issuer on its own item; 'Komisija bliže uređuje' and 'Komisija može' are a `competence`,
+  'Komisija će' an `obligation`. A licence or consent given 'pod uvjetom' a), b) … is one norm per item with the condition 'together with the other items …': no item is enough alone. 'X može … samo' is a `prohibition` of the
+  rest, or a `permission` with 'only' in `action`. Values: `capital_km_min`, `percent_1` … `percent_4` (thresholds of a qualifying holding), `deadline_days_before`, `waiting_period_days` (a right that arises only after the
+  days have passed), `inactivity_months_min`, `retention_years_min`.
 - Effects, end and change of obligations (MH-2026, čl. 262-453) adds these addressees: `assignor (ustupilac)` / `assignee (prijemnik)` of a claim and `debtor of the assigned claim`,
   `new debtor (preuzimalac)` / `former debtor`, `surety (jemac)`, `person fulfilling (ispunilac)` (who fulfils another's obligation), `joint and several debtor (solidarni dužnik)` /
   `joint and several creditor (solidarni poverilac)`, `parties` (both sides, where the act names none).

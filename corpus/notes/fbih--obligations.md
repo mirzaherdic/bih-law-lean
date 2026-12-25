@@ -41,6 +41,20 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Unlabelled lists** in čl. 4 b), 7 st. 2 and 10 st. 1: one norm each. The third item of čl. 7 st. 1 is printed '(c)' and has no `tač.` form: it is on `čl. 7 st. 1`, `(item c)` in `action`.
 - **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. The rest is searched in MH-2040.
 
+## Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067)
+
+`corpus/fbih/zakon-o-trzistu-vrijednosnih-papira` (85/08, 109/12, 86/15, 25/17), Croatian; norms extracted for čl. 1-131 (`norms_partial`), čl. 133 to the end in MH-2068. The text is the Commission's unofficial consolidation.
+
+- **What a security is here**: only a dematerialised one, issued in a series and made out to a name (čl. 2 a), 4 st. 1, 6 st. 1 and 6), 'u smislu ovoga Zakona'. The obligations law defines a written document that may also be to bearer
+  or to order (čl. 234, 236). The definition limits this Act's scope, so the difference alone is no conflict; the list of elements (čl. 8) goes with čl. 235 of that law, whose st. 2 lets a special law add to it.
+- **References that do not fit as printed** (kept in `refs`, the doubt in `conditions` or `action`; compare the gazette before calling one a defect of the law): čl. 14 st. 1 'adresu iz stavka 1. ovoga članka' (no address there);
+  čl. 39 st. 2 names čl. 26 st. 1 n) for the reserved right to withdraw, which is o); čl. 52 st. 1 takes the period from čl. 51 (it is in čl. 50); čl. 66 st. 1 a 'zahtjev iz članka 21.' (an order to the
+  Registry); čl. 116 st. 1 names čl. 115 st. 2 b) for the investment policy, which is c). Čl. 34 st. 5 names čl. 33 st. 1 j) (the responsible persons), not k) (their statement), which can be meant.
+- **Terms that change**: čl. 74 st. 2 'pokazatelj neto tekućih sredstava', st. 3 to 5 'neto likvidnih sredstava', and st. 3 'brokersko društvo' for the professional intermediary. Čl. 112 'tražbine klijenta' does not say whether the
+  client is creditor or debtor. In čl. 7 st. 6 and 22 'ako je tako predviđeno njihovim propisima' may go with the last level of government only.
+- **'Profesionalni posrednik' includes banks** after čl. 71, correspondingly; čl. 76a st. 9 applies only čl. 76b to them, and čl. 72 st. 6 leaves their capital to a special law.
+- **Čl. 94 st. 1 and 2**: a licence from the RS or Brčko 'važi i na području Federacije', yet its holder applies for an approval; read them together (the approval is what čl. 100 suspends).
+
 ## Zakon o mjenici and Zakon o čeku (MH-2066)
 
 `corpus/fbih/zakon-o-mjenici` (32/00, 28/03) and `corpus/fbih/zakon-o-ceku` (32/00, 77/15), norms extracted in full (424 and 132). Diacritics are the project's (`meta.json`).
