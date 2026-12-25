@@ -24,7 +24,7 @@
       "quote": "vrši se za period od 01. septembra 2026. godine, do 30. augusta 2027. godine"
     }
   ],
-  "explanation": "The Programme co-finances places from 1 September 2026 to 30 August 2027, and halves the co-financing in August 2026. That month is over before the first payment under the Programme, so the halving never applies. As printed, a kindergarten and the parents are owed the full amount for August 2027, the only August of the period. August 2027 was probably meant. Doubts: (1) a reader may correct the year as an evident slip; (2) the rule might be meant for the preceding programme (2025/2026), under which August 2026 may fall; that programme is not in the corpus, and the paragraph speaks of 'sufinansiranje' without naming another programme; (3) the rule is dead only when read with the paragraph on the period, which limits all co-financing under the Programme. Text: 16/26, no correction found in the act lists up to 50/26. Found in MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md).",
+  "explanation": "The Programme co-finances places from 1 September 2026 to 30 August 2027, and halves the co-financing in August 2026. That month is over before the first payment under the Programme, so the halving never applies. As printed, the full amount is due for August 2027, the only August of the period. Proved in Lean in MH-1530 (Bih2105.defect, DeadRule): the halving reduces 'sufinansiranje po djetetu', which the paragraph just before it allows for the period only, so its conditions are a day of August 2026 and co-financing under this Programme, and they never hold together. Doubts: (1) August 2027 was probably meant, and a reader may correct the year as an evident slip; the rule would then live (live_if_2027), but that corrects the text, and no correction was published; (2) the rule might be meant for August 2026 under the preceding programme (2025/2026), which is not in the corpus; read as reaching co-financing under any programme it would live (live_if_any_programme), but the paragraph names no other programme and the act limits itself to 2026/27. Text: 16/26, no correction found in the act lists up to 50/26. Found in MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md).",
   "defect": {
     "rule_norm": 1,
     "condition": "U mjesecu augustu 2026. godine",
@@ -32,5 +32,9 @@
   },
   "status": "candidate",
   "found_in": "MH-1528",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2105",
+    "theorem": "BihLaw.Findings.Bih2105.defect"
+  }
 }
