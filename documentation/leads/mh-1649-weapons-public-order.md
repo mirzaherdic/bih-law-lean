@@ -70,3 +70,23 @@ All in the SBK weapons law, for MH-1680. Not checked as conflicts.
 ## Text to be settled
 
 - K10 public order law: čl. 6 st. (2) is misprinted in the gazette ('od 6’ .00 do 1.200,00 KM'), so the lower limit of the fine is not known; the correction 7/23 does not touch it. Compare the certainty of misdemeanours.
+
+## Public order, noticed in extracting the norms (MH-1678)
+
+Not checked as conflicts either.
+
+- **K10 čl. 47: the old law for old misdemeanours.** The law of 2007 applies to every misdemeanour committed before the new law, with no exception for a milder new law. A word search of the FBiH
+  misdemeanour law found no rule on the milder law, only the principle of legality (čl. 4): look for one in the constitutions and the human rights convention before making a candidate.
+- **K10 čl. 40 st. (3) and (5): appeal to the body that decided.** The Ministry lays down the security measures by decision, and the appeal against that decision goes to the Ministry: compare the FBiH administrative procedure law.
+- **K10 čl. 20.** The heading and čl. 2 ff) speak of impermissible symbols, but st. (1) fines displaying any symbol, drawing or film that endangers the peace of citizens; the defined term is not used in the article's text.
+- **K10 čl. 8 st. (2) and (3).** Noise from a vehicle (200 to 400 KM) is also 'stvaranje buke na drugi način' (500 to 1.000 KM) in a public place: two ranges for one conduct.
+- **SBK čl. 8 o) and p).** A misdemeanour of a minor under 16 between 23 and 6 fits both items, with 100 to 500 KM and 200 to 1.000 KM.
+- **SBK čl. 11.** St. (1) obliges the shop owner and the caterer too, but st. (2) fines only the legal person, its responsible person and the person entrusted with running the shop.
+- **SBK čl. 16.** It lists the temporary seizure by the police (čl. 14) among the protective measures that may be imposed without another sanction.
+- **HNK čl. 5 st. (1) i), st. (4) h).** Loud music from a device in a public place: 100 KM as unnecessary noise by handling audio devices, 500 to 1.000 KM as too loud music.
+- **HNK čl. 7 st. (6) to (8), K10 čl. 38 st. (6) and (7).** They fine companies for not acting on paragraphs whose duties are laid on the municipal council and the authorised organisation: check whom the prohibition binds.
+- **HNK čl. 8 st. (5) and čl. 11.** St. (5) lets the ban on the activity be imposed on the Ministry's proposal and on the person running the shop, with no duration; čl. 11 st. (1) covers čl. 8 too, up to 6 months, but not that person.
+  Čl. 11 st. (2) makes a ban of 3 to 6 months mandatory for a repeated misdemeanour: compare the FBiH misdemeanour law.
+- **HNK čl. 14 st. (6) and (7).** Only the appeal against the ban on further collecting (st. 5) has a body, not the one against the refusal (st. 4), and st. (7) cites 'rješenje iz stava (6)', which holds no decision.
+- **Notice of fireworks.** SBK 72 hours, K10 seven days, HNK eight days before the event; the ban is delivered 24, 48 and 48 hours before it.
+- **HNK čl. 2 st. (3) and čl. 4: the replaced misdemeanour law.** They cite the FBiH misdemeanour law 31/06 (čl. 27 for the educational measures of younger minors); the law in the corpus ended it (čl. 113) and has the rule in čl. 41.

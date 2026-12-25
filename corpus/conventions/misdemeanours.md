@@ -42,3 +42,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   the paragraph, `(item lj)` in `action`. ŽZH čl. 9 to 13 number no paragraph, though the law cites them as 'stavka (1)': `refs` name them without `st.`. Articles that fine legal persons (ŽP čl. 9, ŽZH čl. 14 to 18)
   have one norm per item and kind of offender, ŽZH also for `person carrying on an independent business activity (osoba koja obavlja samostalnu poslovnu djelatnost)`. ŽP čl. 8 st. 5 prints its range without a currency
   ('od 300,00 do 900,00'); it is read as KM, as in the other paragraphs.
+- Public order laws of Srednjobosanski kanton, Kanton 10 and Hercegovačko-neretvanski kanton (MH-1678): the conventions of MH-1646 and MH-1667, with these differences. SBK čl. 8 mixes items `ć)`, `č)`, `dž)`, `lj)` … with plain
+  letters, so all are on `čl. 8`, `(item ć)` in `action`; the fine is that of čl. 9, named in `refs`, and čl. 9 has one norm per range. HNK čl. 5 and K10 čl. 4 to 35 are themselves the penal provisions: no norm per range. K10 čl. 2 items
+  `aa)` to `ff)` are on `čl. 2 st. 1`; its čl. 35 prints two paragraphs (2), the second is on `čl. 35`. K10 aggravated forms ('u sastavu grupe', a mask, the reason or the victim) are one norm per paragraph, the alternatives in one
+  condition. K10 fines a legal person and a person carrying on an independent business activity in the same sentence: one norm each.
+  Misprinted amounts: a reading is in `values` only when the gazette's digits allow one, and `conditions` quotes the print (K10 čl. 11 st. 2, čl. 13 st. 2, the 30 days of čl. 42 st. 2); K10 čl. 6 st. 2 has `fine_max_km` alone. Other
+  keys: `period_hours_max` (K10 čl. 39, seizure of sound equipment), `period_days_max` (HNK čl. 8 st. 8, closing of premises), `period_days_min` (K10 čl. 42 and 44, keeping recordings).
