@@ -3,7 +3,7 @@
   "title": "Money from the development fee in Hercegovačko-neretvanski kanton: the fund's money may not pass into private ownership on any ground (Zakon o prostornom uređenju čl. 66 st. 3) vs it is used also for the compensation of former owners (FBiH Zakon o građevinskom zemljištu čl. 63 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-1197. Addressee: the municipality in the canton that holds the money of the development fee. The federal law gives it three uses, the first being compensation to former owners, which the municipality pays (čl. 69 st. 3). The cantonal law puts the fee for development and the fee for advantages (the federal rent) into the fund and forbids passing the fund's money into private ownership on any ground; compensation paid to a natural person becomes that person's property. Witness: a municipality with only fee money pays compensation for a parcel taken over from its former owner. Doubts: (1) read literally st. 3 would also bar paying a building contractor, so it may mean only gifts or the privatisation of the fund's assets; the words 'niti po kojemu osnovu' speak against a narrow reading. (2) Preparing land includes settling property relations with owners (HNK čl. 63), so st. 2 alone would allow the compensation; only st. 3 forbids it. (3) A municipality may pay the compensation from other money, but the federal rule says what this money is used for. Time: the FBiH Zakon o stvarnim pravima (66/13, applied six months after its entry into force) ended the application of older rules that dispose of state-owned immovables differently (čl. 370 st. 1), turned rights of use into ownership (čl. 339, 347 st. 4) and prevails in a collision (čl. 371 st. 3); the case is compensation for land taken over before then, or still unpaid. Text: 67/05 with the judgment U-64/17 (94/18) applied in corpus/, no official consolidated text.",
   "found_in": "MH-1197",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2072",
+    "theorem": "BihLaw.Findings.Bih2072.not_genuine"
+  },
+  "rejected_reason": "No conflict on any reading of čl. 66 st. 3 that leaves the paragraph before it an effect, proved in Lean (MH-1493): BihLaw.Findings.Bih2072.not_genuine (general, no_collision). St. 2 orders the fund's money to be used for preparing and equipping land and for plans, and čl. 63 st. 1 of the same law counts settling the property relations with the owners as preparing the land, so the compensation of former owners is a use st. 2 orders. Read literally, 'niti po kojemu osnovu' would bar it, but it would then equally bar paying the builder and the planner, and st. 2 would order what st. 3 forbids (literal_reading_empties_st2). Read as barring gifts, or transfers outside the uses of st. 2, it leaves the compensation, which is paid for land taken over, allowed. Weak point: the literal words support the reading not taken; on it the federal rule collides (collision_if_literal), as does the cantonal article with itself."
 }

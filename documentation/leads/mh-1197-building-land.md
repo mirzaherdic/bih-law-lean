@@ -72,3 +72,11 @@ leave bases, criteria and amount to the council: another matter); HNK čl. 65 st
 fee is the actual cost, čl. 70 st. 1); HNK čl. 65 st. 5 (cost of the detailed plan; preparing land includes it, čl. 63); HNK čl. 66 st. 2 (settling property
 relations is part of preparing land, čl. 63); Sarajevo čl. 46 st. 4 (who computes the fee where the Ministry permits: in BIH-2081's subject). The cantonal rules on
 parcelation (HNK čl. 67, Srednja Bosna čl. 93, Kanton 10 čl. 95) clash with ZGZ čl. 81 as printed; see BIH-2069.
+
+## E. Decided in MH-1493
+
+- BIH-2073 to 2078 proved on one reading: 'dokaz da je platilo' is proof of a payment made, and čl. 62 st. 4 still binds for persons allotted land before the ZSP
+  applied (5 March 2014). Tuzla and Goražde have witnesses before that day and do not need the second reading; the other four cantonal laws are later and do.
+  Srednja Bosna has an express rule on the contract in its Zakon o građenju čl. 37 st. 9, added to BIH-2078.
+- BIH-2072 rejected: čl. 66 st. 3 read so that st. 2 keeps an effect leaves the compensation of former owners payable (HNK čl. 63 counts it as preparing the land).
+- BIH-2090 stays a candidate: whether the pooled fees stay the units' revenue is open; the cantonal regulation under čl. 59 st. 3 would decide it.
