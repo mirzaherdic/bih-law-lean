@@ -1,0 +1,19 @@
+# MH-1715: does a federal law on archives name the form of a cantonal archive? (BIH-1889)
+
+The certifying session left one doubt open: a federal law might provide for cantonal archives and so take them out of the list of
+FBiH Zakon o organizaciji organa uprave (35/05) čl. 47 st. 2. **It does not, as far as the text read shows.**
+
+**Read** (a lead only: the law is not in `corpus/`, so no finding cites it): Zakon o arhivskoj građi Federacije Bosne i Hercegovine, whole,
+čl. 1 to 48, in the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/50_bos.htm` (fetched 2026-12-25,
+SHA-256 `923962a8f489724744215dcd71af3228979a1d9ea4c3dad414411e6972dbb6ae`). The page names no gazette; other sites file it as 45/02.
+Amendments were not searched.
+
+| Provision | Says | Effect on BIH-1889 |
+|---|---|---|
+| čl. 10 st. 2 | Questions on the registry and archival material of cantonal, city and municipal bodies are regulated by a law of the canton | Gives the canton the subject matter, not the form of the organisation |
+| čl. 10 st. 3 | That law secures the principles of čl. 11, 12, 14 to 19, 21, 24, 29 | None is about the form of an archive |
+| čl. 32 to 36 | Tasks of the Arhiv Federacije | The Federation's own archive only |
+| čl. 37, 41 | Archival examination in the cantons; archival tasks in cantonal bodies; 'nadležni arhiv' | Presuppose an archive, name no form |
+| čl. 47 | Cantons align their laws on archival material | – |
+
+No article founds a cantonal archive, requires one or says what kind of organisation it is. The law is also earlier than 35/05.
