@@ -4,6 +4,7 @@ Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`)
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-sarajevo--police-and-pay.md`: internal affairs, police, civil service and pay.
+`corpus/sources/canton-sarajevo--constitution-and-government.md`: the Constitution, the Government and the administration.
 
 ## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
 

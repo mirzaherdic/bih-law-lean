@@ -124,6 +124,27 @@ Act: `canton-sarajevo/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` (18/07, 7/0
 - **Read from the context**: čl. 7 st. (5) and (6) do not say who refuses or forbids; the norms name the mayor, who gives the approval (st. (2)), with the condition that the text names no actor.
 - Leads: `documentation/leads/mh-1647-weapons-public-order-ks-bpk.md`.
 
+## Constitution and law on the Government (MH-2054)
+
+Acts: `canton-sarajevo/ustav-kantona-sarajevo`, `canton-sarajevo/zakon-o-vladi-kantona-sarajevo`
+
+- **Citing.** Both acts cite paragraphs by position. Čl. 24 to 26 and 31 of the Constitution are deleted (`repealed`); items deleted without relettering leave gaps (čl. 13 g), 18 c), f), g), 28 e)).
+  Lists printed '1.' (čl. 4c, 4d, 4e) stay on their paragraph; čl. 4d st. 1 item 7 has sub-items a. to d.
+- **As printed, not our slips**: '35 (četrdesetpet)' deputies in čl. 17 st. 1 (Amendment XIV changed only the figure); 'Ako jedan konstitutivni narod i Ostali nije zastupljen' (čl. 18a st. 4); čl. 21b st. 2, where
+  Amendment XLVIII found no words to change. Čl. 18 to 21b, 27 and 29 mix the words of 1996 with those of 2004 and 2013.
+- **Not norms any more**: čl. 43 to 51 are transitional provisions of 1996; čl. 45, 46 and 49 speak of a President of the canton, abolished in 2004.
+- **The law**: 'stava l.' (letter l) in čl. 19 st. 2 and čl. 27 st. 2 means st. 1. The references of čl. 13 are those of the correction 37/14.
+- **Leads, not findings**, for the candidate search:
+  - Constitution čl. 38 st. 6 (municipalities may introduce no other taxes or revenues unless a referendum agrees; from 1996) against st. 3 to 5 (2017: own taxes, borrowing, local fees whose rates they set).
+  - Constitution čl. 17 st. 3 (the Assembly calls and conducts the elections) against the Izborni zakon BiH; čl. 17 st. 1, figure and word.
+  - Constitution čl. 21 st. 2 (majority of all elected deputies for every regulation) against čl. 19 st. 2, 27 st. 4 and 21b st. 5 ('većinom glasova', 'prostom većinom glasova').
+  - Constitution čl. 21a st. 2 and 4, 21b st. 1 (club of the Others) against the FBiH Constitution čl. V.7a, V.7b (clubs of the constituent peoples).
+  - Constitution čl. 35 st. 2 (the Assembly's regulations fix number and area of the municipalities) against the FBiH Constitution and laws.
+  - Law čl. 18 st. 2 (simple majority of the members who vote, more than half present) and st. 3 against Constitution čl. 27 st. 6.
+  - Law čl. 27 (in a state of war or immediate danger of war the Government adopts regulations within the Assembly's competence): the Constitution čl. 28 names no such power.
+  - Law čl. 8 st. 3 to 6, čl. 9 and 13 (who acts for the premier, resignation by the naming of a candidate) against Constitution čl. 27 and 27a.
+  - Law čl. 7 (12 ministers) against the law on the ministries (MH-2042).
+
 ## Law on the ministries and other administrative bodies (MH-2042)
 
 Act: `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo` (40/22, as published)
