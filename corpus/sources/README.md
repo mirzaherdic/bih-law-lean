@@ -229,5 +229,6 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on fire protection and firefighting (MH-1716) | `fbih--civil-protection` |
 | Rulebooks on the registers of the Agency for identification documents (MH-1720) | `state--registers-and-travel` |
 | Bylaw on the entry and residence of foreigners (MH-1722) | `state--registers-and-travel` |
+| Law on proceedings before the Constitutional Court of FBiH (MH-1723) | `fbih` |
 | SBK: law on fire protection and firefighting (MH-1726, MH-1731); the issue 15/12 | `canton-srednjobosanski` |
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `state--registers-and-travel` |

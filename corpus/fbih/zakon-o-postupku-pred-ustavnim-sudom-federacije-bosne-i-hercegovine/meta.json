@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+  "source_urls": [
+    "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+    "https://web.archive.org/web/20181222152938id_/http://www.ustavnisudfbih.ba:80/sr/dokumenti/zakon_o_postupku.pdf",
+    "https://web.archive.org/web/20181222152858id_/http://www.ustavnisudfbih.ba:80/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+    "https://web.archive.org/web/20040715194416id_/http://www.ustavnisudfbih.ba:80/bos/osnov/zakon.html"
+  ],
+  "fetched_at": "2026-12-25T05:44:45Z",
+  "consolidated": false,
+  "articles": 54,
+  "notes": [
+    "Law of the Constituent Assembly of the Federation of BiH of 19. 9. 1995, promulgated on 14. 10. 1995 (No. US-01-467/95), Službene novine Federacije BiH 6/95. The day of publication was not found (the free act lists start in 1996), so no date of entry into force is given (čl. 52: the eighth day from publication). Amended once: 37/03 (31. 7. 2003), in force the day after publication (its čl. 14).",
+    "Text: the Constitutional Court of FBiH's own copies of 6/95 and of 37/03 in Serbian (Cyrillic), Internet Archive's copies of 22. 12. 2018; not gazette pages. The gazette pages were not read. The Court's Bosnian page of 6/95 (15. 7. 2004) was compared word by word: the same provisions; the differences are of language only ('osigurava' for 'obezbjeđuje', 'osoba' for 'lice', 'tijelo' for 'organ'). No Bosnian copy of 37/03 was found, so the whole act is kept in Cyrillic; its title here is the gazette's Latin one.",
+    "The capital 'A' the copies type in Latin letters inside Cyrillic words ('ЗAКОН', 'Aко') is read as Cyrillic; 'IV.A.18' is kept. Two missing spaces put in ('која јепредмет', čl. 22; 'кантона,односно', čl. 30). Kept as printed: 'Станке' and 'захјев' (čl. 33), 'одучено' (čl. 50).",
+    "37/03 čl. 5 (čl. 43): 'у шестом реду, иза ријечи ''интереса'' ставља се тачка, а остали дио текста брише се'. The word stands four times in čl. 43. The line numbers of 37/03 (čl. 1, 7, 8) fit a gazette column of 56 to 59 letters, where line 6 has 'постојања виталних интереса, друге податке': the text is cut there, so the signature and the seal of the applicant are no longer asked for. The gazette page was not seen.",
+    "37/03 čl. 8 (čl. 46): 'у трећем и четвртом реду ријеч ''Предсједник'' замјењује се ријечима: ''један од потпредсједника'''. Read as a slip for 'Потпредсједник': that word stands in lines 3 and 4 of a column of that width and čl. 7 changes it so in čl. 45. Taken literally, the President of the Federation would not be a party to the proceedings for their own removal.",
+    "37/03 čl. 1 says that 'и српског језика' replaces the full stop of čl. 4 st. 2; the full stop is kept at the end of the sentence. 37/03 čl. 2 quotes 'виталног интереса' where čl. 9 has 'виталних интереса'. 37/03 čl. 11 leaves the quotation of čl. 49 open.",
+    "References left behind by later changes of the Constitution, kept as printed: čl. 35 and 39 cite čl. IV.C.10 (3) for constitutional questions referred by courts, which is st. 4 today (st. 3 is now the protection of local self-government; the Constitution's own čl. IV.C.11 to 13 have the same old number); čl. 42a and 42b cite Amendment XL (čl. IV.A.18a), which Amendment CXIX (79/22) deleted, its content now in čl. IV.A.18 (Amendment CXVIII). čl. 36 and 39 name the Human Rights Court, which čl. IV.C.10 no longer names.",
+    "Amendment check: act lists of Službene novine FBiH 1996-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, 'USTAVNIM SUDOM', 'USTAVNOM SUDU', read 2026-12-25): 37/03 is the only amending act; the Court itself cites the law as '6/95 i 37/03' in 20/26 (13. 3. 2026). Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 were not conclusive.",
+    "Paragraphs are not numbered and are cited by position ('става 1. овог члана').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 37/03 čl. 1: replace čl. 4; 37/03 čl. 1: replace čl. 4; 37/03 čl. 1: replace_paragraph čl. 4; 37/03 čl. 2: replace čl. 9; 37/03 čl. 3: set_title čl. 42; 37/03 čl. 3: replace_article čl. 42; 37/03 čl. 4: insert_article čl. 42a; 37/03 čl. 4: insert_article čl. 42b; 37/03 čl. 5: replace čl. 43; 37/03 čl. 6: replace_article čl. 44; 37/03 čl. 7: replace čl. 45; 37/03 čl. 8: replace čl. 46; 37/03 čl. 8: replace čl. 46; 37/03 čl. 9: set_title čl. 48; 37/03 čl. 10: replace_article čl. 48; 37/03 čl. 11: replace_article čl. 49; 37/03 čl. 12: replace_article čl. 50; 37/03 čl. 13: replace_article čl. 51."
+  ],
+  "paragraphs_by_position": true
+}

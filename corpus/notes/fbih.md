@@ -14,6 +14,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--health.md`: health institutions, pharmacies, specialisations of health workers..
 `corpus/notes/fbih--legal-profession.md`: advocates, their chambers and discipline.
 `corpus/notes/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection is below).
+`corpus/notes/fbih--courts.md`: the courts, the Constitutional Court's procedure, the Federal Attorney's Office.
 `corpus/notes/fbih--civil-protection.md`: fire protection and firefighting.
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
@@ -232,28 +233,6 @@ Acts: `fbih/zakon-o-upravnim-sporovima`
 - **Wrong references with one evident reading, not findings.** čl. 46 st. 3 names the panel of čl. 42 st. 3 (meant: čl. 6); čl. 74 cites čl. 73 st. 2
   for the bodies that stand in st. 3; čl. 62 st. 2 cites čl. 63–71 and leaves out čl. 72.
 
-## Zakon o sudovima u Federaciji BiH (MH-1368)
-
-Act: `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine`
-
-- **Which court keeps the court register.** The ten municipal courts in Bihać, Orašje, Tuzla, Zenica, Goražde, Travnik, Mostar, Široki Brijeg, Sarajevo and
-  Livno, each for its whole canton: 'Poslove upisa u registre pravnih lica vrše općinski sudovi …' (čl. 24; čl. 27 tač. 5 g). Business entities
-  and institutions alike: the text says 'pravna lica' and makes no exception. The cantonal court has no such work (čl. 28 names none; its tač. 3 g
-  leaves 'druge poslove određene zakonom').
-- **Since when.** Since 12. 7. 2005, when 38/05 entered into force; no later amendment touches čl. 24. Čl. 76 moves the pending register cases whose
-  jurisdiction changed to the new courts. Which court kept the register before is not in the corpus: čl. 76 st. 3 points to the
-  Zakon o postupku upisa pravnih lica u sudski registar (4/00 and amendments).
-- **It is the law that Zakon o registraciji poslovnih subjekata čl. 8 st. 1 refers to.** Its čl. 80 st. 2 puts it before other laws in the Federation that are contrary
-  to it, except special jurisdiction of the Supreme Court under a federal law (st. 3); st. 4 gave the cantons 90 days to align theirs.
-- **Text.** Paragraphs are unnumbered and cited by position. Items 'a)' under 'N)' and dashes (čl. 27, 28) are further norms on `čl. N tač. T`. Courts of 63/10, 7/13 and 85/21
-  (Lukavac, Banovići, Jajce, Čitluk, Srebrenik, Tomislavgrad) begin work only when conditions are met: the norms' conditions say so; whether they have was not read.
-- **Addressees.** `municipal court (općinski sud)`, `cantonal court (kantonalni sud)`, `Supreme Court of the Federation (Vrhovni sud Federacije)`, `court (sud)` for all, `Municipal Court in <seat> (Općinski
-  sud)`, `president of the court (predsjednik suda)`, `High Judicial and Prosecutorial Council (…)`, `ministry of justice (Federal or cantonal; …)`. Value keys: `count_courts`,
-  `count_judges`, `experience_years_min`, `penalty_years_max`, `penalty_years_over`, `quorum_fraction_min`, `reduction_percent_max`, `wait_days`.
-- **Searched in MH-1384** (`documentation/leads/mh-1384-courts-law.md`): BIH-2284, 2285; the leads below are decided there. Čl. 24 against the laws that give the register of institutions to another court: cantonal laws on institutions čl. 66 st. 2 (BIH-1866, 1867) and the decree on institutions
-  čl. 47 st. 1 ('viši sud'). Čl. 37 st. 2 cites the criteria of čl. 41 (evaluation of judges) where čl. 42 has those on staff. Čl. 76 st. 1 cites čl. 27 tač. 4 g), since 22/06 tač. 5 g). Čl. 28 tač. 1 d) (all administrative
-  disputes) beside Zakon o udruženjima i fondacijama čl. 32. Čl. 27 tač. 1 (all proceedings against minors), čl. 9 and 79 (lay judges) beside the criminal procedure laws.
-
 ## Uredba sa zakonskom snagom o ustanovama (MH-1185)
 
 Act: `fbih/uredba-sa-zakonskom-snagom-o-ustanovama`
@@ -279,19 +258,6 @@ Act: `fbih/uredba-sa-zakonskom-snagom-o-ustanovama`
   - **The decree, cited by gazette in the canton's own laws:** Bosansko-podrinjski, Unsko-sanski, Zeničko-dobojski, Sarajevo.
   - **None found, not settled:** Tuzlanski, Srednjobosanski, Hercegovačko-neretvanski. Their laws name no gazette; a finding that needs the decree there says that it assumes this.
 - The cantonal laws and the decree differ on the acting director, the director's term and the board's name: `documentation/leads/mh-1190-cantonal-institutions.md`, `documentation/leads/mh-1199-zzh-institutions.md`.
-
-## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
-
-Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`
-
-- **Citing.** No paragraph is numbered: `st. P` is the P-th. The dashes of čl. 28 are further norms on the article with '(item N)'.
-- **Text.** 2/95 with 12/98, 18/00 and 61/06 applied. The quotes keep the misprints listed in `meta.json`.
-- **A reading.** 61/06 čl. 13 replaces 'zamjenik' by 'zamjenicima' in čl. 30 st. 2; applied to 'zamjeniku Premijera'.
-- **Old offices.** Čl. 21, 25, 30, 33 and 43 still name 'Premijer', his deputy and the Parliament's confirmation.
-- **Leads, not findings** (each disposed of in `documentation/leads/mh-1075-zzh-constitution-appointments.md`). Čl. 24 (four years; deputies without a term), 26 st. 3 (no other service or job) and 26 st. 4 (immunity) beside the ŽZH attorney
-  law; čl. 26 st. 3 against Izborni zakon čl. 2.12 st. 4, as in BIH-1539. Čl. 21 (appointment by the Prime Minister) against the appointments law and the Constitution. Čl. 8 st. 1
-  (bodies without legal personality) against čl. 10 st. 2 and 15 ('pravna lica iz člana 8.'). Čl. 32 cites items 3 and 4 of čl. 28,
-  printed as dashes. Čl. 16a (binding instructions to cantonal offices) against the cantons' laws and FBiH Constitution čl. III.
 
 ## Zakon o principima lokalne samouprave (MH-1354)
 

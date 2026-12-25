@@ -8,7 +8,7 @@
   Zapadnohercegovačke (čl. 25, 44, 55), the only cantonal constitutions in the corpus. Found by search for 'imunitet' and for liability and prosecution.
 - **For the reading:** Constitutional Court of BiH, U 24/03 of 22. 9. 2004.
 - **Not in the corpus, so not compared:** the rulebook of 1/03 (not found, `corpus/sources/fbih--criminal-law-and-registers.md`, "Law on immunity"); the FBiH Zakon o
-  parničnom postupku (MH-85, candidates MH-89); the law on proceedings before the Constitutional Court of the Federation (MH-1723); the other eight cantonal constitutions.
+  parničnom postupku (MH-85, candidates MH-89); the law on proceedings before the Constitutional Court of the Federation (compared since, MH-1723); the other eight cantonal constitutions.
 
 ## 2. Candidate
 
@@ -25,7 +25,7 @@ Recorded before: BIH-1861, BIH-2286 (detention of deputies), BIH-2287 (approval 
 | ZIm čl. 6 st. 3, 7 st. 2: 'konačna i obavezujuća' and yet open to an appeal | One paragraph states both, so the appeal is the exception to the finality it names: final for the ordinary courts. U 24/03 paras 44, 45 reads it so. Nobody is told both to appeal and not to |
 | ZIm čl. 6 st. 3, 7 st. 2 vs Ustav čl. IV.C.10 | St. 5 gives the Constitutional Court the questions that arise from the laws on immunity |
 | ZIm čl. 6 st. 3 vs ZKP čl. 248 st. 3, 334 st. 2 (no appeal), 335 (appeal to the higher court) | Settled by ZIm čl. 5: the ordinary law applies unless this law provides otherwise |
-| ZIm čl. 6 st. 3 names no time limit for the appeal | Not a gap in criminal cases: čl. 5 leads to ZKP čl. 335 st. 2 (three days). In civil cases it depends on laws not in the corpus (MH-89, MH-1723) |
+| ZIm čl. 6 st. 3 names no time limit for the appeal | Not a gap in criminal cases: čl. 5 leads to ZKP čl. 335 st. 2 (three days). In civil cases it depends on laws not in the corpus (MH-89); the Court's own law names no time (MH-1723) |
 | ZIm čl. 3 st. 1 vs Ustav čl. IV.A.13, V.7 st. 8 | Same persons, same immunity |
 | ZIm čl. 3 st. 2 (executive: civil liability) vs the Constitution | The present text has no provision on their immunity; silence |
 | ZIm čl. 3 st. 1 vs ZKP čl. 18 | The duty to prosecute yields where a law provides otherwise |

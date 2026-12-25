@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2289",
+  "title": "Who elects the judges of the Council for the Protection of Vital Interests: the House of Representatives and the House of Peoples (Zakon o postupku pred Ustavnim sudom FBiH čl. 42 st. 2) vs the Constitutional Court from among its judges (Ustav Federacije BiH čl. IV.A.17b st. 3, Amendment CXVII)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+      "article": "čl. 42 st. 2",
+      "quote": "Судије бира Представнички дом и Дом народа."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+      "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+      "article": "Amandman CXVII",
+      "quote": "Sudije bira Ustavni sud iz reda sudija tog suda."
+    }
+  ],
+  "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: whoever fills a seat on the seven-member Council that decides whether a law touches a vital interest. Witness: a seat becomes free after 5. 10. 2022. By the law the two Houses elect the member; by the Constitution the Constitutional Court does. One seat cannot be filled by both elections. The law copied the Constitution's earlier text (čl. IV.A.17b st. 3 before 79/22: 'Sudije bira Zastupnički dom i Dom naroda') and was not changed when Amendment CXVII changed that sentence. Priority: the Constitution is the higher act; that names the norm to apply but does not settle the pair. For the certifying session: (1) the High Representative's decision that enacted the amendments says 'Ovi amandmani će imati prvenstvo u odnosu na bilo koje nekonzistentne odredbe zakona' and keeps the authorities bound to align the laws: an express clause in the higher act, to be read as docs/method/conflicts.md reads čl. 113 of the misdemeanour law, or as an exception that ends the law's sentence; prove the other reading as a control; (2) the amendment is also later than the law (37/03), on the same subject. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+  "status": "candidate",
+  "found_in": "MH-1723",
+  "found_at": "2026-12-25"
+}

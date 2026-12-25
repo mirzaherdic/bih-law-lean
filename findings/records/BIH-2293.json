@@ -1,0 +1,49 @@
+{
+  "id": "BIH-2293",
+  "title": "Review of the legality of rulebooks and mayors' acts by the Constitutional Court of the Federation (Zakon o organizaciji organa uprave u FBiH čl. 97) vs a jurisdiction to review conformity with the Constitution only (Ustav Federacije BiH čl. IV.C.10 st. 2 c, d)",
+  "kind": "competence",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 97 st. 1",
+      "quote": "u tom slučaju može se pred Ustavnim sudom Federacije Bosne i Hercegovine pokrenuti postupak za utvrđivanje zakonitosti tog propisa"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.C.10 st. 2 tač. c",
+      "quote": "utvrdit će da li je predloženi ili usvojeni propis koji donosi organ federalne vlasti u skladu sa ovim ustavom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.C.10 st. 2 tač. d",
+      "quote": "utvrđuje da li neki predloženi ili usvojeni propis koje je donijelo neko tijelo kantonalne, gradske ili općinske vlasti u skladu sa ovim ustavom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 26 st. 1",
+      "quote": "Уставни суд на сједници без расправе одлучује о одбацивању захтјева кад није надлежан за одлучивање о захтјеву"
+    }
+  ],
+  "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Witness: a federal minister's rulebook contradicts a law but no provision of the Constitution; the prime minister asks the Constitutional Court to review it under čl. 97 of the law on the organisation of the administration. That law lets the proceedings be started to establish the 'zakonitost' of the rulebook. The Constitution lists what the Court reviews, each time 'u skladu sa ovim ustavom', and has no clause that a law may add to the list; the Court's own procedure law regulates only the review of constitutionality (čl. 35 to 41; the request must name the provision of the Constitution considered violated, čl. 36) and has the Court reject a request outside its jurisdiction (čl. 26 st. 1). Čl. 97 st. 2 item 2 also names the prime minister of a canton as applicant where the Constitution names 'premijer, ili kanton'. Doubts: (1) čl. 97 st. 2 says 'u skladu sa Ustavom Federacije', so it may only point to the Constitution's own procedure; (2) a rulebook that contradicts its law may be said to breach the Constitution too (čl. IV.B.7 e) (IV): ministers issue regulations in accordance with the Constitution and the laws), and then the Court is competent; (3) the canton may act through its prime minister. No judgment of the Court on čl. 97 was read. A question of competence: it has no proof predicate and stays a candidate. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+  "status": "candidate",
+  "found_in": "MH-1723",
+  "found_at": "2026-12-25"
+}

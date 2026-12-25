@@ -1,0 +1,36 @@
+{
+  "id": "BIH-2292",
+  "title": "Request of one third of the members of a house for the review of a law: must carry the seal of the applicant (Zakon o postupku pred Ustavnim sudom FBiH čl. 36), which a group of deputies does not have (Ustav Federacije BiH čl. IV.C.10 st. 2 a)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 36",
+      "quote": "потпис овлашћеног лица, овјерен печатом подносиоца захтјева"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.C.10 st. 2 tač. a",
+      "quote": "na zahtjev jedne trećine članova bilo kog doma Parlamenta Federacije"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One third of the members of the House of Representatives ask the Constitutional Court to review a law adopted by both houses, as čl. IV.C.10 (2) a) of the Constitution lets them; čl. 36 governs the content of their request.",
+    "why_impossible": "Čl. 36 asks for a signature certified by the seal of the applicant. The applicant is the group of deputies, which is no body and has no seal; the seal of the House is the seal of another, which may have voted for the law under review."
+  },
+  "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Čl. 36 makes no exception: a request for the review of constitutionality 'treba da sadrži' the signature of the authorised person certified by the seal of the applicant. The Constitution names as applicants also one third of the members of a house (čl. IV.C.10 (2) a) and one third of the deputies of a cantonal legislature (b)). 37/03 deleted the corresponding words from čl. 43 for notifications of a vital interest, as this project reads its čl. 5, but left čl. 36. Doubts: (1) that a group of deputies has no seal of its own is not read in any act here: the federal law on seals is not in the corpus, so the impossibility cannot be proved yet; (2) 'podnosilac' may be read as the body whose members sign, so that the seal of the House will do, if the House lets them use it; (3) a missing seal may be a defect the Court asks the applicant to cure, not a bar. Deputies of the city or municipal bodies, and the associations of municipalities added to čl. IV.C.10 (3) later, are not used as witnesses. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+  "status": "candidate",
+  "found_in": "MH-1723",
+  "found_at": "2026-12-25"
+}

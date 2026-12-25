@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1723 · FBiH law on proceedings before the Constitutional Court (6/95, 37/03) ingested, 98 norms; candidates BIH-2289 to 2293 (who elects the vital-interest Council, votes, removal of the President, seal of the applicant, review of legality)
 - 2026-12-25 · MH-1400 · BIH-1929, 1930 (now a permission conflict), 1931 and 1935 proved once; BIH-1932, 1933, 1934 rejected with theorems (office work rulebooks: Book of the facsimile, archive receipts, return of files, electronic books, one envelope)
 - 2026-12-25 · MH-1731 · SBK law on fire protection: the whole issue 15/12 (7. 12. 2012) found and the act replaced with the published text: 165 articles, 647 norms, coverage 100%; changes of substance in čl. 37, 49, 50, 73, 78, 104. BIH-1886 reread: rejection stands. 17/12 not found. Leads updated (one dropped, three added). The issue also holds the missing amendment to the secondary school law: follow-up filed
 - 2026-12-25 · MH-1399 · BIH-1924 to 1927 proved (ŽZH vs FBiH office work rulebook: heading, opening post, joint registry, internal delivery book); BIH-1928 (unit numbers) rejected with a theorem

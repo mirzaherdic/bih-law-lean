@@ -1,0 +1,226 @@
+{
+ "issue": "MH-1723",
+ "kind": "sweep",
+ "title": "FBiH law on proceedings before the Constitutional Court of the Federation (6/95, 37/03) within itself and against the Constitution of the Federation, the law on immunity and the law on criminal procedure",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine",
+   "fingerprint": "5c7de0cf03186b41d9f298b807d1fb6bf258648e1a28ed69985108cf85460b2d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine",
+   "fingerprint": "2ae0c4e5024b9f6d2c42973861ea82446156bb7eb94c54e2a3f2115dd5826f92",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)",
+     "Ustav Federacije čl. IV.A.17a–18a, IV.B.3, IV.C.1–17, V.7–7b, Amendments CXVI–CXIX"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Read whole within itself and against the constitutional provisions on the Court, the vital interests and the removal of the President, the ZKP on appeals against rulings, Zakon o sudovima čl. 30 and Zakon o organizaciji organa uprave čl. 97. Dropped pairs with reasons in the leads file.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2289",
+     "BIH-2290",
+     "BIH-2291",
+     "BIH-2293"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 5, 9, 26, 48–51 against Zakon o imunitetu čl. 6 st. 3, 7 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "The parties to the appeal (čl. 49 st. 1) are set only in this law; no provision sets another time than the three days of ZKP čl. 335 st. 2, to which Zakon o imunitetu čl. 5 leads in criminal cases. The time in civil cases stays with MH-89 (MH-1719).",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o imunitetu čl. 6 st. 3, 7 st. 2 against the law on proceedings before the Constitutional Court of the Federation"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "The parties to the appeal (čl. 49 st. 1) are set only in this law; no provision sets another time than the three days of ZKP čl. 335 st. 2, to which Zakon o imunitetu čl. 5 leads in criminal cases. The time in civil cases stays with MH-89 (MH-1719).",
+    "acts": [
+     "fbih/zakon-o-imunitetu-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 5 st. 2, 28, 29, 47, 51 against the rules of procedure"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "The Court's rules of procedure (40/10 with changes) are not in the corpus; the lead on their čl. 39 st. 3 is in the leads file.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1735"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Six kinds of proceedings, each with its own articles on the applicant, the parties and the request; no two provisions sort the same cases into different outcomes. The vote in the Council against čl. 28 (BIH-2290) comes from the Constitution, read by hand.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Three figures on three different matters: seven days before a hearing (čl. 19), six months for transitional solutions (čl. 40), seven members (čl. 42). triage.py finds one group, not eligible.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Read: the conditions of čl. 26, 38, 40, 42a, 42b, 44 and 49 can each be met. The references to Amendment XL and čl. IV.C.10 (3) are outdated but read on to the present provisions.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Every duty read for a case in which it cannot be met; čl. 36 asks an applicant without a seal for one. The duties of čl. 7, 19, 30, 37 and 43 can be met.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-2292"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "definitions.py finds one definition (čl. 9, party) and no circle. Čl. 33, 39, 46 and 49 name the parties of single proceedings; read by hand they specify čl. 9 and do not contradict it.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Domain of čl. 1: the procedure by which the Court performs its constitutional function. Cities, associations of municipalities, local self-government and the time for the appeal on immunity are not mentioned, but čl. 5 sends what the law does not regulate to the procedural laws and the rules of procedure.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "Read: 6/95 with 37/03, in force since 1. 8. 2003, no end found. The Constitution's amendments of 79/22 are in force since 5. 10. 2022, so the witnesses of BIH-2289 and BIH-2290 lie after that day. For vital interests before it čl. IV.A.17b and 18a in the old text applied, with which čl. 42 st. 2 agreed.",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Zakon o postupku pred Ustavnim sudom čl. 42 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1723-constitutional-court-procedure.md"
+    ],
+    "note": "The composition of the Council (two from each people, one of the Others, čl. 42 st. 2) from a Court composed by Ustav čl. IV.C.9: a composition of counts, no schedule or Lean module here. By reading it can be met (leads file).",
+    "acts": [
+     "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

@@ -45,16 +45,17 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti civilnih žrtava rata (MH-1546) | `notes/fbih.md` |
 | Zakon o udruženjima i fondacijama (MH-996) | `notes/fbih.md` |
 | Zakon o upravnim sporovima (MH-996) | `notes/fbih.md` |
-| Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih.md` |
 | Uredba sa zakonskom snagom o ustanovama (MH-1185) | `notes/fbih.md` |
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
-| Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih.md` |
 | Zakon o principima lokalne samouprave (MH-1354) | `notes/fbih.md` |
 | Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih.md` |
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
+| Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
+| Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
+| Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |

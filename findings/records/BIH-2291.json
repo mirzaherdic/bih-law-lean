@@ -1,0 +1,40 @@
+{
+  "id": "BIH-2291",
+  "title": "Removal of the President of the Federation at the request of one house of Parliament: decided on by the Constitutional Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 45 st. 1, 46, 47) vs possible only on the request of a two-thirds majority of each house (Ustav Federacije BiH čl. IV.B.3 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+      "article": "čl. 46",
+      "quote": "Странке у поступку за смјењивање су дом Парламента Федерације који је поднио захтјев за смјењивање Предсједника"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "article": "čl. 47",
+      "quote": "Уставни суд ће пресудом одлучити о смјењивању Предсједника, односно Потпредсједника Федерације или одбити неоснован захтјев за смјењивање."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. IV.B.3 st. 1",
+      "quote": "može biti smijenjen odlukom Ustavnog suda koji postupa prema zahtjevu dvotrećinske većine glasova svakog doma Parlamenta Federacije"
+    }
+  ],
+  "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: the Constitutional Court with a request to remove the President. Witness: the House of Representatives votes the request by two thirds and lodges it; the House of Peoples does not. The law speaks throughout of the request of one house ('Захтјев дома Парламента Федерације', čl. 45 st. 1), makes 'the house that lodged the request' the party (čl. 46) and has the Court decide on the merits: remove, or refuse an unfounded request (čl. 47). Under the Constitution the Court acts on a request carried by two thirds of each house, so it may not remove the President here. Doubts: (1) the singular may only describe the request each house makes, the Court waiting for both; the law nowhere says that one is enough; (2) čl. 26 st. 1 has the Court reject a request of an applicant who is not authorised, and who is authorised is a matter of the Constitution: then the law itself leads to the Constitution's answer and nothing collides; (3) čl. IV.A.20 st. 1 b) gives the submission of the request to the Parliament. The candidate stands only if čl. 45 to 47 are read as naming the authorised applicant. The change of čl. 46 by 37/03 čl. 8 is read as in the act's meta.json notes; it does not touch the words cited. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+  "status": "candidate",
+  "found_in": "MH-1723",
+  "found_at": "2026-12-25"
+}

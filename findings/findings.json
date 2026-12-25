@@ -120242,6 +120242,202 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-2289",
+    "title": "Who elects the judges of the Council for the Protection of Vital Interests: the House of Representatives and the House of Peoples (Zakon o postupku pred Ustavnim sudom FBiH čl. 42 st. 2) vs the Constitutional Court from among its judges (Ustav Federacije BiH čl. IV.A.17b st. 3, Amendment CXVII)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+        "article": "čl. 42 st. 2",
+        "quote": "Судије бира Представнички дом и Дом народа."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "article": "Amandman CXVII",
+        "quote": "Sudije bira Ustavni sud iz reda sudija tog suda."
+      }
+    ],
+    "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: whoever fills a seat on the seven-member Council that decides whether a law touches a vital interest. Witness: a seat becomes free after 5. 10. 2022. By the law the two Houses elect the member; by the Constitution the Constitutional Court does. One seat cannot be filled by both elections. The law copied the Constitution's earlier text (čl. IV.A.17b st. 3 before 79/22: 'Sudije bira Zastupnički dom i Dom naroda') and was not changed when Amendment CXVII changed that sentence. Priority: the Constitution is the higher act; that names the norm to apply but does not settle the pair. For the certifying session: (1) the High Representative's decision that enacted the amendments says 'Ovi amandmani će imati prvenstvo u odnosu na bilo koje nekonzistentne odredbe zakona' and keeps the authorities bound to align the laws: an express clause in the higher act, to be read as docs/method/conflicts.md reads čl. 113 of the misdemeanour law, or as an exception that ends the law's sentence; prove the other reading as a control; (2) the amendment is also later than the law (37/03), on the same subject. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+    "status": "candidate",
+    "found_in": "MH-1723",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2290",
+    "title": "Votes needed to find that an act concerns a vital interest: a majority of all judges of the Constitutional Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 28 st. 1, 42 st. 1) vs two judges (Ustav Federacije BiH čl. IV.A.18 st. 8, Amendment CXVIII)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+        "article": "čl. 28 st. 1",
+        "quote": "Уставни суд одлучује већином гласова свих судија Уставног суда."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+        "article": "čl. 42 st. 1",
+        "quote": "Вијеће) које је надлежно за одлучивање о питањима виталног интереса конститутивних народа према процедури утврђеној овим законом"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "article": "Amandman CXVIII",
+        "quote": "Potreban je glas najmanje dvoje sudija da bi Sud odlučio da se radi o vitalnom interesu."
+      }
+    ],
+    "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: the Council, deciding on the merits whether a law of the Parliament of the Federation concerns a vital interest. Witness: of the seven members two vote that it does and five that it does not. By the Constitution the Court has decided that it does, and the law counts as not adopted. By čl. 42 st. 1 the Council follows the procedure of this law, whose only rule on voting is čl. 28 st. 1: a majority of the votes of all judges of the Court; two votes are not that majority and the claim fails. Doubts: (1) čl. 28 speaks of the Constitutional Court, not of the Council: read narrowly it covers the full Court only, the law has no voting rule for the Council and nothing collides (čl. 42 st. 1 and čl. 51 then leave it to the Constitution and the rules of procedure); against that, a majority of nine cannot sensibly be asked of a body of seven, which speaks for the narrow reading, or for reading the rule as a majority of the Council, where the collision stays; (2) čl. 42a st. 1 speaks of the procedure 'у складу са Амандманом XL на Устав', the earlier place of the same rule (čl. IV.A.18a item 6): if those words cover the vote and not only the start of the procedure, the law itself refers to the Constitution's rule; (3) for cantonal acts čl. 42b st. 2 does so expressly, so they are no witness; (4) the Constitution's 'najmanje' can be read as a minimum of support. The two-thirds majority on admissibility (st. 7) differs from čl. 28 in the same way. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+    "status": "candidate",
+    "found_in": "MH-1723",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2291",
+    "title": "Removal of the President of the Federation at the request of one house of Parliament: decided on by the Constitutional Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 45 st. 1, 46, 47) vs possible only on the request of a two-thirds majority of each house (Ustav Federacije BiH čl. IV.B.3 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_izmjenama_zakona_o_postupku.pdf",
+        "article": "čl. 46",
+        "quote": "Странке у поступку за смјењивање су дом Парламента Федерације који је поднио захтјев за смјењивање Предсједника"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+        "article": "čl. 47",
+        "quote": "Уставни суд ће пресудом одлучити о смјењивању Предсједника, односно Потпредсједника Федерације или одбити неоснован захтјев за смјењивање."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.B.3 st. 1",
+        "quote": "može biti smijenjen odlukom Ustavnog suda koji postupa prema zahtjevu dvotrećinske većine glasova svakog doma Parlamenta Federacije"
+      }
+    ],
+    "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Addressee: the Constitutional Court with a request to remove the President. Witness: the House of Representatives votes the request by two thirds and lodges it; the House of Peoples does not. The law speaks throughout of the request of one house ('Захтјев дома Парламента Федерације', čl. 45 st. 1), makes 'the house that lodged the request' the party (čl. 46) and has the Court decide on the merits: remove, or refuse an unfounded request (čl. 47). Under the Constitution the Court acts on a request carried by two thirds of each house, so it may not remove the President here. Doubts: (1) the singular may only describe the request each house makes, the Court waiting for both; the law nowhere says that one is enough; (2) čl. 26 st. 1 has the Court reject a request of an applicant who is not authorised, and who is authorised is a matter of the Constitution: then the law itself leads to the Constitution's answer and nothing collides; (3) čl. IV.A.20 st. 1 b) gives the submission of the request to the Parliament. The candidate stands only if čl. 45 to 47 are read as naming the authorised applicant. The change of čl. 46 by 37/03 čl. 8 is read as in the act's meta.json notes; it does not touch the words cited. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+    "status": "candidate",
+    "found_in": "MH-1723",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2292",
+    "title": "Request of one third of the members of a house for the review of a law: must carry the seal of the applicant (Zakon o postupku pred Ustavnim sudom FBiH čl. 36), which a group of deputies does not have (Ustav Federacije BiH čl. IV.C.10 st. 2 a)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+        "article": "čl. 36",
+        "quote": "потпис овлашћеног лица, овјерен печатом подносиоца захтјева"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.10 st. 2 tač. a",
+        "quote": "na zahtjev jedne trećine članova bilo kog doma Parlamenta Federacije"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "One third of the members of the House of Representatives ask the Constitutional Court to review a law adopted by both houses, as čl. IV.C.10 (2) a) of the Constitution lets them; čl. 36 governs the content of their request.",
+      "why_impossible": "Čl. 36 asks for a signature certified by the seal of the applicant. The applicant is the group of deputies, which is no body and has no seal; the seal of the House is the seal of another, which may have voted for the law under review."
+    },
+    "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Čl. 36 makes no exception: a request for the review of constitutionality 'treba da sadrži' the signature of the authorised person certified by the seal of the applicant. The Constitution names as applicants also one third of the members of a house (čl. IV.C.10 (2) a) and one third of the deputies of a cantonal legislature (b)). 37/03 deleted the corresponding words from čl. 43 for notifications of a vital interest, as this project reads its čl. 5, but left čl. 36. Doubts: (1) that a group of deputies has no seal of its own is not read in any act here: the federal law on seals is not in the corpus, so the impossibility cannot be proved yet; (2) 'podnosilac' may be read as the body whose members sign, so that the seal of the House will do, if the House lets them use it; (3) a missing seal may be a defect the Court asks the applicant to cure, not a bar. Deputies of the city or municipal bodies, and the associations of municipalities added to čl. IV.C.10 (3) later, are not used as witnesses. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+    "status": "candidate",
+    "found_in": "MH-1723",
+    "found_at": "2026-12-25"
+  },
+  {
+    "id": "BIH-2293",
+    "title": "Review of the legality of rulebooks and mayors' acts by the Constitutional Court of the Federation (Zakon o organizaciji organa uprave u FBiH čl. 97) vs a jurisdiction to review conformity with the Constitution only (Ustav Federacije BiH čl. IV.C.10 st. 2 c, d)",
+    "kind": "competence",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 97 st. 1",
+        "quote": "u tom slučaju može se pred Ustavnim sudom Federacije Bosne i Hercegovine pokrenuti postupak za utvrđivanje zakonitosti tog propisa"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.10 st. 2 tač. c",
+        "quote": "utvrdit će da li je predloženi ili usvojeni propis koji donosi organ federalne vlasti u skladu sa ovim ustavom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.10 st. 2 tač. d",
+        "quote": "utvrđuje da li neki predloženi ili usvojeni propis koje je donijelo neko tijelo kantonalne, gradske ili općinske vlasti u skladu sa ovim ustavom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+        "article": "čl. 26 st. 1",
+        "quote": "Уставни суд на сједници без расправе одлучује о одбацивању захтјева кад није надлежан за одлучивање о захтјеву"
+      }
+    ],
+    "explanation": "Found in MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Witness: a federal minister's rulebook contradicts a law but no provision of the Constitution; the prime minister asks the Constitutional Court to review it under čl. 97 of the law on the organisation of the administration. That law lets the proceedings be started to establish the 'zakonitost' of the rulebook. The Constitution lists what the Court reviews, each time 'u skladu sa ovim ustavom', and has no clause that a law may add to the list; the Court's own procedure law regulates only the review of constitutionality (čl. 35 to 41; the request must name the provision of the Constitution considered violated, čl. 36) and has the Court reject a request outside its jurisdiction (čl. 26 st. 1). Čl. 97 st. 2 item 2 also names the prime minister of a canton as applicant where the Constitution names 'premijer, ili kanton'. Doubts: (1) čl. 97 st. 2 says 'u skladu sa Ustavom Federacije', so it may only point to the Constitution's own procedure; (2) a rulebook that contradicts its law may be said to breach the Constitution too (čl. IV.B.7 e) (IV): ministers issue regulations in accordance with the Constitution and the laws), and then the Court is competent; (3) the canton may act through its prime minister. No judgment of the Court on čl. 97 was read. A question of competence: it has no proof predicate and stays a candidate. The law was read in the Constitutional Court's own Serbian copies of 6/95 and 37/03, with 37/03 applied in this project, not in the gazette.",
+    "status": "candidate",
+    "found_in": "MH-1723",
+    "found_at": "2026-12-25"
+  },
+  {
     "id": "BIH-2294",
     "title": "Dismissal of the municipal mayor in Kanton Sarajevo: by two thirds of the elected councillors (KS Zakon o lokalnoj samoupravi čl. 28 st. 2) vs only by the vote of the citizens (FBiH law 19/08 čl. 6 st. 4)",
     "kind": "duty_conflict",
