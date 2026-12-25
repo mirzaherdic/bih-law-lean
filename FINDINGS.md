@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **815** (cross-checked: **815**) · Candidates: **810** · Rejected: **565**
+Certified: **815** (cross-checked: **815**) · Candidates: **812** · Rejected: **565**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -22763,6 +22763,28 @@ Found in MH-1836, once the federal agreement for 2024 could be read. The federal
   > XI | policajac | 2.70
 - **Federation of BiH**, Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine, čl. 6 st. 1 (Službene novine Federacije BiH 45/10) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html)
   > Osnovnu plaću policijskog službenika određuje osnovica iz člana 8. ovog zakona pomnožena sa koeficijentom platnog razreda iz člana 9. ovog zakona
+
+### BIH-2455 · Disciplinary fine for a serious breach by staff of the Indirect Taxation Authority: may run for up to six months (Zakon o UIO čl. 60 st. 2 tač. a) vs its execution is time-barred two months after the decision is final (čl. 62 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: the Authority, which imposes and executes the measure. Witness: an employee is finally found to have committed a serious breach and is fined 20% of the monthly pay for six months. Čl. 60 allows that measure; the deductions of the third to the sixth month fall more than two months after the decision became final, when čl. 62 st. 5 says that execution is time-barred. A fine of up to two months can be executed in full, so the clash is only about longer ones. Doubts: (1) čl. 62 st. 5 may be read as a limit for starting the execution, so that a fine begun in time runs to its end; the text says 'zastarjelost za izvršenje' and does not speak of a start; (2) čl. 60 may be the special rule for a measure with a duration, as otherwise the words 'do šest mjeseci' have little use; (3) one norm is about imposing, the other about executing, so the Authority breaks neither by imposing six months and stopping after two; (4) čl. 62 st. 6 interrupts the time only for objective circumstances, and the length of the fine itself is hardly one. The Authority's rulebook on disciplinary and material liability (čl. 57) is not in the corpus and may settle how such a fine is executed.
+
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 60 st. 2 tač. a (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > novčana kazna u visini od 15% do 30% od mjesečne plaće zaposlenog ostvarene u mjesecu u kojem se mjera izriče, u trajanju do šest mjeseci;
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 62 st. 5 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena.
+
+### BIH-2456 · Vehicle under customs supervision and customs seal at the border: the Border Police may search it, even take it apart, on suspicion of hidden persons (Zakon o graničnoj kontroli čl. 33 st. 4) vs no inspection by another state body without officers of the Indirect Taxation Authority present (Zakon o UIO čl. 14)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: an officer of the Border Police. Witness: a lorry under customs supervision, with a customs seal, stands at a border crossing; there are grounds to suspect hidden persons in it, and no authorised officer of the Indirect Taxation Authority is present. Čl. 33 st. 4 lets the officer search the lorry; čl. 14 says that the search may not be done. Čl. 33 names no exception for sealed vehicles. St. 7 has the police hand over, after the search, what is in the Authority's competence, and čl. 75 st. 1 orders a joint check only for weapons and ammunition; both suggest that the police otherwise act alone. No settled precedence: the border law is later (7/25) but general as to vehicles, the Authority's law is earlier (89/05) but special as to sealed ones; čl. 83 of the border law repeals only the previous border law. Doubts: (1) the permission may be read as silent on who else must be present, so that both laws are met by calling an officer of the Authority; (2) čl. 7 st. 4 of the border law orders cooperation with other bodies, which supports that reading, though it does not make presence a condition; (3) on the words 'pod carinskim nadzorom i carinskom plombom' čl. 14 needs both supervision and seal, so vehicles without a seal are outside the clash. The law on the Authority is printed with the misprint 'inpekcijskih'.
+
+- **BiH (state)**, Zakon o Upravi za indirektno oporezivanje, čl. 14 (Službeni glasnik BiH 89/05) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Pregled robe i prijevoznih sredstava pod carinskim nadzorom i carinskom plombom od drugih inpekcijskih ili državnih organa ne može se vršiti bez prisustva ovlaštenih lica UIO.
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 33 st. 4 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > U slučaju kada postoji osnova sumnje da lice u prijevoznom sredstvu prevozi skrivena lica, zabranjene stvari te stvari koje bi doprinijele utvrđivanju njegovog identiteta ili identiteta drugih putnika, policijski službenik Granične policije može obaviti pregled ili pretraživanje prijevoznog sredstva ili dijelova prijevoznog sredstva uključujući i njegovo rastavljanje.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 

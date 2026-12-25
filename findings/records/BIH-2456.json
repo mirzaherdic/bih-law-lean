@@ -1,0 +1,31 @@
+{
+  "id": "BIH-2456",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-1517",
+  "found_at": "2026-12-25",
+  "title": "Vehicle under customs supervision and customs seal at the border: the Border Police may search it, even take it apart, on suspicion of hidden persons (Zakon o graničnoj kontroli čl. 33 st. 4) vs no inspection by another state body without officers of the Indirect Taxation Authority present (Zakon o UIO čl. 14)",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 89/05",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "article": "čl. 14",
+      "quote": "Pregled robe i prijevoznih sredstava pod carinskim nadzorom i carinskom plombom od drugih inpekcijskih ili državnih organa ne može se vršiti bez prisustva ovlaštenih lica UIO."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "article": "čl. 33 st. 4",
+      "quote": "U slučaju kada postoji osnova sumnje da lice u prijevoznom sredstvu prevozi skrivena lica, zabranjene stvari te stvari koje bi doprinijele utvrđivanju njegovog identiteta ili identiteta drugih putnika, policijski službenik Granične policije može obaviti pregled ili pretraživanje prijevoznog sredstva ili dijelova prijevoznog sredstva uključujući i njegovo rastavljanje."
+    }
+  ],
+  "explanation": "Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: an officer of the Border Police. Witness: a lorry under customs supervision, with a customs seal, stands at a border crossing; there are grounds to suspect hidden persons in it, and no authorised officer of the Indirect Taxation Authority is present. Čl. 33 st. 4 lets the officer search the lorry; čl. 14 says that the search may not be done. Čl. 33 names no exception for sealed vehicles. St. 7 has the police hand over, after the search, what is in the Authority's competence, and čl. 75 st. 1 orders a joint check only for weapons and ammunition; both suggest that the police otherwise act alone. No settled precedence: the border law is later (7/25) but general as to vehicles, the Authority's law is earlier (89/05) but special as to sealed ones; čl. 83 of the border law repeals only the previous border law. Doubts: (1) the permission may be read as silent on who else must be present, so that both laws are met by calling an officer of the Authority; (2) čl. 7 st. 4 of the border law orders cooperation with other bodies, which supports that reading, though it does not make presence a condition; (3) on the words 'pod carinskim nadzorom i carinskom plombom' čl. 14 needs both supervision and seal, so vehicles without a seal are outside the clash. The law on the Authority is printed with the misprint 'inpekcijskih'."
+}

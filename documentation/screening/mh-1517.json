@@ -1,0 +1,180 @@
+{
+ "issue": "MH-1517",
+ "kind": "sweep",
+ "title": "State law on the Indirect Taxation Authority (89/05) within itself and against the state laws on the indirect taxation system, the civil service, labour, indirect tax procedure and collection, misdemeanours and border control",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/zakon-o-upravi-za-indirektno-oporezivanje",
+   "fingerprint": "bddca221474a46be3b898fb7d0319401ac8b1c9955ef69b4e431a7c22b634ded",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–70"
+    ],
+    "note": "Every article read, within the law and against the acts and articles listed in the leads file. Čl. 34 st. 3 and 4 give way to this law's own rules on staff, which settles most pairs with the civil service and labour laws. Labour law čl. 23–52 and 81–86 were not read.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ],
+    "findings": [
+     "BIH-2455",
+     "BIH-2456"
+    ],
+    "related": [
+     "BIH-2117"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 57 st. 4, 58 st. 1, 2 against the Authority's rulebook on disciplinary and material liability (6/20)"
+    ],
+    "note": "The rulebook is not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ],
+    "issue": "MH-1848"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 62 st. 3"
+    ],
+    "note": "Time for ending the first-instance disciplinary procedure by class of breach: one limit for each class, none left out.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-zuio-62.json",
+     "BihLaw/Discovery/BihZuio62.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zuio-62"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 58, 60",
+     "čl. 63 st. 2, 3"
+    ],
+    "note": "Lists of breaches with open terms and measures left to choice: no single outcome to compare. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 62 st. 1, 2",
+     "čl. 60 st. 2 tač. a with čl. 62 st. 5"
+    ],
+    "note": "Time limits with different starting days, and the length of a measure against a limit for executing it: not one measure. Read by hand; the second pair is BIH-2455.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 60 st. 1 tač. c, st. 2 tač. a (percentages)",
+     "the other articles"
+    ],
+    "note": "5–15% and 15–30% are for different classes of breach; no two rules sort the same amount.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–70"
+    ],
+    "note": "Every condition read: none contradicts itself. The transitional articles are spent in time, not empty in their words.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–70"
+    ],
+    "note": "Every duty read with what starts its time limit. The traineeship of čl. 53 st. 3–5 can be complied with (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–70"
+    ],
+    "note": "Run together with the system law: eight definitions in the two acts, no circle and no term defined twice.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-upravi-za-indirektno-oporezivanje corpus/state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 53 st. 1",
+     "čl. 58–62"
+    ],
+    "note": "By reading: both classes of breach have measures and time limits; what čl. 53 leaves out for 'viša stručna sprema' the labour law čl. 54 st. 3 covers. The tool found no gap in čl. 62 st. 3.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 14, 34, 60, 62, 66–70"
+    ],
+    "note": "One version (89/05), no amending act found. The norms of both candidates are in force together today: the border control law since February 2025. Čl. 68 is spent.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–70"
+    ],
+    "note": "No rules on shares or numbers of members of one body.",
+    "evidence": [
+     "documentation/leads/mh-1517-indirect-taxation-authority.md"
+    ]
+   }
+  ]
+ }
+}

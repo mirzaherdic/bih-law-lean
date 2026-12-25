@@ -1,0 +1,118 @@
+{
+ "act_dir": "state/zakon-o-upravi-za-indirektno-oporezivanje",
+ "act": "Zakon o Upravi za indirektno oporezivanje",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 89/05",
+ "version": "the text of 89/05; no amending act found",
+ "id": "bih-zuio-62",
+ "module": "BihZuio62",
+ "title": "State Zakon o Upravi za indirektno oporezivanje čl. 62 st. 3: time for ending the first-instance disciplinary procedure, by the class of the breach",
+ "situation": {
+  "name": "DisciplinaryCase",
+  "doc": "A first-instance disciplinary procedure started against a staff member of the Indirect Taxation Authority, by the class of the breach."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "breach",
+   "kind": "enum",
+   "type": "BreachClass",
+   "name": "the class of the breach of official duty",
+   "evidence": {
+    "article": "čl. 62 st. 3",
+    "quote": "Prvostepeni postupak za lakšu povredu službene dužnosti mora se okončati najkasnije u roku od dva mjeseca od dana pokretanja postupka"
+   },
+   "values": [
+    {
+     "ctor": "minor",
+     "label": "lakšu povredu službene dužnosti",
+     "evidence": {
+      "article": "čl. 62 st. 3",
+      "quote": "Prvostepeni postupak za lakšu povredu službene dužnosti mora se okončati najkasnije u roku od dva mjeseca od dana pokretanja postupka"
+     }
+    },
+    {
+     "ctor": "serious",
+     "label": "težu povredu službene dužnosti",
+     "evidence": {
+      "article": "čl. 62 st. 3",
+      "quote": "najkasnije u roku od šest mjeseci od dana pokretanja postupka za težu povredu službene dužnosti"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "TimeToEnd",
+  "doc": "the longest time from the start of the procedure to its end at first instance",
+  "values": [
+   {
+    "ctor": "m2",
+    "label": "dva mjeseca"
+   },
+   {
+    "ctor": "m6",
+    "label": "šest mjeseci"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every first-instance disciplinary procedure: the law knows two classes of breach (čl. 58 st. 1 and 2)",
+  "evidence": {
+   "article": "čl. 58 st. 1",
+   "quote": "Lakše povrede službene dužnosti utvrđuju se Pravilnikom iz člana 57. ovog zakona."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 62 st. 3 clause 1",
+   "norm": "state/zakon-o-upravi-za-indirektno-oporezivanje#cl-62-3",
+   "given": [
+    [
+     "breach",
+     "minor",
+     "lakšu povredu službene dužnosti"
+    ]
+   ],
+   "when": [],
+   "out": "m2",
+   "evidence": "Prvostepeni postupak za lakšu povredu službene dužnosti mora se okončati najkasnije u roku od dva mjeseca od dana pokretanja postupka"
+  },
+  {
+   "cite": "čl. 62 st. 3 clause 2",
+   "norm": "state/zakon-o-upravi-za-indirektno-oporezivanje#cl-62-3.2",
+   "given": [
+    [
+     "breach",
+     "serious",
+     "težu povredu službene dužnosti"
+    ]
+   ],
+   "when": [],
+   "out": "m6",
+   "evidence": "najkasnije u roku od šest mjeseci od dana pokretanja postupka za težu povredu službene dužnosti"
+  }
+ ],
+ "readings": [
+  "Each limit runs from the start of the procedure, so the two are comparable; one breach belongs to one class (čl. 58 st. 1 and 2)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 62 st. 1",
+   "quote": "zastarijeva u roku od 12 mjeseci od dana činjenja",
+   "status": "unsupported",
+   "why": "runs from the breach, while st. 2 runs from learning of it: two starting days, not one measure"
+  },
+  {
+   "article": "čl. 62 st. 5",
+   "quote": "po isteku roka od dva mjeseca od dana konačnosti odluke",
+   "status": "unsupported",
+   "why": "a limit for executing the measure against a fine that itself lasts up to six months (čl. 60 st. 2 tač. a): time against the length of the measure; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

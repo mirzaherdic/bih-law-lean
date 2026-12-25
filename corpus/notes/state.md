@@ -196,7 +196,7 @@ Acts: `state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine`
   - trainees: čl. 63a st. 10 c) fines employing a trainee contrary to čl. 28a, which does not speak of trainees;
   - register: čl. 62a st. 8 set the time limit at two years from 23. 3. 2024; whether the register was set up was not checked;
   - time limits: the appeal of eight days and the action of 15 days (čl. 63 st. 5) against the Zakon o upravnom postupku and the Zakon o upravnim sporovima;
-  - the system law on indirect taxation, čl. 12, keeps čl. 42 of this law applicable to the Authority's staff, but 43/09 deleted čl. 42 (for MH-1517).
+  - the system law on indirect taxation, čl. 12, keeps čl. 42 of this law applicable to the Authority's staff, but 43/09 deleted čl. 42: a dead reference, not a finding (MH-1517).
 
 ## Zakon o Upravi za indirektno oporezivanje (MH-1514)
 
@@ -210,18 +210,8 @@ Acts: `state/zakon-o-upravi-za-indirektno-oporezivanje`
 - **References that do not fit**, kept as printed, with the paragraph that fits in `conditions` and `refs`: čl. 58 st. 3 ('težih povreda … iz stava (1)'; the serious breaches are in
   st. 2, and čl. 57 st. 4 cites 'člana 58. stav (2)' for them); čl. 32 st. 7 ('disciplinski, prekršajni ili krivični postupak iz stava (4)'; st. 4 is on civil liability, st. 6 on these three).
 - **Who imposes a measure**: čl. 59 and 60 name no actor; the addressee of čl. 60 comes from čl. 61 st. 1 and 2, that of čl. 63 st. 2, 3 and 5 from čl. 63 st. 7.
-- **Leads, not findings** (read at ingest and extraction, not searched):
-  - the two wrong references above;
-  - disciplinary rules: čl. 57 st. 4 has the director adopt the rulebook on the disciplinary procedure, with no approval; the system law's čl. 12 st. 5 has the director submit the rules
-    on the disciplinary procedure to the Governing Board for approval;
-  - discipline: čl. 60 (fines of 5% to 15%, and 15% to 30% for up to six months) and čl. 62 (limitation: 12 months from the breach, two years from learning of it) against the civil service law, once it is in `corpus/`;
-  - weapons and powers: čl. 29 st. 2 and čl. 31 st. 5 leave the detailed rules to the Governing Board on the director's proposal, čl. 38, 54 and 57 leave others to the director alone:
-    compare with the system law's čl. 8 and 14;
-  - force: čl. 31 st. 1 and čl. 29 st. 1 tač. r allow 'opravdanu silu' without grades or means, čl. 32 asks for a report only afterwards;
-  - light weapon: čl. 29 st. 1 tač. s gives the right without condition, čl. 31 st. 1 only 'ako je to predviđeno zakonom ili podzakonskim aktom', st. 2 and 3 only with an approval;
-  - operational managers: čl. 26 st. 1 refers to the system law, whose čl. 8 st. 8 limits them to two terms of four years and makes them 'odgovorni … samo direktoru'; čl. 27 makes heads of units
-    answer also to the head of department and the assistant director;
-  - appraisal: čl. 50 st. 7 gives the general rulebook to the Governing Board, čl. 52 st. 9 the one on probation and čl. 50 st. 1 the appraisal forms to the director.
+- **Searched** (MH-1517): within itself and against the system, civil service, labour and border control laws; candidates BIH-2455 and 2456, every lead with its disposition in
+  `documentation/leads/mh-1517-indirect-taxation-authority.md`. Čl. 34 st. 3 and 4 settle most pairs on the staff. The disciplinary rulebook (6/20) is MH-1848.
 
 ## Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278)
 

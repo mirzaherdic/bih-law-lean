@@ -1305,6 +1305,50 @@
       "known": []
     },
     {
+      "id": "bih-zuio-62",
+      "title": "State Zakon o Upravi za indirektno oporezivanje čl. 62 st. 3: time for ending the first-instance disciplinary procedure, by the class of the breach",
+      "module": "BihLaw.Discovery.BihZuio62",
+      "rules": 2,
+      "features": [
+        {
+          "field": "breach",
+          "kind": "enum",
+          "values": [
+            "minor",
+            "serious"
+          ],
+          "article": "čl. 62 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 62 st. 1",
+          "status": "unsupported",
+          "why": "runs from the breach, while st. 2 runs from learning of it: two starting days, not one measure"
+        },
+        {
+          "article": "čl. 62 st. 5",
+          "status": "unsupported",
+          "why": "a limit for executing the measure against a fine that itself lasts up to six months (čl. 60 st. 2 tač. a): time against the length of the measure; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-upns-28",
       "title": "BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 28 st. 2: severance of a police officer declared surplus, by years of service",
       "module": "BihLaw.Discovery.BpkUpns28",
