@@ -1998,6 +1998,11 @@ import BihLaw.Findings.Bih1824
 import BihLaw.Findings.Bih1825
 import BihLaw.Findings.Bih1826
 import BihLaw.Findings.Bih1827
+import BihLaw.Findings.Bih1835
+import BihLaw.Findings.Bih1836
+import BihLaw.Findings.Bih1838
+import BihLaw.Findings.Bih1840
+import BihLaw.Findings.Bih1842
 import BihLaw.Findings.Bih2046
 import BihLaw.Findings.Bih2165
 

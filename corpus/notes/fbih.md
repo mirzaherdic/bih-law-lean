@@ -110,6 +110,8 @@ Acts: `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga`
   and that rulebook (33/14) is repealed by 31/22. tač. 69 st. 3 cites tač. 68 st. 2 for the cancellation, which is in st. 3. tač. 25 st. 6
   cites 'člana 85. ovog uputstva'. tač. 9 (and tač. 10, 'Pravilnik o inspekciji') should be read with the inspection rulebook's later amendments
   (101/13, 1/21).
+- **Cases ex officio** (MH-1344, BIH-1838 rejected). Law čl. 2 st. 3 lets a regulation issued under the law name cases in which a decision on register data is made
+  ex officio, and čl. 69 applies that to corrections: tač. 27 st. 3 is within it, although law čl. 47 st. 5 asks for the party's request.
 
 ## Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025)
 

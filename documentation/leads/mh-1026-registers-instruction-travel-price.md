@@ -22,6 +22,9 @@ number law (čl. 3, 8–10, 12–23, 28), the FBiH ZUP (čl. 1, 2, 13, 14, 56–
 | BIH-1844 | price rulebook čl. 2 | gap, passports valid for two years or one |
 | BIH-1845 | urgent issue čl. 2 st. 2 vs state ZUP čl. 127 st. 3 | duty_conflict, proof of death and kinship |
 
+Batch 1 (MH-1344): BIH-1835, BIH-1836, BIH-1840, BIH-1842 proved once; BIH-1838 rejected (law čl. 2 st. 3 and 69 let a regulation issued under the law
+name cases for a correction ex officio).
+
 ## The leads of the corpus note (mechanical, not findings)
 
 Tač. 26 st. 3 and 169 ('tačka 10. alineja 6'), 69 st. 3 (st. 2 for st. 3 of tač. 68) and 25 st. 6 ('člana 85.') are wrong references; none makes two rules clash.

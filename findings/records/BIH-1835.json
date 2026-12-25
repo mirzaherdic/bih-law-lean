@@ -25,7 +25,11 @@
       "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
     }
   ],
-  "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) is the same. Doubts: the ban may be read as aimed at hiding the old data, which a single line leaves legible; and data in an entry not yet closed may be thought not yet 'upisani'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out: a correction with a note and nothing crossed out meets both articles of the law. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) collides in the same way (conflict_columns). Proved once in MH-1344. Readings settled there: data are 'upisani' before the entry is closed, since čl. 46 speaks of data on which the entry 'je izvršen' before the closing, and čl. 53 names no such condition (on the other reading nothing collides, apart_if_only_closed); a single legible line is still 'precrtavanje', which čl. 53 forbids beside erasing and overwriting. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
   "found_in": "MH-1026",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1835",
+    "theorem": "BihLaw.Findings.Bih1835.conflict"
+  }
 }

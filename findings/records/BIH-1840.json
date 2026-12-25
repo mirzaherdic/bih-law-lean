@@ -25,7 +25,11 @@
       "quote": "organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis"
     }
   ],
-  "explanation": "A child is entered twice in the registers of one municipality; the first entry was made by an office that was not competent. The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'). Doubts: the law may presuppose that the first entry was lawfully made, though it states no such condition; and st. 1 speaks of entries in the same municipality, where a lack of competence is rarer (another registry area, tač. 12 and 13) than under st. 2. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
   "found_in": "MH-1026",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1840",
+    "theorem": "BihLaw.Findings.Bih1840.conflict"
+  }
 }

@@ -98716,9 +98716,13 @@
         "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
       }
     ],
-    "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) is the same. Doubts: the ban may be read as aimed at hiding the old data, which a single line leaves legible; and data in an entry not yet closed may be thought not yet 'upisani'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A registrar writes a wrong birthplace and notices it before closing the basic entry. The instruction makes them bracket the word and cross it out with one line; the law forbids crossing out data entered in the registers. Law čl. 46 lets the registrar correct such a mistake alone, with a note, and does not mention crossing out: a correction with a note and nothing crossed out meets both articles of the law. The instruction itself repeats the ban and then reserves the cases 'predviđeni ovim uputstvom' (tač. 19 st. 2), an exception the law does not make. Tač. 48 (a whole entry crossed out diagonally) collides in the same way (conflict_columns). Proved once in MH-1344. Readings settled there: data are 'upisani' before the entry is closed, since čl. 46 speaks of data on which the entry 'je izvršen' before the closing, and čl. 53 names no such condition (on the other reading nothing collides, apart_if_only_closed); a single legible line is still 'precrtavanje', which čl. 53 forbids beside erasing and overwriting. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
     "found_in": "MH-1026",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1835",
+      "theorem": "BihLaw.Findings.Bih1835.conflict"
+    }
   },
   {
     "id": "BIH-1836",
@@ -98756,9 +98760,13 @@
         "quote": "Podaci upisani u matične knjige ne smiju se precrtavati, brisati i prepravljati, već se mogu mijenjati samo na način utvrđen ovim zakonom."
       }
     ],
-    "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; a note in the column for later entries would do it. Tač. 118 st. 1 (declaration of death set aside) is the same. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled; the law makes no such exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A person was entered twice in the register of births and the later entry is annulled by a decision. The instruction makes the registrar cross out all columns of that entry with two lines; the law forbids crossing out data entered in the registers and lets them be changed only as the law provides. Law čl. 51 orders the annulment but not how it is marked; where the law does say how an entry is annulled (čl. 19 st. 4, full adoption) it is by a note. A note alone meets the law. The theorem is on tač. 68 st. 3; tač. 45 (entries annulled on request or by the inspector) collides in the same way (conflict_on_request), and tač. 118 st. 1 (declaration of death set aside) has the same wording but is not formalized. Proved once in MH-1344. Doubt: the ban may be read as protecting valid data, not an entry a decision has annulled (apart_if_only_valid); the law makes no such exception, and čl. 51 st. 1 still uses the data of the annulled entries. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
     "found_in": "MH-1026",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1836",
+      "theorem": "BihLaw.Findings.Bih1836.conflict"
+    }
   },
   {
     "id": "BIH-1837",
@@ -98796,7 +98804,7 @@
     "title": "Wrong name of a settlement in a register: corrected by the registry service ex officio (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 27 st. 3) vs corrections are made on the party's written request (FBiH Zakon o matičnim knjigama čl. 47 st. 5)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -98834,11 +98842,25 @@
         "article": "čl. 2 st. 3",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
         "quote": "Ta rješenja donose se na pismeni zahtjev stranaka, a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 69 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "upis, ispravka i promjena podataka u matičnim knjigama po zahtjevu stranaka ili po službenoj dužnosti obavljaju se isključivo na način utvrđen u članu 2. stav 3. ovog zakona"
       }
     ],
-    "explanation": "A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Main doubt: law čl. 2 st. 3 allows decisions ex officio in cases laid down 'ovim zakonom i po propisima donesenim na osnovu tog zakona'; if that lets the instruction name such cases, there is no conflict. Against it, čl. 47 st. 5 is the special rule for corrections and names no exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Settled in MH-1344, see the reason for the rejection: law čl. 2 st. 3 allows decisions ex officio in cases laid down by regulations issued under the law. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
     "found_in": "MH-1026",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1838",
+      "theorem": "BihLaw.Findings.Bih1838.no_conflict"
+    },
+    "rejected_reason": "The law itself allows it. Law čl. 2 st. 3 has decisions on correcting register data made on the party's written request, 'a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona', and čl. 69 says that corrections ex officio follow čl. 2 st. 3. The instruction is a regulation issued under the law (čl. 79 st. 1 tač. 1), and tač. 27 st. 3 names such a case. Čl. 47 st. 5 repeats the rule of the written request and does not exclude the exception; čl. 2 st. 3, 47 and 69 were written by one act (80/14). So the exception lifts čl. 47 st. 5 wherever tač. 27 st. 3 applies (BihLaw.Findings.Bih1838.no_conflict). The two would collide only if čl. 2 st. 3 did not reach corrections under čl. 47 (collide_without_exception); then čl. 69 would have no correction ex officio to speak of, since the law itself names none that is made by a decision."
   },
   {
     "id": "BIH-1839",
@@ -98907,9 +98929,13 @@
         "quote": "organ uprave općine i grada nadležan za matične knjige po službenoj dužnosti donosi rješenje kojim će poništiti sve posljednje upise, a ostaviti važeći samo prvi upis"
       }
     ],
-    "explanation": "A child is entered twice in the registers of one municipality; the first entry was made by an office that was not competent. The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'). Doubts: the law may presuppose that the first entry was lawfully made, though it states no such condition; and st. 1 speaks of entries in the same municipality, where a lack of competence is rarer (another registry area, tač. 12 and 13) than under st. 2. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "A child is entered twice in the registers of the municipality where it was born, though its mother resides in another, whose registrar was competent (law čl. 13 st. 1). The law makes the registry service annul the later entries and leave only the first valid; the instruction makes it annul the first one, because the body was not competent. Where only the later entries were made without competence nothing collides. Law čl. 51 st. 2 says the same for entries in several municipalities ('jedini ostaje važeći'); it is not formalized, because tač. 67 and 68 are about one municipality. Proved once in MH-1344. Doubt: the law may presuppose that the first entry was lawfully made (apart_if_first_lawful), though it states no such condition and the instruction itself calls the entry of the body without competence the first. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
     "found_in": "MH-1026",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1840",
+      "theorem": "BihLaw.Findings.Bih1840.conflict"
+    }
   },
   {
     "id": "BIH-1841",
@@ -98976,11 +99002,24 @@
         "article": "čl. 47 st. 2 tač. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
         "quote": "ispravka se obavlja na osnovu rješenja koje donosi nadležna općinska, odnosno gradska služba za matične knjige"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+        "article": "čl. 47 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "quote": "osim u slučajevima kada se radi o pogrešnom prepisu ličnog imena iz akta nadležnog organa (sudska odluka ili rješenje organa uprave ili drugog organa) ili vjerske knjige ili druge matične knjige rođenih na osnovu kojih je lično ime upisano (prepisano) u matičnu knjigu rođenih, o čemu odlučuje općinska i gradska služba za matične knjige prema stavu 2. ovog člana"
       }
     ],
-    "explanation": "The mother's date of birth was miscopied from her own register entry into her child's. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which covers a miscopied date. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Doubts: tač. 84 may mean only who the parents are and their names, though it says 'podaci o ocu i majci'; and 'mijenjati' may be meant apart from correcting an error, though the point itself calls one of its ways 'ispravka'. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+    "explanation": "The mother's date of birth was miscopied from her own register entry into her child's, and she asks for its correction. The law has such a datum corrected by a decision of the registry service; the instruction says the parents' data may be changed only in three other ways, none of which is a decision of that service. Law čl. 12 st. 1 tač. 2 counts the parents' dates and places of birth, number and residence among the data entered. Proved once in MH-1344. If tač. 84 means only who the parents are and their names, the two still collide: a parent's name miscopied from another register of births is for the registry service under law čl. 47 st. 4 (conflict_names_only). Doubts: 'mijenjati' may be meant apart from correcting an error (apart_if_correction_no_change), though the point itself calls one of its ways 'ispravka' and tač. 63 st. 2 says data 'mijenjaju se putem ispravke'; and the instruction repeats the law's rule on wrong copies in tač. 49 and 56 st. 4, which could be read as exceptions to tač. 84 (apart_if_miscopies_excepted), though tač. 84 says 'samo' and no point says that it gives way. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
     "found_in": "MH-1026",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1842",
+      "theorem": "BihLaw.Findings.Bih1842.conflict"
+    }
   },
   {
     "id": "BIH-1843",

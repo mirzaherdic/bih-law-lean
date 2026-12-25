@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1344 · BIH-1835, 1836, 1840, 1842 proved once (FBiH instruction on keeping registers vs the law: crossing out, several entries, parents' data); BIH-1838 rejected (law čl. 2 st. 3 lets a bylaw name cases ex officio)
 - 2026-12-25 · MH-1690 · Kanton 10 law on local self-government (4/98, 13/00, 10/05) searched within itself and against 49/06, 19/08, the budget law and the FBiH Constitution: 6 candidates (BIH-2272 to 2277); provisions ended by 49/06 čl. 58 st. 4 listed; schedule k10-ls-18; certify issue MH-1699
 - 2026-12-25 · MH-1330 · Hercegovačko-neretvanski kanton Constitution: BIH-1819 (leadership of the Assembly) and BIH-1823 (majority for decrees with the force of law) proved once; BIH-1821 and BIH-1822 rejected with a theorem (no case left since U-48/17); BIH-1820 was already rejected in MH-1152
 - 2026-12-25 · MH-1343 · Cross-check of BIH-1410 (Kanton Sarajevo police seniority increase, 0,6% vs federal 0,5%): second module proves the conflict only on one reading of 'usklađen', which the text leaves open; stays a candidate, like its twin BIH-1310

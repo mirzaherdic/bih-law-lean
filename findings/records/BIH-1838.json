@@ -3,7 +3,7 @@
   "title": "Wrong name of a settlement in a register: corrected by the registry service ex officio (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 27 st. 3) vs corrections are made on the party's written request (FBiH Zakon o matičnim knjigama čl. 47 st. 5)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,9 +41,23 @@
       "article": "čl. 2 st. 3",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
       "quote": "Ta rješenja donose se na pismeni zahtjev stranaka, a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+      "article": "čl. 69 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "quote": "upis, ispravka i promjena podataka u matičnim knjigama po zahtjevu stranaka ili po službenoj dužnosti obavljaju se isključivo na način utvrđen u članu 2. stav 3. ovog zakona"
     }
   ],
-  "explanation": "A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Main doubt: law čl. 2 st. 3 allows decisions ex officio in cases laid down 'ovim zakonom i po propisima donesenim na osnovu tog zakona'; if that lets the instruction name such cases, there is no conflict. Against it, čl. 47 st. 5 is the special rule for corrections and names no exception. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "explanation": "A person's birthplace is written under two names in two registers. The instruction lets the registry service decide the correction of its own motion; the law makes corrections of data entered differently on the party's written request. Tač. 30 st. 5 has the registrar start correction proceedings in all cases where comparison shows a difference, while tač. 50 st. 2 and 197 st. 3 want the party's request. Settled in MH-1344, see the reason for the rejection: law čl. 2 st. 3 allows decisions ex officio in cases laid down by regulations issued under the law. Text: the instruction is 51/13 with 55/13, 82/13 and 6/15 and the law 37/12 with 80/14, both applied in the corpus (no official consolidation); points of the instruction are cited as čl. N and paragraphs by position. Found in MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
   "found_in": "MH-1026",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1838",
+    "theorem": "BihLaw.Findings.Bih1838.no_conflict"
+  },
+  "rejected_reason": "The law itself allows it. Law čl. 2 st. 3 has decisions on correcting register data made on the party's written request, 'a izuzetno i po službenoj dužnosti u slučajevima utvrđenim ovim zakonom i po propisima donesenim na osnovu tog zakona', and čl. 69 says that corrections ex officio follow čl. 2 st. 3. The instruction is a regulation issued under the law (čl. 79 st. 1 tač. 1), and tač. 27 st. 3 names such a case. Čl. 47 st. 5 repeats the rule of the written request and does not exclude the exception; čl. 2 st. 3, 47 and 69 were written by one act (80/14). So the exception lifts čl. 47 st. 5 wherever tač. 27 st. 3 applies (BihLaw.Findings.Bih1838.no_conflict). The two would collide only if čl. 2 st. 3 did not reach corrections under čl. 47 (collide_without_exception); then čl. 69 would have no correction ex officio to speak of, since the law itself names none that is made by a decision."
 }
