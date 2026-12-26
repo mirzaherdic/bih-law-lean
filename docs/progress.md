@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1845 · Cross-check: BIH-2100 (a minor's own action on parentage, FBiH family law čl. 72 vs 271) and BIH-2101 (circular definition of 'vanbračna zajednica', čl. 3) proved a second time and certified
 - 2026-12-26 · MH-1841 · BIH-2454 (USK police pay base of 2024, 385 KM, against the 90% cap) proved once, on the open term of BIH-2412; cross-check filed
 - 2026-12-26 · MH-1839 · BPK police collective agreement, working conditions: BIH-2445, 2447, 2448, 2451, 2452 proved once; BIH-2446, 2449 left for MH-2275; cross-check MH-2274
 - 2026-12-26 · MH-1835 · Certify, fee for the use of building land before U-64/17: BIH-2433, 2434, 2435 (refund by exemption from the fee vs nobody may be exempted) and BIH-2437 (Government vs council sets the terms of payment) proved once; BIH-2436 rejected with a theorem (Canton and council can both set terms); BIH-2438, 2439 left to a further issue (at most five per issue)

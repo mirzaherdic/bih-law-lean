@@ -3,7 +3,7 @@
   "title": "FBiH Porodični zakon čl. 3: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with someone else, so for a person living with two partners at once the definition fits either union and does not say which",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uvjete iz člana 3. ovog Zakona smatra se njihovom vanbračnom stečevinom."
     }
   ],
-  "explanation": "A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. Proved in Lean in MH-1519 (Bih2101.defect; no_least: no least meaning) on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 3 defines 'u smislu ovog Zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (fakticka_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 10. This is a natural way out and čl. 233 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 3 does not state it; it would decide every case except two unions that met the conditions on the same day (ranija_decides, ranija_tie). (3) A court may hold that two such relations at once are no 'zajednica života' at all; the text does not say so. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "explanation": "A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one 'sa drugom osobom', so the second is not; and the other way round. Both answers satisfy čl. 3 and it does not pick one. Maintenance (čl. 230), property (čl. 263) and, through Zakon o nasljeđivanju čl. 9 st. 2, inheritance depend on it. Proved in Lean in MH-1519 (Bih2101.defect; no_least: no least meaning) on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 3 defines 'u smislu ovog Zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (fakticka_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 10. This is a natural way out and čl. 233 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 3 does not state it; it would decide every case except two unions that met the conditions on the same day (ranija_decides, ranija_tie). (3) A court may hold that two such relations at once are no 'zajednica života' at all; the text does not say so. Text: 35/05 with 31/14 and the judgment U-22/16 (32/19) applied in the corpus; the correction 41/05 was not read. Found in MH-1254 (documentation/leads/mh-1254-fbih-family-law.md). Cross-check (MH-1845): certified. The second formalization (BihLaw.Findings.Bih2101CrossCheck.defect, DefinitionIndeterminate) was written from the claim and the articles, built and committed (81ca3f876) before the first module and this explanation were opened. Both have čl. 3 as the only definition in the set (čl. 230 and 263 refer to it; čl. 102 st. 2 and 104 st. 2 add five years and define nothing), the same scope, the same conditions (a life together, no marriage to another person, three years or a common child), the same reading of the inner 'vanbračnoj zajednici' as the term čl. 3 defines, and the same failure. Both prove that there is no least meaning and that the factual reading fixes the term, so that neither union is one (fakticka_determined, factual_determined, factual_neither). Differences, none of which removes the defect: (1) the first describes a union with at most one rival, the second any number of people, unions and marriages, and proves the defect for every two unions that share one partner and each meet the other conditions (indeterminate_of_rivals). (2) In the first witness one union met the three years earlier, in the second both are of equal length; each is a case of the other module. (3) Time: the first tests a priority of the union that met the conditions first (reading 2 above); the second tests a condition that holds during the whole life of the union, so that no year of it may fall in another extramarital union (throughout_earlier_determined, throughout_same_start_indeterminate). The result is the same: such a reading decides for the earlier union, and two that ran in step stay undecided. Čl. 3 states neither. The defect therefore survives the readings on time, and falls only if the inner words are not the defined term, against 'u smislu ovog Zakona', or if a court holds that two such relations at once are no life together.",
   "found_in": "MH-1254",
   "found_at": "2026-12-24",
   "defect": {
@@ -48,6 +48,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih2101",
-    "theorem": "BihLaw.Findings.Bih2101.defect"
+    "theorem": "BihLaw.Findings.Bih2101.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2101CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2101CrossCheck.defect",
+      "issue": "MH-1845"
+    }
   }
 }
