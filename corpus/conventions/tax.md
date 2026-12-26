@@ -42,6 +42,12 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `fine_min_percent`, `fine_max_percent`; an increase or reduction of a fine is `percent`. Limitation is `limitation_years`, working days
   `deadline_working_days`, the longest deferral `period_years_max`, a further period `extension_months`, a small brewery's output `production_hl_below`.
   'Nije nadležna za' is a `definition`. VAT law lists are printed '1.' and have no `tač.` form: norms sit on the paragraph.
+- Decision implementing the state customs policy law (MH-2246, state 13/19; čl. 23 to 42, 103 to 129, 558 to 566; the other parts follow the same words) uses the addressees of the law. Further ones: `this Decision`, `carrier (prijevoznik)`,
+  `economic operator (…)`, `person lodging the entry summary declaration (…)`, `airline or shipping company not established in BiH (…)`, `carrier of the active means of transport or its representative (…)`. A criterion for the AEO status is a
+  `definition` of the criterion (the lead-in) and an `obligation` of the `applicant` per item, 'to meet the criterion of st. 1' and 'cumulative with the other items' in its conditions. Goods exempt from the entry summary declaration are a
+  `definition` of the duty, one per item. `temporarily suspend` is 'privremeno ukinuti', `revoke` the suspension 'opozvati', `withdraw` the authorisation 'ukinuti'. A provision of the law is cited in `refs` as 'Zakon o carinskoj politici u BiH čl. N',
+  an annex as 'Prilog N'. Provisions suspended by čl. 566 st. 2 say so in `conditions`: whole articles 'applies only from the day …', others 'so far as it relates to the entry or exit summary declaration, applies …' (script, '@').
+  Value keys: `deadline_hours` with `deadline_from` 'before …' (a latest moment before an event), `extension_days`, `period_years_below` (a firm founded less than three years ago), `hours_below`, `in_force_days`.
 - Disciplinary rulebook of the Indirect Taxation Authority (MH-1848, state 6/20) follows the law on the Authority above. Further addressees: `president of the disciplinary commission
   (predsjednik komisije)`, `president or member of the disciplinary commission (…)`, `initiator of the procedure (pokretač postupka)`, `person competent to conduct the procedure for a light
   breach (…)`, `head of the worker (rukovodilac)`, `human resources section (…)`, `damages commission (Komisija za štete)`, `second-instance damages commission (…)`. A light or serious breach

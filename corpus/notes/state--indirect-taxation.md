@@ -86,8 +86,11 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
 
 ## Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236)
 
-Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt; no norms yet
+Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt
 
+- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl. 184–226, 447–468 and 491–496 are left to MH-2247,
+  244–287 to MH-2248, 288–341 to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
+  until no article is missing. Conventions: `corpus/conventions/tax.md`.
 - **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
   čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
 - **Dates.** Applied from 1. 8. 2022, with the law and 28/22. The summary declarations (čl. 103–114, 452, 491–496) apply from a day not known here (čl. 566 st. 2), though 28/22 čl. 30 st. 1 tač. d fines them.
@@ -102,3 +105,8 @@ Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovi
   - čl. 280 st. 5 and čl. 281 st. 2 after 28/26 with čl. 276 (the document is issued only on request);
   - čl. 308 st. 2 and 4 ('početka primjene ove odluke' in a text inserted by 28/26: of 13/19 or of 28/26?);
   - čl. 289 st. 8 and 331 st. 1 cite a point that 47/21 renumbered (LINT-00320, LINT-00321).
+  - (MH-2246) čl. 28 st. 1 lets an applicant without a seat in the customs territory get the AEO status; čl. 7 st. 1 of the law grants it to an operator with its seat there;
+  - (MH-2246) čl. 36 st. 1 tač. b suspends the AEO authorisation once proceedings are started, st. 6 where the holder 'izvršio djelo', for the duration of the 'sudski postupak' only, though a misdemeanour can be decided without a court;
+  - (MH-2246) čl. 40 st. 6 and čl. 27 tač. b bar a new application for three years after any withdrawal, one at the operator's own request (čl. 40 st. 1 tač. d) included.
+- **Printed so, kept in the norms of MH-2246**: čl. 38 st. 2 'opozvano odobrenje' for the suspended authorisation; čl. 127 st. 1 tač. c and st. 2 tač. c make a control of hold baggage depend on an earlier control of hold baggage;
+  čl. 128 st. 1 tač. b 'predatog prtljaga u kabini', though čl. 124 calls baggage in the cabin 'ručni prtljag'; čl. 111 st. 1 'lice iz člana 106. st. (1) i (3)', read as the person lodging the declaration.

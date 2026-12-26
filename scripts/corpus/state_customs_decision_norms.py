@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Writes norms.jsonl and coverage.jsonl of the state decision implementing the customs policy law, 13/19 (MH-2246).
+
+  python3 scripts/corpus/state_customs_decision_norms.py
+
+The norms are written by hand, after reading each article, in state_customs_decision_norms_<from>_<to>.txt, one file per run of
+articles, in the form of state_customs_policy_norms.py, which reads them; here only the act, the addressee codes and the
+references differ. MH-2247 to MH-2250 add their files, nothing else is needed: the script reads every such file in article
+order. 'Zakon' in a quote is the law 58/15; an annex the quote names is added as 'Prilog N'.
+
+The condition '@' is SUMMARY: the provision, so far as it relates to the summary declarations, applies from a day not known
+(čl. 566 st. 2). The articles that paragraph names whole (SUSPENDED) get their own condition without being marked.
+
+While an article of the excerpt has no norm, meta.json carries `norms_partial`; with the last part the script removes it.
+Python 3 standard library.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import state_customs_policy_norms as form  # noqa: E402
+
+SLUG = "odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini"
+FOLDER = HERE.parents[1] / "corpus" / "state" / SLUG
+LAW = "Zakon o carinskoj politici u BiH"
+DAY = "only from the day of čl. 279 st. 2 tač. a of the Zakon o carinskoj politici u BiH, not known here (čl. 566 st. 2)"
+SUSPENDED = {*range(103, 115), 452, *range(491, 497)}
+WHOLE = f"applies {DAY}"
+SUMMARY = f"so far as it relates to the entry or exit summary declaration, applies {DAY}"
+WHO = form.WHO | {
+    "DEC": "this Decision", "CARR": "carrier (prijevoznik)",
+    "OP": "economic operator (privredni subjekat)",
+    "AEOA": "AEO authorisation (odobrenje AEO)", "SUSP": "temporary suspension of the AEO authorisation (privremeno ukidanje odobrenja AEO)",
+    "AIR": "airline or shipping company not established in BiH (avio-prijevoznik ili brodarska kompanija)",
+    "ESD": "entry summary declaration (ulazna sažeta deklaracija)",
+    "LODG": "person lodging the entry summary declaration (lice koje podnosi ulaznu sažetu deklaraciju)",
+    "TS": "declaration for temporary storage (deklaracija za privremeni smještaj)",
+    "BAG": "controls and customs formalities on baggage (kontrole i carinske formalnosti)",
+}
+PARTS = "MH-2246 (čl. 23 to 42, 103 to 129, 558 to 566), MH-2247 (čl. 184 to 226, 447 to 468, 491 to 496), MH-2248 (čl. 244 to 287), MH-2249 (čl. 288 to 341) and MH-2250 (čl. 354 to 446)"
+own_refs = form.refs_of
+
+
+def refs_of(text: str, number: str, st: str | None) -> list[str]:
+    """The provisions of the decision the quoted words cite, those of the law, then the annexes."""
+    marks = list(form.CITED.finditer(text))
+    law = [text[m.end():].startswith(" Zakona") for m in marks]
+    for i in range(len(marks) - 2, -1, -1):   # 'članom 45. stav (3) i članom 47. stav (2) Zakona': both
+        law[i] = law[i] or law[i + 1] and text[marks[i].end():marks[i + 1].start()] == " i "
+    names = [f"{LAW} {r}" for m, is_law in zip(marks, law) if is_law for r in own_refs(m.group(0), number, st)]
+    rest = text
+    for m, is_law in reversed(list(zip(marks, law))):
+        if is_law:
+            rest = rest[:m.start()] + "#" + rest[m.end():]
+    annexes = [f"Prilog {n}" for n in re.findall(r"\bPrilog\w* (\d+)\.(?! do)", text)]
+    return list(dict.fromkeys(own_refs(rest, number, st) + names + annexes))
+
+
+def number_of(provision: str) -> int:
+    return int(re.match(r"čl\. (\d+)", provision)[1])
+
+
+def main() -> int:
+    acts = {}
+    for line in open(FOLDER / "articles.jsonl", encoding="utf8"):
+        a = json.loads(line)
+        acts[a["article"]] = a["paragraphs"]
+    form.SLUG, form.WHO, form.refs_of = SLUG, WHO, refs_of
+    parts = sorted((tuple(int(n) for n in re.findall(r"\d+", p.stem)), p) for p in HERE.glob("state_customs_decision_norms_*_*.txt"))
+    norms, records = [], []
+    for _, path in parts:
+        for rows, new in zip((norms, records), form.read(path, acts)):
+            rows += new
+    for n in norms:
+        n["conditions"] = [SUMMARY if c == "@" else c for c in n["conditions"]]
+        if number_of(n["article"]) in SUSPENDED:
+            n["conditions"].append(WHOLE)
+    for name, rows in (("norms.jsonl", norms), ("coverage.jsonl", records)):
+        with open(FOLDER / name, "w", encoding="utf8") as out:
+            for row in rows:
+                out.write(json.dumps(row, ensure_ascii=False) + "\n")
+    meta = json.loads((FOLDER / "meta.json").read_text(encoding="utf-8"))
+    meta.pop("norms_partial", None)
+    if {a for a in acts if a.startswith("čl. ")} - {n["article"].split(" st.")[0].split(" tač.")[0] for n in norms}:
+        spans = ", ".join(f"čl. {a} to {b}" for (a, b), _ in parts)
+        meta["norms_partial"] = f"Norms extracted for {spans}, every paragraph and list item; the articles of the excerpt are shared by the issues {PARTS}."
+    (FOLDER / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(norms)} norms, {len(records)} coverage records")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
