@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3167",
+  "title": "Civil servant of an institution of BiH given a confirmed unlawful order to treat someone worse because of age: is bound to carry it out unless it is a criminal offence (state Zakon o državnoj službi čl. 14 st. 2 tač. c) vs may not discriminate (state Zakon o zabrani diskriminacije čl. 2 st. 2, čl. 4 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 14 st. 2 tač. c",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+      "quote": "ako je naredba potvrđena, državni službenik obavještava o naredbi neposredno nadređenog izdavaocu naredbe i prinuđen je da je izvrši, osim ako naredba ne predstavlja krivično djelo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 4 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Izdavanje naloga drugima za vršenje diskriminacije i pomaganje drugima prilikom diskriminacije, poticanje na diskriminaciju smatra se oblikom diskriminacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 18",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Viktimizacija, kao oblik diskriminacije, zabranjena je i predstavlja svaki oblik nepovoljnog postupanja prema licima koja su … odbila nalog za diskriminatornim postupanjem"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: a civil servant whose superior orders a discriminatory act. Witness: a superior orders a servant to put applications of persons over 50 aside; the servant warns that this is unlawful, the order is repeated and confirmed in writing, the next superior is informed and does nothing. The civil service law then forces the servant to carry the order out, the only exception being an order that is a criminal offence. The discrimination law forbids every natural person to discriminate, counts helping others to discriminate as discrimination, fines the natural person (čl. 19 st. 3) and forbids any reprisal against one who refused such an order (čl. 18). The servant cannot do both. Priority: the civil service law (19/02; 18/24 changed only st. 1 of čl. 14) is earlier and narrower in the person, the discrimination law (59/09) later and narrower in the content of the order, so no rule orders them. Čl. 24 st. 1 of the discrimination law speaks of proceedings under it: it helps the servant in a later lawsuit, not at the time of the order. Doubts: (1) the criminal code of BiH is not in corpus/: where the discriminatory order would be an offence under it, the exception applies and nothing collides, so the witness has to be an order that is none; the certify session should read the offence of violation of equality first; (2) čl. 18 may be read as an implied right to refuse, that is, as the special rule for this kind of order; čl. 54 st. 2 tač. e of the civil service law makes only the refusal of lawful orders a breach, which points the same way, but neither lifts the words 'prinuđen je da je izvrši'. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
+  "found_in": "MH-1792",
+  "found_at": "2026-12-26"
+}

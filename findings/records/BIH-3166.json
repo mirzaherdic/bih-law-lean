@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3166",
+  "title": "Civil servant of an institution of BiH who discriminates: fined 200 to 800 KM (state Zakon o državnoj službi čl. 63a st. 8 tač. b) vs 550 to 1.500 KM, and 2.000 to 5.000 KM where a court order was not followed (state Zakon o zabrani diskriminacije čl. 19 st. 3 and 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 63a st. 8",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+      "quote": "Novčanom kaznom u iznosu od 200,00 KM do 800,00 KM kaznit će se za prekršaj državni službenik koji:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+      "article": "čl. 63a st. 8 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs",
+      "quote": "izvrši diskriminaciju, odnosno nasilje na osnovu spola ili spolne orijentacije, uznemiravanje na osnovu spola i seksualno uznemiravanje, kao i svaki drugi oblik diskriminacije u skladu sa zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 19 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Za prekršaj iz stava (1) ovog člana također će se kazniti i fizičko lice, i to novčanom kaznom u iznosu od 550 KM do 1.500 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 19 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Ako se prekršaj iz stava (1) ovog člana učini propuštanjem da se postupi po nalogu suda, pravno lice će se kazniti novčanom kaznom u iznosu od 3.500 KM do 10.000 KM a odgovorno lice u pravnom licu ili fizičko lice kaznit će se novčanom kaznom u iznosu od 2.000 KM do 5.000 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the court that fines a civil servant for one act of discrimination in the service. Witness: a servant keeps harassing a colleague because of religion although a court has ordered it to stop; no mitigating circumstances. The civil service law fines 'svaki drugi oblik diskriminacije u skladu sa zakonom' with 200 to 800 KM; the discrimination law fines the same person with 2.000 to 5.000 KM, so no fine meets both. Without a court order the ranges are 200 to 800 and 550 to 1.500 KM (700 to 1.500 KM for a responsible person, čl. 19 st. 2) and meet only between 550 and 800 KM; after an Ombudsman's recommendation (st. 4) they are 1.000 to 3.000 KM and again do not meet. One misdemeanour or two: both laws punish the breach of one ban, on discrimination as the law defines it, by one body's laws, so the same-rule test of docs/method/conflicts.md ('Two fine ranges for one act') gives one; if a court saw two (breach of official duty, čl. 54 st. 2 tač. m, and breach of the general ban), each range would bound its own fine and nothing would collide. Priority: čl. 63a was inserted by 43/09 (gazette of 2. 6. 2009), before the discrimination law (59/09, 28. 7. 2009; čl. 19 not touched by 66/16), so the earlier special law stands against the later general one. Doubts: (1) čl. 24 st. 1 puts the discrimination law first 'u postupcima po ovom zakonu'; if misdemeanour proceedings against a civil servant are such proceedings, the pair is settled for the discrimination law; the certify session decides this first; (2) for the st. 5 witness specialis is not clear either way: the failure to follow a court order is the narrower fact there, the civil servant the narrower person here. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly; 18/24 applied to the civil service law by the project. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
+  "found_in": "MH-1792",
+  "found_at": "2026-12-26"
+}

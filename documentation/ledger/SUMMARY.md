@@ -12,15 +12,15 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 139 | 274 | 0 | 0 | 0 | 376 | 456 |
-| finite_case | 13 | 25 | 188 | 198 | 10 | 58 | 318 | 22 | 424 |
-| threshold_grid | 24 | 25 | 204 | 192 | 43 | 127 | 211 | 6 | 445 |
-| dead_rule | 19 | 25 | 74 | 293 | 0 | 0 | 11 | 410 | 411 |
-| impossible_duty | 19 | 25 | 74 | 302 | 0 | 0 | 12 | 400 | 420 |
-| definition_defect | 17 | 0 | 91 | 90 | 0 | 0 | 81 | 553 | 198 |
-| gap | 19 | 25 | 75 | 381 | 0 | 0 | 12 | 320 | 500 |
-| temporal_scope | 18 | 25 | 70 | 432 | 0 | 0 | 35 | 252 | 545 |
-| joint_compliance | 11 | 25 | 202 | 134 | 0 | 37 | 422 | 1 | 372 |
+| semantic | 18 | 25 | 137 | 275 | 0 | 0 | 0 | 377 | 455 |
+| finite_case | 13 | 25 | 187 | 199 | 10 | 58 | 318 | 22 | 424 |
+| threshold_grid | 24 | 25 | 203 | 193 | 43 | 127 | 211 | 6 | 445 |
+| dead_rule | 19 | 25 | 73 | 293 | 0 | 0 | 11 | 411 | 410 |
+| impossible_duty | 19 | 25 | 73 | 302 | 0 | 0 | 12 | 401 | 419 |
+| definition_defect | 17 | 0 | 90 | 91 | 0 | 0 | 80 | 554 | 198 |
+| gap | 19 | 25 | 74 | 381 | 0 | 0 | 12 | 321 | 499 |
+| temporal_scope | 18 | 25 | 69 | 433 | 0 | 0 | 35 | 252 | 545 |
+| joint_compliance | 11 | 25 | 201 | 134 | 0 | 37 | 423 | 1 | 371 |
 | amendment_regression | 3 | 0 | 282 | 3 | 0 | 117 | 395 | 32 | 288 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,13 +30,13 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 | administrative-procedure | 9 | 8 | 10 | 27 | 0 | 4 | 12 | 10 | 54 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 10 | 24 | 67 | 38 | 0 | 7 | 21 | 33 | 139 |
+| constitutions | 10 | 24 | 66 | 39 | 0 | 7 | 21 | 33 | 139 |
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 76 | 169 | 4 | 24 | 91 | 171 | 270 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
-| labour | 8 | 24 | 61 | 82 | 0 | 7 | 21 | 37 | 175 |
-| other | 76 | 40 | 713 | 841 | 14 | 153 | 858 | 1395 | 1670 |
+| labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
+| other | 76 | 40 | 704 | 845 | 14 | 153 | 859 | 1399 | 1665 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -60,7 +60,7 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 360 | 553 | 11 | 82 | 366 | 642 | 1059 |
 | rs | 0 | 32 | 277 | 484 | 0 | 46 | 111 | 140 | 793 |
-| state | 44 | 0 | 319 | 504 | 2 | 64 | 404 | 603 | 867 |
+| state | 44 | 0 | 309 | 509 | 2 | 64 | 404 | 608 | 862 |
 
 ## Acts with recorded analysis
 
@@ -770,7 +770,7 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
-| `state/ustav-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/ustav-bosne-i-hercegovine` | partial | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | stale | pending | pending | pending | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
@@ -796,7 +796,7 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 | `state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-prekrsajima` | partial | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `state/zakon-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | searched | searched | searched | partial | partial | partial | not_applicable | pending |
-| `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | partial | stale | stale | stale | stale | not_applicable | stale | stale | not_applicable | pending |
+| `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | partial | stale | stale | stale | stale | searched | stale | stale | not_applicable | pending |
 | `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine` | searched | searched | not_applicable | searched | partial | searched | searched | searched | not_applicable | not_applicable |
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -808,6 +808,7 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-veterinarstvu-u-bosni-i-hercegovini` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
+| `state/zakon-o-zabrani-diskriminacije` | searched | partial | partial | searched | searched | partial | searched | partial | not_applicable | pending |
 | `state/zakon-o-zastiti-i-dobrobiti-zivotinja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/zakon-o-zastiti-licnih-podataka` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
@@ -979,6 +980,7 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 - `documentation/screening/mh-1774.json (MH-1774)`
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-1780.json (MH-1780)`
+- `documentation/screening/mh-1792.json (MH-1792)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
@@ -1147,4 +1149,4 @@ Acts: 832 (807 with extracted norms). Techniques: 10. Pairs: 8320.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2498.
+Findings named by `searched` entries (new or related): 2504.

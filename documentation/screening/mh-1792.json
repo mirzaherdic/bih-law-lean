@@ -1,0 +1,259 @@
+{
+ "issue": "MH-1792",
+ "kind": "sweep",
+ "title": "Find candidates: state Zakon o zabrani diskriminacije within itself and against the state laws on misdemeanours, labour and the civil service",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-zabrani-diskriminacije",
+   "fingerprint": "dc33bafc22eb2bd2578165a8833e245d455a7f2081b303b2699f386e9aab028f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-prekrsajima",
+   "fingerprint": "66a57c8c49f8e303acc01f91ee5f98d1e997c2107a5867ae34e354a52a38eb12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "0bab213bab51bdf8f55e077410003ce9e0cf7292b6e5aca326adff599b5834e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "87f38f093cf29f98ca3ebba34b7f7ff16bad0ba7d4c060139d74144738cf1e81",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/ustav-bosne-i-hercegovine",
+   "fingerprint": "aad4b1b64b2efdbcff0984869830c7c2694742a6fd7133def5c7337449b65d4d",
+   "coverage": {
+    "paragraphs_unread": 38,
+    "paragraphs_ambiguous": 3,
+    "items_unread": 42,
+    "items_ambiguous": 17
+   },
+   "coverage_note": "Only the provisions named in the entries were read, for the comparison with the Zakon o zabrani diskriminacije; the rest of the act was not searched."
+  },
+  {
+   "dir": "state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "fingerprint": "5f1fbc50b71353d699e97e9dcf25cd62496aa976cf83a3a59e00f355d0fb7f56",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZD čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Read whole and compared within itself; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-3170"
+    ],
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 1–49, 15a–15d",
+     "ZoR čl. 1–105",
+     "ZDS čl. 1–70",
+     "Ustav čl. II",
+     "Konvencija čl. 6 st. 2, čl. 14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Read against the ZZD only; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-3166",
+     "BIH-3167",
+     "BIH-3168",
+     "BIH-3169",
+     "BIH-3171"
+    ],
+    "related": [
+     "BIH-2707",
+     "BIH-2403"
+    ],
+    "acts": [
+     "state/zakon-o-prekrsajima",
+     "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine",
+     "state/ustav-bosne-i-hercegovine",
+     "state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZD čl. 19 st. 1–5, čl. 20, čl. 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Offender and form of the breach sort the cases, but the outcome is a fine range with a floor, which no schedule outcome takes. Compared by hand (semantic).",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZD čl. 19–21 (fines)",
+     "ZZD čl. 7 st. 6 and 7, čl. 13 st. 4 (time limits)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Fine ranges with floors, limits set by another act (ZP čl. 19), and time limits that run from open events, one row each; no two thresholds of one measure in the act. Compared by hand.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZD čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Every condition and in-text reference read; čl. 13 st. 3 leaves out the paragraph of čl. 12, which is mechanical.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZD čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Every duty read. The situation tester's notice to the Ombudsman (čl. 15 st. 5) has its own exception; the time limits of čl. 8 st. 6 and 24 st. 2 are past, not impossible.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the ZZD, the ZP, the ZoR and the ZDS"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "1, 9, 5 and 5 definitions, no pair of one term in one scope; the circles are those read in MH-1478 and MH-1525. The definitions the tool does not list (ZZD čl. 2, 3 st. 1, 4) were read: each term has one.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zabrani-diskriminacije corpus/state/zakon-o-prekrsajima corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ],
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije",
+     "state/zakon-o-prekrsajima",
+     "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZD čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Read against čl. 1, 2 and 6. What the law leaves out it sends elsewhere: procedure to the laws on civil procedure (čl. 12 st. 3), misdemeanours to the ZP. No fine for mobbing without a ground or for reprisal against one who refused an order: silence, not a case the law says it decides.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZD čl. 19–24",
+     "66/16 čl. 14",
+     "ZDS čl. 14, 48, 63a",
+     "ZoR čl. 38",
+     "ZP čl. 15d, 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "Dates of the provisions compared, for lex posterior: all are in force together. ZP čl. 15d is later than ZZD čl. 19 and settles that pair.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije",
+     "state/zakon-o-prekrsajima",
+     "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZD čl. 1–25 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1792-state-discrimination-law.md"
+    ],
+    "note": "No quotas, shares or composition rules.",
+    "acts": [
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ]
+ }
+}

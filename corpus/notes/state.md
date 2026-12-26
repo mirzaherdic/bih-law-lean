@@ -33,7 +33,7 @@ Act: `state/zakon-o-zabrani-diskriminacije` (59/09, 66/16)
   into force, 5. 8. 2009 (st. 2); treaties and agreements with religious communities stay as they are (st. 3).
 - **čl. 14 of 66/16** (transitional, only in `meta.json`): cases with a first-instance decision before 66/16 entered into force go on under the earlier text.
 - **'osim suda opće mjesne nadležnosti'** (čl. 13 st. 1) means 'besides' that court, not 'except': 'i sud' follows.
-- **Leads, not findings** (read at extraction, not searched): čl. 15 st. 8 takes only st. 1 out of misdemeanour and criminal proceedings, so the reversed burden of st. 3 (reasonable accommodation) is not taken out; st. 3 asks only that
+- **Leads of the extraction** (searched in MH-1792 except against the entity laws on civil procedure, `documentation/leads/mh-1792-state-discrimination-law.md`): čl. 15 st. 8 takes only st. 1 out of misdemeanour and criminal proceedings, so the reversed burden of st. 3 (reasonable accommodation) is not taken out; st. 3 asks only that
   the person 'smatra', where st. 1 asks for probability; čl. 13 st. 3 cites 'člana 12. tačka b) i d)' without st. 1; čl. 19 st. 4 and 5 make the misdemeanour of st. 1 by failing to follow a recommendation or an order;
   čl. 13 st. 1 speaks of courts 'u prvom i drugom stepenu' by place of residence; the time limits for revision (čl. 13 st. 4, three months) and the security measures (čl. 14) against the entity laws on civil procedure.
 
