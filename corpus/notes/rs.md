@@ -160,6 +160,17 @@ Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17
   - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
   - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
 
+## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
+
+Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
+
+- **Norms**: every paragraph and list item, written by hand in `scripts/corpus/rs_insolvency_norms/`; change them there and run `rs_insolvency_norms.py`. Conventions: `corpus/conventions/insolvency--rs.md`.
+- **References that do not fit, as printed** (bankruptcy law; in brackets what the subject suggests): čl. 52 st. 5 (čl. 34 'stav 5'; the article has only items); čl. 87 st. 1 (čl. 21 st. 3, on hearing the debtor);
+  čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
+  st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
+  The quote and `refs` keep the printed number.
+- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.
+
 ## Decrees on state aid (MH-2207)
 
 Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (P), `rs/uredba-o-dodjeli-drzavne-pomoci-privrednim-subjektima-za-obavljanje-javnih-usluga-od-opsteg-ekonomskog-interesa` (S), `rs/uredba-o-uslovima-i-postupku-za-dodjelu-drzavne-pomoci-male-vrijednosti-de-minimis-pomoc` (M), `rs/uredba-o-nacinu-i-postupku-prijavljivanja-drzavne-pomoci-u-republici-srpskoj` (N), `rs/uredba-o-metodologiji-izrade-godisnjeg-izvjestaja-i-popisa-dodijeljene-drzavne-pomoci-u-republici-srpskoj` (R)
@@ -301,13 +312,18 @@ Acts: `rs/zakon-o-doprinosima`
   - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
   - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
 
-## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
+## Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318)
 
-Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
+Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republike-srpske`
 
-- **Norms**: every paragraph and list item, written by hand in `scripts/corpus/rs_insolvency_norms/`; change them there and run `rs_insolvency_norms.py`. Conventions: `corpus/conventions/insolvency--rs.md`.
-- **References that do not fit, as printed** (bankruptcy law; in brackets what the subject suggests): čl. 52 st. 5 (čl. 34 'stav 5'; the article has only items); čl. 87 st. 1 (čl. 21 st. 3, on hearing the debtor);
-  čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
-  st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
-  The quote and `refs` keep the printed number.
-- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.
+- **Conventions**: addressees and value keys of the FBiH law on courts (`corpus/notes/fbih--courts.md`), with `district court (okružni sud)`, `district commercial court
+  (okružni privredni sud)`, `Constitutional Court (Ustavni sud)` and `Council for the Protection of Vital Interest (Vijeće …)`. A list with a label such as đ, ž or lj has no
+  tač. form: its norms sit on the paragraph and the quote starts with the label. Items 1), 2) under a letter (čl. 30) are further norms on the letter.
+- **Which courts work.** Čl. 26 to 29 name courts that begin work only when the Government finds that the conditions exist (čl. 99); čl. 100 and 100a then change the areas of the others.
+  The norms' conditions say so. Whether any has begun was not read.
+- **Čl. 10, 65, 66 (lay judges)** apply only to proceedings under the earlier procedure laws (čl. 95).
+- **Leads for the candidate search, not searched or decided.** Courts law: čl. 28 tač. b still lists Zvornik and Srebrenica beside tač. e (čl. 100a st. 1 explains it); čl. 29 tač. d
+  prints 'Okružni sud' among the commercial courts; čl. 28 tač. đ puts the Basic Court in Kozarska Dubica under 'uslovi iz
+  člana 99', but čl. 99 st. 1 does not list it (čl. 26 st. 1 tač. u); čl. 100 st. 1, 5 and 8 cite čl. 27 by labels that no longer fit since 100/17 (tač. b, ž, e for a, e, đ; LINT-00338); what the binding view of čl. 54a leaves of
+  čl. 3. Constitutional Court law: the Council's time for admissibility is 'jedna sedmica' in čl. 20 st. 2 and seven days in čl. 61 st. 2 (the same length); čl. 15 st. 3 (70 years) and čl. 5, 68
+  and 69 against the Constitution; čl. 20 st. 5 ('usvojen – biće usvojen').

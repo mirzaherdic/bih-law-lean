@@ -199,6 +199,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državljanstvu Republike Srpske (MH-1761) | `notes/rs.md` |
 | RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs.md` |
+| Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs.md` |
 | Decrees on state aid (MH-2207) | `notes/rs.md` |
 | Decree on the purpose and criteria of state aid: norms (MH-2222) | `notes/rs.md` |
 | Закон о слободним зонама Републике Српске (MH-2256) | `notes/rs.md` |
@@ -209,7 +210,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs.md` |
-| Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs.md` |
+| Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
