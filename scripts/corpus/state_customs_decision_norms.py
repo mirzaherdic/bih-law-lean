@@ -31,6 +31,9 @@ SUSPENDED = {*range(103, 115), 452, *range(491, 497)}
 WHOLE = f"applies {DAY}"
 SUMMARY = f"so far as it relates to the entry or exit summary declaration, applies {DAY}"
 WHO = form.WHO | {
+    "SC": "supervising customs office (nadzorni carinski ured)", "OPR": "operator (operater)",
+    "RES": "person established in the customs territory of BiH (lice sa sjedištem u carinskom području BiH)",
+    "NAT": "natural person resident in the customs territory of BiH (fizičko lice sa prebivalištem u carinskom području BiH)",
     "DEC": "this Decision", "CARR": "carrier (prijevoznik)",
     "OP": "economic operator (privredni subjekat)",
     "AEOA": "AEO authorisation (odobrenje AEO)", "SUSP": "temporary suspension of the AEO authorisation (privremeno ukidanje odobrenja AEO)",
@@ -78,7 +81,7 @@ def refs_of(text: str, number: str, st: str | None) -> list[str]:
     """The provisions of the decision the quoted words cite, those of the law, then the annexes."""
     text = re.sub(r"\b(\d+)a\b", r"99\1", spell_out(text))   # 'člana 277a.': the form reads digits only (MH-2248)
     marks = list(form.CITED.finditer(text))
-    law = [text[m.end():].startswith(" Zakona") for m in marks]
+    law = [bool(re.match(r"(?: alineja \d+\))? Zakona", text[m.end():])) for m in marks]
     for i in range(len(marks) - 2, -1, -1):   # 'članom 45. stav (3) i članom 47. stav (2) Zakona': both
         law[i] = law[i] or law[i + 1] and text[marks[i].end():marks[i + 1].start()] == " i "
     names = [f"{LAW} {r}" for m, is_law in zip(marks, law) if is_law for r in own_refs(m.group(0), number, st)]

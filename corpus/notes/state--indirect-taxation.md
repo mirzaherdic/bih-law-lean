@@ -111,9 +111,9 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
 
 Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt
 
-- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), čl. 244–287 (MH-2248), čl. 288–341 (MH-2249), every paragraph and list item, written by hand in
-  `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl. 354–446 are left to MH-2250, which adds its file only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
-  until no article is missing. Conventions: `corpus/conventions/tax.md`.
+- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), čl. 244–287 (MH-2248), čl. 288–341 (MH-2249), čl. 354–446 (MH-2250), every paragraph and list item of the excerpt, written by hand in
+  `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and writes `norms_partial`
+  while an article is missing (none is). Conventions: `corpus/conventions/tax.md`.
 - **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
   čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
 - **Dates.** Applied from 1. 8. 2022, with the law and 28/22. The summary declarations (čl. 103–114, 452, 491–496) apply from a day not known here (čl. 566 st. 2), though 28/22 čl. 30 st. 1 tač. d fines them.
@@ -161,3 +161,15 @@ Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovi
   - čl. 338 waives the security for čl. 335, 336 and 337, not for the paper manifest by air (čl. 331), though it covers the paper manifest by sea.
 - **Printed so, kept in the norms of MH-2249**: the conditions of čl. 289 st. 8 and 331 st. 1 say that st. 3 of čl. 289 has no tač. d; čl. 308 st. 2 and 4 keep 'start of application of this Decision' as printed; čl. 333 st. 2 tač. b cites both marks of
   čl. 332 st. 1 ('strana roba', 'domaća roba') as identifying a transit declaration.
+- **Leads of MH-2250, not searched** (seen while extracting čl. 354–446):
+  - čl. 404 st. 4 lets the declarant choose any method of čl. 38 st. 2 tač. a, b or c of the law; čl. 38 st. 1 of the law applies them in a fixed order, only when čl. 37 fails, and lets the declarant change only the order of c and d;
+  - čl. 441 st. 2 lets the authority extend the time limit of čl. 175 st. 2 of the law without a request; that paragraph asks for a timely request of the holder, and the time limit itself is in its st. 1;
+  - čl. 358 st. 3 checks, for processing under customs control, only whether the activity in BiH is developed or kept; čl. 151 tač. e of the law also asks that producers' essential interests are not harmed (čl. 405 presumes it);
+  - čl. 406 st. 2 caps temporary import at 24 months for the same purpose and holder; čl. 415 tač. b and c (items 1, 2) set the time limit by the length of the transport, the studies or the work, with no maximum;
+  - a hired vehicle: čl. 411 st. 2 and 413 st. 3 tač. b give eight days, čl. 412 tač. d and 413 st. 3 tač. a five, čl. 413 st. 4 two;
+  - čl. 413 st. 3 allows the hired vehicle to be returned to the hire firm in BiH instead of re-exported, st. 4 only re-export;
+  - čl. 362 st. 1 calls an authorisation valid at the earliest from the day of the application 'retroactive'; st. 2 has no limit back to the expiry of the old one, st. 3 one year;
+  - 28/22 čl. 32 st. 1 tač. c fines using temporarily imported goods against the purpose of 'total or partial' relief, but cites čl. 410, 411, 414 and 417–431, all on total relief, and leaves out čl. 412, 413 and 416;
+  - 28/22 čl. 32 st. 1 tač. b fines a late bill of discharge (čl. 374); čl. 374 st. 2 lets the authority extend that time limit also after it has expired.
+- **Printed so, kept in the norms of MH-2250**: čl. 429 st. 4 'iz stava (3) ove odluke', read as of that article; čl. 443 st. 2 does not say in what waste is 'included', read with st. 1; čl. 371 st. 6 names no method, read as the value method of st. 5;
+  'Kompezatornu' (čl. 372 st. 2), 'Hrcegovine' (čl. 396 tač. b), 'karenta' (čl. 436), 'dekaraciju' (čl. 355 st. 4), 'međunarodim' (čl. 410 st. 2).

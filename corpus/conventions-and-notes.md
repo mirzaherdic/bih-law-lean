@@ -254,6 +254,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State customs policy law, čl. 182 to 279 (MH-2234) | `conventions/tax.md` |
 | The same decision, čl. 244 to 287 (MH-2248) | `conventions/tax.md` |
 | The same decision, čl. 288 to 341 (MH-2249, simplified transit procedures) | `conventions/tax.md` |
+| The same decision, čl. 354 to 446 (MH-2250) | `conventions/tax.md` |
 | State customs policy law, customs procedures (MH-2233, čl. 71 to 181) | `conventions/tax.md` |
 | State decision on exemption from import and export duties (MH-2243, 24/18, 79/26; čl. 1–48) | `conventions/tax.md` |
 | RS rulebooks on free zones (MH-2257, 54/21 and 87/21) | `conventions/tax.md` |
