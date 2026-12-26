@@ -192,6 +192,36 @@ Službene novine FBiH 2006–2026 (from 2014 also every act of the Federal Minis
   Uredba o uspostavi maloljetničkog zatvora u Orašju 11/18; Pravilnik o utvrđivanju općih kriterija … (odgojna preporuka) 17/18.
 - **Not searched**: the FBiH Constitutional Court's judgments on this law.
 
+## Criminal procedure bylaws: the dependency check (MH-93)
+
+Tier 1 check of what the criminal codes, the criminal procedure laws, the laws on children and juveniles and the laws on the execution of sanctions (state, FBiH, RS, Brčko; 15 acts in `corpus/`) leave to a bylaw, 2026-12-26. A bylaw
+is taken in only where a core provision or a live finding cannot be decided without it. **One qualifies, and its text is not freely available; nothing was ingested.** Bylaws that do not qualify were not looked for: a missing number below means that, not that there is none.
+
+**Qualifies: FBiH law on children and juveniles čl. 154 st. 1 (BIH-2161).** Pravilnik o disciplinskoj odgovornosti maloljetnika koji se nalaze na izvršenju zavodskih odgojnih mjera ili izdržavanju kazne maloljetničkog zatvora, Službene novine FBiH 10/15 (6. 2. 2015), Federal Ministry of Justice.
+
+- **Decision it changes**: whether the withdrawal of a juvenile's extended visits (čl. 153 st. 1 tač. a, čl. 156 st. 1) is a forbidden restriction of contact with the family (čl. 155). The first proof and the blind cross-check both end on two readings the law leaves open. A rulebook that lists or excludes this withdrawal would show how the
+  Minister read čl. 155 and 156; as a lower act it is evidence for a reading and cannot bind it.
+- **Looked for on 2026-12-26, not found**: fmp.gov.ba (WordPress API: search and media) and its captures in the Internet Archive (5,089 addresses, no such file); the gazette's whole-issue PDF (a page instead of the file: subscription); the judiciary's portal, category 'Postupanje sa djecom i maloljetnicima u krivičnom postupku' (Brčko's rulebooks only); the Archive's lists
+  of the Tuzla and Zenica prisons' sites; five web searches. The social work centre in Čitluk (`csr-citluk.ba/zakonska-regulativa/`) lists the title without a text.
+- **What an official report says of it**: Ombudsmen of BiH, analysis of the institutions for juveniles, `https://www.ombudsmen.gov.ba/documents/obmudsmen_doc2016100610154998bos.pdf` (2016), says that it regulates offences, measures, procedure, appeal, execution, suspension and limitation. It does not say how visits are treated. Not a source for quotes.
+- **What would settle it**: the page of 10/15 from a subscriber or a library. No issue was filed: no session can get the text.
+
+| Core provision | Left to a bylaw | Decision |
+|---|---|---|
+| Juveniles: Brčko čl. 153 st. 1 (discipline) | Judicial Commission's Pravilnik of 29. 10. 2012, two articles, read at `https://pravosudje.ba/vstvfo-api/vijest/download/79518` | Not needed: čl. 1 repeats the law's two measures (čl. 155 st. 1) and sends juveniles held in an entity to that entity's rulebook. No live finding |
+| Juveniles: RS čl. 153 st. 1 (discipline) | Minister's rulebook; the title is in the Ombudsmen's report | Not needed now: no live finding. If the search of MH-2347 finds the pair of BIH-2161 here too, the same question arises |
+| Juveniles: FBiH čl. 26 st. 6, 125; RS and Brčko čl. 124 st. 2 (educational recommendations) | FBiH Uredba 11/15 (the law still cites 6/09); Brčko rulebook on the same portal page | Not needed: kinds, conditions, consent, length and choice are in the laws (FBiH čl. 24, 26, 27) |
+| Juveniles: special obligations, police warning, records, stay in juvenile prison, house rules (FBiH čl. 35 st. 9, 49, 124, 158, 179; RS čl. 35 st. 9, 49, 55a, 124, 157; Brčko čl. 35 st. 9, 49, 124, 157) | FBiH 10/15 (obligations); others not looked for | Not needed: manner of execution and registers |
+| Procedure: flat-rate amount and costs (state čl. 192, FBiH čl. 206, RS čl. 102, Brčko čl. 192) | cost rulebooks | Not needed: who pays and by what measure stands in the laws (FBiH čl. 199 st. 3); the bylaw gives only the bounds of the amount |
+| Procedure: counsel for a person without means (Brčko čl. 46 st. 2) | criteria of the president of the Basic Court | Not needed: the right and its test are in st. 1; no finding turns on the threshold |
+| Procedure: criminal records (state and Brčko čl. 184, FBiH čl. 198, RS čl. 95; RS code čl. 92, 93, Brčko code čl. 125a) | record rulebooks, special registers | Not needed: deletion and access are in the codes and procedure laws |
+| Procedure: DNA samples (state and Brčko čl. 115, FBiH čl. 129), keeping of evidence (state and Brčko čl. 255, FBiH and RS čl. 270), house rules in detention (state čl. 147, FBiH čl. 161), records of detainees (RS čl. 206), electronic monitoring (FBiH čl. 144e) | technical rulebooks | Not needed: technical; the grounds and limits of each measure are in the laws |
+| Community work and house imprisonment (RS code čl. 70 st. 8, RS execution law čl. 220, 230; state execution law čl. 231; Brčko execution law čl. 60) | rulebooks on the manner of execution; Brčko 4/12 (MH-99) | Not needed: length and conversion into prison are in the codes (RS čl. 70 st. 4 to 7, Brčko čl. 44) |
+| Execution of sanctions: assignment to prisons, house rules, discipline, solitary, benefits, pay for work, complaints, security measures, conditional release (state čl. 90, 107, 116, 119, 120, 143, 151, 232, 233; FBiH čl. 26, 93, 99, 100, 110, 187; RS čl. 17, 72, 100, 141, 155, 174, 216; Brčko čl. 61, 62) | ministers' rulebooks, prison house rules | Not needed: details within limits the laws set; no live finding turns on them |
+| Execution of sanctions: staff, uniforms, weapons, examinations, inspection, information systems | ministers' rulebooks | Not Tier 1: narrow institutional rules |
+
+- **Live findings** that cite these laws (211: 171 candidates, 40 certified), by their explanations: only BIH-2161 waits for a bylaw outside `corpus/`. BIH-2152 rests on the citizenship rulebook and BIH-2264 on the building site decree, whose texts were already read.
+
 ## Criminal code (MH-1292)
 
 Krivični zakon Federacije Bosne i Hercegovine, built by `scripts/corpus/fbih_criminal_code.py` (edit list `scripts/corpus/amendments/fbih-krivicni-zakon-federacije-bosne-i-hercegovine.json`).

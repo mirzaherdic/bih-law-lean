@@ -13,6 +13,7 @@ Every section of the source records in this directory and the files that hold it
 | Civil procedure and enforcement laws (MH-85) | `state--courts-and-officials`, `fbih--environment`, `brcko` |
 | Civil procedure bylaws: the dependency check (MH-86) | `state--courts-and-officials` |
 | Criminal procedure and execution of sanctions (MH-92) | `state`, `rs`, `brcko` |
+| Criminal procedure bylaws: the dependency check (MH-93) | `fbih--criminal-law-and-registers` |
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Misdemeanour bylaws: the dependency check (MH-99) | `fbih--criminal-law-and-registers` |
 | Data protection laws (MH-104) | `state` |
