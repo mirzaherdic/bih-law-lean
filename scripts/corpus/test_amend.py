@@ -90,6 +90,9 @@ class Operations(unittest.TestCase):
         self.assertEqual(a[3]["section"], "5a. Novi odjeljak")
         self.assertEqual(list(a[3]), ["article", "part", "section", "heading", "paragraphs"])
         self.assertEqual(log[0], "50/10 čl. 6: insert_article čl. 1a")
+        new, _ = run([{"op": "insert_article", "by": "15/21 čl. 1", "after": "čl. 1",
+                       "article": {"article": "čl. 1a", "part": "NOVA GLAVA", "paragraphs": ["Novi član."]}}])
+        self.assertEqual([x["part"] for x in new][:2], ["PRVI DEO", "NOVA GLAVA"])
         with self.assertRaisesRegex(amend.EditError, "exists already"):
             run([{"op": "insert_article", "by": "x", "after": "čl. 2", "article": {"article": "čl. 1",
                                                                                   "paragraphs": ["x"]}}])

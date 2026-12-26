@@ -213,3 +213,14 @@ Notes for later sessions:
   ones; of the later issues only 74/24 and 104/24 were not conclusive.
 - **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
   records of the Register).
+
+## RS Criminal Code, the whole act (MH-2314)
+
+Replaces the excerpt of MH-584 (above: sources of the text, the amending laws and the RS Constitutional Court's decisions). Act lists of
+Službeni glasnik Republike Srpske for 2025 and 2026 read again on 2026-12-26, to issue 124/2026: nothing after 78/26. They do not show
+every act on the code: the Constitutional Court of BiH's overview of its rulings on RS acts
+(`ustavnisud.ba/uploads/documents/opci-akti-institucija-rs-bs_….pdf`) and `ohr.int` are to be read for any RS law.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Krivični zakonik Republike Srpske: the amendments MH-584 did not have | The High Representative's decision 12/23 of 27 April 2023 (čl. 321a): `ohr.int/odluka-kojom-se-donosi-zakon-o-dopuni-krivicnog-zakonika-republike-srpske/` (the fetcher's user agent works, a browser's gets 406; no parallel requests). Constitutional Court of BiH: U-21/23 (`ustavnisud.ba/uploads/odluke/_bs/U-21-23-1401076.pdf`, Službeni glasnik BiH 9/24: čl. 280a repealed), U-7/25 (36/25: the law 19/25 on čl. 278a set aside), U-20/26 (communiqué of the 176th plenary session: čl. 359b not in conformity) | **Ingested whole**, `scripts/corpus/rs_criminal_code.py`: 435 articles, 173 edits; 1,605 norms, written by hand in `scripts/corpus/rs_criminal_code_norms/`. Open: the decision U-20/26 and a publication of čl. 321a in the RS gazette |

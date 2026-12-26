@@ -346,3 +346,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on dentistry (MH-2281) | `fbih--health-and-pensions` |
 | Tuzlanski kanton: Constitution (MH-2311) | `canton-tuzlanski--constitution` |
 | Unsko-sanski kanton: Constitution (MH-2311) | `canton-unsko-sanski` |
+| RS Criminal Code, the whole act (MH-2314) | `rs` |

@@ -1417,7 +1417,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if excerpt:
         meta["excerpt"] = excerpt
     if annulled:
-        meta["repealed"] ={ident: {"by": a["by"], "footnote": a["footnote"]} for ident, a in annulled.items()}
+        meta["repealed"] = {ident: {k: a[k] for k in ("by", "footnote", "kind") if k in a} for ident, a in annulled.items()}
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(base / "articles.jsonl", "w", encoding="utf8") as out:

@@ -237,3 +237,14 @@ Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dob
     capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
     References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
   - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
+
+## Krivični zakonik Republike Srpske (MH-2314)
+
+Acts: `rs/krivicni-zakonik-republike-srpske`
+
+- **Norms**: 1,605, every paragraph and list item of the 435 articles, written by hand in `scripts/corpus/rs_criminal_code_norms/`; change them there and run
+  `rs_criminal_code_norms.py`. Text: `rs_criminal_code.py`. Conventions: `corpus/conventions/criminal-law.md`.
+- **In doubt**: čl. 321a (entry into force) and čl. 359b (U-20/26); each norm says so in `conditions`. Rely on neither without reading the notes of meta.json.
+- **Stale references, as printed**: čl. 46 st. 4 and 6 (st. 5 for st. 3); čl. 64 st. 5 (čl. 63 st. 1 for čl. 62 st. 1); čl. 147 st. 1 (čl. 144, now stalking, 145 for čl. 145, 146); čl. 297 st. 1
+  (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
+- **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.

@@ -32,6 +32,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   carry: agreeing on, preparing, not reporting it, helping its perpetrator; never the penalty of the norm itself), `threshold_m3` (felled wood), `persons_min`, `ban_years` (a legal
   consequence of a fixed length). A milder punishment for revealing or revoking (čl. 340 st. 4, 348 st. 5) is an `obligation` for the court with its values, the release beside it a
   `permission` (`.2`). A legal consequence of a conviction laid down with an offence (čl. 382b st. 10) is a `definition`, one per item: it comes by force of law.
+- RS Krivični zakonik (MH-2314) follows the bullets above, with the ijekavian or Serbian terms in the addressees (`perpetrator (učinilac)`, `prosecutor (tužilac)`, `injured party (oštećeni)`, the
+  table WHO of `scripts/corpus/rs_criminal_code_norms.py`). Items that are offences have a norm each, without one for the whole paragraph. `life_prison`: "alternative" ('ili kaznom doživotnog zatvora');
+  `fine`: also "only"; `driving_licence_withdrawal`: "cumulative". Limits for offences committed for gain are separate norms (the FBiH code has one norm with `…_gain` keys: compare with care).
+  - Value keys: `daily_amount_min_km`, `daily_amount_max_km`, `served_min_months`, `served_min_years` (part served before parole or pardon), `amount_max_km` (a value up to the amount), `offence_prison_over_years`
+    (strictly more than), `speed_over_limit_kmh`, `alcohol_over_g_kg`, `multiplier`, `amount_km` (the amount equal to a day of prison).
+  - The lowest prison sentence is three months and the highest thirty years (čl. 46 st. 1): a bound missing in a norm's values is that one.
 - Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) uses, besides `court (sud)`, `convicted person (osuđeni)` and `convicted minor (osuđeni
   maloljetnik)`: `prison administration (ustanova za izdržavanje kazne)` for 'ustanova', also where a duty in the passive ('osigurat će se') names nobody; `prison director (rukovodilac /
   direktor ustanove)`; `prison official (službena osoba ustanove)`; `prison doctor (ljekar ustanove)`; `disciplinary commission (disciplinska komisija ustanove)`; `Conditional Release Commission
