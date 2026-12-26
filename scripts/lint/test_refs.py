@@ -694,7 +694,9 @@ class DeletedArticles(unittest.TestCase):
         from run import DELETED
         for text in ["(brisano)", "(brisan Amandmanom C)", "Брисан.",
                      "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH "
-                     "(Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07)."]:
+                     "(Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07).",
+                     "Član 41a brisan Zakonom o izmjenama i dopunama Krivičnog zkona Brčko distrikta Bosne i "
+                     "Hercegovine ( Službeni glasnik Brčko distrikta BiH broj 50/18)."]:   # MH-2315
             self.assertTrue(DELETED.match(text), text)
         for text in ["Član 5. ovog zakona primjenjuje se.", "Brisanje iz registra vrši sud."]:
             self.assertFalse(DELETED.match(text), text)

@@ -90,6 +90,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
 | Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
 | Poslovnik Ustavnog suda Federacije BiH (MH-1735) | `notes/fbih--courts.md` |
+| Zakon o vanparničnom postupku (MH-2324) | `notes/fbih--courts.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
@@ -204,12 +205,16 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
+| Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
+| Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
+| Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

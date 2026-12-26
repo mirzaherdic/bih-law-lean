@@ -134,6 +134,7 @@ import BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrp
 import BihLaw.Lint.Generated.RsZakonOStvarnimPravima
 import BihLaw.Lint.Generated.RsZakonOUpravnimSporovima
 import BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju
+import BihLaw.Lint.Generated.RsZakonOZastitiIPostupanjuSaDjecomIMaloljetnicimaUKrivicnomP
 import BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti
 import BihLaw.Lint.Generated.StateEvropskaSocijalnaPoveljaRevidirana
 import BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine

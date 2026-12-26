@@ -250,6 +250,15 @@ Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dob
     References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
   - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
 
+## Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315)
+
+Acts: `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`
+
+- **Norms**: 887, every paragraph read. The wording started from the parallel FBiH and Brčko acts; every provision whose text differs was read against the RS text and rewritten.
+  List labels are Cyrillic, so an item's norm sits on its paragraph and its action begins '(tač. …)' in Latin letters.
+- **Leads, not searched**: čl. 77 st. 2 and 87 st. 2 cite čl. 23 for the police warning, which is in čl. 22 (61/13 and 68/20 changed both). čl. 162 st. 4 cites čl. 163
+  st. 4 for an age limit that stands in st. 6.
+
 ## Zakon o upravnim sporovima (MH-2316)
 
 Acts: `rs/zakon-o-upravnim-sporovima`
@@ -277,6 +286,21 @@ Acts: `rs/krivicni-zakonik-republike-srpske`
   (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
 - **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
 
+## Zakon o doprinosima (MH-2323)
+
+Acts: `rs/zakon-o-doprinosima`
+
+- **Conventions**: `corpus/conventions/tax.md`, and the FBiH Zakon o doprinosima: who is liable is a `definition` of the `taxpayer (obveznik doprinosa)`, one per item. New addressees:
+  `payer of contributions (uplatilac doprinosa)`, `contribution base (osnovica doprinosa)` with `percent` or `percent_min` of the average gross wage,
+  `contribution rate (stopa doprinosa)` with `rate_percent`. `day_of_month` is a monthly due day. Provisions an amending law wrote say so in `conditions`.
+- **Leads, not searched** (seen at extraction):
+  - Čl. 19 tač. 7 cites 'člana 6. stav 1.'; čl. 6 has one paragraph with nine items, and item 1 (youth cooperatives) is meant. Čl. 14 and 18 cite items of čl. 8 and 3 without the paragraph.
+  - Čl. 16b (132/22) sets a base; čl. 24 st. 1 names it, st. 2 (income not paid) names only čl. 16a.
+  - Čl. 16a: the base is the 'najniža plata'; čl. 10a st. 1 says 'najniža bruto plata', st. 2 both. A person sent to work abroad fits both čl. 3 st. 1 tač. 1 and tač. 13.
+  - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
+  - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
+  - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
+
 ## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
 
 Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
@@ -285,5 +309,5 @@ Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
 - **References that do not fit, as printed** (bankruptcy law; in brackets what the subject suggests): čl. 52 st. 5 (čl. 34 'stav 5'; the article has only items); čl. 87 st. 1 (čl. 21 st. 3, on hearing the debtor);
   čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
   st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
-  Each norm says what is printed; `refs` keep the printed number.
+  The quote and `refs` keep the printed number.
 - **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.

@@ -21,6 +21,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Evidence, judgments and appeals (MH-2021, čl. 122–235 of the same law) | `conventions/civil-procedure.md` |
 | Revision, reopening, security measures, representatives, submissions and delivery (MH-2022, čl. 236–356 of the same law) | `conventions/civil-procedure.md` |
 | Exclusion, joinder, records, costs, contempt, legal assistance, special proceedings, arbitration, collective claims (MH-2023, čl. 357–461 of the same law) | `conventions/civil-procedure.md` |
+| Non-contentious procedure (MH-2324, the laws of FBiH and Brčko) | `conventions/civil-procedure.md` |
 | Fire protection laws (MH-1716, the FBiH Zakon o zaštiti od požara i vatrogastvu 64/09, 77/25) | `conventions/civil-protection.md` |
 | Inspectors (MH-1716) | `conventions/civil-protection.md` |
 | Lists (MH-1716) | `conventions/civil-protection.md` |

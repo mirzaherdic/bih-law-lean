@@ -202,6 +202,32 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
 
+## Criminal code and juvenile justice law (MH-2315)
+
+Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act, gazette | File in the register | Use |
+|---|---|---|
+| Krivični zakon, consolidated text 19/20 (10/03, 6/05, 21/10, 9/13, 26/16, 13/17, 50/18) | folder `Krivic--ni zakon Brc--ko Distrikta BiH`, '05B19-20 …' | the text; PDF with a text layer |
+| Zakon o dopuni 3/24; Zakon o izmjenama i dopunama 14/24 | the same folder, '06B3-24 …', '07B14-24 …' | applied: 83 edits, `scripts/corpus/amendments/brcko-krivicni-zakon-brcko-distrikta-bosne-i-hercegovine.json` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku, 44/11 | folder `Zakon o zas--titi i postupanju sa djecom …`, '000 44-11 …' | the text; the only file in the folder |
+
+- **Comparison**: 44/11 has the same words as the copy on the courts' portal (`portalfo1.pravosudje.ba/vijest/download/22227`). The criminal code was not compared with a second copy.
+- **Not read**: the gazette pages; the District's gazette has no free act lists, so days of publication are not known and an act the register lacks cannot be excluded.
+- **Also in the register**: 10/03 and its amendments to 50/18, all in the consolidated text. Not ingested.
+
 ## Administrative disputes (MH-2316)
 
 `corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.
+
+## Non-contentious procedure (MH-2324)
+
+`corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/noncontentious.py`. Read on 2026-12-26.
+
+| Gazette | File in the Assembly's register | SHA-256 |
+|---|---|---|
+| 5/01 | folder 'Zakon o vanparnic--nom postupku Brc--ko Distrikta BiH', '01B05-01 …' | `71eb634f8cffe6797a95a91106b77ebd06fd25735e7ebda01847f5b92076585c` |
+| 36/17 | the same folder, '02B36-17 …' | `c459c2a997dcf377719fc52f27bf9f58fb03082cb94e98922575547f9414b31f` |
+
+- The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
+- **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.

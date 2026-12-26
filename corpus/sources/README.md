@@ -351,6 +351,10 @@ Every section of the source records in this directory and the files that hold it
 | Zeničko-dobojski kanton: Constitution (MH-2312) | `canton-zenicko-dobojski` |
 | Criminal code of BiH (MH-2313) | `state--criminal-law` |
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
+| Criminal code and juvenile justice law (MH-2315) | `brcko` |
+| Juvenile justice law (MH-2315) | `rs--criminal-law` |
 | Administrative disputes (MH-2316) | `rs`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Bankruptcy and liquidation laws (MH-2322) | `rs--insolvency` |
+| Law on contributions (MH-2323) | `rs--finance` |
+| Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |

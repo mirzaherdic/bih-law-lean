@@ -131,3 +131,27 @@ the Government's register answered. The Zakon o parničnom postupku is above (MH
 - **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py --match PARNI --match IZVRSNOM --match OVRSN`): the issues above only. Issues 2012/072, 2018/090, 2019/059, 061,
   2022/004, 005 not conclusive.
 - **Not read**: the gazette pages; decisions of the Constitutional Courts on this law.
+
+## Non-contentious procedure (MH-2324)
+
+`corpus/fbih/zakon-o-vanparnicnom-postupku`, built by `scripts/corpus/noncontentious.py` (notes `noncontentious_notes.py`; edits
+`scripts/corpus/amendments/fbih-zakon-o-vanparnicnom-postupku.json`). Read on 2026-12-26.
+
+| Gazette | Source | SHA-256 |
+|---|---|---|
+| 2/98 (20. 1. 1998) | gazette pages, Ministry of Economy of Kanton Sarajevo, `https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf` | `87424f0fdc1bf85f742d9c58a4d5f67f929a92d55b36ae6105b3dff4193be882` |
+| 2/98, to check the letters | Government's register, Croatian page, `1998/zakoni/2%20h%20zakon_o_vanparnicnom_postupku.htm` | `f35d7d8b518031625eb323d338b5c0542d5b47ba9c3451c93213cef93bd2cdb4` |
+| 39/04 (24. 7. 2004) | the same register, `2004/zakoni/27hrv.htm` | `3f7628e53f5c498905fc9ef62187cdf84b898e5b6853edea6958d99d4eec5b0e` |
+| 73/05 (28. 12. 2005) | `2005/zakoni/45hrv.htm` | `1dc4a64d3123b7bc5395cf478d77e2ef9da95b59902cecf9ae88621a6ed99fb1` |
+| 11/21 (10. 2. 2021) | gazette page, Ministry of Economy of Kanton Sarajevo, `…/2024-09/11-21.pdf` | `0ba3eff4c2e0c6184cce30118b802558c473ac20343caf778e043e2bf008a790` |
+
+- **The gazette pages of 2/98** are set in a Latin YU font whose text layer lacks ž and some spaces. The script puts them back from the register's page and stops at any
+  other difference of letters: there is one in čl. 191 and one in a title.
+- **Compared**: 39/04 and 73/05 with the gazette pages on mp.ks.gov.ba (`39-04.pdf`, `73-05.pdf`); 11/21 with the text the Parliament adopted (`parlamentfbih.gov.ba`, Usvojeni materijali
+  2021): the same words. The register's Bosnian page of 2/98 (`2%20b%20zakon_o_vanparnickom_postupku.htm`) merges paragraphs and is not used.
+- **No consolidated text found**: pravosudje.ba's file 82892 is gone.
+- **Amendment check**: act lists of Službene novine FBiH 1998 to 2026 no. 100 (`gazette_toc.py --match VANPARNI`): the issues above only. Issues 2012/072, 2018/090, 2019/059, 061,
+  2022/004, 005 not conclusive.
+- **Pending**: Government bill 03-02-899/2023 of 18. 3. 2026 (`https://fbihvlada.gov.ba/uploads/documents/vanparnicni-postupak-b_1774606451.pdf`), restriction instead of deprivation of legal
+  capacity from 1. 1. 2027; not in the act lists.
+- **Not read**: decisions of the Constitutional Courts on this law.
