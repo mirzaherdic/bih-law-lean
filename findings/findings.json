@@ -175972,7 +175972,7 @@
   {
     "id": "BIH-3331",
     "title": "Peaceful assembly in Tuzlanski kanton reported less than seven days before, without a special reason: must be banned (Zakon o javnom okupljanju čl. 17 tač. d) vs the freedom of peaceful assembly, limited only where that is necessary in a democratic society (European Convention čl. 11)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
     "severity": "medium",
@@ -176030,11 +176030,53 @@
         "article": "čl. 10 st. 4",
         "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
         "quote": "podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 10 st. 5",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
       }
     ],
-    "explanation": "Who: the police station deciding on a reported assembly. Witness: 50 people report a protest in a park six days before it, for no special reason; the police have time to prepare, and there is no danger to anyone. The cantonal law orders the ban ('zabranit će se') for the late report alone. The Convention allows a ban only where it is necessary. The law has no rule on proportion, unlike the laws of Unsko-sanski (čl. 6, 17) and Zeničko-dobojski kanton (čl. 5, 15), where a late or incomplete notice is no ground for a ban. Not part of the finding: the fine for a late report (čl. 38 st. 1 tač. k), and the power, not duty, to stop an unreported assembly (čl. 26 tač. d). Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "explanation": "Formalized and proved in MH-2377 (BihLaw.Findings.Bih3331.conflict : GenuineConflict), if stopping the assembly is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). Who: the police station deciding on a reported assembly. Witness: 50 people report a protest in a park six days before it and give no reasons; there is no danger to anyone, and the ban must be made 48 hours before (čl. 18 st. 2), so the police have four days. Notice is due seven days before (čl. 10 st. 4), 48 hours for specially justified reasons (st. 5). Čl. 17 tač. d orders the ban ('zabranit će se') for the late report alone. The laws of Unsko-sanski (čl. 6, 17) and Zeničko-dobojski kanton (čl. 5, 15) do not ban for a late notice. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law (convention_superior). The Covenant is named in Aneks I tač. 7 and has no such clause. Doubts: (1) May the legislator draw the line? A fixed rule is neither always enough nor never enough: the European Court accepts general measures (Guide on Article 11, 31 August 2026, § 79), but enforcing the rules on notice 'cannot become an end in itself' (§ 104), and a law that 'admitted of no exceptions and left no room for a balancing exercise' was in breach (§ 111). So necessity is judged in the case and is a hypothesis of the theorem; if it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). The answer is the same as for BIH-3337. This witness is weaker than that of BIH-3377, as in BIH-3378; the time of notice is the longest of the four cantons. (2) Čl. 5 st. 1 says that only this law may lay down limits 'koja su nužna u demokratskom društvu'; read as a condition of every ban it would remove the collision (Bih3378.no_collision_if_art5_is_a_condition). Not part of the finding: the fine for a late report (čl. 38 st. 1 tač. k), and the power, not duty, to stop an unreported assembly (čl. 26 tač. d). The kind was permission_conflict and is now duty_conflict, as in BIH-3377, 3378 and 3380: the order to ban against the duty not to restrict. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md). The pair is about the automatic order alone, not about the duty of notice or the fine. Foreign organisers and members of the armed forces, police and administration are left out. Texts: both treaties in unofficial Bosnian translations; the English texts (European Court of Human Rights; United Nations Treaty Series, vol. 999) were compared and say the same. The Guide was read by word search, the judgments it cites were not read.",
     "found_in": "MH-1999",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      },
+      {
+        "term": "naročito opravdani razlozi",
+        "article": "čl. 10 st. 5",
+        "decided_by": "the police, under appeal and court review",
+        "why": "the law gives no criteria; it is part of the model of a late notice, but no theorem supposes anything about it: the witnesses give no reasons or come after the exceptional time"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3331",
+      "theorem": "BihLaw.Findings.Bih3331.conflict"
+    }
   },
   {
     "id": "BIH-3332",
@@ -178761,11 +178803,38 @@
         "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
         "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
         "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Found in MH-2085. Who: the police department in Hercegovačko-neretvanski kanton and ten people who stand silently before a town hall on the day an event moved them to it, blocking nobody. Notice is due 72 hours before (čl. 3 st. 1); the law knows no spontaneous gathering. Čl. 11 says the police 'će prekinuti' every gathering that was not notified or departs from the notice; no danger is asked for. The treaties protect peaceful assembly and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) A gathering without an organiser may fall outside 'organizovana' in čl. 2 st. 1; then take one called by one person that morning. (3) Čl. 3 st. 2 frees some usual gatherings from notice; a protest in the open is not among them. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Formalized and proved in MH-2377 (BihLaw.Findings.Bih3377.conflict : GenuineConflict), if stopping the assembly is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). Who: the police department in Hercegovačko-neretvanski kanton and ten people whom one of them called to stand silently before the town hall on the day of the event that moved them; they block nobody. Notice is due 72 hours before (čl. 3 st. 1), without a shorter time for urgent cases, and a protest in the open is not among the gatherings freed from it (st. 2). Čl. 11 says the police 'će prekinuti' every gathering that was not notified or departs from the notice; no danger is asked for (break_up_whatever_the_danger), and danger is a ground of its own (čl. 10, 16). Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law (convention_superior). The Covenant is named in Aneks I tač. 7 and has no such clause. Doubts: (1) May the legislator draw the line? A fixed rule is neither always enough nor never enough: the European Court accepts general measures (Guide on Article 11, 31 August 2026, § 79), but enforcing the rules on notice 'cannot become an end in itself' (§ 104), and a law that 'admitted of no exceptions and left no room for a balancing exercise' was in breach (§ 111). So necessity is judged in the case and is a hypothesis of the theorem; if it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). The answer is the same as for BIH-3337. For this witness the Guide speaks for the hypothesis: dispersal of a spontaneous demonstration in response to a political event 'solely because of the absence of the requisite prior notice' might be disproportionate (§ 109); where nothing called for an immediate response the missing notice can be a ground (§ 110). (2) A gathering without an organiser may fall outside 'organizovana' (čl. 2 st. 1); the witness has one. (3) Whether a late notice counts as 'nije prijavljeno' is left open and not used. The pair is about the automatic order alone, not about the duty of notice or the fine. Foreign organisers and members of the armed forces, police and administration are left out. Texts: both treaties in unofficial Bosnian translations; the English texts (European Court of Human Rights; United Nations Treaty Series, vol. 999) were compared and say the same. The Guide was read by word search, the judgments it cites were not read.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3377",
+      "theorem": "BihLaw.Findings.Bih3377.conflict"
+    }
   },
   {
     "id": "BIH-3378",
@@ -178803,6 +178872,15 @@
         "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
       },
       {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 10 st. 4",
+        "quote": "Izuzetno od stava (2) ovog člana, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Međunarodni pakt o građanskim i političkim pravima",
@@ -178828,11 +178906,44 @@
         "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
         "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
         "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Found in MH-2085. Who: the police and the organiser of a small standing protest in a square who sends a complete notice four days before, without a special reason for the delay. Notice is due at least five days before (čl. 10 st. 2), 48 hours only for specially justified reasons (st. 4). The ban is laid down for every assembly that is not notified in time and duly, beside separate grounds for danger to people and order, so it applies where there is none. The treaties allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) Spontaneous assemblies are free of notice only on the places set aside for them (čl. 8 st. 2, 14). (3) An incomplete notice may be completed (čl. 11 st. 5); a late one cannot be cured. (4) The decision is due 48 hours before the assembly (čl. 16 st. 2), which leaves time for it in this case. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Formalized and proved in MH-2377 (BihLaw.Findings.Bih3378.conflict : GenuineConflict), if stopping the assembly is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). Who: the police and the organiser of a small standing protest in a square who sends a complete notice four days before and gives no reasons for the delay. Notice is due five days before (čl. 10 st. 2), 48 hours only for specially justified reasons that it explains (st. 4). Čl. 16 st. 1 tač. c orders the ban for every assembly not notified in time and duly, beside separate grounds for danger, so it applies where there is none. The ban must be made 48 hours before the start (st. 2), which leaves two days. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law (convention_superior). The Covenant is named in Aneks I tač. 7 and has no such clause. Doubts: (1) May the legislator draw the line? A fixed rule is neither always enough nor never enough: the European Court accepts general measures (Guide on Article 11, 31 August 2026, § 79), but enforcing the rules on notice 'cannot become an end in itself' (§ 104), and a law that 'admitted of no exceptions and left no room for a balancing exercise' was in breach (§ 111). So necessity is judged in the case and is a hypothesis of the theorem; if it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). The answer is the same as for BIH-3337. This witness is weaker than that of BIH-3377: the organiser could have been in time, and the Court accepts proportionate sanctions for breaches (§ 102). (2) Čl. 5 st. 1 says that only this law may lay down limits 'koja su nužna u demokratskom društvu'. It is read as a statement about the law's limits; read as a condition of every ban it would remove the collision (no_collision_if_art5_is_a_condition). (3) Spontaneous assemblies are free of notice only on the places set aside (čl. 8 st. 2, 14). (4) An incomplete notice may be completed (čl. 11 st. 5); a late one cannot be cured. (5) Čl. 23 tač. e only empowers the police to stop such an assembly and is not part of the finding. The pair is about the automatic order alone, not about the duty of notice or the fine. Foreign organisers and members of the armed forces, police and administration are left out. Texts: both treaties in unofficial Bosnian translations; the English texts (European Court of Human Rights; United Nations Treaty Series, vol. 999) were compared and say the same. The Guide was read by word search, the judgments it cites were not read.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      },
+      {
+        "term": "naročito opravdani razlozi",
+        "article": "čl. 10 st. 4",
+        "decided_by": "the police, under appeal and court review",
+        "why": "the law gives no criteria; it is part of the model of a late notice, but no theorem supposes anything about it: the witnesses give no reasons or come after the exceptional time"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3378",
+      "theorem": "BihLaw.Findings.Bih3378.conflict"
+    }
   },
   {
     "id": "BIH-3380",
@@ -178870,6 +178981,15 @@
         "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
       },
       {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 12 st. 3",
+        "quote": "Изузетно од става (2) овог члана, а из нарочито оправданих разлога, пријава се може поднијети најкасније 72 сата прије почетка одржавања мирног окупљања",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
         "jurisdiction": "state",
         "rank": "law",
         "act": "Međunarodni pakt o građanskim i političkim pravima",
@@ -178895,11 +179015,44 @@
         "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
         "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
         "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Found in MH-2085. Who: the police and the organiser of a small standing protest in a square who sends a complete notice four days before, without a special reason for the delay. Notice is due at least five days before (čl. 12 st. 2), 72 hours only for specially justified reasons (st. 3). The ban is laid down for every assembly that is not notified in time and duly, beside separate grounds for danger to people and order, so it applies where there is none. The treaties allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) Spontaneous assemblies are free only on the places set aside for them (čl. 8 st. 2, 9 st. 2). (3) An incomplete notice may be completed (čl. 14 st. 6); a late one cannot be cured. (4) The decision is due 48 hours before the assembly (čl. 16 st. 2), which leaves time for it in this case. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Formalized and proved in MH-2377 (BihLaw.Findings.Bih3380.conflict : GenuineConflict), if stopping the assembly is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). A second theorem has the weaker witness of BIH-3378 (conflict_four_days). Who: the police and a person in Goražde who, right after an event, sends a complete notice for a quiet assembly 60 hours later. Notice is due five days before (čl. 12 st. 2), 72 hours for specially justified reasons (st. 3), and under 72 hours no reason helps (no_reason_helps). Čl. 16 st. 1 tač. j orders the ban for every assembly not notified in time and duly, beside separate grounds for danger, so it applies where there is none. The ban must be made 48 hours before the start (st. 2), which leaves twelve hours. Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law and st. 6 binds every authority within the entities to apply it; that names the norm to apply and does not cure the order of the cantonal law (convention_superior). The Covenant is named in Aneks I tač. 7 and has no such clause. Doubts: (1) May the legislator draw the line? A fixed rule is neither always enough nor never enough: the European Court accepts general measures (Guide on Article 11, 31 August 2026, § 79), but enforcing the rules on notice 'cannot become an end in itself' (§ 104), and a law that 'admitted of no exceptions and left no room for a balancing exercise' was in breach (§ 111). So necessity is judged in the case and is a hypothesis of the theorem; if it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). The answer is the same as for BIH-3337. Here the same passage supports the hypothesis: the law must make allowance for an immediate response to a current event (§ 111). (2) Tač. j does not say 'when notice is obligatory'; that is read in, since what čl. 13 frees cannot be late. (3) Čl. 5 st. 1 says that this law lays down limits that are necessary in a democratic society; read as a condition of every ban it would remove the collision (Bih3378.no_collision_if_art5_is_a_condition). (4) Spontaneous assemblies are free only on the places set aside (čl. 8 st. 2, 9 st. 2). (5) An incomplete notice may be completed (čl. 14 st. 6); a late one cannot be cured. (6) Čl. 22 tač. e only empowers the police to stop an assembly that was not notified and is not part of the finding. The pair is about the automatic order alone, not about the duty of notice or the fine. Foreign organisers and members of the armed forces, police and administration are left out. Texts: both treaties in unofficial Bosnian translations; the English texts (European Court of Human Rights; United Nations Treaty Series, vol. 999) were compared and say the same. The Guide was read by word search, the judgments it cites were not read.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      },
+      {
+        "term": "naročito opravdani razlozi",
+        "article": "čl. 12 st. 3",
+        "decided_by": "the police, under appeal and court review",
+        "why": "the law gives no criteria; it is part of the model of a late notice, but no theorem supposes anything about it: the witnesses give no reasons or come after the exceptional time"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3380",
+      "theorem": "BihLaw.Findings.Bih3380.conflict"
+    }
   },
   {
     "id": "BIH-3381",

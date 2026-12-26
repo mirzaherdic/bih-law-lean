@@ -36,6 +36,11 @@ The HNK ban on political gatherings of religious communities (čl. 2 st. 2) is B
 names the Convention čl. 11 and 14. BIH-3330 and BIH-3331 were found in MH-1999, also meanwhile, against the Convention čl. 11. The Covenant čl. 21
 (with 2 st. 1 for BIH-3337) gives the same right and may be added to all three. No second finding was filed (BIH-3379 and BIH-3384 were withdrawn as duplicates).
 
+## Certified: gatherings without timely notice (MH-2377)
+
+BIH-3377, 3378, 3380 and BIH-3331 proved once, each if stopping the assembly is not necessary in the case (open term). The rule for all batches is in `docs/method/conflicts.md`, "A fixed ban against a treaty freedom with limits".
+The English texts of the Convention čl. 11 and the Covenant čl. 21 were compared: no difference.
+
 ## Certified batch 1 (MH-2375)
 
 The first doubt is answered in `docs/method/conflicts.md`, "A fixed ban against a treaty freedom with limits": necessity stays an open term; the proof supposes that it fails for the witness. BIH-3371, 3372 and 3373 are proved once on that footing.

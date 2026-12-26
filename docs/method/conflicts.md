@@ -86,10 +86,13 @@ act. Decided in MH-1996 for the revised European Social Charter čl. 8 st. 2 (BI
 ## A fixed ban against a treaty freedom with limits
 
 A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.
-Decided in MH-2367 (BIH-3337) and MH-2375 (BIH-3371 to 3373); the same answer for the other findings of MH-2085:
+Decided in MH-2367 (BIH-3337), MH-2375 (BIH-3371 to 3373) and MH-2377 (BIH-3331, 3377, 3378, 3380); the same answer for the other findings of MH-2085:
 
 - **Necessity stays an `OpenTerm`**, written as an `Exception` of the freedom. That the ban is fixed proves nothing by itself: a legislator may draw a clear line. The theorem takes `¬ necessary.Holds witness` as a hypothesis, and
   `no_collision_if_necessary` is the control. Choose a witness that touches none of the listed aims, or in whose case the ban does not serve them.
+- **A fixed line is no answer in the other direction either**: the European Court accepts general measures (Guide on Article 11, § 79) and found rules on the time of notice without exceptions too rigid (§ 111). Prove as a second
+  control that nothing collides if a clear line were enough by itself, and say in `explanation` where the witness is weak (BIH-3378: the organiser could have been in time).
+- **Only an order collides.** A power ('može', 'ovlašteni su') leaves room for the test. A sentence of the law that its limits are those 'nužna u demokratskom društvu' gives the authority no test: an inference, so prove the other reading as a control.
 - **Look for the Court's judgments on that kind of ban**, and cite only those read. They support the hypothesis and do not replace it (automatic exit bans for debts: Riener v. Bulgaria, 46343/99, §§ 127, 128).
 - **'Diskriminacija' is an `OpenTerm` too**: the texts do not say when a difference has a sufficient reason.
 - **Which treaty.** The Convention and its protocols stand above the laws (Ustav BiH čl. II st. 2): `outranks`. The Covenant does so only over the Federation's laws (Ustav FBiH
