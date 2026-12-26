@@ -1,0 +1,30 @@
+# Notes on single acts: Federation of BiH: bankruptcy and liquidation
+
+Part of `corpus/notes/fbih.md`, which names the other parts.
+
+## Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321)
+
+Acts: `fbih/zakon-o-stecaju`, `fbih/zakon-o-likvidacionom-postupku`
+
+- Conventions: `corpus/conventions/insolvency.md`. The norms are built from the hand-written `scripts/corpus/insolvency_norms_*.txt`; one text serves this law and Brčko's
+  (`brcko/zakon-o-stecaju`), article for article, with `F ` and `B ` lines where they differ. `insolvency.py --differences` prints the differences.
+- Lists with items č), ć), dž), đ) have no `tač.` form: their norms stand on the paragraph, one per item, the quote being the item.
+- **The two laws stand side by side, not in conflict**: each governs its own territory. A difference is a lead only for comparison.
+- Leads for the candidate search, read in the text but not searched or decided:
+  - Time limit for the proposal: the representative body must file 'bez odgađanja' (čl. 58 st. 5) and within 60 days (st. 6); the debtor is insolvent only after 60 days without
+    paying or 60 days of a blocked account (čl. 6 st. 5).
+  - Čl. 18 st. 2: a procedure not ended in one or two years may last at most one more year, against the later distribution and lawsuits that continue after closing (čl. 190 st. 5, 192).
+  - Čl. 81 st. 11, 15, 16 and 17 cite st. 8, 12, 13 and 14; Brčko's law cites 10, 14, 15 and 16. Read whole: what is a slip in the citation is no contradiction.
+  - Čl. 93 st. 1 tač. d (claims of related persons rank last) cites čl. 147, which is about taking over the estate; related persons are in čl. 146.
+  - Čl. 156 st. 8 exempts estates under 100,000 KM from 'the audit of st. 6', but st. 6 is the assembly's decision; the audit is in st. 5.
+  - Čl. 179 st. 5 cites the time limit 'iz stava (3)', set in st. 4. Čl. 162 st. 12 cites the means of st. 10 for those of st. 11.
+  - Čl. 188 st. 11 gives property that cannot be realised to the member of the company, then to the local self-government unit; čl. 192 st. 3 leaves property to the
+    bankruptcy debtor 'u smislu člana 188. stav (11)'.
+  - Čl. 204 st. 2: the effects of the closing begin within eight days of publication; st. 5 orders the deletion when the decision is final; čl. 205 gives an appeal within the same eight days.
+  - Čl. 249 st. 4 cites čl. 145 for the creditor's lawsuit (it is čl. 144 st. 2); čl. 246 st. 1 cites čl. 191 for the delay in fulfilling the plan (čl. 245); čl. 261 st. 2 tač. c cites čl. 244 (the
+    proposal to open a separate procedure is in čl. 284).
+  - Čl. 295 fines the same omission as čl. 58 st. 15, which names no amount.
+  - Liquidation law against bankruptcy law: 15 days for the liquidator's bankruptcy proposal (čl. 9 st. 2) against 60 days; 15 days for the creditor's lawsuit (čl. 11 st. 2) against 30
+    (53/21 čl. 179 st. 4). Its čl. 3, 8 and 10 cite the repealed Zakon o stečajnom postupku by article, so compulsory measures and fees rest on provisions no longer in force.
+  - Against the Zakon o privrednim društvima (81/15), which has its own rules on liquidation (29/03 čl. 16 set aside only those of the earlier company law 23/99), and the Zakon o
+    registraciji poslovnih subjekata: not compared.

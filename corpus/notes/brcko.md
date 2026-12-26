@@ -29,6 +29,23 @@ Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
 - **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
   speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.
 
+## Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321)
+
+Acts: `brcko/zakon-o-stecaju`, `brcko/zakon-o-likvidacionom-postupku`
+
+- Conventions: `corpus/conventions/insolvency.md`. The bankruptcy law runs parallel to the Federation's; the leads both share are in `corpus/notes/fbih--insolvency.md`
+  (čl. 6 and 58, 156 st. 8, 179 st. 5, 188 st. 11 and 192 st. 3, 204, 246 st. 1, 261 st. 2 tač. c).
+- Leads for the candidate search, only in Brčko's texts, read but not searched or decided:
+  - **Čl. 295 fines the representative body that does not file within 30 days of insolvency; čl. 58 st. 6 gives 60 days and st. 15 speaks of the same misdemeanour after 60 days.** The consolidated
+    text changed neither to match.
+  - Čl. 200 st. 1 closes the procedure after the distribution 'u skladu s članom 188' (the final distribution), where the insufficient estate is distributed under čl. 198.
+  - Čl. 183 st. 2: the proof does not affect the list unless the court finds 'within the time limit of st. 1' (15 days) that it is founded.
+  - Čl. 162 st. 12 and 81 cite the right paragraphs, unlike the Federation's law. Čl. 169 st. 1 lost words.
+  - Liquidation law: čl. 4 applies the bankruptcy law where it is silent; čl. 45 st. 3 allows no appeal against the turn to bankruptcy, against the general right of čl. 22 st. 1.
+    Čl. 19 st. 2 caps the trustee's liability at five times the reward, čl. 45 st. 4 has no cap. Čl. 50 st. 4 sets the decision aside on any appeal, without examining it.
+    Čl. 54 st. 1 (30 days for claims) and čl. 27 st. 2 tač. c (30 days) agree; čl. 22 st. 2 starts the time limit for an appeal five working days after publication, čl. 50 st. 3 on it.
+  - The liquidation law ends the Zakon o stečaju, prinudnom poravnanju i likvidaciji 1/02 (čl. 60) as does the bankruptcy law (čl. 298): the same issue 16/19.
+
 ## Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315)
 
 Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (M)

@@ -3,6 +3,11 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-26 · MH-2325 · RS and Brčko laws on strike, safety at work and (RS) peaceful settlement of labour disputes ingested whole: 5 acts, 253 articles, 1,039 norms; core gap employment
+- 2026-12-26 · MH-2328 · Norms of the rest of the RS Constitution: 402 new (465 in all), every paragraph and item read, norms_partial removed; the deletion markers '(brisan Amandmanom …)' are read as deleted; follow-up candidate search filed
+- 2026-12-26 · MH-2327 · Constitutions of BiH and FBiH and the High Representative's three decisions on the latter: all norms extracted (738 new); candidate search filed as MH-2357
+- 2026-12-26 · MH-2330 · Norms of the rest of the state election law: 1239 new norms (1286 in all, 307 of 307 articles, every paragraph and item read), norms_partial removed; candidate search filed as MH-2359
+- 2026-12-26 · MH-2326 · Labour laws of Zeničko-dobojski kanton (1/17, 7/24, 24/25; 17 articles, 30 norms) and Kanton Sarajevo (19/00; 16 articles, 38 norms) ingested with all norms; whether the Sarajevo law still governs is recorded as open
+- 2026-12-26 · MH-2321 · Bankruptcy and liquidation laws of FBiH (53/21 with 19/25; 29/03) and Brčko (18/25 consolidated; 16/19) ingested with all norms (1435, 41, 1425, 194); LINT-00339 to 00342; candidate search filed (MH-2351).
 - 2026-12-26 · MH-2318 · RS laws on courts (37/12 to 100/17) and on the Constitutional Court (104/11, 92/12), Brčko laws on courts (18/20) and on review of legal acts (20/10) ingested; all 878 norms extracted, every paragraph and item read
 - 2026-12-26 · MH-92 · Criminal procedure codes of the state, RS and Brčko and their laws on the execution of criminal sanctions ingested (six acts, 1,964 articles; FBiH's were in the corpus): amendments applied to Brčko 33/13, RS 53/12 and RS 63/18; norms are MH-93
 - 2026-12-26 · MH-2324 · FBiH Zakon o vanparničnom postupku (2/98 with 39/04, 73/05, 11/21; 246 articles, 444 norms) and the Brčko law (5/01 with 36/17; 220 articles, 382 norms) ingested and read whole; the parts on the estate ended with the inheritance laws and have no text. Candidate search: MH-2353

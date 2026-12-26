@@ -1,0 +1,11 @@
+[
+ {"op": "repeal", "by": "7/24 čl. 21", "article": "čl. 8", "through": "čl. 10",
+  "expect": ["(1) U slučaju spora o zaključivanju", "(1) Mirovno vijeće za područje kantona", "(1) Strane u sporu mogu"]},
+ {"op": "insert_article", "by": "24/25 čl. 1", "after": "čl. 6",
+  "article": {"article": "čl. 6a", "heading": "(Plaćeno odsustvo radnika izabranih na javnu dužnost)", "paragraphs": [
+   "(1) Radnik koji je izabran u Skupštinu kantona, gradsko vijeće ili općinsko vijeće ima pravo na plaćeno odsustvo za dane prisustva sjednicama, komisijama i radnim grupama navedenih tijela.",
+   "(2) Poslodavac na kojeg se primjenjuje ovaj Zakon je dužan radniku iz stava (1) ovog člana odobriti odsustvo uz naknadu plaće za vrijeme prisustva sjednicama, komisijama i radnim grupama.",
+   "(3) Za radnika iz stava (1) ovog člana čiji poslodavac ima sjedište izvan Zeničko-dobojskog kantona, Skupština kantona, gradsko vijeće ili općinsko vijeće refundira poslodavcu sredstva isplaćena na ime plaće i doprinosa za penzijsko i invalidsko osiguranje, zdravstveno osiguranje i osiguranje od nezaposlenosti, za dane prisustva sjednicama, komisijama i radnim grupama, a na osnovu pismenog zahtjeva poslodavca.",
+   "(4) Ukoliko poslodavac iz stava (3) ovog člana i pored obezbijeđene refundacije ne odobri radniku plaćeno odsustvo niti izvrši obračun i uplatu plaće i doprinosa za navedene dane, Skupština kantona, gradsko vijeće ili općinsko vijeće isplatit će radniku na njegov zahtjev naknadu u visini potrebnoj za uplatu doprinosa za dobrovoljno osiguranje utvrđenu pojedinačnim aktom, u skladu sa propisima o penzijskom i invalidskom osiguranju."]}},
+ {"op": "replace", "by": "24/25 čl. 2", "article": "čl. 13", "paragraph": 1, "old": "prema članu 6. ovog zakona", "new": "prema članu 6. i članu 6a. ovog zakona"}
+]

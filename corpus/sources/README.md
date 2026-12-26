@@ -358,7 +358,10 @@ Every section of the source records in this directory and the files that hold it
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Courts and review of legal acts (MH-2318) | `brcko` |
 | Courts and the Constitutional Court (MH-2318) | `rs` |
+| Bankruptcy and liquidation laws (MH-2321) | `fbih--insolvency`, `brcko` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
 | Strike and safety at work (MH-2325) | `brcko` |
 | Strike, safety at work and labour disputes (MH-2325) | `rs--labour` |
+| Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
+| Zeničko-dobojski kanton: labour law (MH-2326) | `canton-zenicko-dobojski` |

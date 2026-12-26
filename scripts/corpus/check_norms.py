@@ -29,6 +29,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   `Prilog napomena@2`, ids `#prilog-n`, `#prilog-n@2` (MH-1571); an examination programme without a number is `Program`, `#program` (MH-1093);
   the criteria annexed to a collective agreement are `Kriteriji`, `#kriteriji` (MH-1825), or `Kriterijumi`, `#kriterijumi` (MH-2225); the appendix of a treaty is
   `Dodatak`, `#dodatak` (MH-1970); a form annexed as 'Aneks I' is `Aneks I`, `#aneks-I` (MH-2228);
+  an amendment to a constitution kept as an entry is `Amandman CX`, `#amandman-CX`, and the operative text of a decision without articles
+  `odluka`, `#odluka` (MH-2327);
   a printed form of a rulebook is `Obrazac broj 3`, `#obrazac-broj-3` (MH-1739), or `Obrazac 1`, `#obrazac-1` (MH-1791). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
@@ -51,16 +53,17 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024), "Lista" (state-capital companies, MH-80); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
-# (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791).
-ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+))?|Lista(?: [A-Z])?|Program|Kriterij(?:i|umi)|Dodatak|Obrazac(?: broj)? \d+)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
+# (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211); an amendment to a constitution kept as an entry, "Amandman CX", and the
+# operative text of the decision that enacts it, "odluka" (MH-2327); a printed form of a rulebook: "Obrazac broj 3" (MH-1739), "Obrazac 1" (MH-1791).
+ANNEX = re.compile(r"(?P<name>(?:Prilog|Aneks)(?: (?:\d+|[IVX]+))?|Lista(?: [A-Z])?|Program|Kriterij(?:i|umi)|Dodatak|Obrazac(?: broj)? \d+|Amandman [IVXLC]+|odluka)(?: (?P<kind>tač\.(?= )|napomena)(?: (?P<key>\d+(?:\.\d+)*(?:@\d+)?)|(?<=napomena)(?P<again>@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 # "Briše se." (a deleted article or paragraph kept in an official consolidated text: USK Zakon o prostornom uređenju
 # i građenju 8/25 čl. 71a st. (2), čl. 112; MH-154), "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
-# act kept in Cyrillic (RS Zakon o održavanju premjera i katastra zemljišta, MH-409)
-REPEALED = re.compile(r"^(\(?(brisan[oa]?|брисан[оа]?|briše se|ne primjenjuje se|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
+# act kept in Cyrillic (RS Zakon o održavanju premjera i katastra zemljišta, MH-409); the source's marker naming the amendment, "(brisan Amandmanom C)" (RS Constitution, MH-2328)
+REPEALED = re.compile(r"^(\(?(brisan[oa]?|брисан[оа]?|briše se|ne primjenjuje se|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*|\(brisan[oa]? [^()]*\))$", re.I)
 ELLIPSIS = " … "
 
 

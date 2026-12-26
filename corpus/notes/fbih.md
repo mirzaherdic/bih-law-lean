@@ -5,6 +5,7 @@ MH-638. The general rules are in `corpus/README.md`; the conventions for kinds o
 Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/fbih--constitution.md`: the Constitution of the Federation and the High Representative's decisions on it.
 `corpus/notes/fbih--state-aid.md`: the decrees on state aid under the state law.
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
 `corpus/notes/fbih--obligations.md`: the law on obligations (contracts, damage, securities), defamation, the securities market.
@@ -21,6 +22,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--foreign-exchange.md`: implementing acts of the law on foreign exchange (the law itself: finance).
 `corpus/notes/fbih--office-work-and-archives.md`: office work (kancelarijsko poslovanje), archival material, the archivist exam..
 `corpus/notes/fbih--trade-and-tourism.md`: catering, free zones.
+`corpus/notes/fbih--insolvency.md`: bankruptcy and liquidation.
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 

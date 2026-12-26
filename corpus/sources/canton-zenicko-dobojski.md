@@ -345,3 +345,15 @@ as read on the gazette's page images: `scripts/corpus/transcribed/canton-zenicko
 
 Amendment check (2026-12-26): the issue of 15. 12. 2026 cites the same issues; the registers of 2007–2012 and 2015–2025 list no other. **Not checked:** 2005, 2006, 2013, 2014.
 A draft Amendment LXII (2017) is on the site; no register lists its adoption. The site refuses some requests: retry one at a time.
+
+## Zeničko-dobojski kanton: labour law (MH-2326)
+
+Recipe: `scripts/corpus/zdk_ks_labour.py zdk` (URLs and SHA-256 in it). Files: `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>` (Bosnian edition, text layer).
+
+| Act | Gazette (fileId) | Status |
+|---|---|---|
+| Zakon o radu Zeničko-dobojskog kantona | 1/17 (7412; 1. 2. 2017, item 2), 24/25 (7830; 31. 12. 2025, item 1242) | **Ingested**, 24/25 applied |
+| Zakon o mirovnom i arbitražnom vijeću | 7/24 (7739; 11. 4. 2024, item 267) | Only its čl. 21 used: it ends čl. 8 to 10 of the labour law. Not ingested, outside the issue |
+| Zakon o radu u Zeničko-dobojskom kantonu | 11/02, 11/05, 9/10 | Not read: ended by 1/17 čl. 15 |
+
+Amendment check (2026-12-26): the registers of 2017 to 2025 and the text of the issues 1/26 to 29/26 name nothing further.

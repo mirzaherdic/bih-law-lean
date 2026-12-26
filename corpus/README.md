@@ -124,8 +124,8 @@ lawyer-review packets print it (`scripts/legal_review/packets.py`): never call a
 Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also run by CI):
 
 - One line per norm, in the act's article order; every article has at least one line, except
-  articles whose whole text is "(brisano)" and entries that are not numbered articles (`preambula`, `odluka`, `Aneks I`,
-  `Amandman I`: they have no id form; MH-244). A paragraph with several norms (a duty and an
+  articles whose whole text is "(brisano)" and entries that are not numbered articles (`preambula` has no id form, so it gets no
+  norm; MH-244. `Aneks I`, `Amandman CX` and `odluka` have: `#aneks-I`, `#amandman-CX`, `#odluka`; MH-2327). A paragraph with several norms (a duty and an
   exception, two deadlines) gets several lines.
 - `article`: `čl. N`, `čl. N st. P` (paragraph "(P)"), `čl. N st. P tač. T` (list item "T)") or
   `čl. N tač. T` (list item of an article without numbered paragraphs). Use `čl. N` alone for an
@@ -163,9 +163,10 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   FBiH Constitution; Arabic numbers in the RS Constitution and the Brčko Statute); ids keep them
   (`#cl-I-7-td`, `#cl-IV.B.7-ta`). FBiH items printed "1." inside one paragraph (čl. V.11, VI.7, IV.C.6) are
   further norms on the article, the item named in `action`; a paragraph printed "4)" inside paragraph (2)
-  (čl. IV.C.4) is `tač. 4`. Read FBiH articles with the amendments `meta.json` maps to them.
+  (čl. IV.C.4) is `tač. 4`. Read FBiH articles with the amendments `meta.json` maps to them: a norm whose text an amendment
+  replaced or deleted has a condition that says so and names the amendment, whose own norms are the text in force (MH-2327).
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
-  compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
+  compared for candidates; those of BiH and FBiH are complete since MH-2327), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
 - Excerpts (MH-584): where only some chapters of a long act are ingested (RS Krivični zakonik: GLAVA XI, XII, XIV, XV,
   XVI, XXV), `meta.json` carries `excerpt`: `{"chapters": [the 'part' of each kept chapter], "left_out": [[1, 122], [139,
