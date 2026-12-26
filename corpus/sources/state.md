@@ -199,7 +199,7 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 |---|---|---|
 | Zakon o zaštiti ličnih podataka | 12/25 (`https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=`) | **Ingested** (122 articles), `fetch_act.py --title-below`; every line but one (a full stop for a semicolon, čl. 4 tač. i) found in the free PDF of the issue |
 | The earlier law 49/06, 76/11, 89/11 | — | Not ingested; ended by 12/25 čl. 119 st. 1 |
-| Odluka on processing that needs an impact assessment (the Agency); Odluka on states with an adequate level of protection (Council of Ministers) | 70/25; 84/26 | Found in the act lists, not ingested (MH-105) |
+| Odluka on processing that needs an impact assessment (the Agency); Odluka on states with an adequate level of protection (Council of Ministers) | 70/25; 84/26 | Ingested by MH-105 (below) |
 
 - **Amendments**: act lists 2025–2026 (`gazette_toc.py --gazette bih --match 'LICNIH PODATAKA'`, 2026-12-25) show none. Not checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 
@@ -220,3 +220,22 @@ binds the bodies of every legal order (čl. 4 tač. i, čl. 6 st. 1).
   Agency for the management of seized property 66/17; Republic Public Prosecutor's Office 73/26. FBiH: Civil Service Agency 33/13, 101/17; Ministry of Health 3/14 (donors and recipients of organs).
 - **RS act lists without a body heading**: `gazette_toc.py --gazette rs` reports 145 issues of 1992–2003 and 33 of 2004–2026 as unchecked because their pages list the titles without the line in capitals that names the issuing body.
   The titles are there: search the page text itself before calling such an issue unread.
+
+## Data protection bylaws: the dependency check (MH-105)
+
+Tier 1 check of what the state Zakon o zaštiti ličnih podataka 12/25 leaves to a bylaw, 2026-12-26. Taken in only where a provision of the law cannot be decided without the bylaw. Act lists of Službeni glasnik BiH 2025–2026, by title and by
+the Agency as issuing body (`gazette_toc.py --body 'AGENCIJA ZA ZASTITU'`: 70/25 is its only act); not readable: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+| Provision of 12/25 | Bylaw | Decision |
+|---|---|---|
+| čl. 47 st. 1, 3; čl. 92 st. 1, 3 | Odluka o listi država … u kojima je osiguran adekvatan nivo zaštite ličnih podataka, 84/26 (`https://www.sluzbenilist.ba/page/akt/kLKAjqYAh4E=`) | **Ingested**, 3 articles. It decides whether a transfer to a given state is free or needs the safeguards of čl. 48–51 |
+| čl. 37 st. 1, 3, 4 | Odluka o utvrđivanju i javnoj objavi spiska obrada za koje je potrebno provesti procjenu uticaja …, 70/25 (`https://www.sluzbenilist.ba/page/akt/5Pj6Q6z7NKA=`) | **Ingested**, points I–III. It makes the assessment compulsory in cases čl. 37 st. 3 does not name |
+| čl. 37 st. 5 (processing that needs no assessment); čl. 30 st. 8, 48 st. 3 (standard clauses) | none in the act lists | Optional powers; the law can be applied without them |
+| čl. 43, 44 st. 6, 45 st. 4 (criteria for accreditation and certification) | none in the act lists | Not needed: technical |
+| čl. 97 st. 6 (the Agency's internal organisation); čl. 102 st. 2 (complaint form) | none in the act lists | Not needed: a narrow institutional rule, a form |
+| The five bylaws of the earlier law (51/09, 52/09, 67/09) | — | Ended by čl. 119 st. 2; 67/09 was already in the corpus (MH-1733) |
+
+- **FBiH, RS, Brčko**: no law of their own on personal data (MH-104), so no core provision there waits for a bylaw. The rulebooks of single bodies listed under MH-104 are narrow institutional rules: not ingested, texts not read.
+- **Findings**: none of the findings that cite 12/25 turns on a bylaw under it; they set another act against the law itself.
+- **Text**: act pages of sluzbenilist.ba, `fetch_act.py`, each line compared with the free PDFs of the issues (`/page/PdfDownload?BrojIzdanja=70&NivoIzdavanja_FK=1&GodinaIzdanja=2025`, `84`, `2026`). The act page of 84/26 mistypes two item labels; the PDF is followed.
+- **azlp.ba** (the Agency's site) did not answer from the runner, so lists it published only there were not seen.

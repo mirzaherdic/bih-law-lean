@@ -15,6 +15,7 @@ Every section of the source records in this directory and the files that hold it
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Misdemeanour bylaws: the dependency check (MH-99) | `fbih--criminal-law-and-registers` |
 | Data protection laws (MH-104) | `state` |
+| Data protection bylaws: the dependency check (MH-105) | `state` |
 | Public procurement laws (MH-110) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Public procurement bylaws (MH-111) | `state--finance` |
 | Banking and AML laws (MH-117) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
