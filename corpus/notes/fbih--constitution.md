@@ -20,4 +20,4 @@ Acts: `fbih/ustav-federacije-bosne-i-hercegovine`; `fbih/odluka-kojom-se-ispravl
   IV.C.13 st. 3 'IV.C.10 (3)' (a court's constitutional question is st. 4 there); empty paragraphs '(1)' in čl. VI.A and
   '(3)' in čl. IX.11 (`coverage.jsonl`).
 - **Transitional provisions** of chapter IX (the Constituent Assembly, the first government, the armies) are spent; their conditions give the period.
-- **The candidate search** on the norms added here is MH-2357.
+- **The candidate search** on the norms added here (MH-2357): BIH-3740 to 3755, dropped pairs in `documentation/leads/mh-2357-constitutions.md`.

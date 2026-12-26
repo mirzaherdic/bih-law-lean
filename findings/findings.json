@@ -189648,5 +189648,686 @@
     "explanation": "Addressees: the two inspectorates and the employer. Witness: a worker of a company of interest to the Federation, seated in the canton, is refused the paid absence the cantonal law gives. That law gives the supervision of its application to the cantonal inspector, with no exception by employer; the federal law gives direct supervision in such companies to the federal inspector and takes it from the cantonal one, for the federal law 'i na osnovu njega donesenih propisa'. Main doubt: whether a cantonal law is such a regulation. For it: čl. 53 st. 6 and čl. 181 of the federal law call for cantonal regulations and the cantonal law regulates only what the federal one leaves to it (čl. 1). Against it: a canton may enforce its own laws with its own inspectors, and čl. 159 to 161 may speak only of federal rules; then each inspector has separate work and nothing collides. The director of the federal inspectorate may also authorise the cantonal inspector (čl. 161 st. 2), which ends the clash in that case. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
     "found_in": "MH-2355",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3740",
+    "title": "Which candidates of a list get its seats in the House of Representatives of the Federation: those at the top of the party's list (Ustav Federacije BiH čl. IV.A.3 st. 2) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 9.8 st. 2, 10.7 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.A.3 st. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Izabrani poslanici u Predstavničkom domu iz svake stranke osobe su sa vrha liste te stranke, prema broju dobijenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 10.7 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati koje lista dobije raspodjeljuju se među kandidatima sa liste na način utvrđen u članu 9.8 stav (2) ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 9.8 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati koje lista dobije raspodjeljuju se najprije među kandidatima sa liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je dobila ta lista i to dodjelom mandata redoslijedom od najvećeg do najmanjeg broja glasova."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the election authority that allots a list's seats in the federal House of Representatives. Witness: a list wins one seat; the candidate in fifth place has 30 % of its valid votes and the first has 15 %. The Constitution seats the first, the election law the fifth. Replacements follow the same two rules (čl. 10.8 st. 2, 9.10). Reading: 'prema broju dobijenih glasova' as the party's votes, which fix how many persons are taken from the top; read as the candidates' own votes, the two agree among those over 20 % and still differ on seats left over, which the law gives by the order of the list. Priority: two legal orders, so neither the later nor the special rule settles it. The same clash with cantonal constitutions is BIH-1565, 1826, 3021, 3262, 3273, 3464 and 3502; none concerns this House.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3741",
+    "title": "Which candidates of a list get its seats in a cantonal assembly: those at the top of the party's list (Ustav Federacije BiH čl. V.5 st. 4) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. V.5 st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.6 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the election authority that allots a list's seats in the assembly of any of the ten cantons. Witness: a list wins one seat; its fifth candidate has 30 % of its valid votes, its first 15 %. The Federation's Constitution seats the first, the state law the fifth. Seven findings record the same clash with the constitution of one canton (BIH-1565, 1826, 3021, 3262, 3273, 3464, 3502; BIH-1565 also quotes čl. V.5 st. 4). This one is the federal rule itself, which also binds the cantons whose constitutions have no such rule. Readings and priority as in BIH-1565: two legal orders, neither yields.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3742",
+    "title": "Candidate for the Presidency of BiH who does not declare as Bosniak, Croat or Serb, or a Serb in the Federation and a Bosniak or Croat in Republika Srpska: excluded (Ustav BiH čl. V; Izborni zakon BiH čl. 8.1) vs rights enjoyed without discrimination on national origin (Ustav BiH čl. II st. 4; Protocol 12 čl. 1; Covenant on Civil and Political Rights čl. 25)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. V",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Predsjedništvo Bosne i Hercegovine se sastoji od tri člana: jednog Bošnjaka i jednog Hrvata, koji se svaki biraju neposredno sa teritorije Federacije, i jednog Srbina, koji se bira neposredno sa teritorije Republike Srpske."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 4",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovinsko stanje, rođenje ili drugi status."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "article": "čl. 25",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+        "quote": "Svaki građanin ima pravo i mogućnost, bez ikakve diskriminacije pomenute u članu 2. i bez neosnovanih organičenja: … da bira i bude biran na povremenim istinskim, općim, jednakim i tajnim izborima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 8.1 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Članove Predsjedništva Bosne i Hercegovine, koji se neposredno biraju sa teritorije Federacije Bosne i Hercegovine - jednog Bošnjaka i jednog Hrvata, biraju birači upisani u Centralni birački spisak da glasaju u Federaciji Bosne i Hercegovine."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: a citizen who wants to stand, and the election commission that certifies candidates. Witness: a citizen of the Federation who declares as Roma, or as none of the three peoples. The Constitution leaves no seat for that person; the Covenant, listed in Annex I item 7 and so covered by čl. II st. 4, gives every citizen the right to be elected without discrimination, and čl. II st. 2 gives the Convention's protocols direct effect and priority over all other law. Doubt: whether čl. V, as the special rule of the same act, limits čl. II st. 4. Against that, čl. II st. 2 and 4 take in outside instruments that state no such exception. The High Representative's decision 31/23 calls the state of affairs discrimination and refers to the judgments in the Sejdić and Finci group; those judgments are not in the corpus and were not read.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3743",
+    "title": "Delegate of the House of Peoples of BiH from among the Others, or a Serb from the Federation or a Bosniak or Croat from Republika Srpska: excluded (Ustav BiH čl. IV st. 1; Izborni zakon BiH čl. 9.12) vs rights enjoyed without discrimination on national origin (Ustav BiH čl. II st. 4; Protocol 12 čl. 1; Covenant on Civil and Political Rights čl. 25)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. IV st. 1",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Dom naroda se sastoji od 15 delegata, od kojih su dvije trećine iz Federacije (uključujući pet Hrvata i pet Bošnjaka) i jedna trećina iz Republike Srpske (pet Srba)."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 4",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovinsko stanje, rođenje ili drugi status."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "article": "čl. 25",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+        "quote": "Svaki građanin ima pravo i mogućnost, bez ikakve diskriminacije pomenute u članu 2. i bez neosnovanih organičenja: … da bira i bude biran na povremenim istinskim, općim, jednakim i tajnim izborima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 9.12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Dom naroda Parlamentarne skupštine BiH sastoji se od 15 delegata, od kojih su dvije trećine iz Federacije Bosne i Hercegovine (uključujući pet Hrvata i pet Bošnjaka) i jedna trećina iz Republike Srpske (pet Srba)."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: a citizen who wants to be nominated, and the assemblies and clubs that elect delegates. Witness: a member of the Others in the Federation's House of Peoples. All fifteen seats are assigned to the three peoples by entity, so that person can never be elected. The delegates are elected indirectly; Protocol 12 covers every right set by law, so the result does not rest on whether čl. 25 of the Covenant reaches indirect elections. The doubt about čl. IV as the special rule of the same act is the one described for the Presidency, the twin finding of this issue.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3744",
+    "title": "President or vice-president of the Federation from among the Others: excluded, one candidate from each constituent people (Ustav Federacije BiH čl. IV.B.2 st. 1, 4 as set by Amendment CXX; Izborni zakon BiH čl. 9.13 st. 1) vs rights enjoyed without discrimination on national origin (Ustav BiH čl. II st. 4; Protocol 12 čl. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "article": "Amandman CXX",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "quote": "Bilo koja grupa od jedanaest delegata iz svakog od klubova konstitutivnih naroda u Domu naroda može predložiti kandidata iz reda odgovarajućeg konstitutivnog naroda"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "article": "Amandman CXX",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "quote": "Izbor za predsjednika i dva potpredsjednika Federacije Bosne i Hercegovine zahtijeva prihvatanje liste koju sačinjavaju tri kandidata i koja uključuje po jednog kandidata iz svakog konstitutivnog naroda"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 4",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovinsko stanje, rođenje ili drugi status."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 9.13 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Bilo koja grupa od jedanaest delegata iz svakog od klubova konstitutivnih naroda u Domu naroda može predložiti kandidata iz reda odgovarajućeg konstitutivnog naroda."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: a citizen of the Federation who wants to hold one of the three offices, and the clubs that nominate. Witness: a citizen who declares as none of the three peoples. No club may nominate that person and no list may contain the name. The offices are rights set by law within Protocol 12, which applies directly and with priority (Ustav BiH čl. II st. 2); čl. III st. 3 b puts the entity constitutions under the Constitution of BiH. That names the norm to apply and does not settle the pair. The preamble of the decision 31/23 itself asks Parliament to end the discrimination of the Others. Doubt: whether the distinction has an objective justification, which the texts leave to the courts.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3745",
+    "title": "Foreigner naturalised without giving up the earlier citizenship because that is not allowed or cannot reasonably be asked: becomes a dual citizen without a bilateral treaty (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) vs dual citizenship only where a treaty approved by the Parliamentary Assembly exists (Ustav BiH čl. I st. 7 tač. d)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 9 st. 1 tač. f",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "Odricanje ili gubitak ranijeg državljanstva se neće zahtijevati ako ovo nije dozvoljeno ili se ne može razumno zahtijevati"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 10 st. 1 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "Odustajanje ili prestanak ranijeg državljanstva se ne zahtijeva ako to nije dopušteno ili se ne može razumno zahtijevati"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. I st. 7 tač. d",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Državljani Bosne i Hercegovine mogu imati državljanstvo druge države, pod uslovom da postoji bilateralni ugovor između Bosne i Hercegovine i te države kojim se to pitanje uređuje"
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the authority that decides on naturalisation, and the new citizen. Witness: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution allows a citizen of BiH a second citizenship only under a treaty, and čl. 4 of the same law repeats that condition. Priority: the Constitution is the higher act, which does not settle the pair. Doubt: čl. I st. 7 says what citizens of BiH may do and leaves the regulation of citizenship to the Parliamentary Assembly; read as aimed only at those who take a second citizenship later, it would not reach this case.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3746",
+    "title": "Term of a member of the Governing Board of the Central Bank who fills a vacancy: only the rest of the predecessor's term (Zakon o Centralnoj banci BiH čl. 13) vs six years (Ustav BiH čl. VII st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 13",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Svako slobodno mjesto u Upravnom vijeću se popunjava imenovanjem novog člana Upravnog vijeća u skladu s članom 8. s tim da njegov mandat traje do isteka mandata člana na čije je mjesto došao."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. VII st. 3",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Upravni odbor Centralne banke Bosne i Hercegovine će se sastojati od pet lica koja imenuje Predsjedništvo na period od 6 godina."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the Presidency appoint a successor for two years; the Constitution knows only appointments for six. One appointment has one length. The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act; that does not settle the pair. Doubt: the Constitution does not speak of vacancies, and 'na period od 6 godina' can be read as the regular term, with replacement left to the law under st. 1.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3747",
+    "title": "Delegate of the Federation's House of Peoples who is also a municipal councillor or a deputy of the House of Representatives: allowed, one directly and one indirectly elected office (Izborni zakon BiH čl. 1.8 st. 4) vs forbidden (Ustav Federacije BiH čl. IV.A.8 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.8 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Jedno lice može obavljati najviše jednu neposredno izabranu javnu dužnost ili najviše jednu neposredno i jednu posredno izabranu dužnost, osim ako ovim zakonom nije drugačije regulirano."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.A.8 st. 5",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U Domu naroda ne može vršiti funkciju delegata ni jedan zastupnik u Zastupničkom domu niti vijećnik općinskog vijeća."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the elected person, and the election commission that ends incompatible mandates. Witness: a delegate elected from a cantonal assembly wins a seat in a municipal council at the next local elections, gives up the cantonal seat and keeps the other two. The council seat is won directly and the House of Peoples seat indirectly, so the state law allows the pair; the Constitution forbids it. The exception 'ako ovim zakonom nije drugačije regulirano' covers only the election law, whose special rule for delegates (čl. 1.8 st. 2, 3) concerns the House of Peoples of BiH. Čl. 1.10 st. 1 item 8 ends a mandate for incompatibility 'kao što je predviđeno zakonom'. Reading: 'može obavljati najviše' as a permission up to that number. Read only as an upper limit, it leaves room for the stricter federal rule and nothing collides. Amendment CXII changed st. 1 and 3 of čl. IV.A.8, not st. 5.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3748",
+    "title": "Length of the term of a city council and the way it is elected: set by the city's statute (Ustav Federacije BiH čl. VI.A st. 4) vs four years and proportional allotment fixed by the state law (Izborni zakon BiH čl. 13.11, 13.10 st. 2)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VI.A st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "broj vijećnika, izborna procedura i dužina trajanja mandata se utvrđuje Statutom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.11",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.10 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti"
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Two acts give the same matter to two makers of rules. Witness: a city formed of two municipalities sets a term of two years in its statute; the Constitution lets it, the election law makes the term four years. A statute that says four years satisfies both, so the clash is one of competence. Priority: two legal orders; čl. 20.11 of the election law tells the entities to align their laws with it and does not say that the Constitution of the Federation yields. Related: BIH-1567 and BIH-3087 (cantonal rules on electing city councillors), BIH-2297 (city mayor).",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3749",
+    "title": "Composition of the City Council of Mostar: set by the city's statute (Ustav Federacije BiH čl. VI.C tač. 4) vs fixed by the state law at 35 councillors, 13 of them from one city-wide unit (Izborni zakon BiH čl. 19.2 st. 1, 19.4 st. 1)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VI.C tač. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Statutom se određuje sastav Gradskog vijeća, a izborni postupak se reguliše Izbornim zakonom Bosne i Hercegovine i Statutom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 19.2 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "U sastav Gradskog vijeća ulazi 35 članova. Vijećnici u Gradskom vijeću biraju se u gradskoj izbornoj jedinici i izbornim jedinicama gradskog područja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 19.4 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Iz gradske izborne jedinice bira se 13 vijećnika. U Gradskom vijeću bit će zastupljena najmanje četiri vijećnika iz svakog konstitutivnog naroda i jedan vijećnik iz reda ostalih."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). The Constitution splits the matter: composition to the statute, election procedure to the election law and the statute. The election law uses the same word ('U sastav Gradskog vijeća ulazi 35 članova') and sets the number, the split by unit and the least and greatest number from each people (čl. 19.4 st. 2). Witness: the Council changes the statute to 31 members; the Constitution lets it, the election law still gives out 35 seats. Doubt: seats and units can be counted as election procedure, which the Constitution does leave to the election law. The Statute of Mostar is not in the corpus, so whether the two texts differ today was not checked.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3750",
+    "title": "Law that governs the elections for the Parliament of the Federation, the cantonal assemblies and the municipal councils: election laws passed by the Parliament of the Federation (Ustav Federacije BiH čl. IX.4 st. 1) vs the Izborni zakon BiH (čl. 10.10, 13.1 and following, 1.1)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IX.4 st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Kasniji izbori odvijat će se po izbornim zakonima koje donese Parlament Federacije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ovim zakonom uređuje se izbor članova i delegata Parlamentarne skupštine Bosne i Hercegovine i članova Predsjedništva Bosne i Hercegovine, te utvrđuju principi koji važe za izbore na svim nivoima vlasti u Bosni i Hercegovini."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 10.10",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Kantonalna zakonodavna tijela biraju 80 delegata u Dom naroda Parlamenta Federacije BiH"
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Two makers of rules for one matter. The Constitution of the Federation has every election after the first run under laws of the Federation's Parliament. The state law governs those elections in detail (čl. 9.13 and following, chapters 10 and 13), although its čl. 1.1 claims only principles for levels below the state. Other provisions of the same Constitution already rely on the state law (čl. VI.C tač. 4; Amendment CXXXI, st. 7), which speaks for reading čl. IX.4 as a transitional rule left behind. The Federation has no election law of its own in the corpus apart from 19/08 on municipal mayors.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3751",
+    "title": "Parliament of the Federation that has not adopted the budget by 1 January: both houses are to be dissolved (Ustav Federacije BiH čl. IV.A.16 st. 2) vs the financial year goes on under temporary financing and the budget is to be adopted by 31 March (FBiH Zakon o budžetima čl. 35)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.A.16 st. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Predsjednik Federacije raspušta oba doma kad oni ne uspiju donijeti budžet Federacije prije početka budžetske godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "article": "čl. 35 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "quote": "Ukoliko Parlament ne donese budžet prije početka fiskalne godine privremeno se, na osnovu odluke o privremenom finansiranju, nastavlja finansiranje poslova, funkcija i programa korisnika budžeta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "article": "čl. 35 st. 10",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "quote": "Budžet se mora donijeti najkasnije do 31. marta tekuće godine."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the President of the Federation and the two houses. Witness: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law treats the same fact as ordinary and tells the same Parliament to adopt the budget within three months. Houses dissolved in January cannot adopt it: early elections take up to 90 days from the dissolution (Izborni zakon BiH čl. 14.3 st. 2) and the houses must then be constituted. Priority: the Constitution is the higher act, which does not settle the pair. Doubts: st. 2 sets no time for the dissolution, so a President who waits until April breaks neither text openly; and a new Parliament elected in time could still meet 31 March.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3752",
+    "title": "Pay of the members of the Federation's Parliament during their term: raised with the yearly base, from 480 KM in 2025 to 540 KM in 2026 (Zakon o plaćama i naknadama čl. 5 st. 1; budget execution laws 2025 čl. 18 st. 2, 2026 čl. 19 st. 2) vs not to be raised or lowered during the term except to follow the cost of living (Ustav Federacije BiH čl. IV.A.14)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.A.14",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Plaća se neće povećavati ili smanjivati tokom izbornog mandata, osim za prilagođavanje troškovima života."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+        "article": "čl. 5 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+        "quote": "Osnovica za obračun plaća utvrđuje se zakonom, odnosno odlukom općinskog i gradskog vijeća o izvršavanju budžeta za svaku budžetsku godinu ili odlukom o privremenom finansiranju i primjenjuje se od 01.01. za svaku narednu godinu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2025. godinu",
+        "gazette": "Službene novine Federacije BiH 7/25",
+        "article": "čl. 18 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu",
+        "quote": "Osnovica za obračun plaće u visini od 480 KM i bod za obračun plaće u iznosu od 1,0 primjenjivat će se od 1.1.2025. godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2026. godinu",
+        "gazette": "Službene novine Federacije BiH 6/26",
+        "article": "čl. 19 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/2-zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+        "quote": "Osnovica za obračun plaće u visini od 540 KM i bod za obračun plaće u iznosu od 1,0 primjenjivat će se od 1. januara 2026. godine."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the body that pays the members of both houses. Witness: a member elected in October 2022 and paid under čl. 9 of the pay law; the base rises by 12.5 % on 1 January 2026, inside the same term, and the basic pay is the base times the coefficient (čl. 6 st. 1). The Constitution allows only an adjustment to the cost of living. The pay law sets the base by negotiation with the union (čl. 5 st. 3), taking into account budget projections, GDP and consumer prices (st. 4), with no separate rule for elected members. Doubt: whether the rise stays within the cost of living. No price index is in the corpus; if consumer prices rose by as much since the last change of the base, nothing collides in 2026, though the general rule of čl. 5 still allows a larger rise.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3753",
+    "title": "Administrative dispute before a court of the Federation: decided without the public as a rule, a public hearing only at a party's request (FBiH Zakon o upravnim sporovima čl. 28 st. 1–3) vs all court proceedings public unless a law provides otherwise for certain exceptional situations (Ustav Federacije BiH čl. IV.C.4 tač. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 28 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "O upravnim sporovima sud rješava nejavno, po sudiji pojedincu ili na sjednici."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 28 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Stranke u sporu mogu zatražiti da prisutvuju nejavnom rješavanju ili da se u predmetu održi javna rasprava samo u tužbi ili odgovoru na tužbu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.C.4 tač. 5",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Svi sudski postupci javni su, ukoliko, za određene izuzetne situacije, zakonom nije drugačije utvrđeno."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the court that hears an administrative dispute. Witness: an ordinary case in which neither party asked for a hearing in the claim or the answer. The law has the court decide it without the public; the Constitution makes proceedings public and lets a law close them only 'za određene izuzetne situacije'. The law makes the closed way the rule for a whole branch of proceedings and names no situation. Priority: the Constitution is the higher act; its reservation for laws would settle the pair only if every administrative dispute were an exceptional situation. Doubt: a party can always obtain a hearing by asking in time, and 'javni' may be met by that right. The Constitution also has all judgments published publicly ('Sve presude javno se objavljuju'), while čl. 37 and 38 of the law speak only of delivery to the parties. That is silence and is not relied on. Related: BIH-3551, BIH-2308.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3754",
+    "title": "Last day for a cantonal assembly to elect its delegates to the Federation's House of Peoples when the results are certified in a month of 31 days: the 31st day after certification, one month (Izborni zakon BiH čl. 10.13 st. 1) vs the 30th day (Ustav Federacije BiH čl. IV.A.10 as set by Amendment CXIII)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 10.13 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Izbor delegata u Dom naroda Parlamenta Federacije Bosne i Hercegovine se vrši odmah po sazivanju kantonalne skupštine nakon izbora za kantonalne skupštine, a najkasnije mjesec dana nakon ovjere izbora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+        "article": "Amandman CXIII",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "quote": "Skupštine kantona biraju svoje delegate u Dom naroda u roku od trideset (30) dana od dana ovjere rezultata izbora."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the cantonal assembly, and the Central Election Commission that reallots the seats of an assembly which is late (čl. 10.13 st. 2, 10.16). Witness: results certified on 30 October. One month ends on 30 November, the 31st day; thirty days end on 29 November. An assembly that elects on 30 November is in time under the law and late under the Constitution, and its seats are to be reallotted under the one and not under the other.  Electing by the 30th day satisfies both, so the clash lies in the consequence of the 31st day. Doubt: 'mjesec dana' may be used loosely for thirty days; čl. 9.12b of the same law says 30 days for the House of Peoples of BiH. A cantonal assembly not yet convened by then has to be convened first.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3755",
+    "title": "Constitutional question put to the Constitutional Court of the Federation by the Human Rights Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 36, 39 st. 2): the provisions on that court ceased to apply (Ustav Federacije BiH čl. IX.11e), and only the Supreme Court and the cantonal courts may ask (čl. IV.C.10 st. 4)",
+    "kind": "dead_rule",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+        "article": "čl. 39 st. 2",
+        "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+        "quote": "Ако Уставни суд одлучује о уставним питањима која му предочи Врховни суд Федерације Босне и Херцеговине, Суд за људска права или кантонални суд, странке у поступку су све стране у том, судском поступку."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IX.11e st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U roku od tri mjeseca od dana usvajanja ovih amandmana prestat će se primjenjivati odredbe ovog ustava koje se odnose na Sud za ljudska prava Federacije Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. IV.C.10 st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Ustavni sud odlučuje i o ustavnim pitanjima koja mu predoči Vrhovni sud ili neki kantonalni sud a koja se pojave u toku postupka pred tim sudom."
+      }
+    ],
+    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Only the branch 'Суд за људска права' is claimed to be dead; the rule goes on for the other two courts. The law still names a court whose constitutional basis ended three months after the amendments were adopted, and čl. 36 of the law repeats it for the content of a request. The Constitution no longer lets such a court put a question. Practical effect: none beyond a stale word. Doubt: the condition fails because of the Constitution, not because the words of the rule contradict each other; the proof session is to decide whether that meets the narrow meaning of a dead rule.",
+    "found_in": "MH-2357",
+    "found_at": "2026-12-26",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "Суд за људска права",
+      "why_unsatisfiable": "The branch needs a question put by the Human Rights Court of the Federation. The constitutional provisions on that court ceased to apply (čl. IX.11e) and čl. IV.C.10 st. 4 lets only the Supreme Court and a cantonal court put a question, so no question can come from it."
+    }
   }
 ]

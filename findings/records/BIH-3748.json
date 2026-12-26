@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3748",
+  "title": "Length of the term of a city council and the way it is elected: set by the city's statute (Ustav Federacije BiH čl. VI.A st. 4) vs four years and proportional allotment fixed by the state law (Izborni zakon BiH čl. 13.11, 13.10 st. 2)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VI.A st. 4",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "broj vijećnika, izborna procedura i dužina trajanja mandata se utvrđuje Statutom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.11",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandat općinskog vijeća, skupštine općine, gradskog vijeća, skupštine grada, odnosno kantonalne skupštine traje četiri (4) godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.10 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti"
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Two acts give the same matter to two makers of rules. Witness: a city formed of two municipalities sets a term of two years in its statute; the Constitution lets it, the election law makes the term four years. A statute that says four years satisfies both, so the clash is one of competence. Priority: two legal orders; čl. 20.11 of the election law tells the entities to align their laws with it and does not say that the Constitution of the Federation yields. Related: BIH-1567 and BIH-3087 (cantonal rules on electing city councillors), BIH-2297 (city mayor).",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3745",
+  "title": "Foreigner naturalised without giving up the earlier citizenship because that is not allowed or cannot reasonably be asked: becomes a dual citizen without a bilateral treaty (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) vs dual citizenship only where a treaty approved by the Parliamentary Assembly exists (Ustav BiH čl. I st. 7 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 9 st. 1 tač. f",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Odricanje ili gubitak ranijeg državljanstva se neće zahtijevati ako ovo nije dozvoljeno ili se ne može razumno zahtijevati"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 10 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Odustajanje ili prestanak ranijeg državljanstva se ne zahtijeva ako to nije dopušteno ili se ne može razumno zahtijevati"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. I st. 7 tač. d",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Državljani Bosne i Hercegovine mogu imati državljanstvo druge države, pod uslovom da postoji bilateralni ugovor između Bosne i Hercegovine i te države kojim se to pitanje uređuje"
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the authority that decides on naturalisation, and the new citizen. Witness: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution allows a citizen of BiH a second citizenship only under a treaty, and čl. 4 of the same law repeats that condition. Priority: the Constitution is the higher act, which does not settle the pair. Doubt: čl. I st. 7 says what citizens of BiH may do and leaves the regulation of citizenship to the Parliamentary Assembly; read as aimed only at those who take a second citizenship later, it would not reach this case.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

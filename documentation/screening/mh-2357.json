@@ -1,0 +1,259 @@
+{
+ "issue": "MH-2357",
+ "kind": "sweep",
+ "title": "Constitutions of BiH and FBiH with the High Representative's decisions 32/07, 79/22 and 31/23: within themselves, against each other and against the laws on the same matters",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/ustav-bosne-i-hercegovine",
+   "fingerprint": "f0496a031f3ed0a0ecacf3a7c860a17630eb5c8748f2a68408af40832b20320b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/ustav-federacije-bosne-i-hercegovine",
+   "fingerprint": "6c608658573fbb4769fd401db65b6479d2465bea6fcc73f30232b30bcd663dac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine",
+   "fingerprint": "1317716242feb14232c2820bf0bd788029f37298f6895a8dcc078237be1f24b5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine",
+   "fingerprint": "ebf7c3893464c2313408b2659276bb98611042d216a99b8eac3ca84eba4d55e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine",
+   "fingerprint": "daa87029332980e303135215a9ef0a21474db20c1672d52c1bc3fea0591b7d97",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav BiH čl. I–XII, Aneks I, II, Amandman I",
+     "Ustav FBiH čl. I–X, all chapters",
+     "decision 32/07 čl. 1–3",
+     "Amandman CX–CXXX",
+     "decision 31/23 čl. 1–4, Amandman CXXXI"
+    ],
+    "note": "Every provision of the five acts read and compared with each other. Of the laws on the same matters some were read whole and others searched by words; which, and what was left out, is in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ],
+    "findings": [
+     "BIH-3740",
+     "BIH-3741",
+     "BIH-3742",
+     "BIH-3743",
+     "BIH-3744",
+     "BIH-3745",
+     "BIH-3746",
+     "BIH-3747",
+     "BIH-3748",
+     "BIH-3749",
+     "BIH-3750",
+     "BIH-3751",
+     "BIH-3752",
+     "BIH-3753",
+     "BIH-3754"
+    ],
+    "related": [
+     "BIH-0029",
+     "BIH-1565",
+     "BIH-1567",
+     "BIH-2289",
+     "BIH-2297",
+     "BIH-3551"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Amandman CXX",
+     "Amandman CXXIII",
+     "Amandman CXXXI"
+    ],
+    "note": "The branches of electing the president, the judges and the Government stand in amendments kept as one entry each, which the schedule tool cannot cite. Read by hand: each branch has an outcome.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions of the five acts"
+    ],
+    "note": "No kinds of case sorted among several outcomes.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Amandman CXIII",
+     "Amandman CXV",
+     "Amandman CXVIII",
+     "Amandman CXX",
+     "Amandman CXXXI"
+    ],
+    "note": "Time limits and majorities inside amendments the schedule tool cannot cite by paragraph. Read by hand against the Izborni zakon; the one difference found (30 days or a month) is BIH-3754, listed under semantic.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions of the five acts"
+    ],
+    "note": "The other numbers stand once each for their case.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav BiH čl. I–XII, Aneks I, II, Amandman I",
+     "Ustav FBiH čl. I–X, all chapters",
+     "decision 32/07 čl. 1–3",
+     "Amandman CX–CXXX",
+     "decision 31/23 čl. 1–4, Amandman CXXXI"
+    ],
+    "note": "Every condition read. The one candidate is in a law that still names a court the Constitution of the Federation abolished. Spent transitional provisions are not dead rules.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ],
+    "findings": [
+     "BIH-3755"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav BiH čl. I–XII, Aneks I, II, Amandman I",
+     "Ustav FBiH čl. I–X, all chapters",
+     "decision 32/07 čl. 1–3",
+     "Amandman CX–CXXX",
+     "decision 31/23 čl. 1–4, Amandman CXXXI"
+    ],
+    "note": "Every duty read with what starts its time limit; all can be met.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav FBiH čl. IX.11a"
+    ],
+    "note": "The tool lists one definition and four aliases, no term defined twice and no circle.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/ustav-bosne-i-hercegovine corpus/fbih/ustav-federacije-bosne-i-hercegovine corpus/fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine corpus/fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine corpus/fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav BiH čl. I–XII, Aneks I, II, Amandman I",
+     "Ustav FBiH čl. I–X, all chapters",
+     "decision 32/07 čl. 1–3",
+     "Amandman CX–CXXX",
+     "decision 31/23 čl. 1–4, Amandman CXXXI"
+    ],
+    "note": "A constitution names no domain in the sense of docs/method/defects.md (no 'ovim zakonom uređuje se'). The election sequences were read for a step with no outcome all the same: none.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav FBiH čl. IV.A.6–IV.D.1a, VI.C",
+     "Amandman CX–CXXXI",
+     "decision 32/07 čl. 1, 2"
+    ],
+    "note": "For each provision an amendment replaced, the amendment was compared; the replaced text was used only to look for laws that still follow it (BIH-2289, already recorded). The norms of every candidate are in force together today.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Ustav BiH čl. IV st. 1, V",
+     "Amandman CXI",
+     "Amandman CXII",
+     "Amandman CXVII",
+     "Amandman CXXIV"
+    ],
+    "note": "Quotas on seats and offices in entries the schedule tool cannot cite by paragraph. Read by hand: the seats add up and the offices can be filled together.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions of the five acts"
+    ],
+    "note": "No shares of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2357-constitutions.md"
+    ]
+   }
+  ]
+ }
+}

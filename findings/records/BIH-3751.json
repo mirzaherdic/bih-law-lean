@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3751",
+  "title": "Parliament of the Federation that has not adopted the budget by 1 January: both houses are to be dissolved (Ustav Federacije BiH čl. IV.A.16 st. 2) vs the financial year goes on under temporary financing and the budget is to be adopted by 31 March (FBiH Zakon o budžetima čl. 35)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.A.16 st. 2",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Predsjednik Federacije raspušta oba doma kad oni ne uspiju donijeti budžet Federacije prije početka budžetske godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 35 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Ukoliko Parlament ne donese budžet prije početka fiskalne godine privremeno se, na osnovu odluke o privremenom finansiranju, nastavlja finansiranje poslova, funkcija i programa korisnika budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 35 st. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Budžet se mora donijeti najkasnije do 31. marta tekuće godine."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the President of the Federation and the two houses. Witness: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law treats the same fact as ordinary and tells the same Parliament to adopt the budget within three months. Houses dissolved in January cannot adopt it: early elections take up to 90 days from the dissolution (Izborni zakon BiH čl. 14.3 st. 2) and the houses must then be constituted. Priority: the Constitution is the higher act, which does not settle the pair. Doubts: st. 2 sets no time for the dissolution, so a President who waits until April breaks neither text openly; and a new Parliament elected in time could still meet 31 March.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

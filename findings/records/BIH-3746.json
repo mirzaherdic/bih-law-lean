@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3746",
+  "title": "Term of a member of the Governing Board of the Central Bank who fills a vacancy: only the rest of the predecessor's term (Zakon o Centralnoj banci BiH čl. 13) vs six years (Ustav BiH čl. VII st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+      "article": "čl. 13",
+      "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+      "quote": "Svako slobodno mjesto u Upravnom vijeću se popunjava imenovanjem novog člana Upravnog vijeća u skladu s članom 8. s tim da njegov mandat traje do isteka mandata člana na čije je mjesto došao."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. VII st. 3",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Upravni odbor Centralne banke Bosne i Hercegovine će se sastojati od pet lica koja imenuje Predsjedništvo na period od 6 godina."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the Presidency appoint a successor for two years; the Constitution knows only appointments for six. One appointment has one length. The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act; that does not settle the pair. Doubt: the Constitution does not speak of vacancies, and 'na period od 6 godina' can be read as the regular term, with replacement left to the law under st. 1.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

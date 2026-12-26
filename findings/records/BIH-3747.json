@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3747",
+  "title": "Delegate of the Federation's House of Peoples who is also a municipal councillor or a deputy of the House of Representatives: allowed, one directly and one indirectly elected office (Izborni zakon BiH čl. 1.8 st. 4) vs forbidden (Ustav Federacije BiH čl. IV.A.8 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.8 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Jedno lice može obavljati najviše jednu neposredno izabranu javnu dužnost ili najviše jednu neposredno i jednu posredno izabranu dužnost, osim ako ovim zakonom nije drugačije regulirano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.A.8 st. 5",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U Domu naroda ne može vršiti funkciju delegata ni jedan zastupnik u Zastupničkom domu niti vijećnik općinskog vijeća."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the elected person, and the election commission that ends incompatible mandates. Witness: a delegate elected from a cantonal assembly wins a seat in a municipal council at the next local elections, gives up the cantonal seat and keeps the other two. The council seat is won directly and the House of Peoples seat indirectly, so the state law allows the pair; the Constitution forbids it. The exception 'ako ovim zakonom nije drugačije regulirano' covers only the election law, whose special rule for delegates (čl. 1.8 st. 2, 3) concerns the House of Peoples of BiH. Čl. 1.10 st. 1 item 8 ends a mandate for incompatibility 'kao što je predviđeno zakonom'. Reading: 'može obavljati najviše' as a permission up to that number. Read only as an upper limit, it leaves room for the stricter federal rule and nothing collides. Amendment CXII changed st. 1 and 3 of čl. IV.A.8, not st. 5.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

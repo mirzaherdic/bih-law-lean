@@ -15,4 +15,4 @@ Act: `state/ustav-bosne-i-hercegovine`
   limited time; the condition of the norm says so where the text does.
 - **Slips of the printed translation**, quoted as printed: 'biće proglašen poništenim' (`Aneks II`, of treaties not disclosed: the English is 'denounced'),
   'valutna komisija' (čl. VII st. 1: 'currency board').
-- **The candidate search** on the norms added here is MH-2357.
+- **The candidate search** on the norms added here (MH-2357): BIH-3742 to 3746, dropped pairs in `documentation/leads/mh-2357-constitutions.md`.

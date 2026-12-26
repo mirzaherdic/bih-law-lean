@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3752",
+  "title": "Pay of the members of the Federation's Parliament during their term: raised with the yearly base, from 480 KM in 2025 to 540 KM in 2026 (Zakon o plaćama i naknadama čl. 5 st. 1; budget execution laws 2025 čl. 18 st. 2, 2026 čl. 19 st. 2) vs not to be raised or lowered during the term except to follow the cost of living (Ustav Federacije BiH čl. IV.A.14)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.A.14",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Plaća se neće povećavati ili smanjivati tokom izbornog mandata, osim za prilagođavanje troškovima života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 5 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Osnovica za obračun plaća utvrđuje se zakonom, odnosno odlukom općinskog i gradskog vijeća o izvršavanju budžeta za svaku budžetsku godinu ili odlukom o privremenom finansiranju i primjenjuje se od 01.01. za svaku narednu godinu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2025. godinu",
+      "gazette": "Službene novine Federacije BiH 7/25",
+      "article": "čl. 18 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/3-zakon-o-izvrsenju-budzeta-federacije-bosne-i-hercegovine-za-2025-godinu",
+      "quote": "Osnovica za obračun plaće u visini od 480 KM i bod za obračun plaće u iznosu od 1,0 primjenjivat će se od 1.1.2025. godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Budžeta Federacije Bosne i Hercegovine za 2026. godinu",
+      "gazette": "Službene novine Federacije BiH 6/26",
+      "article": "čl. 19 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/2-zakon-o-izvrsavanju-budzeta-federacije-bosne-i-hercegovine-za-2026-godinu",
+      "quote": "Osnovica za obračun plaće u visini od 540 KM i bod za obračun plaće u iznosu od 1,0 primjenjivat će se od 1. januara 2026. godine."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the body that pays the members of both houses. Witness: a member elected in October 2022 and paid under čl. 9 of the pay law; the base rises by 12.5 % on 1 January 2026, inside the same term, and the basic pay is the base times the coefficient (čl. 6 st. 1). The Constitution allows only an adjustment to the cost of living. The pay law sets the base by negotiation with the union (čl. 5 st. 3), taking into account budget projections, GDP and consumer prices (st. 4), with no separate rule for elected members. Doubt: whether the rise stays within the cost of living. No price index is in the corpus; if consumer prices rose by as much since the last change of the base, nothing collides in 2026, though the general rule of čl. 5 still allows a larger rise.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

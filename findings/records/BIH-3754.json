@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3754",
+  "title": "Last day for a cantonal assembly to elect its delegates to the Federation's House of Peoples when the results are certified in a month of 31 days: the 31st day after certification, one month (Izborni zakon BiH čl. 10.13 st. 1) vs the 30th day (Ustav Federacije BiH čl. IV.A.10 as set by Amendment CXIII)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 10.13 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Izbor delegata u Dom naroda Parlamenta Federacije Bosne i Hercegovine se vrši odmah po sazivanju kantonalne skupštine nakon izbora za kantonalne skupštine, a najkasnije mjesec dana nakon ovjere izbora"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 79/22 (5. 10. 2022), ispravka 80/22 (7. 10. 2022)",
+      "article": "Amandman CXIII",
+      "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+      "quote": "Skupštine kantona biraju svoje delegate u Dom naroda u roku od trideset (30) dana od dana ovjere rezultata izbora."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the cantonal assembly, and the Central Election Commission that reallots the seats of an assembly which is late (čl. 10.13 st. 2, 10.16). Witness: results certified on 30 October. One month ends on 30 November, the 31st day; thirty days end on 29 November. An assembly that elects on 30 November is in time under the law and late under the Constitution, and its seats are to be reallotted under the one and not under the other.  Electing by the 30th day satisfies both, so the clash lies in the consequence of the 31st day. Doubt: 'mjesec dana' may be used loosely for thirty days; čl. 9.12b of the same law says 30 days for the House of Peoples of BiH. A cantonal assembly not yet convened by then has to be convened first.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

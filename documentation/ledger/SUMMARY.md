@@ -12,15 +12,15 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 32 | 151 | 314 | 0 | 0 | 0 | 408 | 518 |
-| finite_case | 16 | 32 | 198 | 230 | 12 | 110 | 303 | 25 | 476 |
-| threshold_grid | 29 | 32 | 213 | 229 | 43 | 169 | 204 | 7 | 503 |
-| dead_rule | 22 | 32 | 90 | 305 | 0 | 0 | 11 | 466 | 449 |
-| impossible_duty | 22 | 32 | 90 | 316 | 0 | 0 | 12 | 454 | 460 |
-| definition_defect | 18 | 0 | 124 | 86 | 0 | 0 | 122 | 576 | 228 |
-| gap | 22 | 32 | 93 | 409 | 0 | 0 | 12 | 358 | 556 |
-| temporal_scope | 21 | 32 | 88 | 448 | 3 | 0 | 34 | 300 | 589 |
-| joint_compliance | 14 | 32 | 213 | 124 | 0 | 34 | 508 | 1 | 383 |
+| semantic | 21 | 32 | 148 | 317 | 0 | 0 | 0 | 408 | 518 |
+| finite_case | 14 | 32 | 195 | 230 | 12 | 115 | 303 | 25 | 471 |
+| threshold_grid | 27 | 32 | 210 | 229 | 43 | 174 | 204 | 7 | 498 |
+| dead_rule | 20 | 32 | 87 | 305 | 0 | 0 | 11 | 471 | 444 |
+| impossible_duty | 20 | 32 | 87 | 316 | 0 | 0 | 12 | 459 | 455 |
+| definition_defect | 18 | 0 | 121 | 89 | 0 | 0 | 122 | 576 | 228 |
+| gap | 20 | 32 | 90 | 409 | 0 | 0 | 17 | 358 | 551 |
+| temporal_scope | 21 | 32 | 85 | 451 | 3 | 0 | 34 | 300 | 589 |
+| joint_compliance | 12 | 32 | 210 | 124 | 0 | 39 | 508 | 1 | 378 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,7 +30,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | administrative-procedure | 9 | 0 | 10 | 27 | 0 | 4 | 16 | 24 | 46 |
 | banking | 0 | 0 | 37 | 128 | 0 | 5 | 25 | 25 | 165 |
 | company | 0 | 64 | 13 | 0 | 1 | 2 | 3 | 7 | 77 |
-| constitutions | 29 | 0 | 33 | 24 | 0 | 22 | 37 | 115 | 86 |
+| constitutions | 17 | 0 | 6 | 33 | 0 | 37 | 42 | 125 | 56 |
 | education | 10 | 0 | 121 | 290 | 20 | 62 | 165 | 402 | 421 |
 | elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
@@ -58,9 +58,9 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-unsko-sanski | 0 | 0 | 21 | 162 | 2 | 14 | 57 | 54 | 183 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
-| fbih | 67 | 72 | 420 | 584 | 13 | 97 | 393 | 674 | 1143 |
+| fbih | 61 | 72 | 393 | 593 | 13 | 109 | 397 | 682 | 1119 |
 | rs | 9 | 40 | 466 | 504 | 0 | 53 | 132 | 156 | 1019 |
-| state | 56 | 56 | 275 | 550 | 2 | 92 | 439 | 670 | 937 |
+| state | 50 | 56 | 275 | 550 | 2 | 95 | 440 | 672 | 931 |
 
 ## Acts with recorded analysis
 
@@ -384,6 +384,9 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/lista-invaliditeta` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | not_applicable | partial | unsupported | not_applicable |
+| `fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | not_applicable | partial | unsupported | unsupported |
+| `fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | not_applicable | partial | unsupported | not_applicable |
 | `fbih/odluka-o-cijeni-maticnih-knjiga-i-izvoda` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/odluka-o-davanju-saglasnosti-na-sporazum-o-osnovici-za-obracun-placa-policijskih-sluzbenika-2025` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `fbih/odluka-o-izracunavanju-kapitala-banke` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
@@ -474,7 +477,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina` | searched | not_applicable | not_applicable | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju` | searched | partial | partial | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/uredba-sa-zakonskom-snagom-o-ustanovama` | searched | unsupported | not_applicable | searched | searched | searched | partial | searched | not_applicable | unsupported |
-| `fbih/ustav-federacije-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | unsupported |
+| `fbih/ustav-federacije-bosne-i-hercegovine` | stale | unsupported | unsupported | searched | searched | stale | not_applicable | stale | unsupported | unsupported |
 | `fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine` | partial | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-apotekarskoj-djelatnosti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -832,7 +835,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/uputstvo-o-vodjenju-centralne-evidencije-lica-koja-su-stekla-drzavljanstvo-bih-putem-naturalizacije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
-| `state/ustav-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
+| `state/ustav-bosne-i-hercegovine` | stale | unsupported | unsupported | searched | searched | stale | not_applicable | stale | unsupported | not_applicable |
 | `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | not_applicable | searched | partial | not_applicable | not_applicable |
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | stale | partial | partial | not_applicable | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
@@ -1149,6 +1152,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-2351.json (MH-2351)`
 - `documentation/screening/mh-2353.json (MH-2353)`
 - `documentation/screening/mh-2355.json (MH-2355)`
+- `documentation/screening/mh-2357.json (MH-2357)`
 - `documentation/screening/mh-236.json (MH-236)`
 - `documentation/screening/mh-238.json (MH-238)`
 - `documentation/screening/mh-494.json (MH-494)`
@@ -1256,4 +1260,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2955.
+Findings named by `searched` entries (new or related): 2972.

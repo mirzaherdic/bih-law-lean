@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3750",
+  "title": "Law that governs the elections for the Parliament of the Federation, the cantonal assemblies and the municipal councils: election laws passed by the Parliament of the Federation (Ustav Federacije BiH čl. IX.4 st. 1) vs the Izborni zakon BiH (čl. 10.10, 13.1 and following, 1.1)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IX.4 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Kasniji izbori odvijat će se po izbornim zakonima koje donese Parlament Federacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Ovim zakonom uređuje se izbor članova i delegata Parlamentarne skupštine Bosne i Hercegovine i članova Predsjedništva Bosne i Hercegovine, te utvrđuju principi koji važe za izbore na svim nivoima vlasti u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 10.10",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Kantonalna zakonodavna tijela biraju 80 delegata u Dom naroda Parlamenta Federacije BiH"
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Two makers of rules for one matter. The Constitution of the Federation has every election after the first run under laws of the Federation's Parliament. The state law governs those elections in detail (čl. 9.13 and following, chapters 10 and 13), although its čl. 1.1 claims only principles for levels below the state. Other provisions of the same Constitution already rely on the state law (čl. VI.C tač. 4; Amendment CXXXI, st. 7), which speaks for reading čl. IX.4 as a transitional rule left behind. The Federation has no election law of its own in the corpus apart from 19/08 on municipal mayors.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

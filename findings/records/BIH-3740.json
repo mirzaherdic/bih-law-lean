@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3740",
+  "title": "Which candidates of a list get its seats in the House of Representatives of the Federation: those at the top of the party's list (Ustav Federacije BiH čl. IV.A.3 st. 2) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 9.8 st. 2, 10.7 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.A.3 st. 2",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Izabrani poslanici u Predstavničkom domu iz svake stranke osobe su sa vrha liste te stranke, prema broju dobijenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 10.7 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati koje lista dobije raspodjeljuju se među kandidatima sa liste na način utvrđen u članu 9.8 stav (2) ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 9.8 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati koje lista dobije raspodjeljuju se najprije među kandidatima sa liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je dobila ta lista i to dodjelom mandata redoslijedom od najvećeg do najmanjeg broja glasova."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the election authority that allots a list's seats in the federal House of Representatives. Witness: a list wins one seat; the candidate in fifth place has 30 % of its valid votes and the first has 15 %. The Constitution seats the first, the election law the fifth. Replacements follow the same two rules (čl. 10.8 st. 2, 9.10). Reading: 'prema broju dobijenih glasova' as the party's votes, which fix how many persons are taken from the top; read as the candidates' own votes, the two agree among those over 20 % and still differ on seats left over, which the law gives by the order of the list. Priority: two legal orders, so neither the later nor the special rule settles it. The same clash with cantonal constitutions is BIH-1565, 1826, 3021, 3262, 3273, 3464 and 3502; none concerns this House.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26"
+}

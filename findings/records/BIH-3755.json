@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3755",
+  "title": "Constitutional question put to the Constitutional Court of the Federation by the Human Rights Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 36, 39 st. 2): the provisions on that court ceased to apply (Ustav Federacije BiH čl. IX.11e), and only the Supreme Court and the cantonal courts may ask (čl. IV.C.10 st. 4)",
+  "kind": "dead_rule",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 6/95, 37/03",
+      "article": "čl. 39 st. 2",
+      "url": "http://www.ustavnisudfbih.ba/sr/dokumenti/zakon_o_postupku.pdf",
+      "quote": "Ако Уставни суд одлучује о уставним питањима која му предочи Врховни суд Федерације Босне и Херцеговине, Суд за људска права или кантонални суд, странке у поступку су све стране у том, судском поступку."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IX.11e st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U roku od tri mjeseca od dana usvajanja ovih amandmana prestat će se primjenjivati odredbe ovog ustava koje se odnose na Sud za ljudska prava Federacije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. IV.C.10 st. 4",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Ustavni sud odlučuje i o ustavnim pitanjima koja mu predoči Vrhovni sud ili neki kantonalni sud a koja se pojave u toku postupka pred tim sudom."
+    }
+  ],
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Only the branch 'Суд за људска права' is claimed to be dead; the rule goes on for the other two courts. The law still names a court whose constitutional basis ended three months after the amendments were adopted, and čl. 36 of the law repeats it for the content of a request. The Constitution no longer lets such a court put a question. Practical effect: none beyond a stale word. Doubt: the condition fails because of the Constitution, not because the words of the rule contradict each other; the proof session is to decide whether that meets the narrow meaning of a dead rule.",
+  "found_in": "MH-2357",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Суд за људска права",
+    "why_unsatisfiable": "The branch needs a question put by the Human Rights Court of the Federation. The constitutional provisions on that court ceased to apply (čl. IX.11e) and čl. IV.C.10 st. 4 lets only the Supreme Court and a cantonal court put a question, so no question can come from it."
+  }
+}
