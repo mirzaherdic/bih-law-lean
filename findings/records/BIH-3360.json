@@ -3,7 +3,7 @@
   "title": "Sale by sample outside the economy: non-conformity is a material defect, notified within eight days (čl. 479 tač. 4, 481 st. 1) vs liability under the rules on non-fulfilment (čl. 538 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Kupac je dužan da primljenu stvar na uobičajeni način pregleda ili je da na pregled, čim je to prema redovnom toku stvari moguće, i da o vidljivim nedostacima obavesti prodavca u roku od osam dana, a kod ugovora u privredi bez odlaganja, inače gubi pravo koje mu po tom osnovu pripada."
     }
   ],
-  "explanation": "Who is affected: buyers by sample or model whose contract is not one in the economy, mostly consumers. Situation: the thing handed over visibly differs from the sample and the buyer tells the seller after more than eight days. Čl. 479 tač. 4 makes the difference a material defect in every sale, without a limit to the economy, and čl. 481 st. 1 (which has its own period for ordinary contracts, eight days) takes the right away. Čl. 538 st. 1 sends 'other cases' than contracts in the economy to the rules on non-fulfilment, where čl. 262 st. 2 gives damages without such a notice. NOT in conflict: contracts in the economy, and a sample shown for information only (čl. 479 tač. 4, 538 st. 2). Doubts: (1) čl. 538 st. 1 second half is narrower than čl. 479 tač. 4 (sale by sample, and not in the economy), so lex specialis may settle the pair for it; against that, čl. 479 tač. 4 speaks of samples itself and would be left with contracts in the economy only, which it does not say; (2) 'u drugim slučajevima' is read as contracts outside the economy (as in norms.jsonl); it could mean other cases of non-conformity; (3) čl. 481 st. 1 takes only the right 'po tom osnovu', so a claim on another ground may survive it. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 538, 262, 479, 481 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Rejected (MH-2372), see the reason. Who: buyers by sample or model whose contract is not one in the economy, mostly consumers. Situation: the thing visibly differs from the sample and the buyer tells the seller after three weeks. Čl. 479 tač. 4 with čl. 481 st. 1 would take the right away after eight days; čl. 538 st. 1 sends this very case to the rules on non-fulfilment, where čl. 262 st. 2 gives damages without such a notice. The special rule prevails and the buyer keeps the claim. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 538, 262, 479, 481 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3360",
+    "theorem": "BihLaw.Findings.Bih3360.not_genuine"
+  },
+  "rejected_reason": "Lex specialis within one act, proved in Lean (MH-2372): BihLaw.Findings.Bih3360.settled (and not_genuine). Čl. 538 st. 1 decides itself which rules govern a thing that differs from the sample: it names the liability for material defects and keeps it for contracts in the economy, and sends 'druge slučajeve' to the rules on non-fulfilment. Its second limb (sale by sample, outside the economy) is strictly narrower than čl. 479 tač. 4 (any thing that differs from a sample), so it prevails: the buyer is not bound by the notice of čl. 481. Čl. 479 tač. 4 keeps its use in the economy, where čl. 538 st. 1 itself applies it (economy_left_to_479). Side by side the two do collide (literal_collision). The comparison is of the two bases of liability: with čl. 481 st. 1 alone and 'vidljiv' as its condition, the conditions would cross (conflict_if_notice_rule_alone), but visibility says how the liability for defects works, not whether it governs. If 'u drugim slučajevima' meant something other than contracts outside the economy, čl. 538 would not contradict čl. 479 there either."
 }

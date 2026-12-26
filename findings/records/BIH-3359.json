@@ -3,7 +3,7 @@
   "title": "Sale with the price left to one party, outside the economy: the buyer owes the price 'as where the price is not determined' (čl. 466) vs a contract without a determined price has no legal effect (čl. 462 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Ako ugovorom o prodaji cena nije određena, a ni ugovor ne sadrži dovoljno podataka pomoću kojih bi se ona mogla odrediti, ugovor nema pravno dejstvo."
     }
   ],
-  "explanation": "Who is affected: the seller and the buyer in a sale that is not a contract in the economy (čl. 25 st. 2), for example between two private persons. Situation: the contract leaves the price to the will of the seller and has no other data for it. Čl. 466 strikes the clause out and says that the buyer owes the price 'as where the price is not determined'. For such a sale čl. 462 st. 1 then gives the contract no legal effect, so no price is owed at all; only for contracts in the economy does st. 2 supply a price (the seller's regular or a reasonable one). NOT in conflict: contracts in the economy, where čl. 466 and 462 st. 2 fit together. Doubts: (1) čl. 466 can be read as a mere reference to the whole of čl. 462, so that outside the economy it leads to st. 1 and its words 'kupac duguje cenu' have a case only in the economy; then there is no conflict; (2) čl. 466 can also be read as the special rule, under which the contract stands and the buyer owes a reasonable price, as in čl. 465. The text names neither. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 466, 462 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Rejected (MH-2372), see the reason. Who: the seller and the buyer in a sale that is not a contract in the economy (čl. 25 st. 2), for example two private persons. Situation: the contract leaves the price to the will of the seller and has no other data for it. The term is void, and čl. 466 then treats the sale as one without a determined price, which čl. 462 st. 1 leaves without legal effect: no price is owed. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 466, 462 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3359",
+    "theorem": "BihLaw.Findings.Bih3359.not_genuine"
+  },
+  "rejected_reason": "Čl. 466 refers to čl. 462 and does not contradict it, proved in Lean (MH-2372): BihLaw.Findings.Bih3359.not_genuine. Čl. 466 strikes out the term that leaves the price to one party and says that the buyer owes the price 'kao u slučaju kad cena nije određena'. It names no price itself, and 'Kad cena nije određena' is the heading of čl. 462, in the same Odsek. So the buyer owes what čl. 462 says: the seller's regular or a reasonable price in the economy (st. 2; price_owed_in_economy shows that the words 'kupac duguje cenu' keep this case), and nothing outside it, since the contract has no legal effect (st. 1). If čl. 466 were instead a rule of its own for one case of an undetermined price, it would be the narrower one and prevail (settled_if_special). Only 'kupac duguje cenu' read alone, without the reference that follows, collides with čl. 462 st. 1 (conflict_if_literal). This is an inference from the words and headings, not a priority clause."
 }
