@@ -93,5 +93,5 @@ School staff fall under PL for pay (čl. 1, 46) and Z for the rest; no provision
 
 ## Leads for others
 
-- **F čl. 138 st. 3, 138a st. 1 vs st. 2** have the question of BIH-3298 in the federal law. To be added, or not, when BIH-3298 is decided.
+- **F čl. 138 st. 3, 138a st. 1 vs st. 2** have the question of BIH-3298 in the federal law. BIH-3298 was proved in MH-2301; the federal twin is BIH-3423.
 - The decree of čl. 20a st. 3 (due about 27. 1. 2026) was not searched for; with it the twins of BIH-1470 and 1471 can be examined.

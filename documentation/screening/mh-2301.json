@@ -1,0 +1,134 @@
+{
+ "issue": "MH-2301",
+ "kind": "sweep",
+ "title": "Certify batch of MH-1896: only the federal twin of BIH-3298 (who signs branch agreements for municipal institutions), read in FBiH Zakon o radu čl. 137, 138 and 138a",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Čl. 138 st. 3 and čl. 138a st. 1 against čl. 138a st. 2, compared as the cantonal pair of BIH-3298. Only these three articles; the rest of the act: the ledger and its other records.",
+    "findings": [
+     "BIH-3423"
+    ],
+    "related": [
+     "BIH-3298"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "The cases (kind of employer, founder, budget) could be listed, but no tool search was run: who is a budget user is settled by another law and by the reading of 'i drugih budžetskih korisnika'. To be formalized by hand when BIH-3423 is certified, as BIH-3298 was. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "The only number is the 50 % of capital in čl. 138a st. 3, which no other rule of these articles measures. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Read: the conditions of each paragraph can hold together. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Read: each paragraph can be met taken alone; concluding an agreement is free (čl. 137 st. 1). Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "These articles define no term. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Read: general, branch and employer agreements each have their parties in čl. 138 or 138a. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Čl. 138a was inserted by 89/18 čl. 11 beside čl. 138, whose st. 3 stayed; both are in force in the corpus's version. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o radu čl. 137, 138, 138a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "No shares or quotas of one whole. Only these three articles; the rest of the act: the ledger and its other records."
+   }
+  ]
+ }
+}

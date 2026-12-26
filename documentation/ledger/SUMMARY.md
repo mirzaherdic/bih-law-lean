@@ -14,7 +14,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 21 | 32 | 179 | 299 | 0 | 0 | 0 | 395 | 531 |
 | finite_case | 16 | 32 | 224 | 224 | 11 | 99 | 298 | 22 | 496 |
-| threshold_grid | 29 | 32 | 239 | 225 | 43 | 155 | 196 | 7 | 525 |
+| threshold_grid | 29 | 32 | 239 | 224 | 43 | 155 | 197 | 7 | 524 |
 | dead_rule | 22 | 32 | 117 | 297 | 0 | 0 | 11 | 447 | 468 |
 | impossible_duty | 22 | 32 | 117 | 306 | 0 | 0 | 12 | 437 | 477 |
 | definition_defect | 18 | 0 | 148 | 77 | 0 | 0 | 120 | 563 | 243 |
@@ -35,7 +35,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
-| labour | 8 | 24 | 75 | 75 | 0 | 8 | 28 | 42 | 182 |
+| labour | 8 | 24 | 75 | 74 | 0 | 8 | 29 | 42 | 181 |
 | other | 76 | 160 | 1053 | 920 | 19 | 186 | 933 | 1503 | 2209 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
@@ -58,7 +58,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-unsko-sanski | 0 | 0 | 30 | 161 | 2 | 14 | 55 | 48 | 191 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 45 | 41 | 7 | 16 | 42 | 106 | 89 |
-| fbih | 67 | 72 | 466 | 568 | 13 | 91 | 386 | 657 | 1173 |
+| fbih | 67 | 72 | 466 | 567 | 13 | 91 | 387 | 657 | 1172 |
 | rs | 9 | 40 | 522 | 479 | 0 | 46 | 125 | 139 | 1050 |
 | state | 56 | 56 | 293 | 534 | 2 | 92 | 437 | 670 | 939 |
 
@@ -526,7 +526,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite` | searched | pending | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
-| `fbih/zakon-o-radu` | partial | unsupported | partial | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
+| `fbih/zakon-o-radu` | partial | unsupported | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
 | `fbih/zakon-o-slatkovodnom-ribarstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-stecaju` | partial | partial | partial | pending | pending | pending | pending | partial | not_applicable | pending |
@@ -1106,6 +1106,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-227.json (MH-227)`
 - `documentation/screening/mh-2281.json (MH-2281)`
 - `documentation/screening/mh-230.json (MH-230)`
+- `documentation/screening/mh-2301.json (MH-2301)`
 - `documentation/screening/mh-232.json (MH-232)`
 - `documentation/screening/mh-234.json (MH-234)`
 - `documentation/screening/mh-236.json (MH-236)`
@@ -1215,4 +1216,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2758.
+Findings named by `searched` entries (new or related): 2759.

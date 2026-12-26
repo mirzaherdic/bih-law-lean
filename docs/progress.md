@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2301 · Labour law of Zapadnohercegovački kanton: BIH-3291 to 3298 proved once (3292 and 3293 on open terms; 3294 rests on reading 'može' as a choice, 3297 on comparing čl. 165 group by group); federal twin of BIH-3298 added as BIH-3423
 - 2026-12-26 · MH-2333 · BIH-3299, 3300, 3301 (heads of schools in USK, ZDK, KS) and BIH-3310, 3311 (weapon approvals in KS and ŽZH) proved once against čl. 19 of the FBiH ZKP; decided that a bar on a post or permit is a 'ograničenje određenih prava' (KZ čl. 121 st. 1), other readings proved as controls; the withdrawal of approvals and weapons already held added to BIH-3310 and 3311
 - 2026-12-26 · MH-2335 · Certify: BIH-3312, 3313, 3314, 3315 proved once (suspension of civil servants under čl. 59 of the FBiH civil service law, in the Federation, SBK, ZDK and HNK, vs čl. 19 of the FBiH ZKP); BIH-3312 rests on how the times of čl. 19 are read, BIH-3315 on the HNK decree (BIH-1392); cross-check filed
 - 2026-12-26 · MH-2310 · Cross-check: BIH-2672, BIH-2673 certified (independent boards for the head of the police in Unsko-sanski and Zeničko-dobojski kanton: dismissal after a fine vs KZ FBiH čl. 117 st. 2)
