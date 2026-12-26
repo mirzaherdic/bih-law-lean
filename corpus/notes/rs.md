@@ -180,3 +180,17 @@ Act: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-r
   - references: čl. 91 st. 2 to the competition 'из члана 90' (it is in čl. 89; čl. 90 is aid without one), čl. 114 st. 2 to st. 1 tač. 1 for the catchment area (it is in tač. 3);
   - čl. 89 st. 8 explains negative prices as a production price above the market price;
   - čl. 28, 34, 36, 38 to 41 and 43 to 45 give the State Aid Council, a state body, powers and duties in an entity decree (compare the state law's list of its powers).
+
+## Rulebooks on free zones (MH-2257)
+
+Acts: `rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-slobodne-zone` (54/21),
+`rs/pravilnik-o-sadrzaju-izvjestaja-o-poslovanju-slobodne-zone` (87/21)
+
+- **Norms**: 15 and 12, every paragraph and list item linked or covered, written by hand in `scripts/corpus/rs_free_zone_rulebooks_norms.py`; change them there. The form of 87/21 is `Prilog`, cited whole (one norm per table, one for the declaration, one for the footnote).
+- **54/21**: a zone is justified only if all five criteria are positive (čl. 8): over 3 million KM of investment, 1 million of it in the first year (čl. 3); development of the area or of firms outside the zone (čl. 4); 100 workers in two years (čl. 5); technology (čl. 6); 50 % exported (čl. 7).
+- **Leads, not searched** (law = RS law on free zones 15/21; state law = 99/09):
+  - report: by the end of March (87/21 čl. 3 st. 1), as the state law čl. 14 st. 1; the law čl. 28 st. 2 gives 90 days after the year, which is 31 March, but 30 March in a leap year; the law čl. 31 tač. 3 fines by the 90 days;
+  - the fixed thresholds of 54/21 čl. 3 and 5 are not in the law čl. 14 st. 1, which asks for 'positive effects', nor in the state law čl. 7 st. 2: whether 'детаљније уређује' covers them;
+  - 54/21 čl. 9 applies the same criteria (investment in the zone's first year, 100 workers in its first two years) to a change of the boundaries of a zone already at work;
+  - 54/21 čl. 5: items 1) and 2) are joined by a comma only, čl. 4 by 'или'; čl. 7 'најмање 50%', the law čl. 14 st. 1 'прелазити најмање 50%';
+  - 87/21 čl. 2 tač. 6 asks for the founder's stamp without exception, the form's footnote not from natural persons; the law čl. 19 st. 5 lets the founder manage the zone itself, 87/21 čl. 3 st. 1 knows only a report through the managing company.

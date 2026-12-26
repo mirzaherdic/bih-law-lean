@@ -190,6 +190,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
 | Decrees on state aid (MH-2207) | `notes/rs.md` |
 | Decree on the purpose and criteria of state aid: norms (MH-2222) | `notes/rs.md` |
+| Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

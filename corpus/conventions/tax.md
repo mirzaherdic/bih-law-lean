@@ -85,3 +85,5 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
     exemption that stays when goods are lent, hired out or ceded to another entitled person is a `competence` ('continue the exemption when …'). The end of customs supervision is a `definition` on
     `customs supervision of the use of the goods (carinski nadzor)`. Where the ban on disposal does not name payment of the duties (čl. 50, 53 st. 1, 58), the condition names only the notice. Value keys:
     `impairment_percent_min`, `disability_percent_min`, `period_until`, `interval_years`, `litres_max`, `persons_above`, `weight_kg_max`, `percent_max` (of advertising).
+- RS rulebooks on free zones (MH-2257, 54/21 and 87/21) use `this Pravilnik`, `ministry (Ministarstvo privrede i preduzetništva Republike Srpske)`, `founder of the free zone (osnivač slobodne zone)`, `company managing the free zone (…)`. A criterion of justification is a `definition` whose addressee
+  is the criterion. Values: `amount_over_km`, `amount_min_km`, `count_min` with `period_years`, `percent_min` with `period_months`, `deadline_month_day`.

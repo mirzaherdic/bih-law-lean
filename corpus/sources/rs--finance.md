@@ -160,3 +160,13 @@ Decrees of the Government of Republika Srpska under the state Zakon o sistemu dr
 - **Ministry of Finance** (`vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/`, Wayback, 7. 11. 2025): its copies of the three decrees of 111/20 have the same words as the Council's.
   Its page also links 54/14 and 105/13 (`…/mf/PPP/Pages/…, СГ 54_14.pdf`, `…, СГ 105_13.pdf`): 404 in the archive on every host name of the Government.
 - The Ministry's folder also has the RS Закон о контроли помоћи привредним субјектима, 106/09 (`…/mf/Documents/`), found on the way and not opened: whether it is in force is not known.
+
+## Rulebooks on free zones (MH-2257)
+
+`corpus/rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-slobodne-zone` (54/21, 15. 6. 2021) and
+`corpus/rs/pravilnik-o-sadrzaju-izvjestaja-o-poslovanju-slobodne-zone` (87/21, 1. 10. 2021), built by `scripts/corpus/rs_free_zone_rulebooks.py`. Read on 2026-12-26.
+
+- **Text used**: the gazette pages (Cyrillic, text layer) posted by the Ministry of Economy and Entrepreneurship on `vladars.net` (times out; Wayback Machine, snapshots of 13. 4. 2024), under `sr-SP-Cyrl/Vlada/Ministarstva/mpp/pravniokvir/`:
+  54/21 p. 23 in `Documents/Правилник о критеријумима за оцјену економске оправданости оснивања слободне зоне.pdf`; 87/21 pp. 30 and 31, with the form, in another folder, `PublishingImages/Pages/default/Правилник о садржају извјештаја о пословању слободне зоне.pdf`.
+  The archive answers 503 or 'Temporarily Offline' at times: repeat the request. No second copy was looked for.
+- **Amendment check**: the act lists of Službeni glasnik Republike Srpske 2021–2026 (gazette_toc.py --gazette rs, 'slobodn… zon' and 'ekonomske opravdanosti' in the title) confirm both numbers and show no act amending or replacing them. Not conclusive: 2021: 3; 2022: 116; 2024: 74, 104.

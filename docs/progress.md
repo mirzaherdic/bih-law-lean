@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2257 · RS rulebooks on free zones ingested with norms: criteria of economic justification 54/21 (10 articles, 15 norms) and the yearly report 87/21 (5 articles and the form, 12 norms), full coverage; no amendment in the act lists; leads in `corpus/notes/rs.md`
 - 2026-12-26 · MH-2252 · Norms of the FBiH decree on the purpose, criteria and conditions of state aid (27/18): 1110, all 140 articles, every paragraph and item linked; names and value keys shared with the RS decree (MH-2222); leads for MH-2220 in the notes
 - 2026-12-26 · MH-2246 · Norms of the state decision implementing the customs policy law (13/19), part 1: 328 norms of čl. 23 to 42, 103 to 129 and 558 to 566, every paragraph and list item; a script that MH-2247 to MH-2250 extend with their own files; three leads for MH-2251 in the notes.
 - 2026-12-26 · MH-2234 · State Zakon o carinskoj politici (58/15), part 3: 426 norms of čl. 182 to 279, every paragraph and list item linked (the whole law: 1083). Filed: ingest of the free zones law čl. 182 points to
