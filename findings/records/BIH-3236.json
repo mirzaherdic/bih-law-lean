@@ -1,0 +1,62 @@
+{
+  "id": "BIH-3236",
+  "title": "Values of the pay coefficients of BPK police officers and the amount of their travel allowance: set by a special law (BPK Zakon o policijskim službenicima čl. 107 st. 1) vs set by the Government's decree itself (BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 8, 17 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf",
+      "article": "čl. 107 st. 1",
+      "quote": "Posebnim zakonom utvrđuje se vrijednost koeficijenata za platne razrede iz člana 97. ovog Zakona, te kriteriji, uvjeti i iznosi naknada iz članova 103. i 106. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 8",
+      "quote": "Vrijednost koeficijenta za obračun plaće policijskog službenika utvrđuje se prema platnom razredu koji je vezan za čin i to:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 17 st. 2",
+      "quote": "Naknada za prevoz utvrđuje se u visini od 50% cijene mjesečne karte"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf",
+      "article": "čl. 97 st. 3",
+      "quote": "utvrđuje nadležni organ propisom iz člana 107. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf",
+      "article": "čl. 141",
+      "quote": "Vlada Kantona donijet će uredbe o: … plaćama, naknadama i platnoj listi (član 107)."
+    }
+  ],
+  "explanation": "Found in MH-1819, deciding BIH-2411. Čl. 107 st. 1 of the BPK police officials law has a special law set the values of the coefficients of the ten pay grades and the criteria, conditions and amounts of the allowances of čl. 103 and 106. The Government's decree 6/22 (in force 16 July 2022, amended by 16/23) sets both itself: čl. 8 gives each grade its coefficient (6,95 to 2,70), and čl. 17 st. 2 the travel allowance of čl. 106 st. 1 tač. a (50% of the monthly ticket); its chapter V does the same for other allowances. It refers to no special law, and none was found in the canton's gazette (MH-1485). Addressee: the canton's organs that lay down police pay. It matters because the values fix every officer's pay, and because the law kept the decision for the Assembly. Proved in Lean (MH-1819): conflict for the coefficients, conflict_allowance for the travel allowance. The law is the higher act, so its norm is the one to apply (law_prevails); that does not cure the decree. The decree was adopted under čl. 141 tač. f, which orders a decree on 'plaćama, naknadama i platnoj listi (član 107)'. That provision does not say that the decree sets the values, and it can be carried out without that (BIH-2411, rejected with a theorem). Doubts: (1) if čl. 141 tač. f is read as empowering the Government to set the values, the decree has a basis and the clash moves into the law, between čl. 107 st. 1 and čl. 141 tač. f; one of the two clashes remains on either reading. (2) The decree may be meant to serve until the special law is adopted; neither act says so, and čl. 146 of the law keeps only the older bylaws, for a time. (3) 'Posebnim zakonom' may be a drafting slip for 'posebnim propisom' (the heading of čl. 107 has 'Propis', čl. 97 st. 3 'propisom iz člana 107'); the word of the operative text is 'zakonom'. Text: the law 13/19 with the corrections 7/20 and 2/21 and the amendments of 11/21; the decree 6/22 with 16/23 (meta.json of both: no official consolidated text).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3236",
+    "theorem": "BihLaw.Findings.Bih3236.conflict"
+  },
+  "found_in": "MH-1819",
+  "found_at": "2026-12-26"
+}

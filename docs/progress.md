@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1819 · Police pay of the Unsko-sanski, Posavski and Bosansko-podrinjski kanton: BIH-2410 proved; BIH-2409 (own pay and a difference honour both) and BIH-2411 (the decree can leave the values to the special law) rejected with theorems; new BIH-3236 (the BPK decree sets the coefficients itself against čl. 107 st. 1) added and proved
 - 2026-12-26 · MH-2196 · Ingested the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20; 27 articles); BIH-2027 reread against it and kept: it sets the State Aid Council 60 days and bars granting, not informing, before its decision; bylaws of the state, FBiH and RS listed and filed
 - 2026-12-26 · MH-1815 · BIH-2049 cross-checked and certified (who sets USK police compensation); BIH-2047, 2048 (what 'usklađen' asks) and BIH-2050 (whether the SBK pay law ended čl. 99 st. 5) proved again but stay candidates on readings the text leaves open
 - 2026-12-26 · MH-1809 · State indirect tax laws (VAT, excise, procedure, enforced collection, system) searched against the state Zakon o prekršajima: 14 candidates (BIH-3194 to 3207), among them liability of five years against three at most, tax fines without the ceiling of 200.000 KM and fines the Authority imposes itself; customs misdemeanours law 28/22 to be ingested (MH-2203)

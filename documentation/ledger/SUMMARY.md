@@ -14,10 +14,10 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 18 | 26 | 134 | 279 | 0 | 0 | 0 | 379 | 457 |
 | finite_case | 13 | 26 | 183 | 204 | 10 | 59 | 319 | 22 | 426 |
-| threshold_grid | 24 | 26 | 199 | 197 | 43 | 129 | 212 | 6 | 446 |
+| threshold_grid | 24 | 26 | 199 | 196 | 42 | 129 | 214 | 6 | 445 |
 | dead_rule | 19 | 26 | 74 | 293 | 0 | 0 | 11 | 413 | 412 |
 | impossible_duty | 19 | 26 | 74 | 302 | 0 | 0 | 12 | 403 | 421 |
-| definition_defect | 17 | 0 | 92 | 93 | 0 | 0 | 83 | 551 | 202 |
+| definition_defect | 17 | 0 | 92 | 91 | 0 | 0 | 85 | 551 | 200 |
 | gap | 19 | 26 | 75 | 382 | 0 | 0 | 12 | 322 | 502 |
 | temporal_scope | 18 | 26 | 65 | 438 | 0 | 0 | 36 | 253 | 547 |
 | joint_compliance | 11 | 26 | 202 | 134 | 0 | 37 | 425 | 1 | 373 |
@@ -34,7 +34,7 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
-| internal-affairs | 14 | 0 | 30 | 212 | 14 | 15 | 106 | 39 | 256 |
+| internal-affairs | 14 | 0 | 30 | 209 | 13 | 15 | 110 | 39 | 253 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
 | other | 76 | 48 | 708 | 846 | 14 | 156 | 864 | 1408 | 1678 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
@@ -49,7 +49,7 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
 | canton-10 | 8 | 0 | 43 | 55 | 7 | 12 | 58 | 97 | 106 |
-| canton-bosansko-podrinjski | 3 | 0 | 30 | 57 | 7 | 7 | 47 | 69 | 90 |
+| canton-bosansko-podrinjski | 3 | 0 | 30 | 54 | 6 | 7 | 51 | 69 | 87 |
 | canton-hercegovacko-neretvanski | 9 | 0 | 29 | 35 | 0 | 15 | 54 | 58 | 73 |
 | canton-posavski | 0 | 0 | 43 | 45 | 3 | 8 | 58 | 123 | 88 |
 | canton-sarajevo | 0 | 32 | 37 | 65 | 2 | 20 | 63 | 91 | 134 |
@@ -111,7 +111,7 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 | `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine` | partial | not_applicable | partial | partial | partial | partial | pending | partial | not_applicable | not_applicable |
-| `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -123,7 +123,7 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-prekrsajima-protiv-javnog-reda-i-mira` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
@@ -992,6 +992,7 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
 - `documentation/screening/mh-1818.json (MH-1818)`
+- `documentation/screening/mh-1819.json (MH-1819)`
 - `documentation/screening/mh-182.json (MH-182)`
 - `documentation/screening/mh-1825.json (MH-1825)`
 - `documentation/screening/mh-1827.json (MH-1827)`
@@ -1156,4 +1157,4 @@ Acts: 836 (810 with extracted norms). Techniques: 10. Pairs: 8360.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2532.
+Findings named by `searched` entries (new or related): 2533.

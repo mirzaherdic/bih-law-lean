@@ -1,0 +1,126 @@
+{
+ "issue": "MH-1819",
+ "kind": "sweep",
+ "title": "Certify MH-1819: who sets the police coefficients and allowances in Bosansko-podrinjski kanton, the pair MH-1816 left to BIH-2411; the rest of the two acts not searched here",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika",
+   "fingerprint": "59df7a4c42284a9e1782113db97a3cb55070d0fc44ac016d396a2443179e2e18",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "The decree's own values against the law's reservation for a special law. Only these articles were read; the record of MH-1816 covers the rest of the decree.",
+    "findings": [
+     "BIH-3236"
+    ],
+    "related": [
+     "BIH-2411"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "The one table (decree čl. 8) gives one value per rank; the law has no table to compare it with."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "The law gives no numbers for these matters, so no thresholds to compare."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "Čl. 107 st. 1 waits for a law nobody adopted, but can apply. Only these articles were read; the record of MH-1816 covers the rest of the decree."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "The Government can adopt the decree of čl. 141 tač. f without setting the reserved values (BihLaw.Findings.Bih2411.compatible). Only these articles were read; the record of MH-1816 covers the rest of the decree."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "These articles define no term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "Without the special law there are no coefficients set by law: a failure to implement, not a gap of the text (MH-1485). Only these articles were read; the record of MH-1816 covers the rest of the decree."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "Law in force 13 November 2019, decree 16 July 2022; both in force, and neither has a rule for the time until the special law. Only these articles were read; the record of MH-1816 covers the rest of the decree."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK police law čl. 97, 106, 107, 141",
+     "BPK pay decree čl. 1, 8, 17"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
