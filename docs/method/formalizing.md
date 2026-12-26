@@ -9,7 +9,8 @@ For each candidate of the issue, formalize and prove it as a `GenuineConflict` (
 defect kind's predicate, `defects.md`), or set it to `rejected` with the reason (a `Settled` theorem where *lex
 specialis*, *posterior* or an express clause decides it). At most 5 per issue; leave the rest as candidates. A proven
 finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …" issue for the findings you proved
-(`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `cross-check.md`). Never set `certified` yourself.
+(`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `cross-check.md`; one that cites no Tier 1 act
+is refused and stays proved once). Never set `certified` yourself.
 
 ## Formalizing a candidate
 
@@ -92,7 +93,7 @@ exception of the permission only under the four conditions of `conflicts.md`, "A
 - If the higher bylaw's norm is also strictly narrower than the lower one, or its act later (a new decree that keeps
   an earlier instruction in force), the framework settles the pair for it, unlike a bylaw against its law
   (`unsettled_of_rank_ne`). Do not reject on that `Settled` theorem alone: keep the candidate, write the doubt in its
-  `explanation` (the lower provision may be unlawful where it collides), and file a tooling issue to extend the
+  `explanation` (the lower provision may be unlawful where it collides), and park a lead (`scripts/queue.py park`) to extend the
   framework.
 - `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
   keep the model small (a case left unmodelled) can make it look special. Put such restrictions in

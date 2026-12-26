@@ -5,6 +5,8 @@ and `corpus/MAINTENANCE.md`.
 
 ## Procedure: maintenance
 
+Rounds are not recurring (MH-2298): one runs only when the owner files it.
+
 Check the gazettes, apply the amendments, record their dates in `validity`, then run `scripts/maintenance/delta.py`
 once for the round and do its actions (below; `corpus/MAINTENANCE.md`). One consolidated report; no issue per act.
 

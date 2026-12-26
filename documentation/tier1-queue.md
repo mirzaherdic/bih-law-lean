@@ -1,0 +1,88 @@
+# The Tier 1 queue guard (MH-2298)
+
+The rule is in `docs/roadmap.md`, "The bounded queue". This is how to use the guard and how to verify it.
+
+| File | Holds |
+|---|---|
+| `scripts/backlog/tier1.json` | the owner's frozen lists (core acts, issues approved before the cutover, owner's issues, gap audits), the core gaps, the limits |
+| `scripts/backlog/tier1.py` | the checks; no network |
+| `scripts/queue.py` | `add`, `check`, `audit`, `park`, `list` |
+| `scripts/backlog/test_tier1.py` | tests on a fake Linear; they write no real issue |
+| `documentation/leads/out-of-scope/mh-123.jsonl` | leads parked by an issue |
+
+## Filing a follow-up
+
+```bash
+# extraction or a search on an approved core act
+python3 scripts/queue.py add --title "Extract norms: FBiH Zakon o radu, part 2" --body-file body.md --core-act fbih/zakon-o-radu
+# ingestion of a missing core act
+python3 scripts/queue.py add --title "Ingest civil procedure laws, part 2" --body-file body.md --core-gap civil-procedure
+# certification and cross-checks: the findings named in the title are the reference
+python3 scripts/queue.py add --title "Certify: … (batch 2): BIH-0101, BIH-0102" --body-file body.md
+python3 scripts/cross_check_issue.py BIH-0101 > body.md
+python3 scripts/queue.py add --title "Cross-check: BIH-0101" --body-file body.md
+# an act outside the core that a core provision cannot be decided without
+python3 scripts/queue.py add --title "Ingest …" --body-file body.md --dependency dependency.json
+```
+
+`--dry-run` runs every check, reads Linear and files nothing. `dependency.json` (`finding` is optional):
+
+```json
+{"needs": "the act, and the provision in it",
+ "core_act": "fbih/zakon-o-radu", "provision": "čl. 12 st. 1",
+ "decision": "what about that provision cannot be decided without it, and how the answer changes",
+ "finding": "BIH-0101"}
+```
+
+`add` writes the reference as a JSON block at the end of the body; do not write or edit it by hand. It refuses (exit 2,
+nothing filed) when:
+
+- there is no reference, or an act, gap, provision or finding in it does not exist or is not approved;
+- a finding cites no core act, is not live, or (certify, cross-check) is not an open candidate; a cross-check also needs
+  a first proof;
+- a cross-check's title is more than its ids, or its body is not word for word what `cross_check_issue.py` prints. The
+  guard's messages name ids and statuses only, so a blind session may read them;
+- an ingest names only a core act (allowed for "Re-ingest …"), or the title names an act outside the core without a
+  dependency;
+- the title is a planning issue, a maintenance round or a retrospective sweep;
+- `max_open` issues are open, or a reference has used up its number of searches, ingests or extractions (`limits`;
+  issues of every state count, so discovery on one act ends).
+
+An open or deferred issue with the same title, or a cross-check of the same finding, is a duplicate: exit 0, nothing filed.
+
+The guard checks that the evidence exists, not that it is a good reason. Whether a dependency is indispensable is the
+session's judgment, and the `decision` text is there for the final audit to read.
+
+## Core gaps
+
+A gap names a domain, its legal orders, the most acts it may bring in and the audit that approved it (`approved_by`). The five
+from MH-2298 are the ingests the owner approved by number. A session that ingests an act for a gap adds its folder to the
+gap's `acts` in the same PR; from then on it is a core act. Its main domain (`domains.json`) and legal order must be the
+gap's. New gaps come only from an audit in `gap_audits` (MH-2299). The frozen lists are pinned by a hash in
+`tier1.py`: only the owner's decision changes them.
+
+## Before a session starts
+
+`python3 scripts/queue.py check MH-123` (deliver skill, step 1) admits an issue approved before the cutover, an issue of
+the owner's list, or one whose block still holds. Everything else is handed back to the Backlog. This also stops issues
+filed by an old copy of `queue.py` in a worktree from before MH-2298, or by hand. MH-239 is admitted only when nothing else is open.
+
+To add work of their own, the owner files it with `queue.py add`, or adds its number to `owner_issues` with the hash.
+
+## Leads outside the scope
+
+```bash
+python3 scripts/queue.py park --issue MH-123 --title "…" --reason "why it is not Tier 1" --act fbih/…
+```
+
+One line in a file of that issue, committed with its PR. Nothing reads it automatically and no issue is filed.
+
+## Verifying
+
+```bash
+python3 -m unittest discover -s scripts/backlog   # the guard, the queue and the closed plan; no network
+python3 scripts/queue.py audit                    # reads Linear: every open issue that may not run (exit 2 if any)
+python3 scripts/plan_backlog.py                   # refuses; --dry-run prints the closed plan
+```
+
+The tests also run in every PR (`scripts/check_all.py`, "queue policy tests"), so a changed seed or a wrong gap act fails CI.

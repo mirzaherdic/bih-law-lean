@@ -1,4 +1,4 @@
-"""Priority of a new Linear queue issue, from its title (docs/roadmap.md "Keeping the queue alive"; MH-727).
+"""Priority of a new Linear queue issue, from its title (docs/roadmap.md "The bounded queue"; MH-727).
 
 Owner decision (MH-727): breadth and scope discovery run before certification. So
 
@@ -10,7 +10,7 @@ Owner decision (MH-727): breadth and scope discovery run before certification. S
 The defaults are the paths' own: follow-ups (`scripts/queue.py add`) are P3, the planned backlog
 (`scripts/plan_backlog.py`) is P4. A title that names certification work in any clause stays certification work,
 even when it also ingests ("ingest X and certify BIH-…"). Linear priorities: 1 urgent, 2 high, 3 medium, 4 low,
-0 none. A priority already set is never lowered (`raised`).
+0 none.
 """
 import re
 
@@ -56,12 +56,3 @@ def classify(title: str) -> str:
 def priority(title: str, default: int) -> int:
     """The Linear priority to file `title` at: P2 for breadth work, else the filing path's `default`."""
     return BREADTH_PRIORITY if classify(title) == "breadth" else default
-
-
-def raised(current: int, target: int) -> int | None:
-    """The priority to set on an existing issue so it is at least `target`, or None to leave it.
-
-    Only raises: an issue already at `target` or higher (a smaller number other than 0) keeps its priority."""
-    if current and current <= target:
-        return None
-    return target

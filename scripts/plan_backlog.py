@@ -1,43 +1,18 @@
 #!/usr/bin/env python3
-"""Files the whole planned backlog of docs/roadmap.md as Linear issues, so the runner never
-runs out of work.
+"""Prints the old planned backlog, for inspection only (MH-2298).
 
   plan_backlog.py --dry-run     print the plan
-  plan_backlog.py               file every planned issue that does not exist yet
-  plan_backlog.py --refresh [--dry-run]
-                                rewrite the body of every planned issue still in Todo to the current template
-                                (MH-506: templates change, queued issues follow; nothing is filed)
-  plan_backlog.py --reprioritize [--dry-run]
-                                raise every planned issue still in Todo to its policy priority; never lowers one
-                                (MH-727; nothing is filed)
 
-Priorities follow the queue policy (MH-727, scripts/backlog/queue_policy.py): ingestion and norm extraction, and
-a canton's candidate search, are filed at P2 (High), so breadth and scope discovery run first; every other planned
-issue (domain candidate searches, certify batches, maintenance, the planning issue) at P4 (Low).
-
-Idempotent: an issue whose title already exists (any state, label BiH-Law) is not filed
-again (nor its priority changed), and its identifier is reused for the blocking relations. Issues are filed in plan
-order: the runner takes the oldest unblocked issue first, so the plan runs domain by domain,
-and a stuck issue only holds up its own domain.
-
-Reads LINEAR_API_KEY from the environment.
+The plan was filed once and is closed: the owner stopped it on 26 December 2026 (Tier 1 only, then pause at v1.0;
+docs/roadmap.md "The bounded queue"). This script has no way to file, refresh or reprioritize an issue, and no other
+script does it: a follow-up inside Tier 1 is filed by `scripts/queue.py add`, one at a time, with its core reference.
 """
-import json
-import os
 import sys
-import time
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts/backlog"))
-from queue_policy import PLANNED_DEFAULT, priority, raised  # noqa: E402
-
-CONTRACT = json.loads((ROOT / ".agent/runner.json").read_text(encoding="utf8"))
-TEAM = CONTRACT["linear"]["teamKey"]
-LABEL = CONTRACT["linear"]["queueLabel"]
-READY = CONTRACT["linear"]["readyState"]
-PROJECT = "BiH law contradictions (Lean)"
+from queue_policy import PLANNED_DEFAULT, priority  # noqa: E402
 
 # State and entity domains (docs/roadmap.md phase 4), after administrative procedure, which
 # its own chain covers. Each: (slug, title, the main laws to look for).
@@ -219,145 +194,15 @@ def plan() -> list[dict]:
     return items
 
 
-def gql(query: str, variables: dict) -> dict:
-    request = urllib.request.Request("https://api.linear.app/graphql",
-        data=json.dumps({"query": query, "variables": variables}).encode(),
-        headers={"Authorization": os.environ["LINEAR_API_KEY"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        body = json.load(response)
-    if body.get("errors"):
-        raise SystemExit(f"Linear error: {body['errors']}")
-    return body["data"]
-
-
-def existing() -> dict[str, dict]:
-    """Every issue with the label, any state: lower-cased title -> {id, identifier}."""
-    found: dict[str, dict] = {}
-    after = None
-    while True:
-        data = gql("""query($team: String!, $label: String!, $after: String) {
-          issues(first: 100, after: $after, includeArchived: false,
-                 filter: { team: { key: { eq: $team } }, labels: { some: { name: { eq: $label } } } }) {
-            nodes { id identifier title } pageInfo { hasNextPage endCursor } } }""",
-                   {"team": TEAM, "label": LABEL, "after": after})["issues"]
-        for node in data["nodes"]:
-            found[node["title"].strip().lower()] = node
-        if not data["pageInfo"]["hasNextPage"]:
-            return found
-        after = data["pageInfo"]["endCursor"]
-
-
-def refresh(items: list[dict], dry_run: bool) -> int:
-    """Rewrite the body of each planned issue that is still in the ready state to its current template."""
-    by_title = {item["title"].strip().lower(): item for item in items}
-    changed = 0
-    after = None
-    while True:
-        data = gql("""query($team: String!, $label: String!, $state: String!, $after: String) {
-          issues(first: 100, after: $after, filter: { team: { key: { eq: $team } },
-                 labels: { some: { name: { eq: $label } } }, state: { name: { eq: $state } } }) {
-            nodes { id identifier title description } pageInfo { hasNextPage endCursor } } }""",
-                   {"team": TEAM, "label": LABEL, "state": READY, "after": after})["issues"]
-        for node in data["nodes"]:
-            item = by_title.get(node["title"].strip().lower())
-            body = (node["description"] or "").strip()
-            if item is None or body == item["body"].strip():
-                continue
-            # Only a body the template merely grew from (an older template, not edited by hand) is replaced.
-            if not item["body"].replace(FOOTER, "").startswith(body.replace(FOOTER.strip(), "").strip()):
-                print(f"Skipped {node['identifier']} {node['title']}: its body was edited by hand")
-                continue
-            changed += 1
-            print(f"{'Would refresh' if dry_run else 'Refreshed'} {node['identifier']} {node['title']}")
-            if not dry_run:
-                gql("mutation($id: String!, $input: IssueUpdateInput!) { issueUpdate(id: $id, input: $input) { success } }",
-                    {"id": node["id"], "input": {"description": item["body"]}})
-                time.sleep(0.2)
-        if not data["pageInfo"]["hasNextPage"]:
-            break
-        after = data["pageInfo"]["endCursor"]
-    print(f"{changed} planned issue(s) in {READY} {'to refresh' if dry_run else 'refreshed'}.")
-    return 0
-
-
-def reprioritize(items: list[dict], dry_run: bool) -> int:
-    """Raise each planned issue still in the ready state to its policy priority (MH-727); never lower one.
-
-    Issues In Progress are left alone (a running session is not disturbed), and so is any issue whose priority is
-    already that high or higher."""
-    by_title = {item["title"].strip().lower(): item for item in items}
-    changed = 0
-    after = None
-    while True:
-        data = gql("""query($team: String!, $label: String!, $state: String!, $after: String) {
-          issues(first: 100, after: $after, filter: { team: { key: { eq: $team } },
-                 labels: { some: { name: { eq: $label } } }, state: { name: { eq: $state } } }) {
-            nodes { id identifier title priority } pageInfo { hasNextPage endCursor } } }""",
-                   {"team": TEAM, "label": LABEL, "state": READY, "after": after})["issues"]
-        for node in data["nodes"]:
-            item = by_title.get(node["title"].strip().lower())
-            new = raised(node["priority"], item["priority"]) if item else None
-            if new is None:
-                continue
-            changed += 1
-            print(f"{'Would raise' if dry_run else 'Raised'} {node['identifier']} P{node['priority']} -> P{new} "
-                  f"{node['title']}")
-            if not dry_run:
-                gql("mutation($id: String!, $input: IssueUpdateInput!) { issueUpdate(id: $id, input: $input) { success } }",
-                    {"id": node["id"], "input": {"priority": new}})
-                time.sleep(0.2)
-        if not data["pageInfo"]["hasNextPage"]:
-            break
-        after = data["pageInfo"]["endCursor"]
-    print(f"{changed} planned issue(s) in {READY} {'to raise' if dry_run else 'raised'}.")
-    return 0
-
-
 def main() -> int:
+    if sys.argv[1:] != ["--dry-run"]:
+        print("The plan is closed (MH-2298): only --dry-run is left, which prints it. Nothing was filed or changed.")
+        return 2
     items = plan()
-    if "--refresh" in sys.argv:
-        return refresh(items, "--dry-run" in sys.argv)
-    if "--reprioritize" in sys.argv:
-        return reprioritize(items, "--dry-run" in sys.argv)
-    if "--dry-run" in sys.argv:
-        for i, item in enumerate(items, 1):
-            print(f"{i:3}. P{item['priority']} {item['title']}"
-                  + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))
-        print(f"{len(items)} planned issues")
-        return 0
-    ids = gql("""query($team: String!, $label: String!, $project: String!) {
-      teams(filter: { key: { eq: $team } }) { nodes { id states { nodes { id name } } } }
-      issueLabels(filter: { name: { eq: $label } }) { nodes { id } }
-      projects(filter: { name: { eq: $project } }) { nodes { id } } }""", {"team": TEAM, "label": LABEL, "project": PROJECT})
-    team = ids["teams"]["nodes"][0]
-    state = next(s["id"] for s in team["states"]["nodes"] if s["name"] == READY)
-    label = ids["issueLabels"]["nodes"][0]["id"]
-    project = ids["projects"]["nodes"][0]["id"] if ids["projects"]["nodes"] else None
-    have = existing()
-    by_key: dict[str, dict] = {}
-    created = 0
-    for item in items:
-        known = have.get(item["title"].strip().lower())
-        if known:
-            by_key[item["key"]] = known
-            continue
-        payload = {"teamId": team["id"], "stateId": state, "labelIds": [label], "title": item["title"],
-                   "description": item["body"], "priority": item["priority"]}
-        if project:
-            payload["projectId"] = project
-        issue = gql("mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier } } }",
-                    {"input": payload})["issueCreate"]["issue"]
-        by_key[item["key"]] = issue
-        created += 1
-        for blocker in item["blocked_by"]:
-            ref = by_key.get(blocker)
-            if ref is None:
-                ref = gql("query($id: String!) { issue(id: $id) { id identifier } }", {"id": blocker})["issue"]
-            gql("mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }",
-                {"input": {"issueId": ref["id"], "relatedIssueId": issue["id"], "type": "blocks"}})
-        print(f"Filed {issue['identifier']} P{item['priority']} {item['title']}")
-        time.sleep(0.3)
-    print(f"Done: {created} filed, {len(items) - created} already existed, {len(items)} planned.")
+    for i, item in enumerate(items, 1):
+        print(f"{i:3}. P{item['priority']} {item['title']}"
+              + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))
+    print(f"{len(items)} planned issues (closed plan, for inspection only)")
     return 0
 
 

@@ -1,8 +1,7 @@
-"""Tests for the queue priority policy (MH-727) and the two scripts that file issues with it. No network."""
+"""Tests for the queue priority policy (MH-727) and the closed plan (MH-2298). No network. The queue itself: test_tier1.py."""
 import importlib.util
 import io
 import sys
-import tempfile
 import unittest
 from contextlib import redirect_stdout
 from pathlib import Path
@@ -12,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent
 sys.path.insert(0, str(HERE))
 
-from queue_policy import BREADTH_PRIORITY, FOLLOW_UP_DEFAULT, PLANNED_DEFAULT, classify, priority, raised  # noqa: E402
+from queue_policy import BREADTH_PRIORITY, FOLLOW_UP_DEFAULT, PLANNED_DEFAULT, classify, priority  # noqa: E402
 
 
 def load(name: str, path: Path):
@@ -119,17 +118,6 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(classify("tuzlanski KANTON:   find candidates in education"), "breadth")
 
 
-class RaisedTest(unittest.TestCase):
-    def test_only_raises(self):
-        self.assertEqual(raised(4, 2), 2)
-        self.assertEqual(raised(3, 2), 2)
-        self.assertEqual(raised(0, 2), 2)  # no priority
-        self.assertIsNone(raised(2, 2))
-        self.assertIsNone(raised(1, 2))  # urgent stays urgent
-        self.assertIsNone(raised(1, 4))
-        self.assertIsNone(raised(3, 4))
-
-
 class PlannedBacklogTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -154,113 +142,17 @@ class PlannedBacklogTest(unittest.TestCase):
         self.assertEqual(by_title["Kanton 10: ingest and extract education laws"], 2)
         self.assertEqual(by_title["Ingest tax laws (state, FBiH, RS, Brčko)"], 2)
 
-    def test_filing_uses_the_policy_and_leaves_existing_issues_alone(self):
+    def test_the_plan_is_only_printed(self):
         pb = self.plan_backlog
-        existing_title = "Ingest labour laws (state, FBiH, RS, Brčko)"
-        created, updates = [], []
-
-        def fake_gql(query, variables):
-            if "issueCreate" in query:
-                created.append(variables["input"])
-                return {"issueCreate": {"issue": {"id": f"id{len(created)}", "identifier": f"MH-{len(created)}"}}}
-            if "issueUpdate" in query:
-                updates.append(variables)
-                return {"issueUpdate": {"success": True}}
-            if "issueRelationCreate" in query:
-                return {"issueRelationCreate": {"success": True}}
-            if "teams(" in query:
-                return {"teams": {"nodes": [{"id": "team", "states": {"nodes": [{"id": "todo", "name": pb.READY}]}}]},
-                        "issueLabels": {"nodes": [{"id": "label"}]}, "projects": {"nodes": []}}
-            if "issue(id" in query:
-                return {"issue": {"id": "blocker", "identifier": variables["id"]}}
-            raise AssertionError(query)
-
-        known = {existing_title.lower(): {"id": "old", "identifier": "MH-67"}}
-        with mock.patch.object(pb, "gql", fake_gql), mock.patch.object(pb, "existing", lambda: known), \
-                mock.patch.object(pb.time, "sleep", lambda s: None), mock.patch.object(sys, "argv", ["plan_backlog.py"]), \
-                redirect_stdout(io.StringIO()):
-            pb.main()
-        self.assertEqual(len(created), len(self.items) - 1)
-        self.assertNotIn(existing_title, [c["title"] for c in created])
-        self.assertEqual(updates, [])
-        by_title = {c["title"]: c["priority"] for c in created}
-        self.assertEqual(by_title["Ingest labour bylaws (state, FBiH, RS, Brčko)"], 2)
-        self.assertEqual(by_title["Certify: labour (batch 1)"], 4)
-        self.assertEqual(by_title["Tuzlanski kanton: find candidates in health care"], 2)
-
-    def test_reprioritize_only_raises(self):
-        pb = self.plan_backlog
-        nodes = [
-            {"id": "a", "identifier": "MH-81", "title": "Extract norms: company laws", "priority": 4},
-            {"id": "b", "identifier": "MH-82", "title": "Extract norms: company bylaws", "priority": 1},
-            {"id": "c", "identifier": "MH-84", "title": "Certify: company (batch 1)", "priority": 4},
-            {"id": "d", "identifier": "MH-86", "title": "Ingest civil procedure bylaws (state, FBiH, RS, Brčko)",
-             "priority": 0},
-            {"id": "e", "identifier": "MH-900", "title": "Ingest something not in the plan", "priority": 4},
-        ]
-        updates = []
-
-        def fake_gql(query, variables):
-            if "issueUpdate" in query:
-                updates.append((variables["id"], variables["input"]))
-                return {"issueUpdate": {"success": True}}
-            self.assertEqual(variables["state"], pb.READY)  # never In Progress
-            return {"issues": {"nodes": nodes, "pageInfo": {"hasNextPage": False, "endCursor": None}}}
-
-        with mock.patch.object(pb, "gql", fake_gql), mock.patch.object(pb.time, "sleep", lambda s: None), \
-                redirect_stdout(io.StringIO()):
-            pb.reprioritize(self.items, dry_run=True)
-            self.assertEqual(updates, [])
-            pb.reprioritize(self.items, dry_run=False)
-        self.assertEqual(updates, [("a", {"priority": 2}), ("d", {"priority": 2})])
-
-
-class QueueAddTest(unittest.TestCase):
-    def setUp(self):
-        self.queue = load("queue_cli_under_test", SCRIPTS / "queue.py")
-        self.created = []
-        self.open = [{"identifier": "MH-1", "title": "Ingest the RS Zakon o sportu", "state": {"name": "Todo"}}]
-
-    def fake_gql(self, query, variables):
-        if "issueCreate" in query:
-            self.created.append(variables["input"])
-            return {"issueCreate": {"issue": {"id": "new", "identifier": "MH-2", "url": "u"}}}
-        if "issues(" in query:
-            return {"issues": {"nodes": self.open}}
-        if "teams(" in query:
-            return {"teams": {"nodes": [{"id": "team", "states": {"nodes": [{"id": "todo", "name": self.queue.READY}]}}]},
-                    "issueLabels": {"nodes": [{"id": "label"}]}, "projects": {"nodes": [{"id": "project"}]}}
-        raise AssertionError(query)
-
-    def add(self, title):
-        with tempfile.TemporaryDirectory() as tmp:
-            body = Path(tmp, "body.md")
-            body.write_text("body", encoding="utf8")
-            with mock.patch.object(self.queue, "gql", self.fake_gql), \
-                    mock.patch.object(sys, "argv", ["queue.py", "add", "--title", title, "--body-file", str(body)]), \
+        for args, code in ((["--dry-run"], 0), ([], 2), (["--refresh"], 2), (["--reprioritize"], 2),
+                           (["--reprioritize", "--dry-run"], 2)):
+            with self.subTest(args=args), mock.patch.object(sys, "argv", ["plan_backlog.py", *args]), \
                     redirect_stdout(io.StringIO()) as out:
-                self.queue.main()
-        return out.getvalue()
-
-    def test_priorities(self):
-        cases = {
-            "Ingest tax bylaws, part 6 (remaining Brčko rulebooks)": 2,
-            "Extract norms: FBiH Zakon o doprinosima, part 2": 2,
-            "Kanton Sarajevo: find candidates in education (part 2)": 2,
-            "Kanton Sarajevo: certify (batch 2)": 3,
-            "Cross-check: BIH-0700, BIH-0701": 3,
-            "Tooling: a faster corpus fetcher": 3,
-        }
-        for title, expected in cases.items():
-            with self.subTest(title=title):
-                self.created.clear()
-                self.add(title)
-                self.assertEqual(self.created[0]["priority"], expected)
-
-    def test_no_duplicate(self):
-        out = self.add("ingest the RS Zakon o sportu ")
-        self.assertEqual(self.created, [])
-        self.assertIn("same title", out)
+                self.assertEqual(pb.main(), code)
+                self.assertEqual("177 planned issues" in out.getvalue(), code == 0)
+        source = (SCRIPTS / "plan_backlog.py").read_text(encoding="utf8")
+        for word in ("urllib", "issueCreate", "issueUpdate", "LINEAR_API_KEY"):
+            self.assertNotIn(word, source)
 
 
 if __name__ == "__main__":

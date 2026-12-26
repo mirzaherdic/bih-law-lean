@@ -11,6 +11,9 @@ the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the block
 
 ## Procedure: sources and ingest
 
+An act ingested for a core gap is registered in the same PR: add its folder (`fbih/zakon-o-…`) to the gap's `acts` in
+`scripts/backlog/tier1.json`, or its follow-ups are refused (`documentation/tier1-queue.md`).
+
 Fetch from official sites only (gazettes, parliaments, governments). Write reusable fetchers in `scripts/corpus/`
 (Python 3 standard library, or `pip install --user` a small dependency and list it in
 `scripts/corpus/requirements.txt`). Put text in `corpus/` as `corpus/README.md` says and add the act's row to

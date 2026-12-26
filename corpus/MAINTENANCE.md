@@ -1,6 +1,6 @@
 # Amendment checks
 
-Phase 6 of `docs/roadmap.md`: each maintenance round checks every act in `INDEX.md` for amendments
+Phase 6 of `docs/roadmap.md` (paused by MH-2298: a round runs only when the owner files it): each maintenance round checks every act in `INDEX.md` for amendments
 published after the version read, and records here what it read, what it found and what it could
 not check. Newest round first. An amendment in force means: re-ingest the act, re-extract its
 norms, re-check the findings that cite it. `meta.json` notes are rewritten when an act is fetched

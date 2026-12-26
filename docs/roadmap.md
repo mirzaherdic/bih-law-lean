@@ -1,7 +1,7 @@
 # Roadmap and queue
 
 The project runs unattended: the agent runner works one Linear issue at a time (team MH,
-label `BiH-Law`, state Todo), and every session leaves the next issue(s) behind. This file
+label `BiH-Law`, state Todo) until the Tier 1 queue is empty ("The bounded queue"), then stops. This file
 is the plan those sessions follow.
 
 ## Legal orders in scope
@@ -15,6 +15,9 @@ is the plan those sessions follow.
 | `canton:<name>` | The ten FBiH cantons | Cantonal assemblies |
 
 ## Phases
+
+The phases describe how a stage is done. Since MH-2298 they apply only to Tier 1 ("The bounded queue"): no new domain or
+canton sweep and no maintenance round starts from this list.
 
 1. **Bootstrap.** Toolchain builds on the runner and in CI; the demo proves.
 2. **Sources.** `corpus/SOURCES.md` lists, per legal order, where official texts can be
@@ -47,57 +50,53 @@ is the plan those sessions follow.
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
    extraction and the same applicable-analysis record for each candidate search.
-6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-ingest them; run
+6. **Maintenance.** Paused (MH-2298): a round runs only when the owner files it. Check the gazettes for amendments to ingested acts; re-ingest them; run
    `python3 scripts/maintenance/delta.py` on the round (`docs/method/maintenance.md`, "Maintenance: amendments": validated edits,
    affected provisions, dates with evidence or explicitly unknown, pre/post lint, findings and ledger entries to
    recheck, window overlaps) and commit its one consolidated report; re-run only the affected candidates and ledger
    entries; mark findings an amendment resolved as `rejected` ("resolved by …"). No issue per act or amendment.
 
-## Keeping the queue alive
+## The bounded queue
 
-The whole plan above is filed in Linear by `scripts/plan_backlog.py` (in plan order, each domain's
-stages blocking each other), so the runner always has work and runs domain by domain. The last
-planned issue, "Plan: review coverage and file the next backlog", extends the plan, so the queue
-never runs dry.
+Owner's decision, 26 December 2026 (MH-2298): **only Tier 1, through v1.0; then the project pauses.** The queue is
+meant to drain. An empty queue is the intended end, not a fault: no session refills it, and there is no Tier 2 or
+Tier 3 fallback, monthly reseeding or next planning cycle. What is already ingested and found stays as it is.
 
-Priority policy (owner decision, MH-727): breadth and scope discovery run before certification.
-Both filing paths take an issue's priority from its title (`scripts/backlog/queue_policy.py`, with
-tests), so future planning runs follow it too:
+**Tier 1**: constitutions and fundamental rights; criminal law and procedure; civil procedure and enforcement;
+administrative procedure and disputes; obligations; property; inheritance; family; employment; company registration and
+insolvency; core taxes with VAT and contributions; data protection; discrimination; the essential rules on courts and
+jurisdiction, in all 14 legal orders where they apply. **Not Tier 1**: general sector sweeps, annual budgets, technical
+forms, narrow institutional rules, repetitive collective agreements.
 
-- **P2 (High)**: ingestion, source acquisition and norm extraction, also their follow-up splits
-  ("part 2", "the remaining …") and a missing framework act; and a canton's candidate search
-  ("<canton>: find candidates in …", "Find candidates: USK …").
-- **P3 (Medium)**: every other follow-up filed with `scripts/queue.py add`, certify batches and
-  cross-checks included. A title that names certification work in any clause ("… and certify
-  BIH-…", "…; cross-check …") stays P3.
-- **P4 (Low)**: every other planned issue (domain candidate searches, certify batches, maintenance,
-  the planning issue).
+The scope is a frozen list, `scripts/backlog/tier1.json`: approved core acts, approved core gaps (core acts still to be
+ingested) and the issues approved before the cutover. Only a core gap audit the owner ordered (MH-2299) adds gaps.
+The rule is the same for ingestion, norm extraction, candidate searches, certification and cross-checks.
 
-Name issues so the policy reads them: start ingestion with "Ingest …", extraction with "Extract
-norms: …", source work with "Find and apply …" or "Find the gazette pages …", and a canton's search
-with "<canton>: find candidates in …". Filing never changes an existing issue's priority; the
-owner may raise planned issues still in Todo with `python3 scripts/plan_backlog.py --reprioritize`
-(`--dry-run` first), which never lowers a priority and never touches an issue In Progress.
+An act outside the core is a **dependency** only when a specific core provision or live core finding cannot be decided
+without it: name the core act, the provision and the decision it changes. That a core act refers to it is not enough.
 
-Sessions still file follow-ups with `python3 scripts/queue.py add` (P2 or P3 as above, so they run
-before the rest of the planned backlog):
+A session files a follow-up only when its own work left something in Tier 1 unfinished, with
+`python3 scripts/queue.py add` and a core reference (`documentation/tier1-queue.md`: options, examples, limits):
 
-- the next certify batch when candidates remain;
-- a "Cross-check: BIH-xxxx, …" issue for the findings a certify batch proved (body from
-  `python3 scripts/cross_check_issue.py BIH-xxxx …`), not blocked by anything;
-- the remainder of an issue that was too big for one session;
-- a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
-- a technique a candidate search recorded as `deferred` (`docs/method/candidates.md`, "Applicable analysis in every candidate
-  search"), unless an open issue already takes it (the Lexifina rollout issues take the bulk and retrospective
-  searches: MH-508 to MH-510, and the retrospective sweep's continuations MH-531 to MH-533, which take their work from the
-  coverage ledger `documentation/ledger/outstanding.jsonl` and the checkpoint `documentation/bulk/mh-509/retro/`);
-  never one issue per act or provision.
+- the next certify batch, when candidates that cite a core act remain;
+- one "Cross-check: BIH-xxxx, …" issue for the findings a certify batch proved (body from
+  `python3 scripts/cross_check_issue.py BIH-xxxx …`, unchanged; at most 5), not blocked by anything;
+- the remainder of a core issue that was too big for one session;
+- an indispensable dependency, or a technique a core search recorded as `deferred`; never one issue per provision.
 
 Rules:
 
-- Before adding, check that no planned or open issue already covers it (`python3 scripts/queue.py list`
-  and the planned titles in `python3 scripts/plan_backlog.py --dry-run`).
+- Nothing to file is the normal case. A refusal by `queue.py add` is final: never reword a title, stretch a reference or
+  write to Linear another way to get past it.
+- A lead outside the scope is kept with `python3 scripts/queue.py park`, which files no issue.
+- `add` finds duplicates among open and deferred (Backlog) issues. Never move a Backlog issue to Todo: the owner parked it.
 - Order follow-ups with `--blocked-by` when one needs another's output.
-- Each issue is small enough for one session (about 2 hours). Write its body for a session
-  with no other context: what to do, which files change, when it is done.
-- Record each finished issue in `docs/progress.md` (one line, newest first).
+- Each issue is small enough for one session (about 2 hours). Write its body for a session with no other context: what to
+  do, which files change, when it is done.
+- Record each finished issue in `docs/progress.md` (`python3 scripts/progress.py add`).
+- Priorities come from the title (`scripts/backlog/queue_policy.py`, MH-727): ingestion, source acquisition, norm
+  extraction and a canton's candidate search P2 (High), every other follow-up P3 (Medium).
+- MH-239 is the only final audit. It runs when nothing else is open, and files nothing after it.
+
+The old plan is closed. `python3 scripts/plan_backlog.py --dry-run` prints
+it for inspection; no command files, refreshes or reprioritizes it.

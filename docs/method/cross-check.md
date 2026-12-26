@@ -25,7 +25,8 @@ formalizations made independently** both prove it.
    `lean` (module and theorem) and leaves the finding `candidate`. It then files one
    "Cross-check: BIH-xxxx, BIH-yyyy" issue for the findings it proved (at most 5 per issue), with
    `python3 scripts/cross_check_issue.py BIH-xxxx BIH-yyyy > body.md` and
-   `python3 scripts/queue.py add --title "Cross-check: BIH-xxxx, BIH-yyyy" --body-file body.md`.
+   `python3 scripts/queue.py add --title "Cross-check: BIH-xxxx, BIH-yyyy" --body-file body.md`
+   (the findings must cite a core act and the body stay as printed: `documentation/tier1-queue.md`).
    The body gives each finding's one-sentence claim (its title) and the articles it cites, and
    nothing of the first formalization.
 2. **Cross-check session** (a fresh session, on that issue): sees the articles' text in `corpus/` and

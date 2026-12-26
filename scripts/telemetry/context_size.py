@@ -64,8 +64,8 @@ def routing(skill: str) -> dict[str, tuple[list[str], list[str]]]:
 def measure(before_rev: str):
     before = sum(len(git_show(before_rev, f)) for f in BEFORE_FILES)
     roadmap = (ROOT / "docs/roadmap.md").read_text(encoding="utf8")
-    queue = section(roadmap, "## Keeping the queue alive", None)
-    phases = section(roadmap, "## Phases", "## Keeping the queue alive")
+    queue = section(roadmap, "## The bounded queue", None)
+    phases = section(roadmap, "## Phases", "## The bounded queue")
     skill = (ROOT / SKILL).read_text(encoding="utf8")
     core_files = ["CLAUDE.md", SKILL, "docs/method.md", "documentation/agent-guidance/README.md"]
     core = sum(len((ROOT / f).read_text(encoding="utf8")) for f in core_files) + len(queue)
