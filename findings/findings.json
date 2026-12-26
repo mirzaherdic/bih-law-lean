@@ -171791,7 +171791,7 @@
         "quote": "Suci Županijskog i općinskih sudova bit će u službi do dobi od 70 godina"
       }
     ],
-    "explanation": "As BIH-1562 and BIH-1818. The Assembly is told to lay down the conditions of judicial service in a law of the canton, while the federal Constitution has them laid down by a law of the Federation. Witness: the Assembly adopts such a law. Recorded as competence: each legislature can adopt its law, so the texts exclude each other only if the subject is reserved to one. The age of 70 is the same as in the state law on the Council (čl. 90), so the numbers do not collide; for the retirement age of municipal judges čl. VI.7 says only 'zakonom'. No law of the canton on judges is in the corpus. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "Reviewed in MH-2265: stays a question of competence (candidate only, never certified), as its twins BIH-1562 (MH-1083) and BIH-1818 (MH-1333). Why the kind is not changed: the two duties fall on two legislatures, and each can adopt its law, also with the same content; they exclude each other only if the federal article reserves the matter to the Federation, and a duty conflict that says so would assume the answer. The founding of a court (BIH-3267) differs: it happens once, by one law. As BIH-1562 and BIH-1818. The Assembly is told to lay down the conditions of judicial service in a law of the canton, while the federal Constitution has them laid down by a law of the Federation. Witness: the Assembly adopts such a law. Recorded as competence: each legislature can adopt its law, so the texts exclude each other only if the subject is reserved to one. The age of 70 is the same as in the state law on the Council (čl. 90), so the numbers do not collide; for the retirement age of municipal judges čl. VI.7 says only 'zakonom'. No law of the canton on judges is in the corpus. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
     "found_at": "2026-12-26"
   },
@@ -172095,14 +172095,14 @@
         "quote": "svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu."
       }
     ],
-    "explanation": "As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "Reviewed in MH-2265 together with BIH-3276 (Posavina canton): stays a question of competence (candidate only, never certified), as BIH-1862. Why the kind is not changed: čl. 41 tač. d makes the Government responsible for a supervision and gives nobody an order to follow it, while čl. 45 st. 3 of the federal law binds the bodies that take part in the investigation to the prosecutor's requests. The police can obey every request of the prosecutor while the Government supervises, so the texts exclude each other only if one supervision is read as exclusive, or if the Government gives a contrary order that no provision read here empowers it to give. Not rejected: the canton's words reach the prosecution itself, a function the federal law gives to the prosecutor. As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
     "found_at": "2026-12-26"
   },
   {
     "id": "BIH-3267",
     "title": "Founding of the cantonal and municipal courts in Kanton 10: by a law of the canton (Constitution of the canton čl. 48, 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 10)",
-    "kind": "competence",
+    "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
     "severity": "medium",
@@ -172142,11 +172142,24 @@
         "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
         "article": "čl. 48",
         "quote": "Županijski sudovi osnivaju se zakonom Županije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 25 tač. 10",
+        "quote": "Kantonalni sud u Livnu za područje Kantona 10."
       }
     ],
-    "explanation": "As BIH-3024 (Srednjobosanski kanton), here for the cantonal court too. Which legislature founds a court, say a municipal one in Tomislavgrad. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (the cantonal court in Livno in čl. 25). The FBiH Constitution does not choose for municipal courts: čl. VI.7 tač. 2 has them founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-3024 (Srednjobosanski kanton), here for the cantonal court too (theorem conflict_cantonal). Which legislature founds a court, say the municipal one in Tomislavgrad, which čl. 22 st. 11 of the federal law has begin its work once the conditions for it are met. The canton's Constitution leaves the founding of municipal courts (čl. 70 st. 1) and of the cantonal court (čl. 48) to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (municipal courts in Livno and Tomislavgrad, čl. 22 st. 10; the cantonal court in Livno, čl. 25). The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', and čl. V.11 tač. 1 does not say who founds the cantonal ones. Restated from competence to duty_conflict and proved once in MH-2265 (BihLaw.Findings.Bih3267.conflict), as BIH-3024 in MH-2102. Why: neither text speaks of a general power to regulate courts; each says by which law a court comes into being. A court is founded once, by one act: founded by the federal law ('ovim Zakonom') it is not founded by a law of the canton, and the reverse. The reading not taken: if one court could be founded by both laws together, nothing would collide (no_collision_if_joint). The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions, so neither clause is an exception or settles the pair. The finding does not say which legislature is competent under the federal Constitution. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3267",
+      "theorem": "BihLaw.Findings.Bih3267.conflict"
+    }
   },
   {
     "id": "BIH-3268",
@@ -172402,11 +172415,41 @@
         "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
         "article": "Amandman CXVI",
         "quote": "U članu IV.A.17a tekst iza riječi: “sistem javnog informisanja”, a koji glasi: “i druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa, ukoliko tako smatra 2/3 jednog od klubova delegata konstitutivnih naroda u Domu naroda”, briše se."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 54c st. 3",
+        "quote": "Ako sud odluči da se radi o vitalnom interesu, zakon, propis ili akt se smatra neusvojenim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7b st. 5",
+        "quote": "U slučaju da Ustavni sud odluči da se ne radi o vitalnom interesu, zakon, propis ili akt se smatra usvojenim/usvaja se prostom većinom glasova."
       }
     ],
-    "explanation": "The twin of BIH-3019 (Srednjobosanski kanton). Addressee: the Assembly deciding with which majority a proposal passes. Witness: a law of the canton on communal services that touches none of the named interests; two thirds of one people's club declare it a vital interest. Under čl. 54a the question is thereby on the list; under the federal list as it reads since 79/22 it cannot be. The canton's list was written by the amendments of 2021 (18/21), when the federal list still had the clause, and the consolidated text of 15/23 keeps it. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the reference 'član IV.5.17.a' is read as one to čl. IV.A.17a as it stands today; (2) čl. V.7a tač. 4 and V.7b let a club declare that a question is one of the list, which presupposes the list; (3) stricter protection could be seen as an addition, but čl. V.7a tač. 1 says 'identična'. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-3019 (Srednjobosanski kanton), with the same question and the same answer. Addressee: the Constitutional Court of the Federation, which decides finally whether an act of the Assembly concerns a vital interest, and the Assembly, which must then treat the act as adopted or not. Witness: a cantonal law on communal services has the majority of all deputies; two thirds of one people's club declare it a vital interest and the club votes against; the Court finds that it touches none of the eight named interests. Under čl. 54a the club's view itself puts the question on the list, so the law fails (čl. 54c st. 3); under the federal list as it reads since 79/22 it is not on it, and the law is adopted (čl. V.7b st. 5). NOT AT THE VOTE: the candidate placed the clash at the vote in the Assembly, but čl. V.7b st. 1 asks a majority in every club once two thirds of a club 'odluči' that an act concerns a vital interest, in the same words as čl. 54c st. 1 (theorem same_vote). The texts part only at the final decision. THE READING IT RESTS ON: 'identična je listi sadržanoj u članu IV.5.17.a. ovog ustava' follows čl. IV.A.17a as amended. The reference is to an article of the same Constitution, in the present tense and without a date; where that Constitution fixed a text it said so (čl. IV.A.18 tač. 1: interests 'definisana u Amandmanu XXXVII'); and a list kept as it was in 2002 would not be identical to the one the article holds. This is an inference: Amendment CXVI does not mention the cantons and speaks of the House of Peoples only. Read as fixed at the text of 2002, the lists are the same and nothing collides (no_conflict_if_fixed). Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply (federal_prevails) but does not remove the collision. Other doubts: (1) čl. V.7b st. 2 has the Court decide whether an act concerns 'vitalni interes' without naming the list; it is read with čl. V.7a tač. 1, the only definition for the cantons; (2) the Court may in practice weigh the interest for itself also under čl. 54a; the words 'ukoliko tako smatra' leave it nothing to weigh; (3) stricter protection in the canton is no permitted addition, as tač. 1 says 'identična'. The eight named interests are taken as the same in both lists, although the federal words add 'adekvatno' (representation) and 'jednaka' (rights in decision making). The canton's list was written by the amendments of 2021 (18/21), when the federal list still had the clause, and the consolidated text of 15/23 keeps it. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2265.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3272",
+      "theorem": "BihLaw.Findings.Bih3272.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "odnosi li se dati zakon, propis ili akt na vitalni interes konstitutivnog naroda",
+        "article": "čl. 54c st. 2",
+        "decided_by": "the Constitutional Court of the Federation of BiH",
+        "why": "whether an act touches an interest as wide as 'identitet jednog konstitutivnog naroda' is weighed in each case; the theorem assumes that it touches none of the eight named ones"
+      }
+    ]
   },
   {
     "id": "BIH-3273",
@@ -172611,14 +172654,14 @@
         "quote": "svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu."
       }
     ],
-    "explanation": "As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "Reviewed in MH-2265 together with BIH-3266 (Kanton 10): stays a question of competence (candidate only, never certified), as BIH-1862. Why the kind is not changed: čl. 41 tač. d makes the Government responsible for a supervision and gives nobody an order to follow it, while čl. 45 st. 3 of the federal law binds the bodies that take part in the investigation to the prosecutor's requests. The police can obey every request of the prosecutor while the Government supervises, so the texts exclude each other only if one supervision is read as exclusive, or if the Government gives a contrary order that no provision read here empowers it to give. Not rejected: the canton's words reach the prosecution itself, a function the federal law gives to the prosecutor. As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
     "found_at": "2026-12-26"
   },
   {
     "id": "BIH-3277",
     "title": "Founding of the municipal courts in the Posavina canton: by a law of the canton (Constitution of the canton čl. 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 2)",
-    "kind": "competence",
+    "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
     "severity": "medium",
@@ -172651,9 +172694,13 @@
         "quote": "Općinski sud u Posavskom kantonu je Općinski sud u Orašju za područje općina Orašje, Domaljevac-Šamac i Odžak."
       }
     ],
-    "explanation": "As BIH-3024 (Srednjobosanski kanton). Which legislature founds a municipal court, say one in Odžak. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and gives this canton one municipal court. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-3024 (Srednjobosanski kanton) and BIH-3267 (Kanton 10). Which legislature founds a municipal court, say one in Odžak, which the federal law now puts under the court in Orašje. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and gives this canton one municipal court. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The cantonal court is no part of the finding: čl. 48 of the canton's Constitution has courts founded 'zakonom', without saying whose, which the federal law satisfies. Restated from competence to duty_conflict and proved once in MH-2265 (BihLaw.Findings.Bih3277.conflict), as BIH-3024 in MH-2102. Why: neither text speaks of a general power to regulate courts; each says by which law a court comes into being. A court is founded once, by one act: founded by the federal law ('ovim Zakonom') it is not founded by a law of the canton, and the reverse. The reading not taken: if one court could be founded by both laws together, nothing would collide (no_collision_if_joint). The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions, so neither clause is an exception or settles the pair. The finding does not say which legislature is competent under the federal Constitution. No law of the canton that founds a court is in the corpus. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3277",
+      "theorem": "BihLaw.Findings.Bih3277.conflict"
+    }
   },
   {
     "id": "BIH-3278",

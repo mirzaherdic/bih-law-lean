@@ -1,7 +1,7 @@
 {
   "id": "BIH-3267",
   "title": "Founding of the cantonal and municipal courts in Kanton 10: by a law of the canton (Constitution of the canton čl. 48, 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 10)",
-  "kind": "competence",
+  "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -41,9 +41,22 @@
       "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
       "article": "čl. 48",
       "quote": "Županijski sudovi osnivaju se zakonom Županije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 25 tač. 10",
+      "quote": "Kantonalni sud u Livnu za područje Kantona 10."
     }
   ],
-  "explanation": "As BIH-3024 (Srednjobosanski kanton), here for the cantonal court too. Which legislature founds a court, say a municipal one in Tomislavgrad. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (the cantonal court in Livno in čl. 25). The FBiH Constitution does not choose for municipal courts: čl. VI.7 tač. 2 has them founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "explanation": "The twin of BIH-3024 (Srednjobosanski kanton), here for the cantonal court too (theorem conflict_cantonal). Which legislature founds a court, say the municipal one in Tomislavgrad, which čl. 22 st. 11 of the federal law has begin its work once the conditions for it are met. The canton's Constitution leaves the founding of municipal courts (čl. 70 st. 1) and of the cantonal court (čl. 48) to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (municipal courts in Livno and Tomislavgrad, čl. 22 st. 10; the cantonal court in Livno, čl. 25). The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', and čl. V.11 tač. 1 does not say who founds the cantonal ones. Restated from competence to duty_conflict and proved once in MH-2265 (BihLaw.Findings.Bih3267.conflict), as BIH-3024 in MH-2102. Why: neither text speaks of a general power to regulate courts; each says by which law a court comes into being. A court is founded once, by one act: founded by the federal law ('ovim Zakonom') it is not founded by a law of the canton, and the reverse. The reading not taken: if one court could be founded by both laws together, nothing would collide (no_collision_if_joint). The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions, so neither clause is an exception or settles the pair. The finding does not say which legislature is competent under the federal Constitution. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
   "found_in": "MH-2254",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3267",
+    "theorem": "BihLaw.Findings.Bih3267.conflict"
+  }
 }
