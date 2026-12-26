@@ -75,7 +75,7 @@ the Sarajevo candidates BIH-1543, 1544 and 1546 have no twin here. The clause do
 
 - **BIH-2409** (MH-1485; certify batch MH-1819): KU čl. 24 a, 27 st. 2 and 28 st. 1 tie pay to the officer's own rank and say nothing of a post of a higher rank. Coefficients now in `corpus/`: viši inspektor 4,30, inspektor 4,00.
 - BIH-1759, BIH-2049: notes added.
-- **Sarajevo**: KU of Kanton Sarajevo čl. 26 st. 3–4 has the same 70% floor against federal čl. 33 st. 1 and no finding names it (MH-1053 compared it with čl. 6 only). For the certify issue MH-1826.
+- **Sarajevo**: KU of Kanton Sarajevo čl. 26 st. 3–4 has the same 70% floor against federal čl. 33 st. 1 and no finding names it (MH-1053 compared it with čl. 6 only). Added in MH-1826 as **BIH-3281**.
 
 ## Not found, not ingested
 
@@ -86,4 +86,5 @@ the Sarajevo candidates BIH-1543, 1544 and 1546 have no twin here. The clause do
 | Agreements on the base: 15/24 (385 KM), 2025 (385 KM), 31/25 (423,50 KM for 2026), 21/26 (450 KM from 1. 8. 2026) | found, not ingested: MH-1827 |
 | An annex to KU | a negotiating team was appointed in 30/25; none published to 28/26 |
 
-Certify batch: MH-1826.
+Certify batch: MH-1826. BIH-2414 and 2416 proved; BIH-2412, 2413 and 2415 proved on open terms (whether the federal cap and čl. 31 reach an agreement; whether ZPS čl. 97 st. 2 reaches
+the end of employment). So 'settles KU against ZPS' above holds for the size of a right, and is open for the grounds of a surplus and of the end of employment.

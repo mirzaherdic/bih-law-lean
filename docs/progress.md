@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1826 · USK police collective agreement (13/24): BIH-2414 and 2416 proved; BIH-2412, 2413 and 2415 proved on open terms; reading of čl. 97 st. 2 of the USK police law left open (BIH-1759 noted); new candidate BIH-3281 (Kanton Sarajevo, 70% floor vs federal 90% cap)
 - 2026-12-26 · MH-2247 · Norms of the state decision implementing the customs policy law (13/19), čl. 184 to 226, 447 to 468 and 491 to 496: 339 norms, every paragraph and list item; leads for MH-2251 in the notes
 - 2026-12-26 · MH-1828 · BIH-2085, BIH-2086, BIH-2087 cross-checked and certified: building-land fees that three cantons let municipalities spend on environmental protection, against the closed list of the FBiH law on building land (čl. 63 st. 3)
 - 2026-12-26 · MH-1823 · Certify batch of MH-1489: BIH-2417 (a period first vs a temporary ban at once) and BIH-2418 (institution's small economic activity without court entry) both rejected with theorems (not_genuine): one decision can honour both; the inspection law's ban needs a breach of a regulation, which the decree's čl. 11 removes. No cross-check to file.

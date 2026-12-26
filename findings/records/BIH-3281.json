@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3281",
+  "title": "Basic salary of a low-ranked Kanton Sarajevo police officer when the federal salary for the same post is below 7/9 of the average net salary: never below 70% of the average net salary (KS Kolektivni ugovor 13/26 čl. 26 st. 3–4) vs never above 90% of the federal salary for such a post (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 33 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 26 st. 3",
+      "quote": "Osnovna plata ne može biti manja od 70% od prosječne neto plate isplaćene u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "article": "čl. 33 st. 1",
+      "quote": "osnovna plaća za ista ili slična radna mjesta u kantonu ne može prijeći 90% od plaće za takva radna mjesta na federalnom nivou"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 26 st. 4",
+      "quote": "U slučaju da množenjem utvrđene osnovice i pripadajućeg koeficijenta osnovna plata iznosi manje od 70% od prosječne plate, policijskom službeniku će se isplatiti plata u navedenom postotku."
+    }
+  ],
+  "explanation": "Found in MH-1826 (noted in MH-1817); the Kanton Sarajevo twin of BIH-2412 (Unsko-sanski kanton) and, with the floor in a law, of BIH-1270, 1311, 1433 and 1490. The federal law binds the canton through čl. 1 and 31 to 35. Addressee: the canton, whose Government is the employer and pays the basic salary. The agreement (applied 1. 1. 2026 to 31. 12. 2027, čl. 81) forbids a basic salary below 70% of the average net salary in the Federation (A) and orders that amount paid; federal čl. 33 st. 1 forbids a basic salary above 90% of the federal salary (F) for the same or a similar post. Both cannot be met when F is below 7/9 of A. Witness: A = 1.000 KM, a policajac (coefficient 2,70), federal base 250 KM: the product of 675 KM is raised by federal čl. 6 st. 3–4 to F = 700 KM, the cap is 630 KM, the agreement orders 700 KM. Priority: two legal orders, neither text mentions the other; the agreement's own clause for the most favourable right (čl. 3 st. 3) stands in the lower act. The Sarajevo laws set no such floor (BIH-1411), so the agreement alone brings the clash about. Doubts: (1) the cap may bind only the canton's own regulation on coefficients, and an agreement may not be one (the open term of BIH-2412, 'svojim propisom'); (2) federal čl. 31 st. 1 with čl. 6 asks the canton for the same floor, so the clash starts inside the federal law (BIH-1742); (3) the case did not arise in 2026 to October by the figures of MH-1836 in BIH-2412 (federal base 540 KM, average at most 1.757 KM: cap 1.312,20 KM, floor 1.229,90 KM), which do not depend on the canton; the finding is a conditional one.",
+  "explanation_bs": "Kolektivni ugovor policije KS (čl. 26. st. 3. i 4.) zabranjuje osnovnu platu ispod 70% prosječne neto plate u Federaciji, a federalni zakon (čl. 33. st. 1.) zabranjuje osnovnu platu u kantonu iznad 90% federalne plaće za isto radno mjesto. Kada je federalna plaća niža od 7/9 prosječne neto plate, oba zahtjeva se ne mogu ispuniti. Otvoreno je da li gornja granica obavezuje i kolektivni ugovor.",
+  "found_in": "MH-1826",
+  "found_at": "2026-12-26"
+}

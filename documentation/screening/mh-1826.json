@@ -1,0 +1,129 @@
+{
+ "issue": "MH-1826",
+ "kind": "sweep",
+ "title": "Certify MH-1826: the floor of the basic salary in the Kanton Sarajevo police agreement (čl. 26 st. 3–4) read against the federal cap (čl. 33 st. 1), one known pair; the rest of the acts not searched here",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+   "fingerprint": "3b4fa28b0f59d952386cba9fac768edcd8b39bce10e991b046a95f1006ce1ab0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "The pair noted in MH-1817: a floor of 70% of the average net salary against a cap of 90% of the federal salary. Only these provisions were read here; the other records of these acts cover the rest.",
+    "findings": [
+     "BIH-3281"
+    ],
+    "related": [
+     "BIH-1270",
+     "BIH-1411",
+     "BIH-1742",
+     "BIH-2412"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "No classes that sort cases: two limits on one amount, compared by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "The limits are shares of two different measures (the average net salary, the federal salary), not constant thresholds, so no grid takes them; compared by hand (BIH-3281)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "Each condition read: a product below 70% of the average occurs (figures in BIH-2412), and the cap applies to every post with a federal counterpart; none can never hold. Only these provisions were read here; the other records of these acts cover the rest."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "Read one by one, each limit can be met by a choice of base and coefficient; that both cannot be met together in some months is the conflict BIH-3281. Only these provisions were read here; the other records of these acts cover the rest."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "These provisions define no term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "Read for a basic salary without a rule: st. 4 says what is paid where the product is below the floor, st. 5 of the agreement and of čl. 6 cover part-time work; none found. Only these provisions were read here; the other records of these acts cover the rest."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "The agreement applies from 1. 1. 2026 to 31. 12. 2027 (čl. 81) and the federal law has been in force since 2010, so both govern in that time. Only these provisions were read here; the other records of these acts cover the rest."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4",
+     "FBiH police pay law 45/10 čl. 6 st. 3–4, 7, 31, 33 st. 1"
+    ],
+    "note": "Two limits on one amount, no several duties on parts of one whole."
+   }
+  ]
+ }
+}
