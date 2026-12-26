@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2221 · Norms of four RS decrees on state aid: services of general economic interest (108) and de minimis aid (93) of 111/20, notification 105/13 (30), yearly report 54/14 (70); 301 norms, nothing unread; leads in corpus/notes/rs.md for MH-2224
 - 2026-12-26 · MH-1821 · Cross-check of BIH-2056, 2057, 2058 and 2061 (FBiH rulebook on specialisations 75/20): all four certified by second, blind formalizations; reservation on čl. 1 of 99/21 kept
 - 2026-12-26 · MH-2203 · State Zakon o carinskim prekršajima BiH (28/22) ingested: 46 articles, 212 norms; linter no longer reads '(čl. 48. i 202, u vezi s članom 3. ZCPBiH)' as this act; candidate search and the customs policy law 58/15 filed
 - 2026-12-26 · MH-1820 · BIH-2051, BIH-2054, BIH-2055 cross-checked and certified (Kanton Posavski and Kanton 10 against the FBiH health care law: the plan specialisations are approved on; training at faculties). The second modules were built blind, but committed just after the first were opened (a failed commit); recorded in each explanation.

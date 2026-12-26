@@ -156,3 +156,12 @@ Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-
 - Structure of P, S and M: paragraphs '(1)', items '1)', sub-items '1.' ('подтачка') and, in P čl. 15 st. 1, dashes. N čl. 9 st. 1 has items 'а)', 'б)', 'в)'. Forms are the entries `Prilog 1` (N) and `Prilog 1` to `Prilog 3` (M).
 - N and R were written under 10/12 before 39/20 amended the state law; P, S and M cite both.
 - **Leads** (seen at ingest, not searched): S čl. 9 (approval of compensation goes through the Ministry within 30 days) next to N čl. 9 st. 1; P čl. 2 (sizes of undertakings) next to the RS law on small and medium enterprises, which is not in `corpus/rs`; R čl. 3 st. 3 (data by 15 May) next to S čl. 9 st. 7 and čl. 18 st. 1 (by 30 April); M čl. 7 st. 1 (200.000 euro) next to S čl. 13 st. 1 (500.000 euro) and the later FBiH and state de minimis rules (22/25, 70/26).
+- **Norms (MH-2221)**: S 108, M 93, N 30, R 70, every paragraph and item linked; P is MH-2222. Read as printed: M čl. 9 st. 3 says 'из става 2. ове уредбе' for the paragraph of the same article; S čl. 8 st. 2 says 'износ накнаде' where the 10% can only
+  mean the excess; the columns of M Prilog 3 are numbered 1 to 9, 11, 12.
+- **More leads from the extraction (MH-2221), not searched**:
+  - S čl. 10 st. 1 wants items 1) to 5) met cumulatively, but item 4) (chosen by procurement) and item 5) (not chosen by procurement) exclude each other;
+  - S čl. 18 st. 1 (de minimis data by 30 April) next to M čl. 14 st. 2 (15 days from the grant); S čl. 18 st. 3 (20 days to answer the Council) next to M čl. 15 (30 days);
+  - S čl. 14 st. 1 tač. 4 (no de minimis aid to road carriers of goods) next to M čl. 7 st. 2 (100.000 euro), each for its own aid; S čl. 16 st. 3 next to M čl. 16 st. 2 on cumulation;
+  - N čl. 2 st. 1 and R čl. 2 st. 1 (grantors are bodies and public enterprises) next to S čl. 3 st. 3, M čl. 4 st. 1 and the state law čl. 3 st. 2 (every legal person that grants aid);
+  - N čl. 9 st. 1 lists no decision refusing aid; its 30 days have no starting point, S čl. 9 st. 2 counts them from receipt; N čl. 4 st. 1 sends the applicant to the form of the Council of Ministers' decision 64/13;
+  - M čl. 13 st. 1 asks for a statement on de minimis aid, its form (Prilog 1) also for other state aid; M čl. 11 tač. 7 prints 'или' only between sub-items 3. and 4.
