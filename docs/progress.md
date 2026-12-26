@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1969 · Cross-check: BIH-2254 (FBiH Krivični zakon čl. 393 st. 2 vs čl. 397 st. 1) certified; the blind second formalization proves the same conflict
 - 2026-12-26 · MH-1963 · Cross-check: BIH-2242, 2243, 2245, 2246 certified (FBiH Krivični zakon, two penalty bands for one act); BIH-2246 limited to debtors who can go bankrupt (Zakon o stečaju čl. 4)
 - 2026-12-26 · MH-1965 · Cross-check of BIH-2247 (harmful contract vs abuse of trust) and BIH-2248 (another's firm name on goods vs deceiving buyers), FBiH Krivični zakon: both proved a second time and certified; the doubt on concurrence stays in the explanations
 - 2026-12-26 · MH-1961 · Cross-check of BIH-2231, 2232, 2233 and 2235 (FBiH Krivični zakon: personal data, provoked injury and killing of a family member, refused language): all four certified
