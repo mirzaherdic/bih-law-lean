@@ -179,6 +179,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Programme of basic and additional training of foster carers for 2026 (MH-1573) | `notes/fbih--social-protection.md` |
 | Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868) | `notes/fbih--social-protection.md` |
 | FBiH decrees on state aid (MH-2206) | `notes/fbih--state-aid.md` |
+| Decree on the purpose, criteria and conditions of state aid: norms (MH-2252) | `notes/fbih--state-aid.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

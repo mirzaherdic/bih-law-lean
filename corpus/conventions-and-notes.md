@@ -221,6 +221,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State aid decrees of Republika Srpska (MH-2221, services of general economic interest and de minimis aid 111/20, notification 105/13, yearly report 54/14; Serbian in Cyrillic, 54/14 Bosnian) | `conventions/public-finance.md` |
 | State aid bylaws of the state and the Federation (MH-2219, state decision on notices 64/13 and rules of procedure of the Council 4/17; FBiH decrees 104/13, 41/15, 27/18 on services, 22/25; Bosnian) | `conventions/public-finance.md` |
 | State aid decrees of the entities (MH-2222, the RS Uredba o namjeni, kriterijumima i uslovima za dodjelu državne pomoći 111/20; Cyrillic) | `conventions/public-finance.md` |
+| State aid decree of the Federation on the same subject (MH-2252, 27/18; Bosnian, items a) | `conventions/public-finance.md` |
 | State decision on de minimis aid (MH-2228, 70/26; Bosnian; the FBiH decree 22/25 follows the same EU regulation) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
