@@ -4,14 +4,14 @@
   python3 scripts/corpus/state_customs_policy_norms.py
 
 The norms are written by hand, after reading each article, in state_customs_policy_norms_<from>_<to>.txt, one file per part of
-the law (MH-2232: čl. 1 to 70); the script reads every such file, so another part only adds its own. The first line is
+the law (MH-2232: čl. 1 to 70, MH-2233: čl. 71 to 181); the script reads every such file, so another part only adds its own. The first line is
 '# issue: MH-…'. Then one line per norm:
 cite | modality | addressee | action | conditions ("; ") | values ("; ") | quote | further refs ("; "). In `cite` a number after the
 article is its paragraph and a letter its item: '16.4.a' is čl. 16 st. 4 tač. a, '4.aa' item aa) of čl. 4
 (on the article, '(item aa)' in the action: two-letter items have no `tač.` form). A quote left out is the
 whole provision with its list, '^' its first line, 'a...b' runs from the words a to the words b, 'a' alone to the end of its
 line, and ' // ' joins two such pieces. The condition '~' is 'the text names no actor (passive)'. The script expands the
-addressee codes, adds the articles the quote cites, and writes a `covered` record for a norm marked '*', whose action or
+addressee codes, adds the articles the quote cites (further refs that open with '=' stand instead of them), and writes a `covered` record for a norm marked '*', whose action or
 conditions name every item of the list. While an article has no file, meta.json carries `norms_partial`; with the last part
 the script removes it. Run it again after a rebuild of the text: it overwrites both files. Python 3 standard library.
 """
@@ -42,6 +42,9 @@ WHO = {
     "IN": "person who brought the goods in or took over responsibility for their transport (lice koje je unijelo robu ili preuzelo odgovornost za prijevoz)",
     "HG": "holder of the goods (imalac robe)",
     "ENT": "person entitled to assign a customs-approved treatment to the goods (lice ovlašteno da robi odredi carinski odobreno postupanje)",
+    "HA": "holder of the authorisation (imalac odobrenja)", "HP": "holder of the procedure (korisnik postupka)",
+    "PR": "principal (glavni obveznik)", "CD": "customs office of destination (odredišni carinski ured)",
+    "WK": "customs warehouse keeper (držalac carinskog skladišta)", "WU": "user of the customs warehouse (korisnik carinskog skladišta)",
 }
 NUMBERS = r"\(?\d+\.?\)?(?:(?:,| i| ili| do| ili od| i od)? \(?\d+\.?\)?)*"
 LETTERS = r"[a-z]{1,2}\)(?:(?:,| i| ili| do) [a-z]{1,2}\))*"
@@ -124,6 +127,8 @@ def read(path: Path, acts: dict) -> tuple[list, list]:
             k, _, v = pair.partition("=")
             val[k] = int(v) if re.fullmatch(r"\d+", v) else v
         refs = [r for r in refs_of(quote, number, st) if r != key]
+        if more.startswith("="):
+            refs, more = [], more[1:]
         refs += [r for r in (x.strip() for x in more.split(";")) if r and r not in refs]
         for a in addressee.split(";"):
             if re.fullmatch(r"[A-Z]+", a.strip()) and a.strip() not in WHO:

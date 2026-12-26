@@ -22,8 +22,8 @@ Act: `state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-u
 
 Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
 
-- **Norms**: čl. 1–70 (MH-2232), every paragraph and list item, written by hand in `scripts/corpus/state_customs_policy_norms_1_70.txt`; čl. 71–181 and 182–279 are left to MH-2233 and MH-2234, which add a file
-  `state_customs_policy_norms_<from>_<to>.txt` each: `scripts/corpus/state_customs_policy_norms.py` reads all of them and keeps `norms_partial`. Conventions: `corpus/conventions/tax.md`.
+- **Norms**: čl. 1–70 (MH-2232) and čl. 71–181 (MH-2233, 346 norms), every paragraph and list item, written by hand in `scripts/corpus/state_customs_policy_norms_1_70.txt` and `…_71_181.txt`; čl. 182–279 are left to
+  MH-2234, which adds a file `state_customs_policy_norms_182_279.txt`: `scripts/corpus/state_customs_policy_norms.py` reads all of them and keeps `norms_partial`. Conventions: `corpus/conventions/tax.md`.
 - **Read with čl. 45–47**: their norms do not repeat that they apply only from the day the information system is set up; until then čl. 51 st. 2 has no application either.
 - **Dates.** In force 29. 7. 2015, applied from 1. 8. 2022; čl. 207 from 25. 4. 2018 (with the decision 24/18); čl. 45–47 and 203–206 from a day not known here (čl. 279; how the days were found: `meta.json`).
   The customs misdemeanours law 28/22 applies from the same 1. 8. 2022.
@@ -33,6 +33,8 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
 - **'Provedbeni propis'** (čl. 4 tač. d) is the Odluka 13/19, 'carinski organ' the Indirect Taxation Authority (tač. f). Čl. 278: this law prevails over other laws on customs-approved treatment and on exemption from import duties.
 - **Terms and references that do not fit in čl. 1–70**, kept as printed: čl. 31 st. 1 also cites čl. 32 st. 3 for the regulation of st. 2; čl. 45 st. 4 ('uvozna prethodna deklaracija') and čl. 47 st. 1 ('prethodna
   deklaracija') use terms čl. 4 does not define, read as the entry summary declaration; čl. 40 st. 4 says 'ove glave' in a law divided into 'poglavlja'.
+- **Terms that do not fit in čl. 71–181**, kept as printed: čl. 98 st. 1 defines the procedures 's odgođenim plaćanjem' and 's ekonomskim dejstvom' for čl. 99–104 only, while čl. 4 tač. n and čl. 140 tač. b use the first too;
+  the terms of čl. 131 st. 2 hold for čl. 131–147, those of čl. 163 st. 3 for čl. 163–177, and čl. 137 and 167 write 'normativ' and 'normativ proizvodnje' for the same thing; 'oklonosti' (čl. 108 st. 8), 'stope carina' (čl. 164 st. 1 tač. b).
 - **Leads, not searched** (seen at ingest, when the act was not read in full):
   - subsidiary law: čl. 9 st. 1 applies the administrative procedure law; the Zakon o postupku indirektnog oporezivanja čl. 1 st. 2 applies itself subsidiarily to customs duties, and cites the earlier customs law (57/04, 12/05);
   - čl. 11 (an appeal does not stay execution) and čl. 9 st. 5 (the authority may extend its own time limit) with the state administrative procedure law;
