@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2222 · Norms of the RS decree on the purpose, criteria and conditions of state aid (111/20) extracted: 140 articles, 1,105 norms, every paragraph and item linked; leads for MH-2224 in corpus/notes/rs.md
 - 2026-12-26 · MH-1813 · State laws on VAT, excise, indirect tax procedure, enforced collection and the indirect taxation system searched within themselves, against each other and against six rulebooks: 28 candidates (BIH-3209 to 3235, 3237), most of them conditions or thresholds a rulebook adds to its law
 - 2026-12-26 · MH-2206 · Seven bylaws on state aid ingested: state 64/13 and 4/17, FBiH 104/13, 41/15, 27/18 (two) and 22/25; BIH-2027 reread against 104/13, still certified.
 - 2026-12-26 · MH-2225 · Srednjobosanski kanton police allowances decree (13/26), police collective agreement (7/25) and its extension (8/26): 369 norms; 14 candidates (BIH-3238 to 3251) against the police pay and officials laws, the canton's Constitution and the FBiH Zakon o radu; norms can cite `Kriterijumi`; certify batches MH-2238, MH-2239, MH-2240

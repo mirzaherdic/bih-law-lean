@@ -219,6 +219,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Yearly laws on the execution of the budget (MH-1836, MH-1842; the Federation and the cantons) | `conventions/public-finance.md` |
 | State aid laws (MH-2205, the state Zakon o sistemu državne pomoći u BiH 10/12, 39/20; Bosnian) | `conventions/public-finance.md` |
 | State aid decrees of Republika Srpska (MH-2221, services of general economic interest and de minimis aid 111/20, notification 105/13, yearly report 54/14; Serbian in Cyrillic, 54/14 Bosnian) | `conventions/public-finance.md` |
+| State aid decrees of the entities (MH-2222, the RS Uredba o namjeni, kriterijumima i uslovima za dodjelu državne pomoći 111/20; Cyrillic) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
 | Social protection laws (MH-1545, the FBiH law on the basics of social protection 36/99) | `conventions/social-protection.md` |

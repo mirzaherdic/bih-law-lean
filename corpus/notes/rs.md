@@ -165,3 +165,18 @@ Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-
   - N čl. 2 st. 1 and R čl. 2 st. 1 (grantors are bodies and public enterprises) next to S čl. 3 st. 3, M čl. 4 st. 1 and the state law čl. 3 st. 2 (every legal person that grants aid);
   - N čl. 9 st. 1 lists no decision refusing aid; its 30 days have no starting point, S čl. 9 st. 2 counts them from receipt; N čl. 4 st. 1 sends the applicant to the form of the Council of Ministers' decision 64/13;
   - M čl. 13 st. 1 asks for a statement on de minimis aid, its form (Prilog 1) also for other state aid; M čl. 11 tač. 7 prints 'или' only between sub-items 3. and 4.
+
+## Decree on the purpose and criteria of state aid: norms (MH-2222)
+
+Act: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (111/20)
+
+- The norms are written in `scripts/corpus/rs_state_aid_norms.txt` and expanded by `rs_state_aid_norms.py`; change them there, never in `norms.jsonl`.
+- Read as printed, said in `conditions` or `action`: '3 mW' of wind capacity (čl. 90 st. 3, 92 st. 1) as 3 MW; 'налог за санацију' after a negative decision (čl. 30 st. 5), where recovery would be expected; 'LPG' for liquefied natural gas (čl. 93 st. 2 tač. 2).
+- **Leads** (seen at extraction, not searched; for MH-2224):
+  - čl. 28 st. 5 bars rescue and restructuring aid to steel undertakings; čl. 103 allows restructuring aid to a steel undertaking in difficulty;
+  - čl. 12 st. 4: the 10% increase needs a development index of 50% to 75%, the 20% one an index below 75%, so the ranges overlap;
+  - čl. 36 st. 2: the Council must approve the simplified restructuring plan within six months of the first instalment, while čl. 36 st. 1 lets the beneficiary submit a plan until the aid ends (up to 18 months, čl. 34 st. 1);
+  - čl. 22 st. 4 asks for one of four conditions for intangible assets, čl. 10 st. 9 for all four;
+  - references: čl. 91 st. 2 to the competition 'из члана 90' (it is in čl. 89; čl. 90 is aid without one), čl. 114 st. 2 to st. 1 tač. 1 for the catchment area (it is in tač. 3);
+  - čl. 89 st. 8 explains negative prices as a production price above the market price;
+  - čl. 28, 34, 36, 38 to 41 and 43 to 45 give the State Aid Council, a state body, powers and duties in an entity decree (compare the state law's list of its powers).
