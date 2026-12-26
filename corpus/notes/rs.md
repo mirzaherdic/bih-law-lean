@@ -285,3 +285,18 @@ Acts: `rs/krivicni-zakonik-republike-srpske`
 - **Stale references, as printed**: čl. 46 st. 4 and 6 (st. 5 for st. 3); čl. 64 st. 5 (čl. 63 st. 1 for čl. 62 st. 1); čl. 147 st. 1 (čl. 144, now stalking, 145 for čl. 145, 146); čl. 297 st. 1
   (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
 - **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
+
+## Zakon o doprinosima (MH-2323)
+
+Acts: `rs/zakon-o-doprinosima`
+
+- **Conventions**: `corpus/conventions/tax.md`, and the FBiH Zakon o doprinosima: who is liable is a `definition` of the `taxpayer (obveznik doprinosa)`, one per item. New addressees:
+  `payer of contributions (uplatilac doprinosa)`, `contribution base (osnovica doprinosa)` with `percent` or `percent_min` of the average gross wage,
+  `contribution rate (stopa doprinosa)` with `rate_percent`. `day_of_month` is a monthly due day. Provisions an amending law wrote say so in `conditions`.
+- **Leads, not searched** (seen at extraction):
+  - Čl. 19 tač. 7 cites 'člana 6. stav 1.'; čl. 6 has one paragraph with nine items, and item 1 (youth cooperatives) is meant. Čl. 14 and 18 cite items of čl. 8 and 3 without the paragraph.
+  - Čl. 16b (132/22) sets a base; čl. 24 st. 1 names it, st. 2 (income not paid) names only čl. 16a.
+  - Čl. 16a: the base is the 'najniža plata'; čl. 10a st. 1 says 'najniža bruto plata', st. 2 both. A person sent to work abroad fits both čl. 3 st. 1 tač. 1 and tač. 13.
+  - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
+  - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
+  - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.

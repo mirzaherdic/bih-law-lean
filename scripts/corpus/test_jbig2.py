@@ -126,6 +126,20 @@ class Decode(unittest.TestCase):
         with self.assertRaises(ValueError):           # a generic region coded with MMR
             jbig2.decode(page + segment(1, 38, struct.pack(">IIIIBB", 8, 2, 0, 0, 0, 1) + bytes(12)))
 
+    def test_generic_region_of_unknown_length(self):
+        """7.2.7: the region ends at FF AC and takes its height from the row count after it (MH-2323)."""
+        page = segment(0, 48, struct.pack(">IIIIBH", 8, 2, 0, 0, 0, 0))
+        head = struct.pack(">IIIIBB", 8, 2, 0, 0, 0, 0) + bytes.fromhex("03fffdff02fefefe")
+        coded = bytes.fromhex("0011223344ffac")
+        known = segment(1, 38, head + coded)
+        unknown = (struct.pack(">IBBBI", 1, 38, 0, 1, 0xFFFFFFFF) + struct.pack(">II", 8, 9) + head[8:] + coded
+                   + struct.pack(">I", 2))
+        end = segment(2, 49, b"")
+        self.assertEqual(list(jbig2.segments(page + unknown + end)), list(jbig2.segments(page + known + end)))
+        self.assertEqual(jbig2.decode(page + unknown + end), jbig2.decode(page + known + end))
+        with self.assertRaises(ValueError):   # any other segment must state its length
+            list(jbig2.segments(page + struct.pack(">IBBBI", 1, 6, 0, 1, 0xFFFFFFFF) + head + coded + bytes(4)))
+
     def test_turn_clockwise(self):
         self.assertEqual([list(r) for r in jbig2.turn([bytearray([1, 0]), bytearray([0, 0])], 90)], [[0, 1], [0, 0]])
         self.assertEqual([list(r) for r in jbig2.turn([bytearray([1, 0]), bytearray([0, 0])], 270)], [[0, 0], [1, 0]])

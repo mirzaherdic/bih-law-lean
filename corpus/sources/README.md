@@ -355,3 +355,4 @@ Every section of the source records in this directory and the files that hold it
 | Juvenile justice law (MH-2315) | `rs--criminal-law` |
 | Administrative disputes (MH-2316) | `rs`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
+| Law on contributions (MH-2323) | `rs--finance` |
