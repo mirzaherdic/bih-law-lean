@@ -107,10 +107,12 @@ def stateNorm : Norm Applicant Outcome := stateRule fun _ => True
 /-- The reading not taken: only sentences passed in BiH. -/
 def stateNormDomestic : Norm Applicant Outcome := stateRule fun p => p ≠ .abroad
 
-/-- Sentenced in Zenica seven years before the application to three and a half years. -/
+/-- Sentenced in Zenica seven years before the application to three and a half years. The permanent residence is older than the sentence: with a sentence
+not yet deleted it would not be approved (state law on foreigners, Zakon o strancima, čl. 88 st. 1 tač. d), while a conviction as such is no ground to cancel it
+(čl. 96 st. 3 leaves out st. 1 tač. m). Corrected in the cross-check (MH-2387); before, the residence began after release. -/
 def witness : Applicant :=
   { sentence := { passedIn := .elsewhereInBiH, intent := true, premeditated := true, months := 42, monthsBeforeApplication := 84 },
-    residenceMonths := 38, spouseGround := false, sharedConditionsFound := true }
+    residenceMonths := 144, spouseGround := false, sharedConditionsFound := true }
 
 /-- The same sentence passed in Vienna. -/
 def witnessAbroad : Applicant := { witness with sentence := { witness.sentence with passedIn := .abroad } }
@@ -128,7 +130,7 @@ theorem collide_of (counts : Place → Prop) (s : Applicant) (hp : s.sentence.pa
   · exact Bool.false_ne_true (hg.symm.trans h)
 
 /-- The witness in words: a foreigner was sentenced in Zenica seven years ago to three and a half years of prison for a robbery planned in advance, served the sentence,
-and has had permanent residence in Banja Luka for a little over three years; everything else is found met. For RL the sentence is no bar, because it was not passed in
+and has had approved permanent residence in Banja Luka for twelve years; everything else is found met. For RL the sentence is no bar, because it was not passed in
 Republika Srpska, and the ministry may grant citizenship. SL excludes the grant: more than three years, within the last eight. -/
 theorem conflict : GenuineConflict rsNorm stateNorm :=
   ⟨witness, collide_of _ witness (fun h => Place.noConfusion h) trivial rfl ⟨by decide, by decide⟩ (by decide) rfl rfl, unsettled _⟩

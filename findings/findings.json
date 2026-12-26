@@ -164823,7 +164823,7 @@
     "title": "Naturalisation at 16 after emancipation: open (Zakon o državljanstvu RS čl. 11 st. 1 tač. a) vs only from 18 (Zakon o državljanstvu BiH čl. 9 st. 1 tač. a)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -164845,20 +164845,51 @@
         "quote": "da je napunio 18 godina starosti"
       }
     ],
-    "explanation": "A Serbian citizen of 17, married to another foreigner with the court's leave and so emancipated (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3), has had permanent residence in Bijeljina for four years and meets the other conditions. The RS law lets the ministry grant citizenship; the state law makes 18 years a condition of every naturalisation and has a decision that does not meet čl. 9 sent back (čl. 32 st. 2). Whoever has the citizenship of Republika Srpska is a citizen of BiH (čl. 2 st. 1), so the entity cannot grant its own alone. The FBiH law keeps 18 (čl. 8 st. 1 tač. a). Doubts: (1) 'može steći' gives no right, so the ministry can refuse; the clash is between what the one law allows and the other excludes; (2) the condition of age may be read as one of legal capacity, which emancipation gives, but the state law names the age and says so where it frees someone from it (čl. 12 st. 2, 14, 15); on that reading nothing collides, which the module proves; (3) the state law's grounds without the age (spouse, child of a naturalised parent, former citizen, special benefit) are kept out; the applicant has none. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A Serbian citizen of 17, married to another foreigner with the court's leave and so emancipated (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3), has had permanent residence in Bijeljina for four years and meets the other conditions. The RS law lets the ministry grant citizenship; the state law makes 18 years a condition of every naturalisation and has a decision that does not meet čl. 9 sent back (čl. 32 st. 2). Whoever has the citizenship of Republika Srpska is a citizen of BiH (čl. 2 st. 1), so the entity cannot grant its own alone. The FBiH law keeps 18 (čl. 8 st. 1 tač. a). Doubts: (1) 'može steći' gives no right, so the ministry can refuse; the clash is between what the one law allows and the other excludes; (2) the condition of age may be read as one of legal capacity, which emancipation gives, but the state law names the age and says so where it frees someone from it (čl. 12 st. 2, 14, 15); on that reading nothing collides, which the module proves; (3) the state law's grounds without the age (spouse, child of a naturalised parent, former citizen, special benefit) are kept out; the applicant has none. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2387, Bih3115CrossCheck.conflict, written and committed before the first module was opened): proves the same conflict on the same reading. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first gathers every other condition in one field, found met by the authority; the second writes out each condition and leaves language, means, threat and the ground of refusal of st. 2 as open terms, so its theorem supposes that the authority finds the first three met and no such ground (listed in open_terms). (2) The grounds of the state law without the age are a field of the situation in the first; in the second they are exceptions of the state norm, by the ground applied on, and include čl. 42 st. 3 and 4 (citizens of the former SFRJ settled by 2000), which the first leaves out: such a person was settled before 2001 and is no longer under 18. (3) Only the first proves the result if the age meant legal capacity; the second reads the age as written too. No error was found in either module.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3115",
-      "theorem": "BihLaw.Findings.Bih3115.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3115.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3115CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3115CrossCheck.conflict",
+        "issue": "MH-2387"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Republike Srpske",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. v",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "how much knowledge is enough is judged in the case"
+      },
+      {
+        "term": "da ne predstavlja prijetnje po bezbjednost Bosne i Hercegovine i Republike Srpske",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. ž",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "whether a person is a threat to security is an assessment"
+      },
+      {
+        "term": "da ima obezbijeđen stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da obezbijedi pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. z",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "the law gives no amount and no kind of proof"
+      },
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se sticanjem državljanstva po tom zahtjevu ugrozila bezbjednost … ili ako sticanje državljanstva prirođenjem nije u skladu sa interesima Bosne i Hercegovine i Republike Srpske iz nekog drugog razloga utvrđenog u samom postupku",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 2",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "founded suspicion and the interests of BiH and Republika Srpska are assessments; the theorem supposes that this ground is not found"
+      }
+    ]
   },
   {
     "id": "BIH-3116",
     "title": "Years of residence spent partly in the Federation or Brčko: naturalisation closed (Zakon o državljanstvu RS čl. 11 st. 1 tač. b, čl. 16 st. 1) vs open on residence anywhere in BiH (Zakon o državljanstvu BiH čl. 9 st. 1 tač. b, čl. 12 st. 1)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -164898,20 +164929,51 @@
         "quote": "ima neprekidan boravak na teritoriji Bosne i Hercegovine u trajanju od pet godina prije podnošenja zahtjeva"
       }
     ],
-    "explanation": "A Turkish engineer had permanent residence in Sarajevo for two years and has now had it in Banja Luka for two. He meets the state law's three years in BiH and applies in Republika Srpska, where he lives. Its law counts only years in its own territory and refuses him. The Federation does not take him either: its law counts years anywhere in BiH, but wants permanent residence in the Federation on the day of filing (čl. 8 st. 1 tač. b). The same holds for a refugee or stateless person with five years of stay in both entities (čl. 16; state law čl. 12), proved as conflict_refugee. It also seems to hold for the refugee's child (st. 2) and for the year of temporary residence after a renunciation (čl. 28 st. 1; state law čl. 14); these two are not formalized. Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; (2) an entity may want a tie to its own territory, but the FBiH law shows that residence on the day of filing is enough for that. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A Turkish engineer had permanent residence in Sarajevo for two years and has now had it in Banja Luka for two. He meets the state law's three years in BiH and applies in Republika Srpska, where he lives. Its law counts only years in its own territory and refuses him. The Federation does not take him either: its law counts years anywhere in BiH, but wants permanent residence in the Federation on the day of filing (čl. 8 st. 1 tač. b). The same holds for a refugee or stateless person with five years of stay in both entities (čl. 16; state law čl. 12), proved as conflict_refugee. It also seems to hold for the refugee's child (st. 2) and for the year of temporary residence after a renunciation (čl. 28 st. 1; state law čl. 14); these two are not formalized. Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; (2) an entity may want a tie to its own territory, but the FBiH law shows that residence on the day of filing is enough for that. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2387, Bih3116CrossCheck.conflict, written and committed before the first module was opened): proves the same conflict on the same reading. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first gathers every other condition in one field, found met by the authority; the second writes out each condition and leaves language, means, threat and the ground of refusal of st. 2 as open terms, so its theorem supposes that the authority finds the first three met and no such ground (listed in open_terms). (2) The first has one RS norm for both grounds, met with three years of permanent residence or five years as a refugee; the second has one norm for each ground, with the other grounds (spouse, child, special interest, former citizen, former SFRJ) as exceptions, where the first keeps those persons out of the situation. Both prove the pair for refugees and stateless persons too (conflict_refugee). (3) Only the first shows that the Federation refuses the applicant as well. (4) The second adds a doubt: permanent residence is approved for all of BiH (Zakon o strancima čl. 47 st. 5), so a permit could be said to be always one 'na teritoriji Republike Srpske', wherever its holder lived; then čl. 11 does not collide (no_conflict_if_permit_everywhere). The reading is not taken: it leaves the RS words without use, and the FBiH law uses the same words for residence in the Federation as distinct from BiH. The pair for refugees does not depend on it, since čl. 16 speaks of the residence itself. No error was found in either module.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3116",
-      "theorem": "BihLaw.Findings.Bih3116.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3116.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3116CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3116CrossCheck.conflict",
+        "issue": "MH-2387"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Bosne i Hercegovine",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. c",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "how much knowledge is enough is judged in the case"
+      },
+      {
+        "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. h",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "whether a person is a threat to security is an assessment"
+      },
+      {
+        "term": "da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. i",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "the law gives no amount and no kind of proof"
+      },
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga utvrđenog na osnovu cjelokupne procjene stanja podnosioca zahtjeva",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 2",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "founded suspicion and the interests of BiH are assessments; the theorem supposes that this ground is not found"
+      }
+    ]
   },
   {
     "id": "BIH-3117",
     "title": "Expulsion ever imposed on the applicant: naturalisation excluded (Zakon o državljanstvu RS čl. 11 st. 1 tač. g) vs only while the decision is in force (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -164933,20 +164995,51 @@
         "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranaca iz zemlje ili zaštitna mjera udaljivanja stranaca sa teritorije Bosne i Hercegovine od strane organa čiji je legalitet uspostavljen Ustavom i da je ova odluka još uvijek na snazi"
       }
     ],
-    "explanation": "A Chinese trader was removed from BiH in 2008 for one year. The measure ran out; he returned, has had permanent residence in Bijeljina for ten years and applies. The state law, as it was plainly meant, excludes only those whose expulsion or removal is still in force; the RS law excludes everyone on whom one was ever imposed. Doubts: (1) as printed tač. d of the state law asks for two things that cannot both be true (BIH-2321), and then nobody meets it and nothing collides; the proof rests on reading it as it was meant (no measure still in force). A third reading passes over its last words, as the evidence rulebook 7/14 čl. 2 seems to, and then the two laws agree. The module proves that nothing collides on either of these; (2) the RS point may be read with 'still in force' added, but it leaves the words out where the state and FBiH laws have them; so read, nothing collides either; (3) for refugees and stateless persons the RS rulebook 86/14 čl. 7 st. 2 disregards earlier expulsions, and spouses do not have the condition at all (čl. 12); both groups are left out of the proof. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A Chinese trader was removed from BiH in 2008 for one year. The measure ran out; he returned, has had permanent residence in Bijeljina for ten years and applies. The state law, as it was plainly meant, excludes only those whose expulsion or removal is still in force; the RS law excludes everyone on whom one was ever imposed. Doubts: (1) as printed tač. d of the state law asks for two things that cannot both be true (BIH-2321), and then nobody meets it and nothing collides; the proof rests on reading it as it was meant (no measure still in force). A third reading passes over its last words, as the evidence rulebook 7/14 čl. 2 seems to, and then the two laws agree. The module proves that nothing collides on either of these; (2) the RS point may be read with 'still in force' added, but it leaves the words out where the state and FBiH laws have them; so read, nothing collides either; (3) for refugees and stateless persons the RS rulebook 86/14 čl. 7 st. 2 disregards earlier expulsions, and spouses do not have the condition at all (čl. 12); both groups are left out of the proof. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2387, Bih3117CrossCheck.conflict, written and committed before the first module was opened): proves the same conflict on the same reading. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first gathers every other condition in one field, found met by the authority; the second writes out each condition and leaves language, means, threat and the ground of refusal of st. 2 as open terms, so its theorem supposes that the authority finds the first three met and no such ground (listed in open_terms). (2) Both read tač. d of the state law as it was meant (barred only if a measure was imposed and the decision is still in force), the second before it saw that the first does; the other readings stay as described in doubt (1), and only the first proves what they give. BIH-2321 is about the text as printed and is not contradicted: if that text were applied word for word, nobody could be naturalised and this pair would not collide. (3) The second makes 'imposed by a body established by the Constitution' a condition of its own and lists the RS grounds without tač. g as exceptions: spouse (čl. 12), child (čl. 15), citizens of the former SFRJ (čl. 38, 39); the first has these in its situation type or does not name them. Čl. 16, 17 and 28 free nobody from tač. g. Certified on that reading of tač. d. No error was found in either module.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3117",
-      "theorem": "BihLaw.Findings.Bih3117.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3117.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3117CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3117CrossCheck.conflict",
+        "issue": "MH-2387"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Bosne i Hercegovine",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. c",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "how much knowledge is enough is judged in the case"
+      },
+      {
+        "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. h",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "whether a person is a threat to security is an assessment"
+      },
+      {
+        "term": "da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 1 tač. i",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "the law gives no amount and no kind of proof"
+      },
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga utvrđenog na osnovu cjelokupne procjene stanja podnosioca zahtjeva",
+        "article": "Zakon o državljanstvu Bosne i Hercegovine čl. 9 st. 2",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2)",
+        "why": "founded suspicion and the interests of BiH are assessments; the theorem supposes that this ground is not found"
+      }
+    ]
   },
   {
     "id": "BIH-3118",
     "title": "Applicant sentenced outside Republika Srpska to more than three years of prison: naturalisation open (Zakon o državljanstvu RS čl. 11 st. 1 tač. d) vs excluded wherever the sentence was passed (Zakon o državljanstvu BiH čl. 9 st. 1 tač. e)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -164968,13 +165061,44 @@
         "quote": "da nije osuđivan na izdržavanje kazne za krivična djela sa predumišljajem na duže od tri godine u periodu od 8 godina od podnošenja zahtjeva"
       }
     ],
-    "explanation": "A foreigner was sentenced in Zenica, or in Vienna, seven years ago to three and a half years of prison for a robbery planned in advance; he served the sentence and has had permanent residence in Banja Luka for a little over three years. The RS law counts only sentences passed in Republika Srpska, so he meets its condition and may be naturalised. The state law counts every sentence and excludes him. Doubts: (1) the ministry may still refuse him under čl. 11 st. 2 (security, public order, the interests of BiH), and 'može steći' gives no right; the clash is between what the one law allows and the other excludes; (2) the RS rulebook 86/14 čl. 4 asks for proof of no conviction from the country of origin, which the law's condition does not need (lead of MH-1774); (3) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. 'Od podnošenja zahtjeva' in the state law is read as before the application (MH-1414); (4) if the state law meant only sentences passed in BiH, the one passed in Zenica would still collide (proved); (5) 'predumišljaj' in the state law may be narrower than intent, so the case has a planned offence. The example was corrected in MH-2163: with five years of prison six years ago, three years of residence after serving it were not possible. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A foreigner was sentenced in Zenica, or in Vienna, seven years ago to three and a half years of prison for a robbery planned in advance; he served the sentence and has had approved permanent residence in Banja Luka for twelve years. The RS law counts only sentences passed in Republika Srpska, so he meets its condition and may be naturalised. The state law counts every sentence and excludes him. Doubts: (1) the ministry may still refuse him under čl. 11 st. 2 (security, public order, the interests of BiH), and 'može steći' gives no right; the clash is between what the one law allows and the other excludes; (2) the RS rulebook 86/14 čl. 4 asks for proof of no conviction from the country of origin, which the law's condition does not need (lead of MH-1774); (3) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. 'Od podnošenja zahtjeva' in the state law is read as before the application (MH-1414); (4) if the state law meant only sentences passed in BiH, the one passed in Zenica would still collide (proved); (5) 'predumišljaj' in the state law may be narrower than intent, so the case has a planned offence. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2387, Bih3118CrossCheck.conflict, written and committed before the first module was opened): proves the same conflict on the same reading. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first gathers every other condition in one field, found met by the authority; the second writes out each condition and leaves language, means, threat and the ground of refusal of st. 2 as open terms, so its theorem supposes that the authority finds the first three met and no such ground (listed in open_terms). (2) The first reads 'predumišljaj' narrowly, as premeditation, the second as intent, like the RS 'umišljaj'. The conflict holds on both: the planned robbery meets the narrow reading, and what is planned is also intended. On the narrow reading the second module's own example must be a planned offence. (3) The second leaves out a sentence deleted from the record (KZ RS čl. 89 st. 1); the one in the example is not deleted. (4) The second names more grounds of the state law without tač. e (child, čl. 11; former SFRJ, čl. 42) as exceptions; the first names only the spouse. The applicant has none. (5) The example of the first module was corrected: its permanent residence began after release, but it is not approved while a sentence is not deleted (Zakon o strancima čl. 88 st. 1 tač. d). It is now older than the sentence; a conviction as such is no ground to cancel it (čl. 96 st. 3 leaves out st. 1 tač. m). The theorem did not depend on this.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3118",
-      "theorem": "BihLaw.Findings.Bih3118.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3118.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3118CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3118CrossCheck.conflict",
+        "issue": "MH-2387"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Republike Srpske",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. v",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "how much knowledge is enough is judged in the case"
+      },
+      {
+        "term": "da ne predstavlja prijetnje po bezbjednost Bosne i Hercegovine i Republike Srpske",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. ž",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "whether a person is a threat to security is an assessment"
+      },
+      {
+        "term": "da ima obezbijeđen stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da obezbijedi pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. z",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "the law gives no amount and no kind of proof"
+      },
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se sticanjem državljanstva po tom zahtjevu ugrozila bezbjednost … ili ako sticanje državljanstva prirođenjem nije u skladu sa interesima Bosne i Hercegovine i Republike Srpske iz nekog drugog razloga utvrđenog u samom postupku",
+        "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 2",
+        "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+        "why": "founded suspicion and the interests of BiH and Republika Srpska are assessments; the theorem supposes that this ground is not found"
+      }
+    ]
   },
   {
     "id": "BIH-3119",

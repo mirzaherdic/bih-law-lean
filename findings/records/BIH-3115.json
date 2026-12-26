@@ -3,7 +3,7 @@
   "title": "Naturalisation at 16 after emancipation: open (Zakon o državljanstvu RS čl. 11 st. 1 tač. a) vs only from 18 (Zakon o državljanstvu BiH čl. 9 st. 1 tač. a)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,42 @@
       "quote": "da je napunio 18 godina starosti"
     }
   ],
-  "explanation": "A Serbian citizen of 17, married to another foreigner with the court's leave and so emancipated (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3), has had permanent residence in Bijeljina for four years and meets the other conditions. The RS law lets the ministry grant citizenship; the state law makes 18 years a condition of every naturalisation and has a decision that does not meet čl. 9 sent back (čl. 32 st. 2). Whoever has the citizenship of Republika Srpska is a citizen of BiH (čl. 2 st. 1), so the entity cannot grant its own alone. The FBiH law keeps 18 (čl. 8 st. 1 tač. a). Doubts: (1) 'može steći' gives no right, so the ministry can refuse; the clash is between what the one law allows and the other excludes; (2) the condition of age may be read as one of legal capacity, which emancipation gives, but the state law names the age and says so where it frees someone from it (čl. 12 st. 2, 14, 15); on that reading nothing collides, which the module proves; (3) the state law's grounds without the age (spouse, child of a naturalised parent, former citizen, special benefit) are kept out; the applicant has none. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A Serbian citizen of 17, married to another foreigner with the court's leave and so emancipated (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3), has had permanent residence in Bijeljina for four years and meets the other conditions. The RS law lets the ministry grant citizenship; the state law makes 18 years a condition of every naturalisation and has a decision that does not meet čl. 9 sent back (čl. 32 st. 2). Whoever has the citizenship of Republika Srpska is a citizen of BiH (čl. 2 st. 1), so the entity cannot grant its own alone. The FBiH law keeps 18 (čl. 8 st. 1 tač. a). Doubts: (1) 'može steći' gives no right, so the ministry can refuse; the clash is between what the one law allows and the other excludes; (2) the condition of age may be read as one of legal capacity, which emancipation gives, but the state law names the age and says so where it frees someone from it (čl. 12 st. 2, 14, 15); on that reading nothing collides, which the module proves; (3) the state law's grounds without the age (spouse, child of a naturalised parent, former citizen, special benefit) are kept out; the applicant has none. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2387, Bih3115CrossCheck.conflict, written and committed before the first module was opened): proves the same conflict on the same reading. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first gathers every other condition in one field, found met by the authority; the second writes out each condition and leaves language, means, threat and the ground of refusal of st. 2 as open terms, so its theorem supposes that the authority finds the first three met and no such ground (listed in open_terms). (2) The grounds of the state law without the age are a field of the situation in the first; in the second they are exceptions of the state norm, by the ground applied on, and include čl. 42 st. 3 and 4 (citizens of the former SFRJ settled by 2000), which the first leaves out: such a person was settled before 2001 and is no longer under 18. (3) Only the first proves the result if the age meant legal capacity; the second reads the age as written too. No error was found in either module.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3115",
-    "theorem": "BihLaw.Findings.Bih3115.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih3115.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3115CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3115CrossCheck.conflict",
+      "issue": "MH-2387"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Republike Srpske",
+      "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. v",
+      "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+      "why": "how much knowledge is enough is judged in the case"
+    },
+    {
+      "term": "da ne predstavlja prijetnje po bezbjednost Bosne i Hercegovine i Republike Srpske",
+      "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. ž",
+      "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+      "why": "whether a person is a threat to security is an assessment"
+    },
+    {
+      "term": "da ima obezbijeđen stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da obezbijedi pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+      "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 1 tač. z",
+      "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+      "why": "the law gives no amount and no kind of proof"
+    },
+    {
+      "term": "ako postoje osnovani razlozi za sumnju da bi se sticanjem državljanstva po tom zahtjevu ugrozila bezbjednost … ili ako sticanje državljanstva prirođenjem nije u skladu sa interesima Bosne i Hercegovine i Republike Srpske iz nekog drugog razloga utvrđenog u samom postupku",
+      "article": "Zakon o državljanstvu Republike Srpske čl. 11 st. 2",
+      "decided_by": "the RS ministry of administration and local self-government (čl. 31 st. 1)",
+      "why": "founded suspicion and the interests of BiH and Republika Srpska are assessments; the theorem supposes that this ground is not found"
+    }
+  ]
 }
