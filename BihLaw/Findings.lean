@@ -2447,6 +2447,7 @@ import BihLaw.Findings.Bih1971
 import BihLaw.Findings.Bih1972
 import BihLaw.Findings.Bih1973
 import BihLaw.Findings.Bih1974
+import BihLaw.Findings.Bih1974CrossCheck
 import BihLaw.Findings.Bih1975
 import BihLaw.Findings.Bih1976
 import BihLaw.Findings.Bih1977

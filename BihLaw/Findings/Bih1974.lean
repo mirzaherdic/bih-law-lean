@@ -80,10 +80,10 @@ def justifiedReasons : OpenTerm Unit :=
 /-- Cantonal čl. 43 st. 5: "Odluku o privremenom finansiranju donosi općinsko vijeće u skladu sa zakonom."
 Conditions (st. 4): "Ako se iz opravdanih razloga godišnji budžet za narednu godinu ne može donijeti prije početka godine za koju se donosi, vrši se
 privremeno finansiranje i to najduže za period od tri mjeseca."
-`enacted` is not given: the day the law 13/98 entered into force is not in the corpus, and nothing here depends on it. -/
+`enacted`: 13/98 was published on 28. 8. 1998 and entered into force on the eighth day (čl. 59); nothing here depends on it. -/
 def cantonLaw : Norm Unit Organ :=
   { source := canton "čl. 43 st. 4, 5"
-    enacted := 0
+    enacted := 19980905
     scope := fun u => u.adoptedInTime = false ∧ justifiedReasons.Holds u
     deontic := .duty fun _ o => o = .council }
 
