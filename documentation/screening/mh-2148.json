@@ -1,0 +1,242 @@
+{
+ "issue": "MH-2148",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: amending rulebooks 7/16 and 7/20 on the assessment of primary school pupils, their entry into force against čl. 34 of the canton's Constitution",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+   "fingerprint": "69b65465de81eaa2207d90b0a564981d0162bbbd01f464f37fda8bc9fe2df9fd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20",
+   "fingerprint": "1d650ef1048d3e0bc96c4d0fbc7f1f538ec68bb68a0e1b5f98f6af2798cc3bb7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli",
+   "fingerprint": "f33308203e1d3904888e372f85c38307ecad87e3b8ff8f4d7faca2386b306e8d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "Both articles of each act read, within the act and against the amended rulebook čl. 7 and 14, the primary school law čl. 20, 21, 24, 43 and the Constitution čl. 34, 56. The inserted rules were compared with the law in mh-2144.json.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "findings": [
+     "BIH-3109",
+     "BIH-3110"
+    ],
+    "related": [
+     "BIH-3102"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "No two provisions sort the same cases; the triage gave no lead.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "No amounts, counts or day limits; the triage gave no group.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "Conditions read: each can be met.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "The only duty, to publish the act, has no time limit and was met.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "No definitions found by the run or by reading.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16 corpus/canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "Read: the acts only change čl. 7 and 14 of the amended rulebook and name no domain of their own.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "Adoption, entry into force, application and publication dated. Both acts enter into force before publication.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "findings": [
+     "BIH-3109",
+     "BIH-3110"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "7/16 čl. 2",
+     "7/20 čl. 2"
+    ],
+    "note": "Closes the entry MH-2144 deferred on the amended rulebook: the final articles are now acts in corpus.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "findings": [
+     "BIH-3109",
+     "BIH-3110"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "7/16 čl. 1–2",
+     "7/20 čl. 1–2"
+    ],
+    "note": "No duties on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2148-sbk-assessment-amendments.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16",
+     "canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

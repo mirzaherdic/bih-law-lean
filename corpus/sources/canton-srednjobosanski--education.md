@@ -237,3 +237,14 @@ Recipe: `scripts/corpus/sbk_primary_pupil_assessment.py` (addresses and full che
 - **Not found**: a gazette page of 5/10 (the site starts in 2013), so the day of publication and a Bosnian text of the base are unknown.
 - **Amendments**: only these two in the posted issues of 2013 to 15/26. The Croatian text of the collective agreement for secondary education in 8/26 cites '5/10, 7/16 i 7/20'.
 - '17/16' in the Bosnian text of 7/20 is a slip for 7/16: 2016 had 14 issues.
+
+### SBK: amending rulebooks 7/16 and 7/20 on assessing primary school pupils (MH-2148)
+
+Recipe: `scripts/corpus/sbk_primary_assessment_amendments.py`; the files, pages and checksums are those of MH-2144 (above), read again on 2026-12-26.
+
+| Act | Croatian text (in `corpus/`) | Bosnian text (compared: the same rules) |
+|---|---|---|
+| 7/16, item 399 | PDF page 77 | PDF page 254 |
+| 7/20, item 569 | PDF page 133 | PDF page 58 |
+
+- Publication days are those of the mastheads and running headers: 27. 6. 2016 and 3. 7. 2020. The signatures give the days of adoption: 3. 6. 2016 and 4. 5. 2020.

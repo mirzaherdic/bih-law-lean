@@ -258,6 +258,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebook on assessing and advancing teachers (MH-1222) | `notes/canton-srednjobosanski--education.md` |
 | Rulebook on the assessment of pupils (MH-2137) | `notes/canton-srednjobosanski--education.md` |
 | Rulebook on the assessment of primary school pupils (MH-2144) | `notes/canton-srednjobosanski--education.md` |
+| Amending rulebooks on the assessment of primary school pupils (MH-2148) | `notes/canton-srednjobosanski--education.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Uredba on working bodies and the fees for work in them (MH-2073) | `notes/canton-srednjobosanski--government-and-pay.md` |

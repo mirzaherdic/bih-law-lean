@@ -104,3 +104,15 @@ Act: `canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-o
 - **Descriptive grades** (čl. 14 st. 3, from 7/16): only for pupils who started school from 2016/2017; the norms carry this as a condition, the clause itself is in `meta.json`.
 - **'uzorno' is 'primjerno'** also in the primary school law: its Croatian edition prints 'uzorno' in čl. 49 and 52 (11/01, page 473).
 - Candidates BIH-3102 to BIH-3108 and the pairs dropped: `documentation/leads/mh-2144-sbk-primary-pupil-assessment.md`.
+
+## Amending rulebooks on the assessment of primary school pupils (MH-2148)
+
+Acts: `canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16`,
+`canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-20`
+
+- **Acts of their own** for their final articles and the clause of 7/16 on application; the inserted rules have their norms in the amended rulebook (MH-2144, above). Here one
+  norm says what each instruction inserts. The two acts share a title: a finding tells them apart by `gazette`.
+- Paragraphs are cited by position. The quoted new text stays in the paragraph that introduces it.
+- `days_after_adoption` 0: in force 'danom donošenja'.
+- 'stavaka 1. i 2. ovoga članka' (7/16 čl. 1 st. 2) is read as the two paragraphs of the new čl. 14 st. 3; why: `meta.json`.
+- Candidates BIH-3109 and BIH-3110: `documentation/leads/mh-2148-sbk-assessment-amendments.md`.

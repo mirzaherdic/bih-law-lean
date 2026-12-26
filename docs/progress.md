@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2148 · Srednjobosanski kanton: the amending rulebooks 7/16 and 7/20 on the assessment of primary school pupils ingested as acts of their own (2 articles each, 9 norms); both in force on adoption, before publication: candidates BIH-3109 and BIH-3110 against čl. 34 st. 1 of the canton's Constitution; the temporal entry deferred by MH-2144 is closed.
 - 2026-12-26 · MH-1759 · FBiH vs state citizenship law, naturalisation and children: BIH-2330 to BIH-2335 proved (candidates with `lean`); BIH-2331 has a new witness, as the treaty with Sweden gives no ground of acquisition
 - 2026-12-26 · MH-1766 · BIH-2340 (emigrant from Republika Srpska returned to the Federation) and BIH-2341 (foreign spouse of a citizen of Republika Srpska living in the Federation) proved once against the state citizenship law; cross-check filed
 - 2026-12-26 · MH-1764 · Cross-check of BIH-1976 (daily copy of the register data in the server's building, FBiH rulebook on technical protection vs Zakon o matičnim knjigama): second blind formalization proves it; certified
