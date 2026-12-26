@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2149 · Cross-check: BIH-2307 and BIH-2308 certified; BIH-2309 and BIH-2310 proved twice but kept candidates until čl. 7, 14 and 30 of the Constitutional Court's rules are read with 26/23, 37/24 and 98/25
 - 2026-12-26 · MH-2123 · Cross-check: BIH-2289 certified (who elects the judges of the FBiH Council for the Protection of Vital Interests: law čl. 42 st. 2 vs Amendment CXVII)
 - 2026-12-26 · MH-2151 · Cross-check: BIH-2314, BIH-2315 and BIH-2316 certified (fees in Zapadnohercegovački kanton vs ZUP; čl. 17a of the federal fee law punishes under deleted articles)
 - 2026-12-26 · MH-2080 · FBiH Zakon o obligacionim odnosima, sale to carriage (čl. 456-685) searched within itself and against the general part: 8 candidates (BIH-3359 to 3366), four discovery schedules; dropped pairs in documentation/leads/mh-2080-obligations-sale-to-carriage.md
