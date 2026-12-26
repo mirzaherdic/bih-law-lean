@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2322 · RS **Zakon o stečaju** (16/16; 296 articles, 1,429 norms) and **Zakon o likvidacionom postupku** (82/19; 62 articles, 232 norms) ingested, checked against their gazette pages, every paragraph and item read; neither amended to issue 124 of 2026. Core acts of the Tier 1 gap 'company'. Candidate search: MH-2354
 - 2026-12-26 · MH-1951 · Certify: BIH-2674, BIH-2676, BIH-2678, BIH-2679, BIH-2682, BIH-2684, BIH-2689 proved (suspension or dismissal of school and preschool staff and heads on an indictment vs ZKP FBiH čl. 19)
 - 2026-12-26 · MH-2332 · Defamation and public assembly laws of RS and Brčko and Brčko's law on choice of entity citizenship ingested with all norms (5 acts, 390 norms); candidate search filed as MH-2360.
 - 2026-12-26 · MH-2328 · Norms of the rest of the RS Constitution: 402 new (465 in all), every paragraph and item read, norms_partial removed; the deletion markers '(brisan Amandmanom …)' are read as deleted; follow-up candidate search filed

@@ -1,0 +1,298 @@
+53.1 | d | LAW | the bankruptcy procedure is initiated by a written proposal
+53.2 | p | BD; CR | submit the proposal to open the bankruptcy procedure | a creditor: only one with a legal interest in conducting the bankruptcy procedure
+53.3 | o | CR | make its claim and the insolvency of the bankruptcy debtor probable in the proposal, by attaching documents
+53.4.1 | o | BD | deliver with the proposal its register data and a report with financial reports not older than 90 days with comparative data from the last annual report | | document_age_days_max=90; deadline_from=submission of the proposal
+53.4.2 | o | BD | deliver with the proposal a bank's certificate on the state of the debtor's account
+53.4.3 | o | BD | deliver with the proposal other documents showing that the proposal is admissible, that a reason for bankruptcy exists and that the costs can be settled from the debtor's assets
+53.5 | o | REP | submit without delay the proposal to open the bankruptcy procedure | the bankruptcy debtor is a legal person; insolvency has occurred
+53.6 | o | BD; REP | submit the proposal to open the bankruptcy procedure within 60 days | the text names no actor (passive) | deadline_days=60; deadline_from=occurrence of insolvency
+53.7 | o | REP | compensate the debtor and other natural and legal persons for the reduction of assets caused by its legal acts after insolvency occurred | not where it proves that the act was taken with the care of a good businessperson
+53.8 | o | C | consider the proposal to open the bankruptcy procedure within eight days | | deadline_days=8; deadline_from=receipt of the proposal
+53.9 | o | C | return the proposal to the proposer and order it to put it in order and remove the defects within eight days | the proposal is irregular or lacks the necessary documents | deadline_days=8
+53.10 | o | C | reject the proposal by a decision | the proposer returned it without putting it in order as instructed
+53.11 | d | proposal not returned corrected within the time limit of st. 9 | is considered withdrawn
+53.12 | o | P | bear the costs of the procedure | in the case of st. 11
+53.13 | o | J | adopt a decision on the amount of the advance needed to finance the preliminary procedure within eight days | | deadline_days=8; deadline_from=submission of an acceptable proposal
+53.14 | o | C | conduct a single procedure and adopt a joint decision on all proposals | two or more proposals to open bankruptcy over the same debtor were submitted before the decision initiating the preliminary procedure or directly opening the bankruptcy procedure
+53.15 | x | BD; REP | fail to submit the proposal to open the bankruptcy procedure within 60 days | misdemeanour; the article states no amount of the fine | deadline_days=60; deadline_from=occurrence of insolvency
+53.16 | c | APIF | is the body authorised to initiate misdemeanour proceedings for the misdemeanour of st. 15
+53.17 | c | APIF | initiates the misdemeanour proceedings by issuing a misdemeanour order or by a request to the competent court | printed as "postupak iz stava 16."
+54.1 | p | P | withdraw the proposal to initiate the bankruptcy procedure | until the notice on opening it is published on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website, or before the decision rejecting or refusing the proposal
+54.2 | o | J | discontinue the procedure | the proposer withdraws the proposal
+54.3 | o | P | bear the costs of the procedure | it withdrew the proposal; not where the debtor subsequently settled the creditor's claim | | U tom slučaju...snosi predlagač
+54.3 | o | D | bear the costs of the procedure | the proposal was withdrawn because the debtor subsequently settled the creditor's claim | | osim ako je
+55.1 | o | P | pay an advance in the amount set by the court to cover the costs of the preliminary procedure
+55.2 | d | advance paid | becomes part of the costs of the bankruptcy procedure | the bankruptcy procedure is opened on a creditor's proposal
+55.3 | p | any legal or natural person | pay the advance for the costs of the preliminary procedure for the proposer
+55.4 | o | C | set the amount of the advance under the rulebook on fees and rewards for the work of the bankruptcy trustee of čl. 95 st. 2
+56.1 | o | J | adopt a decision initiating the preliminary bankruptcy procedure to establish the conditions for opening bankruptcy | on the basis of the proposal to initiate the bankruptcy procedure
+56.2 | o | J | appoint the temporary bankruptcy trustee by the decision of st. 1 | | | Rješenjem iz stava...stečajnog upravnika
+56.2.1 | o | PT | establish whether the reasons and conditions for opening and conducting the bankruptcy procedure exist
+56.2.2 | o | PT | establish whether the debtor or its representative body submitted the proposal within 60 days of the occurrence of insolvency | the proposer is the bankruptcy debtor | deadline_days=60; deadline_from=occurrence of insolvency
+56.2.3 | o | PT | establish whether the creditor submitted the proposal after the 60 days in which the debtor or its representative body had to submit it | the proposer is a creditor | deadline_days=60; deadline_from=occurrence of insolvency
+56.3 | p | J | order a material and financial expert examination | to establish whether the reasons and conditions for opening and conducting the bankruptcy procedure exist
+56.4 | o | C | deliver the decision of st. 1 to the stock exchange in written or electronic form at the latest on the next day | the company is a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=adoption of the decision
+56.5 | o | C | deliver the decision initiating the preliminary procedure to the parties and publish it on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website
+56.6 | p | J | decide on the proposal to open the bankruptcy procedure without a preliminary procedure | the proposer delivers with the proposal the documents of čl. 53 st. 4
+57.1 | p | J | order by a decision measures to secure the future bankruptcy estate, and lift them
+57.2.1 | p | J | order measures to secure particular assets, amounts on accounts or claims of the bankruptcy debtor | also where they are subject to separate satisfaction or exclusion
+57.2.2 | p | J | make the bankruptcy debtor's disposals conditional on the consent of the bankruptcy court or limit them otherwise
+57.2.3 | p | J | appoint a temporary bankruptcy trustee
+57.2.4 | p | J | order a temporary ban on post | čl. 115 applies appropriately
+57.3 | o | J | appoint a temporary bankruptcy trustee | the business has not yet been discontinued
+57.4 | o | C | temporarily suspend the measures of individual enforcement started against the bankruptcy debtor | the text names no actor (passive)
+57.5 | x | CR | exercise rights of exclusion and separate satisfaction in the preliminary procedure
+57.6.1 | p | J | order that the temporary bankruptcy trustee may take the legal acts and transactions needed to continue business in the name of the debtor and with effect for it | the trustee was appointed under st. 2 tač. 3; on his own assessment or at the trustee's request; the continuation harms neither the debtor nor potential bankruptcy creditors
+57.6.2 | p | J | order that the temporary bankruptcy trustee does not need the consent of the bankruptcy debtor, which is to that extent excluded from management | in the case of tač. 1
+57.6.3 | p | J | order that the bankruptcy debtor's legal acts become valid only with the prior consent of the temporary bankruptcy trustee | the trustee was appointed under st. 2 tač. 3
+57.7 | p | J | adopt a decision ordering a general ban on disposal by the bankruptcy debtor | special circumstances; danger from delay
+57.8 | d | authority to manage and dispose of the bankruptcy debtor's assets | passes entirely to the temporary bankruptcy trustee | the judge adopted the decision of st. 7 (printed "stava 7. ovog zakona")
+57.9 | d | appeal against the decision of st. 7 | does not suspend enforcement of the decision
+57.10 | d | provisions of čl. 106 and 107 | apply appropriately | a limitation of disposal is breached | | | zakon-o-stecaju čl. 106; zakon-o-stecaju čl. 107
+57.11 | p | BD; PT | appeal to the second-instance court within eight days against the bankruptcy judge's decision under st. 1, 2, 3, 4, 6, 7 and 8 | | deadline_days=8
+57.12 | d | appeal of the bankruptcy debtor of st. 11 | does not suspend enforcement of the decision
+58.1 | o | PT | secure the bankruptcy debtor's assets and take care of them
+58.2 | o | PT | examine whether the debtor's assets will cover the costs of the procedure and whether a reason for opening bankruptcy exists, and report to the court within 30 days | | deadline_days=30; deadline_from=appointment
+58.3 | o | PT | assess whether the bankruptcy debtor's business can be continued wholly or in particular parts
+58.4 | o | PT | submit to the bankruptcy judge a proposal for temporary discontinuation of business | continuing the business would harm the debtor or the potential bankruptcy estate
+58.5 | p | D; PT | appeal against the decision on the proposal to discontinue business
+58.6 | o | PT | settle claims that he, or the bankruptcy debtor with his consent, established | not otherwise agreed or regulated by this Law
+58.7.1 | o | PT | report to the bankruptcy judge whether the debtor or its representative body submitted the proposal within 60 days of the occurrence of insolvency | the proposer is the bankruptcy debtor | deadline_days=60; deadline_from=occurrence of insolvency
+58.7.2 | o | PT | report to the bankruptcy judge whether the creditor submitted the proposal after the 60 days in which the debtor or its representative body had to submit it | the proposer is a creditor | deadline_days=60; deadline_from=occurrence of insolvency
+58.8 | o | PT | ensure that the right of the creditor of st. 6 is satisfied also after the bankruptcy procedure is opened | printed "stava 6. ovog zakona"
+58.9 | d | PT | is not obliged to settle tax and other public duties that arose in this period
+58.10 | d | claims of st. 9 | are bankruptcy claims under čl. 86
+58.11 | p | PT | enter the debtor's business premises and carry out the necessary acts
+58.12 | o | D; bodies of the debtor that is a legal person | allow the temporary bankruptcy trustee to inspect the debtor's business books and documents
+58.13 | o | PT | render accounts to the bankruptcy judge and report on his work for the period of temporary administration
+58.14 | p | PT | receive a fee set under the tariff
+59.1 | x | contractual partner of the bankruptcy debtor (ugovorni partner stečajnog dužnika) | terminate a continuing obligation relation | during the preliminary procedure
+59.2 | d | PT | is not obliged to settle claims of taxes, contributions and other public duties from continuing obligation relations that arose after the proposal was submitted
+59.3 | d | claims of st. 2 | are bankruptcy claims under čl. 86
+59.4 | o | PT | settle the claims of workers and the contributions from their work | only if the workers stayed in employment
+59.5 | d | workers' rights to compensation from employment and claims of contributions | do not cease but may be realised only as bankruptcy claims | the workers do not stay in employment
+59.6 | p | PT | pre-finance by a loan the claims of workers he employed | the text names no actor (passive)
+59.7 | o | PT | settle other claims from continuing obligation relations | only if a special agreement on them was reached | | Druga potraživanja iz...poseban dogovor
+59.7 | d | other claims from continuing obligation relations | are bankruptcy claims under čl. 86 | no special agreement on them was reached | | u protivnom su
+60.1 | o | C | publish the limitations of disposal under čl. 57 and the appointment of the temporary bankruptcy trustee on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website
+60.2 | o | C | deliver to the bankruptcy debtor the decision ordering the measures of čl. 57 | the text names no actor (passive)
+60.3 | o | C | call the creditors in the decision appointing the temporary bankruptcy trustee to tell him without delay which security measures they demand on objects of the debtor's assets | the text names no actor (passive)
+60.4 | o | CR | state the object on which the security measure is demanded, the type and basis of the security right and the secured claim | the text names no actor (passive)
+60.5 | x | CR | realise a right to damages against the temporary trustee on the question of the security right | they failed to give the statement of st. 3 or delayed it by their fault; not where they prove that the trustee knew of the security right
+60.6 | d | provision of st. 1 | applies appropriately to lifting the security measures
+61.1 | c | J | orders the entry of the limitation of disposal in public registers and its deletion
+61.2 | o | authority keeping the public register | enter the limitations of st. 1 ex officio | the text names no actor (passive)
+62.1 | p | J | order the temporary bankruptcy trustee to insure himself | special circumstances require it; čl. 74 applies appropriately to his liability and insurance
+62.2 | d | insured sum | is measured by the assets of the bankruptcy debtor that the temporary bankruptcy trustee takes care of
+63.1 | d | rights and obligations of the temporary bankruptcy trustee | pass to the bankruptcy trustee when the bankruptcy procedure is opened
+63.2 | o | PT | hand over the duty to the bankruptcy trustee with all the assets managed and the business documents received and made | not appointed bankruptcy trustee when the bankruptcy procedure was opened
+63.3 | o | T | first settle from the proceeds the obligations the temporary trustee established under čl. 58 and 59 | he collects claims the temporary trustee realised under those articles
+63.4 | d | surplus remaining after the obligations are deducted | enters the bankruptcy estate
+63.5 | d | duty of the temporary bankruptcy trustee | ceases only when he settles from the assets managed the costs and obligations established by him or by the debtor with his consent, or secures payment of unpaid or disputed obligations | the bankruptcy judge ends the temporary administration for other reasons
+64 | d | organs of the bankruptcy procedure (organi stečajnog postupka) | are the bankruptcy judge, the bankruptcy trustee, the creditors' assembly and the creditors' committee
+65.1 | c | J | conducts and manages the bankruptcy procedure from the submission of the proposal to its end
+65.2 | c | J | exercises rights and obligations under this Law in the procedure of st. 1
+65.3 | c | J | appoints expert witnesses, auditors, the temporary trustee, the members of the temporary creditors' committee and the bankruptcy trustee, and supervises the legality of the work of both trustees
+65.4 | p | J | set aside decisions of the bankruptcy trustee | they breach this Law or other regulations, reduce the bankruptcy estate and breach creditors' rights
+66.1 | d | professional examination for bankruptcy trustees (stručni ispit) | is taken on the basis of a public call of the minister
+66.2 | o | MR | publish the public call in Službeni glasnik Republike Srpske, in one daily newspaper available in the whole of Republika Srpska and on the Ministry's website | the text names no actor (passive)
+66.3 | o | candidate for the examination | take the examination before a commission of three members | under the rulebook on the programme and way of taking it; the text names no actor (passive) | commission_members=3 | Stručni ispit za...od tri člana
+66.3 | c | MR | appoints the commission of three members | | commission_members=3 | koju imenuje ministar
+66.4.1 | o | applicant for the examination | be a citizen of BiH or Republika Srpska
+66.4.2 | o | applicant for the examination | meet the general health conditions
+66.4.3 | o | applicant for the examination | be younger than 70 | | age_years_below=70
+66.4.4 | o | applicant for the examination | have completed a faculty of economics, law or a technical field and have at least five years of work experience in the profession | | experience_years_min=5
+66.4.5 | o | applicant for the examination | not have been convicted of criminal offences of organised crime, corruption and economic crime or of offences that make it unworthy of the duty
+66.4.6 | o | applicant for the examination | not be the subject of criminal proceedings for criminal offences of organised crime, corruption and economic crime or offences that make it unworthy of the duty
+66.4.7 | o | applicant for the examination | not have been dismissed as director or other responsible person of a legal subject for negligent work and not have committed the misdemeanour of čl. 291
+66.4.8 | o | applicant for the examination | have no negative results of work in a business or other organisation and attach a certificate of the Chamber of Commerce of Republika Srpska
+66.5 | o | MR | enter the person that passes the examination in the list of bankruptcy trustees under čl. 67 st. 1
+66.6 | c | MR | adopts the rulebook of st. 3
+67.1 | o | MR | establish for the area of each court a list of bankruptcy trustees, published in Službeni glasnik Republike Srpske and on the Ministry's website
+67.2 | o | MR | renew the list of bankruptcy trustees every four years | the conditions of čl. 70 are met; the text names no actor (passive) | period_years=4
+67.3 | o | MJ | deliver the list and its supplements to the district commercial courts competent for bankruptcy
+67.4 | o | MR | delete a person from the list by a decision | two final decisions dismissing the same person as bankruptcy trustee under čl. 75 st. 4 were received | dismissals=2
+67.5 | o | MR | delete a person from the list by a decision | the person was convicted of a criminal offence of organised crime, corruption or economic crime or of one that makes it unworthy of the duty, or criminal proceedings for such offences are conducted against it
+67.6 | o | MR | delete a person from the list by a decision | the person reaches the age of 70 | age_years=70
+67.7 | o | MR | deliver the decision deleting a person from the list to the proposer and the person concerned | the text names no actor (passive)
+67.8 | x | person deleted from the list | appeal against the decision | the text names no actor (passive) | | Protiv rješenja kojim...izjaviti žalba
+67.8 | p | person deleted from the list | start an administrative dispute within 30 days | the text names no actor (passive) | deadline_days=30; deadline_from=receipt of the decision | ali se protiv
+67.9 | o | MR | publish the decision deleting a person from the list in Službeni glasnik Republike Srpske and on the Ministry's website | the text names no actor (passive)
+68.1 | o | J | appoint the bankruptcy trustee in the decision opening the bankruptcy procedure
+68.2 | p | J | appoint as bankruptcy trustee a person on the list for the area of the court with territorial jurisdiction
+68.3 | p | J | appoint as bankruptcy trustee a person on the list of another court of Republika Srpska | exceptionally; there are not enough trustees in the area of the competent district commercial court or they are already appointed in two bankruptcy cases; the text names no actor (passive) | cases=2
+69..1 | x | J | appoint as bankruptcy trustee a person who must be excluded as a judge in the bankruptcy procedure | the text names no actor (passive)
+69..2 | x | J | appoint as bankruptcy trustee a close relative of the bankruptcy judge | the text names no actor (passive)
+69..3 | x | J | appoint as bankruptcy trustee a person liable for the obligations in bankruptcy or a member of the bodies representing the bankruptcy debtor | the text names no actor (passive)
+69..4 | x | J | appoint as bankruptcy trustee a creditor or competitor of the bankruptcy debtor | the text names no actor (passive)
+69..5 | x | J | appoint as bankruptcy trustee a person who under a special law could not be appointed member of the supervisory body or representative of the bankruptcy debtor | the text names no actor (passive)
+69..6 | x | J | appoint as bankruptcy trustee a person who was or is employed by the bankruptcy debtor or a member of one of its bodies | the text names no actor (passive)
+69..7 | x | J | appoint as bankruptcy trustee a person who advised the bankruptcy debtor or took part in transactions on its assets and capital | the text names no actor (passive)
+70.1 | o | bankruptcy trustees on the list of čl. 67 st. 1 | undergo professional training
+70.2 | c | MR | adopts a rulebook on the programme and way of taking the examination and on the professional training of bankruptcy trustees
+71.1 | p | T | conduct one bankruptcy procedure, or exceptionally two at the same time | two: only where particularly justified reasons require it | cases_max=1; cases_max_exceptional=2
+71.2 | p | T | conduct more than two bankruptcy procedures | bankruptcy procedures of small value | cases_above=2
+71.3 | d | bankruptcy procedure of small value (stečajni postupak male vrijednosti) | is one in which the expected value of the bankruptcy estate does not exceed 100,000 KM | | estate_value_max_km=100000
+71.4 | o | district commercial courts (okružni privredni sudovi) | keep records of the opened bankruptcy procedures, the trustees engaged and the number of their cases
+72.1 | o | T | take possession of the assets of the bankruptcy estate without delay, manage them, continue the business if possible until the reporting hearing and realise them under this Law | the continuation: only if it does not harm bankruptcy creditors; the text says "authorised and obliged"
+72.2 | p | T | realise particular objects and perishable goods in the course of business also before the creditors' organs decide | necessary for the business and the preservation of the bankruptcy estate
+72.3 | p | T | demand the surrender of things in the possession of the bankruptcy debtor and of business documents, also those held by third persons | on the basis of the enforceable decision opening the bankruptcy procedure
+73.1.1 | o | T | take possession of the bankruptcy debtor's assets immediately and secure them | acting under the rulebook on the code of bankruptcy trustees
+73.1.2 | o | T | make a detailed inventory of the bankruptcy estate and deliver it to the bankruptcy judge within 45 days | acting under the rulebook on the code of bankruptcy trustees | deadline_days=45; deadline_from=appointment
+73.1.3 | o | T | state for each object its book value and the expected amount of realisation | acting under the rulebook on the code of bankruptcy trustees
+73.2 | o | T | list all the bankruptcy debtor's creditors he learned of, also from its books and documents, and draft the table of reported claims
+73.3.1 | o | T | keep business books
+73.3.2 | o | T | draw up the opening balance sheet on the basis of an inventory as on the day the procedure is opened
+73.3.3 | o | T | submit the necessary reports to the competent authorities
+73.3.4 | o | T | draw up a report on the bankruptcy debtor's economic and financial position and the reasons that led to bankruptcy
+73.3.5 | o | T | draw up an estimate of the course and costs of the bankruptcy procedure and a proposal of decisions on conducting it
+73.3.6 | o | T | inform the known creditors, and the courts and administrative authorities where the bankruptcy debtor is a party, of the opening of the bankruptcy procedure
+73.3.7 | o | T | represent the bankruptcy debtor or the bankruptcy estate in starting court, administrative and other proceedings
+73.3.8 | o | T | realise the bankruptcy debtor's assets without delay and satisfy the creditors under this Law
+73.3.9 | o | T | draw up a reorganisation plan where the creditors' assembly obliges him, and state his opinion on a plan submitted by another person
+73.3.10 | o | T | report at least once in three months to the bankruptcy judge and the creditors' committee on his acts and the state of the estate, and draw up the final account at the end of the calendar year | | period_months_max=3
+73.3.11 | o | T | deliver the final account of tač. 10 to the bankruptcy judge, the creditors' committee and other bodies set by law
+73.3.12 | o | T | keep the statutory and court time limits and finish all acts within the time limit for ending the bankruptcy procedure
+73.4 | o | T | perform other tasks prescribed by this Law
+73.5 | o | T | inform the bankruptcy judge and the creditors' organs of the obstacles | he cannot carry out the acts of this article in time
+73.6 | o | J | set the reward and fee of the bankruptcy trustee under the rulebook on fees and rewards for the work of bankruptcy trustees
+73.7 | d | standards for managing the bankruptcy estate | are prescribed by a rulebook
+73.8 | o | MR | adopt the rulebooks of st. 1, 6 and 7 within six months | | deadline_months=6; deadline_from=entry into force of this Law
+74.1 | o | T | compensate all participants in the bankruptcy procedure for the damage caused | he breaches by his fault the obligations he has under this Law
+74.2 | d | obligations of the bankruptcy estate not fully fulfilled from it | are exempt from the damages of st. 1 | the trustee could not foresee when establishing the obligation that the estate would not suffice
+74.3 | o | T | conclude with an insurance company insurance against liability for all risks of his activity in each bankruptcy case, directly after taking over the post
+74.4 | d | lowest insured sum of st. 3 | is 50,000 KM | | insured_sum_min_km=50000
+74.5 | p | J | set a higher insured sum than that of st. 4 | at the proposal of the creditors' assembly or committee and the bankruptcy trustee; taking into account the expected estate and special circumstances
+74.6 | d | premium of the additional insurance of st. 5 | is an obligation of the bankruptcy estate
+74.7 | d | provisions on liability insurance | do not apply to bankruptcy procedures of small value of čl. 71 st. 3
+75.1 | d | management of the assets and performance of the post of bankruptcy trustee | are subject to the legal supervision of the bankruptcy judge
+75.2 | p | J | demand from the bankruptcy trustee at any time information on the course of the bankruptcy procedure
+75.3 | p | J | impose on the bankruptcy trustee a fine for a misdemeanour | he does not act under st. 2 and does not fulfil the obligations of this Law
+75.4 | p | J | dismiss the bankruptcy trustee and appoint another | a justified reason exists
+75.5 | o | J | dismiss the bankruptcy trustee | convicted of a criminal offence of organised crime, corruption or economic crime or of one that makes him unworthy of the duty, or criminal proceedings for such offences are conducted against him
+75.6 | p | T | appeal against the bankruptcy judge's decision dismissing him
+75.7 | d | appeal of st. 6 | does not suspend enforcement of the decision
+75.8 | o | J | deliver the decision dismissing the bankruptcy trustee and the decision on the appeal against it to the Ministry
+76.1 | o | J | convene the first creditors' assembly in the decision opening the bankruptcy procedure
+76.2 | p | J | convene each further creditors' assembly | at the request of the bankruptcy trustee, the creditors' committee or at least five creditors that together represent at least one fifth of the reported amounts of claims | creditors_min=5; claims_share_min=1/5
+76.3 | p | J | convene the creditors' assembly to discuss questions important for conducting the bankruptcy procedure
+76.4 | p | CRS | vote in the creditors' assembly | they reported their claims and neither the bankruptcy trustee nor a creditor with a voting right disputed them
+76.5 | x | creditors of lower payment ranks | vote in the creditors' assembly
+76.6 | d | voting right of creditors with a right of separate satisfaction | is limited to the amount with which they appear as bankruptcy creditors | in the sense of čl. 93
+76.7 | p | J | decide on acknowledging the voting right | the disputed claim is made probable
+76.8 | p | CRS; BD; T | demand an urgent review of the decision on the voting right | present at the hearing
+76.9 | o | J | decide on the request of st. 8 immediately on the basis of the file | | | Stečajni sudija o...donijeti odluku
+76.9 | x | CRS | appeal against the decision on the request of st. 8 | | | na koju povjerioci
+76.10 | c | J | chairs the creditors' assembly
+76.11 | d | decision of the creditors' assembly | is adopted if the sum of the claims of creditors that voted for it is more than half of the sum of the claims of the creditors present | votes are proportional to the amount of claims | claims_share_above=1/2
+76.12 | p | first creditors' assembly | choose another bankruptcy trustee after one is appointed
+76.13 | p | at least five creditors | propose the choice of another bankruptcy trustee of st. 12 | together they represent at least one fifth of the reported amounts of claims | creditors_min=5; claims_share_min=1/5
+76.14 | p | J | refuse to appoint the chosen bankruptcy trustee | the reasons of čl. 69 or čl. 71 st. 1 exist, or reasons that point to bias or unsuitability
+76.15 | o | J | decide by a decision on appointing the new and dismissing the former bankruptcy trustee
+76.16 | p | dismissed bankruptcy trustee; bankruptcy debtor; every creditor | appeal to the second-instance court against the decision of st. 15
+76.17 | d | appeal of st. 16 | does not suspend enforcement of the decision
+76.18 | p | J | decide on accepting the bankruptcy trustee's report and the decisions he proposed | the creditors' assembly refuses to declare itself on the report at two consecutive reporting hearings | hearings=2
+77.1 | p | ASM | choose the creditors' committee from among the creditors
+77.2 | p | J | appoint a temporary creditors' committee until the committee is chosen | necessary; to protect creditors' interests
+77.3 | p | ASM | change the members of the temporary creditors' committee
+77.4 | o | COM | include representatives of bankruptcy creditors with the highest claims, bankruptcy creditors with small claims, workers of the bankruptcy debtor and creditors with a right of separate satisfaction | the text names no actor (passive)
+77.5 | p | W | propose the representatives of the bankruptcy debtor's workers in the creditors' committee
+77.6 | p | persons who are not creditors | be chosen or appointed members of the creditors' committee | their expert knowledge could contribute to its work
+77.7 | d | COM | consists of an odd number of members, not more than seven | | members_max=7
+77.8 | c | president of the creditors' committee (predsjednik odbora) | submits submissions and gives statements in the committee's name on the basis of its decision, or a person he authorises does | the committee is to take particular acts in the procedure
+78.1 | d | COM | is a supervisory and advisory organ of the bankruptcy trustee
+78.2 | p | COM | inspect the business books and documents and order a check of turnover and cash
+78.3 | p | COM | authorise some of its members to perform particular tasks
+78.4.1 | p | COM | consider the bankruptcy trustee's reports on the course of the procedure and the state of the estate
+78.4.2 | p | COM | inspect the business books and all documents the bankruptcy trustee took over
+78.4.3 | p | COM | submit objections to the court against the work of the bankruptcy trustee
+78.4.4 | p | COM | give an opinion on realising the bankruptcy estate | this Law provides for it and the court asks for it
+78.4.5 | p | COM | give the court an opinion on continuing started business or on the bankruptcy debtor's work | the court asks for it
+78.4.6 | p | COM | give consent to writing off justified shortages established by the inventory, informing the court and the creditors' assembly
+78.5 | o | COM | inform the creditors of the course of the bankruptcy procedure and the state of the bankruptcy estate
+79.1 | o | J | convene the first session of the creditors' committee | ex officio or at the proposal of the bankruptcy trustee, members of the committee or at least five creditors whose claims exceed one fifth of all acknowledged claims | creditors_min=5; claims_share_above=1/5
+79.2 | o | members of the creditors' committee | choose the president at the first session
+79.3 | o | president of the creditors' committee | convene the further sessions | ex officio or at the proposal of other members, the bankruptcy judge, the bankruptcy trustee or at least five creditors with at least one fifth of all acknowledged claims | creditors_min=5; claims_share_min=1/5
+79.4 | o | president of the creditors' committee | set the agenda of the session of st. 3, taking into account the proposers' proposals
+79.5 | o | COM | hold its sessions in the premises of the bankruptcy court | the text names no actor (passive) | | Sjednice odbora se...stečajnog suda
+79.5 | p | J | give consent to holding some sessions in the bankruptcy debtor's premises or elsewhere | exceptionally, where there are reasons | | ali stečajni sudija
+79.6 | o | T | prepare the reports and other materials on which the creditors' committee decides, with his service
+79.7 | p | COM | decide that some materials be prepared by the president or another member
+79.8 | o | president of the creditors' committee | deliver the materials to the members at least three days before the session, after they are delivered to the president | | deadline_days_before=3; deadline_from=the session
+79.9 | c | COM | decides at its sessions on questions in its area of activity
+79.10 | p | J | attend the sessions of the creditors' committee
+79.11 | o | T | answer the call to the session of the creditors' committee and attend it
+79.12 | p | COM | decide to hold a session without the bankruptcy trustee
+79.13 | o | COM | invite the bankruptcy judge to its sessions
+79.14 | p | COM | hold a session | a majority of all members is present
+79.15 | d | decisions of the creditors' committee | are adopted by a majority of votes of the members present | | | Odluke na sjednici...prisutnih članova
+79.15 | c | J | decides whether to order a new session of the creditors' committee or set a creditors' assembly | the votes are divided | | a ako su glasovi
+79.16 | o | COM | deliver the minutes and materials of its sessions to the bankruptcy court within three days | the text names no actor (passive) | deadline_days=3
+80.1 | o | T | obtain the consent of the creditors' committee for transactions with significant consequences (taking on obligations, alienating and acquiring real property, litigation, drafting the bankruptcy plan, proposing discontinuation of business) | the committee was chosen or appointed; the text names no actor
+80.2 | o | T | obtain the consent of the creditors' assembly | no creditors' committee was chosen or appointed; the text names no actor
+80.3 | p | J | give the consent of st. 1 | the creditors' committee did not decide on it at two consecutive sessions | sessions=2
+81.1 | p | J | dismiss a member of the creditors' committee | ex officio, at a creditor's request or at the member's own request
+81.2 | o | J | hear the member of the creditors' committee before deciding on the dismissal
+81.3 | o | J | appoint a new member of the creditors' committee | the dismissal would leave fewer than three members | members_min=3
+81.4 | p | ASM | exclude the member appointed by the judge and choose another | at the first next hearing of creditors
+82 | o | members of the creditors' committee | compensate the participants for damage caused by a culpable breach of their obligations under this Law
+83.1 | o | C | set the fee of the members of the creditors' committee and temporary committee under the rulebook of čl. 95 st. 2
+83.2 | p | C | set the fee of a member of the creditors' committee as a lump sum, taking into account the complexity of the case and the amount of work | until the rulebook of st. 1 is adopted
+84.1 | d | bankruptcy estate (stečajna masa) | is all the assets belonging to the bankruptcy debtor when the bankruptcy procedure is opened and acquired during it | other regulations do not provide otherwise
+84.2 | d | bankruptcy estate (stečajna masa) | serves to settle the costs of the bankruptcy procedure, the bankruptcy creditors and the creditors of the estate
+85.1 | d | bankruptcy creditors (stečajni povjerioci) | are placed in payment ranks by the type of their claims
+85.2 | d | creditors of a later payment rank | may be satisfied only after those of the previous rank are satisfied in full
+85.3 | d | bankruptcy creditors of the same payment rank | are satisfied in proportion to the size of their claims
+85.4.1 | d | order of satisfaction from the free bankruptcy estate | puts first the bankruptcy creditors of higher payment ranks under čl. 87
+85.4.2 | d | order of satisfaction from the free bankruptcy estate | puts second the bankruptcy creditors of the general payment rank under čl. 86
+85.4.3 | d | order of satisfaction from the free bankruptcy estate | puts third the bankruptcy creditors of lower payment ranks under čl. 88
+86 | d | creditors of the general payment rank (povjerioci opšteg isplatnog reda) | are those with a justified property claim against the bankruptcy debtor when the bankruptcy procedure is opened | they do not belong to the higher or lower ranks of čl. 87 or 88
+87.1 | d | claims from the period of temporary administration | are satisfied before other bankruptcy creditors | contrary to čl. 58 st. 6 and 7 and čl. 59 st. 4, 5 and 6, neither trustee could settle them under "članom 21. stav 3."
+87.2 | d | employees of the bankruptcy debtor | are satisfied before other bankruptcy creditors but after those of st. 1, with claims from employment for the last 12 months before opening, up to the statutory lowest wage and its contributions | | period_months=12
+87.3 | d | workers with a right to damages for injury at work and family members of a worker killed at work | are satisfied before other bankruptcy creditors but after those of st. 1, in the full amount
+88.1.1 | d | first of the lower payment ranks | is interest running from the opening of the bankruptcy procedure on bankruptcy creditors' claims
+88.1.2 | d | second of the lower payment ranks | is costs that individual bankruptcy creditors had by taking part in the procedure
+88.1.3 | d | third of the lower payment ranks | is fines, monetary coercion and consequences of a criminal offence or misdemeanour that oblige to monetary payment
+88.1.4 | d | fourth of the lower payment ranks | is claims to a gratuitous performance of the bankruptcy debtor
+88.1.5 | d | fifth of the lower payment ranks | is claims to repayment of a loan replacing a member's capital, or of a third person's loan secured by a member, and equal claims under the law on companies
+88.1.6 | d | sixth of the lower payment ranks | is unsecured claims from loans and economically equal acts granted by persons related to the bankruptcy debtor under čl. 141 | not persons that grant credits and loans in their regular activity
+88.2 | d | claims for which the creditor and the bankruptcy debtor agreed a lower rank | are satisfied, in case of doubt, after the claims of st. 1
+88.3 | d | interest on claims of lower-ranked creditors and their costs of taking part in the procedure | have the same rank as the claims of those creditors
+89.1 | c | first creditors' assembly | decides on the amount for the bankruptcy debtor's maintenance, left from its income or, lacking it, granted from the bankruptcy estate | the bankruptcy procedure was opened over the assets of an individual debtor
+89.2 | o | first creditors' assembly | take into account third persons' maintenance claims against the debtor and the provisions on limiting enforcement | for the decision of st. 1; the text names no actor (passive)
+89.3 | p | T | grant appropriate maintenance | the creditors' assembly does not adopt the decision of st. 1
+89.4 | x | persons entitled to maintenance from the debtor | realise the debtor's maintenance obligations for the period after bankruptcy was opened from the bankruptcy estate | in other cases; the text names no actor (passive)
+89.5 | o | J | set the amount left to the debtor for appropriate maintenance from its income or, lacking it, from the bankruptcy estate | an individual debtor; at its proposal or the bankruptcy trustee's; for the period until the first creditors' assembly; in the amount under enforcement law
+90.1 | d | claims not due by the day the bankruptcy procedure is opened | are considered due
+90.2 | d | claims with a resolutive condition (raskidni uslov) | are taken into account as unconditional | until the condition occurs
+90.3 | d | claims with a suspensive condition (odgođeni uslov) | take part in the distribution | the condition occurred before the final distribution of the bankruptcy estate
+90.4 | d | non-monetary claims and claims of an undetermined amount | are asserted at the value at which they can be estimated when the bankruptcy procedure is opened
+90.5 | d | claims in a foreign currency or a unit of account | are converted into domestic currency at the exchange rate valid for the place of payment when the procedure is opened
+90.6 | p | joint debtor (solidarni dužnik); guarantor (jemac) | realise in the bankruptcy procedure a claim it could acquire against the bankruptcy debtor by satisfying the creditor | only if the creditor does not demand satisfaction of its claim
+91.1 | d | creditor with a right of exclusion (izlučni povjerilac) | is a person with a right to separate a thing that does not belong to the bankruptcy debtor, is not a bankruptcy creditor, and has its right established under special regulations
+91.2 | x | EC | exercise the right of exclusion in the preliminary procedure | the text names no actor (passive)
+91.3 | p | EC | exercise the right of exclusion | after the bankruptcy procedure is opened; at the earliest after the reporting hearing; the text names no actor (passive)
+91.4 | p | T | postpone the request for exclusion for 90 days | the thing is necessary to continue the bankruptcy debtor's business | period_days=90; period_from=the reporting hearing
+91.5 | o | T | obtain the consent of the bankruptcy judge | he needs the thing for a further 90 days after the time limit of st. 4 to continue the business | period_days=90
+91.6 | o | C | deliver the decision to the bankruptcy trustee and the creditor with a right of exclusion | the text names no actor (passive) | | Rješenje se dostavlja...izlučnom povjeriocu
+91.6 | p | participants in the procedure (učesnici postupka) | appeal against the decision | | | a učesnici postupka
+91.7 | d | EC | has for the period until the reporting hearing only claims for excessive wear of the thing subject to exclusion
+91.8 | p | EC | receive compensation for the use of the thing subject to exclusion | after the reporting hearing
+91.9 | p | EC | be fully satisfied for all losses of value of the thing after the reporting hearing
+91.10 | p | EC | exclude the thing after giving the bankruptcy trustee a time limit of eight days | the trustee cannot protect the value of the thing by payments to the creditor | deadline_days=8
+91.11 | p | EC | demand the assignment of the right to the counter-performance | the thing was sold without authorisation by the bankruptcy debtor or temporary trustee before the opening or by the bankruptcy trustee after it; the counter-performance is not yet carried out
+91.12 | p | EC | demand the counter-performance from the bankruptcy estate | it exists in the estate and can be separated from it
+91.13.1 | p | EC | ask for damages as a bankruptcy creditor | the conditions of st. 11 and 12 are not met; the debtor sold the thing
+91.13.2 | p | EC | ask that the thing be an obligation among the debts of the bankruptcy estate | the conditions of st. 11 and 12 are not met; the temporary or bankruptcy trustee sold the thing unlawfully
+92.1 | p | creditors with a right of separate satisfaction on an object of the bankruptcy estate | be satisfied separately from the object for the main claim, interest and costs | under čl. 186 to 195
+92.2.1 | d | creditors with a right of separate satisfaction (razlučni povjerioci) | are mortgage creditors
+92.2.2 | d | creditors with a right of separate satisfaction (razlučni povjerioci) | are creditors that acquired a pledge by law, seizure, court settlement or legal transaction
+92.2.3 | d | creditors with a right of separate satisfaction (razlučni povjerioci) | are creditors to whom the bankruptcy debtor transferred a right as security
+92.2.4 | d | creditors with a right of separate satisfaction (razlučni povjerioci) | are creditors with a right of retention
+93.1 | d | SC | may be bankruptcy creditors | the bankruptcy debtor is personally liable to them
+93.2 | p | SC | be satisfied proportionally from the bankruptcy estate, in proportion to the unsettled part of the claim | only if they give up separate satisfaction or could not be satisfied separately wholly or partly
+94 | d | costs of the bankruptcy procedure and debts of the bankruptcy estate | are settled from the bankruptcy estate before the bankruptcy creditors
+95.1.1 | d | costs of the bankruptcy procedure (troškovi stečajnog postupka) | are the court costs of the bankruptcy procedure
+95.1.2 | d | costs of the bankruptcy procedure (troškovi stečajnog postupka) | are rewards and expenses of expert witnesses, the temporary trustee, the bankruptcy trustee and members of the temporary and permanent creditors' committee
+95.1.3 | d | costs of the bankruptcy procedure (troškovi stečajnog postupka) | are other costs that this or another law sets to be settled as costs of the bankruptcy procedure
+95.2 | o | C | set the costs of st. 1 tač. 2 under the rulebook on fees and rewards for the work of bankruptcy trustees

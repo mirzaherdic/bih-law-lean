@@ -109,7 +109,7 @@ Company law (MH-79; recipe `scripts/corpus/company.py`, details in `sources/`, "
 preduzećima and Zakon o registraciji poslovnih subjekata and the FBiH Zakon o registraciji poslovnih subjekata are ingested, and the
 FBiH Zakon o privrednim društvima (81/15, 75/21; labels restored from the Securities Commission's copy; MH-301). The RS laws
 are ingested too: the Zakon o registraciji poslovnih subjekata (67/13 to 1/26; MH-302) and the Zakon o privrednim društvima (127/08 with
-seven amending acts, no consolidated text; MH-303). The state Okvirni zakon
+seven amending acts, no consolidated text; MH-303), and the bankruptcy and liquidation laws (16/16, 82/19; MH-2322). The state Okvirni zakon
 o registraciji poslovnih subjekata u BiH (42/04, never amended) is ingested from the courts' register of business entities (MH-304).
 Company bylaws (MH-80, Tier 1 dependencies only): one, the FBiH decree on companies with state capital (Zakon o privrednim društvima čl. 247 st. 7),
 incomplete; the others checked and left out are in `sources/fbih--business.md`, "Company bylaws: the dependency check (MH-80)".

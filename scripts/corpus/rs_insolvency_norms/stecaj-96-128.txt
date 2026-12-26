@@ -1,0 +1,144 @@
+96.1.1 | d | debts of the bankruptcy estate (dugovi stečajne mase) | are obligations established by acts of the bankruptcy trustee or otherwise by managing, realising and distributing the estate that are not costs of the procedure
+96.1.2 | d | debts of the bankruptcy estate (dugovi stečajne mase) | are obligations from mutually binding contracts whose performance is demanded for the estate or must follow after the bankruptcy procedure is opened
+96.1.3 | d | debts of the bankruptcy estate (dugovi stečajne mase) | are obligations from unjust enrichment of the bankruptcy estate
+96.1.4 | d | debts of the bankruptcy estate (dugovi stečajne mase) | are means advanced for the preliminary bankruptcy procedure, returned to the person that paid the advance
+96.1.5 | d | debts of the bankruptcy estate (dugovi stečajne mase) | are credits taken to start and maintain business activity during the bankruptcy procedure
+96.2 | d | debts of st. 1 tač. 5 | have the same priority of settlement as the costs of the bankruptcy procedure
+97.1 | o | J | set a hearing on the conditions for opening the bankruptcy procedure | after receiving the temporary trustee's report with the expert's opinion, if an expert was appointed
+97.2 | o | J | call to the hearing the proposer, the bankruptcy debtor, the temporary bankruptcy trustee and, if necessary, the expert witness | the text names no actor (passive)
+97.3 | p | J | set the hearing on the conditions for opening the bankruptcy procedure in the decision initiating the preliminary procedure | in certain cases
+97.4 | o | J | decide to open the bankruptcy procedure or refuse the proposal within three days | | deadline_days=3; deadline_from=conclusion of the hearing
+97.5 | o | J | decide on the costs of the procedure in the decision refusing the proposal
+97.6 | o | J | open the bankruptcy procedure over the bankruptcy debtor's assets | the proposal is admissible; a reason for bankruptcy exists; the assets are expected to suffice for the costs of the procedure
+97.7 | o | J | call creditors and interested persons by a public call on the notice board, electronic board and in Službeni glasnik Republike Srpske to pay an advance for the costs within 15 days | the debtor's assets do not cover the costs; the proposal is admissible and founded | deadline_days=15; deadline_from=publication of the call
+97.8 | o | J | open the bankruptcy procedure and conduct it under this Law | an interested person pays the advance within the time limit of st. 7
+97.9 | p | person that paid the advance | demand its return from every person obliged to submit the proposal to initiate the bankruptcy procedure that failed to do so by its fault | the assets of the bankruptcy estate do not suffice to return the advance
+98.1 | p | J | open the bankruptcy procedure without a preliminary procedure and without examining the reasons | the liquidation trustee submitted the proposal
+98.2 | p | J | open the bankruptcy procedure directly | the proposal was submitted by a creditor with a final decision on enforcement unsettled for 90 days; the text names no actor (passive) | days=90
+98.3 | o | J | accept as a presumption that the debtor's obligation and its inability to pay are proved | in the case of st. 2
+98.4 | o | C | adopt the decision opening the bankruptcy procedure without a preliminary procedure at the same time as the decision discontinuing the restructuring procedure | the restructuring procedure ended without success; not where it is discontinued because the debtor fulfilled all obligations to creditors
+98.5 | p | J | open the bankruptcy procedure directly | the debtor delivered with the proposal the documents of čl. 53 st. 4; the text names no actor (passive)
+99.1 | o | J | appoint the bankruptcy trustee | the bankruptcy procedure is opened
+99.2.1 | o | J | state in the decision opening the bankruptcy procedure the bankruptcy debtor's business name, seat, numbers, main account number and bank | the text names no actor
+99.2.2 | o | J | state in the decision opening the bankruptcy procedure the bankruptcy trustee's name and address | the text names no actor
+99.2.3 | o | J | state in the decision opening the bankruptcy procedure the date and hour of opening | the text names no actor
+99.2.4 | o | J | state in the decision whether the bankruptcy debtor or its representative body submitted the proposal within "30 days" of the occurrence of insolvency | the text names no actor; the item goes on with "kazniće se novčanom kaznom za prekršaj", which does not fit its sentence; čl. 53 st. 6 sets 60 days | deadline_days=30; deadline_from=occurrence of insolvency
+99.3 | d | moment of opening the bankruptcy procedure | is considered to be 12.00 on the day the decision was adopted | the hour of opening is not stated
+100.1 | o | CRS | report their claims to the bankruptcy court under čl. 169 within 30 days | called by the decision opening the bankruptcy procedure | deadline_days=30; deadline_from=publication of the decision in Službeni glasnik Republike Srpske
+100.2 | o | CRS | inform the bankruptcy trustee within 30 days which security rights they claim on which objects of the debtor's assets, their type and reason and the secured claim | called by the decision opening the bankruptcy procedure | deadline_days=30; deadline_from=publication of the decision in Službeni glasnik Republike Srpske
+100.3 | o | persons with obligations to the bankruptcy debtor | perform them to the bankruptcy debtor without delay | called by the decision opening the bankruptcy procedure
+101.1 | o | J | set in the decision opening the bankruptcy procedure the hearing of the creditors' assembly that decides on the further course on the basis of the trustee's report (reporting hearing)
+101.2 | x | ASM | hold the reporting hearing before the hearing for examining claims or within 15 days of it | the text: "niti 15 dana od ročišta"; it names no actor | days=15
+101.3 | d | examination hearing (ispitno ročište) | is the creditors' assembly examining the reported claims, made up of creditors that reported their claims to the court
+101.4 | d | period between the end of the time limit for reporting claims and the hearing for examining claims | is at least eight and at most 30 days | | days_min=8; days_max=30
+101.5 | p | C | hold the reporting and the examination hearing at the same time | the text names no actor
+102.1 | o | C | publish the decision opening the bankruptcy procedure on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website
+102.2 | o | C | deliver a copy of the decision to the competent prosecutor's office, the Tax Administration of Republika Srpska and the Indirect Taxation Authority of BiH, and inform them where bankruptcy is not opened for lack of an estate | the text names no actor (passive)
+102.3 | o | C | deliver the decision of st. 1 to the stock exchange in written or electronic form at the latest on the next day | the company is a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=adoption of the decision
+102.4.1 | o | C | deliver to APIF, besides the decision, a notice whether the debtor or its representative body submitted the proposal within 60 days of the occurrence of insolvency | the proposer is the bankruptcy debtor | deadline_days=60; deadline_from=occurrence of insolvency
+102.4.2 | o | C | deliver to APIF, besides the decision, a notice whether the creditor submitted the proposal after the 60 days in which the debtor or its representative body had to submit it | the proposer is a creditor | deadline_days=60; deadline_from=occurrence of insolvency
+103..1 | o | C | order the entry in the register of business entities of the mark "u stečaju" with the debtor's name and of the bankruptcy trustee's name instead of the director's | the bankruptcy debtor or objects of its assets are entered in public registers
+103..2 | o | C | order the entry of the refusal of the proposal for lack of an estate | the bankruptcy debtor is a legal person, which by that refusal ceases to exist
+103..3 | o | C | order the entry of the end of the bankruptcy procedure | the bankruptcy debtor or objects of its assets are entered in public registers
+104.1 | o | C | decide on the proposal to open the bankruptcy procedure by a decision (rješenje)
+104.2 | p | P | appeal to the second-instance court within eight days | the court refuses the proposal to open the bankruptcy procedure | deadline_days=8; deadline_from=delivery of the decision
+104.3 | p | BD | appeal to the second-instance court within eight days | the court accepts the proposal to open the bankruptcy procedure | deadline_days=8; deadline_from=delivery of the decision
+104.4 | d | appeals of st. 2 and 3 | do not suspend enforcement of the decision
+104.5 | o | C | publish the final decision repealing the decision opening the bankruptcy procedure | the text names no actor (passive)
+104.6 | d | consequences of the repealed decision opening the bankruptcy procedure | remain in force | čl. 102 st. 1 applies appropriately to the procedure of adopting the decision
+104.7 | d | legal consequences of opening the bankruptcy procedure | are considered to have begun on the day the first decision was published on the boards, in Službeni glasnik Republike Srpske and on the APIF website | that decision was repealed on appeal; bankruptcy was opened in the repeated procedure
+105 | d | rights of the bankruptcy debtor to manage and dispose of the bankruptcy estate, and rights of its organs, procurators, representatives and agents | pass to the bankruptcy trustee when the bankruptcy procedure is opened
+106.1 | d | disposals of the bankruptcy estate by the bankruptcy debtor after the bankruptcy procedure is opened | have no legal effect | not disposals covered by the general rules on protection of trust in public registers of real property
+106.2 | p | T | demand the return of the object of the disposal | the other party gets back its counter-performance if it still exists in the bankruptcy estate
+106.3 | d | disposals of the bankruptcy estate by the bankruptcy debtor on the day the bankruptcy procedure is opened | are considered made after it was opened
+107.1 | d | person that performs an obligation directly to the bankruptcy debtor after the bankruptcy procedure is opened | is released from performing to the bankruptcy trustee | only if it did not know of the opening at the time of performance
+107.2 | d | person of st. 1 | is presumed not to have known of the opening | it performed before the public announcement of the opening
+108.1 | d | dissolution of a legal community of the bankruptcy debtor and a third person (co-ownership, joint ownership, partnership) | is carried out outside the bankruptcy procedure
+108.2 | p | members of the legal community | demand separate satisfaction of obligations from the community from the part of the debtor's assets obtained by its dissolution | the text names no actor (passive)
+108.3 | d | contract clauses that exclude, permanently or for a time, the right to demand dissolution of the community or set a special notice period for it | have no effect in the bankruptcy procedure
+109.1 | d | court, administrative and arbitration proceedings | are interrupted when the bankruptcy procedure is opened | they concern the bankruptcy estate
+109.2 | d | interruption of st. 1 | lasts until the bankruptcy procedure is concluded | the proceedings are not continued earlier under st. 3, 4 and 5
+109.3 | p | T; opposing party | continue legal disputes on assets of the bankruptcy estate in the state in which they are | the bankruptcy debtor is the claimant; the dispute was pending when bankruptcy was opened
+109.4.1 | p | T; opposing party | take over pending legal disputes in which the bankruptcy debtor is the defendant | they concern the exclusion of an object from the bankruptcy estate
+109.4.2 | p | T; opposing party | take over pending legal disputes in which the bankruptcy debtor is the defendant | they concern separate satisfaction
+109.4.3 | p | T; opposing party | take over pending legal disputes in which the bankruptcy debtor is the defendant | they concern debts of the bankruptcy estate
+109.5 | p | BC | propose the continuation of proceedings started earlier within a preclusive 30 days | its claim was disputed | deadline_days=30; deadline_from=the examination hearing where the claim was disputed
+109.6 | d | opponent in the dispute | may realise the costs of the litigation only as a bankruptcy creditor | the bankruptcy trustee acknowledges the claim immediately
+109.7 | o | court of general jurisdiction (sud opšte nadležnosti) | declare by a decision that it has no subject-matter and territorial jurisdiction and cede the case to the court conducting the bankruptcy over the defendant | the interrupted litigation was before it and it continues the proceedings
+109.8 | o | court that does not conduct the bankruptcy over the defendant | declare by a decision that it has no territorial jurisdiction and cede the case to the court conducting the bankruptcy | the litigation was before it and it continues the proceedings
+109.9 | x | PARTY | bring a separate appeal against the decisions of st. 7 and 8 | the text names no actor (passive)
+110 | x | BC | realise their claims against the bankruptcy debtor otherwise than in the bankruptcy procedure
+111 | d | right of separate satisfaction or other security acquired by a bankruptcy creditor on assets of the bankruptcy estate | ceases when the bankruptcy procedure is opened | acquired in the 90 days before the proposal to open the procedure or after it | period_days=90
+112.1 | x | BC | seek enforcement against the bankruptcy debtor or security on parts of the assets of the bankruptcy estate | after the bankruptcy procedure is opened
+112.2 | d | proceedings of st. 1 pending when the bankruptcy procedure is opened | are interrupted
+112.3 | c | J | decides on objections under st. 1 against the admissibility of enforcement
+112.4.1 | p | SC | realise secured claims separately, by the rules of enforcement procedure | prior consent of the bankruptcy trustee; the thing is sold in the reorganisation of the bankruptcy debtor
+112.4.2 | p | SC | realise secured claims separately, by the rules of enforcement procedure | prior consent of the bankruptcy trustee; the thing is sold in the sale of the bankruptcy debtor as a legal person
+112.4.3 | p | SC | realise secured claims separately, by the rules of enforcement procedure | prior consent of the bankruptcy trustee; the thing is sold as a whole because it is a functional whole
+112.5 | o | SC | submit the request for the consent of st. 4 to the bankruptcy trustee within 15 days | | deadline_days=15; deadline_from=the reporting hearing | Razlučni povjerioci podnose...stava 4. ovog člana
+112.5 | o | T | decide on the request within 15 days after obtaining the opinion of the creditors' committee | | deadline_days=15; deadline_from=receipt of the request | a stečajni upravnik je
+112.6 | d | consent of the bankruptcy trustee | is considered given | he does not declare himself within the time limit of st. 5
+112.7 | d | BD | takes over liability for the damage the creditor with a right of separate satisfaction would suffer | the bankruptcy trustee refuses the request (printed "iz stava 3."; the request is in st. 5)
+112.8 | p | C | decide that enforcement is not started "u skladu sa stavom 7." or postpone it | after receiving the proposal for enforcement; postponement: the bankruptcy trustee secures adequate protection of the claim
+112.9 | d | adequate protection of a claim with a right of separate satisfaction (odgovarajuća zaštita) | is protection acknowledged by a court decision so that the value of the guarantee suffices for the postponement not to harm the creditor
+112.10 | d | enforcement procedure started earlier | is discontinued | the creditor chooses to realise its right to satisfaction from the secured thing in the bankruptcy procedure
+113.1 | x | MC | enforce debts of the bankruptcy estate not established by a legal act of the bankruptcy trustee | within six months; the text names no actor (passive) | period_months=6; period_from=opening of the bankruptcy procedure
+113.2.1 | d | provision of st. 1 | does not apply to obligations of the estate from a mutually binding contract whose performance the bankruptcy trustee chose
+113.2.2 | d | provision of st. 1 | does not apply to obligations from a continuing obligation relation after the first date on which the bankruptcy trustee could terminate the contract
+113.2.3 | d | provision of st. 1 | does not apply to obligations from employment or another continuing relation where the bankruptcy trustee asked for the counter-performance for the estate
+114.1 | x | any person | validly acquire rights on parts of the assets of the bankruptcy estate | after the bankruptcy procedure is opened; also where the acquisition does not rest on the debtor's disposal, enforcement or security for a bankruptcy creditor; the text names no actor
+114.2 | d | provisions of st. 1 | do not apply to acquisition in trust in the public records of real property and rights on it
+115.1 | o | J | adopt a decision that certain or all postal items for the bankruptcy debtor be delivered to the bankruptcy trustee | at the trustee's request or ex officio; necessary to clarify or prevent legal acts of the debtor harmful to creditors
+115.2 | o | J | give reasons for the decision of st. 1 | the text names no actor (passive)
+115.3 | p | T | open the postal items delivered to him
+115.4 | o | T | deliver without delay to the bankruptcy debtor the items whose content does not concern the bankruptcy estate | the text names no actor (passive)
+115.5 | o | T | record the post received by the rules on office work | the text names no actor (passive)
+115.6 | p | BD | appeal to the second-instance court against the decision on the ban on post
+115.7 | o | J | repeal the decision on the ban on post after hearing the bankruptcy trustee | the reasons for the ban ceased
+116.1 | o | BD | inform the bankruptcy court, the trustee, the creditors' committee and, on the judge's order, the creditors' assembly of all circumstances concerning the procedure
+116.2 | o | BD | hand over all necessary documents to the bankruptcy trustee and help him in his tasks
+116.3 | o | BD | be at the bankruptcy judge's disposal for information and cooperation and refrain from acts contrary to these obligations | on the bankruptcy judge's order
+116.4 | o | J | order the bankruptcy debtor to declare in minutes before the judge that it gave the information correctly and fully to the best of its knowledge and conscience | necessary to obtain true statements
+116.5.1 | p | J | order against the bankruptcy debtor the coercive measures of čl. 22 st. 4 | it refuses information, statements on the completeness of the data or cooperation with the bankruptcy trustee
+116.5.2 | p | J | order against the bankruptcy debtor the coercive measures of čl. 22 st. 4 | it evades or intends to evade information and cooperation despite the court's order, in particular by preparing to flee
+116.5.3 | p | J | order against the bankruptcy debtor the coercive measures of čl. 22 st. 4 | necessary to prevent acts contrary to its obligations of information and participation, in particular to secure the bankruptcy estate
+116.6 | d | ordering and carrying out means of coercion and legal remedies against them | follow čl. 22 st. 3, 4 and 5
+117.1 | d | provisions of čl. 115 and 116 | apply appropriately to members of the management or supervisory body and to members liable with their assets who are authorised to represent | the bankruptcy debtor is a legal person
+117.2 | d | provisions of st. 1 | do not apply to persons that left the functions of member of the management or supervisory board two years before the proposal to open bankruptcy | | period_years=2
+118 | c | T | alone submits, during the bankruptcy procedure, a claim against the members of the company on the basis of their personal liability | the bankruptcy procedure was opened over a company whose members are personally liable for its obligations
+119.1 | p | T | perform the contract instead of the bankruptcy debtor and demand performance from the other party | neither party, or not fully, performed the mutually binding contract when bankruptcy was opened (the text: "stečajni dužnik ili njegov saugovarač")
+119.2 | o | T | state within 15 days whether he intends to ask for performance of the contract | the other party calls him to exercise the right of choice | deadline_days=15; deadline_from=opening of the bankruptcy procedure
+119.3 | x | T | demand performance of the contract | he does not deliver the statement within the time limit of st. 2
+119.4 | d | other party to the contract | may realise its claim for non-performance only as a bankruptcy creditor | the bankruptcy trustee refuses performance
+120.1 | x | T | choose performance of a contract | the time of performance is fixed and came after the bankruptcy procedure was opened; the text names no actor
+120.2 | p | other contracting party of the bankruptcy debtor | ask for compensation for non-performance as a bankruptcy creditor
+120.3 | d | compensation for non-performance of a fixed transaction | is the difference between the agreed price and the market price valid at the place of performance for fixed contracts on the day bankruptcy was opened
+121.1 | d | other contracting party that partly performed a divisible performance before bankruptcy was opened | may realise its claim to the matching counter-performance as a bankruptcy creditor | also where the bankruptcy trustee demands performance of the rest
+121.2 | x | other contracting party of the bankruptcy debtor | demand the return from the bankruptcy estate of what passed into the debtor's assets by its partial performance before bankruptcy was opened | on the ground that its right to the counter-performance is not fulfilled
+122.1 | p | creditor secured by a pre-notation (predbilježba) in the public record of real property | satisfy its claim as a creditor of the bankruptcy estate | the pre-notation secures a claim to acquire, end or change a right on the debtor's real property or on a right entered for it
+122.2 | d | provision of st. 1 | applies | the bankruptcy debtor took on further obligations to the creditor but did not perform them wholly or partly
+122.3 | d | provision of st. 1 | applies appropriately to pre-notations entered in other public records
+123.1 | p | buyer (kupac) | ask for performance of the contract of sale | before bankruptcy was opened the debtor sold a movable thing with retention of title and gave the buyer possession
+123.2 | d | provision of st. 1 | applies also where the bankruptcy debtor took on further obligations to the buyer but did not perform them wholly or partly
+123.3 | p | T | exercise the right of choice under čl. 119 | before bankruptcy was opened the debtor bought a movable thing with retention of title and received possession from the seller
+124.1 | d | lease relations of the bankruptcy debtor on real property | continue with effect for the bankruptcy estate
+124.2 | d | other contracting party of the lease | may realise rights for the period before bankruptcy was opened only as a bankruptcy creditor
+125.1 | d | disposals of lease claims for a later time by the bankruptcy debtor as lessor of real property | are effective only for the rent of the calendar month running when bankruptcy is opened | made before bankruptcy was opened
+125.2 | d | disposal of the lease claims | has effect also for the next calendar month | bankruptcy was opened after the fifteenth day of the month | day_of_month_after=15
+125.3 | d | collection of the rent | is considered a disposal of st. 1
+125.4 | d | disposal by enforcement | is equal to disposal by contract
+125.5 | p | lessee (zakupac) | set off the claim of rent for the period of st. 1 against its claim on the bankruptcy debtor
+125.6 | d | provision of st. 5 | does not affect the application of čl. 132 and čl. 133 tač. 2 to 4
+126.1 | p | T | terminate the lease of real property the bankruptcy debtor entered as lessee at the end of each month with two months' notice | regardless of the agreed duration | notice_months=2
+126.2 | p | other party to the lease | demand as a bankruptcy creditor damages for the early end of the contract | the bankruptcy trustee terminates the lease
+126.3 | p | T; other party to the lease | withdraw from the contract | the bankruptcy debtor had not taken possession of the real property when bankruptcy was opened
+126.4 | p | other party to the lease | demand as a bankruptcy creditor damages for the early end of the contract | the bankruptcy trustee withdraws under st. 3
+126.5 | o | T; other party to the lease | inform the other party within 15 days whether it intends to withdraw from the contract, or lose the right to withdraw | the text counts from the conclusion of the contract | deadline_days=15; deadline_from=conclusion of the contract
+127..1 | x | other party to the lease | terminate the lease the bankruptcy debtor entered as lessee | after the proposal to open bankruptcy; because of delay in paying rent from the period before the proposal
+127..2 | x | other party to the lease | terminate the lease the bankruptcy debtor entered as lessee | after the proposal to open bankruptcy; because the bankruptcy debtor's financial situation worsened
+128.1 | d | employment contracts of the bankruptcy debtor's workers | end on the day the bankruptcy procedure is opened
+128.2 | o | T | inform the workers in writing that their employment ended
+128.3 | p | T | conclude new employment contracts with persons needed to continue the business or conduct the bankruptcy procedure | first of all with the bankruptcy debtor's workers whose contracts ended
+128.4 | p | T | engage experts for professional tasks | complex bankruptcy cases and cases with a larger estate; consent of the creditors' committee | | Za obavljanje stručnih...odbora povjerilaca
+128.4 | p | J | give the consent to engaging experts | the creditors' committee does not give it or was not founded; the judge considers the tasks necessary | | a ako odbor
+128.5 | d | right to damages for the early end of the employment contract, severance pay and other rights acquired by the day bankruptcy is opened | are realised as bankruptcy claims of the general payment rank

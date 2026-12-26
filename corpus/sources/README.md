@@ -359,6 +359,7 @@ Every section of the source records in this directory and the files that hold it
 | Courts and review of legal acts (MH-2318) | `brcko` |
 | Courts and the Constitutional Court (MH-2318) | `rs` |
 | Bankruptcy and liquidation laws (MH-2321) | `fbih--insolvency`, `brcko` |
+| Bankruptcy and liquidation laws (MH-2322) | `rs--insolvency` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
 | Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
