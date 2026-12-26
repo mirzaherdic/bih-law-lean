@@ -110,7 +110,7 @@ theorem unsettled : ¬ Settled (range 20151107) ceiling ∧ ¬ Settled ceiling (
 theorem collide_of (date : Nat) (s : Offender) (hn : s.naturalPerson = true) (hp : s.payer = true) (ha : s.independentActivity = true)
     (ho : s.offence ≠ .other) (hc : s.craftsman = false) : Collide (range date) ceiling s :=
   ⟨Norm.applies_of_no_exceptions rfl ⟨hn, hp, ha, ho⟩, Norm.applies_of_no_exceptions rfl ⟨hn, hc⟩,
-    km 20000, ⟨by decide, by decide⟩, by show ¬ km 20000 ≤ km 10000; decide⟩
+    km 15000, ⟨by decide, by decide⟩, by show ¬ km 15000 ≤ km 10000; decide⟩
 
 /-- The witness in words: a farmer with two workers does not file their applications for insurance and is fined 15.000 KM. ZJS čl. 30 st. 3 allows that
 amount for a 'poduzetnik'; ZP čl. 22 st. 5 allows at most 10.000 KM for a natural person who runs no 'obrt'. -/
