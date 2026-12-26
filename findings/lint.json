@@ -4253,5 +4253,43 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiUredbaONacinuOstvarivanjaPravaNaNaknade.lint_00314",
   "found_in": "MH-2217"
+ },
+ {
+  "id": "LINT-00320",
+  "category": "broken_internal_ref",
+  "act": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini",
+  "article": "čl. 289",
+  "quote": "stava (1) tačka b), stava (2) tačka c), stava (3) tačka d), stava (4) tačka d) i stava (5) tačka d) ovog člana",
+  "target": "čl. 289 st. 3 tač. d",
+  "target_act": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini",
+  "target_article": "čl. 289",
+  "target_paragraph": 3,
+  "target_item": {
+   "kind": "letter",
+   "label": "d"
+  },
+  "evidence": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini čl. 289 st. 3 lists 3 lettered points (a, b, c) and no point d. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaOProvodjenjuZakonaOCarinskojPoliticiUBosniIHerceg.lint_00320",
+  "found_in": "MH-2236"
+ },
+ {
+  "id": "LINT-00321",
+  "category": "broken_internal_ref",
+  "act": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini",
+  "article": "čl. 331",
+  "quote": "člana 289. stav (3) tač. a), c) i d) ove odluke",
+  "target": "čl. 289 st. 3 tač. d",
+  "target_act": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini",
+  "target_article": "čl. 289",
+  "target_paragraph": 3,
+  "target_item": {
+   "kind": "letter",
+   "label": "d"
+  },
+  "evidence": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini čl. 289 st. 3 lists 3 lettered points (a, b, c) and no point d. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaOProvodjenjuZakonaOCarinskojPoliticiUBosniIHerceg.lint_00321",
+  "found_in": "MH-2236"
  }
 ]

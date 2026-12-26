@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2236 · Ingested an excerpt of the decision implementing the state customs policy law (13/19 with nine amending acts to 28/26): 320 articles, 75 edits, the chapters whose articles the law 28/22 fines; 2 lint entries; extraction (5 parts) and candidate search filed
 - 2026-12-26 · MH-1822 · 13 more judgments and rulings of the Constitutional Court of FBiH read (Kanton 10 and Zapadnohercegovački gazettes, bulletin of the Court of BiH); U-12/99 on the names 'županija' and 'guverner' noted in the HNK Constitution; 31 of the 112 unread numbers were not judgments of the Court, 75 remain
 - 2026-12-26 · MH-2232 · State Zakon o carinskoj politici (58/15), part 1: 311 norms of čl. 1 to 70, every paragraph and list item linked; one builder for the three parts (scripts/corpus/state_customs_policy_norms.py)
 - 2026-12-26 · MH-2222 · Norms of the RS decree on the purpose, criteria and conditions of state aid (111/20) extracted: 140 articles, 1,105 norms, every paragraph and item linked; leads for MH-2224 in corpus/notes/rs.md

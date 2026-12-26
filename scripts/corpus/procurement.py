@@ -669,6 +669,8 @@ def build_act(act: dict, offline: bool) -> None:
                 meta[k] = old[k]
     if act.get("published"):
         meta["published"] = act["published"]
+    if act.get("excerpt"):   # only some chapters kept (corpus/README.md "Excerpts"), set by the act's "fix" (MH-2236)
+        meta["excerpt"] = act["excerpt"]
     if act.get("repealed"):   # articles another act repealed, emptied by an amend.py "repeal" edit (MH-392)
         empty = {a["article"] for a in articles if not a["paragraphs"]}
         if set(act["repealed"]) != empty:

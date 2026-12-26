@@ -56,7 +56,7 @@ finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na
 | state | Zakon o carinskim prekršajima Bosne i Hercegovine (28/22) | sluzbenilist.ba act page `akt/aaSOa8R2btI=` | **Ingested** (46 articles), `state_customs_misdemeanours.py`. Compared word by word with the UIO's PDF of the gazette pages (`PROPISI/3_Carina/1_Zakoni/B/B-8-…-28-22-06-05-22.pdf`), an OCR'd scan: only misread letters and digits differ |
 | state | Zakon o carinskim prekršajima Bosne i Hercegovine (88/05) | UIO, B-7 in the same folder | **Not ingested**: repealed by 28/22 čl. 45; it matters only for proceedings begun before 1. 8. 2022 and as the more favourable law (28/22 čl. 44) |
 | state | Zakon o carinskoj politici u Bosni i Hercegovini (58/15) | sluzbenilist.ba act page `akt/tXsn4zVFCEA=` (free, whole text, 279 articles) | Not ingested yet, to be ingested: 28/22 fines breaches of its articles, and the VAT, excise and indirect tax procedure laws refer to customs regulations. No amending law in the act lists 2015–2026 |
-| state | Odluka o provođenju Zakona o carinskoj politici u BiH (13/19; amended 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26) | act page `akt/WUZrKpU9vmY=` | Not ingested: 566 articles and technical annexes. Čl. 566 st. 1 with 23/22 gives the day from which 58/15 and 28/22 apply, 1. 8. 2022 |
+| state | Odluka o provođenju Zakona o carinskoj politici u BiH (13/19; amended 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26) | act page `akt/WUZrKpU9vmY=` | **Ingested as an excerpt** (MH-2236, below): 566 articles and technical annexes. Čl. 566 st. 1 with 23/22 gives the day from which 58/15 and 28/22 apply, 1. 8. 2022 |
 
 - **Amendments**: act lists 2005–2026, no act amending 28/22 (issues with an empty act list not covered are named in `meta.json`).
 
@@ -211,10 +211,25 @@ The act lists show the titles only: which decree replaced which has to be read i
 - **Amendments**: act lists 2015–2026, none; issues not conclusive are in `meta.json`.
 - **UIO's list** `uino.gov.ba/portal/bs/propisi/carina/` links all customs acts; the folders themselves answer 403.
 
-**Bylaws under the law**, none ingested (act pages of sluzbenilist.ba, free):
+**Bylaws under the law** (act pages of sluzbenilist.ba, free):
 
 | Bylaw | Gazette | Act page | Needed? |
 |---|---|---|---|
-| Odluka o provođenju Zakona o carinskoj politici u BiH (čl. 276 st. 1) | 13/19; 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26 | `WUZrKpU9vmY=` | In part: the articles whose breach the customs misdemeanours law 28/22 čl. 30–32 fines (28–32, 41, 106, 107, 112, 184, 203, 210, 222, 225, 272, 277, 279, 280, 288, 316, 374, 410, 411, 413, 414, 417–431, 448, 449, 452, 462, 492–494) and čl. 566 (application). The technical annexes are not |
+| Odluka o provođenju Zakona o carinskoj politici u BiH (čl. 276 st. 1) | 13/19; 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26 | `WUZrKpU9vmY=` | **Ingested in part** (MH-2236, below): the chapters of the articles whose breach the customs misdemeanours law 28/22 čl. 30–32 fines (28–32, 41, 106, 107, 112, 184, 203, 210, 222, 225, 272, 277, 279, 280, 288, 316, 374, 410, 411, 413, 414, 417–431, 448, 449, 452, 462, 492–494) and čl. 566 (application). The technical annexes are not |
 | Odluka o uvjetima i postupku ostvarivanja prava na oslobađanje od plaćanja uvoznih i izvoznih dažbina (čl. 208) | 24/18; 79/26 | `PQMVaPuNJM0=`; `N7GJhgqwpNs=` | Yes: it sets the conditions of the exemptions of čl. 207 and began their application |
 | Odluka o nepreferencijalnom porijeklu robe (čl. 32 st. 2) | 37/19 | `8M2Y9PAXFHQ=` | Not now: mostly technical rules per tariff heading |
+
+## Decision implementing the customs policy law (MH-2236)
+
+`corpus/state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini`, an excerpt (320 articles), built by `scripts/corpus/state_customs_decision.py` (edits: `scripts/corpus/amendments/state-odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini.json`). Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| 13/19 (21. 2. 2019) | act page of sluzbenilist.ba, `WUZrKpU9vmY=`, free, about 110 MB (the annexes are pictures in it) | The text |
+| Its gazette pages | UIO, `PROPISI/3_Carina/4_Odluke/B/B-H-S-1-Odluka-o-sprovodenju-carinske-politike-13-19.pdf`, 196 MB, 1608 pages with a text layer; the Bosnian articles are pages 1–101, the Bosnian annexes and the other editions follow | All 566 articles compared word by word: the act page only breaks off the title 2.5. before čl. 424 |
+| 54/19, 21/20, 47/21 (VM broj 142/21 and 138/21), 49/21, 4/22, 23/22, 6/23, 28/26 | act pages `lEMqM2LDW5E=`, `AaxEgztz5k76kjn45hhm5Q3w=`, `XD3cREcZOs8=` and `LrKkohz4nh78h7745ApM4=`, `maayoqfwnJs=`, `2ytkwGqz3qU=`, `MkyE1gagztz5k76kjn45hAhk=`, `gztz5k76kjn45hgSr0Qpg22E=`, `L0cRasgGSVQ=` | Applied (75 edits) |
+| Gazette pages of 47/21, 6/23, 28/26 | the free PDF of issue 47/21 (`PdfDownload`); UIO, `4_Odluke/B/B-H-S-1-6-…-6-23-27-01-23.pdf` and `B-H-S-1-7-…-28-26-21-04-2026.pdf` | The inserted words found in them. UIO's file for 47/21 (folder `S/`) holds only VM broj 138/21 |
+| Table of the articles of 13/19 and of the law | `4_Odluke/B/B-1-1-1-Korelacijska-tabela-ZCP-Odluka-13-19-latinica-24-10-19.pdf` | Not used |
+
+- **Left out**: the chapters with no article fined by 28/22 čl. 30–32 (`meta.json` `excerpt`), and annexes 1 to 72. To add a chapter, name one of its articles in `FINED`; 47/21 (142/21) čl. 1 then has to be applied to čl. 133.
+- **Amendments**: act lists 2019–2026; issues not conclusive are in `meta.json`. No decision of the Authority starting the new version of the transit system (28/26 čl. 20 st. 2) was found in them.

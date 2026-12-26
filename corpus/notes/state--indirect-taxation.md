@@ -38,3 +38,22 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
   - čl. 11 (an appeal does not stay execution) and čl. 9 st. 5 (the authority may extend its own time limit) with the state administrative procedure law;
   - čl. 4 tač. a ('lice' in three points) with 28/22 čl. 2 tač. g (five points);
   - čl. 4 tač. d and čl. 276 st. 2 cite čl. 32 st. 3 for a regulation that st. 2 provides for.
+
+## Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236)
+
+Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt; no norms yet
+
+- **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
+  čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
+- **Dates.** Applied from 1. 8. 2022, with the law and 28/22. The summary declarations (čl. 103–114, 452, 491–496) apply from a day not known here (čl. 566 st. 2), though 28/22 čl. 30 st. 1 tač. d fines them.
+- **Čl. 261 st. 2, 262 st. 1, 265 st. 2 tač. a and 276** stand here in the wording of 28/26, which on the new annexes does not apply yet (28/26 čl. 20 st. 2 and 3); the wording in use until then is in `meta.json` notes. A norm on them says so in
+  `conditions`.
+- **'Zakon'** is 58/15; 'carinski organ' the Indirect Taxation Authority. A citation of an article not kept is not a broken reference (`excerpt`).
+- **Leads, not searched** (seen at ingest, when the act was not read in full):
+  - 28/22 čl. 30 st. 1 tač. i fines not writing the events of čl. 279 into the transit accompanying document; since 47/21 čl. 279 asks the carrier to present the goods, and the customs authority records the events (st. 2, 4), so no
+    duty to write remains;
+  - 28/22 čl. 30 st. 1 tač. j fines not presenting that document (čl. 277, 280); since 28/26 both ask for the MRN number instead;
+  - čl. 279 st. 1 tač. g defines what is not an incident, inside the list of incidents; st. 3 still names the document that 28/26 removed from st. 1;
+  - čl. 280 st. 5 and čl. 281 st. 2 after 28/26 with čl. 276 (the document is issued only on request);
+  - čl. 308 st. 2 and 4 ('početka primjene ove odluke' in a text inserted by 28/26: of 13/19 or of 28/26?);
+  - čl. 289 st. 8 and 331 st. 1 cite a point that 47/21 renumbered (LINT-00320, LINT-00321).

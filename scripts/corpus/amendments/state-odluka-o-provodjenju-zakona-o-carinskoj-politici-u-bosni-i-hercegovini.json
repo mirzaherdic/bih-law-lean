@@ -1,0 +1,694 @@
+[
+ {
+  "op": "replace",
+  "by": "54/19 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "01. avgusta 2019. godine",
+  "new": "31. januara 2020. godine"
+ },
+ {
+  "op": "replace",
+  "by": "21/20 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "31. januara 2020.",
+  "new": "01. jula 2021."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "47/21-VM-142/21 čl. 2",
+  "article": "čl. 261",
+  "paragraph": 2,
+  "expect": "(2) Pojedinosti i struktura",
+  "text": "(2) Pojedinosti i struktura podataka provozne deklaracije iz stava (1) ovog člana navedeni su u Prilogu 38. i Prilogu 39. ove odluke. Na tu provoznu deklaraciju primjenjuje se i Prilog 23. i Prilog 24. ove odluke, osim ako je u Prilogu 38. i Prilogu 39. ove odluke navedeno drugačije."
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 3",
+  "article": "čl. 263",
+  "expect": "U slučaju iz člana 262.",
+  "paragraphs": [
+   "U slučaju iz člana 262. stav (1) tačka a) ove odluke, putnik popunjava provoznu deklaraciju u pisanoj formi u skladu sa članom 139. i Prilogom 39. ove odluke. Na provoznu deklaraciju za putnike primjenjuje se Prilog 23. i Prilog 24. ove odluke, osim ako je u Prilogu 39. ove odluke navedeno drugačije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 4",
+  "article": "čl. 273",
+  "paragraph": 4,
+  "old": "u toj državi.",
+  "new": "u toj državi,\nc) identifikaciona oznaka.",
+  "inserts": [
+   "c) identifikaciona oznaka"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "47/21-VM-142/21 čl. 5",
+  "article": "čl. 276",
+  "paragraph": 2,
+  "expect": "(2) Ako provozna",
+  "text": "(2) Provozni prateći dokument iz stava (1) ovog člana dopunjava se popisom naimenovanja koji odgovara obrascu i uključuje podatke iz Priloga 41. ove odluke. Provozni/sigurnosni prateći dokument iz stava (1) ovog člana, dopunjava se popisom naimenovanja iz Priloga 43. ove odluke. Popis naimenovanja je sastavni dio provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "47/21-VM-142/21 čl. 5",
+  "article": "čl. 276",
+  "after": 2,
+  "text": "(3) Provozni prateći dokument, provozni/sigurnosni prateći dokument i popis naimenovanja izdaju se u štampanom obliku."
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 6",
+  "article": "čl. 277",
+  "paragraph": 1,
+  "old": "Provozni prateći dokument ili provozni/sigurnosni prateći dokument",
+  "new": "Provozni prateći dokument ili provozni/sigurnosni prateći dokument sa MRN brojem provozne deklaracije",
+  "inserts": [
+   "sa MRN brojem provozne deklaracije"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 7",
+  "article": "čl. 279",
+  "expect": "(1) Prijevoznik je dužan",
+  "paragraphs": [
+   "(1) Prijevoznik nakon incidenta bez odlaganja predočava robu i provozni prateći dokument ili provozni/sigurnosni prateći dokument, sa MRN brojem provozne deklaracije, najbližem carinskom organu nadležnom prema mjestu gdje se nalazi prijevozno sredstvo, u sljedećim slučajevima:\na) ako je prijevoznik primoran odstupiti od plana puta propisanog u skladu sa članom 268. stav (2) ove odluke zbog okolnosti koje su van njegove kontrole,\nb) ako su plombe u toku prijevoza oštećene ili neovlašteno izmijenjene zbog razloga koji su van kontrole prijevoznika,\nc) ako se roba, pod nadzorom carinskog organa, pretovara sa jednog prijevoznog sredstva na drugo,\nd) ako je, zbog neposredne opasnosti, potrebno odmah djelimično ili potpuno istovariti robu sa plombiranog prijevoznog sredstva,\ne) ako je došlo do incidenta koji može uticati na sposobnost korisnika postupka provoza ili prijevoznika da ispuni svoje obaveze,\nf) ako se promijeni bilo koji element koji čini jedno prijevozno sredstvo iz člana 260. stav (3) ove odluke.",
+   "(2) Ako carinski organ iz stava (1) ovog člana smatra da se predmetni postupak provoza može nastaviti, on preduzima sve mjere koje smatra potrebnim i evidentira relevantne informacije o incidentima iz stava (1) ovog člana u elektronski sistem provoza iz člana 10. ove odluke.",
+   "(3) Prijevoznik nije dužan carinskom organu iz stava (1) ovog člana predočiti robu i provozni prateći dokument ili provozni/sigurnosni prateći dokument, sa MRN brojem provozne deklaracije, pod uvjetom da korisnik postupka provoza ili prijevoznik u ime korisnika postupka provoza dostavi tom carinskom organu relevantne informacije o incidentu u slučajevima:\na) incidenta iz stava (1) tačka c), ako se roba pretovara iz prijevoznog sredstva koje nije plombirano,\nb) incidenta iz stava (1) tačka f), ako je jedno ili više kola ili vagona isključeno iz kompozicije povezanih željezničkih kola ili vagona zbog tehničkih problema,\nc) incidenta iz stava (1) tačka f), ako je promijenjeno vučno vozilo drumskog vozila bez promjene prikolice ili poluprikolice.",
+   "(4) Relevantne informacije u vezi sa incidentima iz stava (1) ovog člana evidentira u elektronski sistem provoza najbliži carinski organ nadležan prema mjestu gdje se nalazi prijevozno sredstvo."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 8",
+  "article": "čl. 281",
+  "paragraph": 1,
+  "old": "u tom carinskom uredu.",
+  "new": "u tom carinskom uredu. Potvrda prijema mora sadržavati upućivanje na MRN broj provozne deklaracije.",
+  "inserts": [
+   "Potvrda prijema mora sadržavati upućivanje na MRN broj provozne deklaracije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 9",
+  "article": "čl. 282",
+  "paragraph": 1,
+  "old": "provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta",
+  "new": "provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta sa MRN brojem provozne deklaracije",
+  "inserts": [
+   "sa MRN brojem provozne deklaracije"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 9",
+  "article": "čl. 282",
+  "paragraph": 2,
+  "old": "provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta",
+  "new": "provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta sa MRN brojem provozne deklaracije",
+  "inserts": [
+   "sa MRN brojem provozne deklaracije"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "47/21-VM-142/21 čl. 9",
+  "article": "čl. 282",
+  "after": 5,
+  "text": "(6) Ako se roba prevozi željeznicom, a jedno ili više kola ili vagona su isključena iz kompozicije povezanih željezničkih kola ili vagona zbog tehničkih problema, kako je navedeno u članu 279. stav (3) tačka b) ove odluke, polazni carinski ured obavještava se najkasnije 12-tog dana od dana predočenja prvog dijela robe."
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 10",
+  "article": "čl. 284",
+  "paragraph": 6,
+  "old": "od dana prijema zahtjeva",
+  "new": "od dana slanja zahtjeva"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 10",
+  "article": "čl. 284",
+  "paragraph": 7,
+  "old": "28",
+  "new": "35"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 10",
+  "article": "čl. 284",
+  "paragraph": 8,
+  "old": "od dana prijema zahtjeva",
+  "new": "od dana slanja zahtjeva"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 10",
+  "article": "čl. 284",
+  "paragraph": 9,
+  "old": "u skladu sa stavom (6)",
+  "new": "u skladu sa stavom (8)"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 10",
+  "article": "čl. 284",
+  "paragraph": 9,
+  "old": "u roku od 40 dana od dana njegova prijema",
+  "new": "u roku 40 dana od dana njegovog slanja"
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 11",
+  "article": "čl. 288",
+  "expect": "Carinski organ može, na zahtjev",
+  "paragraphs": [
+   "Carinski organ može, na zahtjev, odobriti bilo koje od sljedećih pojednostavljenja u vezi sa stavljanjem robe u postupak provoza ili završetkom tog postupka:\na) korištenje sveobuhvatnog osiguranja ili oslobađanje od polaganja osiguranja,\nb) korištenje posebnih plombi, ako je plombiranje potrebno radi osiguranja identifikacije robe stavljene u postupak provoza,\nc) status ovlaštenog pošiljaoca koji omogućava imaocu odobrenja da stavi robu u postupak provoza bez predočenja robe carinskom uredu,\nd) status ovlaštenog primaoca koji omogućava imaocu odobrenja da primi robu koja se kreće u okviru postupka provoza na odobrenom mjestu kako bi se postupak završio u skladu sa članom 283. stav (1) ove odluke,\ne) korištenje postupka provoza u pisanoj formi za robu koja se prevozi vazduhoplovom,\nf) korištenje postupka provoza u pisanoj formi specifičnog za robu koja se prevozi željeznicom,\ng) korištenje postupka provoza u pisanoj formi za robu koja se prevozi morem ili postupka provoza koji se zasniva na manifestu u elektronskoj formi za robu koja se prevozi morem,\nh) korištenje postupka provoza na osnovu elektronskog prijevoznog dokumenta kao provozne deklaracije za stavljanje robe u postupak provoza koja se prevozi vazduhoplovom,\ni) korištenje carinske deklaracije sa manjim brojem podataka zahtijevanih za stavljanje robe u postupak provoza (nepotpuna provozna deklaracija)."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "47/21-VM-142/21 čl. 12",
+  "after": "čl. 288",
+  "article": {
+   "article": "čl. 288a",
+   "heading": "(Odobrenje za korištenje nepotpune provozne deklaracije)",
+   "paragraphs": [
+    "Odobrenje u skladu sa članom 288. tačka i) ove odluke za korištenje carinske deklaracije sa manjim brojem podataka zahtjevanih za stavljanje robe u postupak provoza (nepotpuna provozna deklaracija) izdaje se za:\na) prijevoz robe željeznicom,\nb) prijevoz robe vazduhoplovom ako se elektronski prijevozni dokument ne koristi kao provozna deklaracija."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 2,
+  "old": "iz člana 288. tač. b), c) i d)",
+  "new": "iz člana 288. tač. b), c), d) i i)"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 3,
+  "old": "u slučaju postupka provoza u pisanoj formi za robu koja se prevozi vazduhoplovom, ",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 3,
+  "old": "\nb) u slučaju postupka provoza koji se zasniva na robnom manifestu u elektronskoj formi za robu koja se prevozi vazduhoplovom, podnosilac zahtjeva je avio - prijevoznik koji obavlja značajan broj letova između polaznog i odredišnog aerodroma i ima sjedište u carinskom području Bosne i Hercegovine ili u tom području ima registriranu poslovnu jedinicu,",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 3,
+  "old": "\nc) ",
+  "new": "\nb) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 3,
+  "old": "\nd) ",
+  "new": "\nc) ",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "after": 5,
+  "text": "(6) Odobrenje iz člana 288. tačka h) ove odluke izdaje se podnosiocu zahtjeva koji ispunjava sljedeće uvjete:\na) podnosilac zahtjeva ima sjedište u carinskom području Bosne i Hercegovine,\nb) podnosilac zahtjeva izjavljuje da će redovno koristiti postupak provoza,\nc) podnosilac zahtjeva ispunjava kriterijum pridržavanja carinskih i poreznih propisa u prethodnom periodu iz člana 8. stav (1) tačka a) Zakona i člana 29. ove odluke,\nd) podnosilac zahtjeva dokazuje visok nivo kontrole svojih djelatnosti i protoka robe kroz sistem upravljanja poslovnim i, prema potrebi, prijevoznim evidencijama koje omogućavaju odgovarajuće carinske kontrole,\ne) podnosilac zahtjeva ima praktične standarde osposobljenosti ili stručne kvalifikacije direktno povezane sa aktivnosti koja se obavlja,\nf) podnosilac zahtjeva obavlja značajan broj letova između polaznog i odredišnog aerodroma,\ng) podnosilac zahtjeva je dokazao da može osigurati da podaci iz elektronskog prijevoznog dokumenta budu dostupni polaznom carinskom uredu u polaznom aerodromu i odredišnom carinskom uredu u odredišnom aerodromu, te da su ti podaci isti u polaznom carinskom uredu i odredišnom carinskom uredu."
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 9,
+  "old": "(8) ",
+  "new": "(9) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 8,
+  "old": "(7) ",
+  "new": "(8) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 13",
+  "article": "čl. 289",
+  "paragraph": 7,
+  "old": "(6) ",
+  "new": "(7) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 14",
+  "article": "čl. 303",
+  "paragraph": 9,
+  "old": "(9) Praćenje",
+  "new": "(9) Garantni carinski ured prati osiguranje. Praćenje",
+  "inserts": [
+   "Garantni carinski ured prati osiguranje"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "paragraph": 2,
+  "old": "da je dovoljno finansijski likvidan",
+  "new": "da ima dobro finansijsko stanje",
+  "count": 3
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "paragraph": 2,
+  "old": "\n6) podnosilac zahtjeva može dokazati da raspolaže dovoljnim finansijskim sredstvima da može izvršiti svoje obaveze za dio referentnog iznosa koji nije pokriven osiguranjem,",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "paragraph": 2,
+  "old": "\n7) podnosilac zahtjeva može dokazati da raspolaže dovoljnim finansijskim sredstvima da može izvršiti svoje obaveze za dio referentnog iznosa koji nije pokriven osiguranjem,",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "paragraph": 2,
+  "old": "\n12) podnosilac zahtjeva može dokazati da raspolaže dovoljnim finansijskim sredstvima da može izvršiti svoje obaveze za dio referentnog iznosa koji nije pokriven osiguranjem.",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "after": 2,
+  "text": "(3) Prilikom provjere da li podnosilac zahtjeva ima dobro finansijsko stanje u svrhu izdavanja odobrenja za korištenje sveobuhvatnog osiguranja u umanjenom iznosu ili oslobađanje od polaganja osiguranja, kao što je propisano stavom (2) tačka a) alineja 5), stavom (2) tačka b) alineja 6) i stavom (2) tačka c) alineja 11) ovog člana, carinski organ uzima u obzir sposobnost podnosioca zahtjeva da ispuni svoje obaveze plaćanja duga ili drugih naknada koje mogu nastati za robu koja je u postupku provoza, a koje nisu obuhvaćene tim osiguranjem."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "47/21-VM-142/21 čl. 15",
+  "article": "čl. 304",
+  "after": 3,
+  "text": "(4) Ako je opravdano, carinski organ može uzeti u obzir rizik od nastaka tih dugova, uzimajući u obzir vrstu i obim poslovnih aktivnosti podnosioca zahtjeva povezanih sa carinom i vrstu robe za koju se zahtijeva osiguranje."
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 16",
+  "article": "čl. 311",
+  "expect": "(1) Posebne plombe",
+  "paragraphs": [
+   "(1) Posebne plombe moraju biti u skladu sa karakteristikama propisanim Prilogom 37. ove odluke.",
+   "(2) Ako je plombe certificiralo nadležno tijelo u skladu sa međunarodnim standardom ISO 17712:2013 \"Kontejneri za prijevoz tereta - Mehaničke plombe\", smatra se da te plombe ispunjavaju zahtjeve propisane Prilogom 37. ove odluke.",
+   "(3) Za prijevoz u kontejnerima, u najvećoj mogućoj mjeri, koriste se plombe sa visokim stepenom sigurnosti.",
+   "(4) Na posebnoj plombi moraju biti navedene sljedeće naznake:\na) šifra države Bosne i Hercegovine u obliku ISO alfa 2 oznake države, kojom se identifikuje da je plomba stavljena u Bosni i Hercegovini,\nb) ime lica ovlaštenog u skladu sa članom 288. tačka b) ove odluke za korištenje te plombe u obliku odgovarajuće skraćenice ili šifre na osnovu koje carinski organ može identificirati odnosno lice,\nc) identifikaciona oznaka.",
+   "(5) Korisnik postupka provoza u provoznu deklaraciju upisuje broj stavljenih posebnih plombi i njihove pojedinačne identifikacione oznake, te ih stavlja najkasnije u trenutku kada se roba pusti u postupak provoza.",
+   "(6) Postojeće posebne plombe koje su u skladu sa karakteristikama iz Priloga 37. ove odluke, mogu se koristiti do dana pristupanja Bosne i Hercegovine Konvenciji o zajedničkom provoznom postupku od 20. maja 1987. godine ili do drugog dana kojeg odredi carinski organ."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "47/21-VM-142/21 čl. 17",
+  "article": "čl. 314",
+  "paragraph": 3,
+  "expect": "(3) Ovlašteni pošiljalac može",
+  "text": "(3) Ovlašteni pošiljalac štampa provozni prateći dokument ili provozni/sigurnosni prateći dokument iz svog informacionog sistema tek nakon prijema obavještenja o puštanju robe u postupak provoza od polaznog carinskog ureda."
+ },
+ {
+  "op": "set_title",
+  "by": "47/21-VM-142/21 čl. 18",
+  "article": "čl. 331",
+  "through": "čl. 335",
+  "field": "section",
+  "text": "Pododjeljak 7. Postupak provoza u pisanoj formi i postupak provoza na osnovu elektronskog prijevoznog dokumenta kao provozne deklaracije za robu koja se prevozi vazduhoplovom"
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 19",
+  "article": "čl. 334",
+  "field": "heading",
+  "old": "(Elektronski robni manifest kao provozna deklaracija za korištenje postupka provoza za robu koja se prevozi vazduhoplovom)",
+  "new": "(Konsultacije prije odobrenja za korištenje elektronskog prijevoznog dokumenta kao provozne deklaracije za robu koja se prevozi vazduhoplovom)"
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 19",
+  "article": "čl. 334",
+  "expect": "(1) Carinski organ može",
+  "paragraphs": [
+   "(1) Nakon provjere da li su ispunjeni uvjeti utvrđeni u članu 289. stav (6) ove odluke za izdavanje odobrenja za korištenje elektronskog prijevoznog dokumenta kao provozne deklaracije za robu koja se prevozi vazduhoplovom iz člana 288. tačka h) ove odluke, carinski organ nadležan za izdavanje odobrenja konsultuje se sa carinskim uredima na čijem se području nalaze polazni i odredišni aerodromi.",
+   "(2) Ako, nakon ispitivanja navedenog u stavu (1) ovog člana, konsultovani carinski ured utvrdi da podnosilac zahtjeva ne ispunjava jedan ili više uvjeta i kriterijuma za izdavanje odobrenja, rezultati, pravilno dokumentovani i obrazloženi, dostavljaju se carinskom organu nadležnom za izdavanje odobrenja.",
+   "(3) Rok za konsultacije određuje se na 45 dana od dana obavještenja carinskog organa nadležnog za izdavanje odobrenja o uvjetima koje konsultovani carinski ured treba preispitati.",
+   "(4) Utvrđeni rok za konsultacije u skladu sa stavom (3) ovog člana može produžiti carinski organ nadležan za izdavanje odobrenja u sljedećim slučajevima:\na) ako je, zbog prirode ispitivanja koje treba provesti, konsultovanom carinskom uredu, na njegov zahtjev, potrebno više vremena,\nb) ako podnosilac zahtjeva izvrši prilagođavanja da bi obezbijedio ispunjavanje uvjeta i kriterijuma iz stava (1) ovog člana i o njima obavještava carinski organ nadležan za izdavanje odobrenja, koji shodno tome obavještava konsultovani carinski ured.",
+   "(5) Ako konsultovani carinski ured ne odgovori u roku utvrđenom za konsultacije u skladu sa stavom (3) ovog člana, uvjeti zbog kojih je konsultovanje održano smatraju se ispunjenim.",
+   "(6) Postupak konsultacija utvrđen u st. (1) do (4) ovog člana može se primjenjivati i u svrhe ponovne procjene i praćenja odobrenja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-142/21 čl. 20",
+  "article": "čl. 335",
+  "field": "heading",
+  "old": "(Provođenje pojednostavljenja korištenjem elektronskog robnog manifesta kao provozne deklaracije za robu koja se prevozi vazduhoplovom)",
+  "new": "(Formalnosti za korištenje elektronskog prijevoznog dokumenta kao provozne deklaracije za robu koja se prevozi vazduhoplovom)"
+ },
+ {
+  "op": "replace_article",
+  "by": "47/21-VM-142/21 čl. 20",
+  "article": "čl. 335",
+  "expect": "(1) Avio - prijevoznik",
+  "paragraphs": [
+   "(1) Roba se pušta u postupak provoza kada su podaci iz elektronskog prijevoznog dokumenta stavljeni na raspolaganje polaznom carinskom uredu na čijem se području nalazi polazni aerodrom u skladu sa sredstvima utvrđenim odobrenjem.",
+   "(2) Ako robu treba staviti u postupak provoza, korisnik postupka provoza u elektronski prijevozni dokument unosi jednu od sljedećih oznaka uz odgovarajuće stavke:\na) \"strana roba\" ili\nb) \"domaća roba\".",
+   "(3) Postupak provoza završava se kada se roba predoči odredišnom carinskom uredu na čijem se području nalazi odredišni aerodrom i kada se podaci iz elektronskog prijevozog dokumenta stave na raspolaganje tom carinskom uredu u skladu sa sredstvima utvrđenim odobrenjem.",
+   "(4) Korisnik postupka provoza odmah obavještava polazni i odredišni carinski ured o svim prekršajima i nepravilnostima.",
+   "(5) Postupak provoza smatra se zaključenim osim ako su carinski organi dobili obavještenje o tome da postupak nije pravilno završen ili su to utvrdili."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "47/21-VM-138/21 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "01. jula 2021.",
+  "new": "01. augusta 2021."
+ },
+ {
+  "op": "replace",
+  "by": "49/21 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "01. augusta 2021.",
+  "new": "01. januara 2022."
+ },
+ {
+  "op": "replace",
+  "by": "4/22 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "01. januara 2022.",
+  "new": "01. aprila 2022."
+ },
+ {
+  "op": "replace",
+  "by": "23/22 čl. 1",
+  "article": "čl. 566",
+  "paragraph": 1,
+  "old": "01. aprila 2022.",
+  "new": "01. avgusta 2022."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 1",
+  "article": "čl. 198",
+  "paragraph": 2,
+  "expect": "(2) Pojednostavljena",
+  "text": "(2) Pojednostavljena carinska deklaracija iz stava (1) ovog člana podnosi se u skladu sa članom 185. ove odluke i sadrži najmanje podatke koji se zahtijevaju za pojednostavljenu uvoznu carinsku deklaraciju iz Priloga 15. ove odluke. Kao pojednostavljena carinska deklaracija može se koristiti trgovinski ili službeni dokument."
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 2",
+  "article": "čl. 216",
+  "paragraph": 3,
+  "old": "kao pojednostavljene carinske deklaracije,",
+  "new": "kao pojednostavljene carinske deklaracije, osim za ponovni izvoz strane robe iz carinskog skladišta tipa C kojom se, pod carinskim nadzorom, snabdijeva (gorivom) vazduhoplov za letove na međunarodnim linijama,",
+  "inserts": [
+   "osim za ponovni izvoz strane robe iz carinskog skladišta tipa C kojom se, pod carinskim nadzorom, snabdijeva (gorivom) vazduhoplov za letove na međunarodnim linijama"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 3",
+  "article": "čl. 220",
+  "paragraph": 2,
+  "expect": "(2) Pojednostavljena",
+  "text": "(2) Pojednostavljena carinska deklaracija iz stava (1) ovog člana podnosi se u skladu sa članom 185. ove odluke i sadrži najmanje podatke koji se zahtijevaju za pojednostavljenu izvoznu carinsku deklaraciju iz Priloga 15. ove odluke. Kao pojednostavljena carinska deklaracija može se koristiti trgovinski ili službeni dokument."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 1",
+  "article": "čl. 245",
+  "paragraph": 1,
+  "old": "koji se štampa iz",
+  "new": "koji se izdaje iz",
+  "count": 2,
+  "inserts": [
+   "izdaje"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 1",
+  "article": "čl. 245",
+  "paragraph": 1,
+  "old": "r) \"rezervni postupak\"",
+  "new": "r) \"postupak osiguravanja kontinuiteta poslovanja\"",
+  "inserts": [
+   "postupak osiguravanja kontinuiteta poslovanja"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 1",
+  "article": "čl. 245",
+  "paragraph": 1,
+  "old": "20. maja 1987. godine.",
+  "new": "20. maja 1987. godine.\nt) \"lični podatak\" je svaki podatak koji se odnosi na fizičko lice čiji je identitet utvrđen ili se može utvrditi.",
+  "inserts": [
+   "t) \"lični podatak\" je svaki podatak koji se odnosi na fizičko lice čiji je identitet utvrđen ili se može utvrditi."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 2",
+  "article": "čl. 261",
+  "paragraph": 2,
+  "old": "Prilogu 38. i ",
+  "new": "",
+  "count": 2,
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 3",
+  "article": "čl. 262",
+  "paragraph": 1,
+  "old": "rezervni postupak provoza",
+  "new": "postupak osiguravanja kontinuiteta poslovanja"
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 3",
+  "article": "čl. 262",
+  "paragraph": 1,
+  "old": "Priloga 17.",
+  "new": "priloga 40. i 41. ili iz Priloga 46."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 4",
+  "article": "čl. 263",
+  "paragraph": 1,
+  "old": "139.",
+  "new": "262."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 5",
+  "article": "čl. 265",
+  "paragraph": 2,
+  "old": "38., 39., 40., 41., 42. i 43.",
+  "new": "39., 40. i 41."
+ },
+ {
+  "op": "replace_article",
+  "by": "28/26 čl. 6",
+  "article": "čl. 276",
+  "expect": "(1) Polazni carinski ured deklarantu",
+  "paragraphs": [
+   "(1) Polazni carinski ured, na zahtjev deklaranta ili lica koje je predočilo robu polaznom carinskom uredu, izdaje provozni prateći dokument ili prema potrebi \"provozni/sigurnosni prateći dokument\" koji predstavlja provozni prateći dokument dopunjen podacima sigurnosti i zaštite kada је provozna deklaracija kombinovana sa ulaznom i/ili izlaznom sažetom deklaracijom.",
+   "(2) Provozni prateći dokument iz stava (1) ovog člana odgovara obrascu i podacima provoznog pratećeg dokumenta iz Priloga 40. ove odluke.",
+   "(3) Provozni prateći dokument dopunjava se popisom naimenovanja koji odgovara obrascu i uključuje podatke iz Priloga 41. ove odluke. Popis naimenovanja je sastavni dio provoznog pratećeg dokumenta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 7",
+  "article": "čl. 277",
+  "field": "heading",
+  "old": "(Predočenje provoznog pratećeg dokumenta)",
+  "new": "(Podnošenje MRN broja provozne deklaracije)"
+ },
+ {
+  "op": "replace_article",
+  "by": "28/26 čl. 7",
+  "article": "čl. 277",
+  "expect": "Provozni prateći dokument ili",
+  "paragraphs": [
+   "MRN broj provozne deklaracije i ostali dokumenti koji prate robu puštenu u postupak provoza podnose se na svaki zahtjev carinskog ureda."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "28/26 čl. 8",
+  "after": "čl. 277",
+  "article": {
+   "article": "čl. 277a",
+   "heading": "(Sredstva dostavljanja MRN broja provozne deklaracije carinskim uredima)",
+   "paragraphs": [
+    "(1) MRN broj provozne deklaracije dostavlja se carinskim uredima korištenjem tehnike elektronske obrade podataka.",
+    "(2) Ako dostavljanje MRN broja provozne deklaracije nije moguće korištenjem tehnike elektronske obrade podataka, MRN broj provozne deklaracije može se dostaviti carinskim uredima svim sredstvima koja nisu tehnike elektronske obrade podataka:\na) barkodom,\nb) provoznim/sigurnosnim pratećim dokumentom,\nc) drugim sredstvima koja dopušta carinski ured koji prima podatak."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "28/26 čl. 9",
+  "article": "čl. 278",
+  "paragraph": 1,
+  "expect": "(1) Roba se predočava",
+  "text": "(1) Roba se predočava zajedno sa MRN brojem provozne deklaracije, u skladu sa članom 277a. ove odluke, u svim provoznim carinskim uredima."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 10",
+  "article": "čl. 279",
+  "paragraph": 1,
+  "old": " i provozni prateći dokument ili provozni/sigurnosni prateći dokument",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 10",
+  "article": "čl. 279",
+  "paragraph": 1,
+  "old": "iz člana 260. stav (3) ove odluke.",
+  "new": "iz člana 260. stav (3) ove odluke.\ng) u slučaju iz tač. c) i f), ako se roba prevozi u jednoj istoj intermodalnoj prevoznoj jedinici, a promijenjeno je prevozno sredstvo bez rukovanja samom robom i intermodalna jedinica ima jedinstveni identifikacioni broj, ta promjena prevoznog sredstva se ne smatra incidentom za potrebu primjene ovog stava,\nh) za potrebu primjene tačke g) ovog stava, intemodalna prevozna jedinica je, naprimjer, kontejner, izmjenjiva prevozna jedinica, poluprikolica. Tačka g) ovog stava primjenjuje se i na utovareno vozilo koje se i samo prevozi aktivnim prevoznim sredstvom.",
+  "inserts": [
+   "g) u slučaju iz tač. c) i f), ako se roba prevozi u jednoj istoj intermodalnoj prevoznoj jedinici, a promijenjeno je prevozno sredstvo bez rukovanja samom robom i intermodalna jedinica ima jedinstveni identifikacioni broj, ta promjena prevoznog sredstva se ne smatra incidentom za potrebu primjene ovog stava,",
+   "h) za potrebu primjene tačke g) ovog stava, intemodalna prevozna jedinica je, naprimjer, kontejner, izmjenjiva prevozna jedinica, poluprikolica. Tačka g) ovog stava primjenjuje se i na utovareno vozilo koje se i samo prevozi aktivnim prevoznim sredstvom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 11",
+  "article": "čl. 280",
+  "paragraph": 1,
+  "old": "b) provozni prateći dokument ili provozni/sigurnosni prateći dokument koji sadrži MRN broj provozne deklaracije,",
+  "new": "b) MRN broj provozne deklaracije u skladu sa članom 277a. ove odluke."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "28/26 čl. 11",
+  "article": "čl. 280",
+  "paragraph": 4,
+  "expect": "(4) Odredišni",
+  "text": "(4) Odredišni carinski ured čuva provozni prateći dokument u štampanom obliku kada je isti predočen, a carinska kontrola obavlja se na osnovu podataka iz provozne deklaracije dobijene od polaznog carinskog ureda."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 12",
+  "article": "čl. 281",
+  "paragraph": 1,
+  "old": " i provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 13",
+  "article": "čl. 282",
+  "paragraph": 1,
+  "old": " i provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 13",
+  "article": "čl. 282",
+  "paragraph": 2,
+  "old": " i provoznog pratećeg dokumenta ili provoznog/sigurnosnog pratećeg dokumenta",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace_article",
+  "by": "28/26 čl. 14",
+  "article": "čl. 287",
+  "expect": "Postupak provoza uz",
+  "paragraphs": [
+   "Korištenje elektronske razmjene podataka u nacionalnom postupku provoza koji se odvija u carinskom području Bosne i Hercegovine ne primjenjuje se na kretanje robe fiksnim prevoznim instalacijama i na pojednostavljenja postupka provoza u pisanoj formi iz člana 288. tač. e), f) i g) ove odluke."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "28/26 čl. 15",
+  "article": "čl. 308",
+  "expect": "(1) Na osnovu odobrenja",
+  "paragraphs": [
+   "(1) Na osnovu odobrenja i na zahtjev korisnika postupka provoza, garantni carinski ured korisniku postupka provoza izdaje jednu ili više potvrda o sveobuhvatnom osiguranju na obrascu iz Priloga 34. ove odluke ili jednu ili više potvrda o oslobađanju od polaganja osiguranja na obrascu iz Priloga 35. ove odluke, kako bi se korisniku postupka provoza omogućilo da dostavi dokaz o sveobuhvatnom osiguranju ili oslobađanju od polaganja osiguranja u svrhu primjene člana 262. stav (1) tačka b) ove odluke, primjenjujući pravila navedena u Prilogu 36. ove odluke.",
+   "(2) Potvrde iz stava (1) ovog člana izdane nakon početka primjene ove odluke važe najduže pet godina. Garantni carinski ured može produžiti taj rok za još jedan dodatni period koji ne može biti duži od pet godina.",
+   "(3) Ako je tokom perioda važenja potvrde garantni carinski ured obaviješten od strane korisnika postupka provoza ili polaznog carinskog ureda da potvrda iz stava (1) ovog člana zbog brojnih izmjena više nije dovoljno čitljiva i da bi je polazni carinski ured mogao odbiti, garantni carinski ured poništava tu potvrdu i prema potrebi izdaje novu potvrdu.",
+   "(4) Potvrde iz stava (1) ovog člana izdane prije početka primjene ove odluke sa rokom važenja od dvije godine ostaju važeće. Garantni carinski ured može produžiti njihov period važenja za jedan dodatni period koji ne prelazi pet godina."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "28/26 čl. 16",
+  "article": "čl. 314",
+  "paragraph": 3,
+  "expect": "(3) Ovlašteni",
+  "text": "(3) Ovlašteni pošiljalac može štampati provozni/sigurnosni prateći dokument iz svog informacionog sistema tek nakon prijema obavještenja o puštanju robe u postupak provoza od strane polaznog carinskog ureda."
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 17",
+  "article": "čl. 338",
+  "paragraph": 1,
+  "old": "član 336. i 337.",
+  "new": "član 335., 336. i 337.",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "28/26 čl. 18",
+  "article": "čl. 465",
+  "paragraph": 3,
+  "old": "radi njegovog vraćanja deklarantu.",
+  "new": "radi njegovog vraćanja deklarantu. Nakon potvrđivanja fizičkog istupa robe na poleđini primjerka broj 3, izlazni carinski ured zadržava kopiju ovjerenog primjerka broj 3, a podatke o potvrđivanju fizičkog istupa robe unosi u elektronsku evidenciju koju uspostavi carinski organ. Elektronska evidencija o fizičkom istupu robe služi u navedenu svrhu jednako kao ovjereni original primjerka broj 3 izvozne carinske deklaracije.",
+  "inserts": [
+   "Nakon potvrđivanja fizičkog istupa robe na poleđini primjerka broj 3, izlazni carinski ured zadržava kopiju ovjerenog primjerka broj 3, a podatke o potvrđivanju fizičkog istupa robe unosi u elektronsku evidenciju koju uspostavi carinski organ. Elektronska evidencija o fizičkom istupu robe služi u navedenu svrhu jednako kao ovjereni original primjerka broj 3 izvozne carinske deklaracije."
+  ]
+ }
+]

@@ -37,7 +37,7 @@ ACT = {
         "layer): the only differences are misread letters of the scan and its page headers.",
         "Dates: in force on the eighth day after publication (29. 7. 2015), applied from the day its implementing decision applies (čl. 279 st. 1): the Odluka o provođenju Zakona o "
         "carinskoj politici u BiH, 13/19, whose čl. 566 st. 1 was last put off by 23/22 from '01. aprila 2022.' to '01. avgusta 2022.', so from 1. 8. 2022. The Authority announced the "
-        "same day (uino.gov.ba, notice of 1. 8. 2022). Neither decision is in corpus/.",
+        "same day (uino.gov.ba, notice of 1. 8. 2022). 13/19 is in corpus/ as an excerpt with its amendments (MH-2236).",
         "čl. 207 (exemption from import duties) applies from the day the decision under čl. 208 applies (čl. 279 st. 2 tač. b): the Odluka o uvjetima i postupku ostvarivanja prava na "
         "oslobađanje od plaćanja uvoznih i izvoznih dažbina, 24/18 (17. 4. 2018; amended by 79/26), in force on the eighth day after publication (its čl. 104) with no other day of "
         "application, so from 25. 4. 2018, before the rest of the law. Read on its act page; not in corpus/.",
