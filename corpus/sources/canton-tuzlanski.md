@@ -355,3 +355,15 @@ Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapon
 | Zakon o javnom okupljanju | 1/12 (17. 2. 2012, item 1), 11/15 (7. 10. 2015, item 593) | **Ingested**, 11/15 applied (9 edits); ended 4/04 (čl. 44) |
 
 It covers peaceful assembly, public events and other gatherings in one law. This section replaces what the 'Not ingested' row of the internal affairs record above says of assembly. Amendment check (2026-12-25): the registers of 2011 to 2025 and the text of 1/26 to 14/26, searched for 'okupljanj': only 1/12 and 11/15. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 195 norms, MH-1998; conventions: `corpus/conventions/misdemeanours.md`.
+
+## Tuzlanski kanton: law on archival activity (MH-2112)
+
+Recipe: `scripts/corpus/archival_acts_2.py` (the readers of `tk_education.py`). Files: whole issues on the Assembly's site, reachable again on 26. 12. 2026.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o arhivskoj djelatnosti | 15/00 (17. 11. 2000, item 529), 2/02 (18. 2. 2002, item 19), 13/11 (12. 10. 2011, item 401), 11/21 (29. 6. 2021, item 638; the register says 639) | **Ingested**, all applied (80 edits) |
+| Its bylaws: rulebooks of 2001 (item 312), 2009, 2013, 2014, 2018; instruction on transfer, 2002 (item 149) | named in the registers | Not ingested |
+
+Not used: `fmks.gov.ba` `tk/2.pdf` (a retyped 15/00). The Archive's own file (arhivtk.ba, 2024/08) was not found: the site answers 406 to scripts; the text was not compared with it.
+Norms: MH-2134. Amendment check: registers 2000 to 2025 and 1/26 to 14/26, only these four. The work programme in 2/26 plans a **new law** (proposal September 2026).

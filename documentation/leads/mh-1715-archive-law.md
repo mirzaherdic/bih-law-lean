@@ -51,3 +51,22 @@ Leads for the norm extraction and candidate search:
 - BPK čl. 42 fines the responsible person of a creator or holder 800 to 2.000 KM by group of offences; čl. 43 st. 2 fines the responsible person in a legal
   person 100 to 1.000 KM for the same acts (the same pattern as SBK čl. 42 and 43).
 - ZDK čl. 51 t. 4 cites čl. 36 for the conditions of starting work, which are in čl. 37.
+
+## Tuzlanski and Hercegovačko-neretvanski kanton (MH-2112)
+
+Compared with FBiH 35/05 čl. 47: cantonal administrative bodies are ministries and administrations (st. 1), cantonal administrative organisations are institutes,
+directorates and agencies (st. 2). An archive is in neither list; nothing there stops a canton from making it a public institution.
+
+| Law, read whole | Form of the archive | Effect on BIH-1889 |
+|---|---|---|
+| Tuzlanski, `corpus/canton-tuzlanski/zakon-o-arhivskoj-djelatnosti` (15/00 to 11/21) | **Public institution**: 'Arhiv je javna ustanova' (čl. 36 st. 2), founded by the Assembly (čl. 40 st. 1), with a board, a supervisory board and a director (čl. 46 to 53); 'Javna ustanova Arhiv Tuzlanskog kantona' (čl. 74a) | None: outside čl. 47, as in Kanton Sarajevo |
+| Hercegovačko-neretvanski, `corpus/canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji` (7/04) | **None named**: tasks (čl. 32), 'direktor', 'službenici' (čl. 37 to 39), supervision by the Ministry of Justice and Administration (čl. 43); no article founds it. As in Srednjobosanski | None. The decision on its start (7/04, item 476) was not found |
+
+Leads for the norm extraction and candidate search:
+
+- HNK čl. 44 fines the responsible person of a holder 800 to 2.000 KM and čl. 45 st. 2 the responsible person in a legal person 100 to 1.000 KM for the same acts (as SBK).
+- HNK čl. 47 st. 2 has the director issue rules under 'člana 38. stava 2.'; čl. 38 has one paragraph and names the Government. čl. 44 t. 10 punishes silence on the terms of 'predaje' where čl. 27 st. 1 is about 'prodaje'.
+- TK čl. 57 st. 2 cites the exam rule as čl. 58 st. 2; it is st. 3 since 11/21. čl. 15 st. 3 gives an appeal against a decision 'iz stava 1.' that is in čl. 16.
+- TK čl. 67 (3.000 to 10.000 KM, breach of čl. 12) and čl. 68 st. 1 t. 2 (2.000 to 5.000 KM, breach of čl. 15): both reach a holder without proper space and equipment (čl. 12 st. 1, čl. 15 st. 1).
+- TK čl. 22e and čl. 22f st. 4 to 6 say the same twice.
+- Three rules on the time of transfer: TK 30 years, digital material five (čl. 18 st. 2, 3); HNK 30 years, changed by agreement (čl. 19).

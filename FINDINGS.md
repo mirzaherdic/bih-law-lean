@@ -36831,7 +36831,7 @@ Addressee: the Assembly's service that pays the fees. Witness: a member of the K
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **154** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **155** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -36986,6 +36986,12 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji
+
+broken internal reference: 1
+
+- LINT-00310 (certain, broken internal reference) čl. 47: “člana 25. stava 2. i člana 38. stava 2. ovog Zakona” → čl. 38 st. 2. canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji čl. 38 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOArhivskojGradji.lint_00310`
 
 ### corpus/canton-hercegovacko-neretvanski/zakon-o-oruzju-i-municiji-u-hercegovacko-neretvanskom-kantonu
 

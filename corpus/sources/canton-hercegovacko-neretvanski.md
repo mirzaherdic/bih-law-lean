@@ -357,3 +357,15 @@ Recipe: `scripts/corpus/catering.py`; transcription in `scripts/corpus/transcrib
   (`render_outlines.py` shows them sharply). Pages 3, 14 and 15 (čl. 9, 62 to 65) were compared: the same hours and amounts.
 - **Amendment check** (2026-12-25): no amendment on the Ministry's list, nor in the Assembly's lists of adopted acts 2018–2024. Later lists are not posted; the gazette is not free online.
 - **Access**: `mtto.hnzk.ba` has no documents; the Ministry's own site is `mtto.gov.ba`.
+
+## Hercegovačko-neretvanski kanton: law on archival material (MH-2112)
+
+Recipe: `scripts/corpus/archival_acts_2.py`; transcription in `scripts/corpus/transcribed/`, read twice against the scan (`fmks.gov.ba`, `hnk/2.pdf`, SHA-256 `95f2e617…`).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o arhivskoj građi | 7/04 (4. 11. 2004, item 468), not 6/04 as other lists say | **Ingested** |
+| Odluka o početku rada Arhiva | 7/04 (item 476), supplement 8/04 (item 508) | Not found; may name the Archive's form |
+| Rulebooks, instruction, exam programme, price list | 2005 (items 100–102), 2006 (items 63, 64) | Named, not found |
+
+Amendment check (2026-12-25): the Assembly's yearly lists of adopted acts to 2024 (`skupstina-hnz-k.ba/popis-usvojenih-akata`): none. Not checked: 2025 and 2026. Norms: MH-2134. Lint: LINT-00310 (čl. 47 st. 2).

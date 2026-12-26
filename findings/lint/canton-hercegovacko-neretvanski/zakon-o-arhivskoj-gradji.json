@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00310",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji",
+  "article": "čl. 47",
+  "quote": "člana 25. stava 2. i člana 38. stava 2. ovog Zakona",
+  "target": "čl. 38 st. 2",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji",
+  "target_article": "čl. 38",
+  "target_paragraph": 2,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji čl. 38 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOArhivskojGradji.lint_00310",
+  "found_in": "MH-2112"
+ }
+]

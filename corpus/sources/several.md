@@ -345,8 +345,8 @@ Federation's site, the cantons' pages on the Federal Ministry of Culture and Spo
 | Bosansko-podrinjski | Zakon o arhivskoj građi 11/03 | `bpk/4.pdf`, scan | **Ingested** (MH-2111), transcribed. Exam decree 3/04: `bpk/1.pdf` |
 | Unsko-sanski | Zakon o arhivskoj djelatnosti 6/99, 10/03 | `us/3.pdf` (scan), `us/4.pdf` (10/03) | **Ingested** (MH-2111), transcribed, 10/03 applied |
 | Zeničko-dobojski | Zakon o arhivskoj građi 4/06 | `zdk/1.pdf`, scan | **Ingested** (MH-2111), transcribed; amendment checks in each canton's own file |
-| Tuzlanski | Zakon o arhivskoj djelatnosti 15/00, 2/02, 13/11, 11/21 | `tk/2.pdf`, `tk/3.pdf` (text layers in old fonts); 13/11 and 11/21 not found yet. The Archive's file (arhivtk.ba, 2024/08) looks like a commercial consolidation: compare only | Partly found, MH-2112 |
-| Hercegovačko-neretvanski | Zakon o arhivskoj građi 6/04 | `hnk/2.pdf`, scan | Found, MH-2112 |
+| Tuzlanski | Zakon o arhivskoj djelatnosti 15/00, 2/02, 13/11, 11/21 | The Assembly's issues (skupstinatk.gov.ba) | **Ingested** in MH-2112 (`canton-tuzlanski.md`) |
+| Hercegovačko-neretvanski | Zakon o arhivskoj građi 7/04 (not 6/04) | `hnk/2.pdf`, scan | **Ingested** in MH-2112, transcribed (`canton-hercegovacko-neretvanski.md`) |
 | Zapadnohercegovački | Zakon o arhivskoj djelatnosti 14/26 | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1031_zakon-o-arhivskoj-djelatnosti-14-26.pdf`: HTTP 503 at every try | Named, not read; MH-2113. `zhk/1` to `10.pdf` hold no archive law |
 | Posavski | None found | `pk/1` to `10.pdf`: none. `pk/5.pdf`, Zakon o organizaciji i djelokrugu tijela uprave 4/08, čl. 20: a Županijski arhiv as an independent administrative organisation, its work done by a service of the Government until it is formed | Not found; the gazette's own archive was not searched (MH-2113) |
 | Kanton 10 | None found | `k10/1` to `10.pdf`: none (`9.pdf` is a scan, not read). `10.pdf` (2/96): a Županijski arhiv among the administrative bodies, čl. 21. vladahbz.com has only a draft law of 2026 | Not found; the gazette's own archive was not searched (MH-2113) |
