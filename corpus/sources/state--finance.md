@@ -189,3 +189,24 @@ The act lists show the titles only: which decree replaced which has to be read i
 | RS | Уредба о намјени, критеријумима и условима за додјелу државне помоћи; an earlier one of the same title 105/13 | 111/20 | file `Uredba o namjeni i kriterijima u RS.pdf`, not opened |
 | RS | Уредба о додјели државне помоћи … јавних услуга од општег економског интереса; Уредба о условима и поступку за додјелу … de minimis | 111/20 | files `Uredba o dodjeli DP.pdf`, `Uredba o de minimis DP.pdf`, not opened |
 | Brčko | not searched | | |
+
+## Customs policy law (MH-2227)
+
+`corpus/state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini`, built by `scripts/corpus/state_customs_policy.py`. Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| Zakon o carinskoj politici u BiH, 58/15 (21. 7. 2015) | act page of sluzbenilist.ba, `tXsn4zVFCEA=`, free | The text, 279 articles |
+| Its gazette pages | Indirect Taxation Authority (UIO), `uino.gov.ba/portal/wp-content/uploads/PROPISI/3_Carina/1_Zakoni/B/B-1-Zakon-o-car-pol-58-15-b.pdf`, a scan with an OCR text layer | Compared word by word: only misread letters and page headers differ |
+| Table of the articles of 58/15 and of the earlier law 57/04 | the same folder, `B-1-3-ZCP-novi-Korelacijska-tabela-clanova-za-RC1.pdf` | Not used; helps with acts that still cite 57/04 |
+
+- **Amendments**: act lists 2015–2026, none; issues not conclusive are in `meta.json`.
+- **UIO's list** `uino.gov.ba/portal/bs/propisi/carina/` links all customs acts; the folders themselves answer 403.
+
+**Bylaws under the law**, none ingested (act pages of sluzbenilist.ba, free):
+
+| Bylaw | Gazette | Act page | Needed? |
+|---|---|---|---|
+| Odluka o provođenju Zakona o carinskoj politici u BiH (čl. 276 st. 1) | 13/19; 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26 | `WUZrKpU9vmY=` | In part: the articles whose breach the customs misdemeanours law 28/22 čl. 30–32 fines (28–32, 41, 106, 107, 112, 184, 203, 210, 222, 225, 272, 277, 279, 280, 288, 316, 374, 410, 411, 413, 414, 417–431, 448, 449, 452, 462, 492–494) and čl. 566 (application). The technical annexes are not |
+| Odluka o uvjetima i postupku ostvarivanja prava na oslobađanje od plaćanja uvoznih i izvoznih dažbina (čl. 208) | 24/18; 79/26 | `PQMVaPuNJM0=`; `N7GJhgqwpNs=` | Yes: it sets the conditions of the exemptions of čl. 207 and began their application |
+| Odluka o nepreferencijalnom porijeklu robe (čl. 32 st. 2) | 37/19 | `8M2Y9PAXFHQ=` | Not now: mostly technical rules per tariff heading |

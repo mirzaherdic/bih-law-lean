@@ -98,8 +98,9 @@ NUMBERED_TITLE = re.compile(r"^\d{1,2}[a-zа-я]?\.\s+[A-ZČĆŽŠĐА-ЯЂЈЉ�
 LETTER_TITLE = re.compile(r"^[a-zа-ш]\)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?]*$")
 # Numbered titles inside a numbered one, only with numbered_subtitles: "1) Prava radnika" under "4. Osnovna prava i
 # obaveze", "2.1 Razlozi za otkaz ugovora o radu" under "2. Otkaz ugovora o radu od strane poslodavca" (RS Zakon o
-# radu, MH-256); off by default, as list items look the same.
-NUMBER_TITLE = re.compile(r"^(?:\d{1,2}\)|\d{1,2}\.\d{1,2}\.?)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?,]*$")
+# radu, MH-256), also with a space inside the number ("2. 1. Vanjski provoz - opće odredbe", state customs policy law,
+# MH-2227); off by default, as list items look the same.
+NUMBER_TITLE = re.compile(r"^(?:\d{1,2}\)|\d{1,2}\.\s?\d{1,2}\.?)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?,]*$")
 # Lettered chapter subdivisions written in capitals: "A. OPĆA NAČELA", "B) DOKAZIVANJE".
 LETTER_DIVISION = re.compile(r"^[A-ZА-Я][.)]\s")
 # The same in sentence case, only with lettered_titles: "A. Dohodak od nesamostalne djelatnosti" (FBiH Zakon o porezu na

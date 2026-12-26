@@ -1,4 +1,4 @@
-# Notes on single acts: Bosnia and Herzegovina (state): the Indirect Taxation Authority's bylaws on its staff
+# Notes on single acts: Bosnia and Herzegovina (state): the Indirect Taxation Authority's bylaws on its staff, and customs policy
 
 Part of `corpus/notes/state.md`, which names the other parts and holds the notes on the law on the Authority itself.
 
@@ -17,3 +17,19 @@ Act: `state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-u
 - **Approval**: the preamble names no approval by the Governing Board (Zakon o sistemu indirektnog oporezivanja čl. 12 st. 5); whether there was one was not found.
 - **Searched** in MH-1848, within itself and against the law on the Authority, the labour, civil service, administrative procedure and administrative disputes laws:
   `documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md`.
+
+## Zakon o carinskoj politici u BiH (MH-2227)
+
+Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15); no norms yet
+
+- **Dates.** In force 29. 7. 2015, applied from 1. 8. 2022; čl. 207 from 25. 4. 2018 (with the decision 24/18); čl. 45–47 and 203–206 from a day not known here (čl. 279; how the days were found: `meta.json`).
+  The customs misdemeanours law 28/22 applies from the same 1. 8. 2022.
+- **Structure**: definitions čl. 1–4; representation, authorised economic operator, decisions and appeal, controls čl. 5–24; tariff, origin, value čl. 25–44; goods brought in čl. 45–68; customs procedures čl. 69–181;
+  free zones, re-export, destruction čl. 182–201; goods leaving čl. 202–206; exemptions and returned goods čl. 207–212; customs debt: security, origin, collection, extinction, refund čl. 213–268; sale of goods čl. 269–271;
+  final provisions čl. 272–279.
+- **'Provedbeni propis'** (čl. 4 tač. d) is the Odluka 13/19, 'carinski organ' the Indirect Taxation Authority (tač. f). Čl. 278: this law prevails over other laws on customs-approved treatment and on exemption from import duties.
+- **Leads, not searched** (seen at ingest, when the act was not read in full):
+  - subsidiary law: čl. 9 st. 1 applies the administrative procedure law; the Zakon o postupku indirektnog oporezivanja čl. 1 st. 2 applies itself subsidiarily to customs duties, and cites the earlier customs law (57/04, 12/05);
+  - čl. 11 (an appeal does not stay execution) and čl. 9 st. 5 (the authority may extend its own time limit) with the state administrative procedure law;
+  - čl. 4 tač. a ('lice' in three points) with 28/22 čl. 2 tač. g (five points);
+  - čl. 4 tač. d and čl. 276 st. 2 cite čl. 32 st. 3 for a regulation that st. 2 provides for.

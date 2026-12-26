@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2227 · State Zakon o carinskoj politici (58/15) ingested: 279 articles, compared with the gazette scan; applied from 1. 8. 2022, čl. 207 from 25. 4. 2018; no amending law; lint: no errors. Filed: extraction in three parts (MH-2232 to 2234), exemptions decision 24/18 (MH-2235), excerpt of the implementing decision 13/19 (MH-2236), candidate search (MH-2237)
 - 2026-12-26 · MH-2221 · Norms of four RS decrees on state aid: services of general economic interest (108) and de minimis aid (93) of 111/20, notification 105/13 (30), yearly report 54/14 (70); 301 norms, nothing unread; leads in corpus/notes/rs.md for MH-2224
 - 2026-12-26 · MH-1821 · Cross-check of BIH-2056, 2057, 2058 and 2061 (FBiH rulebook on specialisations 75/20): all four certified by second, blind formalizations; reservation on čl. 1 of 99/21 kept
 - 2026-12-26 · MH-2203 · State Zakon o carinskim prekršajima BiH (28/22) ingested: 46 articles, 212 norms; linter no longer reads '(čl. 48. i 202, u vezi s članom 3. ZCPBiH)' as this act; candidate search and the customs policy law 58/15 filed

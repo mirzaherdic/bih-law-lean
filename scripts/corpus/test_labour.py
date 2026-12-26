@@ -131,6 +131,12 @@ class RsZakonORaduTest(unittest.TestCase):
 
 
 class NumberedSubtitleTest(unittest.TestCase):
+    def test_numbered_subtitle_with_a_space_in_its_number(self):
+        lines = ["Član 1.", "Prvi.", "2. Provoz", "2. 1. Vanjski provoz - opće odredbe", "Član 2.", "Drugi."]
+        articles = fetch_act.split_articles(lines, numbered_subtitles=True)
+        self.assertEqual(articles[0]["paragraphs"], ["Prvi."])
+        self.assertEqual(articles[1]["section"], "2. Provoz / 2. 1. Vanjski provoz - opće odredbe")
+
     def test_numbered_and_decimal_subtitles(self):
         lines = ["GLAVA I", "OSNOVNE ODREDBE", "4. Osnovna prava i obaveze", "1) Prava radnika", "Član 1.",
                  "Radnik ima pravo na:", "1) platu,", "2) Odmor", "Član 2.", "Tekst.", "2) Obaveze radnika", "Član 3.",
