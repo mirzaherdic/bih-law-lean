@@ -15561,6 +15561,66 @@
       "known": []
     },
     {
+      "id": "fbih-zoo-1073",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 1073, 1078 and 1079: whether the bank is bound to the beneficiary of a letter of credit",
+      "module": "BihLaw.Discovery.FbihZoo1073",
+      "rules": 3,
+      "features": [
+        {
+          "field": "revocable",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 1077 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 1073 st. 1",
+                "čl. 1078"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "revocable": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 1078",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "revocable": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zoo-374",
       "title": "FBiH Zakon o obligacionim odnosima čl. 374, 375 and 378: the limitation period of a claim, by the parties and the kind of claim",
       "module": "BihLaw.Discovery.FbihZoo374",
@@ -16704,6 +16764,142 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-920",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 920, 949 st. 2 and 950: what the insurer owes when the death of the insured was caused intentionally",
+      "module": "BihLaw.Discovery.FbihZoo920",
+      "rules": 3,
+      "features": [
+        {
+          "field": "cause",
+          "kind": "enum",
+          "values": [
+            "suicide",
+            "beneficiary"
+          ],
+          "article": "čl. 920"
+        },
+        {
+          "field": "threePremiums",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 950"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 949 st. 1",
+          "status": "unsupported",
+          "why": "says that the risk is not covered, not what is owed; an ordinal ('prva godina') is no count; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 920",
+                "čl. 949 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "cause": "suicide",
+                  "threePremiums": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 949 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "cause": "beneficiary",
+                  "threePremiums": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 920",
+                "čl. 950"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "cause": "beneficiary",
+                  "threePremiums": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 950",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "cause": "suicide",
+                  "threePremiums": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-947",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 947: insurance for the death of a minor, by age",
+      "module": "BihLaw.Discovery.FbihZoo947",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                14
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],

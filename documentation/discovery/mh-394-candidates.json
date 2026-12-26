@@ -13047,6 +13047,58 @@
       }
     },
     {
+      "schedule": "fbih-zoo-1073",
+      "pair": [
+        "čl. 1073 st. 1",
+        "čl. 1078"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "revocable": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo1073",
+        "theorem": "BihLaw.Discovery.FbihZoo1073.settled_c1073_1_c1078"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 1073, 1078 and 1079: čl. 1073 st. 1 and čl. 1078 both apply at  (revocable = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 1073 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Banka je obavezna prema korisniku od dana kada mu je otvaranje akreditiva saopšteno."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 1078",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Opozivi dokumentarni akreditiv ne vezuje banku prema korisniku"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-1073: at  (revocable = true) both čl. 1073 st. 1 and čl. 1078 apply and fix different outcomes. Priority: settled by lex specialis (čl. 1078 is strictly narrower): not a candidate. Readings taken as input: Čl. 1073 st. 1 is general to all letters of credit, čl. 1078 special to the revocable documentary one. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zoo-374",
       "pair": [
         "čl. 374 st. 1",
@@ -13704,6 +13756,112 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-879: at  (unjustified = true, during = true) both čl. 879 st. 4 and čl. 879 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: St. 4 names no time and st. 5 no reason, so each is read as covering both values of what it does not name. To get everything back and to bear the costs of the services provided exclude each other whenever some service was provided. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-920",
+      "pair": [
+        "čl. 920",
+        "čl. 949 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "cause": "suicide",
+          "threePremiums": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo920",
+        "theorem": "BihLaw.Discovery.FbihZoo920.settled_c920_c949_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 920, 949 st. 2 and 950: čl. 920 and čl. 949 st. 2 both apply at  (cause = suicide, threePremiums = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 920",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako je ugovarač osiguranja, osiguranik ili korisnik izazvao osigurani slučaj namerno ili prevarom, osiguravač nije obavezan ni na kakva davanja"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 949 st. 2",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "U slučaju da se samoubistvo dogodilo u roku od tri godine od dana zaključenja ugovora osiguravač nije dužan da isplati korisniku osiguranu svotu, nego samo matematičku rezervu ugovora."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-920: at  (cause = suicide, threePremiums = false) both čl. 920 and čl. 949 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 949 st. 2 is strictly narrower): not a candidate. Readings taken as input: Only a suicide within three years of the conclusion of the contract is in the situation: čl. 949 st. 2 names no other. A suicide is read as an insured event the insured caused intentionally, so čl. 920 takes it by its words. Čl. 920 stands in the common provisions for all insurance, čl. 949 and 950 in the chapter on insurance of persons: they are lex specialis to it. Not modelled: čl. 949 st. 1 (says that the risk is not covered, not what is owed; an ordinal ('prva godina') is no count; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-920",
+      "pair": [
+        "čl. 920",
+        "čl. 950"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "cause": "beneficiary",
+          "threePremiums": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo920",
+        "theorem": "BihLaw.Discovery.FbihZoo920.settled_c920_c950"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 920, 949 st. 2 and 950: čl. 920 and čl. 950 both apply at  (cause = beneficiary, threePremiums = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 920",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako je ugovarač osiguranja, osiguranik ili korisnik izazvao osigurani slučaj namerno ili prevarom, osiguravač nije obavezan ni na kakva davanja"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 950",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Osiguravač se oslobađa obaveze da korisniku isplati osiguranu svotu ako je ovaj namerno izazvao smrt osiguraniku, ali je dužan, ako su dotle bile uplaćene bar tri godišnje premije, isplatiti matematičku rezervu ugovora"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-920: at  (cause = beneficiary, threePremiums = true) both čl. 920 and čl. 950 apply and fix different outcomes. Priority: settled by lex specialis (čl. 950 is strictly narrower): not a candidate. Readings taken as input: Only a suicide within three years of the conclusion of the contract is in the situation: čl. 949 st. 2 names no other. A suicide is read as an insured event the insured caused intentionally, so čl. 920 takes it by its words. Čl. 920 stands in the common provisions for all insurance, čl. 949 and 950 in the chapter on insurance of persons: they are lex specialis to it. Not modelled: čl. 949 st. 1 (says that the risk is not covered, not what is owed; an ordinal ('prva godina') is no count; read by hand).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

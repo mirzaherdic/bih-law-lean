@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3392",
+  "title": "Insurance contract after the policyholder's bankruptcy: it continues and the insurer may rescind for three months (Zakon o obligacionim odnosima čl. 923 st. 1) vs the bankruptcy trustee alone chooses whether it is performed (Zakon o stečaju čl. 124 st. 1, 3)",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 923 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "osiguranje se nastavlja, ali svaka strana ima pravo da raskine ugovor o osiguranju u roku od tri meseca od otvaranja stečaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 124 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Stečajni upravnik može, ako stečajni dužnik ili njegov saugovarač u vrijeme otvaranja stečajnog postupka nisu ispunili ili nisu u potpunosti ispunili dvostrano obavezujući ugovor, umjesto stečajnog dužnika da ispuni ugovor i da zahtjeva ispunjenje od druge strane."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 124 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Ako stečajni upravnik u roku iz stava (2) ovog člana ne dostavi izjavu, ne može zahtijevati ispunjenje ugovora."
+    }
+  ],
+  "explanation": "Who: an insurer and the bankruptcy trustee of the policyholder. Witness 1: a company with a running property insurance, premium paid in part, goes bankrupt; the trustee chooses performance, pays the rest and demands cover; two months after the opening the insurer rescinds. The insurance rule gives the insurer that right ('svaka strana'); the bankruptcy law lets the trustee demand performance from the other side, who has no choice of its own. The insurer cannot both be free of the contract and be bound to perform it. Witness 2: the insurer calls on the trustee, who does not answer within 15 days of the opening. The trustee may no longer demand performance (st. 3), yet the insurance 'continues' until somebody rescinds, and on an insured event the insurer owes the sum (čl. 919 st. 1). Priority: čl. 923 is earlier and special (one contract); the bankruptcy law is later and general, but it regulates the effect of bankruptcy on contracts as a whole and has its own exceptions for some of them (čl. 129 to 135: lease, work, mandate and others), none for insurance. Doubt: a court may hold that čl. 923 is lex specialis and survives, which settles both witnesses; it may also hold that the right to rescind is a term of the contract the trustee chose to perform. A contract the policyholder had fully paid is not a case of čl. 124 and is outside the finding. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, so a reading that turns on a single word needs the gazette. Found in MH-2097 (documentation/leads/mh-2097-obligations-insurance-to-settlement.md).",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2097",
+  "found_at": "2026-12-26"
+}

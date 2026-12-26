@@ -1,0 +1,147 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-920",
+ "module": "FbihZoo920",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 920, 949 st. 2 and 950: what the insurer owes when the death of the insured was caused intentionally",
+ "situation": {
+  "name": "IntendedDeath",
+  "doc": "The death of a person whose life is insured, caused intentionally, by who caused it and whether three yearly premiums had been paid."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "cause",
+   "kind": "enum",
+   "type": "DeathCause",
+   "name": "who caused the death",
+   "evidence": {
+    "article": "čl. 920",
+    "quote": "Ako je ugovarač osiguranja, osiguranik ili korisnik izazvao osigurani slučaj namerno ili prevarom, osiguravač nije obavezan ni na kakva davanja"
+   },
+   "values": [
+    {
+     "ctor": "suicide",
+     "label": "samoubistvo",
+     "evidence": {
+      "article": "čl. 949 st. 2",
+      "quote": "U slučaju da se samoubistvo dogodilo u roku od tri godine od dana zaključenja ugovora osiguravač nije dužan da isplati korisniku osiguranu svotu, nego samo matematičku rezervu ugovora."
+     }
+    },
+    {
+     "ctor": "beneficiary",
+     "label": "namerno izazvao smrt osiguraniku",
+     "evidence": {
+      "article": "čl. 950",
+      "quote": "Osiguravač se oslobađa obaveze da korisniku isplati osiguranu svotu ako je ovaj namerno izazvao smrt osiguraniku, ali je dužan, ako su dotle bile uplaćene bar tri godišnje premije, isplatiti matematičku rezervu ugovora"
+     }
+    }
+   ]
+  },
+  {
+   "field": "threePremiums",
+   "kind": "bool",
+   "name": "at least three yearly premiums had been paid",
+   "evidence": {
+    "article": "čl. 950",
+    "quote": "Osiguravač se oslobađa obaveze da korisniku isplati osiguranu svotu ako je ovaj namerno izazvao smrt osiguraniku, ali je dužan, ako su dotle bile uplaćene bar tri godišnje premije, isplatiti matematičku rezervu ugovora"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Owed",
+  "doc": "what the insurer owes",
+  "values": [
+   {
+    "ctor": "nothing",
+    "label": "nije obavezan ni na kakva davanja"
+   },
+   {
+    "ctor": "reserve",
+    "label": "matematičku rezervu ugovora"
+   }
+  ]
+ },
+ "no_domain_why": "The chapter names no domain in which every death must have an outcome of its own; only overlaps are searched.",
+ "rules": [
+  {
+   "cite": "čl. 920",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-920",
+   "given": [
+    [
+     "cause",
+     "suicide",
+     "osiguranik"
+    ]
+   ],
+   "when": [],
+   "out": "nothing",
+   "evidence": "Ako je ugovarač osiguranja, osiguranik ili korisnik izazvao osigurani slučaj namerno ili prevarom, osiguravač nije obavezan ni na kakva davanja",
+   "or": [
+    {
+     "given": [
+      [
+       "cause",
+       "beneficiary",
+       "korisnik izazvao osigurani slučaj namerno"
+      ]
+     ],
+     "when": [],
+     "evidence": "Ako je ugovarač osiguranja, osiguranik ili korisnik izazvao osigurani slučaj namerno ili prevarom, osiguravač nije obavezan ni na kakva davanja"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 949 st. 2",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-949-2.2",
+   "given": [
+    [
+     "cause",
+     "suicide",
+     "samoubistvo"
+    ]
+   ],
+   "when": [],
+   "out": "reserve",
+   "evidence": "U slučaju da se samoubistvo dogodilo u roku od tri godine od dana zaključenja ugovora osiguravač nije dužan da isplati korisniku osiguranu svotu, nego samo matematičku rezervu ugovora."
+  },
+  {
+   "cite": "čl. 950",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-950.2",
+   "given": [
+    [
+     "cause",
+     "beneficiary",
+     "namerno izazvao smrt osiguraniku"
+    ],
+    [
+     "threePremiums",
+     true,
+     "uplaćene bar tri godišnje premije"
+    ]
+   ],
+   "when": [],
+   "out": "reserve",
+   "evidence": "Osiguravač se oslobađa obaveze da korisniku isplati osiguranu svotu ako je ovaj namerno izazvao smrt osiguraniku, ali je dužan, ako su dotle bile uplaćene bar tri godišnje premije, isplatiti matematičku rezervu ugovora"
+  }
+ ],
+ "readings": [
+  "Only a suicide within three years of the conclusion of the contract is in the situation: čl. 949 st. 2 names no other.",
+  "A suicide is read as an insured event the insured caused intentionally, so čl. 920 takes it by its words. Čl. 920 stands in the common provisions for all insurance, čl. 949 and 950 in the chapter on insurance of persons: they are lex specialis to it."
+ ],
+ "outside": [
+  {
+   "article": "čl. 949 st. 1",
+   "quote": "nije obuhvaćen rizik samoubistva osiguranika ako se desilo u prvoj godini osiguranja",
+   "status": "unsupported",
+   "why": "says that the risk is not covered, not what is owed; an ordinal ('prva godina') is no count; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

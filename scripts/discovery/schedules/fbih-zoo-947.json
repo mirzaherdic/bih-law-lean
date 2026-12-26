@@ -1,0 +1,83 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-947",
+ "module": "FbihZoo947",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 947: insurance for the death of a minor, by age",
+ "situation": {
+  "name": "InsuredMinor",
+  "doc": "Insurance for the death of a third person who is a minor with no other limit on legal capacity, by age."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "starost trećeg lica",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 947 st. 1",
+    "quote": "Ništavo je osiguranje za slučaj smrti trećeg lica mlađeg od četrnaest godina"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Validity",
+  "doc": "whether the insurance can be valid",
+  "values": [
+   {
+    "ctor": "void",
+    "label": "Ništavo je"
+   },
+   {
+    "ctor": "consent",
+    "label": "potrebna je pismena saglasnost"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every age of a third person whose death is insured",
+  "evidence": {
+   "article": "čl. 947 st. 2",
+   "quote": "Za punovažnost osiguranja za slučaj smrti trećeg lica starijeg od četrnaest godina potrebna je pismena saglasnost njegovog zakonskog zastupnika"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 947 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-947-1",
+   "when": [
+    [
+     "lt",
+     "age",
+     14
+    ]
+   ],
+   "out": "void",
+   "evidence": "Ništavo je osiguranje za slučaj smrti trećeg lica mlađeg od četrnaest godina"
+  },
+  {
+   "cite": "čl. 947 st. 2",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-947-2",
+   "when": [
+    [
+     "gt",
+     "age",
+     14
+    ]
+   ],
+   "out": "consent",
+   "evidence": "Za punovažnost osiguranja za slučaj smrti trećeg lica starijeg od četrnaest godina potrebna je pismena saglasnost njegovog zakonskog zastupnika"
+  }
+ ],
+ "readings": [
+  "Age is counted in completed years, so the point 14 stands for the whole fifteenth year of life. In ordinary use a person is older than fourteen from the day after the fourteenth birthday, so the gap the grid shows at 14 is at most that one day: an effect of the unit, not a defect."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -44,9 +44,8 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   Čl. 1015 joins its three cases with 'i' although it calls them cases ('u sledećim slučajevima'): the text does not say clearly whether one is enough. Čl. 1082 st. 1 speaks of the instructions 'prvog korisnika', st. 2 only of 'izričitih uputstava'.
 - **Insurance is mostly mandatory**: čl. 900 lets the contract depart only from the provisions that allow it, or in the undoubted interest of the insured, the reverse of the general part. Čl. 899 leaves marine insurance, insurance of claims and reinsurance out of the chapter.
 - **Dates of the law**: čl. 1106 leaves relations that arose before the law out of it; čl. 1109 brings it into force on 1 October 1978, as the SFRJ text of 29/78, not as a law of the Federation.
-- **Leads for the candidate search of čl. 898-1109**, not checked further: suicide in the first year (čl. 949 st. 1, the risk is not covered) against suicide within three years (st. 2, the mathematical reserve is due); the beginning of cover on the day after payment (čl. 913 st. 1) against the twenty-fourth hour of the
-  day in the policy (čl. 922 st. 1); the savings book to bearer (čl. 1043 st. 2) against the ban on anonymous savings books in the state law on money laundering (čl. 40 st. 1); compensation of the bank's damage on early return of a credit (čl. 1068 st. 3) against the ban on interest for the remaining time (st. 4);
-  the limitation of the surety's obligation after two years (čl. 1019 st. 2) against čl. 1019 st. 1 and 3.
+- **Candidate search of čl. 898-1109** (MH-2097): `documentation/leads/mh-2097-obligations-insurance-to-settlement.md` has the three candidates (BIH-3391 to 3393), each against another law (money laundering, bankruptcy), the pairs dropped
+  and the missing laws on the same matter. Čl. 949 st. 1/2, 913/922, 1068 st. 3/4 and 1019 st. 1 to 3 do not collide.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

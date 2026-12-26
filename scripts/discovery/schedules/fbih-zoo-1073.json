@@ -1,0 +1,97 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-1073",
+ "module": "FbihZoo1073",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 1073, 1078 and 1079: whether the bank is bound to the beneficiary of a letter of credit",
+ "situation": {
+  "name": "CreditOpened",
+  "doc": "A documentary letter of credit whose opening was communicated to the beneficiary, by whether it is revocable."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "revocable",
+   "kind": "bool",
+   "name": "the letter of credit is revocable",
+   "evidence": {
+    "article": "čl. 1077 st. 1",
+    "quote": "Dokumentarni akreditiv može biti opoziv ili neopoziv."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "BankBound",
+  "doc": "whether the bank is bound to the beneficiary",
+  "values": [
+   {
+    "ctor": "bound",
+    "label": "Banka je obavezna prema korisniku",
+    "spellings": [
+     "obavezu banke prema korisniku"
+    ]
+   },
+   {
+    "ctor": "free",
+    "label": "ne vezuje banku prema korisniku"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every documentary letter of credit communicated to the beneficiary",
+  "evidence": {
+   "article": "čl. 1077 st. 1",
+   "quote": "Dokumentarni akreditiv može biti opoziv ili neopoziv."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 1073 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-1073-1",
+   "given": [],
+   "when": [],
+   "out": "bound",
+   "evidence": "Banka je obavezna prema korisniku od dana kada mu je otvaranje akreditiva saopšteno."
+  },
+  {
+   "cite": "čl. 1078",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-1078",
+   "given": [
+    [
+     "revocable",
+     true,
+     "Opozivi dokumentarni akreditiv"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Opozivi dokumentarni akreditiv ne vezuje banku prema korisniku"
+  },
+  {
+   "cite": "čl. 1079 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-1079-1",
+   "given": [
+    [
+     "revocable",
+     false,
+     "Neopozivi dokumentari akreditiv"
+    ]
+   ],
+   "when": [],
+   "out": "bound",
+   "evidence": "Neopozivi dokumentari akreditiv sadrži samostalnu i neposrednu obavezu banke prema korisniku."
+  }
+ ],
+ "readings": [
+  "Čl. 1073 st. 1 is general to all letters of credit, čl. 1078 special to the revocable documentary one."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3391",
+  "title": "Bank issues a savings book to bearer: allowed (FBiH Zakon o obligacionim odnosima čl. 1043 st. 2) vs forbidden as an anonymous savings book or a service that hides the client's identity (BiH law on money laundering čl. 40 st. 1)",
+  "scope": "entity_vs_state",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 1043 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Štedna knjižica može biti izdata samo na ime određenog lica ili na donosioca."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 40 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Obveznik iz člana 5. ovog zakona ne smije klijentu otvoriti, izdavati ili za njih voditi anonimne račune, račune na očigledno fiktivna imena, anonimne štedne knjižice ili anonimne sefove ili druge proizvode i usluge koji omogućavaju, direktno ili indirektno, skrivanje klijentovog identiteta."
+    }
+  ],
+  "explanation": "Who: a bank in the Federation, an obliged entity under čl. 5 st. 1 tač. a of the state law. Witness: a depositor pays in a savings deposit and asks for a book to bearer. The FBiH law lets the bank issue it: a book may be in a name or to bearer. A bearer paper names nobody, the holder is entitled, and it passes to another person by delivery alone (čl. 239 st. 2, 241). The state law forbids the bank to issue anonymous savings books and any product that makes it possible, directly or indirectly, to hide the client's identity. A bank that uses the permission breaks the prohibition; a bank that issues only named books obeys both, so this is a permission against a prohibition. Doubts: the bank can identify the first depositor when it issues the book, so 'to bearer' need not mean 'anonymous' at that moment (then the second limb, a product that allows identity to be hidden after the book is handed on, must carry the finding), and it may identify whoever presents the book. Priority: two legal orders; the state law is later and special, and its čl. 102 st. 2 orders other rules to be brought into line within a year, a time that has passed; that points to the norm to apply and leaves the FBiH permission standing in the text. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, so a reading that turns on a single word needs the gazette. Found in MH-2097 (documentation/leads/mh-2097-obligations-insurance-to-settlement.md).",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2097",
+  "found_at": "2026-12-26"
+}

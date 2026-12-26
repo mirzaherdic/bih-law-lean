@@ -1,0 +1,221 @@
+{
+ "issue": "MH-2097",
+ "kind": "sweep",
+ "title": "FBiH Zakon o obligacionim odnosima, insurance to settlement (čl. 898 to 1109), within itself and against the general part, the banking law, the money laundering law and the bankruptcy law",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "fingerprint": "557965ef236e71c52319a327e7ba7ddd06ae3f595af5558fabe90d5d31ee6333",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-bankama",
+   "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+   "fingerprint": "865bc906e24a7239061bf9ae0e74bf08bc3d476a6e4561609404417d75fae5ef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-stecaju",
+   "fingerprint": "a30e2b5aeb1a862bc2e43181637a4b3cc13a12d4b3208e85134b4525d8f5e90f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 898 to 1109",
+     "čl. 16 to 453 (čl. 16 to 160 in full, the rest only the articles on the same subjects)",
+     "Zakon o bankama, the law on money laundering and Zakon o stečaju (only the articles on deposits, credit, safes, insurance, surety, pledge and assignation)"
+    ],
+    "note": "Every article of čl. 898 to 1109 read; each rule compared with its own chapter, the general rule on the same subject and the articles of the three other laws found by a word search. The other three acts were read only where they touch these contracts and are not judged as a whole. The leads the issue named and every pair dropped, with the reason, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "findings": [
+     "BIH-3391",
+     "BIH-3392",
+     "BIH-3393"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 920, 949, 950",
+     "čl. 1073, 1078"
+    ],
+    "note": "Two feature schedules, every assignment searched by Lean. Raw collisions: 920 with 949 st. 2 and with 950, and 1073 st. 1 with 1078; each is settled because the second rule is the special one. No gap in 1073; gaps were not searched in 920, which has no domain.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoo-920.json",
+     "BihLaw/Discovery/FbihZoo920.lean",
+     "scripts/discovery/schedules/fbih-zoo-1073.json",
+     "BihLaw/Discovery/FbihZoo1073.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoo-920 fbih-zoo-1073"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the other provisions of čl. 898 to 1109",
+     "the provisions of the three candidates"
+    ],
+    "note": "Most cases turn on the contract, on what a party knew, or on open terms (insolvency, a much worse position, anonymous, a lasting relation) with several lawful outcomes each; not put into a schedule, read by hand only.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 947"
+    ],
+    "note": "Age schedule searched by Lean: no overlap; a gap at exactly 14 years, an effect of the unit (whoever has reached 14 is 'older').",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoo-947.json",
+     "BihLaw/Discovery/FbihZoo947.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoo-947"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the periods of čl. 901, 908, 909, 913, 914, 917, 919, 922, 923, 937, 945, 949, 1011, 1019, 1024, 1060",
+     "Zakon o stečaju čl. 124 st. 2"
+    ],
+    "note": "Not searched by the tool: periods counted from different events (computed dates) and ordinals. Compared by hand.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 898 to 1109"
+    ],
+    "note": "Read: no conditions that exclude each other. Checked closely: čl. 1015 (two cases joined with 'i'), čl. 949 st. 1 and 2.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 898 to 1109"
+    ],
+    "note": "Read: every duty can be met in its cases. Checked closely: čl. 1030 (assignation), čl. 919 st. 1 to 3 (payment in fourteen days, undisputed part first).",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 898 to 1109"
+    ],
+    "note": "The tool finds 9 definitions in the whole act, none of them in čl. 898 to 1109, no term defined twice and no circle. The opening articles of the chapters were read by hand: each contract has one definition.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-obligacionim-odnosima"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 898 to 1109"
+    ],
+    "note": "Read; cases without a rule of their own fall to the general part. The missing articles (čl. 897, 967, 983, 1088, 1099 to 1105, 1107) are a gap of the sources and were not judged. Laws on the same matter that the corpus lacks are named in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 898 to 1109",
+     "čl. 1106, 1109",
+     "Zakon o stečaju čl. 64, 124; the law on money laundering čl. 40, 102 (only against čl. 923, 1043, 1067)"
+    ],
+    "note": "The law on obligations in one version; the bankruptcy law has applied since 2021 and the law on money laundering since 2024. The provisions of every candidate govern at the same time.",
+    "evidence": [
+     "documentation/leads/mh-2097-obligations-insurance-to-settlement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-obligacionim-odnosima",
+     "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+     "fbih/zakon-o-stecaju"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties of several people on parts of one whole with floors or quotas: čl. 934 st. 4, 6 and čl. 958 divide a sum by one rule each."
+   }
+  ]
+ }
+}

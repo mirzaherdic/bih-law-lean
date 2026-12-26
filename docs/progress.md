@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2097 · FBiH law on obligations, insurance to settlement (čl. 898–1109) searched within itself and against the general part, the banking, money laundering and bankruptcy laws; 3 candidates (BIH-3391 to 3393), 3 schedules
 - 2026-12-26 · MH-2190 · BIH-3167 to 3170 proved once (state discrimination law vs civil service law, labour law, European Convention, and within itself); BIH-3166 and 3171 rejected (settled for the later discrimination law)
 - 2026-12-26 · MH-2188 · State law on discrimination against the FBiH rulebooks on authorised organisations: BIH-3401 to 3404 proved once (second counterpart of BIH-2377, 2378, 2380, 2381); BIH-3165 and 3183 (Zakon o radu čl. 59, 63) rejected with theorems
 - 2026-12-26 · MH-2174 · BIH-3145 to 3151 proved once (RS rulebook on evidence for naturalisation 86/14 vs the RS law on citizenship 59/14); BIH-3147 retitled ('unjustly taken'); two cross-checks filed.

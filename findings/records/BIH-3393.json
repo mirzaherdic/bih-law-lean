@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3393",
+  "title": "Bank ends a credit because the borrower is insolvent while preliminary bankruptcy proceedings run: allowed (Zakon o obligacionim odnosima čl. 1067 st. 2) vs forbidden (Zakon o stečaju čl. 64 st. 1)",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 1067 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ugovor o kreditu banka može otkazati pre isteka ugovorenog roka i u slučaju insolventnosti korisnika čak i kad nije utvrđena sudskom odlukom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 64 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Tokom trajanja prethodnog postupka ugovorna strana stečajnog dužnika ne može otkazati trajni obligacioni odnos."
+    }
+  ],
+  "explanation": "Who: a bank that gave a credit to a company. Witness: the company cannot pay its debts, a creditor asks for bankruptcy and the court opens the preliminary proceedings; the credit has two years to run and the bank's position has become much worse. The law on obligations lets the bank end the credit early for the borrower's insolvency, even when no court has found it. The bankruptcy law forbids the debtor's contract partner to end a lasting contractual relation while the preliminary proceedings run. A bank that gives notice in that time uses a permission of the first and breaks the second. Neither scope contains the other: insolvency also exists without proceedings, and the prohibition covers all lasting relations. Doubts: (1) whether a credit is a 'trajni obligacioni odnos', a term the corpus text of the bankruptcy law uses without defining it; a credit line drawn over time fits better than a loan paid out at once, for which the bank has nothing left to perform; (2) čl. 1067 st. 2 asks in addition that the bank would come into a much worse position, which the witness assumes; (3) priority: the bankruptcy law is later and protects the estate in a short phase, so a court may let it prevail, while čl. 1067 is special to one contract. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, so a reading that turns on a single word needs the gazette. Found in MH-2097 (documentation/leads/mh-2097-obligations-insurance-to-settlement.md).",
+  "kind": "permission_conflict",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2097",
+  "found_at": "2026-12-26"
+}
