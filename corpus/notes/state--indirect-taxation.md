@@ -22,8 +22,8 @@ Act: `state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-u
 
 Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
 
-- **Norms**: čl. 1–70 (MH-2232) and čl. 71–181 (MH-2233, 346 norms), every paragraph and list item, written by hand in `scripts/corpus/state_customs_policy_norms_1_70.txt` and `…_71_181.txt`; čl. 182–279 are left to
-  MH-2234, which adds a file `state_customs_policy_norms_182_279.txt`: `scripts/corpus/state_customs_policy_norms.py` reads all of them and keeps `norms_partial`. Conventions: `corpus/conventions/tax.md`.
+- **Norms**: čl. 1–70 (MH-2232), 71–181 (MH-2233, 346 norms) and 182–279 (MH-2234, 426 norms), every paragraph and list item, written by hand in `scripts/corpus/state_customs_policy_norms_1_70.txt`, `…_71_181.txt` and
+  `…_182_279.txt`; `scripts/corpus/state_customs_policy_norms.py` reads all three. Conventions: `corpus/conventions/tax.md`.
 - **Read with čl. 45–47**: their norms do not repeat that they apply only from the day the information system is set up; until then čl. 51 st. 2 has no application either.
 - **Dates.** In force 29. 7. 2015, applied from 1. 8. 2022; čl. 207 from 25. 4. 2018 (with the decision 24/18); čl. 45–47 and 203–206 from a day not known here (čl. 279; how the days were found: `meta.json`).
   The customs misdemeanours law 28/22 applies from the same 1. 8. 2022.
@@ -35,6 +35,16 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
   deklaracija') use terms čl. 4 does not define, read as the entry summary declaration; čl. 40 st. 4 says 'ove glave' in a law divided into 'poglavlja'.
 - **Terms that do not fit in čl. 71–181**, kept as printed: čl. 98 st. 1 defines the procedures 's odgođenim plaćanjem' and 's ekonomskim dejstvom' for čl. 99–104 only, while čl. 4 tač. n and čl. 140 tač. b use the first too;
   the terms of čl. 131 st. 2 hold for čl. 131–147, those of čl. 163 st. 3 for čl. 163–177, and čl. 137 and 167 write 'normativ' and 'normativ proizvodnje' for the same thing; 'oklonosti' (čl. 108 st. 8), 'stope carina' (čl. 164 st. 1 tač. b).
+- **Čl. 182–279** (MH-2234), written by hand in `scripts/corpus/state_customs_policy_norms_182_279.txt`. The norms of čl. 203–206 and 207 do not repeat their own days of application (čl. 279 st. 2). Čl. 207 has a lettered list
+  with a numbered one inside: point 5) is `čl. 207 tač. 5`; so are points 1) and 2) of čl. 259 st. 1 tač. d (`čl. 259 st. 1 tač. 1`). The free zones law čl. 182 points to is not in `corpus/`.
+- **Terms and references that do not fit in čl. 182–279**, kept as printed: čl. 247 st. 2 tač. b cites 'alineja 2)' of čl. 259 st. 1 tač. d, which has numbered points; čl. 227 st. 4 tač. b says 'iako je znalo ili je moglo znati'
+  ('although') where čl. 226, 229 and 234 make knowledge a condition, and is read as one; čl. 230 st. 1 excepts čl. 226 and 228 but not 227 or 229.
+- **Leads of čl. 182–279, not searched**:
+  - čl. 246 st. 4 (the debtor is not notified after three years; ten under st. 5) and čl. 260 (collection time-barred after ten years) with the Zakon o postupku indirektnog oporezivanja čl. 36 (five years) and 39 (ten);
+  - čl. 262 st. 4 (three years to ask for repayment) with čl. 36 tač. c of that law (five years);
+  - čl. 257 st. 2 tač. c (interest may be waived when the debt is paid within five days) and čl. 267 (interest on repayment) with the interest rules of that law;
+  - čl. 219 st. 3 and 220 st. 2 (the authority may refuse a form of security) with čl. 221 st. 3 (it must);
+  - čl. 244 st. 2: the time limits 'of st. 1' do not apply in unforeseen circumstances, though st. 1 lists special circumstances as a ground for the 14 days.
 - **Leads, not searched** (seen at ingest, when the act was not read in full):
   - subsidiary law: čl. 9 st. 1 applies the administrative procedure law; the Zakon o postupku indirektnog oporezivanja čl. 1 st. 2 applies itself subsidiarily to customs duties, and cites the earlier customs law (57/04, 12/05);
   - čl. 11 (an appeal does not stay execution) and čl. 9 st. 5 (the authority may extend its own time limit) with the state administrative procedure law;

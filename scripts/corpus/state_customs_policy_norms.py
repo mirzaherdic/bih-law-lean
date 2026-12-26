@@ -4,11 +4,12 @@
   python3 scripts/corpus/state_customs_policy_norms.py
 
 The norms are written by hand, after reading each article, in state_customs_policy_norms_<from>_<to>.txt, one file per part of
-the law (MH-2232: čl. 1 to 70, MH-2233: čl. 71 to 181); the script reads every such file, so another part only adds its own. The first line is
+the law (MH-2232: čl. 1 to 70, MH-2233: čl. 71 to 181, MH-2234: čl. 182 to 279); the script reads every such file, so another part only adds its own. The first line is
 '# issue: MH-…'. Then one line per norm:
 cite | modality | addressee | action | conditions ("; ") | values ("; ") | quote | further refs ("; "). In `cite` a number after the
 article is its paragraph and a letter its item: '16.4.a' is čl. 16 st. 4 tač. a, '4.aa' item aa) of čl. 4
-(on the article, '(item aa)' in the action: two-letter items have no `tač.` form). A quote left out is the
+(on the article, '(item aa)' in the action: two-letter items have no `tač.` form); '207.t5' is point 5) of a numbered list
+inside the article's lettered one (`čl. 207 tač. 5`). A quote left out is the
 whole provision with its list, '^' its first line, 'a...b' runs from the words a to the words b, 'a' alone to the end of its
 line, and ' // ' joins two such pieces. The condition '~' is 'the text names no actor (passive)'. The script expands the
 addressee codes, adds the articles the quote cites (further refs that open with '=' stand instead of them), and writes a `covered` record for a norm marked '*', whose action or
@@ -41,6 +42,13 @@ WHO = {
     "BI": "holder of binding information (lice kojem je izdata obavezujuća informacija)",
     "IN": "person who brought the goods in or took over responsibility for their transport (lice koje je unijelo robu ili preuzelo odgovornost za prijevoz)",
     "HG": "holder of the goods (imalac robe)",
+    "DB": "debtor (dužnik)", "GU": "guarantor (jemac)", "IP": "interested person (zainteresirano lice)",
+    "SEC": "person who must give security: the debtor or a person who may become the debtor (dužnik ili lice koje može postati dužnik)",
+    "EX": "customs office of export (izvozni carinski ured)",
+    "OUT": "person who takes the goods out or takes over responsibility for their transport (lice koje iznosi robu ili preuzima odgovornost za prijevoz)",
+    "FZ": "person carrying on an activity in a free zone (lice koje obavlja djelatnost u slobodnoj zoni)",
+    "CDI": "customs debt on importation (carinski dug pri uvozu)", "CDE": "customs debt on exportation (carinski dug pri izvozu)",
+    "CDX": "customs debt (carinski dug)",
     "ENT": "person entitled to assign a customs-approved treatment to the goods (lice ovlašteno da robi odredi carinski odobreno postupanje)",
     "HA": "holder of the authorisation (imalac odobrenja)", "HP": "holder of the procedure (korisnik postupka)",
     "PR": "principal (glavni obveznik)", "CD": "customs office of destination (odredišni carinski ured)",
@@ -109,7 +117,8 @@ def read(path: Path, acts: dict) -> tuple[list, list]:
         paragraphs = acts[f"čl. {number}"]
         if not st and len(paragraphs) > 1:
             raise SystemExit(f"{cite}: the article has {len(paragraphs)} paragraphs")
-        double = tac if tac and len(tac) > 1 else None   # items 'aa)' have no tač. form: the norm sits on the paragraph
+        tac = tac[1:] if tac and re.fullmatch(r"t\d+", tac) else tac
+        double = tac if tac and len(tac) > 1 and tac.isalpha() else None   # items 'aa)' have no tač. form: the norm sits on the paragraph
         label, tac = tac, None if double else tac
         key = f"čl. {number}" + (f" st. {st}" if st else "") + (f" tač. {tac}" if tac else "")
         base = f"state/{SLUG}#cl-{number}" + (f"-{st}" if st else "") + (f"-t{tac}" if tac else "")
@@ -119,7 +128,8 @@ def read(path: Path, acts: dict) -> tuple[list, list]:
             m = check_norms.list_item_match(unit, label)
             if not m:
                 raise SystemExit(f"{cite}: no such item")
-            unit = re.sub(r"[;,]?(?: (?:i|ili|te))?$", "", m.group(1).strip())
+            text = m.group(1) if label.isalpha() else re.split(r"\n[a-z]\)", m.group(1))[0]
+            unit = re.sub(r"[;,]?(?: (?:i|ili|te))?$", "", text.strip())
         unit = re.sub(r"^\(\d+\) ", "", unit)
         quote = unit.split("\n")[0] if spec == "^" else " … ".join(cut(unit, s, cite) for s in spec.split(" // "))
         val: dict = {}

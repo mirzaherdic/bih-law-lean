@@ -246,6 +246,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State indirect tax laws (MH-1808: VAT, excise, indirect tax procedure, enforced collection, the indirect taxation system) | `conventions/tax.md` |
 | Disciplinary rulebook of the Indirect Taxation Authority (MH-1848, state 6/20) | `conventions/tax.md` |
 | State customs policy law (MH-2232, state 58/15; čl. 1 to 70, the other parts follow the same words) | `conventions/tax.md` |
+| State customs policy law, čl. 182 to 279 (MH-2234) | `conventions/tax.md` |
 | State customs policy law, customs procedures (MH-2233, čl. 71 to 181) | `conventions/tax.md` |
 | State decision on exemption from import and export duties (MH-2243, 24/18, 79/26; čl. 1–48) | `conventions/tax.md` |
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) | `conventions/traffic-and-identity.md` |
