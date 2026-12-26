@@ -222,3 +222,16 @@ Act: `canton-10/zakon-o-arhivskoj-gradji` (10/26, as published; 166 norms)
   48 m) and n), the second half of čl. 50, čl. 51.
 - **Items without a `tač.` form**: the dashes of čl. 34 st. 2 and item 'đ)' of čl. 36 st. 1 are further norms on their paragraph, the item named in `action`.
 - **Not said in the text**: who establishes that the conditions of čl. 35 are met, and who founds the Arhiv. Čl. 48 j) prints 'predaje' for 'prodaje' (`conditions`).
+
+## Ustav Hercegbosanske županije (MH-2253)
+
+Act: `canton-10/ustav-hercegbosanske-zupanije` (3/96 with Amendments I to X and the judgment U-11/97 applied; 197 norms)
+
+- **Norms** use the words of the ŽZH constitution (`corpus/notes/canton-zapadnohercegovacki.md`, MH-1066) and, wherever the texts agree, of the Posavina one, so the three compare norm by norm.
+  Paragraphs are cited by position. Čl. 4, 8, 9 and 78 are empty and have no norm. A provision an amendment wrote names it in `conditions`; čl. 77 and 79 to 82 carry 'transitional'.
+- **Printed words that change the sense**, kept and named in `conditions`: čl. 75 st. 2 has no negation ('može se konačno razmatrati … prije isteka roka'), so its norm is a permission, where ŽZH čl. 76 and Posavina čl. 75
+  prohibit; čl. 50 makes all decisions of municipal courts final ('i odluke' for 'na odluke'); čl. 21 st. 4 's vrha te stranke' for its list. A finding must not rest on them without the gazette page and this doubt.
+- **Čl. 19** (25 members) rests on the English translation of Amendment I.
+- **Leads, not findings** (for MH-2254): the župan of čl. 26 b), 30 to 39, 51, 75 beside chapter V of the FBiH Constitution; two-year term of the župan (čl. 33); čl. 62 c) (the council elects the mayor) against čl. 67 (the voters do);
+  čl. 26 i) (a deputy president) against čl. 22 (two vice-presidents); the election and dismissal of judges (čl. 26 c), 51 to 53, 73, 74) beside the law on the High Judicial and Prosecutorial Council; čl. 43 (no prosecution of ministers) beside the
+  FBiH law on immunity 19/03; čl. 29 (no regulation in force before publication) against bylaws in force 'danom donošenja'; čl. 59 (15 to 50 councillors) and 21, 61 (closed lists) beside the Izborni zakon; no club of a people or vital interest anywhere.

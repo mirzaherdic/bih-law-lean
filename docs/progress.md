@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2253 · Norms of the constitutions of Kanton 10 (197) and of the Posavina canton (190), every paragraph and item covered; leads for MH-2254 in the notes of both cantons
 - 2026-12-26 · MH-2244 · Norms of čl. 49 to 104 of the state decision on exemption from import and export duties (24/18, 79/26): 350 norms; with part 1 all 104 articles are extracted (762 norms), every paragraph and list item linked; 8 leads for MH-2245 in corpus/notes/state--indirect-taxation.md
 - 2026-12-26 · MH-2219 · Norms of six bylaws on state aid: state decision on notices 64/13 (26) and rules of procedure of the State Aid Council 4/17 (123); FBiH decrees on notification 104/13 (17), yearly report 41/15 (72), services of general economic interest 27/18 (96), de minimis aid 22/25 (96); 430 norms, nothing unread. The criteria decree 27/18 (140 articles) is MH-2252, which now blocks MH-2220; leads for it in corpus/notes/fbih--state-aid.md and state.md
 - 2026-12-26 · MH-2243 · Norms of čl. 1 to 48 of the state decision on exemption from import and export duties (24/18, 79/26): 412 norms, every paragraph and list item linked; conventions for its repeated pattern; 6 leads noted; čl. 49 to 104 remain (part 2)

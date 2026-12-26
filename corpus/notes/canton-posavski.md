@@ -187,3 +187,17 @@ Act: `canton-posavski/zakon-o-arhivskoj-gradji` (9/22, as published; 137 norms)
   10/26 is its sister: its norms have the same words wherever the texts agree.
 - 'imatelj' alone (čl. 7, 8, 14 c), 23, 32) is `holder`; 'stvaratelj i imatelj' is `creator or holder`.
 - **References that do not fit**, in the norms' `conditions`: čl. 21 st. 3 (čl. 11 and 12; the duties on archival material are in čl. 14), čl. 33 (čl. 39, titles; the departments are in čl. 40), čl. 44 j) ('predaje' for 'prodaje').
+
+## Ustav Županije Posavske (MH-2253)
+
+Act: `canton-posavski/ustav-zupanije-posavske` (official consolidated text 15/23; 190 norms)
+
+- **Norms** use the words of the ŽZH constitution (`corpus/notes/canton-zapadnohercegovacki.md`, MH-1066) and, wherever the texts agree, of the Kanton 10 one (`corpus/notes/canton-10.md`, MH-2253). Čl. 54a to 54c follow the
+  Srednjobosanski one (čl. 38, 39). Paragraphs are cited by position. The amendment that wrote a provision is in `conditions`.
+- **15/23 against the adopted words**: the seven places of `meta.json` (čl. 41 a), 52 st. 4, 54b st. 1, 54c st. 3, 64, 71 st. 1, 74 st. 4) are named in the `conditions` of their norms.
+- **Čl. 29**: a law is not in force before publication (st. 1), another regulation at the earliest on the day of adoption (st. 2, since 2021). A bylaw in force 'danom donošenja' therefore fits here, unlike in Kanton 10 and ŽZH (čl. 29 there).
+- **Gaps in the text**: čl. 14 does not say with whom the bodies cooperate (Kanton 10 and ŽZH: the ombudsmen); čl. 47 st. 1 not by what publicity is limited; čl. 54b st. 2 not from when the seven days run; čl. 54b st. 1 names only a law; čl. 68 makes
+  the mayor incompatible with 'općinsko vijeće', not with a councillor.
+- **Leads, not findings** (for MH-2254): čl. 25 st. 2 (no arrest of a member without the Assembly's approval) beside the ZKP, the pair of BIH-1861 and BIH-2286; čl. 54a, last item (other questions by two thirds of a club) beside Amendment CXVI, as BIH-3019;
+  čl. 54 st. 2 (immunity of judges in the Constitution) against čl. 52 st. 3 and 74 st. 3 (set by law); čl. 70 st. 1 (municipal courts founded by a law of the canton) against čl. 48 ('zakonom') and the FBiH courts law, as BIH-3024;
+  čl. 21 (closed lists) beside the Izborni zakon, as BIH-3021; čl. 75 st. 1 (who proposes amendments).
