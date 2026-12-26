@@ -3,7 +3,7 @@
   "title": "Address of the person unknown: citizenship ends when the ruling is published in the Službene novine Federacije (FBiH Zakon o državljanstvu čl. 25 st. 2) vs in the Službeni glasnik BiH (Zakon o državljanstvu BiH čl. 24 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Lice koje izgubi državljanstvo BiH istovremeno gubi i državljanstvo entiteta."
     }
   ],
-  "explanation": "The Federal Ministry releases a man whose address can no longer be found. The ruling appears in the Službene novine Federacije on 1 March and in the Službeni glasnik BiH on 20 March, or never. By the FBiH law his citizenship of the Federation ended on 1 March; by the state law he was a citizen of BiH until 20 March, and the two citizenships end together. Twin of BIH-3136 (RS law). Doubts: (1) each law may be read as dating only its own citizenship, and then nothing collides (no_collision_if_each_its_own), but both laws say that the two end at the same time (FBiH law čl. 2 st. 2, state law čl. 27); (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 from čl. 24 st. 2 of the state law with its čl. 27, for a release that could take effect when first published, also where it is never published in the Službeni glasnik BiH. Renunciation and withdrawal are decided by the Ministry of Civil Affairs (FBiH law čl. 33 tač. d). Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The Federal Ministry releases a man whose address can no longer be found. The ruling appears in the Službene novine Federacije on 1 March and in the Službeni glasnik BiH on 20 March, or never. By the FBiH law his citizenship of the Federation ended on 1 March; by the state law he was a citizen of BiH until 20 March, and the two citizenships end together. Twin of BIH-3136 (RS law). Doubts: (1) each law may be read as dating only its own citizenship, and then nothing collides (no_collision_if_each_its_own), but both laws say that the two end at the same time (FBiH law čl. 2 st. 2, state law čl. 27); (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 from čl. 24 st. 2 of the state law with its čl. 27, for a release that could take effect when first published, also where it is never published in the Službeni glasnik BiH. Renunciation and withdrawal are decided by the Ministry of Civil Affairs (FBiH law čl. 33 tač. d). Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2393, BihLaw.Findings.Bih3137CrossCheck.conflict, written before the first module was opened): proves the same conflict on the same conditions (residence unknown; release, renunciation or withdrawal; the citizenship of the other entity not acquired) and on the same reading: čl. 24 st. 2 fixes the last day of the citizenship of BiH, and by čl. 27 ('istovremeno') that of the entity's too. Each witness falls under the other's conditions; both prove the collision for every pair of different days and for a ruling published in only one gazette (collide_of_days_differ), and that nothing collides if both publications are of one day. Differences, none of which removes the conflict: (1) the second has as a condition that the ruling was in force before it was published (čl. 32 st. 2; FBiH law čl. 36 st. 1), which the first states only in its description of the case; (2) the second gives the reason why one ruling serves both laws: the entity's authority decides on release from the citizenship of BiH too (čl. 31 st. 2 with čl. 21 and 22; FBiH law čl. 33 tač. d); (3) only the first proves that nothing collides if each law dates its own citizenship alone. Doubt (1) is settled by the words of čl. 27 of the state law and čl. 2 of the FBiH law, which have the two citizenships end at the same time. Doubt (2) removes the clash only where the two days happen to agree.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3137",
-    "theorem": "BihLaw.Findings.Bih3137.conflict"
+    "theorem": "BihLaw.Findings.Bih3137.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3137CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3137CrossCheck.conflict",
+      "issue": "MH-2393"
+    }
   }
 }

@@ -3312,9 +3312,13 @@ import BihLaw.Findings.Bih3132
 import BihLaw.Findings.Bih3133
 import BihLaw.Findings.Bih3134
 import BihLaw.Findings.Bih3135
+import BihLaw.Findings.Bih3135CrossCheck
 import BihLaw.Findings.Bih3136
+import BihLaw.Findings.Bih3136CrossCheck
 import BihLaw.Findings.Bih3137
+import BihLaw.Findings.Bih3137CrossCheck
 import BihLaw.Findings.Bih3138
+import BihLaw.Findings.Bih3138CrossCheck
 import BihLaw.Findings.Bih3139
 import BihLaw.Findings.Bih3139CrossCheck
 import BihLaw.Findings.Bih3140
