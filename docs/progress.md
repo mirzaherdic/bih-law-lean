@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2385 · Cross-check of BIH-2328 and BIH-2329 (release from citizenship, FBiH law vs state law): both certified
 - 2026-12-26 · MH-2375 · BIH-3371, BIH-3372, BIH-3373 (law on foreigners vs the human rights treaties) proved once, each on open terms; rule on fixed bans against treaty freedoms in docs/method/conflicts.md
 - 2026-12-26 · MH-2378 · Certify gathering laws of KS, TK and BPK against the freedom of assembly: BIH-3381, BIH-3382, BIH-3383 (nature parks) and BIH-3385 (foreigners) proved once, each on an open term; cross-check filed.
 - 2026-12-26 · MH-2361 · State gender equality law and the access to information laws of FBiH, RS and Brčko searched: 14 candidates (BIH-3811 to 3824); schedule bd-zospi-27
