@@ -1257,7 +1257,10 @@
    "title": "Zakon o Sudu Bosne i Hercegovine",
    "gap": "courts",
    "gazette": "49/09 (consolidated), 74/09 (ispr.), 97/09",
-   "batch": "courts-state"
+   "batch": "courts-state",
+   "issues": [
+    "MH-2346"
+   ]
   },
   {
    "jurisdictions": [
@@ -1265,10 +1268,13 @@
    ],
    "topic": "courts",
    "title": "Pravila Ustavnog suda Bosne i Hercegovine",
-   "gap": "courts",
+   "gap": "constitutions",
    "gazette": "94/14 (consolidated), 47/23, 41/24",
    "batch": "courts-state",
-   "note": "If the main domain is constitutional law, use the gap constitutions."
+   "issues": [
+    "MH-2346"
+   ],
+   "note": "Main domain constitutional law, so the gap constitutions (MH-2317)."
   },
   {
    "jurisdictions": [
