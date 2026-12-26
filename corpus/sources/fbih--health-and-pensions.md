@@ -229,6 +229,15 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   A search engine lists the second under `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/fmz-pravilnik-o-obliku-i-nacinu-vodenja-obrazaca-sl-n-61-18-.pdf`;
   the address answered with an HTML page.
 
+## FBiH law on dentistry (MH-2281)
+
+`corpus/fbih/zakon-o-stomatoloskoj-djelatnosti`, Službene novine FBiH 37/12, built by `scripts/corpus/fbih_dentistry.py`. Probed on 2026-12-26.
+
+- **Text used**: gazette pages of the Federal Ministry of Health, `https://fmoh.gov.ba/uploads/files/Zakon_o_stomatoloskoj_djelatnosti_37_12.pdf`
+  (SHA-256 `9b258977a912…`): Unicode text layer, the whole text in Bosnian, Croatian and Serbian. The page of the law (`/zakoni/17/…`) links nothing else;
+  the dental chamber (`stomatoloskakomora.ba/zakoni-o-zdravstvu/`) posts the same file.
+- **Amendments**: none in the act lists 2012–2026 (`gazette_toc.py --gazette fbih --match STOMATOLO --match DENTALN`; the six usual issues not conclusive).
+
 ## The law on the basics of social protection, civilian victims of war and families with children (MH-1536)
 
 `corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`, built by `scripts/corpus/fbih_social_protection.py`. Probed on 2026-12-24.

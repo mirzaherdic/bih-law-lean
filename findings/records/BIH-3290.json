@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3290",
+  "title": "Second employed dentist in a private dental surgery: besides the dentist for the second dental unit, one more for the second shift (FBiH private practice rulebook 104/13 čl. 13 st. 4) vs one employed health worker of the same profession (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3, with Zakon o stomatološkoj djelatnosti čl. 30 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 13 st. 4",
+      "quote": "doktor stomatologije može imati samo jednu stomatološku ordinaciju sa mogućnošću organiziranja najviše dvije funkcionalne stomatološke jedinice u kojim u toku jednog radnog vremena može zaposliti još jednog doktora stomatologije za obavljanje poslova u drugoj funkcionalnoj stomatološkoj jedinici … te zaposliti još jednog doktora stomatologije za rad u drugoj smjeni."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 3",
+      "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stomatološkoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_stomatoloskoj_djelatnosti_37_12.pdf",
+      "article": "čl. 30 st. 3",
+      "quote": "U slučajevima iz stava 1. ovog člana doktor stomatologije u toku jednog radnog vremena može zaposliti još jednog doktora stomatologije za obavljanje poslova u drugoj funkcionalnoj stomatološkoj jedinici."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stomatološkoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 37/12",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_stomatoloskoj_djelatnosti_37_12.pdf",
+      "article": "čl. 34",
+      "quote": "Odredbe Zakona o zdravstvenoj zaštiti i propisa donesenih na osnovu tog zakona kojima se reguliraju prava i obaveze zdravstvenih radnika koji obavljaju privatnu praksu … shodno se primjenjuju i u ovom zakonu."
+    }
+  ],
+  "explanation": "Found in MH-2281 (documentation/leads/mh-2281-dentists-employed.md); left open by MH-1849. Who is affected: dentists with a private practice, the dentists they employ, and the cantonal ministers who approve the practice (čl. 168 st. 6 of the health care law). Situation: a dentist runs one surgery with two functional dental units, employs one dentist for the second unit and another for the second shift, so two employed dentists. The rulebook čl. 13 st. 4 allows both. The health care law čl. 168 st. 3 lets a practitioner of čl. 163, a dentist among them, employ one health worker of the same profession. The law on dentistry čl. 30 st. 3, which the rulebook cites, allows one more dentist 'during one working time' for the second unit and does not mention a second shift; its čl. 34 applies the health care law's rules on private practice accordingly. NOT in conflict: the first employed dentist, for the second unit; all three provisions allow one. A surgery with one employed dentist, in whichever shift, stays within čl. 168 st. 3 too. Only the second one goes beyond it. Using the work of others 'suprotno odobrenju i zakonu' is a ground for ending the approval (čl. 176 st. 2 tač. 3 of the health care law). Doubts: (1) the ban is read a contrario from 'jednog'; (2) 'u toku jednog radnog vremena' in čl. 30 st. 3 can be read as a limit for each working time, so that the special and later law on dentistry would itself allow another dentist in another shift; then the rulebook would only spell it out for the second unit, and the pair would be settled by that law; the text does not say so, and st. 3 names only work in the second unit; (3) čl. 168 st. 4 lets two teams of the same profession carry out private practice in one surgery in shifts; read here as two practitioners, each with an approval, not as employees; the rulebook repeats that rule separately (čl. 13 st. 5); (4) čl. 140 of the health care law leaves to special laws only what it does not regulate itself, and it regulates the number of employees. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), and specialis and posterior do not reach across ranks. Between the two laws the law on dentistry is later and special, but as read here it allows no more than one. Dates: rulebook in force from 7. 1. 2014, the law on dentistry from 11. 5. 2012, the health care law from 10. 8. 2010.",
+  "found_in": "MH-2281",
+  "found_at": "2026-12-26"
+}

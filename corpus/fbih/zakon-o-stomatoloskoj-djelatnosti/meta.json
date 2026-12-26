@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o stomatološkoj djelatnosti",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 37/12",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_stomatoloskoj_djelatnosti_37_12.pdf"
+  ],
+  "fetched_at": "2026-12-26T07:46:20Z",
+  "consolidated": false,
+  "articles": 69,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH (House of Representatives 28. 12. 2011, House of Peoples 7. 3. 2012; promulgated by decree 01-02-420/12 of 13. 4. 2012), Službene novine Federacije BiH 37/12 of 3. 5. 2012, in force on the eighth day after publication (čl. 69), 11. 5. 2012.",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Health, as published (scripts/corpus/fbih_dentistry.py). The Bosnian text is taken; the script checks on every run that the Croatian and the Serbian text of the same pages have the same articles, paragraphs, list items and numbers. The decree of promulgation and the signatures are left out.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2012–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match STOMATOLO --match DENTALN; read 2026-12-26, MH-2281; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "Corrected: the hyphens of 'dentalno-forenzičkih' (čl. 9, 15), 'stomatološko-medicinskih' (čl. 16) and 'stomatologije-specijalisti' (čl. 29), printed at line ends. Kept as printed: the colon after 'zakona' in čl. 10 st. 1 tač. 1, 'stomatologije- specijalisti' (čl. 16), 'unapređuju oblasti' (čl. 50), 'da se … dokvalifikuju' (čl. 67).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('1)', '-', cited as 'alineja') follow after line breaks. The titles printed between articles are in `section`."
+  ],
+  "published": {
+    "issue": "37/12",
+    "date": "2012-05-03",
+    "source": "act list of Službene novine FBiH 37/12 on sluzbenilist.ba (gazette_toc.py, MH-2281)"
+  }
+}

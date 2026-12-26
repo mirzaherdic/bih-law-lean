@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2281 · FBiH law on dentistry (37/12) ingested, 69 articles, 221 norms; the second employed dentist of the private practice rulebook čl. 13 st. 4 is candidate BIH-3290 (certify MH-2286; search of the law MH-2285)
 - 2026-12-26 · MH-1865 · BIH-2495 to 2498 proved (SBK and ZDK budget execution laws 2026: late salary decision, police holiday allowance, police overtime); cross-check filed
 - 2026-12-26 · MH-1857 · Certify, state Zakon o državnoj službi, batch 1: BIH-2482 (new advertisement after an annulled one) and BIH-2483 (refused oath) proved once; BIH-2486 (stay of the disciplinary procedure) and BIH-2488 (return after acquittal) rejected with theorems
 - 2026-12-26 · MH-1858 · State Zakon o državnoj službi, batch 2: BIH-2484, 2485, 2487 proved as impossible duties (cross-check filed); BIH-2489 rejected, the severance table can no longer meet a case at five or ten years; recheck of BIH-1308 filed

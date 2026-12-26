@@ -148,7 +148,7 @@ Act: `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-pr
 - **References to the rulebook on health care institutions.** Čl. 9 cites 26/12, 23/13 and 90/13, repealed by 5/20. Čl. 27 and 28 of 5/20 still hold the rooms and equipment of family
   medicine (čl. 18 st. 5, 36 st. 1); čl. 149, cited by čl. 28 for radiotherapy, is there the definition of the general hospital.
 - **Searched (MH-1849)**: BIH-3282 to BIH-3289; dropped leads in `documentation/leads/mh-1849-fbih-private-practice.md`. Čl. 61 st. 1 (ministry) against čl. 165 st. 1 of the law (minister) is no conflict: one body under
-  its head. Čl. 13 st. 4 (a second and third dentist) against čl. 168 st. 3 of the law waits for the law on dentistry, 37/12 (MH-2281).
+  its head. Čl. 13 st. 4 (a second and third dentist) against čl. 168 st. 3 of the law: BIH-3290 (MH-2281).
 
 ## Law on records in health care (MH-2168)
 
@@ -165,6 +165,23 @@ Act: `fbih/zakon-o-evidencijama-u-oblasti-zdravstva`
 - **Leads, not findings.** Čl. 64 st. 1 keeps the health file 10 years after discharge from hospital, though it is opened in primary care and follows the patient for life (čl. 43). Čl. 57 st. 2
   and 63 (secrecy, guarding from access) have no fine in čl. 70 and 71. Čl. 70 st. 1 item 5 cites the documentation up to čl. 52 and item 6 the forms as 'čl. 53. i 54.' (čl. 53 is on the books).
   Čl. 69 st. 1: 'bez odgađanja' and at the latest 15 days. Čl. 63 st. 5 (release from secrecy) to compare with the laws on patients' rights and on personal data (12/25).
+
+## Law on dentistry (MH-2281)
+
+Act: `fbih/zakon-o-stomatoloskoj-djelatnosti`
+
+- **All 69 articles extracted** by `scripts/corpus/fbih_dentistry_norms.py` (rerun it after a rebuild). Paragraphs are cited by position; items '1)' have `tač.` ids, indents are "(item k) …".
+- **Addressees.** Those of MH-125; `health worker (dental workers; stomatološki radnici)` for the four professions of čl. 35, `health worker (doctor of dentistry in private practice; …)` for the holder of a surgery.
+  A passive provision has a condition saying that it names no body.
+- **The health care law applies accordingly** (čl. 12–14, 29, 34, 48, 52, 66), where this law does not provide otherwise (čl. 48, 66).
+- **Employed dentists (čl. 30 st. 3)**: against the rulebook 104/13 čl. 13 st. 4 and čl. 168 st. 3 of the health care law, BIH-3290 (`documentation/leads/mh-2281-dentists-employed.md`).
+- **Leads, not findings** (search: MH-2285).
+  - Fines for the same act: a private dentist without records falls under čl. 62 st. 3 (500–1.500 KM) and, as a dental worker, čl. 63 st. 1 item 1 (250–1.500 KM); work without a licence and breach of
+    secrecy, 250–1.500 KM here, 250–1.000 KM in čl. 230 of the health care law.
+  - Čl. 44 st. 2 opens the secret only with the patient's approval; the health care law, čl. 138 st. 5, orders data to be given to ministries, chambers and courts.
+  - Čl. 30 st. 2 asks for one dental technician for a laboratory, čl. 163 st. 3 of the health care law for an 'odgovarajući broj'.
+  - Čl. 63 st. 1 item 3 fines work 'bez položenog stručnog ispita i bez licence': both missing, or either?
+  - Čl. 57 st. 3 orders an extraordinary supervision on a signed complaint; st. 4 leaves it open on other information. Čl. 67 gives no start for its five years.
 
 ## Rulebook on individual report forms in health care (MH-2176)
 

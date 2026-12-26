@@ -1,0 +1,182 @@
+{
+ "issue": "MH-2281",
+ "kind": "sweep",
+ "title": "How many dentists a private dentist may employ: FBiH law on dentistry (37/12) čl. 30 with the private practice rulebook čl. 13 st. 4 and the health care law čl. 168 st. 3; the rest of the law deferred",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-stomatoloskoj-djelatnosti",
+   "fingerprint": "4c4756af51f5a9d30fb5a819450adcd087888a735547f3209cdc96090ae23b7d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse",
+   "fingerprint": "55e1fffe23e89b1f2f40c459ec9875e21ea7fefa6becff6062bd196a249e7d9f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 30",
+     "Pravilnik 104/13 čl. 13 st. 4",
+     "Zakon o zdravstvenoj zaštiti čl. 140, 168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2281-dentists-employed.md"
+    ],
+    "note": "The pair MH-1849 left open. The employed dentist for the second dental unit is allowed by all three acts; the further one for the second shift goes beyond the one employee of čl. 168 st. 3.",
+    "findings": [
+     "BIH-3290"
+    ],
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 104/13 čl. 13 st. 4",
+     "Zakon o zdravstvenoj zaštiti čl. 168 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2281-dentists-employed.md"
+    ],
+    "note": "Closes the entry MH-1849 deferred to this issue: the further dentist for the second shift goes beyond the one employee of čl. 168 st. 3.",
+    "findings": [
+     "BIH-3290"
+    ],
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–29, 31–69; čl. 30 against other provisions"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "Zakon o stomatološkoj djelatnosti 37/12 čl. 1–69 (all)"
+    ],
+    "note": "The law was ingested in this issue; its search is a separate issue.",
+    "issue": "MH-2285",
+    "acts": [
+     "fbih/zakon-o-stomatoloskoj-djelatnosti"
+    ]
+   }
+  ]
+ }
+}
