@@ -23,6 +23,11 @@ says that convicted persons 'mogu sticati sva prava, osim onih koja su im **ogra
   the same condition, which MH-1947 had not compared: KS weapons law čl. 28 st. 1 and čl. 51 st. 1 (now in BIH-3310), ŽZH čl. 54 st. 1 (now in BIH-3311). Look for such provisions in the other weapons laws (MH-2336).
 - **Outside čl. 19** (`outside`, a condition of the post or permit, or a law čl. 19 does not reach): everything falls, the withdrawals and the dismissal too.
 
+**Batch 2 (MH-2334)**: BIH-3302 to 3309 proved once on the same reading; shared parts in `BihLaw/Findings/Bih3302.lean` (heads of the police) and `Bih3306.lean` (entry). All eight bar candidates only, so
+they fall on both other readings. They are worded as conditions ('mora ispunjavati sljedeće uvjete'), which makes the reading 'outside' somewhat easier than for the schools. The acts also remove a
+head of the police in office on the same ground: K10 čl. 46 st. 1 tač. g (with čl. 37 tač. f), USK čl. 51 tač. f, KS čl. 48 tač. f. Not claimed: the board only proposes it and the Government decides (K10
+čl. 46 st. 4; it may refuse, USK čl. 52 st. 2, KS čl. 49 st. 2), as MH-1592 held for USK and KS.
+
 ## Candidates
 
 | Id | Order | Provision | Who |

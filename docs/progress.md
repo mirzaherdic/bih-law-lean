@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2334 · BIH-3302 to 3309 proved once against čl. 19 of the FBiH ZKP: candidates for head of the police (Kanton 10, Posavina, USK, KS) and for entry into the police (Kanton 10, BPK, KS, ŽZH) barred because of an indictment or started proceedings; reading of MH-2333, other readings proved as controls; two cross-checks filed
 - 2026-12-26 · MH-2338 · Constitutions of Unsko-sanski and Tuzlanski kanton searched: 14 candidates (BIH-3461 to 3474), 9 in USK and 5 in TK, most twins of findings on parallel constitutions; certify batch MH-2422
 - 2026-12-26 · MH-2265 · Certify batch, constitutions of Kanton 10 and the Posavina canton: **BIH-3272, 3267, 3277 proved once** (3267 and 3277 restated from competence to duty_conflict, as BIH-3024: a court is founded once, by one law; 3267 also for the cantonal court); **BIH-3260, 3266, 3276 reviewed and kept as competence**, as their twins BIH-1562/1818 and 1862.
 - 2026-12-26 · MH-2340 · BIH-2685, 2686, 2688 cross-checked and certified (cantonal civil servants suspended at once when criminal proceedings start vs čl. 19 of the FBiH ZKP)
