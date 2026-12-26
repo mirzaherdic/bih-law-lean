@@ -3,7 +3,7 @@
   "title": "Court president or chief prosecutor whose term ends because of age 70 or dismissal: goes on as judge or prosecutor (Zakon o VSTV čl. 88 st. 3) vs that mandate ends too (čl. 88 st. 4, 58 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: a chief prosecutor, a deputy or a court president. Witness: a chief prosecutor turns 70. By čl. 88 st. 1 tač. c the mandate of chief prosecutor ends for that reason, so st. 3 has them go on as prosecutor 'bez obzira na to'; by st. 4 the mandate of a prosecutor ends automatically on the same day. The same for a chief dismissed in disciplinary proceedings, whom čl. 58 st. 3 bars from the office. St. 3 is written for the end of the term of the leading post, but does not say so. Priority: one act; st. 3 covers only leading posts but every ground, st. 4 every judge and prosecutor but one ground, so neither is the special rule. Doubt: st. 3 may be read as limited to grounds that touch the leading post only (expiry, resignation, the measure of čl. 58 st. 1 tač. e); that reading leaves nothing to collide and is the likely practice, hence low. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
   "found_in": "MH-1437",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2363",
+    "theorem": "BihLaw.Findings.Bih2363.not_genuine_age"
+  },
+  "rejected_reason": "Proved in Lean (MH-1783): BihLaw.Findings.Bih2363.not_genuine_age (čl. 88 st. 4) and not_genuine_dismissed (čl. 58 st. 3). The act keeps the leading post and the office of judge or prosecutor apart (čl. 88 st. 2, čl. 58 st. 1 tač. e). Čl. 88 st. 3 speaks of the end of the leading post: 'bez obzira na to' makes that end indifferent to the office of judge, and 'nastavlja' has a person go on with an office they hold. It gives no new mandate to one whose office of judge has itself ended by age or dismissal, so it never meets st. 4 or čl. 58 st. 3. It keeps its content where only the leading post ends: expiry, resignation from the post, the measure of čl. 58 st. 1 tač. e (still_governs). This is a reading of the paragraph's words, not a clause. Applied to every end of the leading post, whatever became of the office of judge, st. 3 would collide genuinely (conflict_literal_age, conflict_literal_dismissed); not taken."
 }

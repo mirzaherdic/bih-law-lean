@@ -3,7 +3,7 @@
   "title": "Criteria for checking judges' property reports: published (Zakon o VSTV čl. 86b st. 7) vs confidential (čl. 86b st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the Council and the Department of its Secretariat that checks the reports on property and interests. Witness: the Council adopts the risk criteria by which reports are chosen for the regular and the additional check. St. 7 has the criteria of the check published; st. 5 calls the risk criteria confidential. The act names no other criteria of the check: čl. 86c st. 1 tač. b and 86g st. 1 tač. b speak of the risk criteria too. Both paragraphs come from 63/23 and apply from 28. 2. 2025. Priority: one act, one date. Doubts: (1) 'kriteriji provjere' in st. 7 may mean something other than the risk criteria, for example what is compared in the check (st. 2); then st. 5 is about the special kind, and lex specialis settles the pair; (2) 'povjerljive prirode' states a quality, not a prohibition in so many words. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
   "found_in": "MH-1437",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2361",
+    "theorem": "BihLaw.Findings.Bih2361.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1783): BihLaw.Findings.Bih2361.settled and not_genuine. The risk criteria are one kind of the criteria of the check: st. 5 defines them by their use (which reports are taken first, when, and which get an additional check), while st. 2 has the measures a report is checked by (in time and complete, inflows and outflows in proportion, agreement with data collected later) and čl. 86c st. 1 lists other grounds for an additional check beside the risk criteria (disproportion, random selection, missing data). St. 5 is therefore the special rule and st. 7 the general one, in one article of one date and without a clause on priority: lex specialis settles the pair, and st. 7 keeps its content for the other criteria (other_criteria_published). If 'kriteriji provjere' meant the risk criteria and nothing else, the conflict would be genuine (conflict_if_only_risk_criteria); not taken, as it leaves the measures of st. 2 out of those words."
 }

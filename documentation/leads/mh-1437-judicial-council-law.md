@@ -106,3 +106,12 @@ predicate; they stay candidates.
 - The state rules on conflict of interest with ZV čl. 10, 10a, 82 to 86k: not in the corpus.
 - Both: ingest filed as MH-1778 and MH-1779, the search as MH-1780.
 - The Council's own rulebook and rules of procedure, the entity laws on prosecutors, and the other eight cantonal constitutions: not in the corpus.
+
+## Does čl. 93 ZV reach the constitutions and the Statute? (MH-1783)
+
+Read as reaching neither. It speaks of 'zakoni ili zakonske odredbe sadržane u zakonima koji su na snazi' and ends what does not agree with ZV. A constitution is no such law. The Statute of
+Brčko speaks of the District's laws as something beside itself (čl. 1 st. 3, 4, 7), and the present Statute (17/08, in force since 6. 5. 2008) is later than the clause (1. 6. 2004), which speaks of what
+was then in force. The clause was not enacted again by 63/23. If it did reach a provision, that provision would have ended so far as it differs and nothing would collide: prove that as a control (BIH-2368).
+
+Result of batch 1: BIH-2362 and 2364 to 2368 proved once; BIH-2361 rejected (the risk criteria are a special kind of criterion) and BIH-2363 rejected ('nastavlja' in čl. 88 st. 3 needs an office of judge that
+has not itself ended).

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1783 · State law on the High Judicial and Prosecutorial Council, batch 1: BIH-2362 (evidence secret from the judge), 2364, 2365 (pay stopped after a first-instance conviction), 2366 to 2368 (mandate ended by conviction or lost capacity) proved once; BIH-2361 and 2363 rejected with theorems. Čl. 93 of that law is read as not reaching the constitutions or the Statute of Brčko.
 - 2026-12-26 · MH-1782 · Cross-check: BIH-2012 and 2013 certified (48 months to pass the safety examination vs the FBiH law on safety at work); BIH-2014 left a candidate (whether the examination is a protective measure of the employer is open)
 - 2026-12-26 · MH-1781 · Cross-check of BIH-2009, BIH-2010, BIH-2011 (FBiH rulebook 34/21 on safety work vs the law on safety at work): all three certified, BIH-2009 and BIH-2010 on an open term
 - 2026-12-26 · MH-1777 · Cross-check of BIH-1997 (council's vs mayor's consent to borrowing), BIH-1999 (notice 30 days before the due date) and BIH-2005 (risk premium at exactly 10 or 15 years): all three certified
