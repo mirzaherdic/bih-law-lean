@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3175",
+  "found_in": "MH-1793",
+  "found_at": "2026-12-26",
+  "status": "candidate",
+  "title": "Nationality of a person who reports discrimination: recorded for each case (state Pravilnik 51/23 čl. 7 tač. 2, Obrazac 1) vs processing of personal data that reveal ethnic origin is forbidden outside the listed exceptions (state Zakon o zaštiti ličnih podataka čl. 11 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 7 tač. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "Nacionalnost."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "Obrazac 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "Nacionalnost: | o ___"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "obrazac koji se popunjava uz svaki predmet diskriminacije koji se vodi u nadležnoj instituciji"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Obrada ličnih podataka koji otkrivaju rasno ili etničko porijeklo"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 11 st. 2 tač. g",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "na osnovu zakona koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu ličnih podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka"
+    }
+  ],
+  "explanation": "Who: an institution, for example a municipal body, that receives a complaint about discrimination because of age from a person who has not consented to the recording of their nationality. The rulebook has it keep a record with the submitter's nationality and fill in form 1 for every case, whatever the ground. The sheet carries no name, but it is filled in 'uz svaki predmet', has a record number and gives sex, age group and municipality, so the institution that holds the file can tell whose it is: a personal datum (data law čl. 4 tač. a, b), and recording it is processing (tač. c). 'Nacionalnost' is read as belonging to a people, so it reveals ethnic origin. Čl. 11 st. 1 forbids such processing. Exceptions read: explicit consent (st. 2 tač. a) is absent in the case taken; legal claims (tač. f) do not need the nationality in a case about age, and the institution is no court; significant public interest (tač. g) and statistics (tač. j) require a law that is proportionate and has suitable and specific safeguards. The Zakon o zabrani diskriminacije čl. 8 st. 1, 4 and 6 orders records and leaves the content of the questionnaire to the rulebook; it names neither nationality nor any safeguard. Priority: the data law is higher and later; a higher rank names the norm to apply and does not settle the pair. Doubts: (1) čl. 8 st. 6 may be seen as the law tač. g or j asks for, with the safeguards left to the data law; whether it is proportionate and sufficient is a judgment; (2) 'nacionalnost' may be read as citizenship, against the usual use of the word; (3) where the submitter consents, both are honoured; the rulebook does not make the field depend on consent; (4) čl. 6 of the rulebook has personal data collected in accordance with the data law (it cites 49/06, replaced by 12/25), but only for the Ministry's reports; read widely it would leave the field empty where the law forbids it; (5) an institution might keep the sheets so that nobody can link them to a file, but the record number and čl. 2 tač. b speak against it. Dates: the data law applies since the beginning of October 2025 (čl. 120). Čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun; the witness is an institution that began its record after the law started to apply. The other fields that can reveal special categories (ground of discrimination: religion, disability, sexual orientation, trade union) follow the subject of the complaint and are not claimed here."
+}

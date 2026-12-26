@@ -1,0 +1,157 @@
+{
+ "issue": "MH-1793",
+ "kind": "sweep",
+ "title": "Find candidates: the state rulebook on data on cases of discrimination (51/23) within itself and against the state laws on discrimination and personal data",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-nacinu-prikupljanja-podataka-o-predmetima-diskriminacije-u-bosni-i-hercegovini",
+   "fingerprint": "606b10dfb1f3169d28bc53178b6d31962cc0028314522de2c2f313464a59b9c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "Read whole within itself, against the whole discrimination law and against čl. 1, 2, 4, 5, 7, 8, 11, 13, 15, 16, 25, 56 and 116–120 of the data law 12/25 (the rest of that law was not compared). Dropped leads, with reasons, are in the leads file.",
+    "findings": [
+     "BIH-3172",
+     "BIH-3175"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "The categories of čl. 7 and the forms are labels to be marked; no provision attaches different outcomes to them. The lists were compared item by item by reading; a status no label fits is under gap.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 7 tač. 2, Obrazac 1, Obrazac 2 (age groups)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "The age groups. A trial schedule on čl. 7 was refused by run.py --search: the groups have no unit word next to the numbers in čl. 7 and form 1, and '65 i stariji' has none in form 2. Not searched on the grid; read by hand (BIH-3172, BIH-3173)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–6, čl. 7 except tač. 2, čl. 8–17, the rest of the forms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "No other amount, count or age sorts cases; the dates of čl. 9 and 14 and the 60 days of čl. 17 are single outcomes."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "Every condition read (čl. 4 st. 2 e, st. 4, čl. 6, 10 st. 1): each can be met; no conditions exclude each other.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "Read: the report of čl. 9 (end of March) precedes the publication of čl. 14 (30 April); fields on a submitter that is a legal person are read as empty.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "definitions.py finds no definition in the rulebook (it does not parse the list of čl. 2), so čl. 2 tač. a–f were read by hand: one definition per term, no circle; tač. a differs from the law's definition, another act's scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-nacinu-prikupljanja-podataka-o-predmetima-diskriminacije-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "Domain: the record of all reported cases (čl. 4 st. 1). Submitters under 18 and self-employed submitters fit no group. The closed list of areas (čl. 7 tač. 8) was read too: no clear case outside it.",
+    "findings": [
+     "BIH-3173",
+     "BIH-3174"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "One version, in force about 19. 9. 2023; it ended 27/13 on that day (čl. 16). The data law 12/25 applies since October 2025 and gives until 8. 3. 2027 for processing already begun (čl. 116 st. 2): BIH-3175 takes a record begun later.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–17, Obrazac 1, Obrazac 2 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1793-discrimination-data-rulebook.md"
+    ],
+    "note": "No quotas or shares of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

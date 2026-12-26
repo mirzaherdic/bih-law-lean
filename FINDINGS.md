@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1004** (cross-checked: **1004**) · Candidates: **1275** · Rejected: **628**
+Certified: **1004** (cross-checked: **1004**) · Candidates: **1279** · Rejected: **628**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -31016,6 +31016,23 @@ Who: the court trying an employer for discrimination (čl. 19 st. 1) because it 
 - **BiH (state)**, Zakon o zabrani diskriminacije, čl. 24 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
   > U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.
 
+### BIH-3175 · Nationality of a person who reports discrimination: recorded for each case (state Pravilnik 51/23 čl. 7 tač. 2, Obrazac 1) vs processing of personal data that reveal ethnic origin is forbidden outside the listed exceptions (state Zakon o zaštiti ličnih podataka čl. 11 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: an institution, for example a municipal body, that receives a complaint about discrimination because of age from a person who has not consented to the recording of their nationality. The rulebook has it keep a record with the submitter's nationality and fill in form 1 for every case, whatever the ground. The sheet carries no name, but it is filled in 'uz svaki predmet', has a record number and gives sex, age group and municipality, so the institution that holds the file can tell whose it is: a personal datum (data law čl. 4 tač. a, b), and recording it is processing (tač. c). 'Nacionalnost' is read as belonging to a people, so it reveals ethnic origin. Čl. 11 st. 1 forbids such processing. Exceptions read: explicit consent (st. 2 tač. a) is absent in the case taken; legal claims (tač. f) do not need the nationality in a case about age, and the institution is no court; significant public interest (tač. g) and statistics (tač. j) require a law that is proportionate and has suitable and specific safeguards. The Zakon o zabrani diskriminacije čl. 8 st. 1, 4 and 6 orders records and leaves the content of the questionnaire to the rulebook; it names neither nationality nor any safeguard. Priority: the data law is higher and later; a higher rank names the norm to apply and does not settle the pair. Doubts: (1) čl. 8 st. 6 may be seen as the law tač. g or j asks for, with the safeguards left to the data law; whether it is proportionate and sufficient is a judgment; (2) 'nacionalnost' may be read as citizenship, against the usual use of the word; (3) where the submitter consents, both are honoured; the rulebook does not make the field depend on consent; (4) čl. 6 of the rulebook has personal data collected in accordance with the data law (it cites 49/06, replaced by 12/25), but only for the Ministry's reports; read widely it would leave the field empty where the law forbids it; (5) an institution might keep the sheets so that nobody can link them to a file, but the record number and čl. 2 tač. b speak against it. Dates: the data law applies since the beginning of October 2025 (čl. 120). Čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun; the witness is an institution that began its record after the law started to apply. The other fields that can reveal special categories (ground of discrimination: religion, disability, sexual orientation, trade union) follow the subject of the complaint and are not claimed here.
+
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 7 tač. 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > Nacionalnost.
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, Obrazac 1 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > Nacionalnost: | o ___
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 2 tač. b (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > obrazac koji se popunjava uz svaki predmet diskriminacije koji se vodi u nadležnoj instituciji
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 11 st. 1 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Obrada ličnih podataka koji otkrivaju rasno ili etničko porijeklo
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 11 st. 2 tač. g (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > na osnovu zakona koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu ličnih podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -37060,6 +37077,74 @@ Who: an institution of BiH whose secretary with a special task (a post with a ma
   > Poslodavci su zato prema potrebi u konkretnom slučaju dužni preduzeti odgovarajuće mjere, radi omogućavanja da invalidno lice ostvari pristup, učestvuje ili napreduje u zaposlenju, odnosno da učestvuje u obuci, ako takve mjere ne nameću nesrazmjeran teret poslodavcu
 - **BiH (state)**, Zakon o zabrani diskriminacije, čl. 24 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
   > U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.
+
+### BIH-3172 · Submitter aged 65 in the record of a discrimination case: form 1 has a group '51 - 65' that takes them in (Pravilnik 51/23 Obrazac 1) vs the record and the annual report count them under '65 i stariji' (čl. 7 tač. 2, Obrazac 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1).
+
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, Obrazac 1 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > 51 - 65
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 7 tač. 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > Godine starosti:
+o 18-30,
+o 31-50,
+o 51-64,
+o 65 i stariji.
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, Obrazac 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > 18-30 GODINA | 31-50 GODINA | 51-64 GODINA | 65 I STARIJI
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 2 tač. c (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > koji sadrži statističke podatke dobijene obradom pojedinačnih evidencijskih listova
+
+### BIH-3173 · Child as the submitter in a discrimination case: the age groups of the record, form 1 and the annual report begin at 18 (Pravilnik 51/23 čl. 7 tač. 2, Obrazac 1, Obrazac 2), while records are kept of all reported cases (čl. 4 st. 1)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: an institution that records a case reported by a person under 18. The record is kept of all reported cases and must contain the age of the submitter, but no group begins below 18 in čl. 7, form 1 or form 2. The rulebook itself expects cases about children: 'Prava djeteta' is one of its areas of discrimination (čl. 7 tač. 8 o), as in čl. 6 tač. o of the law. The case is counted in table 1 and its submitter in table 2, but in no age column of table 2.2, so the totals differ. Doubts: (1) a child mostly acts through a parent or guardian, who may be the submitter ('Treće lice'), and then the age recorded is an adult's; an older child who writes to the Ombudsman without one remains; (2) leaving the field empty may be the intended outcome; no provision says so. A gap has no proof predicate and stays a candidate.
+
+- Intended domain: redovnu evidenciju svih slučajeva prijavljene diskriminacije
+- declared in: Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 4 st. 1
+- Situation with no applicable outcome: A pupil aged 16 submits a complaint about discrimination in school; the institution has to record the age group of the submitter and count it in table 2.2.
+- Provisions read: Pravilnik 51/23: čl. 1 to 17 and forms 1 and 2, whole; Zakon o zabrani diskriminacije čl. 1 to 25: čl. 8 st. 6 leaves the content of the questionnaire to the rulebook; no groups of persons for the records; Zakon o upravnom postupku and other general acts: not searched, as they do not regulate these statistical forms
+- Why not silence or a discretion: The groups are printed as a closed list with no 'other' or 'unknown' (unlike the kind of proceedings, čl. 7 tač. 9 b, 'Ostali postupci'), and nobody is given the power to add one.
+
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 4 st. 1 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > redovnu evidenciju svih slučajeva prijavljene diskriminacije
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 7 tač. 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > Godine starosti:
+o 18-30,
+o 31-50,
+o 51-64,
+o 65 i stariji.
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, Obrazac 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > 18-30 GODINA | 31-50 GODINA | 51-64 GODINA | 65 I STARIJI
+
+### BIH-3174 · Self-employed submitter in a discrimination case: no working status in the record, form 1 and the annual report fits (Pravilnik 51/23 čl. 7 tač. 2, Obrazac 1, Obrazac 2), while records are kept of all reported cases and the law covers self-employment (Zakon o zabrani diskriminacije čl. 6)
+
+Severity: low · Kind: gap · Scope: law vs bylaw · No Lean proof predicate for this kind yet: candidate only
+
+Who: an institution that records a case reported by a self-employed person (a craftsman, a lawyer, a farmer). The record must contain the working status of the submitter; the choices are employed for a fixed term, employed for an indefinite term, unemployed, student and pensioner. A self-employed person has no employment contract for a fixed or indefinite term and is not unemployed. The law the rulebook carries out names access to self-employment among its fields (čl. 6 tač. a), so such a case is an ordinary one. A pupil or a person who neither works nor seeks work is in the same position. Doubts: (1) 'zaposlen na neodređeno vrijeme' may be used loosely for anyone who works permanently; (2) leaving the field empty may be the intended outcome; no provision says so. A gap has no proof predicate and stays a candidate.
+
+- Intended domain: redovnu evidenciju svih slučajeva prijavljene diskriminacije
+- declared in: Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 4 st. 1
+- Situation with no applicable outcome: A self-employed craftsman reports discrimination in access to self-employment; the institution has to record the working status of the submitter and count it in table 2.3.
+- Provisions read: Pravilnik 51/23: čl. 1 to 17 and forms 1 and 2, whole; Zakon o zabrani diskriminacije čl. 1 to 25: čl. 8 st. 6 leaves the content of the questionnaire to the rulebook; no groups of persons for the records; Zakon o upravnom postupku and other general acts: not searched, as they do not regulate these statistical forms
+- Why not silence or a discretion: The five statuses are a closed list with no 'other', and nobody is given the power to add one.
+
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 4 st. 1 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > redovnu evidenciju svih slučajeva prijavljene diskriminacije
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, čl. 7 tač. 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > Radni status:
+o Zaposlen/a na određeno vrijeme,
+o Zaposlen/a na neodređeno vrijeme,
+o Nezaposlen/a,
+o Student,
+o Penzioner.
+- **BiH (state)**, Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini, Obrazac 2 (Službeni glasnik BiH 51/23) [source](https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=)
+  > ZAPOSLENI NA ODREĐENO VRIJEME | ZAPOSLENI NA NEODREĐENO VRIJEME | NEZAPOSLENI | STUDENT | PENZIONER | UKUPNO
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 6 st. 1 tač. a (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > uključujući pristup zaposlenju, zanimanju i samozapošljavanju
 
 ## Rejected candidates
 

@@ -12,15 +12,15 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 138 | 275 | 0 | 0 | 0 | 377 | 456 |
-| finite_case | 13 | 25 | 188 | 199 | 10 | 58 | 318 | 22 | 425 |
-| threshold_grid | 24 | 25 | 204 | 193 | 43 | 127 | 211 | 6 | 446 |
-| dead_rule | 19 | 25 | 74 | 293 | 0 | 0 | 11 | 411 | 411 |
-| impossible_duty | 19 | 25 | 74 | 302 | 0 | 0 | 12 | 401 | 420 |
-| definition_defect | 17 | 0 | 91 | 91 | 0 | 0 | 80 | 554 | 199 |
-| gap | 19 | 25 | 75 | 381 | 0 | 0 | 12 | 321 | 500 |
-| temporal_scope | 18 | 25 | 70 | 433 | 0 | 0 | 35 | 252 | 546 |
-| joint_compliance | 11 | 25 | 202 | 134 | 0 | 37 | 423 | 1 | 372 |
+| semantic | 18 | 25 | 137 | 275 | 0 | 0 | 0 | 378 | 455 |
+| finite_case | 13 | 25 | 187 | 199 | 10 | 58 | 319 | 22 | 424 |
+| threshold_grid | 24 | 25 | 203 | 193 | 43 | 128 | 211 | 6 | 445 |
+| dead_rule | 19 | 25 | 73 | 293 | 0 | 0 | 11 | 412 | 410 |
+| impossible_duty | 19 | 25 | 73 | 302 | 0 | 0 | 12 | 402 | 419 |
+| definition_defect | 17 | 0 | 90 | 91 | 0 | 0 | 80 | 555 | 198 |
+| gap | 19 | 25 | 74 | 381 | 0 | 0 | 12 | 322 | 499 |
+| temporal_scope | 18 | 25 | 69 | 433 | 0 | 0 | 35 | 253 | 545 |
+| joint_compliance | 11 | 25 | 201 | 134 | 0 | 37 | 424 | 1 | 371 |
 | amendment_regression | 3 | 0 | 283 | 3 | 0 | 117 | 395 | 32 | 289 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 | health | 17 | 8 | 76 | 169 | 4 | 24 | 91 | 171 | 270 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
-| other | 76 | 40 | 714 | 845 | 14 | 153 | 859 | 1399 | 1675 |
+| other | 76 | 40 | 705 | 845 | 14 | 154 | 861 | 1405 | 1666 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -60,7 +60,7 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 370 | 553 | 11 | 82 | 366 | 642 | 1069 |
 | rs | 0 | 32 | 277 | 484 | 0 | 46 | 111 | 140 | 793 |
-| state | 44 | 0 | 309 | 509 | 2 | 64 | 404 | 608 | 862 |
+| state | 44 | 0 | 300 | 509 | 2 | 65 | 406 | 614 | 853 |
 
 ## Acts with recorded analysis
 
@@ -704,6 +704,7 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 | `state/pravilnik-o-nacinu-odredjivanja-jedinstvenog-maticnog-broja-stranim-drzavljanima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-o-nacinu-preuzimanja-putnih-isprava` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/pravilnik-o-nacinu-prikupljanja-podataka-o-predmetima-diskriminacije-u-bosni-i-hercegovini` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-nacinu-pristupa-evidencijama-i-razmjeni-podataka` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `state/pravilnik-o-nacinu-zastite-podataka-o-izdatim-putnim-ispravama-u-centralnoj-evidenciji` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-nadleznosti-i-nacinu-nabavke-obrazaca-putnih-isprava` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -981,6 +982,7 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-1780.json (MH-1780)`
 - `documentation/screening/mh-1792.json (MH-1792)`
+- `documentation/screening/mh-1793.json (MH-1793)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
@@ -1149,4 +1151,4 @@ Acts: 833 (808 with extracted norms). Techniques: 10. Pairs: 8330.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2504.
+Findings named by `searched` entries (new or related): 2508.

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3172",
+  "found_in": "MH-1793",
+  "found_at": "2026-12-26",
+  "status": "candidate",
+  "title": "Submitter aged 65 in the record of a discrimination case: form 1 has a group '51 - 65' that takes them in (Pravilnik 51/23 Obrazac 1) vs the record and the annual report count them under '65 i stariji' (čl. 7 tač. 2, Obrazac 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "Obrazac 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "51 - 65"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 7 tač. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "Godine starosti:\no 18-30,\no 31-50,\no 51-64,\no 65 i stariji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "Obrazac 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "18-30 GODINA | 31-50 GODINA | 51-64 GODINA | 65 I STARIJI"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 2 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "koji sadrži statističke podatke dobijene obradom pojedinačnih evidencijskih listova"
+    }
+  ],
+  "explanation": "Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1)."
+}

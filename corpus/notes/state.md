@@ -42,7 +42,8 @@ Act: `state/zakon-o-zabrani-diskriminacije` (59/09, 66/16)
 Act: `state/pravilnik-o-nacinu-prikupljanja-podataka-o-predmetima-diskriminacije-u-bosni-i-hercegovini` (51/23)
 
 - **Norms**: all 17 articles and the two forms; conventions in `corpus/conventions/equality.md`. In force about 19. 9. 2023 (60 days from publication on 21. 7. 2023).
-- **Leads, not findings** (read at extraction, not searched):
+- **Searched** in MH-1793: BIH-3172 to BIH-3175; dropped leads with reasons in `documentation/leads/mh-1793-discrimination-data-rulebook.md`.
+- **Leads at extraction** (all settled there):
   - age groups: form 1 prints '51 - 65' and '65 i stariji', so a person of 65 fits two groups; čl. 7 tač. 2 and form 2 have 51-64. No group for persons under 18;
   - definition: čl. 2 tač. a asks of an 'other circumstance' that it has 'za cilj i posljedicu' to prevent rights, all three language editions alike; the law's čl. 2 st. 1 has 'za svrhu ili posljedicu';
   - central database: čl. 8 st. 5 of the law places it in the Ministry; 27/13 set it up, 51/23 no longer mentions it;

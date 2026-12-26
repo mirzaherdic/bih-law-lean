@@ -1,0 +1,51 @@
+{
+  "id": "BIH-3173",
+  "found_in": "MH-1793",
+  "found_at": "2026-12-26",
+  "status": "candidate",
+  "title": "Child as the submitter in a discrimination case: the age groups of the record, form 1 and the annual report begin at 18 (Pravilnik 51/23 čl. 7 tač. 2, Obrazac 1, Obrazac 2), while records are kept of all reported cases (čl. 4 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "redovnu evidenciju svih slučajeva prijavljene diskriminacije"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "čl. 7 tač. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "Godine starosti:\no 18-30,\no 31-50,\no 51-64,\no 65 i stariji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu prikupljanja podataka o predmetima diskriminacije u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 51/23",
+      "article": "Obrazac 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXBohz4nh78h77fNwWnJU=",
+      "quote": "18-30 GODINA | 31-50 GODINA | 51-64 GODINA | 65 I STARIJI"
+    }
+  ],
+  "defect": {
+    "domain": "redovnu evidenciju svih slučajeva prijavljene diskriminacije",
+    "domain_norm": 1,
+    "situation": "A pupil aged 16 submits a complaint about discrimination in school; the institution has to record the age group of the submitter and count it in table 2.2.",
+    "searched": [
+      "Pravilnik 51/23: čl. 1 to 17 and forms 1 and 2, whole",
+      "Zakon o zabrani diskriminacije čl. 1 to 25: čl. 8 st. 6 leaves the content of the questionnaire to the rulebook; no groups of persons for the records",
+      "Zakon o upravnom postupku and other general acts: not searched, as they do not regulate these statistical forms"
+    ],
+    "not_discretion": "The groups are printed as a closed list with no 'other' or 'unknown' (unlike the kind of proceedings, čl. 7 tač. 9 b, 'Ostali postupci'), and nobody is given the power to add one."
+  },
+  "explanation": "Who: an institution that records a case reported by a person under 18. The record is kept of all reported cases and must contain the age of the submitter, but no group begins below 18 in čl. 7, form 1 or form 2. The rulebook itself expects cases about children: 'Prava djeteta' is one of its areas of discrimination (čl. 7 tač. 8 o), as in čl. 6 tač. o of the law. The case is counted in table 1 and its submitter in table 2, but in no age column of table 2.2, so the totals differ. Doubts: (1) a child mostly acts through a parent or guardian, who may be the submitter ('Treće lice'), and then the age recorded is an adult's; an older child who writes to the Ombudsman without one remains; (2) leaving the field empty may be the intended outcome; no provision says so. A gap has no proof predicate and stays a candidate."
+}
