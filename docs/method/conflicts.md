@@ -177,6 +177,9 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
+- **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,
+  176 st. 2, 337 st. 2) and adds 's umišljajem' for an intended one (čl. 288, 289 st. 2). Whether it also covers the intended injury is open. A pair with čl. 172 st. 1, 2 or 4 that rests on it alone
+  stays a `candidate` (BIH-2227); look for another ground of the paragraph, as a child victim in čl. 222 st. 3 (BIH-2224).
 - **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
   meets both readings before resting the finding on one.
 

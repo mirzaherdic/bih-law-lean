@@ -3,7 +3,7 @@
   "title": "FBiH Krivični zakon: ill-treatment of a child by a parent, three months to three years, or to five with grievous injury (čl. 219 st. 2, 3) vs one to five years as domestic violence against a child (čl. 222 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "ako je krivično djelo iz st. (1) i (2) ovog člana učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
     }
   ],
-  "explanation": "A mother beats and humiliates her daughter of eight. Čl. 222 st. 3 allows four years (one to five), čl. 219 st. 2 no more than three (from three months). With grievous injury both end at five years, but čl. 219 st. 3 allows six months and čl. 222 st. 3 no less than one year. Both articles stand in the chapter on marriage, family and youth and were replaced together (58/25 čl. 50, 53). Formalized in MH-1615 (BihLaw.Findings.Bih2226.conflict, conflict_grievous). Neither article is special: čl. 219 reaches 'druga osoba' too, for example a teacher; čl. 222 also economic violence and threats that are no ill-treatment (čl. 362 st. 1 lists 'zlostavljanjem drugog, nasiljem prema drugom' side by side). If all violence against a child were ill-treatment, čl. 222 would be narrower and prevail (settled_if_violence_is_ill_treatment); if čl. 219 were a rule for the family only, čl. 219 (settled_if_family_only), which its words exclude. Main objection, concurrence (čl. 54): the act has no test for when one act is several offences. Read as one, because both ranges already weigh the hurt done to a child, for the good of one chapter, which two offences would count twice; if a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The first witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it; conflict_grievous rests on floors and supposes no ground for mitigation. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+  "explanation": "A mother beats and humiliates her daughter of eight. Čl. 222 st. 3 allows four years (one to five), čl. 219 st. 2 no more than three (from three months). With grievous injury both end at five years, but čl. 219 st. 3 allows six months and čl. 222 st. 3 no less than one year. Both articles stand in the chapter on marriage, family and youth and were replaced together (58/25 čl. 50, 53). Formalized in MH-1615 (BihLaw.Findings.Bih2226.conflict, conflict_grievous). Neither article is special: čl. 219 reaches 'druga osoba' too, for example a teacher; čl. 222 also economic violence and threats that are no ill-treatment (čl. 362 st. 1 lists 'zlostavljanjem drugog, nasiljem prema drugom' side by side). If all violence against a child were ill-treatment, čl. 222 would be narrower and prevail (settled_if_violence_is_ill_treatment); if čl. 219 were a rule for the family only, čl. 219 (settled_if_family_only), which its words exclude. Main objection, concurrence (čl. 54): the act has no test for when one act is several offences. Read as one, because both ranges already weigh the hurt done to a child, for the good of one chapter, which two offences would count twice; if a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The first witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it; conflict_grievous rests on floors and supposes no ground for mitigation. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text). Cross-check (MH-1955, BihLaw.Findings.Bih2226CrossCheck.conflict): both prove the conflict with the same sentence (four years) on the same facts, a parent who beats and humiliates their child, and both prove the case of čl. 219 st. 3 with six months. Differences: (1) 'druga osoba' in čl. 219: the first reads anyone, the second a person who cares for or brings up the child, as the list it closes and st. 1 ('svoje funkcije zbrinjavanja ili odgoja djeteta') suggest. A parent is covered on both readings and the conditions cross on both; on the second also by a relative without care of the child, so there the conflict does not depend on violence that is no ill-treatment. The second proves the first's reading too (conflict_if_anyone). (2) The second keeps neglect, forced work and begging of čl. 219 in the situation, the first leaves them out. (3) For the floor of čl. 222 st. 3 the second writes mitigation (čl. 50) as an exception, the first supposes none. No difference removes the conflict.",
   "found_in": "MH-1311",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2226",
-    "theorem": "BihLaw.Findings.Bih2226.conflict"
+    "theorem": "BihLaw.Findings.Bih2226.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2226CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2226CrossCheck.conflict",
+      "issue": "MH-1955"
+    }
   }
 }

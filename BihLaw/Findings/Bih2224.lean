@@ -37,6 +37,8 @@ Modelling choices.
   the grievous injury and the family tie, which two offences would count twice.
   Were they two, each range would bound its own sentence and nothing would collide: `no_collision_if_two`.
 * Priority: one act, so posterior does not order them; neither article names the other or gives way to it.
+* Added after the cross-check (MH-1955): for the offender's own child čl. 222 st. 3 applies already because the victim is a child, so the conflict there
+  (`conflict_own_child`, the theorem the finding names) needs neither reading of intent. For an adult victim it rests on them.
 * Left out of the situation: death (three to 15 years in both articles) and an act in a provoked rage (čl. 172 st. 6, BIH-2232).
 -/
 
@@ -128,6 +130,29 @@ theorem conflict_graver : GenuineConflictAt grievousInjury domesticViolence grav
       Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl (Or.inr rfl)⟩,
       84, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
     unsettled⟩
+
+/-- Added in MH-1955. Witness: a father beats his son of ten and means to break his arm, and does. -/
+def childWitness : Case := { witness with child := true }
+
+/-- He threatens the boy and does not touch him: čl. 222 st. 3 (violence against a child), not čl. 172. -/
+def childThreatened : Case := { childWitness with injury := .none, injuryIntended := false }
+
+/-- čl. 222 st. 3, only its alternative of a child victim. -/
+def violenceAgainstChild : Norm Case Months :=
+  { domesticViolence with scope := fun s => s.violence = true ∧ s.family = true ∧ s.child = true }
+
+/-- The witness in words: a father breaks the arm of his son of ten on purpose. The court may impose seven years for the grievous injury of a child (čl. 172
+st. 4) and may not go above five for violence against a child of the family (čl. 222 st. 3), whether or not that paragraph also reaches intended
+injuries by its first alternative. -/
+theorem conflict_own_child : GenuineConflict grievousInjury violenceAgainstChild :=
+  ⟨childWitness,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, rfl, Or.inl rfl⟩,
+      Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+      84, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := withoutViolence) ⟨Or.inl rfl, rfl, Or.inl rfl⟩ (fun h => Bool.noConfusion h.1))
+      (not_moreSpecific_of (t := childThreatened) ⟨rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.1))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 /-! ## The other readings -/
 

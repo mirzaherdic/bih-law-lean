@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1955 · Cross-check of four FBiH criminal law findings: BIH-2224 (narrowed to one's own child), BIH-2225 and BIH-2226 certified; BIH-2227 stays a candidate (čl. 219 st. 3 may reach only unintended injuries)
 - 2026-12-26 · MH-1958 · Cross-checked BIH-2228, BIH-2229, BIH-2230 and BIH-2236 (FBiH Krivični zakon, penalty ranges): all four certified; BIH-2236 on the pair with čl. 179 st. 2. Corrected the first module of BIH-2229 (user of the child's services needs no earnings of their own).
 - 2026-12-26 · MH-93 · Criminal procedure bylaws, Tier 1 dependencies only: every delegation in the 15 criminal codes, procedure, juvenile and execution laws and the live findings on them checked. One qualifies, the FBiH rulebook on the discipline of juveniles 10/15 (čl. 154 st. 1; would help decide BIH-2161): no free official text, nothing ingested (corpus/sources/fbih--criminal-law-and-registers.md).
 - 2026-12-26 · MH-2329 · Task-based model selection, built and tested but not active: router for the runner host's wrapper (`scripts/routing/route.py`, Opus only without the switch file), proof guard, regression cases, comparison report. Regression: Haiku 35/36 fields (wrong on venue), Sonnet 36/36, Opus 18/18; fixed proofs by Sonnet (second compilation) and Opus (first). Opus baseline: 81 extraction issues. Deployment to the host and the live comparison are open (`documentation/routing/README.md`).
