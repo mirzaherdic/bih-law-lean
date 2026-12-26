@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2329 · Task-based model selection, built and tested but not active: router for the runner host's wrapper (`scripts/routing/route.py`, Opus only without the switch file), proof guard, regression cases, comparison report. Regression: Haiku 35/36 fields (wrong on venue), Sonnet 36/36, Opus 18/18; fixed proofs by Sonnet (second compilation) and Opus (first). Opus baseline: 81 extraction issues. Deployment to the host and the live comparison are open (`documentation/routing/README.md`).
 - 2026-12-26 · MH-2318 · RS laws on courts (37/12 to 100/17) and on the Constitutional Court (104/11, 92/12), Brčko laws on courts (18/20) and on review of legal acts (20/10) ingested; all 878 norms extracted, every paragraph and item read
 - 2026-12-26 · MH-92 · Criminal procedure codes of the state, RS and Brčko and their laws on the execution of criminal sanctions ingested (six acts, 1,964 articles; FBiH's were in the corpus): amendments applied to Brčko 33/13, RS 53/12 and RS 63/18; norms are MH-93
 - 2026-12-26 · MH-2324 · FBiH Zakon o vanparničnom postupku (2/98 with 39/04, 73/05, 11/21; 246 articles, 444 norms) and the Brčko law (5/01 with 36/17; 220 articles, 382 norms) ingested and read whole; the parts on the estate ended with the inheritance laws and have no text. Candidate search: MH-2353
