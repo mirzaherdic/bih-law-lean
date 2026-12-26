@@ -286,6 +286,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Constitution and law on the Government (MH-2054) | `notes/canton-sarajevo.md` |
 | Law on the ministries and other administrative bodies (MH-2042) | `notes/canton-sarajevo.md` |
 | Zakon o arhivskoj djelatnosti (MH-2115) | `notes/canton-sarajevo.md` |
+| Zakon o radu u Kantonu Sarajevo (MH-2326) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |
@@ -367,3 +368,4 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-zenicko-dobojski.md` |
 | Ustav Zeničko-dobojskog kantona (MH-2312) | `notes/canton-zenicko-dobojski.md` |
+| Zakon o radu (MH-2326) | `notes/canton-zenicko-dobojski.md` |

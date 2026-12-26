@@ -339,3 +339,10 @@ Search for cantonal rules on second-instance bodies (2026-12-25): the act lists 
 commissions and the Assembly's board for complaints from the public ('Odbor za žalbe javnosti') came up. Every issue of 2022 to 2026 was readable; the unreadable older ones are listed under MH-1647 above.
 
 Linter: no entry ('(član 11a.) Ustava Kantona Sarajevo' in čl. 5 is the Constitution's article; rule added in `scripts/lint/refs.py`).
+
+## Kanton Sarajevo: labour law (MH-2326)
+
+Recipe: `scripts/corpus/zdk_ks_labour.py ks`. Zakon o radu u Kantonu Sarajevo, 19/00 (14. 9. 2000), **ingested** as published.
+
+- **Text**: `https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/19_00.pdf`, a retyped copy in the labour ministry's list (`mrsri.ks.gov.ba/propisi`). The gazette page needs a subscription and was not read.
+- **In force?** `gazette_toc.py --gazette ks` 2000 to 2026 (2026-12-26): no amendment, repeal or new labour law; the issues with an empty list are named in `meta.json`. The ministry still lists it. The doubt that comes from the end of the FBiH law 43/99 is in the notes on the act.
