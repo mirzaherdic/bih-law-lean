@@ -1,0 +1,171 @@
+{
+ "issue": "MH-2069",
+ "kind": "sweep",
+ "title": "Find candidates MH-2069: FBiH Zakon o obligacionim odnosima čl. 16–453 within itself and against the Zakon o mjenici and the Zakon o čeku",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "fingerprint": "557965ef236e71c52319a327e7ba7ddd06ae3f595af5558fabe90d5d31ee6333",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-mjenici",
+   "fingerprint": "95682cd4bcf54a0076a0fe9679d9caee5362b3cc1065632aa5962e69b68cd66c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-ceku",
+   "fingerprint": "a8dc1cf0ce6e7aa2cf3922153c1c721b69ba69fc95596bc3f9de5370852d9f45",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOO čl. 16–453"
+    ],
+    "note": "All ingested articles of čl. 16–453 read in full and compared with each other. Added: set-off of a recognised claim for non-material damage (čl. 204 st. 2 / 341 tač. 4), limitation of claims of telephone, postal and broadcasting companies between legal persons (čl. 374 / 378), payment by an interested third person against the debtor's own offer (čl. 296 st. 2 / 5). Dropped after rereading: čl. 59 / 117 (three months from full capacity, narrower than the general periods); čl. 139 st. 2 / 117 (narrower); čl. 141 st. 4 / 110 (the period is for a reduction, not for nullity); čl. 165 st. 3 / 168 (čl. 168 is the special liability of parents for just the case of another's supervision); čl. 279 st. 1 / 3 and 400 st. 1 / 3 (st. 1 leaves room for what the law provides, st. 3 exempts banks; čl. 279 is default interest, čl. 400 agreed interest); čl. 310 st. 1 / 2 and 315 st. 2 / 398 (money debts, narrower); čl. 339 st. 1 / 2 (st. 2 adds the debtor's plea; a clash only a contrario); čl. 340 / 440 st. 2 (set-off is the narrower rule); čl. 372 / 378 (čl. 378 narrower); čl. 379 st. 1 / 392 st. 6 (čl. 379 says it overrides shorter periods); čl. 389 / 390 (narrower); čl. 448 st. 3 / 449 st. 2 (narrower); čl. 281–285: whether an onerous disposal to a relative (čl. 281 st. 2) has one year or three (čl. 285 st. 1) is a question of reading one rule, not two rules that collide. Missing articles (meta.json 'excerpt') were never read as a defect.",
+    "findings": [
+     "BIH-3356",
+     "BIH-3357",
+     "BIH-3358"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 16–453",
+     "Zakon o mjenici čl. 1–112",
+     "Zakon o čeku čl. 1–33"
+    ],
+    "note": "Both laws read in full against čl. 16–453. Every difference found is settled: the bills and cheques laws are later (32/00) and special, čl. 111a of the bills law gives it precedence over other laws of the field, and the ZOO itself yields in čl. 242 st. 2, 246 st. 3, 251, 253 st. 2, 256 st. 4, 260 and 261. Compared: limitation periods, interruption and suspension (čl. 360–393 / bills čl. 80–87, cheques čl. 24); acknowledgement of debt interrupts only under the ZOO (čl. 387 / 81); persons without a representative (čl. 385 / 84); čl. 87 st. 3 sends the rest of the limitation of unjust enrichment to the ZOO; ten years for a claim established by a judgment (čl. 379): the bills law has no rule for the time after a judgment, so nothing collides; default interest (čl. 277–279 / 49, 50; cheques čl. 6 st. 4); early payment (čl. 398 / 41); partial payment (čl. 310 st. 2 / bills čl. 40 st. 2, cheques čl. 19 st. 2; čl. 26 tač. 5 of the cheques law takes over only čl. 42, so čl. 40 does not reach the cheque); essential elements (čl. 235 / 3, 4, 106; cheques 4, 6); transfer, prohibition to endorse, objections (čl. 241–256 / 12–21; cheques 10, 11); liability of an agent without authority (čl. 88 / 10); signature of a person who cannot write (čl. 72 st. 2 / 99); lien (čl. 286–288 / 88–91); lost securities (čl. 260 / 92–95; cheques 26 tač. 14); bill or cheque for an earlier debt is no novation (čl. 348 st. 3, in line with cheques čl. 25); vouchers (čl. 257) and the ban of čl. 31 of the cheques law (čl. 257 allows no issue). The two laws were read here for the comparison with the ZOO, not searched pair by pair within themselves."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOO čl. 374 st. 1, 375, 378 st. 1 tač. 2–4"
+    ],
+    "note": "Limitation period by the parties and the kind of claim. Three raw collisions (čl. 374 st. 1 with čl. 378 st. 1 tač. 2, 3 and 4 between legal persons), one finding. No gap search: the general period (čl. 371) is missing in corpus/.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoo-374.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoo-374"
+    ],
+    "findings": [
+     "BIH-3357"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOO čl. 159, 160, 164–169, 204, 341, 381–386",
+     "Zakon o mjenici čl. 80–85",
+     "Zakon o čeku čl. 24"
+    ],
+    "note": "Cases sorted by age, capacity, supervision or the nature of the claim, with ages written as ordinals ('do navršene sedme godine'), open terms or periods counted from an event: not put on a finite type; read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOO čl. 57–59, 112, 117, 139, 141, 160, 165, 285, 361–393",
+     "Zakon o mjenici čl. 24, 35, 39, 45, 46, 55, 80–84",
+     "Zakon o čeku čl. 15, 22, 24"
+    ],
+    "note": "Ages as ordinals, and periods counted from different events (knowledge, conclusion, maturity, protest): computed values, not constant thresholds on one measure. Not searched by the tool; read under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the rest of ZOO čl. 16–453, Zakon o mjenici and Zakon o čeku"
+    ],
+    "note": "No amounts, counts, shares or bands that sort cases. The fines of čl. 28 and 30 of the cheques law concern the misdemeanour law, not this comparison."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 16–453"
+    ],
+    "note": "The conditions of each article read for parts that cannot hold together: none. Čl. 230 st. 1 (revocation) keeps the promises without a set period although čl. 229 st. 2 orders one for contests. Čl. 24 and 401 are printed empty."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 16–453"
+    ],
+    "note": "Duties with a time or a document read (notices in čl. 43 st. 3, 125 st. 2, 130, 134, 315, 327 st. 3, 333 st. 4, receipts and bonds in čl. 321–323, 441): each can be met; čl. 323 st. 2 and 333 st. 4 provide for the case where it cannot. Čl. 230 to 232 the same."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 25 st. 2, 32, 42 st. 1, 45, 162 st. 2, 234, 280 st. 3",
+     "Zakon o mjenici čl. 1, 2, 37, 101 st. 3",
+     "Zakon o čeku čl. 2, 3"
+    ],
+    "note": "No circle and no term defined twice in one scope. Čl. 234 of the ZOO and čl. 1 of the bills law define different terms; the descriptions of čl. 2 and 3 of the bills and cheques laws were read and set no second meaning of a term of the ZOO.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-obligacionim-odnosima corpus/fbih/zakon-o-mjenici corpus/fbih/zakon-o-ceku"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 16–453"
+    ],
+    "note": "The first articles of the general part (čl. 1–15), scope included, are missing in corpus/, so no express domain of the ZOO was taken from them. Read for matters an article itself promises to regulate: none without an outcome. The general limitation period and default interest have no norm only because čl. 371 and 277 are left out of the text."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOO čl. 16–453",
+     "Zakon o mjenici čl. 111, 111a, 112",
+     "Zakon o čeku čl. 32, 33"
+    ],
+    "note": "The ZOO is older than both laws (1978, taken over in 1992; 29/03 touched only čl. 437, 42/11 only čl. 374 st. 1), and the transitional rules of the bills and cheques laws keep the old bills law for earlier bills, not the ZOO. The date of 42/11 is a doubt in BIH-3357."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOO čl. 16–453",
+     "Zakon o mjenici čl. 1–112",
+     "Zakon o čeku čl. 1–33"
+    ],
+    "note": "No quotas, shares or composition rules on parts of one whole; shares in a joint debt (čl. 412, 424, 434) are default equal parts."
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3356",
+  "title": "Recognised claim for non-material damage from an injury to health or a death: may be set off (FBiH Zakon o obligacionim odnosima čl. 204 st. 2) vs a claim for damage from injury to health or death cannot end by set-off (čl. 341 tač. 4)",
+  "kind": "permission_conflict",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 204 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Potraživanje naknade nematerijalne štete prelazi na naslednika samo ako je priznato pravnosnažnom odlukom ili pismenim sporazumom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 204 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Pod istim uslovima, to potraživanje može biti predmet ustupanja, prebijanja i prinudnog izvršenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 341 tač. 4",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ne može prestati prebijanjem: … potraživanje naknade štete pričinjene oštećenjem zdravlja ili prouzrokovanjem smrti"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the injured person and the person liable. Witness: a final judgment awards the injured person a sum for physical pain caused by an injury to health (čl. 200 st. 1). The person liable has a due money claim against the injured person and declares set-off (čl. 336, 337). Čl. 204 st. 2 says that a claim for non-material damage recognised by a final decision or a written agreement may be set off; čl. 341 tač. 4 says that a claim for damage from injury to health or from causing death cannot end by set-off, and makes no difference between material and non-material damage. The same holds for tač. 3 where the damage was caused intentionally. Priority: one act, no clause, and the conditions cross: čl. 204 also covers non-material damage without any injury to health or death (honour, reputation, liberty), čl. 341 tač. 4 also covers material damage (treatment, lost earnings, maintenance) and claims not yet recognised. So neither rule is the special one. Doubts: (1) čl. 204 st. 2 may only lift the personal character of the claim and leave the general exclusions of čl. 341 in force; then it would work for damage to honour and the like, and nothing collides. The text does not say so, and čl. 204 names set-off without a reservation. (2) Čl. 341 may protect only the injured person, who could then still set the claim off; the witness has the person liable declare set-off for that reason, but čl. 204 st. 2 does not say who may do it. (3) A ban on using a power of the same act can be a limit on it (docs/method/conflicts.md); its fourth condition, another ban of the act that shows such bans reach the power, was not found here. Text: corpus/ has the SFRJ law in the ekavian edition of a Serbian Government body, with the FBiH amendments applied; it is not a gazette page, so the quotes are ekavian and the wording is to be compared with the gazette where one is found.",
+  "scope": "intra_act",
+  "status": "candidate",
+  "found_in": "MH-2069",
+  "found_at": "2026-12-26"
+}

@@ -15561,6 +15561,194 @@
       "known": []
     },
     {
+      "id": "fbih-zoo-374",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 374, 375 and 378: the limitation period of a claim, by the parties and the kind of claim",
+      "module": "BihLaw.Discovery.FbihZoo374",
+      "rules": 5,
+      "features": [
+        {
+          "field": "legalPersons",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 374 st. 1"
+        },
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "receiver",
+            "phone",
+            "periodical",
+            "rent",
+            "other"
+          ],
+          "article": "čl. 378 st. 1"
+        }
+      ],
+      "assignments": 10,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 378 st. 1 tač. 1",
+          "status": "unsupported",
+          "why": "supplies for household needs are left out of the situation: they are not trade between legal persons"
+        },
+        {
+          "article": "čl. 372 st. 1",
+          "status": "unsupported",
+          "why": "periodic claims of every kind; read by hand: čl. 378 is the narrower rule for its own claims"
+        },
+        {
+          "article": "čl. 379 st. 1",
+          "status": "unsupported",
+          "why": "claims established by a decision are left out of the situation; the paragraph itself says that it overrides the shorter periods"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 374 st. 1",
+                "čl. 378 st. 1 tač. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "receiver"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "phone"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "legalPersons": false,
+                  "kind": "receiver"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3357",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 374 st. 1",
+                "čl. 378 st. 1 tač. 3"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "phone"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 5,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "receiver"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "legalPersons": false,
+                  "kind": "phone"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3357",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 374 st. 1",
+                "čl. 378 st. 1 tač. 4"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "periodical"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 5,
+                "features": {
+                  "legalPersons": true,
+                  "kind": "receiver"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "legalPersons": false,
+                  "kind": "periodical"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3357",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zoo-574",
       "title": "FBiH Zakon o obligacionim odnosima čl. 574 st. 1 and 575: is the lessor liable for a defect of the leased thing",
       "module": "BihLaw.Discovery.FbihZoo574",

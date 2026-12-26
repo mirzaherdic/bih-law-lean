@@ -13047,6 +13047,186 @@
       }
     },
     {
+      "schedule": "fbih-zoo-374",
+      "pair": [
+        "čl. 374 st. 1",
+        "čl. 378 st. 1 tač. 2"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "legalPersons": true,
+          "kind": "receiver"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo374",
+        "theorem": "BihLaw.Discovery.FbihZoo374.genuine_c374_1_c378_1_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3357",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 374, 375 and 378: čl. 374 st. 1 and čl. 378 st. 1 tač. 2 both apply at  (legalPersons = true, kind = receiver)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 374 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Međusobna potraživanja pravnih lica iz ugovora o prometu robe i usluga kao i potraživanja naknade za izdatke učinjene u vezi s tim ugovorima, zastarevaju za tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 378 st. 1 tač. 2",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "2) potraživanje radio-stanice i radio-televizijske stanice za upotrebu radio-prijemnika i televizijskog prijemnika;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-374: at  (legalPersons = true, kind = receiver) both čl. 374 st. 1 and čl. 378 st. 1 tač. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 374 st. 1 sorts by the parties and the contract, čl. 378 st. 1 tač. 2 to 4 by the creditor's service, whoever the debtor is; only tač. 1 is limited to households ('za potrebe domaćinstva'). So neither group contains the other. One claim has one limitation period, so two periods for one claim clash. Rent is given its own kind; čl. 375 and 374 give it the same period. Not modelled: čl. 378 st. 1 tač. 1 (supplies for household needs are left out of the situation: they are not trade between legal persons); čl. 372 st. 1 (periodic claims of every kind; read by hand: čl. 378 is the narrower rule for its own claims); čl. 379 st. 1 (claims established by a decision are left out of the situation; the paragraph itself says that it overrides the shorter periods).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-374",
+      "pair": [
+        "čl. 374 st. 1",
+        "čl. 378 st. 1 tač. 3"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "legalPersons": true,
+          "kind": "phone"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo374",
+        "theorem": "BihLaw.Discovery.FbihZoo374.genuine_c374_1_c378_1_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3357",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 374, 375 and 378: čl. 374 st. 1 and čl. 378 st. 1 tač. 3 both apply at  (legalPersons = true, kind = phone)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 374 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Međusobna potraživanja pravnih lica iz ugovora o prometu robe i usluga kao i potraživanja naknade za izdatke učinjene u vezi s tim ugovorima, zastarevaju za tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 378 st. 1 tač. 3",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "3) potraživanje pošte, telegrafa i telefona za upotrebu telefona i poštanskih pregradaka, kao i druga njihova potraživanja koja se naplaćuju u tromesečnim ili kraćim rokovima;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-374: at  (legalPersons = true, kind = phone) both čl. 374 st. 1 and čl. 378 st. 1 tač. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 374 st. 1 sorts by the parties and the contract, čl. 378 st. 1 tač. 2 to 4 by the creditor's service, whoever the debtor is; only tač. 1 is limited to households ('za potrebe domaćinstva'). So neither group contains the other. One claim has one limitation period, so two periods for one claim clash. Rent is given its own kind; čl. 375 and 374 give it the same period. Not modelled: čl. 378 st. 1 tač. 1 (supplies for household needs are left out of the situation: they are not trade between legal persons); čl. 372 st. 1 (periodic claims of every kind; read by hand: čl. 378 is the narrower rule for its own claims); čl. 379 st. 1 (claims established by a decision are left out of the situation; the paragraph itself says that it overrides the shorter periods).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-374",
+      "pair": [
+        "čl. 374 st. 1",
+        "čl. 378 st. 1 tač. 4"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "legalPersons": true,
+          "kind": "periodical"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo374",
+        "theorem": "BihLaw.Discovery.FbihZoo374.genuine_c374_1_c378_1_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3357",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 374, 375 and 378: čl. 374 st. 1 and čl. 378 st. 1 tač. 4 both apply at  (legalPersons = true, kind = periodical)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 374 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Međusobna potraživanja pravnih lica iz ugovora o prometu robe i usluga kao i potraživanja naknade za izdatke učinjene u vezi s tim ugovorima, zastarevaju za tri godine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 378 st. 1 tač. 4",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "4) potraživanje pretplate na povremene publikacije, računajući od isteka vremena za koje je publikacija naručena."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-374: at  (legalPersons = true, kind = periodical) both čl. 374 st. 1 and čl. 378 st. 1 tač. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 374 st. 1 sorts by the parties and the contract, čl. 378 st. 1 tač. 2 to 4 by the creditor's service, whoever the debtor is; only tač. 1 is limited to households ('za potrebe domaćinstva'). So neither group contains the other. One claim has one limitation period, so two periods for one claim clash. Rent is given its own kind; čl. 375 and 374 give it the same period. Not modelled: čl. 378 st. 1 tač. 1 (supplies for household needs are left out of the situation: they are not trade between legal persons); čl. 372 st. 1 (periodic claims of every kind; read by hand: čl. 378 is the narrower rule for its own claims); čl. 379 st. 1 (claims established by a decision are left out of the situation; the paragraph itself says that it overrides the shorter periods).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zoo-574",
       "pair": [
         "čl. 574 st. 1",
