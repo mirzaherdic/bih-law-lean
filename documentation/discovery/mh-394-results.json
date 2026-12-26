@@ -36755,6 +36755,100 @@
       "known": []
     },
     {
+      "id": "zzh-zor-38",
+      "title": "Zapadnohercegovački kanton Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
+      "module": "BihLaw.Discovery.ZzhZor38",
+      "rules": 2,
+      "features": [
+        {
+          "field": "category",
+          "kind": "enum",
+          "values": [
+            "maloljetni",
+            "trudnica",
+            "majka",
+            "samohrani",
+            "ostali"
+          ],
+          "article": "čl. 38 st. 3"
+        },
+        {
+          "field": "consent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 38 st. 4"
+        }
+      ],
+      "assignments": 10,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 38 st. 1",
+          "status": "unsupported",
+          "why": "the duty to work overtime on the employer's request under open terms ('više sile', 'neophodne potrebe') and its weekly ceiling ('najviše do osam sati tjedno'): another measure (weekly hours) than the child's age, and a duty whose conditions the grid cannot decide; whether st. 3 is an exception to it is read by hand, not searched"
+        },
+        {
+          "article": "čl. 38 st. 2",
+          "status": "unsupported",
+          "why": "a duty to inform the inspectorate after three weeks without a break or ten weeks in a year: another conduct (a notice), counted in weeks, which cannot clash with the allowance or prohibition of overtime"
+        },
+        {
+          "article": "čl. 38 st. 5",
+          "status": "unsupported",
+          "why": "the inspectorate's duty to forbid overtime introduced against st. 1–4: it follows the outcome of the other paragraphs and adds no condition"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 38 st. 3",
+                "čl. 38 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "category": "trudnica",
+                  "consent": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 38 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "category": "maloljetni",
+                  "consent": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-zpkp-37",
       "title": "ŽZH Zakon o plaćama i naknadama korisnika Proračuna čl. 37: compensation on redundancy, by completed years of service",
       "module": "BihLaw.Discovery.ZzhZpkp37",

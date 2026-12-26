@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3293",
+  "title": "Night work of a minor in Zapadnohercegovački kanton where only an interest of the canton calls for it: allowed with the labour inspectorate's consent (ŽZH Zakon o radu čl. 42 st. 4) vs forbidden, the exception covering breakdowns, force majeure and interests of the Federation (FBiH Zakon o radu čl. 42 st. 1, 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 42 st. 4",
+      "quote": "Iznimno, maloljetni radnici privremeno mogu biti izuzeti od zabrane noćnog rada u slučaju havarija, više sile i zaštite interesa Županije, na temelju suglasnosti inspekcije rada Županije Zapadnohercegovačke"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 42 st. 1",
+      "quote": "Zabranjen je noćni rad maloljetnih radnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 42 st. 4",
+      "quote": "Izuzetno, maloljetni radnici privremeno mogu biti izuzeti od zabrane noćnog rada u slučaju havarija, više sile i zaštite interesa Federacije, na osnovu saglasnosti inspekcije rada kantona"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom, a koji je na snazi, nije drukčije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 181",
+      "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressees: the employer and the cantonal labour inspectorate. Witness: a worker of 17 is asked to work after 20:00 for a few days; there is no breakdown and no force majeure, the inspectorate finds that an interest of the canton calls for the work and consents, and no interest of the Federation is at stake. The cantonal law allows the work; under the federal law the ban of st. 1 stands, since none of the cases of st. 4 is met. Reading: the three cases of the federal st. 4 are read as alternatives and as the whole list. Doubts: 'interes Županije' and 'interes Federacije' are open terms, decided by the inspectorate under court review; if every interest of a canton were also one of the Federation, nothing would collide, but the two laws name different communities. The cases may be few. Both laws govern employment contracts in the canton: the federal law names cantonal bodies and regulations throughout (čl. 20a st. 4, 63, 138a, 161) and orders the cantons to align theirs (čl. 181). Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. The clause of čl. 1 of both laws ('ako drugim zakonom … nije drugačije određeno') is read as in MH-1001 (BIH-1320): it covers special laws, and a cantonal general labour law and the federal one are no 'drugi zakon' to each other. If one law yielded and the other did not, the pair would be settled: the reading not taken. Labour law is not named in the division of powers (Ustav FBiH čl. III.1, III.2, III.4). Dates: the cantonal provision dates from 11/17 (in force 11. 8. 2017) and 23/25 did not change it; the federal one is in force too, so both govern now. Cantonal text: 11/17 with 23/25 applied by hand (MH-1884); federal text: the corpus's consolidation. Neither is an official consolidated text.",
+  "found_in": "MH-1896",
+  "found_at": "2026-12-26"
+}

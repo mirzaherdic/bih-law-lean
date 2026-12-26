@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1896 · Zapadnohercegovački kanton Zakon o radu searched within itself, against the FBiH labour, strike, representativeness and labour disputes laws and the canton's civil service laws: 8 candidates (BIH-3291 to 3298)
 - 2026-12-26 · MH-2298 · Tier 1 only through v1.0: queue.py add needs a machine-checked core reference (scripts/backlog/tier1.json), check/audit/park added, plan_backlog.py only prints; the queue may run empty
 - 2026-12-26 · MH-1895 · BIH-2550 and BIH-2551 rejected with Lean proofs: čl. 79 of the FBiH tax administration law covers only rulings issued under that law; the deregistration on the day of an unknown death is decided as BIH-2140
 - 2026-12-26 · MH-1893 · Cross-check: BIH-2109 certified (repeated requests for information: no decision, or a refusal by a decision; state law 61/23 čl. 26); the 90th day corrected in the first module

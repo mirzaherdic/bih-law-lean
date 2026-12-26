@@ -1,0 +1,85 @@
+{
+  "id": "BIH-3291",
+  "title": "Gap of 46 to 60 days between fixed-term contracts with one employer in Zapadnohercegovački kanton: an interruption, so the last contract stays fixed-term and ends when it expires (ŽZH Zakon o radu čl. 23 tač. g, 94 tač. g) vs no interruption, so the worker is employed for an indefinite term (FBiH Zakon o radu čl. 22 st. 4, 23 tač. g)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 23 tač. g",
+      "quote": "vremenskog razdoblja do 45 dana između ugovora o radu s istim poslodavcem, osim ako kolektivnim ugovorom nije utvrđeno dulje vremensko razdoblje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 23 tač. g",
+      "quote": "vremenskog perioda do 60 dana između ugovora o radu sa istim poslodavcem, osim ako kolektivnim ugovorom nije utvrđen duži vremenski period."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 22 st. 4",
+      "quote": "uzastopne ugovore o radu na određeno vrijeme na razdoblje dulje od tri godine bez prekida, takav ugovor smatrat će se ugovorom o radu na neodređeno vrijeme."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 22 st. 4",
+      "quote": "na period duži od tri godine bez prekida, takav ugovor smatrat će se ugovorom o radu na neodređeno vrijeme."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 94 tač. g",
+      "quote": "istekom vremena na koje je zaključen ugovor o radu na određeno vrijeme;"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom, a koji je na snazi, nije drukčije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 181",
+      "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressees: employer and worker, and the court that decides whether the employment ended. Witness: a worker in Široki Brijeg has two fixed-term contracts of 20 months each with one employer, 50 days apart; no other ground of čl. 23 covers the gap and no collective agreement sets a longer one. Under the cantonal law only gaps up to 45 days do not count as an interruption, so the contracts were interrupted, čl. 22 st. 4 does not turn them into one for an indefinite term, and the second ends when it expires (čl. 94 tač. g). Under the federal law a gap up to 60 days is no interruption: the contracts run for more than three years without one and the worker is employed for an indefinite term, so the employer may not treat the employment as ended by expiry. Not the pair of BIH-1325, rejected because Kanton 10 has the same 60 days: here the numbers differ. Doubts: that a gap above 45 days is an interruption follows a contrario from čl. 23 tač. g; the cantonal law could be read as leaving longer gaps to the court, but then its number would have no effect. A collective agreement with 60 days or more removes the clash. Both laws govern employment contracts in the canton: the federal law names cantonal bodies and regulations throughout (čl. 20a st. 4, 63, 138a, 161) and orders the cantons to align theirs (čl. 181). Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. The clause of čl. 1 of both laws ('ako drugim zakonom … nije drugačije određeno') is read as in MH-1001 (BIH-1320): it covers special laws, and a cantonal general labour law and the federal one are no 'drugi zakon' to each other. If one law yielded and the other did not, the pair would be settled: the reading not taken. Labour law is not named in the division of powers (Ustav FBiH čl. III.1, III.2, III.4). Dates: the cantonal provision dates from 11/17 (in force 11. 8. 2017) and 23/25 did not change it; the federal one is in force too, so both govern now. Cantonal text: 11/17 with 23/25 applied by hand (MH-1884); federal text: the corpus's consolidation. Neither is an official consolidated text.",
+  "found_in": "MH-1896",
+  "found_at": "2026-12-26"
+}

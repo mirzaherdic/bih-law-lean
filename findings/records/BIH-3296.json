@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3296",
+  "title": "Worker in Zapadnohercegovački kanton elected to a professional union office for longer than four years: rights and duties from employment rest for four years at most (ŽZH Zakon o radu čl. 164 st. 1) vs for as long as the office lasts (FBiH Zakon o radu čl. 168 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 164 st. 1",
+      "quote": "Radniku izabranom na profesionalnu funkciju u sindikatu, prava i obveze iz radnog odnosa, na njegov zahtjev, miruju, a najdulje četiri godine od dana izbora, odnosno imenovanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 168 st. 1",
+      "quote": "radniku izabranom na profesionalnu funkciju u sindikatu, prava i obaveze iz radnog odnosa, na njegov zahtjev, miruju, a najduže na period koliko traje obavljanje te funkcije, od dana izbora odnosno imenovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-o-radu-11-17_23-25.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom, a koji je na snazi, nije drukčije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 1",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 181",
+      "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the employer. Witness: a worker in Posušje is elected to a professional office in a union for a term of five years and asks that the employment rest. In the fifth year the office still lasts. Under the federal law the rights and duties still rest and the employer must keep the job for the worker's return (čl. 168 st. 2); under the cantonal čl. 164 the rest ended after four years, so the worker must work again or loses that protection. Doubts: the cantonal law's own čl. 165 st. 1 repeats the federal rule for the same persons (BIH-3297); if čl. 165 prevails within the cantonal law, čl. 164 does not apply and nothing collides with the federal law. Whether a second term counts as a new election with a new period of four years is open, so the witness is one term of five years; the length of union terms is set by union statutes, which were not read. Both laws govern employment contracts in the canton: the federal law names cantonal bodies and regulations throughout (čl. 20a st. 4, 63, 138a, 161) and orders the cantons to align theirs (čl. 181). Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. The clause of čl. 1 of both laws ('ako drugim zakonom … nije drugačije određeno') is read as in MH-1001 (BIH-1320): it covers special laws, and a cantonal general labour law and the federal one are no 'drugi zakon' to each other. If one law yielded and the other did not, the pair would be settled: the reading not taken. Labour law is not named in the division of powers (Ustav FBiH čl. III.1, III.2, III.4). Dates: the cantonal provision dates from 11/17 (in force 11. 8. 2017) and 23/25 did not change it; the federal one is in force too, so both govern now. Cantonal text: 11/17 with 23/25 applied by hand (MH-1884); federal text: the corpus's consolidation. Neither is an official consolidated text.",
+  "found_in": "MH-1896",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,207 @@
+{
+ "issue": "MH-1896",
+ "kind": "sweep",
+ "title": "Find candidates: Zapadnohercegovački kanton Zakon o radu (11/17, 23/25) within itself, against the FBiH labour, strike, representativeness and labour disputes laws and the canton's civil service laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-radu",
+   "fingerprint": "e949026ce27259a4171856443a662a9db6dbad4ebda17f0619969950c0277054",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Read whole; every article compared with the FBiH Zakon o radu and the Kanton 10 law by a word diff and the remaining differences read; the FBiH laws on strikes, representativeness and labour disputes read whole; the civil servants, employees and pay laws of the canton read where they meet it (articles listed in the leads file). Pairs dropped, with reasons, are there.",
+    "findings": [
+     "BIH-3291",
+     "BIH-3292",
+     "BIH-3293",
+     "BIH-3294",
+     "BIH-3295",
+     "BIH-3296",
+     "BIH-3297",
+     "BIH-3298"
+    ],
+    "related": [
+     "BIH-0051",
+     "BIH-0053",
+     "BIH-0054",
+     "BIH-0055",
+     "BIH-0056",
+     "BIH-1325",
+     "BIH-1327",
+     "BIH-1328",
+     "BIH-1847"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 38 st. 3–4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zzh-zor-38.json",
+     "BihLaw/Discovery/ZzhZor38.lean",
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Lean search over the worker's category and consent: one collision, verdict settled by lex specialis (as BIH-0055).",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only zzh-zor-38"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 22–24",
+     "čl. 27",
+     "čl. 42",
+     "čl. 60",
+     "čl. 71–74",
+     "čl. 94–99",
+     "čl. 103",
+     "čl. 136–137a",
+     "čl. 164–167"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Categories of workers, bodies, grounds of dismissal and offences without a schedule, so no tool searched them. Read by hand for the semantic entry, which found BIH-3297 and BIH-3298 there."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 38 st. 3–4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zzh-zor-38.json",
+     "BihLaw/Discovery/ZzhZor38.lean",
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "The same schedule, by the child's age (3 and 6 years): the only collision is settled; no gap search, the paragraphs speak of the protected categories only.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only zzh-zor-38"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 12",
+     "čl. 20–23",
+     "čl. 32",
+     "čl. 36–39",
+     "čl. 44–50",
+     "čl. 53–54",
+     "čl. 62–66",
+     "čl. 72",
+     "čl. 86–87",
+     "čl. 100",
+     "čl. 105",
+     "čl. 108–111",
+     "čl. 114–120",
+     "čl. 137a–139",
+     "čl. 162–167",
+     "čl. 171–175"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Floors and ceilings on hours, days and leave, shares of a salary, periods from an event, ranges of fines: outcomes are measures themselves, or no schedule was written. Not searched by a tool; read only. The comparison between two acts does not fit one schedule."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Every joined condition and in-text reference read; each can hold. Čl. 154 st. 3 names a deleted conciliation, but its second limb has cases; čl. 170 and 173 are spent transitional rules.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Every time limit read; each runs from the law's own entry into force or a later event and could be met. Čl. 154 st. 3 is a bar that can be observed.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "definitions.py: one definition (čl. 77 st. 2), no circle, no pair of one term. By hand: čl. 5, 6, 8, 9, 20 st. 2, 35, 36, 40, 42, 53 st. 2, 103 st. 2.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "Express domain (čl. 1) read against the provisions. Peaceful settlement of collective disputes (čl. 1 tač. g) lost its articles in 2025, but the FBiH law 49/21 applies in the canton and gives the outcome (čl. 1, 6, 33).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–177 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1896-zzh-labour-law.md"
+    ],
+    "note": "One consolidated version: 11/17 in force 11. 8. 2017, 23/25 in force 29. 10. 2025. Each candidate's norms govern together now; čl. 137 and 137a since 29. 10. 2025. The earlier text of čl. 19, 122–135 and 148–153 is not in the corpus act and was not examined.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "The deleted čl. 122–135 held the shares and čl. 149 the composition rule; what is left has no several duties on parts of one whole."
+   }
+  ]
+ }
+}

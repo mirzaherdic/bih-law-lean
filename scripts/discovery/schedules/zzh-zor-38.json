@@ -1,0 +1,261 @@
+{
+  "act_dir": "canton-zapadnohercegovacki/zakon-o-radu",
+  "act": "Zakon o radu",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "canton_name": "Zapadnohercegovački",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+  "version": "11/17 with 23/25 applied by hand (MH-1884); čl. 38 is unchanged since 11/17",
+  "id": "zzh-zor-38",
+  "module": "ZzhZor38",
+  "title": "Zapadnohercegovački kanton Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
+  "situation": {
+    "name": "OvertimeRequest",
+    "doc": "A worker asked to work overtime (čl. 38 st. 1), by the worker's category of st. 3 and 4 (a minor, a pregnant worker, a mother or adoptive parent, a single parent or a person the child is entrusted to, or another worker), the age of the worker's child in completed years of life, and whether the worker gave the written statement of voluntary consent of st. 4."
+  },
+  "measures": [
+    {
+      "field": "childAge",
+      "name": "dob djeteta (godina života)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 38 st. 3",
+        "quote": "majci odnosno usvojitelju djeteta do tri godine života"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "category",
+      "kind": "enum",
+      "type": "Category",
+      "name": "kategorija radnika iz st. 3 i 4",
+      "evidence": {
+        "article": "čl. 38 st. 3",
+        "quote": "Nije dozvoljen prekovremeni rad maloljetnom radniku, trudnici, majci odnosno usvojitelju djeteta"
+      },
+      "values": [
+        {
+          "ctor": "maloljetni",
+          "label": "maloljetnom radniku",
+          "evidence": {
+            "article": "čl. 38 st. 3",
+            "quote": "Nije dozvoljen prekovremeni rad maloljetnom radniku"
+          }
+        },
+        {
+          "ctor": "trudnica",
+          "label": "trudnici",
+          "evidence": {
+            "article": "čl. 38 st. 3",
+            "quote": "maloljetnom radniku, trudnici"
+          }
+        },
+        {
+          "ctor": "majka",
+          "label": "majci odnosno usvojitelju djeteta",
+          "evidence": {
+            "article": "čl. 38 st. 3",
+            "quote": "majci odnosno usvojitelju djeteta do tri godine života"
+          }
+        },
+        {
+          "ctor": "samohrani",
+          "label": "samohranom roditelju, samohranom usvojitelju i osobi kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj",
+          "evidence": {
+            "article": "čl. 38 st. 3",
+            "quote": "samohranom roditelju, samohranom usvojitelju i osobi kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta"
+          }
+        },
+        {
+          "ctor": "ostali",
+          "label": "radnik",
+          "evidence": {
+            "article": "čl. 38 st. 1",
+            "quote": "radnik je, na zahtjev poslodavca, obvezan raditi dulje od punog radnog vremena"
+          }
+        }
+      ]
+    },
+    {
+      "field": "consent",
+      "kind": "bool",
+      "name": "radnik je dao pisanu izjavu o dragovoljnom pristanku na prekovremeni rad",
+      "evidence": {
+        "article": "čl. 38 st. 4",
+        "quote": "ako da pisanu izjavu o dragovoljnom pristanku na takav rad"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Overtime",
+    "doc": "whether the worker may work overtime",
+    "values": [
+      {
+        "ctor": "zabranjen",
+        "label": "Nije dozvoljen prekovremeni rad"
+      },
+      {
+        "ctor": "dozvoljen",
+        "label": "može raditi prekovremeno"
+      }
+    ]
+  },
+  "no_domain_why": "st. 3 and 4 speak of the protected categories only; the overtime of every other worker rests on st. 1, whose conditions are open terms ('više sile', 'drugim sličnim slučajevima neophodne potrebe'), so a gap search would list only the other workers, whom st. 1 governs",
+  "rules": [
+    {
+      "cite": "čl. 38 st. 3",
+      "norm": "canton-zapadnohercegovacki/zakon-o-radu#cl-38-3",
+      "given": [
+        [
+          "category",
+          "maloljetni",
+          "maloljetnom radniku"
+        ]
+      ],
+      "when": [],
+      "out": "zabranjen",
+      "evidence": "Nije dozvoljen prekovremeni rad maloljetnom radniku",
+      "or": [
+        {
+          "given": [
+            [
+              "category",
+              "trudnica",
+              "trudnici"
+            ]
+          ],
+          "when": [],
+          "evidence": "Nije dozvoljen prekovremeni rad maloljetnom radniku, trudnici"
+        },
+        {
+          "given": [
+            [
+              "category",
+              "majka",
+              "majci odnosno usvojitelju djeteta"
+            ]
+          ],
+          "when": [
+            [
+              "le",
+              "childAge",
+              3
+            ]
+          ],
+          "evidence": "Nije dozvoljen prekovremeni rad maloljetnom radniku, trudnici, majci odnosno usvojitelju djeteta do tri godine života"
+        },
+        {
+          "given": [
+            [
+              "category",
+              "samohrani",
+              "samohranom roditelju, samohranom usvojitelju i osobi kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj"
+            ]
+          ],
+          "when": [
+            [
+              "le",
+              "childAge",
+              6
+            ]
+          ],
+          "evidence": "Nije dozvoljen prekovremeni rad maloljetnom radniku, trudnici, majci odnosno usvojitelju djeteta do tri godine života, kao i samohranom roditelju, samohranom usvojitelju i osobi kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 38 st. 4",
+      "norm": "canton-zapadnohercegovacki/zakon-o-radu#cl-38-4",
+      "given": [
+        [
+          "category",
+          "trudnica",
+          "Trudnica"
+        ],
+        [
+          "consent",
+          true,
+          "ako da pisanu izjavu o dragovoljnom pristanku na takav rad"
+        ]
+      ],
+      "when": [],
+      "out": "dozvoljen",
+      "evidence": "Trudnica, majka, odnosno usvojitelj djeteta do tri godine života, kao i samohrani roditelj, samohrani usvojitelj i osoba kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta, može raditi prekovremeno ako da pisanu izjavu o dragovoljnom pristanku na takav rad.",
+      "or": [
+        {
+          "given": [
+            [
+              "category",
+              "majka",
+              "majka, odnosno usvojitelj djeteta"
+            ],
+            [
+              "consent",
+              true,
+              "ako da pisanu izjavu o dragovoljnom pristanku na takav rad"
+            ]
+          ],
+          "when": [
+            [
+              "le",
+              "childAge",
+              3
+            ]
+          ],
+          "evidence": "Trudnica, majka, odnosno usvojitelj djeteta do tri godine života, kao i samohrani roditelj, samohrani usvojitelj i osoba kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta, može raditi prekovremeno ako da pisanu izjavu o dragovoljnom pristanku na takav rad."
+        },
+        {
+          "given": [
+            [
+              "category",
+              "samohrani",
+              "samohrani roditelj, samohrani usvojitelj i osoba kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj"
+            ],
+            [
+              "consent",
+              true,
+              "ako da pisanu izjavu o dragovoljnom pristanku na takav rad"
+            ]
+          ],
+          "when": [
+            [
+              "le",
+              "childAge",
+              6
+            ]
+          ],
+          "evidence": "Trudnica, majka, odnosno usvojitelj djeteta do tri godine života, kao i samohrani roditelj, samohrani usvojitelj i osoba kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta, može raditi prekovremeno ako da pisanu izjavu o dragovoljnom pristanku na takav rad."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The child's age in completed years of life; 'do tri godine života' and 'do šest godina života djeteta' are read inclusively ('do', as the method reads it). st. 3 and st. 4 use the same words for the same persons, so another reading of 'do' moves both alike and cannot create or remove a collision.",
+    "The categories are one enum: a worker who falls in two (a pregnant single mother) is sorted into one of them; st. 3 and st. 4 give each listed category the same treatment except the minor, whom st. 4 leaves out, so the order does not change the result. 'Majci odnosno usvojitelju' is one category, as is the list of single parents and persons the child is entrusted to.",
+    "The outcome is whether the worker may work overtime: a prohibition (st. 3, 'Nije dozvoljen') and a permission (st. 4, 'može raditi prekovremeno') of the same overtime clash (Outcomes.exact).",
+    "The text is that of the FBiH Zakon o radu čl. 38 (schedule fbih-zor-38); its collision, BIH-0055, was rejected as settled by lex specialis: st. 4 speaks of the same persons with one condition more. The Kanton 10 law has the same text (schedule k10-zor-38, same verdict)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 38 st. 1",
+      "quote": "U slučaju više sile (požar, potres, poplava) i iznenadnog povećanja opsega posla, kao i u drugim sličnim slučajevima neophodne potrebe, radnik je, na zahtjev poslodavca, obvezan raditi dulje od punog radnog vremena (prekovremeni rad), a najviše do osam sati tjedno.",
+      "status": "unsupported",
+      "why": "the duty to work overtime on the employer's request under open terms ('više sile', 'neophodne potrebe') and its weekly ceiling ('najviše do osam sati tjedno'): another measure (weekly hours) than the child's age, and a duty whose conditions the grid cannot decide; whether st. 3 is an exception to it is read by hand, not searched"
+    },
+    {
+      "article": "čl. 38 st. 2",
+      "quote": "Ako prekovremeni rad radnika traje dulje od tri tjedna neprekidno ili više od 10 tjedana tijekom kalendarske godine, o prekovremenom radu poslodavac obavještava mjerodavnu inspekciju rada.",
+      "status": "unsupported",
+      "why": "a duty to inform the inspectorate after three weeks without a break or ten weeks in a year: another conduct (a notice), counted in weeks, which cannot clash with the allowance or prohibition of overtime"
+    },
+    {
+      "article": "čl. 38 st. 5",
+      "quote": "Inspekcija rada zabranit će prekovremeni rad uveden suprotno stavku (1) do (4) ovoga članka.",
+      "status": "unsupported",
+      "why": "the inspectorate's duty to forbid overtime introduced against st. 1–4: it follows the outcome of the other paragraphs and adds no condition"
+    }
+  ],
+  "known": []
+}
