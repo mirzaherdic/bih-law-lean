@@ -1,4 +1,4 @@
-"""The notes of the acts archival_acts.py builds (MH-2107). Python 3 standard library only."""
+"""The notes of the acts archival_acts.py builds (MH-2107, MH-2111). Python 3 standard library only."""
 
 KS_URL = ("https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/"
           "zakon_o_arhivskoj_djelatnosti_50-16.pdf")
@@ -75,4 +75,52 @@ SREDNJA_BOSNA = [
     "The Federal Ministry's page of the canton's laws names no amending law.",
     "The law names no form of organisation for the Kantonalni arhiv: ch. III (čl. 31 to 40) lists its tasks and its staff ('direktor', 'službenici'), and no article founds it.",
     "Paragraphs are not numbered and are cited by position ('stava 1 ovoga člana'); list items are printed '1.'.",
+]
+
+SCAN = ("Text: a scan of the gazette's pages on the old site of the Federal Ministry of Culture and Sports, with no text layer, transcribed by hand "
+        "(scripts/corpus/transcribed/{}).")
+
+GORAZDE = [
+    "Law of the Assembly of the Bosansko-podrinjski kanton Goražde, Broj 01-02-705/03 of 26. 12. 2003, item 417 of issue 11/03, pp. 399-406; in force on the "
+    "eighth day after publication (čl. 46).",
+    SCAN.format("canton-bosansko-podrinjski-zakon-o-arhivskoj-gradji-11-03.txt"),
+    "Kept as printed: 'njene odabere' (čl. 10 t. 1), 'svaraoca' (čl. 7), 'smo na osnovu' (čl. 11), 'Svaraoci' and 'od dna prijema' (čl. 26), 'da privati ponudu' and "
+    "'Arhiva Kanona' (čl. 27), 'regisraturna' (čl. 28), 'za arhivsku djelatnosti', 'zakorišćenje', 'obrazovnje, usavršavnje' and 'prvnih' (čl. 31), 'stručni "
+    "arhivističkim ispit' (čl. 36), 'Stučna zvanja' (čl. 38), 'arhivkse' (čl. 39), 'nevrati' and 'arhivske iz registraturne građe' (čl. 42).",
+    "Amendment check: the canton's gazette 2005 to 15/26 and the yearly volumes 1997 to 2004 (read 2026-12-25) show no act amending or repealing this law. Not "
+    "conclusive: the 2004 volume holds only part of its issues, some issues of 2005 have no readable text, and most of 4/16 and 7/16 is scanned.",
+    "The law names no form of organisation for the Arhiv Kantona: ch. III (čl. 31 to 40) lists its tasks and its staff ('direktor', 'službenici'), and no article founds it.",
+    "Paragraphs are not numbered and are cited by position; list items are printed '1.'.",
+]
+
+USK_10_03 = """U članu 44. Zakona o arhivskoj djelatnosti ("Službeni glasnik Unsko-sanskog kantona" br. 6/99) riječ "pet" zamjenjuje s riječju "tri", a u stavu 3. riječ
+"dva" zamjenjuje s riječju "jednog" i riječ "biraju" treba da stoji "imenuje".
+U članu 46. stav 2. mijenja se i glasi: "Arhivski ispit se polaže pred komisijom koju imenuje ministar Kantonalnog ministarstva obrazovanja, nauke, kulture i
+sporta Unsko-sanskog kantona"."""
+
+UNA_SANA = [
+    "Law of the Assembly of the Unsko-sanski kanton, Broj 01-1-50/99 of 24. 5. 1999, item 158 of issue 6/99 of 10. 8. 1999, pp. 245-251; in force on the day of publication (čl. 51).",
+    SCAN.format("canton-unsko-sanski-zakon-o-arhivskoj-djelatnosti-6-99.txt"),
+    "Amending law 10/03 of 15. 9. 2003 (item 829, Broj 01-1-78/03 of 31. 7. 2003; in force on the eighth day after publication), from the issue's text layer, whose old "
+    "font loses 'š' and 'ž'; the inserted words are transcribed in the recipe. Its word changes are applied to the letter, so čl. 44 reads 'ima tri članova' and "
+    "'Jednog člana upravnog odbora imenuje se'.",
+    "Not inserted, because 10/03 čl. 3 is a provision of its own: 'Ispit iz prethodnog člana se polaže prema programu kojeg donosi ministar Kantonalnog ministarstva "
+    "obrazovanja, nauke, kulture i sporta Unsko-sanskog kantona.'",
+    "Kept as printed: 'popisi o arhivskoj djelatnosti' (čl. 2), 'registrature građe' (čl. 4), 'kao i propisima' (čl. 12), 'posjednik Arhiva' (čl. 14), 'ona ostala' (čl. 22), "
+    "'popis predsjednika' (čl. 27), 'registaturne' (čl. 38), 'Arhiv može početi' (čl. 40); no full stop after čl. 48 st. 3.",
+    "čl. 42 st. 4 has the director appoint and dismiss the management board with the Government's consent; čl. 44 st. 2 has the Government do it. Both are as printed.",
+    "Amendment check: the canton's gazette to 28/26 (issue texts read 2026-12-25; 60 of 697 files are scans without text) shows no other amendment and no repeal. Acts of "
+    "2026 still cite the law as '6/99 i 10/03'.",
+    "Paragraphs are not numbered and are cited by position; list items are printed '1)' or with a dash.",
+]
+
+ZENICA_DOBOJ = [
+    "Law of the Assembly of the Zeničko-dobojski kanton, Broj 01-02-5787/06 of 17. 3. 2006, item 118 of issue 4/06, pp. 302-308; in force on the eighth day after publication (čl. 57).",
+    SCAN.format("canton-zenicko-dobojski-zakon-o-arhivskoj-gradji-4-06.txt") + " It is a fax copy with a white streak through the left column; the places it hides were read in the "
+    "gazette's own scan of the issue on zdk.ba (fileId 7060). List numbers and dashes printed without a space after them are spaced.",
+    "Kept as printed: 'bezbijednom' (čl. 14), 'Hecegovine' (čl. 38 t. 18), 'evidencije o arhivi' and 'upustva' (čl. 41), 'arhivskom poslovima' (čl. 43), 'te predaje osnivaču "
+    "Kantona' (čl. 46), '500, 00' (čl. 51), 'kaznit će fizičko lice' (čl. 53, 54). čl. 51 t. 4 cites čl. 36, though the conditions for starting work are in čl. 37.",
+    "Amendment check: the canton's gazette 2012 to 29/26 and its yearly registers 2007 to 2025 (read 2026-12-25) show no act amending or repealing this law; 8/22 and 5/25 still "
+    "cite it as '4/06'. Not checked: the rest of 2006 after 4/06, except 10/06 (scans, no register).",
+    "Paragraphs are not numbered and are cited by position; list items are printed '1.', 'a.' or with a dash.",
 ]

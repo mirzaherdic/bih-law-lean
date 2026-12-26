@@ -203,3 +203,15 @@ Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapon
 | Zakon o javnom okupljanju | 8/10 | Not ingested: ended by the two laws of 4/24 (čl. 34 and čl. 26) |
 
 This section replaces the 'Not ingested' row of the internal affairs record above on 4/24. Amendment check (2026-12-25): the text of the archive's issues 5/24 to 29/26 (ids 643 to 739; ids 669 to 672 are older scans without a text layer); nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 155 (assembly) and 108 (events), MH-1998; conventions: `corpus/conventions/misdemeanours.md`.
+
+## Unsko-sanski kanton: law on archival activity (MH-2111)
+
+`zakon-o-arhivskoj-djelatnosti`, 6/99 of 10. 8. 1999, item 158, pp. 245–251, amended by 10/03 of 15. 9. 2003, item 829. Files: `https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf`
+(scan, SHA-256 `869c6b9d0250caf3e7ccc3b691de68b665062627d43d15b80ee13b167075e49c`, transcribed by hand) and `https://fmks.gov.ba/kultura/legislativa/kantoni/us/4.pdf`
+(whole issue 10/03 with a text layer in an old font that loses 'š' and 'ž', `400037d4f61f827470ea912d5f64deb3231ec2cad806894329f30f05a03e77c2`).
+
+10/03 čl. 1 and 2 change čl. 44 and 46; its čl. 3 (the exam programme is the minister's) stands alone and is recorded in the act's notes.
+
+Amendments: the texts of the gazette's issues to 28/26 name no other amendment and no new law; 60 of the 697 files are scans without text and were not read.
+Acts of November 2026 still cite '6/99 i 10/03' (12/16 and 17/17 cite '6/01' by mistake). The Government's programmes in 7/21, 2/25 and 7/26 plan a new law
+on archival activity: **check again**.

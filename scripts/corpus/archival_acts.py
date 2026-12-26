@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Ingests the acts next to the FBiH Zakon o arhivskoj građi (45/02): the Government's decrees on archival work (Službene
 novine FBiH 12/03, 22/03) and on the archivist's exam (37/20), and the archive laws of Kanton Sarajevo (50/16) and of the
-Srednjobosanski kanton (10/01) (MH-2107).
+Srednjobosanski kanton (10/01) (MH-2107), of the Bosansko-podrinjski (11/03), Unsko-sanski (6/99, amended by 10/03) and
+Zeničko-dobojski kanton (4/06) (MH-2111).
 
   python3 scripts/corpus/archival_acts.py [--offline] [--only SLUG]
 
 The files are copies the issuing side published and the Internet Archive kept. Each repair below names the words it changes and
-stops the build if the file no longer has them. The Srednjobosanski law is a scan with no text layer; its text is the hand
-transcription in transcribed/. The build is procurement.py's (build_act). Python 3 standard library only.
+stops the build if the file no longer has them. The cantons' laws except Sarajevo's are scans with no text layer; their text is
+the hand transcription in transcribed/ the act names ("transcript"). The build is procurement.py's (build_act). Python 3 standard library only.
 """
 import argparse
 import json
@@ -25,6 +26,8 @@ WAYBACK = "https://web.archive.org/web/"
 ARHIV = "http://arhivfbih.gov.ba/images/stories/pdf/"
 HERE = Path(__file__).resolve().parent
 ITEMS = {"line_paragraphs": True, "list_item": re.compile(r"\d{1,2}\. ")}
+MIXED_ITEMS = {"line_paragraphs": True, "list_item": re.compile(r"(?:\d{1,2}[.)]|[ab]\.|-) ")}
+FMKS = "https://fmks.gov.ba/kultura/legislativa/kantoni/"
 DEGREES = ("100 - 15o C", "10° - 15° C", 1)
 
 
@@ -80,7 +83,7 @@ def read_sarajevo(act: dict, offline: bool) -> tuple[list[str], list[str]]:
 
 def read_transcript(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     labour_bylaws.source(act, offline)
-    text = (HERE / "transcribed" / "sbk-zakon-o-arhivskoj-gradji-10-01.txt").read_text(encoding="utf8")
+    text = (HERE / "transcribed" / act["transcript"]).read_text(encoding="utf8")
     return [line for line in text.splitlines() if line and not line.startswith("=== ")], []
 
 
@@ -161,9 +164,54 @@ ACTS = [
         "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/sbk/4.pdf",
         "published": {"issue": "10/01", "date": "2001-07-27", "source": "masthead of the gazette's page"},
         "read": read_transcript,
+        "transcript": "sbk-zakon-o-arhivskoj-gradji-10-01.txt",
         "start": "I. OPĆE ODREDBE",
         "layout": ITEMS,
         "notes": texts.SREDNJA_BOSNA,
+    },
+    {
+        "jurisdiction": "canton-bosansko-podrinjski",
+        "slug": "zakon-o-arhivskoj-gradji",
+        "title": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+        "rank": "law",
+        "url": FMKS + "bpk/4.pdf",
+        "published": {"issue": "11/03", "date": "2003-12-30", "source": "masthead of the gazette's page"},
+        "read": read_transcript,
+        "transcript": "canton-bosansko-podrinjski-zakon-o-arhivskoj-gradji-11-03.txt",
+        "start": "I - OPĆE ODREDBE",
+        "layout": MIXED_ITEMS,
+        "notes": texts.GORAZDE,
+    },
+    {
+        "jurisdiction": "canton-unsko-sanski",
+        "slug": "zakon-o-arhivskoj-djelatnosti",
+        "title": "Zakon o arhivskoj djelatnosti",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+        "rank": "law",
+        "url": FMKS + "us/3.pdf",
+        "published": {"issue": "6/99", "date": "1999-08-10", "source": "masthead of the gazette's page"},
+        "read": read_transcript,
+        "transcript": "canton-unsko-sanski-zakon-o-arhivskoj-djelatnosti-6-99.txt",
+        "start": "I OPĆE ODREDBE",
+        "layout": MIXED_ITEMS,
+        "amendments": [{"act": "10/03", "file": "10-03.pdf", "url": FMKS + "us/4.pdf", "transcription": texts.USK_10_03}],
+        "notes": texts.UNA_SANA,
+    },
+    {
+        "jurisdiction": "canton-zenicko-dobojski",
+        "slug": "zakon-o-arhivskoj-gradji",
+        "title": "Zakon o arhivskoj građi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 4/06",
+        "rank": "law",
+        "url": FMKS + "zdk/1.pdf",
+        "also": ["https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7060"],
+        "published": {"issue": "4/06", "date": "2006-04-07", "source": "masthead of the gazette's page"},
+        "read": read_transcript,
+        "transcript": "canton-zenicko-dobojski-zakon-o-arhivskoj-gradji-4-06.txt",
+        "start": "I OPĆE ODREDBE",
+        "layout": MIXED_ITEMS,
+        "notes": texts.ZENICA_DOBOJ,
     },
 ]
 

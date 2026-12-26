@@ -1,0 +1,37 @@
+[
+ {
+  "op": "replace",
+  "by": "10/03 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "pet",
+  "new": "tri"
+ },
+ {
+  "op": "replace",
+  "by": "10/03 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "Dva",
+  "new": "Jednog",
+  "words": [
+   "jednog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/03 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "biraju",
+  "new": "imenuje"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/03 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 2,
+  "expect": "Arhivistički ispit se polaže pred komisijom",
+  "text": "Arhivski ispit se polaže pred komisijom koju imenuje ministar Kantonalnog ministarstva obrazovanja, nauke, kulture i sporta Unsko-sanskog kantona."
+ }
+]

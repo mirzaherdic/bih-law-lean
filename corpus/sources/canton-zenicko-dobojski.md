@@ -317,3 +317,14 @@ Recipe: `scripts/corpus/cantonal_gatherings.py` (the readers of `cantonal_weapon
 | Zakon o javnom okupljanju | 10/16 (9. 9. 2016, item 438) | Not ingested: ended by 18/23 item 628, čl. 33. Its čl. 46 ended the application of the republic law (`several.md`) |
 
 How found: the registers of 2007 to 2012 and 2015 to 2025 (those of 2004, 2005, 2013 and 2014 have no text layer). Amendment check (2026-12-25): the registers of 2023 to 2025 and the text of the issues of 2023 to 29/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 132 (assembly) and 89 (events), MH-1998; conventions: `corpus/conventions/misdemeanours.md`.
+
+## Zeničko-dobojski kanton: law on archival material (MH-2111)
+
+`zakon-o-arhivskoj-gradji`, 4/06 of 7. 4. 2006, item 118, pp. 302–308. File: `https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf`, a fax copy with a white streak through the
+left column (SHA-256 `d1add7a079f4c28f1838c0bcd8693959ce45f93f78c03cfc7ec329418be427ec`), transcribed by hand and checked, where the streak hides letters or
+digits, against the gazette's own scan of the issue on zdk.ba (fileId 7060, PDF pages 4 to 10).
+
+Amendments: the issues 2012 to 29/26 and the yearly registers 2007–2025 name none (the registers of 2013 and 2014 have no text; the issues' text was read);
+8/22 and 5/25 still cite '4/06'. **Not checked:** the rest of 2006 after 4/06 except 10/06 (scans, no register).
+
+The archive had not been founded by 2022 (strategy in 8/22); until it is, čl. 55 leaves the FBiH law 45/02 in application.

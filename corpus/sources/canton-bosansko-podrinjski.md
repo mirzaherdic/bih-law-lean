@@ -306,3 +306,15 @@ checked only as far as they have a text layer. The City's list is not complete (
 - The revenue lines 722431 (fee for allotted land) and 722435 (rent) were found in the budgets of Foča, Pale-Prača and Goražde, in none of the Canton's.
 
 The site bpkg.gov.ba answers 406 to a request whose User-Agent is only 'Mozilla/5.0'; curl's own is served.
+
+## Bosansko-podrinjski kanton: law on archival material (MH-2111)
+
+`zakon-o-arhivskoj-gradji`, 11/03 of 30. 12. 2003, item 417, pp. 399–406. File: `https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf`, a scan of the gazette's pages
+(SHA-256 `83a9f813529d53684b97f0ddbe6ef39522a6eca1b1834f0a7dceae2aa47cda5e`), transcribed by hand; some lines lie under a grey highlighter but are legible.
+
+Amendments: the gazette's yearly volumes 1997–2004 and its issues 2005 to 15/26 were searched for a law on archival material or archives, in both
+scripts. None found. **Not conclusive for** 2004 (the volume holds only part of the issues), the issues of 2005 without readable text, and the scanned
+parts of 4/16 and 7/16. The archivist's exam decree 3/04 (`https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/1.pdf`) is not ingested.
+
+The law does not say what kind of body the Arhiv Kantona is. The canton's law on ministries and other administrative bodies (5/03 and later) could, and
+is not in the corpus.

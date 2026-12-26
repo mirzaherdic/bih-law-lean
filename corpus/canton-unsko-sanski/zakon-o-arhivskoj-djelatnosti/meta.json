@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o arhivskoj djelatnosti",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+  "source_urls": [
+    "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+    "https://fmks.gov.ba/kultura/legislativa/kantoni/us/4.pdf"
+  ],
+  "fetched_at": "2026-12-25T23:58:52Z",
+  "consolidated": false,
+  "articles": 51,
+  "notes": [
+    "Law of the Assembly of the Unsko-sanski kanton, Broj 01-1-50/99 of 24. 5. 1999, item 158 of issue 6/99 of 10. 8. 1999, pp. 245-251; in force on the day of publication (čl. 51).",
+    "Text: a scan of the gazette's pages on the old site of the Federal Ministry of Culture and Sports, with no text layer, transcribed by hand (scripts/corpus/transcribed/canton-unsko-sanski-zakon-o-arhivskoj-djelatnosti-6-99.txt).",
+    "Amending law 10/03 of 15. 9. 2003 (item 829, Broj 01-1-78/03 of 31. 7. 2003; in force on the eighth day after publication), from the issue's text layer, whose old font loses 'š' and 'ž'; the inserted words are transcribed in the recipe. Its word changes are applied to the letter, so čl. 44 reads 'ima tri članova' and 'Jednog člana upravnog odbora imenuje se'.",
+    "Not inserted, because 10/03 čl. 3 is a provision of its own: 'Ispit iz prethodnog člana se polaže prema programu kojeg donosi ministar Kantonalnog ministarstva obrazovanja, nauke, kulture i sporta Unsko-sanskog kantona.'",
+    "Kept as printed: 'popisi o arhivskoj djelatnosti' (čl. 2), 'registrature građe' (čl. 4), 'kao i propisima' (čl. 12), 'posjednik Arhiva' (čl. 14), 'ona ostala' (čl. 22), 'popis predsjednika' (čl. 27), 'registaturne' (čl. 38), 'Arhiv može početi' (čl. 40); no full stop after čl. 48 st. 3.",
+    "čl. 42 st. 4 has the director appoint and dismiss the management board with the Government's consent; čl. 44 st. 2 has the Government do it. Both are as printed.",
+    "Amendment check: the canton's gazette to 28/26 (issue texts read 2026-12-25; 60 of 697 files are scans without text) shows no other amendment and no repeal. Acts of 2026 still cite the law as '6/99 i 10/03'.",
+    "Paragraphs are not numbered and are cited by position; list items are printed '1)' or with a dash.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/canton-unsko-sanski-zakon-o-arhivskoj-djelatnosti.json; every inserted text was found in the amending act's page): 10/03 čl. 1: replace čl. 44; 10/03 čl. 1: replace čl. 44; 10/03 čl. 1: replace čl. 44; 10/03 čl. 2: replace_paragraph čl. 46."
+  ],
+  "published": {
+    "issue": "6/99",
+    "date": "1999-08-10",
+    "source": "masthead of the gazette's page"
+  },
+  "paragraphs_by_position": true
+}

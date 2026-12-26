@@ -30,3 +30,24 @@ does choose a form: its archive is a 'javna ustanova koju osniva Kanton' (50/16 
 
 Leads for the norm extraction and candidate search: SBK čl. 42 fines the responsible person of a holder 800 to 2.000 KM and čl. 43 st. 2 the
 responsible person in a legal person 100 to 1.000 KM for the same offences; čl. 42 t. 3 cites a point čl. 12 does not have; čl. 9 lacks a 'nije'.
+
+## Three more cantons (MH-2111)
+
+Read whole, compared with FBiH 35/05 čl. 47 st. 2 ('Kantonalne upravne organizacije su: kantonalni zavodi, kantonalne direkcije i kantonalne agencije'):
+
+| Canton | Form of the archive | Provisions |
+|---|---|---|
+| Bosansko-podrinjski, 11/03 | **None named**, as in the Srednjobosanski kanton: tasks, 'direktor', 'službenici'; no founding article | čl. 31 to 41 |
+| Unsko-sanski, 6/99, 10/03 | **Public institution**: 'organizovanje javne ustanove', 'Arhivi su ustanove', founded by the Assembly, a management board | čl. 1, 3, 39, 43, 44 |
+| Zeničko-dobojski, 4/06 | **Public institution**: 'kao javna ustanova', founded by the Assembly, financed under the law on institutions | čl. 34, 37, 48, 50 |
+
+None makes its archive an administrative organisation, so none conflicts with čl. 47 st. 2, and BIH-1889 is not disturbed. In Goražde the gazette shows an
+archive with civil servants and a rulebook the Government approves (e.g. 8/10, item 491), as an administrative body has. The canton's law on ministries and
+other administrative bodies (5/03 and later), not in the corpus, may name it one: that would be the case of BIH-1889 again.
+
+Leads for the norm extraction and candidate search:
+
+- USK čl. 42 st. 4 (the director appoints and dismisses the management board, with the Government's consent) against čl. 44 st. 2 (the Government does).
+- BPK čl. 42 fines the responsible person of a creator or holder 800 to 2.000 KM by group of offences; čl. 43 st. 2 fines the responsible person in a legal
+  person 100 to 1.000 KM for the same acts (the same pattern as SBK čl. 42 and 43).
+- ZDK čl. 51 t. 4 cites čl. 36 for the conditions of starting work, which are in čl. 37.
