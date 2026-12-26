@@ -4434,5 +4434,88 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOUpravnimSporovima.lint_00337",
   "found_in": "MH-2316"
+ },
+ {
+  "id": "LINT-00338",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-sudovima-republike-srpske",
+  "article": "čl. 100",
+  "quote": "člana 27. tačka ž) ovog zakona",
+  "target": "čl. 27 st. 1 tač. ž",
+  "target_act": "rs/zakon-o-sudovima-republike-srpske",
+  "target_article": "čl. 27",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "ž"
+  },
+  "evidence": "rs/zakon-o-sudovima-republike-srpske čl. 27 st. 1 (čl. 27 has a single paragraph) lists 7 lettered points (a, b, v, g, d, đ, e) and no point ž. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske.lint_00338",
+  "found_in": "MH-2318"
+ },
+ {
+  "id": "LINT-00339",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-likvidacionom-postupku",
+  "article": "čl. 49",
+  "quote": "stava 1 tačke b) ovog člana",
+  "target": "čl. 49 st. 1 tač. b",
+  "target_act": "brcko/zakon-o-likvidacionom-postupku",
+  "target_article": "čl. 49",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "b"
+  },
+  "evidence": "brcko/zakon-o-likvidacionom-postupku čl. 49 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOLikvidacionomPostupku.lint_00339",
+  "found_in": "MH-2321"
+ },
+ {
+  "id": "LINT-00340",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 39",
+  "quote": "podatke podatke",
+  "target": "'podatke' twice",
+  "word": "podatke",
+  "paragraph": 2,
+  "offset": 605,
+  "evidence": "'podatke podatke' in čl. 39 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00340",
+  "found_in": "MH-2321"
+ },
+ {
+  "id": "LINT-00341",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 56",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 4,
+  "offset": 21,
+  "evidence": "'ovog ovog' in čl. 56 st. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00341",
+  "found_in": "MH-2321"
+ },
+ {
+  "id": "LINT-00342",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 162",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 6,
+  "offset": 183,
+  "evidence": "'se se' in čl. 162 st. 6, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00342",
+  "found_in": "MH-2321"
  }
 ]

@@ -1,0 +1,195 @@
+@ fbih/zakon-o-stecaju brcko/zakon-o-stecaju
+194 | o | T | divide the freely available amount, or the amount from realising the property found later, by the distribution list and render account to the bankruptcy judge | after a later distribution is determined
+195..a | p | MC | demand satisfaction only from the means that remain in the estate after the distribution | the trustee learned of the claim; at a partial distribution, after the distribution list is submitted
+195..b | p | MC | demand satisfaction only from the means that remain in the estate after the distribution | the trustee learned of the claim; at the final distribution, after the hearing for it is closed
+195..c | p | MC | demand satisfaction only from the means that remain in the estate after the distribution | the trustee learned of the claim; at a later distribution, after the public announcement
+196.1 | o | J | close the bankruptcy procedure | it turns out after the opening that the estate does not suffice to cover the costs of the bankruptcy procedure
+196.2 | d | LAW | the bankruptcy procedure is not closed if a sufficient sum of money is advanced
+196.3 | d | LAW | čl. 60 and 102 apply to closing the bankruptcy procedure
+196.4 | o | ASM; COM; T | state their position on the proposal, also at the reporting hearing | before the decision closing the procedure; the creditors' committee acts if it is elected
+196.5 | o | T | satisfy the costs of the bankruptcy procedure before it is closed | there are cash means in the estate
+196.6 | d | LAW | there is no obligation to realise the objects of the estate after the bankruptcy procedure is closed
+197.1 | o | T | report to the court that the bankruptcy estate is insufficient | the costs of the procedure are satisfied and the estate does not suffice for its other due obligations
+197.2 | o | T | report to the court that the estate will foreseeably not suffice for its other existing obligations when they fall due
+197.3 | o | T | publish the report of insufficiency on {PUB} and call on the bankruptcy creditors and the creditors of other obligations of the estate to state their position on it
+197.4 | d | LAW | the trustee's obligation to realise and manage the estate remains after the report of insufficiency
+*198.1 | o | T | settle the obligations of the estate in this order: the costs of the bankruptcy procedure; the debts of the estate founded after the report of insufficiency that are not costs of the procedure; the other debts of the estate
+198.2.a | d | debts of the bankruptcy estate of st. 1 tač. b) | include obligations from a mutually binding contract whose fulfilment the trustee chose after reporting the insufficiency
+198.2.b | d | debts of the bankruptcy estate of st. 1 tač. b) | include obligations from a permanent contractual relation after the first date by which the trustee could terminate it following the report
+198.2.c | d | debts of the bankruptcy estate of st. 1 tač. b) | include obligations from a permanent contractual relation if the trustee demanded the counter-performance for the estate after the report
+199 | x | MC | enforce an obligation of the estate of čl. 198 st. 1 tač. c) | the bankruptcy trustee reported the insufficiency of the estate; the text names no actor
+F 200.1 | o | J | close the bankruptcy procedure as soon as the bankruptcy trustee has distributed the estate under čl. 198
+B 200.1 | o | J | close the bankruptcy procedure as soon as the bankruptcy trustee has distributed the estate under čl. 188 (as printed)
+200.2 | o | T | render a separate account to the bankruptcy judge for the work after the report of insufficiency
+200.3 | o | J | determine a later distribution, čl. 192 st. 3, 193 and 194 applying accordingly | objects belonging to the estate are found after the closing; at the proposal of the trustee or a creditor of the estate or ex officio
+201.1 | o | J | discontinue the bankruptcy procedure | at the proposal of the bankruptcy debtor; security is given that insolvency and threatening insolvency will not occur after the discontinuance; the text names no actor (passive)
+201.2 | o | C | accept the debtor's proposal of st. 1 | the reasons for opening of čl. 6 have ceased
+202.1 | o | J | discontinue the bankruptcy procedure | at the proposal of the bankruptcy debtor; after the time limit for lodging claims the debtor obtained the consent of all bankruptcy creditors who lodged claims; the text names no actor (passive)
+202.2 | c | C | decides whether the consent of the creditors whose claims are disputed and of the creditors with a right of separate satisfaction is needed, or adequate security
+203.1 | o | C | publish the proposal to discontinue the procedure on {PUB} and lay it out for inspection by all participants in the court's premises | the text names no actor (passive)
+203.2 | o | BD | attach the creditors' statements of consent | the discontinuance is that of čl. 202; the text names no actor (passive)
+203.3 | p | bankruptcy creditors (stečajni povjerioci) | object to the proposal to discontinue the procedure within eight days, in writing or orally on record | | deadline_days=8; deadline_from=publication of the proposal
+203.4 | o | J | decide on the discontinuance after hearing the proposer, the bankruptcy trustee, the creditors' committee if set up and, if there is an objection, the objecting creditor
+203.5 | o | T | settle the undisputed obligations of the estate and give security for the disputed ones | before the discontinuance
+204.1 | o | C | publish in {PUB} the decision closing the procedure under čl. 196 and 200 or discontinuing it under čl. 201 and 202, with the reasons | the text names no actor (passive)
+204.2 | o | C | inform the bankruptcy debtor, the bankruptcy trustee and the members of the creditors' committee in the same decision that the legal consequences begin within eight days | the text names no actor (passive) | period_days=8; period_from=publication in the official gazette
+204.3 | d | LAW | čl. 190 and 191 apply to the closing or discontinuance of the bankruptcy procedure
+204.4 | p | BD | dispose freely of the property that made up the bankruptcy estate | the bankruptcy procedure is discontinued
+204.5 | o | J | order the removal of the bankruptcy debtor from the register once the decision closing the procedure is final, or the removal of the note after a discontinuance
+F 205.1 | p | BC | appeal to the second-instance court within eight days | the court closes the bankruptcy procedure under čl. 196 and 200 or discontinues it under čl. 201 and 202 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+B 205.1 | p | BC | appeal to the Appellate Court within eight days | the court closes the bankruptcy procedure under čl. 196 and 200 or discontinues it under čl. 201 and 202 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+F 205.2.a | p | BD | appeal to the second-instance court within eight days | the court closes the bankruptcy procedure under čl. 196 and 200 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+B 205.2.a | p | BD | appeal to the Appellate Court within eight days | the court closes the bankruptcy procedure under čl. 196 and 200 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+F 205.2.b | p | BD | appeal to the second-instance court within eight days | the court rejects the proposal of čl. 201 and 202 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+B 205.2.b | p | BD | appeal to the Appellate Court within eight days | the court rejects the proposal of čl. 201 and 202 | deadline_days=8; deadline_from=publication of the decision in the official gazette
+206.1 | o | T | archive the documents after the bankruptcy procedure under the rules on archives | the text names no actor (passive)
+206.2 | d | LAW | the costs of archiving the bankruptcy debtor's documents fall on the bankruptcy estate, if there is one | | | Troškovi...ista postoji
+206.2 | o | members of the company (članovi društva) | take over the archive material and hand it over to the competent archive | there is no bankruptcy estate | | Ukoliko nema
+207.1 | p | persons entitled to submit the plan (čl. 208) | draw up a bankruptcy plan departing from the legal provisions on the realisation and distribution of the estate | after the opening of the bankruptcy procedure; the text names no actor (passive)
+207.2.a | p | bankruptcy plan (stečajni plan) | leave the bankruptcy debtor all or part of the property to continue its business
+207.2.b | p | bankruptcy plan (stečajni plan) | transfer all or part of the debtor's property to one or more existing persons or persons yet to be founded
+207.2.c | p | bankruptcy plan (stečajni plan) | merge the bankruptcy debtor into another person or with one or more persons
+207.2.č | p | bankruptcy plan (stečajni plan) | sell all or part of the debtor's property with or without the rights of separate satisfaction
+207.2.ć | p | bankruptcy plan (stečajni plan) | distribute all or part of the debtor's property among the creditors
+207.2.d | p | bankruptcy plan (stečajni plan) | convert claims into shares
+207.2.dž | p | bankruptcy plan (stečajni plan) | determine the way of satisfying the bankruptcy creditors
+207.2.đ | p | bankruptcy plan (stečajni plan) | satisfy or change the rights of separate satisfaction
+207.2.e | p | bankruptcy plan (stečajni plan) | reduce or postpone the payment of the debtor's obligations
+207.2.f | p | bankruptcy plan (stečajni plan) | convert the debtor's obligations into a loan
+207.2.g | p | bankruptcy plan (stečajni plan) | take over a guarantee or give other security for the fulfilment of the debtor's obligations
+207.2.h | p | bankruptcy plan (stečajni plan) | regulate the debtor's liability after the bankruptcy procedure ends
+207.2.i | p | bankruptcy plan (stečajni plan) | issue new shares and take other acts for the benefit of the bankruptcy debtor
+207.3 | p | bankruptcy plan (stečajni plan) | contain one or more of the measures of st. 2 and other measures
+208.1 | p | BD | submit the bankruptcy plan together with the proposal to open the bankruptcy procedure
+208.2 | p | BD | submit the bankruptcy plan also during the bankruptcy procedure | the debtor could not do so with the proposal to open; the creditors' assembly consents
+F 208.3 | p | T; individual bankruptcy debtor (stečajni dužnik pojedinac) | submit the bankruptcy plan to the court | after the opening of the bankruptcy procedure
+B 208.3 | p | T; BD | submit the bankruptcy plan to the court | after the opening of the bankruptcy procedure
+208.4 | d | LAW | a plan submitted to the court after the final hearing is not taken into account
+208.5 | o | T | submit the plan to the court within 60 days | the creditors' assembly ordered the trustee to draw it up | deadline_days=60; deadline_from=day of the creditors' assembly
+208.6 | p | C | extend the time limit for submitting the plan by another 30 days | under certain circumstances | extension_days=30
+F 208.7 | o | COM; individual debtor (dužnik pojedinac) | cooperate with the bankruptcy trustee as advisers in drawing up the plan | the creditors' committee is set up
+B 208.7 | o | COM; BD | cooperate with the bankruptcy trustee as advisers in drawing up the plan | the creditors' committee is set up
+209.1 | d | bankruptcy plan (stečajni plan) | is made up of a preparatory basis and a basis for implementation
+209.2 | o | submitter of the plan (podnosilac plana) | attach to the plan the documents named in čl. 219 and 220 | the text names no actor (passive)
+210.1 | o | submitter of the plan (podnosilac plana) | state in the preparatory basis the measures taken before the opening, or still to be taken, to create the grounds for the planned exercise of the participants' rights | the text names no actor (passive)
+210.2 | o | submitter of the plan (podnosilac plana) | include in the preparatory basis all other data on the grounds and consequences of the plan important for the creditors' decision and the court's confirmation | the text names no actor
+211.1 | d | basis for implementation (osnova za provođenje) | contains the provisions on how the legal position of the bankruptcy debtor and the other participants changes
+211.2.a | o | submitter of the plan (podnosilac plana) | include in the plan the way, time and amount to which secured and other creditors are to be paid or otherwise satisfied | the text names no actor
+211.2.b | o | submitter of the plan (podnosilac plana) | include in the plan the conversion of claims into the debtor's capital, new borrowing and the guarantees offered to each category of creditors and new investors | the text names no actor
+211.2.c | o | submitter of the plan (podnosilac plana) | include in the plan the way the creditors will be paid in full or protected from damage resulting from the plan | the text names no actor
+211.2.č | o | submitter of the plan (podnosilac plana) | include in the plan the degree to which the debtor's debt can be forgiven | the text names no actor
+211.2.ć | o | submitter of the plan (podnosilac plana) | include in the plan the form of compensation offered to all categories | the text names no actor
+211.2.d | o | submitter of the plan (podnosilac plana) | include in the plan the amount of the difference in distribution if the debtor were liquidated | the text names no actor
+211.2.dž | o | submitter of the plan (podnosilac plana) | include in the plan the financial forecasts and the measures to be taken for the debtor's company to become profitable | the text names no actor
+211.2.đ | o | submitter of the plan (podnosilac plana) | include in the plan the way of carrying out the reorganisation, especially the organisational, managerial, financial and technical measures and those reducing the number of employees | the text names no actor
+211.2.e | o | submitter of the plan (podnosilac plana) | include in the plan the source of financing and the financial plan for applying it, with the increase of the share capital and of the debt | the text names no actor
+211.2.f | o | submitter of the plan (podnosilac plana) | include in the plan other measures taken under this Law | the text names no actor
+212.1 | o | submitter of the plan (podnosilac plana) | sort the participants in the plan into groups when determining their rights | the text names no actor (passive)
+212.2.a | o | submitter of the plan (podnosilac plana) | form a separate group of the creditors with a right of separate satisfaction | the plan reaches into their rights
+212.2.b | o | submitter of the plan (podnosilac plana) | form a separate group of the bankruptcy creditors who are not of a lower payment rank
+212.2.c | o | submitter of the plan (podnosilac plana) | form a separate group of the bankruptcy creditors of the individual lower payment ranks | their claims do not end under čl. 215
+212.3 | p | submitter of the plan (podnosilac plana) | group creditors of the same legal position by the sameness of their economic interests | the text names no actor (passive)
+212.4 | o | submitter of the plan (podnosilac plana) | base the grouping by interests on valid reasons and state the criteria in the plan | the text names no actor (passive)
+212.5 | o | submitter of the plan (podnosilac plana) | form a separate group of the employees | they take part as bankruptcy creditors with claims that are not negligible; the text names no actor
+212.6 | p | submitter of the plan (podnosilac plana) | form separate groups of creditors with small claims | the text names no actor (passive)
+212.7 | x | submitter of the plan (podnosilac plana) | sort the bankruptcy creditors into separate groups | the effects of the plan would be equal toward all of them; the text names no actor (passive)
+213.1 | x | bankruptcy plan (stečajni plan) | reach into the right of creditors with a right of separate satisfaction to be satisfied from the objects of that right | as a rule; except for a justified reason for which the reorganisation plan could not be carried out, stated expressly in the plan
+213.2 | o | submitter of the plan (podnosilac plana) | state in the basis for implementation in what part the rights of creditors with a right of separate satisfaction are reduced, how long their satisfaction is postponed and which other provisions affect them | the plan provides otherwise than st. 1; the text names no actor (passive)
+214 | o | submitter of the plan (podnosilac plana) | state in the basis for implementation, for creditors who are not of lower payment ranks, in what part their claims are reduced, how long their satisfaction is postponed, how they are secured and which other provisions affect them | the text names no actor (passive)
+215.1 | d | LAW | the claims of bankruptcy creditors of lower payment ranks are taken to have ended with the acceptance of the plan | the plan does not provide otherwise
+215.2 | o | submitter of the plan (podnosilac plana) | state in the basis for implementation the data of čl. 214 for each group of creditors of lower payment ranks | the plan departs from st. 1; the text names no actor (passive)
+215.3 | x | bankruptcy plan (stečajni plan) | exclude or limit the debtor's liability for fines and equated obligations after the bankruptcy procedure ends
+216.1 | o | bankruptcy plan (stečajni plan) | secure the same rights to all participants of the same group
+216.2 | d | LAW | different treatment of participants of the same group is allowed only with the consent of all participants affected
+216.3 | o | submitter of the plan (podnosilac plana) | attach the statements of consent of those participants to the plan | participants of the same group are treated differently; the text names no actor
+216.4 | d | LAW | any agreement of the bankruptcy trustee, the debtor or others guaranteeing individual participants a benefit not provided by the plan, for their conduct in voting or in connection with the bankruptcy procedure, is void
+217.1 | d | LAW | the bankruptcy debtor is freed of the remaining obligations to the bankruptcy creditors by satisfying them under the basis for implementation | the plan does not provide otherwise
+217.2 | d | LAW | st. 1 applies to the personal liability of the members of the company | the bankruptcy debtor is a company with unlimited joint liability or a limited partnership
+218.1 | p | submitter of the plan (podnosilac plana) | enter the participants' declarations of intent in the basis for implementation | the plan is to create, change, transfer or end rights on the debtor's things and rights; the text names no actor (passive)
+218.2 | o | participants (učesnici) | give the declarations of intent to be entered in public records under the rules on entry in them | the text names no actor (passive)
+219.1 | o | submitter of the plan (podnosilac plana) | attach to the plan an overview of property listing, with their value, the parts of the property and the obligations to be fulfilled if the plan takes effect | the creditors are to be satisfied from the income of a company the bankruptcy debtor or a third person continues to run; the text names no actor (passive)
+219.2 | o | bankruptcy plan (stečajni plan) | show the expected expenses and income in the period in which the creditors are to be satisfied and the order of income and expenses that guarantees the company's ability to pay
+F 220.1 | o | submitter of the plan (podnosilac plana) | attach to the plan the debtor's statement of being ready to continue running the company on the basis of the plan | the plan provides that the individual debtor continues to run the company; the text names no actor (passive)
+B 220.1 | o | submitter of the plan (podnosilac plana) | attach to the plan the debtor's statement of being ready to continue running the company on the basis of the plan | the plan provides that the bankruptcy debtor continues to run the company; the text names no actor (passive)
+220.2 | o | submitter of the plan (podnosilac plana) | attach to the plan the statement of the personally liable members of the company | the bankruptcy debtor is a company with unlimited joint liability or a limited partnership; the text names no actor (passive)
+220.3 | o | submitter of the plan (podnosilac plana) | attach to the plan the statement of consent of each creditor concerned | the plan provides that some creditors receive shares in the debtor, become its members or acquire rights in the activity of an individual debtor; the text names no actor (passive)
+220.4 | o | submitter of the plan (podnosilac plana) | attach to the plan the statement of the third person | a third person took over obligations to the creditors for the case that the plan is approved; the text names no actor (passive)
+220.5 | o | submitter of the plan (podnosilac plana) | attach to the plan the decisions of the bodies of the legal persons taking part in the status changes | the plan provides for status changes of the bankruptcy debtor; the text names no actor (passive)
+221.1.a | o | C | reject the bankruptcy plan ex officio | the rules on the right to submit the plan and its content are not respected; the submitter cannot remove the defects or does not do so within the reasonable time limit set by the court
+221.1.b | o | C | reject the bankruptcy plan ex officio | the plan is not in accordance with other rules
+221.1.c | o | C | reject the bankruptcy plan ex officio | the rights the participants would acquire under the basis for implementation of a plan submitted by the bankruptcy debtor obviously cannot be realised
+221.2 | o | C | reject the debtor's new bankruptcy plan | the debtor already submitted a plan that the creditors refused, the court did not confirm or the debtor withdrew after the hearing on it was publicly scheduled; the bankruptcy trustee demands the rejection with the consent of the creditors' committee, if set up
+F 221.3 | p | submitter of the plan (podnosilac plana) | appeal to the second-instance court within eight days against the decision rejecting the plan | | deadline_days=8; deadline_from=delivery of the decision
+B 221.3 | p | submitter of the plan (podnosilac plana) | appeal to the Appellate Court within eight days against the decision rejecting the plan | | deadline_days=8; deadline_from=delivery of the decision
+222..a | o | C | ask the creditors' committee to state its position on the plan within 15 days | the plan is not rejected; the committee is set up | deadline_days=15; deadline_from=delivery
+F 222..b | o | C | ask the individual debtor to state a position on the plan within 15 days | the plan is not rejected; the bankruptcy trustee submitted it | deadline_days=15; deadline_from=delivery
+B 222..b | o | C | ask the bankruptcy debtor to state a position on the plan within 15 days | the plan is not rejected; the bankruptcy trustee submitted it | deadline_days=15; deadline_from=delivery
+222..c | o | C | ask the bankruptcy trustee to state a position on the plan within 15 days | the plan is not rejected; the bankruptcy debtor submitted it | deadline_days=15; deadline_from=delivery
+223.1 | p | C | stop the realisation and distribution of the estate | at the proposal of the bankruptcy debtor or trustee; continuing would endanger carrying out the submitted plan
+223.2 | x | C | order the stop, or maintain it once ordered | the stop could cause considerable damage to the estate, or the bankruptcy trustee, with the consent of the creditors' committee or assembly, demands the continuation of the realisation and distribution
+224.1 | o | C | lay out the plan with all attachments and statements received in the court's registry for inspection by the participants | the text names no actor (passive)
+224.2 | o | C | deliver the plan with the attachments to the stock exchange on which the shares are traded, in writing or electronically, on the next day at the latest | the plan concerns a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=laying out in the court's registry
+225.1 | o | C | schedule the hearing for discussing and voting on the plan and on the voting right of the bankruptcy creditors
+225.2 | o | C | hold the hearing within 30 days | the text names no actor | deadline_days=30; deadline_from=adoption of the decision determining the hearing
+F 225.3 | o | C | publish the hearing on {PUB} and in one high-circulation newspaper distributed in the whole Federation, stating that the plan and the positions on it can be inspected in the court's registry and at the debtor's seat | the text names no actor (passive)
+B 225.3 | o | C | publish the hearing on {PUB}, stating that the plan and the positions on it can be inspected in the court's registry | the text names no actor (passive)
+F 225.4 | o | C | summon to the hearing, in the way of st. 3, the bankruptcy creditors who lodged claims and the creditors with a right of separate satisfaction, and the bankruptcy trustee in person
+B 225.4 | o | C | summon to the hearing, in the way of st. 3, the bankruptcy creditors who lodged claims, the creditors with a right of separate satisfaction and the representative of the bankruptcy debtor, and the bankruptcy trustee in person | the text names no actor (passive)
+226.1 | x | C | hold the hearing for discussing and voting on the plan before the examination hearing | the text names no actor
+226.2 | p | C | join the hearings of st. 1 | the text names no actor (passive)
+227.1 | d | LAW | the provisions of this Law on establishing the voting right of bankruptcy creditors apply to voting on the plan
+227.2 | p | SC | vote as bankruptcy creditors | only if they give up their right to separate satisfaction or are not separately satisfied
+227.3 | d | LAW | creditors whose claims the plan does not affect have no voting right
+228.1 | o | C | discuss at the hearing the voting right of the creditors with a right of separate satisfaction individually | the plan also regulates their legal position; the text names no actor (passive)
+228.2 | p | SC | vote | neither the bankruptcy trustee nor a creditor with a right of separate satisfaction nor a bankruptcy creditor disputed their right
+228.3 | d | LAW | the provisions of this Law on establishing the voting right of bankruptcy creditors apply to holders of disputed or undue rights and rights under a suspensive condition
+228.4 | d | LAW | creditors with a right of separate satisfaction whose legal position the plan does not affect have no voting right
+229 | o | J | establish at the hearing on the plan the list of creditors and their voting rights
+230.1 | p | submitter of the plan (podnosilac plana) | change the content of individual provisions of the plan on the basis of the discussion at the hearing
+230.2 | p | creditors with a voting right (povjerioci s pravom glasa) | vote on the changed plan at the same hearing | the text names no actor (passive)
+231.1 | p | C | determine a separate hearing for voting on the plan, at most 30 days after the hearing for discussion | | period_days_max=30
+231.2 | o | C | summon to the voting hearing all creditors with a voting right and the bankruptcy trustee in the way of čl. 225 st. 3 | the text names no actor (passive)
+231.3 | o | C | point out the change specially | the plan is changed; the text names no actor
+232.1 | p | CRS | vote in writing | a separate voting hearing is determined
+232.2 | o | C | publish on {PUB} the list of creditors with a voting right, warning that a written vote counts only if the court receives it at least three days before the voting hearing | after the hearing for discussing the plan | deadline_days_before=3; deadline_from=voting hearing
+233 | o | group of creditors with a voting right (grupa povjerilaca) | vote on the plan separately
+234.1 | d | LAW | the creditors are taken to have accepted the plan | in every group the majority of the creditors present, with those who voted in writing, voted for it; the sum of the claims of those voting for exceeds that of those voting against
+234.2 | d | LAW | creditors with a common right, or whose rights were a single right until the reason for bankruptcy arose, count as one creditor in voting, and holders of rights of separate satisfaction or usufruct are treated accordingly
+234.3 | d | LAW | the creditors are taken to have accepted the plan | it does not reach into the rights of creditors with a right of separate satisfaction and the bankruptcy creditors are not sorted into groups; the majority of the creditors who voted voted for it; the sum of the claims for exceeds the sum against
+*235.1 | d | LAW | a group is taken to have accepted the plan also without the needed majority | the plan does not put the creditors of the group in a worse position than without it; they take an adequate part in the economic benefits of the plan; the majority of the groups accepted the plan with the needed majority
+235.2.a | d | adequate participation in the economic benefits (primjereno učestvovanje) | exists if under the plan no other creditor would receive a benefit exceeding the full amount of the creditor's claim
+235.2.b | d | adequate participation in the economic benefits (primjereno učestvovanje) | exists if no benefit would go to a creditor who without the plan would rank after the creditors of the group, to the bankruptcy debtor or to a person holding a share in the plan
+235.2.c | d | adequate participation in the economic benefits (primjereno učestvovanje) | exists if no creditor who without the plan would have the same payment rank as the creditors of the group is put in a better position than they
+236.1 | d | LAW | groups claiming interest running after the opening or the costs of their participation in the bankruptcy procedure are taken to have accepted the plan | the plan frees the bankruptcy debtor of obligations, or the debtor is taken to be freed under čl. 215; under the plan even the main claims will not be settled in full
+236.2 | d | LAW | groups one payment rank after the debtor's obligations from fines and similar obligations are taken to have accepted the plan | the plan puts no creditor in a better position than the others of the group
+236.3 | d | LAW | a group of creditors is taken to have accepted the plan | no creditor of the group takes part in the vote
+F 237.1 | d | LAW | the individual bankruptcy debtor is taken to have consented to the plan | the debtor does not object to it at the latest at the voting hearing, in writing or orally on record
+B 237.1 | d | LAW | the bankruptcy debtor is taken to have consented to the plan | the debtor does not object to it at the latest at the voting hearing, in writing or orally on record
+237.2 | x | C | take the objection of st. 1 into account | the plan does not put the debtor in a harder position than without it; no creditor receives an economic benefit exceeding the full amount of the claim
+F 238.1 | o | J | decide on the confirmation of the plan | after the creditors accepted it and the individual bankruptcy debtor consented to it
+B 238.1 | o | J | decide on the confirmation of the plan | after the creditors accepted it and the bankruptcy debtor consented to it
+238.2 | o | C | hear the bankruptcy trustee, the creditors' committee, if set up, and the individual bankruptcy debtor | before the decision of st. 1
+238.3 | o | J | include in the decision confirming the plan the basis for implementation accepted by the creditors | the text names no actor
+239.1 | d | LAW | the plan may be confirmed only if the conditions are fulfilled | the plan provides that certain acts be carried out or other measures realised before the confirmation
+239.2 | o | C | refuse the confirmation ex officio | the conditions are not fulfilled even after the reasonable time limit the court determined
+240..a | o | C | refuse ex officio to confirm the plan | in drawing it up the rules on its content, treatment, attachments, acceptance by creditors and the consent of the individual debtor were considerably breached; the defects cannot be removed
+240..b | o | C | refuse ex officio to confirm the plan | its acceptance was achieved in a way not allowed, by favouring individual creditors
+241.1 | o | C | refuse to confirm the plan | at the proposal of a creditor who objected to the plan at the latest at the voting hearing, in writing or orally on record; the plan puts the creditor in a worse position than without it
+241.2 | d | LAW | the proposal of st. 1 is allowed only if the creditor makes it probable that the plan puts the creditor in a worse position
+242.1 | o | C | announce the decision confirming the plan or refusing the confirmation at the voting hearing or at a separate hearing within 15 days | the text names no actor (passive) | deadline_days=15; deadline_from=voting hearing
+242.2 | o | C | publish the plan or a summary of its essential content on {PUB} | the court confirms the plan; the text names no actor (passive) | | Ako sud potvrdi...tabli suda
+F 242.2 | o | C | deliver the decision confirming the plan to the court register and other registers once it is final | the text names no actor (passive) | | Rješenje o potvrdi
+B 242.2 | o | C | deliver the final decision confirming the plan to the court register and other registers | the text names no actor (passive) | | Pravosnažno rješenje
+242.3 | o | C | deliver the decision of st. 1 to the stock exchange on which the shares are traded, in writing or electronically, on the next day at the latest | it concerns a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=adoption of the decision or its finality
+F 243 | p | CRS; individual bankruptcy debtor (stečajni dužnik pojedinac) | appeal to the second-instance court within eight days against the decision confirming the plan or refusing the confirmation | | deadline_days=8; deadline_from=publication of the decision
+B 243 | p | CRS; BD | appeal to the Appellate Court within eight days against the decision confirming the plan or refusing the confirmation | | deadline_days=8; deadline_from=publication of the decision
+244.1 | d | LAW | the decision confirming the plan takes effect toward all participants from the day it is final
+244.2 | d | LAW | the participants' declarations of intent are taken to be given in the prescribed form in the decision | the plan provides for creating, changing, transferring or ending rights on parts of the property or for transferring shares in a limited liability company
+244.3 | d | LAW | st. 2 applies if the decision confirming the plan covers the statements on taking over obligations on which those changes are based
+244.4 | d | LAW | st. 2 and 3 apply also to creditors who did not lodge their claims and to participants who objected to the plan
+244.5 | d | LAW | the decision confirming the plan does not affect the creditors' rights against co-debtors and guarantors, or their rights on property outside the estate or from a pre-notation on objects
+244.6 | d | LAW | the decision frees the bankruptcy debtor of obligations to co-debtors, guarantors and others entitled to recourse in the same way as to the creditors
+244.7 | d | LAW | a creditor satisfied to a greater extent than under the plan has no obligation to return what was received
+245.1 | d | LAW | the postponement or release ceases to be valid toward the creditor to whom the bankruptcy debtor is considerably late in fulfilling the accepted plan | the decision confirming the plan postponed the satisfaction of the bankruptcy creditors' claims or partly freed the debtor
+245.2 | d | considerable delay in fulfilling the plan (znatno zakašnjenje) | is that the bankruptcy debtor did not pay a due obligation although the creditor warned the debtor in writing and set an additional time limit of at least 15 days from the delivery of the warning | | additional_days_min=15
+245.3 | d | LAW | the postponement and release cease to be valid toward all bankruptcy creditors | a new bankruptcy procedure is opened over the debtor's property before the plan is fully fulfilled

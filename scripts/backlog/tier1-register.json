@@ -1325,6 +1325,9 @@
    "gap": "company",
    "gazette": "53/21, 19/25",
    "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ],
    "note": "53/21 replaced 29/03, 32/04, 42/06, 52/18; the 19/25 act is found by its title in the act list and is to be read at ingest.",
    "duplicates": [
     "23/98",
@@ -1339,7 +1342,10 @@
    "title": "Zakon o likvidacionom postupku",
    "gap": "company",
    "gazette": "29/03",
-   "batch": "insolvency-fbih-brcko"
+   "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ]
   },
   {
    "jurisdictions": [
@@ -1515,7 +1521,7 @@
    "topic": "courts",
    "title": "Zakon o Ustavnom sudu Republike Srpske",
    "gap": "constitutions",
-   "gazette": "104/11 and what amends it",
+   "gazette": "104/11, 92/12 (correction)",
    "batch": "courts-rs-brcko",
    "duplicates": [
     "54/05 (consolidated earlier law)",
@@ -1744,6 +1750,7 @@
    ],
    "topic": "courts",
    "title": "Zakon o sudovima Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-sudovima-brcko-distrikta-bih",
    "gap": "courts",
    "gazette": "18/20 (consolidated)",
    "batch": "courts-rs-brcko"
@@ -1753,11 +1760,11 @@
     "brcko"
    ],
    "topic": "courts",
-   "title": "Zakon o postupku ocjene usklađenosti pravnih akata",
+   "title": "Zakon o postupku ocjene usklađenosti pravnih akata Brčko Distrikta BiH",
+   "dir": "brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih",
    "gap": "courts",
    "gazette": "20/10",
-   "batch": "courts-rs-brcko",
-   "note": "Exact title to be read at ingest."
+   "batch": "courts-rs-brcko"
   },
   {
    "jurisdictions": [
@@ -1768,6 +1775,9 @@
    "gap": "company",
    "gazette": "18/25 (consolidated)",
    "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ],
    "duplicates": [
     "16/19, 29/20, 16/22, 13/25: in the consolidated text"
    ]
@@ -1780,7 +1790,10 @@
    "title": "Zakon o likvidacionom postupku",
    "gap": "company",
    "gazette": "16/19",
-   "batch": "insolvency-fbih-brcko"
+   "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ]
   },
   {
    "jurisdictions": [
