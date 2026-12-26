@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3370",
+  "title": "Accused found to have acted while insane but well again at the time of judgment: six months of compulsory placement in a health institution (FBiH Zakon o krivičnom postupku čl. 410 st. 3) vs detention only of persons who are mentally ill (European Convention čl. 5 st. 1 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 410 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako sud nakon provedene glavne rasprave utvrdi da je optuženi počinio protivpravno djelo u stanju neuračunljivosti donijet će presudu kojom se utvrđuje da je optuženi učinio protivpravno djelo u stanju neuračunljivosti i posebnim rješenjem će mu se privremeno odrediti prisilni smještaj u zdravstvenoj ustanovi u trajanju od šest mjeseci."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima i u skladu sa zakonom propisanim postupkom:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "zakonitog lišenja slobode osoba da bi se spriječilo širenje neke zarazne bolesti, pritvaranja mentalno oboljelih osoba, alkoholičara ili narkomana ili skitnica;"
+    }
+  ],
+  "explanation": "Who: an accused person who acted while insane (neuračunljivost). Witness: the act was done in a passing mental disorder, which čl. 36 st. 1 of the Krivični zakon FBiH counts as insanity too ('privremene duševne poremećenosti'); by the end of the trial the person is well. Čl. 410 st. 3 tells the court to order compulsory placement for six months; the only condition it states is the state of mind at the time of the act. The Convention allows detention of 'mentalno oboljele osobe'. A person who is well is not one, and after a finding of insanity there is no conviction on which point a could rest (Court's Guide on Article 5, 28 February 2025, § 66, citing Luberti v. Italy). So the court must order the placement and may not. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2); that decides which rule a court applies, but the law still commands the opposite (docs/method/conflicts.md). The treaty text in the corpus is an unofficial translation; the cited words were compared with the Court's English text. The disorder must be shown at the date of the measure that takes the liberty away (Guide, § 126) and must persist (Winterwerp v. the Netherlands, 24 October 1979, § 39, as quoted in Tokić and Others v. Bosnia and Herzegovina, 12455/04 and others, 8 July 2008, § 64). Doubts to decide before a proof. (1) St. 1 lets the prosecutor propose the placement only when 'postoje zakonom određeni uvjeti' for compulsory placement of a person with serious mental disturbances; that law is not in the corpus. A court may carry those conditions into st. 3 and ask for them again at judgment. St. 3 does not say so, and the proposal is made with the indictment, before the change. (2) The prosecutor may withdraw only when the evidence points to sanity at the time of the act (st. 5), not when the person has recovered; whether they may still drop the proposal is open. (3) An appeal is allowed (15 days), and a later court decides on further placement (st. 4); neither removes the duty at the time of judgment. (4) Where the illness lasts, both rules are met. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
+  "found_in": "MH-2084",
+  "found_at": "2026-12-26"
+}

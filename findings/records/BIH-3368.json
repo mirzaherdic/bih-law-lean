@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3368",
+  "title": "Person unlawfully detained after their own improper conduct led to the detention: no compensation (FBiH Zakon o krivičnom postupku čl. 439 st. 3) vs every victim of an unlawful detention has a right to it (European Convention čl. 5 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 439 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Naknada štete ne pripada osobi koja je svojim nedopuštenim postupcima prouzrokovala lišenje slobode."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 439 st. 1 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "osobi koja je usljed pogreške ili nezakonitog rada organa neosnovano lišena slobode ili je zadržana duže u pritvoru ili ustanovi za izdržavanje kazne ili mjere"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 5",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Svako ko je bio žrtva hapšenja ili lišavanja slobode protivno odredbama ovog člana ima pravo na obeštećenje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Međunarodni pakt o građanskim i političkim pravima",
+      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+      "article": "čl. 9 st. 5",
+      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+      "quote": "Svako lice koje je žrtva hapšenja ili pritvora ima pravo na naknadu štete."
+    }
+  ],
+  "explanation": "Who: a person detained contrary to čl. 5 of the Convention, who gave cause for the detention by improper conduct. Witness: an accused person pressed a witness, and the court ordered detention without the reasonable suspicion or without the procedure that the law requires. The detention is unlawful, so čl. 5 st. 5 gives a right to compensation, with no exception for the victim's conduct. The Zakon o krivičnom postupku names such a person in čl. 439 st. 1 tač. c, and st. 3 takes the right away because their conduct caused the detention: the Federation must pay and must refuse to pay. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2); that decides which rule a court applies, but the law still commands the opposite (docs/method/conflicts.md). The treaty text in the corpus is an unofficial translation; the cited words were compared with the Court's English text. English text: 'Everyone who has been the victim of arrest or detention in contravention of the provisions of this Article shall have an enforceable right to compensation.' The Court calls it a direct and enforceable right before the national courts, conditional on a breach of another paragraph (its Guide on Article 5, 28 February 2025, §§ 306, 310). The Covenant, whose translation leaves out 'unlawful', adds the same. Doubts to decide before a proof. (1) Čl. 439 st. 3 may be read as meaning only conduct that caused the unlawfulness, or only the lawful but unfounded detention of st. 1 tač. a; its first sentence has no such limit, while the second names tač. a expressly. (2) Causation: one may say that the authority's error, not the conduct, caused an unlawful detention; then st. 3 never meets tač. c. (3) A suit under the general law of obligations or directly on the Convention may stay open; it does not remove the refusal here. (4) Where the detention is lawful and the proceedings end without a conviction, čl. 5 st. 5 gives nothing and st. 3 is free to refuse. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
+  "found_in": "MH-2084",
+  "found_at": "2026-12-26"
+}

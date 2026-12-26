@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3369",
+  "title": "Holding people found at a crime scene for up to six hours so that they give statements (FBiH Zakon o krivičnom postupku čl. 235 st. 1) vs the closed list of grounds for depriving a person of liberty (European Convention čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 235 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ovlaštena službena osoba ima pravo da osobe zatečene na mjestu učinjenja krivičnog djela zadrži radi prikupljanja izjava ako te osobe mogu dati obavještenja važna za krivični postupak i o tome je dužna obavjestiti tužitelja. Zadržavanje tih osoba na mjestu učinjenja krivičnog djela ne može trajati duže od šest sati."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 234 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Osoba ne mora dati nikakvu izjavu ni odgovarati na pitanja koja joj ovlaštena službena osoba postavlja, osim davanja osobnih podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima i u skladu sa zakonom propisanim postupkom:"
+    }
+  ],
+  "explanation": "Who: police officers at the scene of a crime. Witness: a passer-by who is not suspected of anything, has given their name and does not want to make a statement is kept at the scene for five hours. Čl. 235 st. 1 gives the officer the right to hold them; the Convention forbids any deprivation of liberty outside its list a to f. None fits: there is no court order or conviction, no suspicion (c), and no obligation to be enforced (b), because čl. 234 st. 2 frees everyone from giving a statement, except personal data. The list is closed ('No one shall be deprived of his liberty save in the following cases'). Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2); that decides which rule a court applies, but the law still commands the opposite (docs/method/conflicts.md). The treaty text in the corpus is an unofficial translation; the cited words were compared with the Court's English text. Doubts to decide before a proof. (1) Is holding at the scene a deprivation of liberty or only a restriction of movement (Protocol 4 čl. 2)? It depends on the case. A short time does not exclude it (Court's Guide on Article 5, 28 February 2025, § 12, citing Rantsev, Iskandarov, Zelčs), and the finding is meant for a case where the person is not free to leave. (2) Point b: one may say that staying at the scene is itself the obligation. The Guide asks for an unfulfilled, specific obligation, and detention to secure its fulfilment (§§ 73, 75); a duty that consists only in being held would empty the list. (3) The officer 'ima pravo', so an officer who uses it only for suspects or for identity checks breaks neither rule: this is a permission against a prohibition. (4) A witness must testify before the prosecutor or the court; that duty is not owed to the police at the scene. The Covenant (čl. 9 st. 1) forbids only arbitrary arrest and leaves the grounds to the law, so it is not relied on. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
+  "found_in": "MH-2084",
+  "found_at": "2026-12-26"
+}
