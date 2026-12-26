@@ -198,6 +198,8 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
   entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of
   one body'. The law has no rule on mitigation: čl. 8 st. 2 leaves that to the entity or Brčko law of the court, so choose the witness as under čl. 19 above.
+- **The indirect tax procedure law** (89/05; MH-2200, MH-2230): čl. 109 st. 2 has a fine imposed for each of several misdemeanours, also by one act; čl. 103 st. 3 (the gravest rule only) is read as the case of one misdemeanour
+  that several rules describe. An inference: only so do both keep a use. No conflict between them, nor of čl. 103 st. 3 with čl. 21 of the state law (BIH-3237, 3206, rejected).
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 

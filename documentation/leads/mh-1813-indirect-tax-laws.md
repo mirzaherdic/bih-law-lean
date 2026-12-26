@@ -20,7 +20,7 @@ Read whole:
 |---|---|
 | BIH-3209, 3210 | ZPIO čl. 46: security measures with a missing or reversed condition (inverted_rule) |
 | BIH-3211 | ZPIO čl. 116, 117: a base of exactly 1.000 KM (gap) |
-| BIH-3237 | ZPIO čl. 103 st. 3 with 109 st. 2: one sanction or a fine for each misdemeanour (seen in MH-1809) |
+| BIH-3237 | ZPIO čl. 103 st. 3 with 109 st. 2: one sanction or a fine for each misdemeanour (seen in MH-1809); rejected in MH-2230 (one misdemeanour described twice, against several) |
 | BIH-3212, 3213 | ZPDV čl. 5, 9, 20: private use of business assets and services, and the base (proved once, MH-2212; 3213 rests on a price above market value) |
 | BIH-3214 | Registration rulebook čl. 43: the old threshold of 50.000 KM |
 | BIH-3215, 3216, 3230 | VAT refunds with a condition the law does not have: visitors, foreign businesses, first home |

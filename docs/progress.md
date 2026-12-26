@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2230 · BIH-3237 rejected: ZPIO čl. 109 st. 2 (a fine for each of several misdemeanours) and čl. 103 st. 3 (one misdemeanour under several rules) do not meet; the literal reading proved as a control
 - 2026-12-26 · MH-2237 · Candidate search of the state customs policy law (58/15) within itself and against the customs misdemeanours, procedure and indirect tax laws: 3 candidates (BIH-3420 to 3422)
 - 2026-12-26 · MH-2262 · Kanton 10 Constitution, judges and court presidents: BIH-3256 (selection), BIH-3257 (dismissal), BIH-3258 (presidents), BIH-3259 (pay) proved once on the models of BIH-1814 to 1817; cross-check MH-2408
 - 2026-12-26 · MH-2260 · Kanton 10, within its own order: BIH-3252 (mayor, Constitution čl. 62 c vs 67; scope now amendment), 3268 (mayor, local self-government law), 3269 (councillors' term), 3270 (budget law in force before publication) proved once, with BIH-2510 (the same čl. 45 vs the FBiH Constitution)
