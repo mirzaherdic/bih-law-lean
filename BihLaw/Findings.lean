@@ -3395,10 +3395,13 @@ import BihLaw.Findings.Bih3214
 import BihLaw.Findings.Bih3215
 import BihLaw.Findings.Bih3216
 import BihLaw.Findings.Bih3217
+import BihLaw.Findings.Bih3217CrossCheck
 import BihLaw.Findings.Bih3218
 import BihLaw.Findings.Bih3219
+import BihLaw.Findings.Bih3219CrossCheck
 import BihLaw.Findings.Bih3220
 import BihLaw.Findings.Bih3221
+import BihLaw.Findings.Bih3221CrossCheck
 import BihLaw.Findings.Bih3222
 import BihLaw.Findings.Bih3224
 import BihLaw.Findings.Bih3225
