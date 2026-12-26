@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1781 · Cross-check of BIH-2009, BIH-2010, BIH-2011 (FBiH rulebook 34/21 on safety work vs the law on safety at work): all three certified, BIH-2009 and BIH-2010 on an open term
 - 2026-12-26 · MH-1777 · Cross-check of BIH-1997 (council's vs mayor's consent to borrowing), BIH-1999 (notice 30 days before the due date) and BIH-2005 (risk premium at exactly 10 or 15 years): all three certified
 - 2026-12-26 · MH-1774 · RS rulebooks 86/14 on evidence for naturalisation and on citizenship records searched within themselves and against the RS law, the state law and the three state rulebooks 7/14: 11 candidates (BIH-3145 to BIH-3155), all from the evidence rulebook; the records rulebook gave none
 - 2026-12-26 · MH-1776 · Certify (MH-1090 batch 2): BIH-2002 (commission returned when no guarantee is issued), BIH-2003 (a canton's fee for guarantee requests), BIH-2004 (cantonal and city enterprises as debtors of the Federation), BIH-2008 (loans of the Zenica Institute, if in the general government sector) proved; BIH-2001 rejected (čl. 39 st. 6 of the debt law makes the minister's criteria a condition); cross-check MH-2173
