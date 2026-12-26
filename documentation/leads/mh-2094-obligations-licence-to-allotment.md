@@ -15,6 +15,8 @@ Rule for the pairs with the general part (corpus/notes/fbih--obligations.md): th
 | BIH-3389 | Unjustified change during the journey: full refund (879 st. 4) / traveller bears the services provided (879 st. 5) | st. 5 as the rule for all changes under way |
 | BIH-3390 | Allotment prices: six months' notice (893 st. 1) / new prices a month after delivery (893 st. 2) | two steps, or st. 2 only for the exchange rate |
 
+Decided in MH-2381: BIH-3388 and 3389 proved once; BIH-3386, 3387 and 3390 rejected (`rejected_reason` of each).
+
 ## Leads the issue named
 
 | Lead | Result |

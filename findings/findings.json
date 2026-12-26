@@ -179060,7 +179060,7 @@
     "title": "Licence of no set duration, sublicence without permission in the first year: the licensor may terminate without a notice period (FBiH Zakon o obligacionim odnosima čl. 706) vs may not terminate during the first year (čl. 710 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -179091,16 +179091,21 @@
         "quote": "Ugovor o licenci čije trajanje nije određeno prestaje otkazom koji svaka strana može dati drugoj, poštujući određeni otkazni rok."
       }
     ],
-    "explanation": "Who is affected: licensors and licensees. Situation: a contract of licence of no set duration, with no notice period in it, is four months old; the licensee gives a sublicence without the permission the contract requires, and the licensor wants to end the contract. Čl. 706 lets it terminate without a notice period; čl. 710 st. 2 says that the licensor may not terminate during the first year. Both use the same word ('otkazati ugovor'). The conditions cross: čl. 706 also covers later years and contracts of a set duration, čl. 710 st. 2 every reason for the termination, so neither is the special rule. The search over the schedule scripts/discovery/schedules/fbih-zoo-706.json finds the same point. NOT in conflict: contracts of a set duration, contracts with an agreed notice period (as the sentence is built), later years, and the licensee's bankruptcy (čl. 711 st. 3 has 'raskinuti'). Doubts: (1) čl. 706 may be a termination for breach, which the ban on ordinary notice does not reach: čl. 710 speaks of notice with a period, and the ban hangs on the sentence about the length of that period; the act does not say so. (2) A ban on using a power of the same act can be a limit on it (docs/method/conflicts.md): here its second condition is missing, because čl. 710 st. 1 allows notice without any ground, so the ban has a use beside čl. 706. (3) Rescission for non-performance (čl. 124 to 132) may stay open to the licensor, with other conditions. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 706, 710 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Rejected (MH-2381), see the reason. Who is affected: licensors and licensees. Situation: a contract of licence of no set duration, with no notice period in it, is four months old; the licensee gives a sublicence without the permission the contract requires, and the licensor wants to end the contract. Čl. 706 lets it terminate without a notice period; čl. 710 st. 2 says that the licensor may not terminate during the first year. The ban belongs to the sentence on the length of the notice period, and the termination of čl. 706 has no such period. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 706, 710 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2094",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3386",
+      "theorem": "BihLaw.Findings.Bih3386.not_genuine"
+    },
+    "rejected_reason": "The ban does not reach the termination of čl. 706, proved in Lean (MH-2381): BihLaw.Findings.Bih3386.not_genuine; both rules can be honoured at once (both_honoured). Čl. 710 st. 1 deals with the ordinary notice that needs no reason and runs with a notice period ('poštujući određeni otkazni rok'); st. 2 fixes the length of that period and adds the ban as a rider to the same sentence ('iznosi šest meseci, s tim što …'), only where no period was agreed. Čl. 706 is another termination: for a breach, 'bez otkaznog roka', so it has no period whose length st. 2 could fix. The act keeps the two apart elsewhere: in the lease, termination for a breach (čl. 582, 'bez davanja otkaznog roka', and čl. 588 for an unpermitted sublease) stands beside the ordinary notice of čl. 597, whose st. 2 has a rider of the same build ('s tim da otkaz ne može biti dat u nevreme'); in the agency contract, čl. 811 st. 2 speaks of 'otkaz sa redovnim otkaznim rokom'. This is an inference from the structure of the act, not an express clause: čl. 710 st. 2 says 'ne može otkazati ugovor' without a limit, the words of čl. 706. If it meant every termination by the licensor, the two would collide (conflict_if_every_termination). It does not rest on the rule for a ban on using a power of the same act (docs/method/conflicts.md), whose second condition is missing here."
   },
   {
     "id": "BIH-3387",
     "title": "Timely withdrawal of the traveller for an unavoidable cause or with a replacement: the organiser may claim only administrative costs (FBiH Zakon o obligacionim odnosima čl. 877 st. 2) vs has a right to the costs incurred (čl. 877 st. 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -179122,9 +179127,22 @@
         "quote": "Ako putnik pre početka putovanja odustane od ugovra u razumnom roku koji se određuje s obzirom na vrstu aranžmana (blagovremeni odustanak), organizator putovanja ima pravo samo na naknadu administrativnih troškova."
       }
     ],
-    "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller falls ill and withdraws long before the journey, within the reasonable time of st. 2; the organiser has already paid a fee it cannot get back. St. 2 gives the organiser 'only' administrative costs for a timely withdrawal, st. 4 a right to the costs incurred where the cause could not be avoided or a replacement was found. The conditions cross (st. 2: every cause, only a timely withdrawal; st. 4: every time, only these causes), and st. 4 names no time. Applied by its words, st. 4 leaves the traveller with a good cause worse off than the one with none. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a late withdrawal, where st. 4 is read as an exception to st. 3, and any case in which the only costs are administrative. Doubts: (1) st. 4 is meant to favour the traveller, and its 'samo' may only lower the sums of st. 3 and 5, leaving st. 2 for every timely withdrawal; then nothing collides, but the text does not say so. (2) 'Učinjeni troškovi' may mean the same as 'administrativni troškovi' for a withdrawal so early; two terms in one article speak against it. (3) Both paragraphs say 'samo': if st. 4 is only a ceiling and gives no right of its own, the lower ceiling honours both. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Rejected (MH-2381), see the reason. Who is affected: travellers and travel organisers. Situation: a traveller falls ill and withdraws long before the journey, within the reasonable time of st. 2; the organiser has already paid a fee it cannot get back. St. 2 gives the organiser 'only' administrative costs for a timely withdrawal, st. 4 a right to the costs incurred where the cause could not be avoided or a replacement was found. St. 4 only lowers what the organiser could otherwise claim, and here st. 2 already leaves it less. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2094",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3387",
+      "theorem": "BihLaw.Findings.Bih3387.not_genuine"
+    },
+    "open_terms": [
+      {
+        "term": "u razumnom roku koji se određuje s obzirom na vrstu aranžmana",
+        "article": "čl. 877 st. 2",
+        "decided_by": "the court deciding the dispute between the organiser and the traveller",
+        "why": "the law gives no number of days"
+      }
+    ],
+    "rejected_reason": "St. 4 leaves st. 2 as it is, proved in Lean (MH-2381): BihLaw.Findings.Bih3387.not_genuine. St. 4 says that the organiser has a right 'samo' to the costs incurred: it lowers what the organiser could claim without it, the percentage of st. 3 and the full price of st. 5. After a timely withdrawal st. 2 leaves only administrative costs, so there is nothing to lower. St. 4 keeps its own cases, such as the same illness when the withdrawal is late (late_withdrawal). The other reading, a right of its own to the costs in every case of st. 4, would have the traveller with a good cause or a replacement owe more than one who withdraws in time without any; only then do the two collide (conflict_if_own_right, if the court finds the time reasonable). If both paragraphs only set ceilings, nothing collides either (no_collision_if_ceilings). This is an inference from 'samo' and from the order of the article, not an express clause. Whether 'učinjeni troškovi' and 'administrativni troškovi' mean the same need not be decided."
   },
   {
     "id": "BIH-3388",
@@ -179153,9 +179171,13 @@
         "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
       }
     ],
-    "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller gives up a journey of several weeks after it has begun, for no reason that could not be avoided, and the organiser finds another person who takes the place. St. 4 limits the organiser to the costs incurred 'also where the traveller provided an appropriate replacement or the organiser itself found one'; st. 5 gives it the full price when the traveller withdraws after the beginning and 'the reason for it is not the circumstances of the previous paragraph'. St. 5 excepts only the reasons of st. 4, and a replacement is no reason for the withdrawal; st. 4 names no time. The conditions cross, so neither paragraph is the special one. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a withdrawal after the beginning because of an unavoidable circumstance (excepted by st. 5 itself), and one with no replacement. Doubts: (1) 'okolnosti iz prethodnog stava' may take in both cases of st. 4, the replacement too; then st. 5 excepts it and nothing collides. (2) A replacement may be thought of only before the journey (čl. 875 has the traveller name another person to use the services), but st. 4 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Proved once (MH-2381), on the literal text. Who is affected: travellers and travel organisers. Situation: a traveller gives up a journey of several weeks after it has begun, for no reason that could not be avoided, and the organiser finds another person who takes the place. St. 4 limits the organiser to the costs incurred 'also where the traveller provided an appropriate replacement or the organiser itself found one'; st. 5 gives it the full price when the traveller withdraws after the beginning and 'the reason for it is not the circumstances of the previous paragraph'. St. 5 excepts only the reasons of st. 4, and a replacement is no reason for the withdrawal; st. 4 names no time. The conditions cross, so neither paragraph is the special one. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a withdrawal after the beginning because of an unavoidable circumstance (excepted by st. 5 itself), and one with no replacement. Priority: one act, and the only clause on the two paragraphs (in st. 5) does not name the replacement. Readings that remove the collision, each proved as a control: (1) St. 5 gives way to st. 4 as a whole, the replacement too, because 'okolnosti iz prethodnog stava' is meant widely or because the 'samo' of st. 4 lowers the full price of st. 5 as it lowers the percentage of st. 3 (no_collision_if_replacement_excepted). Not taken: st. 4 itself uses 'okolnosti' for what the traveller could not avoid and calls the replacement another case ('kao i u slučaju'), st. 5 asks for the reason of the withdrawal, which a replacement is not, and st. 5 itself says how much of st. 4 it leaves standing after the beginning. (2) A replacement counts only before the journey (no_collision_if_only_before_start); čl. 875 lets another person use the services 'umesto njega' and, like st. 4, names no time. The first reading gives the organiser the costs, one that lets st. 5 prevail the full price; the act does not choose. In the witness the organiser found the replacement, so whether a replacement is 'odgovarajuća' is not in issue, and the traveller has no circumstance to plead. The finding leans on the word 'okolnosti', so the gazette matters here. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2094",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3388",
+      "theorem": "BihLaw.Findings.Bih3388.conflict"
+    }
   },
   {
     "id": "BIH-3389",
@@ -179184,16 +179206,34 @@
         "quote": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
       }
     ],
-    "explanation": "Who is affected: travellers and travel organisers. Situation: on the fourth day of a journey the organiser drops an essential part of the programme without a justified reason; the traveller withdraws for that reason, having used three days of lodging. St. 4 obliges the organiser to return 'in full' what it received; st. 5 has the traveller bear the real costs of the services provided. The same money cannot be both returned in full and kept in part. The conditions cross: st. 4 asks for a change without a justified reason and names no time, st. 5 asks for a change during performance and names no reason. The search over scripts/discovery/schedules/fbih-zoo-879.json finds the point. NOT in conflict: a change before the journey, a justified change during it, and a journey on which no service was yet provided. Doubts: (1) st. 5 may be the rule for all changes during performance and st. 4 only for those before it ('odustao od putovanja'); its words are not so limited. (2) Or st. 5 ('samo') may concern justified changes alone, as the milder consequence. Each reading removes the collision, but they point opposite ways, and the act picks neither. (3) The organiser might return everything and then claim the costs; that still leaves the traveller without the full return. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 879 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Proved once (MH-2381), on the literal text, if the court finds the change essential and without a justified reason. Who is affected: travellers and travel organisers. Situation: on the fourth day of a journey the organiser drops an essential part of the programme without a justified reason; the traveller withdraws for that reason, having used three days of lodging. St. 4 obliges the organiser to return 'in full' what it received; st. 5 has the traveller bear the real costs of the services provided. The same money cannot be both returned in full and kept in part. The conditions cross: st. 4 asks for a change without a justified reason and names no time, st. 5 asks for a change during performance and names no reason. The search over scripts/discovery/schedules/fbih-zoo-879.json finds the point. NOT in conflict: a change before the journey, a justified change during it, and a journey on which no service was yet provided. Priority: one act, no clause. Readings that remove the collision, each proved as a control: (1) St. 5 is the rule for every change during performance, st. 4 for those before the journey (no_collision_if_st5_rules_performance). For it: the next article, čl. 878 st. 3 and 4, draws that line for the organiser's own withdrawal. (2) St. 5 is only for changes with a justified reason (no_collision_if_st5_only_justified). For it: čl. 878 st. 1 concerns extraordinary circumstances only, and an organiser in breach should not fare as well as one that is not. The two readings point opposite ways, the traveller gets a different sum under each, and no words of čl. 879 choose. (3) 'Snosi samo' is a mere ceiling (no_collision_if_ceiling). Not taken: 'snosi' lays the costs on the traveller. (4) The organiser returns everything and then charges the services (no_collision_if_charged_after). Not taken: st. 4 is read by its result, and the traveller would not have back 'u celini' what it paid. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 879 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2094",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3389",
+      "theorem": "BihLaw.Findings.Bih3389.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "bitne izmene",
+        "article": "čl. 879 st. 4, 5",
+        "decided_by": "the court deciding the dispute between the traveller and the organiser",
+        "why": "the law does not say which changes of the programme are essential"
+      },
+      {
+        "term": "bez opravdanog razloga",
+        "article": "čl. 879 st. 4",
+        "decided_by": "the court deciding the dispute between the traveller and the organiser",
+        "why": "the law gives no list of reasons; st. 1 allows changes only for extraordinary circumstances"
+      }
+    ]
   },
   {
     "id": "BIH-3390",
     "title": "Allotment: the hotel keeper may not change the agreed prices without six months' notice (FBiH Zakon o obligacionim odnosima čl. 893 st. 1) vs new prices may be applied one month after their delivery to the agency (čl. 893 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -179215,9 +179255,14 @@
         "quote": "Ugostitelj ne može menjati ugovorene cene ako o tome ne obavesti turističku agenciju najmanje šest meseci unapred, osim u slučaju promene u kursu razmena valuta koje utiču na ugovorenu cenu."
       }
     ],
-    "explanation": "Who is affected: hotel keepers and travel agencies with a contract of allotment. Situation: the exchange rate has not changed; the hotel keeper delivers new prices to the agency on 1 March, having announced no change before, and charges them from 15 April for guests not yet on a list and not confirmed. St. 1 forbids the change, because the agency was not informed at least six months in advance; st. 2 says without a condition that new prices may be applied after a month from their delivery. NOT in conflict: a change because of the exchange rate (excepted by st. 1), services for which the list of guests was delivered (st. 3), confirmed reservations (st. 4), and new prices applied more than six months after the notice. Doubts, both strong: (1) st. 2 may serve only the exception of st. 1, a change because of the exchange rate, for which no other period is given; but it says 'nove cene' without a limit. (2) The two paragraphs may name two steps that apply together: the announcement of a change six months ahead and, later, the delivery of the new price list a month before it applies. Then a hotel keeper has to meet both and nothing collides; but st. 2 is worded as a permission, not as a further condition. Not searched by a tool: the period is the conduct itself, not a condition that sorts cases. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 893 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Rejected (MH-2381), see the reason. Who is affected: hotel keepers and travel agencies with a contract of allotment. Situation: the exchange rate has not changed; the hotel keeper delivers new prices to the agency on 1 March, having announced no change before, and charges them from 15 April for guests not yet on a list and not confirmed. St. 1 forbids the change, because the agency was not informed at least six months in advance; st. 2 says without a condition that new prices may be applied after a month from their delivery. But st. 2 is about prices that st. 1 let the hotel keeper change, and does not itself allow a change. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 893 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2094",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3390",
+      "theorem": "BihLaw.Findings.Bih3390.not_genuine"
+    },
+    "rejected_reason": "The two paragraphs answer different questions, proved in Lean (MH-2381): BihLaw.Findings.Bih3390.not_genuine. St. 1 says when the hotel keeper may change the agreed prices ('menjati ugovorene cene'): with six months' notice, or because of the exchange rate. St. 2 says from when the prices so changed ('nove cene') may be applied: a month after their delivery to the agency; st. 3 and 4 go on to say what they do not reach. So a hotel keeper that announces a change six months ahead and delivers the new prices a month before they apply keeps both (announced_case), and for the exchange rate, where st. 1 asks for no notice, the month of st. 2 is the only period (exchange_rate_case). If st. 2 were only for the exchange rate, nothing would collide either (no_collision_if_only_exchange_rate). Only if st. 2 let any price apply after a month, whatever st. 1 says, would there be a conflict (conflict_if_free_standing); then the six months of st. 1 would never bind. This is an inference from the wording and order of the article, not an express clause."
   },
   {
     "id": "BIH-3391",

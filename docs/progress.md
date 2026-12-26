@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2381 · FBiH law on obligations, licence, travel and allotment: BIH-3388, 3389 proved once; BIH-3386, 3387, 3390 rejected with Lean proofs
 - 2026-12-26 · MH-2379 · Gatherings laws of USK, ZDK and TK: BIH-3321, 3322, 3324, 3325 proved once (cross-check MH-2498); BIH-3323 rejected ('drugi oblici okupljanja' exclude peaceful assemblies); BIH-3326 stays a candidate with the question of BIH-0381
 - 2026-12-26 · MH-2380 · Cross-check: BIH-3007 (election of the municipal mayor in Kanton Sarajevo) and BIH-3008 (Latin script of school records) certified; both second formalizations prove the conflict on the same conditions.
 - 2026-12-26 · MH-2376 · BIH-3374, 3375, 3376 (FBiH law on associations vs freedom of association) proved once, each on the open term of necessity; the reference of čl. 44 to čl. 50 read as čl. 51

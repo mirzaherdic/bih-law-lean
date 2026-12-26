@@ -25,7 +25,25 @@
       "quote": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
     }
   ],
-  "explanation": "Who is affected: travellers and travel organisers. Situation: on the fourth day of a journey the organiser drops an essential part of the programme without a justified reason; the traveller withdraws for that reason, having used three days of lodging. St. 4 obliges the organiser to return 'in full' what it received; st. 5 has the traveller bear the real costs of the services provided. The same money cannot be both returned in full and kept in part. The conditions cross: st. 4 asks for a change without a justified reason and names no time, st. 5 asks for a change during performance and names no reason. The search over scripts/discovery/schedules/fbih-zoo-879.json finds the point. NOT in conflict: a change before the journey, a justified change during it, and a journey on which no service was yet provided. Doubts: (1) st. 5 may be the rule for all changes during performance and st. 4 only for those before it ('odustao od putovanja'); its words are not so limited. (2) Or st. 5 ('samo') may concern justified changes alone, as the milder consequence. Each reading removes the collision, but they point opposite ways, and the act picks neither. (3) The organiser might return everything and then claim the costs; that still leaves the traveller without the full return. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 879 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Proved once (MH-2381), on the literal text, if the court finds the change essential and without a justified reason. Who is affected: travellers and travel organisers. Situation: on the fourth day of a journey the organiser drops an essential part of the programme without a justified reason; the traveller withdraws for that reason, having used three days of lodging. St. 4 obliges the organiser to return 'in full' what it received; st. 5 has the traveller bear the real costs of the services provided. The same money cannot be both returned in full and kept in part. The conditions cross: st. 4 asks for a change without a justified reason and names no time, st. 5 asks for a change during performance and names no reason. The search over scripts/discovery/schedules/fbih-zoo-879.json finds the point. NOT in conflict: a change before the journey, a justified change during it, and a journey on which no service was yet provided. Priority: one act, no clause. Readings that remove the collision, each proved as a control: (1) St. 5 is the rule for every change during performance, st. 4 for those before the journey (no_collision_if_st5_rules_performance). For it: the next article, čl. 878 st. 3 and 4, draws that line for the organiser's own withdrawal. (2) St. 5 is only for changes with a justified reason (no_collision_if_st5_only_justified). For it: čl. 878 st. 1 concerns extraordinary circumstances only, and an organiser in breach should not fare as well as one that is not. The two readings point opposite ways, the traveller gets a different sum under each, and no words of čl. 879 choose. (3) 'Snosi samo' is a mere ceiling (no_collision_if_ceiling). Not taken: 'snosi' lays the costs on the traveller. (4) The organiser returns everything and then charges the services (no_collision_if_charged_after). Not taken: st. 4 is read by its result, and the traveller would not have back 'u celini' what it paid. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 879 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2094",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3389",
+    "theorem": "BihLaw.Findings.Bih3389.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "bitne izmene",
+      "article": "čl. 879 st. 4, 5",
+      "decided_by": "the court deciding the dispute between the traveller and the organiser",
+      "why": "the law does not say which changes of the programme are essential"
+    },
+    {
+      "term": "bez opravdanog razloga",
+      "article": "čl. 879 st. 4",
+      "decided_by": "the court deciding the dispute between the traveller and the organiser",
+      "why": "the law gives no list of reasons; st. 1 allows changes only for extraordinary circumstances"
+    }
+  ]
 }

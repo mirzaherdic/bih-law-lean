@@ -3,7 +3,7 @@
   "title": "Timely withdrawal of the traveller for an unavoidable cause or with a replacement: the organiser may claim only administrative costs (FBiH Zakon o obligacionim odnosima čl. 877 st. 2) vs has a right to the costs incurred (čl. 877 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,20 @@
       "quote": "Ako putnik pre početka putovanja odustane od ugovra u razumnom roku koji se određuje s obzirom na vrstu aranžmana (blagovremeni odustanak), organizator putovanja ima pravo samo na naknadu administrativnih troškova."
     }
   ],
-  "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller falls ill and withdraws long before the journey, within the reasonable time of st. 2; the organiser has already paid a fee it cannot get back. St. 2 gives the organiser 'only' administrative costs for a timely withdrawal, st. 4 a right to the costs incurred where the cause could not be avoided or a replacement was found. The conditions cross (st. 2: every cause, only a timely withdrawal; st. 4: every time, only these causes), and st. 4 names no time. Applied by its words, st. 4 leaves the traveller with a good cause worse off than the one with none. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a late withdrawal, where st. 4 is read as an exception to st. 3, and any case in which the only costs are administrative. Doubts: (1) st. 4 is meant to favour the traveller, and its 'samo' may only lower the sums of st. 3 and 5, leaving st. 2 for every timely withdrawal; then nothing collides, but the text does not say so. (2) 'Učinjeni troškovi' may mean the same as 'administrativni troškovi' for a withdrawal so early; two terms in one article speak against it. (3) Both paragraphs say 'samo': if st. 4 is only a ceiling and gives no right of its own, the lower ceiling honours both. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Rejected (MH-2381), see the reason. Who is affected: travellers and travel organisers. Situation: a traveller falls ill and withdraws long before the journey, within the reasonable time of st. 2; the organiser has already paid a fee it cannot get back. St. 2 gives the organiser 'only' administrative costs for a timely withdrawal, st. 4 a right to the costs incurred where the cause could not be avoided or a replacement was found. St. 4 only lowers what the organiser could otherwise claim, and here st. 2 already leaves it less. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette where one is found. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 877 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2094",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3387",
+    "theorem": "BihLaw.Findings.Bih3387.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "u razumnom roku koji se određuje s obzirom na vrstu aranžmana",
+      "article": "čl. 877 st. 2",
+      "decided_by": "the court deciding the dispute between the organiser and the traveller",
+      "why": "the law gives no number of days"
+    }
+  ],
+  "rejected_reason": "St. 4 leaves st. 2 as it is, proved in Lean (MH-2381): BihLaw.Findings.Bih3387.not_genuine. St. 4 says that the organiser has a right 'samo' to the costs incurred: it lowers what the organiser could claim without it, the percentage of st. 3 and the full price of st. 5. After a timely withdrawal st. 2 leaves only administrative costs, so there is nothing to lower. St. 4 keeps its own cases, such as the same illness when the withdrawal is late (late_withdrawal). The other reading, a right of its own to the costs in every case of st. 4, would have the traveller with a good cause or a replacement owe more than one who withdraws in time without any; only then do the two collide (conflict_if_own_right, if the court finds the time reasonable). If both paragraphs only set ceilings, nothing collides either (no_collision_if_ceilings). This is an inference from 'samo' and from the order of the article, not an express clause. Whether 'učinjeni troškovi' and 'administrativni troškovi' mean the same need not be decided."
 }
