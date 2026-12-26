@@ -42,7 +42,7 @@ structure Candidate where
   years : Nat
   /-- decisions of the state regulator on the qualification in the three fields (čl. 45b st. 1 tač. b) -/
   qualified : Bool
-  /-- completed the specialist training in the Federation -/
+  /-- completed the specialist training: in the Federation, or abroad and recognised under law čl. 158 st. 1 (corrected in MH-1821) -/
   trained : Bool
   /-- passed the specialist examination before the commission -/
   examined : Bool

@@ -178,7 +178,7 @@ Not checked, for the next round:
 - FBiH 99/21, amending the rulebook on specialisations of health workers 75/20: čl. 1 and čl. 45a not read (čl. 45b and 45c are applied). The only known
   copy, on uip-zzh.com, was down on 2026-12-23 and 24 (MH-1159, 1176, 1184, 1186). Its address: `corpus/sources/fbih--health-and-pensions.md`; send one request a
   round. Once read: finish `scripts/corpus/fbih_specialisations.py` and its notes, extract the norms, quote čl. 45b and 45c in Bosnian, and correct the reservation on 99/21 in BIH-0883
-  and in the candidates of MH-1178 that carry it.
+  and in the findings of MH-1178 that carry it (BIH-2056, 2057, 2058 and 2061 are certified on the text of 75/20 without čl. 1 of 99/21: check čl. 3, 12, 26 and 35 first).
 - Cantonal gazettes, newest issue seen: Tuzla 14/26, Zenica-Doboj 29/26, Central Bosnia 14/26, Una-Sana 28/26, Posavina
   15/26, Kanton 10 10/25, Goražde 15/26. Zapadnohercegovački and Hercegovačko-neretvanski kanton could not be checked in
   full, nor the Brčko rulebooks and instructions, which the Assembly's register of laws does not hold.
