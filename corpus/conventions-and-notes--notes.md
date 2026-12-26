@@ -234,6 +234,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Yearly acts on the execution of the budget (MH-1853) | `notes/canton-bosansko-podrinjski.md` |
 | Laws on the execution of the budget, the whole texts (MH-1861) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-bosansko-podrinjski.md` |
+| Ustav Bosansko-podrinjskog kantona Goražde (MH-2312) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -352,3 +353,4 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1644) | `notes/canton-zenicko-dobojski.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-zenicko-dobojski.md` |
+| Ustav Zeničko-dobojskog kantona (MH-2312) | `notes/canton-zenicko-dobojski.md` |
