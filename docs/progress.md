@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1933 · Loss of a post after a conviction against KZ čl. 117 st. 2, rectors and deans: BIH-2655 (ZDK) and BIH-2656 (BPK) proved once; BIH-2654 (KS) rejected, the dismissal is the body's own decision by secret ballot
 - 2026-12-26 · MH-1924 · Cross-check: BIH-2143 (suspect's silence / duty to explain a searched device) and BIH-2145 (čl. 450 st. 1, dead rule) certified
 - 2026-12-26 · MH-1899 · Cross-check: BIH-2120, BIH-2121, BIH-2122 certified (freedom of information law against the concession register, medical devices and vigilance rulebooks)
 - 2026-12-26 · MH-1898 · FBiH contributions rulebook vs its law: BIH-2559, 2562, 2563 proved once; BIH-2557, 2558 (two last days, the earlier meets both) and BIH-2561 (arrears have their own route) rejected with theorems

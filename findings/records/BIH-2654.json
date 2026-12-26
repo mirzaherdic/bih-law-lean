@@ -4,7 +4,7 @@
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "severity": "medium",
-  "status": "candidate",
+  "status": "rejected",
   "norms": [
     {
       "jurisdiction": "canton:Sarajevo",
@@ -45,5 +45,10 @@
   ],
   "explanation": "Addressee: the senate, for a dean the council of the member. Witness: a rector who was fined last year for theft (KZ čl. 286 st. 1: a fine or prison up to three years). The senate decides on the dismissal of a rector finally convicted of a criminal offence; the council does so for a dean. KZ čl. 118 st. 1 tač. a lists the end of a function in a body of authority or another legal person as a legal consequence of a conviction, and čl. 117 st. 2 says that no legal consequence can arise after a fine, a court admonition, a suspended sentence or a remitted punishment. The cantonal rule asks only for the conviction, not for a prison sentence, so in this case it orders what KZ excludes. After a prison sentence nothing collides: a law may attach the loss to it (čl. 117 st. 1 and 3). Force of law: čl. 117 st. 3 lets a consequence arise by force of the law that lays it down. Here it is the weak point: the senate and the council decide on a reasoned proposal that others 'may' file (čl. 64 st. 3, čl. 74 st. 3), the council by secret vote (čl. 74 st. 6), and other grounds of the same list ask for an assessment. 'Donosi odluku' is read as a duty because the law does not say 'može', which neighbouring cantons use for the same ground (Tuzlanski čl. 60 st. 2). Read as a power, a council that keeps the rector honours both laws and the candidate falls. Priority: two legal orders, no clause of either orders them. The common questions were answered in MH-1307 for the bars on acquiring a post (BihLaw/Findings/Bih1792.lean): a legal consequence is defined by its content, and the general part speaks to cantonal laws. Doubts: (1) the ground may be read as a loss of repute or of a condition for the post, not as a consequence of the conviction, though KZ čl. 118 st. 1 describes this very measure; (2) whether the federal general part binds the cantonal legislator outside criminal law (KZ čl. 2 st. 1, čl. 14 st. 1) is a question of competence, not settled here; (3) convictions under the codes of BiH, RS or Brčko are not covered. KZ text: 36/03 with eleven amending acts applied in the corpus (no official consolidation). Same shape as BIH-2216. Found in MH-1594 (documentation/leads/mh-1594-loss-after-conviction.md).",
   "found_in": "MH-1594",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2654",
+    "theorem": "BihLaw.Findings.Bih2654.not_genuine"
+  },
+  "rejected_reason": "The dismissal is the body's own decision and no legal consequence of the conviction; proved in Lean on that reading (MH-1933): BihLaw.Findings.Bih2654.not_genuine. Both dismissals are put to a secret ballot that needs a majority of all members (rector and college director: čl. 63 st. 1; dean: čl. 74 st. 6). Such a vote can fail, the law says nothing for that case, and no member can be held to a secret vote. 'Donosi odluku … i prije isteka perioda' says who may cut a mandate short and on which grounds; a proposal 'može' be filed (čl. 64 st. 3, čl. 74 st. 3), so nobody has to start it, and other grounds of the same lists need an assessment. A legal consequence arises 'po sili zakona' (KZ čl. 117 st. 3); here the law itself ends no mandate, so čl. 117 st. 2 does not speak to it, and a body that keeps the person honours both laws (keeping_honours_both). This is an interpretation, not a clause. Readings not followed, proved as controls: if 'donosi odluku' bound the body, the conflict would be genuine (conflict_if_bound); if KZ also reached a dismissal the body is free to refuse, the canton would allow what KZ forbids (conflict_if_free_decision_reached)."
 }

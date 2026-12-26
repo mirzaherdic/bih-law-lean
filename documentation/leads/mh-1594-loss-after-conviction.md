@@ -46,6 +46,10 @@ osuđen/osuđivan, presuda, 'kazna za kri-/kaznen-', 'prestane ispunjavati') ove
 BIH-2664 to 2673 and the police board part of BIH-2663 were not on the list of MH-1306. Certify issues: MH-1933 (2654–2656), MH-1934 (2657–2661), MH-1935 (2662–2666), MH-1936 (2667–2673). Questions for them: is a measure that a body must take a
 consequence 'po sili zakona' (KZ čl. 117 st. 3)? Is 'donosi odluku' a duty (BIH-2654, 2656)? Does 'prestane ispunjavati' cover a conviction during the mandate?
 
+**Decided in MH-1933:** BIH-2655 and BIH-2656 proved once (cross-check filed), BIH-2654 rejected. Where the body votes on the dismissal by secret ballot, 'donosi odluku' is
+its own decision: the law ends no mandate, so there is no consequence 'po sili zakona' and no collision. Without that, look for the act's own words on the same ground
+('može' beside 'donosi') before reading it as a duty. A measure the body **must** take is a consequence (as in BIH-2216).
+
 ## Dropped
 
 | Provision | Reason |
