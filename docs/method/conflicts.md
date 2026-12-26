@@ -134,6 +134,8 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
   for the FBiH law: say so in `explanation` and prove the other reading as a control (`no_conflict_if_legislator_only`; the limits of čl. 19 are in `BihLaw/Findings/Bih2396.lean`, not to be opened in the cross-check of BIH-2396 to 2400).
 - **Tax and customs fines** (MH-1809): čl. 19 st. 6 is special. It allows a multiple of the tax or a percentage or multiple of the value of the goods for every kind of offender, names no lowest amount and stops at 200.000 KM. A percentage of turnover is
   neither, so st. 3 and 5 apply (BIH-3196, 3197).
+- **The gravest rule for one act** (MH-2201): čl. 103 st. 3 of the indirect tax procedure law (89/05) applies only the rule with the greatest sanction where one act falls under several, for the misdemeanours of every
+  indirect tax law (čl. 108 st. 1). Write it as an `Exception` of the lighter VAT fine (čl. 67, text of 9/05) and look for that law's own fine for the same act before formalizing. Against the excise law (49/09, later and special) it is open (BIH-3200).
 - **The indirect tax procedure law** (89/05) has a clause on contrary laws (čl. 2 st. 2) but is earlier than this law, which has none: a candidate, as under "Two laws that each claim priority" (BIH-3194 to 3198, 3202, 3203).
 - **Limitation** (MH-2200, BIH-3194, 3195): čl. 22 st. 1 speaks to whoever prosecutes, and st. 2 is its only exception, so an older law's period over three years collides; prove it for every period of at most three years. An inference: prove the
   reading that leaves older periods standing as a control.

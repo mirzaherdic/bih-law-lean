@@ -42,6 +42,8 @@ These laws within themselves, against each other and their bylaws are MH-1813.
 | BIH-3206 | One act that breaks two rules on indirect taxes: sanctioned under one of them only, the gravest (Zakon o postupku indirektnog oporezivanja čl. 103 st. 3) vs a fine is fixed for each misdemeanour and the single fine must be higher than each (state Zakon o prekršajima čl. 21) | duty_conflict |
 | BIH-3207 | Fine for an indirect tax misdemeanour still unpaid more than five years after it became final: collectable up to ten years if the period was interrupted (Zakon o postupku indirektnog oporezivanja čl. 38, 39, čl. 114 st. 2) vs deleted from the register in every case after five (state Zakon o prekršajima čl. 40 st. 2) | permission_conflict |
 
+In MH-2201, BIH-3199 was moved to ZPDV čl. 67 st. 1 tač. 1 and BIH-3201 to tač. 13: ZPIO čl. 103 st. 3 displaces the points named above (their titles in the table are the ones first recorded). BIH-3200 was left to a follow-up.
+
 Certify batches: MH-2200 (3194, 3195, 3206, 3207), MH-2201 (3196 to 3201), MH-2202 (3202 to 3205).
 
 Outcome of MH-2200: BIH-3194 and 3195 proved once. BIH-3206 rejected (ZPIO čl. 109 st. 2 takes several misdemeanours by one act out of čl. 103 st. 3; read literally, the later ZP prevails). BIH-3207 rejected (the register entry is deleted,

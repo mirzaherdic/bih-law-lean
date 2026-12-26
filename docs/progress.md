@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2201 · Certify batch 2 of MH-1809: BIH-3196 to 3199 and 3201 proved once (indirect tax fines against čl. 19 of the state Zakon o prekršajima). BIH-3199 and 3201 moved to points of the VAT law that čl. 103 st. 3 of the indirect tax procedure law does not displace; BIH-3200 left to a follow-up (cap of five)
 - 2026-12-26 · MH-2212 · BIH-3212, 3213, 3226, 3227, 3228 (VAT law and rulebook: what is a supply and on what base) proved once, with the readings that would remove each clash as controls; BIH-3213 restated (price above market value), BIH-3227 now a permission conflict with a bank as witness (a clinic is exempt)
 - 2026-12-26 · MH-2213 · BIH-3225, 3229, 3232, 3235 (VAT law against its rulebook) proved once; cross-check filed. BIH-3229 rests on reading 'za poslovne zabave i smještaj' as two kinds of expense
 - 2026-12-26 · MH-2211 · Excise law and rulebook: BIH-3217, 3219, 3221 proved once (candidates, cross-check filed); BIH-3218 (record duty and charge can both be met) and BIH-3220 (čl. 23 st. 4 has cases) rejected with Lean theorems
