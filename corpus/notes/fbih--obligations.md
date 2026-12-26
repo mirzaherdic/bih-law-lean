@@ -52,6 +52,8 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Dates of the law**: čl. 1106 leaves relations that arose before the law out of it; čl. 1109 brings it into force on 1 October 1978, as the SFRJ text of 29/78, not as a law of the Federation.
 - **Candidate search of čl. 898-1109** (MH-2097): `documentation/leads/mh-2097-obligations-insurance-to-settlement.md` has the three candidates (BIH-3391 to 3393), each against another law (money laundering, bankruptcy), the pairs dropped
   and the missing laws on the same matter. Čl. 949 st. 1/2, 913/922, 1068 st. 3/4 and 1019 st. 1 to 3 do not collide.
+- **Certified from that search** (MH-2382): BIH-3391 is proved once. BIH-3392 and 3393 are rejected: the later bankruptcy law (53/21) prevails over čl. 1067 st. 2 during the preliminary proceedings and over čl. 923 st. 1 once the trustee
+  lost the choice; the right of čl. 923 to rescind does not meet the trustee's choice (`docs/method/conflicts.md`, "The bankruptcy law against rights from another law").
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

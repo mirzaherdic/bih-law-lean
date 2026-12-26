@@ -83,6 +83,16 @@ act. Decided in MH-1996 for the revised European Social Charter čl. 8 st. 2 (BI
 - **It does not reach** a treaty that speaks to the person itself (ILO Convention 183 čl. 8 st. 1, 'Protivzakonito je da poslodavac …'), nor one a constitution makes directly
   applicable (European Convention) or annexes to itself (the 1961 Charter in the FBiH Constitution): decide those on their own words.
 
+## The bankruptcy law against rights from another law
+
+FBiH Zakon o stečaju (53/21) against the older law on obligations. Decided in MH-2382 (BIH-3392, 3393, rejected):
+
+- **The trustee's choice (čl. 124 st. 1) is a permission.** It does not take from the partner a right to end the contract that a law gives: where the bankruptcy law wants that, it writes 'ne može otkazati' (čl. 64 st. 1, 132),
+  and čl. 136 voids only contracts. An inference: say so, and prove the bound partner as a control.
+- **A ban for a phase or after a silence** ('Tokom trajanja prethodnog postupka', 'Ako … ne dostavi izjavu') has that phase or silence as a condition, in `scope`. A special contract rule without it then crosses with the ban, and the later
+  bankruptcy law prevails. With the condition moved into the conduct, the contract rule would be special and earlier and the conflict genuine: prove that as a control. A contract rule itself written for the same phase is narrower: keep it.
+- **'Trajni obligacioni odnos'** (čl. 64) is not defined. Look first whether the result depends on it.
+
 ## A fixed ban against a treaty freedom with limits
 
 A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.

@@ -15,6 +15,10 @@ Rule used (corpus/notes/fbih--obligations.md): the rule on a single contract is 
 | BIH-3392 | Policyholder bankrupt: insurance continues, either side may rescind (923 st. 1) / the trustee alone chooses performance (Stečaj 124 st. 1, 3) | 923 may be lex specialis |
 | BIH-3393 | Credit ended for insolvency (1067 st. 2) / no ending of a lasting relation in preliminary proceedings (Stečaj 64 st. 1) | is a credit a 'trajni obligacioni odnos' |
 
+Outcome (MH-2382): BIH-3391 proved once; BIH-3392 and BIH-3393 rejected (`Bih3392.not_genuine`, `Bih3393.not_genuine`).
+The queue was at its limit of open issues (150, `queue.py add` refused), so whether the cross-check of BIH-3391 is filed shows only in Linear (search for "Cross-check: BIH-3391"). A Tier 1 session that finds room files it if missing:
+`python3 scripts/cross_check_issue.py BIH-3391 > body.md`, then `python3 scripts/queue.py add --title "Cross-check: BIH-3391" --body-file body.md`.
+
 For BIH-3392: Stečaj čl. 136 st. 1 makes contract terms that exclude čl. 124–135 void; it says nothing about another law. For BIH-3393: čl. 132 has its own ban for leases (no ending for the debtor's worse
 means after the application), so for a credit only the general čl. 64 is left.
 

@@ -24,8 +24,13 @@
   ],
   "explanation": "Who: a bank that gave a credit to a company. Witness: the company cannot pay its debts, a creditor asks for bankruptcy and the court opens the preliminary proceedings; the credit has two years to run and the bank's position has become much worse. The law on obligations lets the bank end the credit early for the borrower's insolvency, even when no court has found it. The bankruptcy law forbids the debtor's contract partner to end a lasting contractual relation while the preliminary proceedings run. A bank that gives notice in that time uses a permission of the first and breaks the second. Neither scope contains the other: insolvency also exists without proceedings, and the prohibition covers all lasting relations. Doubts: (1) whether a credit is a 'trajni obligacioni odnos', a term the corpus text of the bankruptcy law uses without defining it; a credit line drawn over time fits better than a loan paid out at once, for which the bank has nothing left to perform; (2) čl. 1067 st. 2 asks in addition that the bank would come into a much worse position, which the witness assumes; (3) priority: the bankruptcy law is later and protects the estate in a short phase, so a court may let it prevail, while čl. 1067 is special to one contract. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, so a reading that turns on a single word needs the gazette. Found in MH-2097 (documentation/leads/mh-2097-obligations-insurance-to-settlement.md).",
   "kind": "permission_conflict",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "found_in": "MH-2097",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3393",
+    "theorem": "BihLaw.Findings.Bih3393.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2382): BihLaw.Findings.Bih3393.not_genuine. Whether a credit is a 'trajni obligacioni odnos' is left open by the Zakon o stečaju, which does not define the term, and need not be decided: if it is not, čl. 64 st. 1 does not reach it (no_collision_if_not_lasting); if it is, the two rules collide (collide) and the later one prevails (settled). The conditions cross (conditions_cross): čl. 1067 st. 2 gives the notice for insolvency also without any proceedings, čl. 64 st. 1 covers every lasting relation, a lease as well, but only during the preliminary proceedings. So lex specialis does not order them, and the bankruptcy law (in force 15. 7. 2021) prevails over the law on obligations (1. 10. 1978): the bank may not give notice while the preliminary proceedings run. The reading not taken, proved as a control: with the phase read as a limit on the act and not as a condition of the rule, čl. 1067 is the special and earlier rule and the conflict is genuine (genuine_if_phase_limits_the_act); the article opens with the phase ('Tokom trajanja prethodnog postupka'), so it is compared as a condition."
 }
