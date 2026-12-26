@@ -1,0 +1,315 @@
+1 | d | LAW | governs the restructuring procedure and the bankruptcy procedure, the legal consequences of opening and conducting them, the reorganisation of an insolvent bankruptcy debtor under a bankruptcy plan and international bankruptcy
+2.1 | d | restructuring procedure (postupak restrukturiranja) | is conducted to settle the debtor's legal position and relation to creditors so that it continues its activity
+2.2 | d | bankruptcy procedure (stečajni postupak) | is conducted for the group satisfaction of the bankruptcy debtor's creditors by realising its assets and distributing the proceeds
+2.3 | p | C | carry out a reorganisation of the bankruptcy debtor during the bankruptcy procedure to maintain its business and preserve jobs | under this Law; the text names no actor (passive)
+3.1 | d | LAW | the restructuring and bankruptcy procedure may be conducted over the assets of a legal person and of an individual debtor
+3.2 | d | individual debtor (dužnik pojedinac) | is a general partner (komplementar) in a limited partnership and a founder of a general partnership (ortačko društvo)
+3.3 | d | LAW | the restructuring and bankruptcy procedure may also be opened over the assets of a legal person whose majority capital is owned by Republika Srpska or a local self-government unit | | | Postupak restrukturiranja...lokalne samouprave
+3.3 | x | C | open the procedure over the assets of Republika Srpska, local self-government units and public funds financed wholly or partly from the budget | the text names no actor (passive) | | izuzev nad imovinom
+3.4 | o | C | have the prior consent of the Government or the local self-government unit for opening the restructuring and bankruptcy procedure | the majority capital of the debtor is owned by Republika Srpska or a local self-government unit; until the end of a restructuring started by the authorised seller, or of the sale of the offered state capital and the time limits for the agreed conditions of sale; the text names no actor
+3.5 | d | consent of the Government or the local self-government unit | is considered given | it is not withheld within 30 days | deadline_days=30; deadline_from=receipt of the bankruptcy judge's notice of the preliminary procedure
+4.1 | d | LAW | the restructuring procedure may be opened when threatened insolvency is established and the debtor is up to 60 days late in settling its monetary obligations | | delay_days_max=60
+4.2 | d | threatened insolvency (prijeteća platežna nesposobnost) | exists when, by the plan of maturity of its monetary obligations, the debtor will not be able to settle them when due in the next 12 months | | period_months=12
+5.1 | d | reason for opening bankruptcy (razlog otvaranja stečajnog postupka) | is the insolvency of the bankruptcy debtor
+5.2 | d | insolvent debtor (platežno nesposoban) | is a bankruptcy debtor not able to perform its due and claimed payment obligations
+5.3 | d | LAW | the fact that the bankruptcy debtor settled or can settle claims of some creditors wholly or partly does not by itself mean that it is solvent
+5.4.1 | d | BD | is insolvent when it does not settle its due monetary obligations for 60 days without interruption | | days_min=60
+5.4.2 | d | BD | is insolvent when its account is blocked for 60 days without interruption | | days_min=60
+5.5 | p | C | open the bankruptcy procedure also because of threatened insolvency that will occur in the next 12 months | the text names no actor (passive) | period_months=12
+5.6 | p | BD | submit the proposal to open the bankruptcy procedure because of threatened insolvency | only the bankruptcy debtor
+5.7 | d | reason for opening bankruptcy | is also failure to act under the adopted reorganisation plan and a reorganisation plan obtained by fraud or unlawfully
+5.8 | d | failure to act under the reorganisation plan (nepostupanje po usvojenom planu reorganizacije) | exists when the bankruptcy debtor does not act under the plan or acts contrary to it in a way that seriously endangers its implementation
+6 | d | LAW | the restructuring and bankruptcy procedure is initiated by a proposal of an authorised subject to the competent court
+7 | o | C | establish ex officio all the facts important for the restructuring and bankruptcy procedure | | | Sud po službenoj...i stečajni postupak
+7 | p | C | take all the evidence needed | | | može izvoditi
+8 | o | C | ensure to all creditors equal treatment and to creditors of the same payment rank an equal position | in the restructuring and bankruptcy procedure; the text names no actor (passive)
+9 | d | LAW | the restructuring and bankruptcy procedure makes possible the most favourable satisfaction of creditors, in line with this Law
+10 | d | LAW | bankruptcy makes possible the collective and proportional satisfaction of bankruptcy creditors, in line with this Law
+11 | o | C | conduct the restructuring and bankruptcy procedure so that the greatest possible value of the debtor's assets and degree of satisfaction of creditors are achieved in the shortest time and at the least cost | the text names no actor (passive)
+12.1 | o | C | conduct the restructuring and bankruptcy procedure under the provisions of this Law | the text names no actor (passive)
+12.2 | d | LAW | the time limits prescribed by this Law are preclusive (printed "prekulzivni")
+13.1 | d | LAW | the restructuring and bankruptcy procedure is public
+13.2 | p | participants in the procedure (učesnici) | inspect the data on the conduct of the bankruptcy | not data that are a business or official secret
+14.1 | d | LAW | the restructuring and bankruptcy procedure is urgent
+14.2 | d | LAW | litigation and other court and administrative proceedings connected with the restructuring and bankruptcy procedure are urgent and are decided with priority over other proceedings
+14.3 | x | PARTY | ask for restoration to the previous state or propose reopening of the procedure | in the restructuring and bankruptcy procedure; the text names no actor (passive)
+15..1 | d | bankruptcy procedure (stečajni postupak) | is a special civil court procedure to establish whether the conditions for opening bankruptcy over a subject are met and to collect and realise all the assets of the bankruptcy debtor for simultaneous and even satisfaction of all its creditors
+15..2 | d | restructuring procedure (postupak restrukturiranja) | is a court procedure conducted before the bankruptcy procedure for the financial and operational restructuring of the debtor
+15..3 | d | financial and operational restructuring (finansijsko i operativno restrukturiranje) | is a procedure led by the court for an agreement between creditors and the debtor on the way of satisfying claims, to improve liquidity and avert bankruptcy
+15..4 | d | CM | is the operative organ of the restructuring procedure appointed by the bankruptcy judge from the bankruptcy trustees to follow the debtor's business, examine its state and report claims
+15..5 | d | P | is a legal or natural person that initiated the bankruptcy procedure
+15..6 | d | D | is a legal person or individual debtor over which the restructuring procedure is conducted or a preliminary bankruptcy procedure was initiated
+15..7 | d | BD | is a legal person or individual debtor over which the bankruptcy procedure was opened and is conducted
+15..8 | d | bankruptcy creditors (stečajni povjerioci) | are personal creditors of the debtor that have a property claim against it at the time the bankruptcy procedure is opened
+15..9 | d | creditors with a right of exclusion (izlučni povjerioci) | are persons who may demand, on the basis of a real or obligation right, that an object be excluded from the bankruptcy estate because it does not belong to the bankruptcy debtor
+15..10 | d | creditors with a right of separate satisfaction (razlučni povjerioci) | are creditors with a right to separate satisfaction of their claims from particular parts of the bankruptcy estate
+15..11 | d | creditors of the bankruptcy estate (povjerioci stečajne mase) | are all persons who did business with and for the bankruptcy debtor during the bankruptcy procedure
+15..12 | d | J | is a judge of the competent court and an organ that conducts the bankruptcy procedure over the bankruptcy debtor
+15..13 | d | PT | is an organ of the preliminary bankruptcy procedure appointed by the bankruptcy judge to secure the debtor's assets and establish whether reasons for bankruptcy exist
+15..14 | d | T | is an organ that, under the supervision of the bankruptcy judge and creditors, performs the tasks of the debtor's organs, collects and realises its assets and prepares and carries out the satisfaction of creditors
+15..15 | d | ASM | is the highest organ of creditors' autonomy, deciding on the most important questions of the bankruptcy procedure
+15..16 | d | COM | is an organ representing the interests of creditors, following and directing the work of the bankruptcy trustee and the course of the bankruptcy procedure
+15..17 | d | bankruptcy estate (stečajna masa) | is all the assets belonging to the bankruptcy debtor when the bankruptcy procedure is opened and acquired during it | other regulations do not provide otherwise
+15..18 | d | table of claims (tabela potraživanja) | is a court act stating the reported and examined claims, their type, payment rank and established or disputed amount
+15..19 | d | distribution list (diobni popis, prijedlog diobe) | is an act of the bankruptcy trustee listing the established claims taken into account in the distribution
+15..20 | d | bankruptcy estate as a subject of the procedure (reorganisation procedure) | is a new subject of civil procedure that takes the place and debts of the bankruptcy debtor as its procedural successor after the bankruptcy procedure is discontinued because the debtor was sold as a legal person
+15..21 | d | bankruptcy estate as a subject of the procedure (bankruptcy procedure) | is a new subject of civil procedure, represented by the bankruptcy trustee, that may continue court and administrative proceedings by or against the bankruptcy debtor after the bankruptcy procedure is concluded
+15..22 | d | reorganisation (reorganizacija) | is a special procedure within the bankruptcy procedure to establish the debtor's legal position and relation to creditors, in particular to maintain its activity and preserve jobs
+15..23 | d | bankruptcy plan (stečajni plan) | is an agreement adopted by a qualified majority of bankruptcy creditors with the debtor's consent on the ways of reorganisation, confirmed by the court and an enforceable title for all non-privileged creditors
+15..24 | d | international bankruptcy (međunarodni stečaj) | is a bankruptcy procedure with a foreign element connected with one of its elements (estate, debtor, creditors, other subjects)
+15..25 | d | foreign bankruptcy decision (strana stečajna odluka) | is a decision of a foreign bankruptcy court on initiating or concluding a bankruptcy procedure that must be recognised in a special procedure to be applied in the domestic territory
+15..26 | d | FT | is a person appointed to that post in a bankruptcy procedure initiated in the territory of a foreign country
+15..27 | d | exclusive jurisdiction of the domestic court (isključiva nadležnost domaćeg suda) | is the jurisdiction determined for a debtor that has the centre of its business activity in the domestic territory
+15..28 | d | special jurisdiction (posebna nadležnost) | is the jurisdiction for initiating a bankruptcy procedure over a debtor that has assets or a business unit in the territory of a country
+15..29 | d | main bankruptcy procedure (glavni stečajni postupak) | is initiated in the state where the bankruptcy debtor has the centre of its business activity while a secondary or special procedure is conducted against the same debtor
+15..30 | d | secondary bankruptcy procedure (sekundarni stečajni postupak) | depends on the main procedure and is initiated in the country where a business unit of the bankruptcy debtor or its assets are
+15..31 | d | reporting hearing (izvještajno ročište) | is a hearing where the creditors' assembly decides on the further course of the bankruptcy procedure on the basis of the bankruptcy trustee's report
+15..32 | d | examination hearing (ispitno ročište) | is a hearing where the creditors' assembly, made up of creditors that reported claims to the court, examines the reported claims
+16.1 | c | district commercial court (okružni privredni sud) in whose area the seat or residence of the bankruptcy debtor is | conducts the restructuring and bankruptcy procedure
+16.2 | o | court without territorial jurisdiction (mjesno nenadležni sud) | adopt without delay a decision declaring that it has no jurisdiction and deliver the proposal to the court with territorial jurisdiction | the proposal was submitted to a court without territorial jurisdiction
+16.3 | x | PARTY | appeal (žalba) against the decision of st. 2 | the text names no actor (passive)
+16.4 | c | C | has subject-matter and territorial jurisdiction over legal disputes arising from and connected with the bankruptcy and over disputes on contesting the bankruptcy debtor's legal acts
+16.5 | c | J | conducts the bankruptcy procedure as a single judge
+16.6 | c | court in whose area an organisational part of the debtor is | conducts the restructuring and bankruptcy procedure over a debtor that has no seat in Republika Srpska | the conditions prescribed by this Law are met
+17 | d | Zakon o parničnom postupku | its provisions apply accordingly in the restructuring and bankruptcy procedure | this Law does not provide otherwise; they are not contrary to the aims and principles of the bankruptcy procedure | | | Zakon o parničnom postupku
+18.1 | o | C | end the bankruptcy procedure within one year | not a complex case; the text names no actor (passive) | deadline_years=1 | Stečajni postupak će...godinu dana
+18.1 | o | C | end the bankruptcy procedure within two years | a complex case; the text names no actor (passive) | deadline_years=2 | a u složenom
+18.2 | d | bankruptcy procedure | continues | it is not finished within one or two years; the text sets no longest duration | | Ukoliko se...će se nastaviti
+18.2 | o | J | inform the president of the court of the reasons for extending the time limit | the procedure is continued after one or two years | | a o razlozima
+18.3 | o | president of the court (predsjednik suda) | keep records of the bankruptcy procedures not ended within the time limit of st. 1 and deliver them to the Ministry of Justice
+19.1 | o | C | finish within a reasonable time all court proceedings connected with the restructuring and bankruptcy procedure | they are urgent; so that the bankruptcy procedure ends within the time limits of čl. 18
+19.2 | o | authority | finish administrative proceedings connected with the restructuring and bankruptcy procedure within 30 days | not a complex case; they are urgent; the text names no actor | deadline_days=30
+19.2 | o | authority | finish administrative proceedings connected with the restructuring and bankruptcy procedure within 60 days | a complex case; they are urgent; the text names no actor | deadline_days=60
+19.3 | o | judge or official conducting the proceedings | inform the president of the court or the head of the administrative authority of the reasons why the proceedings are not finished | they cannot be finished within the time limits of st. 1 and 2 | | Ukoliko se...starješinu organa uprave
+19.3 | o | president of the court; head of the administrative authority | report to the president of the district commercial court and the bankruptcy judge on the reasons why the proceedings cannot be ended | | | a predsjednik suda i starješina
+19.4 | o | president of the district commercial court | deliver the report of st. 3 to the Ministry | | | Izvještaj iz stava 3...Ministarstvu
+19.4 | o | MJ | take the activities prescribed by law towards the High Judicial and Prosecutorial Council for court proceedings and inform the administrative inspection for administrative proceedings | | | koje preduzima
+20.1 | d | LAW | decisions (rješenja) and conclusions (zaključci) are adopted in the bankruptcy procedure
+20.2 | o | C | decide by a decision (rješenje) in the bankruptcy procedure | the text names no actor (passive)
+20.3 | p | C | by a conclusion (zaključak), decide on particular objections, order an official, the organ conducting the procedure or a third person to carry out particular acts, and decide on managing the procedure and on other questions where this Law so provides | the text names no actor (passive)
+20.4 | x | PARTY | bring an appeal (žalba) or an objection (prigovor) against the conclusion of st. 3 | the text names no actor (passive)
+20.5 | p | J | correct without delay an obvious technical or clerical error in a conclusion | at the request of the bankruptcy trustee, a creditor or another interested person
+21.1 | p | J | set an oral hearing to establish the conditions for opening the restructuring and bankruptcy procedure
+21.2 | o | J | adopt the decision opening the bankruptcy procedure after hearing the bankruptcy debtor | this does not endanger the purpose of the decision because of special circumstances of the case; the text names no actor (passive)
+21.3 | o | J | explain separately in the decision that the prior hearing of the bankruptcy debtor was left out | the text names no actor (passive)
+21.4 | o | J | examine ex officio all circumstances important for the restructuring and bankruptcy procedure
+21.5 | p | J | hear the bankruptcy debtor, its legal representatives, the creditor that proposed the procedure, witnesses and expert witnesses and take other evidence | to examine the circumstances of st. 4
+22.1 | o | D; BD; their legal representatives; witnesses | give full and true information to the court, the appointed expert witness and the bankruptcy trustee
+22.2 | o | BD; its legal representatives | preserve the bankruptcy estate and refrain from harmful acts that may reduce it
+22.3 | p | J | order appropriate means of coercion, on his own assessment and at the proposal of the temporary or bankruptcy trustee | the bankruptcy debtor or a person obliged to give information does not fulfil the duties of information or participation, or there is a founded suspicion of acts harming the estate or of failure to secure it
+22.4.1 | p | C | order by a decision forced bringing before the court | as a means of coercion of st. 3
+22.4.2 | p | C | order by a decision a fine for a misdemeanour | as a means of coercion of st. 3
+22.5 | p | C | threaten a fine for a misdemeanour in the decision ordering the bringing | the text names no actor (passive)
+22.6 | p | PARTY | appeal to the second-instance court against the decision ordering the bringing within eight days | the text names no actor (passive) | deadline_days=8; deadline_from=delivery of the decision
+22.7 | d | appeal of st. 6 | does not suspend enforcement of the decision
+23.1 | p | PARTY | appeal against the court's decisions | in the cases prescribed by this Law; the text names no actor (passive)
+23.2 | d | time limit for appeal (rok za podnošenje žalbe) | is eight days from publication of the decision, or from its delivery where it was not published | | deadline_days=8; deadline_from=publication or delivery of the decision
+23.3 | d | time limit for the answer to the appeal | is eight days | | deadline_days=8; deadline_from=delivery of the appeal for an answer
+23.4 | p | J | grant the appeal himself | he establishes that the appeal is founded
+23.5 | o | J | deliver the appeal to the second-instance court without delay, at the latest within eight days | he does not grant the appeal | deadline_days=8; deadline_from=receipt of the answer to the appeal or expiry of the time limit for it
+23.6 | c | panel of three judges of the Higher Commercial Court (Viši privredni sud) | decides on the appeal of st. 5
+23.7 | o | panel of st. 6 | decide on the appeal within 15 days | | deadline_days=15; deadline_from=receipt of the appeal
+23.8 | d | appeal (žalba) | suspends enforcement of the decision | this Law does not prescribe otherwise
+24.1 | p | PARTY | file a revision (revizija) against decisions of the second-instance court | only against the decision reviewing the first-instance decision on opening or on concluding the bankruptcy procedure; an appeal was allowed against that decision; the text names no actor (passive)
+24.2 | o | first-instance court (prvostepeni sud) | deliver the revision with the file to the Supreme Court of Republika Srpska without delay, at the latest within three days | | deadline_days=3; deadline_from=receipt of the revision
+24.3 | o | Supreme Court of Republika Srpska (Vrhovni sud Republike Srpske) | decide on the revision within 15 days | | deadline_days=15; deadline_from=receipt of the revision
+25.1 | o | C | deliver court documents ex officio
+25.2 | d | delivery (dostava) | is considered carried out by publication on the court's notice board, its electronic board and in Službeni glasnik Republike Srpske | also where this Law prescribes personal delivery
+25.3 | p | J | order that a court decision, notice or other act be published in a public medium or that the publication be repeated
+25.4 | o | C | state when and where the first publication was made | in a repeated publication; the text names no actor
+25.5 | d | time limits connected with publication | run from the day of the first publication
+25.6 | d | delivery (dostava) | is considered carried out when five working days pass from publication | | deadline_working_days=5; deadline_from=publication
+26 | o | CR | bear its own costs of the procedure | in the restructuring and bankruptcy procedure; this Law does not provide otherwise
+27 | d | organs of the restructuring procedure (organi postupka restrukturiranja) | are the court and the commissioner
+28.1 | o | C | end the restructuring procedure within five months | the text names no actor (passive) | deadline_months=5; deadline_from=opening of the procedure
+28.2 | p | C | extend the time limit of st. 1 by at most 90 days | in justified cases | extension_days_max=90
+29.1 | p | D | propose the restructuring procedure | | | Postupak restrukturiranja...na prijedlog dužnika
+29.1 | p | CR | propose the restructuring procedure | the debtor agrees with the proposal | | na prijedlog povjerioca
+29.2 | o | CR | deliver the debtor's consent with the proposal | the creditor submits the proposal
+29.3.1 | o | proposer of the restructuring procedure | state in the proposal the debtor's business name, seat, numbers, main account number and the bank where it is opened
+29.3.2 | o | proposer of the restructuring procedure | include in the proposal a report on the debtor's financial state and business
+29.3.3 | o | proposer of the restructuring procedure | include in the proposal the plan of financial and operational restructuring
+29.3.4 | o | proposer of the restructuring procedure | include in the proposal a list of the debtor's assets and rights entered in registers
+29.3.5 | o | proposer of the restructuring procedure | include in the proposal proof of total assets, of total income for the previous year and of the number of employees on the day of the report
+29.4 | o | proposer of the restructuring procedure | attach the content of the negotiations with creditors that preceded the proposal and the information given to them | there were negotiations; the text names no actor (passive)
+29.5 | o | proposer of the restructuring procedure | submit the proposal on the form prescribed by the minister's rulebook | the text names no actor (passive) | | Prijedlog za pokretanje...na obrascu
+29.5 | c | MR | prescribes by a rulebook the appearance and content of the form for the proposal | | | čiji izgled
+30.1 | o | C | examine whether the proposal to open the restructuring procedure is acceptable within eight days | | deadline_days=8; deadline_from=submission of the proposal
+30.2 | o | C | call the proposer to supplement the proposal within eight days | the proposal is not complete | deadline_days=8; deadline_from=delivery of the call
+30.3 | o | C | reject the proposal as inadmissible by a decision | the proposer does not supplement it within the time limit of st. 2
+30.4 | p | P | withdraw the proposal to open the restructuring procedure | until the decision on reaching the agreement or on refusing the restructuring procedure is published on the court's notice board
+30.5 | o | P | bear the costs of the restructuring procedure | it withdraws the proposal
+30.6 | o | C | return the unused means to the proposer | the costs of the restructuring procedure are settled and are lower than the advance
+30.7 | o | C | publish the proposal with its documents on the court's notice board, electronic board and the APIF website | the text names no actor (passive)
+31.1 | o | proposer of the restructuring procedure | pay an advance for the costs of the restructuring procedure in the amount set by the court
+31.2 | o | C | reject the proposal as inadmissible | the proposer does not pay the advance within 15 days | deadline_days=15
+31.3 | o | C | decide on opening the restructuring procedure within eight days | the proposal is admissible and founded and the advance is paid | deadline_days=8; deadline_from=establishing that the proposal is admissible and founded and the advance paid
+31.4 | o | C | set the amount of the advance under the rulebook on fees and rewards for the work of the bankruptcy trustee of čl. 95 st. 2
+32.1.1 | o | proposer of the restructuring procedure | include in the report on the debtor's financial state financial reports not older than three months with comparative data from the last annual report | | document_age_months_max=3
+32.1.2 | o | proposer of the restructuring procedure | include in the report a list of workers' gross claims from employment contracts up to the day of the proposal
+*32.1.3 | o | proposer of the restructuring procedure | include in the report a list of obligations to creditors with 1. their identification data, 2. the total value and share of the obligations, 3. the rights of separate satisfaction with the things, legal basis and proceedings started, 4. the things or rights subject to exclusion
+32.1.4 | o | proposer of the restructuring procedure | include in the report a list of the debtor's debtors with the data of čl. 29 st. 3 tač. 1 and the total amount of the obligations
+32.1.5 | o | proposer of the restructuring procedure | include in the report a list of all proceedings started by the debtor before courts and other authorities
+32.2 | d | claims of workers and other creditors stated in the report of st. 1 | are considered reported claims
+33..1 | o | proposer of the restructuring procedure | state in the plan of financial and operational restructuring the facts showing that the preconditions for opening the procedure exist
+33..2 | o | proposer of the restructuring procedure | state in the plan the amount of missing liquid means established from the financial reports
+33..3 | o | proposer of the restructuring procedure | state in the plan the measures of financial and operational restructuring and their effects on liquidity, profitability and removal of insolvency
+33..4 | o | proposer of the restructuring procedure | include in the plan a business plan for the current and at least two following calendar years with an explanation of each position | | years_min=2
+33..5 | o | proposer of the restructuring procedure | include in the plan the balance sheet on the last day of the period of the business plan
+33..6 | o | proposer of the restructuring procedure | include in the plan an analysis of claims by size and category, the expected level of satisfaction and proposed time limits
+33..7 | o | proposer of the restructuring procedure | include in the plan the debtor's offer to creditors on the way, time limits and conditions of satisfying claims
+33..8 | o | proposer of the restructuring procedure | include in the plan a calculation of the costs of restructuring
+34..1 | o | C | reject the proposal to open the restructuring procedure | a restructuring procedure on an earlier proposal is being conducted
+34..2 | o | C | reject the proposal to open the restructuring procedure | two years have not passed since the obligations of an earlier confirmed restructuring procedure were fulfilled | period_years=2
+34..3 | o | C | reject the proposal to open the restructuring procedure | it was not submitted by an authorised proposer
+34..4 | o | C | reject the proposal to open the restructuring procedure | the Banking Agency of Republika Srpska does not give prior consent to converting a credit institution's claim into the debtor's share capital and the debtor does not propose a new plan
+34..5 | o | C | reject the proposal to open the restructuring procedure | in other cases prescribed by this Law
+35.1 | o | C | adopt a decision opening the restructuring procedure and appoint the commissioner | the preconditions for opening it are met
+35.2.1 | o | C | state in the decision opening the restructuring procedure the debtor's name, identification number, seat and addresses | the text names no actor (passive)
+35.2.2 | o | C | state in the decision opening the restructuring procedure the commissioner's name, identification number and address | the text names no actor (passive)
+35.3 | o | C | call the debtor's debtors in the decision to fulfil their obligations to the debtor without delay
+35.4 | o | CRS | report their claims to the court in two copies with proof within 30 days | called by the decision opening the restructuring procedure | deadline_days=30; deadline_from=publication of the decision in Službeni glasnik Republike Srpske | Rješenjem o otvaranju...svoja potraživanja
+35.4 | p | CRS | dispute reported claims they consider non-existent, in two copies and with reasons, within eight days | called by the decision opening the restructuring procedure | deadline_days=8; deadline_from=publication of the written report of the debtor and the commissioner on the reported claims | te u roku od osam dana
+35.5 | o | D; CM | deliver to the court a written statement on each reported claim, acknowledging or disputing it with reasons, within eight days | called by the decision opening the restructuring procedure | deadline_days=8; deadline_from=expiry of the time limit for reporting claims
+35.6 | o | SC | state with the report of the claim its rights, their legal basis and the part of the debtor's assets they concern
+35.7 | o | EC | state its rights, their legal basis and the part of the debtor's assets they concern
+35.8 | o | SC; EC | give with the report of the claim a written statement on postponing satisfaction or exclusion from the object of their right, so that the plan can be implemented
+35.9 | d | creditor that did not deliver the statement on postponement | is considered not to have agreed to postponing satisfaction
+35.10 | o | C | set in the decision a hearing for examining the claims and call the debtor, the commissioner and the creditors
+35.11 | o | C | order in the decision that the opening of the restructuring procedure be noted ex officio in the court register and other public registers
+35.12 | o | D | inform its creditors recorded in the business books of the opening of the restructuring procedure within eight days | | deadline_days=8; deadline_from=publication of čl. 36
+35.13 | o | C | publish the decision opening the restructuring procedure on the court's notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website, and deliver it to the bank where the debtor has its main account
+36.1 | o | C | inform the creditors of the opening of the restructuring procedure
+*36.2 | o | C | include in the notice of st. 1 the 1) operative part of the decision, 2) report on the debtor's financial state and business, 3) plan of financial and operational restructuring and 4) day and hour of posting
+36.3 | o | C | publish the notice of st. 2 on its notice board, electronic board and the APIF website on the day the decision opening the restructuring procedure is adopted | | deadline_days=0; deadline_from=adoption of the decision
+37.1.1 | o | CR | state in the report of the claim its business name, seat and numbers, or its name and address
+37.1.2 | o | CR | state in the report of the claim the debtor's business name, seat and numbers
+37.1.3 | o | CR | state in the report of the claim the amount of due and undue claims, their legal basis and whether an enforceable document exists
+37.1.4 | o | CR | include in the report of the claim proof that the claim exists
+37.2 | p | CR | attach to the report of the claim the voting form on the plan | the text names no actor (passive)
+37.3 | o | C | reject by a decision a report of a claim submitted after the time limit
+37.4 | c | MR | prescribes by a rulebook the form for the report of the claim of st. 1
+38.1 | o | C | appoint the commissioner from the list of bankruptcy trustees, taking into account the number of restructuring and bankruptcy procedures in which that person is already appointed
+38.2 | d | CM | ceases to perform the duty by a decision of the court, conclusion of the restructuring procedure, initiation of the bankruptcy procedure and a decision of the creditors
+39.1.1 | o | CM | examine the state of the debtor's assets and its business
+39.1.2 | o | CM | list the creditors' claims in the table of reported claims and deliver it with the reports to the court for publication within eight days | | deadline_days=8; deadline_from=expiry of the time limit for reporting claims
+39.1.3 | o | CM | list the debtor's workers, calculate their claims and inform them of the amounts entered in the table of reported claims
+39.1.4 | o | CM | publish the written statement of the debtor and the commissioner on the reported claims within eight days | | deadline_days=8; deadline_from=expiry of the time limit for the written statement
+39.1.5 | o | CM | deliver to the court the collected documents on the creditors' claims within eight days | | deadline_days=8; deadline_from=expiry of the time limit in which creditors may dispute reported claims
+39.1.6 | o | CM | publish documents received later
+39.1.7 | o | CM | state whether he considers each report of a claim founded or disputes it, with reasons, and enter the data in the table of reported claims
+39.1.8 | o | CM | dispute claims | he doubts their existence on the basis of creditors' information or for another reason
+39.1.9 | o | CM | supervise the debtor's business, in particular its finances, new obligations, payment security and sales, taking care that its assets are not harmed
+39.1.10 | o | CM | estimate the level of satisfaction of creditors had a bankruptcy procedure been conducted over the debtor
+39.1.11 | o | CM | give an opinion on whether the conditions for concluding the restructuring procedure are met and whether it can be carried out in practice
+39.1.12 | p | CM | engage an auditor, expert witness or other expert | to establish the facts of tač. 10 and 11
+39.1.13 | o | CM | report to the court | the debtor acts contrary to this Law
+39.1.14 | o | CM | supervise the timely and full settlement of the costs of the restructuring procedure
+39.1.15 | o | CM | perform other tasks under this Law
+39.2 | d | provisions on the bankruptcy trustee | apply also to the commissioner | on appointment, supervision, liability, rewards and reimbursement of costs
+40.1.1 | o | C | discontinue the restructuring procedure | the reason for opening it no longer exists
+40.1.2 | o | C | discontinue the restructuring procedure | the value of the established claims is more than 20% higher than the obligations the debtor stated in the proposal | excess_percent=20
+40.1.3 | o | C | discontinue the restructuring procedure | the value of the disputed claims exceeds 30% of the value of the reported claims | disputed_percent_max=30
+40.1.4 | o | C | discontinue the restructuring procedure | the debtor acts contrary to čl. 34 during the procedure
+40.1.5 | o | C | discontinue the restructuring procedure | the debtor fulfils all obligations to creditors before the voting hearing
+40.1.6 | o | C | discontinue the restructuring procedure | it is not confirmed or carried out within five months of its opening, nor within a further 90 days where the court found the extension useful at the proposal of the debtor or the commissioner | deadline_months=5; extension_days_max=90; deadline_from=opening of the restructuring procedure
+40.1.7 | o | C | discontinue the restructuring procedure | in other cases prescribed by this Law
+40.2 | o | C | deliver the decision discontinuing the restructuring procedure to the parties and APIF and publish it on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website
+40.3 | o | C | issue a notice instead of the decision of st. 2 and publish it on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website | a restructuring procedure of small value
+41.1 | o | C | examine the reported claims at the hearing for examining claims | the text names no actor (passive)
+41.2 | d | claims reported within the time limit of this Law | are considered established | the commissioner, the debtor or a creditor did not dispute them
+41.3 | o | C | discuss the disputed claims | the text names no actor (passive)
+41.4 | o | C | draw up a table of acknowledged and disputed claims stating for each claim how far it is acknowledged or disputed, with the reasons for disputing
+41.5 | d | provisions on claims of creditors with a right of exclusion or separate satisfaction | apply appropriately also in the restructuring procedure
+42.1 | o | D | deliver the plan of financial and operational restructuring covering all established and disputed claims at the latest within eight days | the earlier plan does not cover them | deadline_days=8; deadline_from=establishing the table of acknowledged and disputed claims
+42.2 | x | C | proceed to voting on a plan that does not cover all established and disputed claims or does not comply with regulations | the text names no actor (passive)
+42.3 | o | C | discontinue the procedure by a decision | the debtor does not deliver the plan within the time limit of st. 1
+42.4 | o | C | publish the decision of st. 3 on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website
+42.5 | o | C | set the hearing for discussing and voting on the plan within three days | | deadline_days=3; deadline_from=delivery of the plan by the debtor
+42.6 | o | C | publish the changed plan on the notice board, electronic board (when conditions for it exist) and the APIF website
+43.1.1 | d | ranks of creditors in the restructuring procedure | include creditors whose established claims are reduced by their statement on reducing claims
+43.1.2 | d | ranks of creditors in the restructuring procedure | include creditors whose established claims are reduced under the law
+43.1.3 | d | ranks of creditors in the restructuring procedure | include creditors whose claims are disputed
+43.1.4 | d | ranks of creditors in the restructuring procedure | include creditors whose claims the restructuring procedure does not affect
+43.2 | d | established claims of creditors that agree with the proposed plan | are reduced according to their statement on reducing claims
+43.3 | d | statement on reducing claims (izjava o smanjenju potraživanja) | is a part of the voting form
+43.4 | d | established claims of creditors that do not agree with the proposed plan | are reduced by up to 10%, and not less favourably than the satisfaction expected without the settlement | | reduction_percent_max=10
+43.5 | o | D | satisfy the claims of the creditors of st. 4 within two years, spread over time and with the first maturity at the latest within three months | the text names no actor (passive) | deadline_years=2; first_maturity_months_max=3; deadline_from=finality of the decision accepting the plan and confirming the restructuring procedure
+43.6 | p | creditors of disputed claims | declare that they agree with the proposed plan | they conduct litigation to establish the claim; the court allowed them to vote | | Povjerioci spornih...predloženim planom
+43.6 | d | creditors of disputed claims that do not declare themselves | are considered to have voted against | | | a ako se ne izjasne
+43.7 | o | D | secure in the plan the means for the amount creditors with disputed claims would receive had the claims not been disputed | the reduction rules of st. 1 tač. 2 and 3 apply appropriately; the text names no actor
+43.8 | d | provisions on disputed claims in the bankruptcy procedure | apply accordingly to the voting right of creditors with disputed claims
+43.9 | c | Office of the Attorney General of Republika Srpska (Pravobranilaštvo Republike Srpske) | declares itself on accepting the plan for the claims of Republika Srpska, under the law
+44.1 | o | C | set a hearing for discussing and voting on the plan of financial and operational restructuring
+44.2 | o | C | hold the hearing within 30 days | the text names no actor (passive) | deadline_days=30; deadline_from=the day the hearing is set
+44.3 | o | C | publish the call to the discussion and voting and the plan on the notice board (printed "oglasnoj stranici"), electronic board, in Službeni glasnik Republike Srpske and on the APIF website | the text names no actor (passive)
+44.4 | o | authorised representative of the debtor; CM | explain the proposed plan at the hearing (the representative) and then give an opinion on it (the commissioner)
+44.5 | p | D; CM; CRS | take part in the discussion
+44.6 | c | CRS | decide on accepting the plan of financial and operational restructuring
+44.7 | o | CRS | vote in writing on the voting form
+44.8 | o | CRS | deliver the voting form, signed and certified by an authorised person, to the court at the latest before the voting hearing begins | the text names no actor (passive)
+44.9 | o | CR | attach proof that an authorised person signed the form (extract from the court or other register) | the creditor is a legal person; the text names no actor (passive)
+44.10 | d | creditors that do not deliver the voting form before the hearing begins, or deliver one from which the vote is not clear | are considered to have voted against the plan
+44.11 | p | creditors present at the hearing that did not vote before it began | vote in writing at the hearing | | | Povjeriocima prisutnim...glasanje na ročištu
+44.11 | d | creditors present at the hearing that still do not vote | are considered to have voted against the plan | | | a ako to ne učine
+44.12 | o | C | list the creditors present and their voting rights
+44.13 | o | C | draw up separate minutes of the voting, signed by the debtor, the commissioner and the creditors
+44.14 | c | MR | prescribes the form of st. 7 by a rulebook
+45.1 | p | D; majority of the creditors present at the voting hearing | ask the court to postpone the hearing for at most 15 days | the debtor and more than half of the creditors present ask together | postponement_days_max=15
+45.2 | x | C | postpone the voting hearing more than once | the text names no actor (passive) | postponements_max=1
+45.3 | p | D | ask the court to postpone the hearing for 15 days to draw up a new plan | a creditor declares at the voting hearing that it does not agree with the plan | postponement_days=15
+45.4 | o | D | deliver the plan of st. 3 to the court and the creditors with a voting right within eight days | | deadline_days=8; deadline_from=the postponed hearing
+45.5 | o | C | discontinue the procedure by a decision | the debtor does not deliver the new plan within the time limit of st. 4
+45.6 | o | C | publish the plan on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website within three days | the plan was delivered within the time limit of st. 4 | deadline_days=3; deadline_from=delivery of the plan
+45.7 | o | C | accept the plan and confirm the settlement in the restructuring procedure by a decision | at least 25% of the creditors voted for the plan; the sum of the claims of creditors that voted for it is higher than of those that voted against; none of the exceptions of tač. 1 to 3 | votes_percent_min=25 | Sud rješenjem prihvata...restrukturiranja, osim
+45.7.1 | x | C | accept the plan and confirm the settlement | a creditor makes it probable that the plan puts it in a worse position than without the plan
+45.7.2 | x | C | accept the plan and confirm the settlement | it follows from the plan that its implementation will probably not make the debtor solvent by the end of the current and the next two years | period_years=2
+45.7.3 | x | C | accept the plan and confirm the settlement | the plan does not set the satisfaction of the amount creditors would receive had their claims not been disputed
+45.8 | o | C | refuse by a decision the confirmation of the settlement and discontinue the restructuring procedure | the preconditions for the restructuring procedure are not met
+45.9 | o | C | publish the decision accepting the plan and confirming the settlement, or discontinuing the procedure, on the notice board, electronic board, in Službeni glasnik Republike Srpske and on the APIF website, and deliver it to the parties | the text names no actor (passive)
+45.10 | o | C | deliver the final decision confirming the settlement to APIF, the court and the competent authorities for entry in public registers
+45.11 | o | C | deliver the decision of st. 10 to the stock exchange in written or electronic form at the latest on the next day | the debtor is a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=adoption of the decision
+45.12 | o | guarantor (jemac; printed "jamac") | answer to the creditor for the whole amount of its obligation | the reduction of the main debtor's obligation in the restructuring procedure does not reduce the guarantor's obligation
+45.13 | d | obligations written off on the basis of a final settlement in the restructuring procedure | form other (special) reserves of the company and serve to cover business losses
+45.14 | d | CR | does not pay tax on the amount of the claim written off to the debtor under a final settlement in the restructuring procedure
+46.1 | d | legal consequences of opening the restructuring procedure | begin when the decision opening it is published on the court's notice board
+46.2 | d | legal consequences of opening the restructuring procedure | begin for all claims of creditors against the debtor that arose before the procedure was opened
+46.3 | d | restructuring procedure | affects the rights of separate satisfaction of creditors with a right of exclusion or separate satisfaction and the claims of workers of the higher payment rank of čl. 87, 91 and 92
+46.4 | d | provisions of chapter V on the effects of the confirmed bankruptcy plan and supervision of its fulfilment | apply appropriately to the confirmed settlement in the restructuring procedure
+47.1 | x | D | make payments other than those necessary for regular business | from submission of the proposal to open the restructuring procedure until the decision confirming it or not accepting the plan
+47.2 | x | D | alienate or encumber its assets | in the period of st. 1
+47.3 | p | workers of the debtor (radnici dužnika) | receive a wage not lower than the lowest wage in Republika Srpska | for the period of st. 1
+47.4 | o | D | obtain the prior written consent of the commissioner, or of the court where the commissioner was dismissed, for all legal transactions | in the period of st. 1
+47.5 | o | CM; C | give the consent of st. 4 in the shortest time, at the latest within three days | the text names no actor (passive) | deadline_days=3; deadline_from=submission of the request
+47.6 | d | legal transactions concluded contrary to st. 4 | are null and void
+47.7 | x | BANK | collect from the debtor's account bills of exchange, cheques and other payment orders issued before the restructuring procedure was opened | during the procedure; the text names no actor (passive)
+47.8 | p | holder of a bill of exchange | present the bill on which the day of presentation is set and a confirmation that it was not paid because a restructuring procedure was opened over the debtor | the text names no actor
+48.1 | d | litigation, enforcement and administrative proceedings against the debtor started before the restructuring procedure was opened | are interrupted on the day it is opened
+48.2 | d | restructuring procedure | does not affect temporary security measures adopted in criminal proceedings
+48.3 | x | any person | start litigation, enforcement or administrative proceedings | during the restructuring procedure; the text names no actor (passive) | | Tokom trajanja...upravni postupci
+48.3 | d | time limits for bringing an action or another request | do not run | during the restructuring procedure | | niti teku
+48.4.1 | d | proceedings interrupted under st. 1 | continue at the claimant's proposal after the decision on the settlement in the restructuring procedure is final
+48.4.2 | d | proceedings interrupted under st. 1 | continue at the claimant's proposal after the decision discontinuing the restructuring procedure is final
+48.5 | p | claimant (tužilac) | propose that the proceedings continue within 15 days | | deadline_days=15; deadline_from=finality of the decision of st. 4 | Prijedlog za nastavak...ovog člana
+48.5 | d | action (tužba) | is considered withdrawn | the claimant does not keep the time limit | | a ako tužilac
+48.6 | d | creditor that disputed a claim acknowledged by the debtor | acts in the name and for the account of the debtor
+48.7 | d | rules on establishing claims in the bankruptcy procedure | apply accordingly to the procedure for establishing disputed claims
+49.1 | o | BANK | cease to execute the debtor's due obligations | a bank where the debtor has its main or another account; from the day the decision opening the restructuring procedure is delivered
+49.2 | x | BANK | make payments other than under čl. 47
+50.1 | d | limitation period (rok za zastaru) | is interrupted by reporting the claim in the restructuring procedure, from the report until the time limit for payment set in the settlement expires | not for claims the restructuring procedure does not affect
+50.2 | d | limitation period (rok za zastaru) | is interrupted until the decision discontinuing the restructuring procedure is final | the restructuring procedure is not confirmed
+51.1 | d | established claim (utvrđeno potraživanje) | is the main debt and the interest due on the day the restructuring procedure is opened | | | Pod utvrđenim...postupka restrukturiranja
+51.1 | d | established claim (utvrđeno potraživanje) | is the whole amount stated in the enforceable document | the claim is contained in an enforceable document | | a ako je potraživanje
+51.2 | d | percentage paid under the settlement in the restructuring procedure | is calculated on the whole amount of the established claim of st. 1 | the settlement provides that claims are paid in a reduced amount
+51.3 | d | interest (kamate) | does not run from the opening to the end of the restructuring procedure | not for claims the restructuring procedure does not affect
+51.4 | d | provision of st. 3 | does not apply where the restructuring procedure is discontinued | not where it is discontinued because the debtor fulfilled all obligations to creditors
+51.5 | d | satisfied creditors | are not obliged to return what they received | the settlement in the restructuring procedure is not fully carried out
+51.6 | d | claims of the creditors of st. 3 | are considered fully satisfied | the amounts set by the settlement in the restructuring procedure are satisfied
+51.7 | o | creditors partly satisfied in the restructuring procedure | report their claims in the bankruptcy procedure reduced by the amount received
+51.8 | o | creditors not even partly satisfied under the settlement | report their claims in the bankruptcy procedure in the amount of the settlement concluded in the restructuring procedure
+52.1 | o | credit institution (kreditna institucija) | ask the Banking Agency of Republika Srpska for prior consent before the voting hearing is set | the plan proposes converting its claim into the debtor's share capital; by this it would exceed the limit on investments in the capital of non-financial institutions
+52.2 | o | credit institution (kreditna institucija) | attach the plan of financial and operational restructuring to the reasoned request
+52.3 | o | Banking Agency of Republika Srpska (Agencija za bankarstvo Republike Srpske) | decide on the prior consent within ten days | | deadline_days=10; deadline_from=receipt of the request
+52.4 | d | prior consent of st. 1 | does not bind the credit institution at the voting hearing
+52.5 | o | D | inform the court without delay | the Banking Agency of Republika Srpska refuses the prior consent | | Ako Agencija...obavijesti sud
+52.5 | o | C | act under "člana 34. stav 5." (čl. 34 has no numbered paragraphs) | the Banking Agency of Republika Srpska refused the prior consent | | koji će postupiti
