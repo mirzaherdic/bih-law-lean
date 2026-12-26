@@ -618,6 +618,13 @@ class UnanchoredTest(unittest.TestCase):
             hits, linter = lint({"čl. 58": ["(1) a", "(2) b"], "čl. 281": [text]})
             self.assertEqual((hits, linter.stats["resolved by rule: penal"]), ([], 0), text)
 
+    def test_penal_provision_closed_by_an_abbreviated_act(self):
+        fine = "Novčanom kaznom od 500 KM kaznit će se ko unese robu (čl. 48. i 202, u vezi s članom 3.{})."
+        hits, linter = lint({"čl. 6": [fine.format(" ZCPBiH")]})
+        self.assertEqual((hits, linter.stats["resolved by rule: penal"]), ([], 0))
+        hits, linter = lint({"čl. 6": [fine.format("")]})   # no act named: still this act
+        self.assertEqual({h[1] for h in hits}, {"čl. 48", "čl. 202", "čl. 3"})
+
     def test_own_title(self):
         title = "Izborni zakon Bosne i Hercegovine"
         arts = {"čl. 1.8": ["(1) a"], "čl. 1.10": ["u skladu s članom 1.8 stav (2) Izbornog zakona BiH i članom 1.8 stav (3) "

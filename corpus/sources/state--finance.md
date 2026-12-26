@@ -49,6 +49,17 @@ finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na
   2022 no. 13; 2023 no. 5; 2024 no. 4; 2025 no. 5; 2026 nos. 1, 5, and others the command lists (`gazette_toc.py --match DISCIPLINSK --match 'UPRAV. ZA INDIREKTNO'`).
 - The act page types two Latin 'a' as Cyrillic (čl. 19 tač. h and k); corrected, see `meta.json`.
 
+## Customs laws (MH-2203)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o carinskim prekršajima Bosne i Hercegovine (28/22) | sluzbenilist.ba act page `akt/aaSOa8R2btI=` | **Ingested** (46 articles), `state_customs_misdemeanours.py`. Compared word by word with the UIO's PDF of the gazette pages (`PROPISI/3_Carina/1_Zakoni/B/B-8-…-28-22-06-05-22.pdf`), an OCR'd scan: only misread letters and digits differ |
+| state | Zakon o carinskim prekršajima Bosne i Hercegovine (88/05) | UIO, B-7 in the same folder | **Not ingested**: repealed by 28/22 čl. 45; it matters only for proceedings begun before 1. 8. 2022 and as the more favourable law (28/22 čl. 44) |
+| state | Zakon o carinskoj politici u Bosni i Hercegovini (58/15) | sluzbenilist.ba act page `akt/tXsn4zVFCEA=` (free, whole text, 279 articles) | Not ingested yet, to be ingested: 28/22 fines breaches of its articles, and the VAT, excise and indirect tax procedure laws refer to customs regulations. No amending law in the act lists 2015–2026 |
+| state | Odluka o provođenju Zakona o carinskoj politici u BiH (13/19; amended 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26) | act page `akt/WUZrKpU9vmY=` | Not ingested: 566 articles and technical annexes. Čl. 566 st. 1 with 23/22 gives the day from which 58/15 and 28/22 apply, 1. 8. 2022 |
+
+- **Amendments**: act lists 2005–2026, no act amending 28/22 (issues with an empty act list not covered are named in `meta.json`).
+
 ## Tax bylaws (MH-74)
 
 | Legal order | Bylaw (law it implements) | Source | Status |

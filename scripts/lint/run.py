@@ -713,7 +713,8 @@ class Linter:
 
         - penal: the citing article sets a fine (a penal provision) and the chain ends its clause (";", ")", "]",
           end of line, or ", u vezi s …"), with no act named before it on that line: "suprotno odredbi člana 58
-          stava 3;" is read as this act, as the parenthesis rule reads "(član 49. stav 2.)";
+          stava 3;" is read as this act, as the parenthesis rule reads "(član 49. stav 2.)"; not when an act's
+          abbreviation closes the parenthesis (ABBREVIATED_AFTER);
         - roman_self: in the FBiH Constitution (ids "IV.C.10"), an id with more than one part ("članom IV. C. 10.
           (1)") followed by no capitalised word (an act's name) is its own article: no other act in the corpus
           numbers so;
@@ -734,7 +735,8 @@ class Linter:
         text = " ".join(next(e["paragraphs"] for e in act.entries if e["article"] == citing))
         if PENAL.search(read(text)):
             line = lat[lat.rfind("\n", 0, ch.start) + 1:ch.start]
-            if re.match(r"[ \t]*(?:[;)\]]|,[ \t]*u vezi s|,?[ \t]*(?:\n|$))", rest) and not ACT_NAME.search(line):
+            if re.match(r"[ \t]*(?:[;)\]]|,[ \t]*u vezi s|,?[ \t]*(?:\n|$))", rest) and not ACT_NAME.search(line) \
+                    and not ABBREVIATED_AFTER.match(rest):
                 return "penal", ch.end
         return None
 
@@ -937,6 +939,9 @@ ACT_AFTER = re.compile(r"\s*,?\s*(?:Ustava|Zakona|Aneksa|Amandmana|Sporazuma|Kon
 PENAL = re.compile(r"novčan\w* kazn|kazn(?:it|i)[ \t]*će se|kazniće se|kaznom (?:od|u iznosu)", re.I)
 # An act named on the line before a chain ("suprotno Zakonu o …, članu 5;"): the penal rule does not apply.
 ACT_NAME = re.compile(r"\b(?:Zakon|Pravilnik|Uredb|Odluk|Statut|Ustav|Konvencij|Sporazum|Protokol|Uputstv)\w*")
+# "(čl. 48. i 202, u vezi s članom 3. ZCPBiH)": the abbreviation of another act closes the parenthesis and names the act of every
+# article in it (MH-2203, state Zakon o carinskim prekršajima čl. 6, 7).
+ABBREVIATED_AFTER = re.compile(r",[ \t]*u vezi s[^();\n]*[ \t][A-ZČĆŽŠĐ]{2,}\w*[ \t]*\)")
 
 
 # "krivičnih djela: Ubistvo (član 166.), Otmica (član 180.)": a list of offences names each by its title in the criminal

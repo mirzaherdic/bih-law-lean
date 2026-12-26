@@ -31,7 +31,8 @@ errors, and all of them to the generated `findings/lint.json` (`documentation/fi
 - Anchor rules for chains with none (MH-263), each read as this act and marked `probable`; `--show rules` lists every
   chain so resolved:
   - `penal`: in an article that sets a fine, a chain that ends its clause (";", ")", "]", end of line, ", u vezi s")
-    with no act named before it on that line ("suprotno odredbi člana 58 stava 3;");
+    with no act named before it on that line ("suprotno odredbi člana 58 stava 3;"), nor an act's abbreviation closing the
+    parenthesis after ", u vezi s" ("(čl. 48. i 202, u vezi s članom 3. ZCPBiH)", MH-2203);
   - `roman_self`: in the FBiH Constitution, an id of more than one part ("članom IV. C. 10. (1)") not followed by an
     act's name (no other corpus act numbers so; "(1)" after the id is its paragraph);
   - `title`: the act's own title after the chain, also with "BiH" for "Bosne i Hercegovine" ("članova 1.8а, 1.8b ili

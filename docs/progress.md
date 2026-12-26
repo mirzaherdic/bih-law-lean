@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2203 · State Zakon o carinskim prekršajima BiH (28/22) ingested: 46 articles, 212 norms; linter no longer reads '(čl. 48. i 202, u vezi s članom 3. ZCPBiH)' as this act; candidate search and the customs policy law 58/15 filed
 - 2026-12-26 · MH-1820 · BIH-2051, BIH-2054, BIH-2055 cross-checked and certified (Kanton Posavski and Kanton 10 against the FBiH health care law: the plan specialisations are approved on; training at faculties). The second modules were built blind, but committed just after the first were opened (a failed commit); recorded in each explanation.
 - 2026-12-26 · MH-2217 · Srednjobosanski kanton: decree on police allowances (13/26) and police collective agreement (7/25, extended 8/26) ingested, articles only; no rate for weekend work and no minister's bylaw found in the gazettes read or on the Ministry's site, so BIH-2050 stays a candidate; norms and leads: MH-2225
 - 2026-12-26 · MH-2205 · Norms of the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20): 161 norms on 27 articles, no unread or ambiguous unit; convention for state aid laws, more leads in the act's note; candidate search filed
