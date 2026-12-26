@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1758 · Certify: FBiH citizenship law and rulebook vs the state citizenship law. BIH-2323 to 2327 proved once (2327 if 'vojne obaveze' are found unfulfilled, an open term; 2325 against the rulebook only, the two laws being settled by čl. 33 tač. a); BIH-2328 and 2329 left candidates (at most five per issue) with their own certify issue
 - 2026-12-26 · MH-1754 · Cross-check of BIH-1967 to BIH-1971 (local communities in the Unsko-sanski and Zapadnohercegovački laws on local self-government against the federal framework law 49/06: legal personality, entrusted tasks, election procedure, organs): all five proved a second time (GenuineConflict) and certified; differences recorded in each explanation
 - 2026-12-26 · MH-1755 · Cross-check of BIH-1974 (who decides on a municipality's temporary financing, Zeničko-dobojski kanton): certified
 - 2026-12-26 · MH-1756 · Administrative fees laws of the FBiH and Zapadnohercegovački kanton: BIH-2314, 2315 (GenuineConflict) and 2316 (ImpossibleDuty) proved once; cross-check issue filed

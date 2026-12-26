@@ -25,7 +25,19 @@
       "quote": "da je ispunio svoje vojne obaveze."
     }
   ],
-  "explanation": "Both laws list the conditions of release. The state law has five, the last that the applicant has fulfilled his military obligations; the FBiH law has the first four and leaves that one out, and the rulebook 85/16 čl. 35 asks for no evidence of it. An applicant with an unmet military obligation may be released under the one and not under the other. Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) the FBiH law says at its start that it follows the state law (čl. 1), so the missing condition might be read in. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "Both laws list the conditions of release. The state law has five, the last that the applicant has fulfilled his military obligations; the FBiH law has the first four and leaves that one out, and the rulebook 85/16 čl. 35 asks for no evidence of it. An applicant with an unmet military obligation may be released under the one and not under the other. Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) the FBiH law says at its start that it follows the state law (čl. 1), so the missing condition might be read in. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. Two texts in force still reckon with such obligations: the treaty on dual citizenship with Croatia (Međunarodni ugovori 10/11, čl. 5 st. 2: 'sve obaveze iz područja odbrane') and the FBiH criminal code (čl. 2 st. 4, persons in the reserve while serving in the Armed Forces of BiH). Doubt (2) would remove the conflict (apart_if_read_in); it is not taken, as čl. 1 states an aim and adds no condition to the list. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
   "found_in": "MH-1414",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2327",
+    "theorem": "BihLaw.Findings.Bih2327.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "da je ispunio svoje vojne obaveze",
+      "article": "čl. 21 tač. e",
+      "decided_by": "the entity authority deciding on the release and the Ministry of Civil Affairs reviewing it, under the legislation on defence",
+      "why": "the law does not say which obligations are meant or who has them; the law on defence is not in the corpus"
+    }
+  ]
 }

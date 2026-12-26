@@ -125740,9 +125740,13 @@
         "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu"
       }
     ],
-    "explanation": "The Federal Ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the FBiH law it is in force on 30 August, by the state law on 1 September. In between the Federal Ministry must, under the one, put the clause on its entry into force and serve it (rulebook 85/16 čl. 60 st. 1, 2); under the other the Ministry of Civil Affairs can still find that the conditions are not met. Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms also start from different events, sending and delivery, so where the post takes long the federal term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "The Federal Ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the FBiH law it is in force on 30 August, by the state law on 1 September. In between the Federal Ministry must, under the one, put the clause on its entry into force and serve it (rulebook 85/16 čl. 60 st. 1, 2); under the other the Ministry of Civil Affairs can still find that the conditions are not met. Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms also start from different events, sending and delivery, so where the post takes long the federal term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2323",
+      "theorem": "BihLaw.Findings.Bih2323.conflict"
+    }
   },
   {
     "id": "BIH-2324",
@@ -125789,9 +125793,13 @@
         "quote": "Lice koje izgubi državljanstvo BiH istovremeno gubi i državljanstvo entiteta."
       }
     ],
-    "explanation": "The embassy in Vienna posts the ruling on renunciation on 1 March; the woman receives it on 9 March. By the state law she stopped being a citizen of BiH, and so of the Federation, on 1 March. By the FBiH law she was a citizen of the Federation until 9 March. A child born to her on 5 March is born to a citizen under the one and to a foreigner under the other. The FBiH law itself has the two citizenships end together (čl. 2 st. 3). Doubts: (1) renunciation is decided by the Ministry of Civil Affairs alone (state law čl. 31 st. 1, FBiH law čl. 33 tač. d), so čl. 18 st. 4 may be read as only echoing the state rule; (2) the state law's own čl. 24 st. 1 also speaks of service, but čl. 19 st. 3 is the narrower rule for renunciation. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "The embassy in Vienna posts the ruling on renunciation on 1 March; the woman receives it on 9 March. By the state law she stopped being a citizen of BiH, and so of the Federation, on 1 March. By the FBiH law she was a citizen of the Federation until 9 March. A child born to her on 5 March is born to a citizen under the one and to a foreigner under the other. The FBiH law itself has the two citizenships end together (čl. 2 st. 3). Doubts: (1) renunciation is decided by the Ministry of Civil Affairs alone (state law čl. 31 st. 1, FBiH law čl. 33 tač. d), so čl. 18 st. 4 may be read as only echoing the state rule; (2) the state law's own čl. 24 st. 1 also speaks of service, but čl. 19 st. 3 is the narrower rule for renunciation. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758. A third doubt: čl. 2 st. 3 of the FBiH law could be read as an exception to čl. 18 st. 4, so that the end of citizenship of BiH on posting ends that of the Federation too and nothing collides (apart_if_art2_governs). It is not taken: čl. 18 st. 4 is written for those who live abroad, repeats the state sentence with one of its two events left out, and no words make it give way. A ruling handed over in person and not posted ends both on one day. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2324",
+      "theorem": "BihLaw.Findings.Bih2324.conflict"
+    }
   },
   {
     "id": "BIH-2325",
@@ -125838,9 +125846,13 @@
         "quote": "Odluke o sticanju ili prestanku državljanstva BiH donosi Ministarstvo civilnih poslova Bosne i Hercegovine (u daljem tekstu: Ministarstvo), osim odluka iz čl. 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 21., 22. i 42."
       }
     ],
-    "explanation": "A citizen of Serbia living in Tuzla applies under the treaty on dual citizenship. The rulebook has the Federal Ministry decide, does not send its decision to the Ministry of Civil Affairs (čl. 59 st. 5) and records him as having acquired the citizenship of BiH and of the Federation by it (čl. 80 st. 1 tač. b). The state law gives every decision on acquiring or losing citizenship of BiH to the Ministry of Civil Affairs except those under the articles it lists; acquisition and loss by international agreement (čl. 5 tač. e, čl. 18 tač. d) are not listed, and čl. 35 st. 1 has that Ministry keep the record of them. The FBiH law čl. 33 tač. a gives these cases to the Federal Ministry only 'ako propisom Bosne i Hercegovine nije drugačije određeno', so for them the law gives way and the rulebook does not. For loss, tač. d of the same article names only renunciation and withdrawal as the state Ministry's. Doubts: (1) the treaties might name the body that decides, but none does (read in MH-1761): the one with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 1 st. 4), and the one with Croatia (10/11, čl. 1) leave the procedure to the laws of each state, the one with Sweden (2/06, čl. 1) the acquisition to national law; (2) the federal decision may be read as one on the citizenship of the Federation alone, but whoever has it is a citizen of BiH (state law čl. 2 st. 1). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the rulebook is 85/16 with 38/22 and 26/25; the state law is the official consolidated text 22/16. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A citizen of Serbia living in Tuzla applies under the treaty on dual citizenship. The rulebook has the Federal Ministry decide, does not send its decision to the Ministry of Civil Affairs (čl. 59 st. 5) and records him as having acquired the citizenship of BiH and of the Federation by it (čl. 80 st. 1 tač. b). The state law gives every decision on acquiring or losing citizenship of BiH to the Ministry of Civil Affairs except those under the articles it lists; acquisition and loss by international agreement (čl. 5 tač. e, čl. 18 tač. d) are not listed, and čl. 35 st. 1 has that Ministry keep the record of them. The FBiH law čl. 33 tač. a gives these cases to the Federal Ministry only 'ako propisom Bosne i Hercegovine nije drugačije određeno', so for them the law gives way and the rulebook does not. For loss, tač. d of the same article names only renunciation and withdrawal as the state Ministry's. Doubts: (1) the treaties might name the body that decides, but none does (read in MH-1761): the one with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 1 st. 4), and the one with Croatia (10/11, čl. 1) leave the procedure to the laws of each state, the one with Sweden (2/06, čl. 1) the acquisition to national law; (2) the federal decision may be read as one on the citizenship of the Federation alone, but whoever has it is a citizen of BiH (state law čl. 2 st. 1). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the rulebook is 85/16 with 38/22 and 26/25; the state law is the official consolidated text 22/16. Proved in MH-1758, against the rulebook only: between the two laws the clause of čl. 33 tač. a settles the case for the state law (law_settled). Read into the rulebook, the clause would settle this pair too; it is not taken, as čl. 59, 60, 68, 69 and 80 build the procedure on the Federal Ministry's own ruling. A further doubt: under the treaties with Sweden and Croatia, which leave the acquisition to national law, the person may be read as naturalising under state law čl. 9 with the earlier citizenship kept (čl. 9 st. 1 tač. f), which the entity decides; the clear case is the treaty with SR Yugoslavia, whose čl. 1 st. 2 to 4 sets conditions of its own. No treaty provides for a loss of citizenship, so that half (čl. 68 st. 1) has no case today. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2325",
+      "theorem": "BihLaw.Findings.Bih2325.conflict"
+    }
   },
   {
     "id": "BIH-2326",
@@ -125869,9 +125881,13 @@
         "quote": "da se protiv njega ne vodi krivični postupak zbog učinjenog krivičnog djela koje se goni po službenoj dužnosti"
       }
     ],
-    "explanation": "A citizen of the Federation living in Sarajevo is on trial in Banja Luka for robbery under the criminal code of Republika Srpska. He applies for release and has a guarantee of German citizenship. The FBiH law asks only that no proceedings run under the codes of the Federation and of BiH, so he meets its conditions and release may be granted. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for the code of the Brčko Distrikt, and for one sentenced outside the Federation who has not served the sentence. Doubts: (1) release may be granted, not must, so the Federal Ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A citizen of the Federation living in Sarajevo is on trial in Banja Luka because, in charge of a budget user in Republika Srpska, he took on obligations beyond the funds available (Krivični zakonik Republike Srpske čl. 324). He applies for release and has a guarantee of German citizenship. The FBiH law asks only that no proceedings run under the codes of the Federation and of BiH, so he meets its conditions and release may be granted. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for the code of the Brčko Distrikt, and for one sentenced outside the Federation who has not served the sentence. Doubts: (1) release may be granted, not must, so the Federal Ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 on two readings of 'u skladu s Krivičnim zakonom Federacije'. If the words mean the code under which the trial runs, any offence tried in Republika Srpska will do. If they mean an act that is an offence by the FBiH code wherever it is tried, most ordinary offences count, since that code reaches a citizen of BiH also for acts outside the Federation (Krivični zakon FBiH čl. 13 st. 2); čl. 324 is an offence it does not have, so the example holds on both. That čl. 324 is prosecuted ex officio is read from the code (it says so where a motion is needed, čl. 131 st. 3); the RS criminal procedure law is not in the corpus. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2326",
+      "theorem": "BihLaw.Findings.Bih2326.conflict"
+    }
   },
   {
     "id": "BIH-2327",
@@ -125900,9 +125916,21 @@
         "quote": "da je ispunio svoje vojne obaveze."
       }
     ],
-    "explanation": "Both laws list the conditions of release. The state law has five, the last that the applicant has fulfilled his military obligations; the FBiH law has the first four and leaves that one out, and the rulebook 85/16 čl. 35 asks for no evidence of it. An applicant with an unmet military obligation may be released under the one and not under the other. Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) the FBiH law says at its start that it follows the state law (čl. 1), so the missing condition might be read in. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "Both laws list the conditions of release. The state law has five, the last that the applicant has fulfilled his military obligations; the FBiH law has the first four and leaves that one out, and the rulebook 85/16 čl. 35 asks for no evidence of it. An applicant with an unmet military obligation may be released under the one and not under the other. Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) the FBiH law says at its start that it follows the state law (čl. 1), so the missing condition might be read in. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. Two texts in force still reckon with such obligations: the treaty on dual citizenship with Croatia (Međunarodni ugovori 10/11, čl. 5 st. 2: 'sve obaveze iz područja odbrane') and the FBiH criminal code (čl. 2 st. 4, persons in the reserve while serving in the Armed Forces of BiH). Doubt (2) would remove the conflict (apart_if_read_in); it is not taken, as čl. 1 states an aim and adds no condition to the list. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2327",
+      "theorem": "BihLaw.Findings.Bih2327.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "da je ispunio svoje vojne obaveze",
+        "article": "čl. 21 tač. e",
+        "decided_by": "the entity authority deciding on the release and the Ministry of Civil Affairs reviewing it, under the legislation on defence",
+        "why": "the law does not say which obligations are meant or who has them; the law on defence is not in the corpus"
+      }
+    ]
   },
   {
     "id": "BIH-2328",

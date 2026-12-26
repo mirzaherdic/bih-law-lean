@@ -88,6 +88,17 @@ citizenship law ("RL", 59/14) and the three dual citizenship treaties came with 
 
 RL within itself and against SL is not searched; leads in `corpus/notes/rs.md`.
 
+## Certification of batch 2 (MH-1758)
+
+- **BIH-2323** proved once: length and start of the term differ; also with '60 dana' read as two months. Nothing collides only if delivery is read as sending too.
+- **BIH-2324** proved once. CL čl. 2 st. 3 (the two citizenships end together), read as an exception to čl. 18 st. 4, would remove it; not taken.
+- **BIH-2325** proved once, against the rulebook only: CL čl. 33 a gives way to SL, so the two laws are settled. The clear case is the treaty with SR Yugoslavia (conditions of its own);
+  under those with Sweden and Croatia the person may be read as naturalising under SL čl. 9, which the entity decides. No treaty provides for a loss.
+- **BIH-2326** proved once on two readings of 'u skladu s Krivičnim zakonom Federacije': that code also reaches a citizen for acts outside the Federation (KZ čl. 13 st. 2), so the witness
+  is an offence only the RS code has (čl. 324). The RS code in the corpus is partial and has no article on robbery; the earlier example was replaced.
+- **BIH-2327** proved once **if** the applicant is found not to have fulfilled 'svoje vojne obaveze' (open term; the law on defence is not in the corpus).
+- **BIH-2328, 2329** left candidates (at most five formalizations per issue), with a certify issue of their own.
+
 ## Tools
 
 - `definitions.py` on SL, GR, CL, CR: one definition, no circle, no term defined twice.
