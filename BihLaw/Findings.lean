@@ -2586,11 +2586,14 @@ import BihLaw.Findings.Bih2061CrossCheck
 import BihLaw.Findings.Bih2062
 import BihLaw.Findings.Bih2063
 import BihLaw.Findings.Bih2064
+import BihLaw.Findings.Bih2064CrossCheck
 import BihLaw.Findings.Bih2065
 import BihLaw.Findings.Bih2066
+import BihLaw.Findings.Bih2066CrossCheck
 import BihLaw.Findings.Bih2067
 import BihLaw.Findings.Bih2069
 import BihLaw.Findings.Bih2070
+import BihLaw.Findings.Bih2070CrossCheck
 import BihLaw.Findings.Bih2072
 import BihLaw.Findings.Bih2073
 import BihLaw.Findings.Bih2074
