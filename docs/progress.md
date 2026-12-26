@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1949 · Certify: BIH-2675, BIH-2677, BIH-2681, BIH-2685, BIH-2686, BIH-2688 proved (suspension of cantonal civil servants on an indictment vs ZKP FBiH čl. 19)
 - 2026-12-26 · MH-1950 · BIH-2680, 2683, 2687, 2690 proved once: suspension, removal or end of contract on an indictment (higher education TK and BPK, police commissioner ZDK, public attorney Posavina) vs čl. 19 of the FBiH ZKP, on the reading of BIH-2146
 - 2026-12-26 · MH-1947 · Bars on posts, police entry and weapon approvals because of an indictment, and civil service čl. 59 (FBiH, SBK, ZDK, HNK), against ZKP čl. 19: 17 candidates BIH-3299 to 3315; a bar is a limitation in the sense of čl. 19; federal police and employees laws stay dropped as later. Rest: MH-2336; certify MH-2333 to 2335
 - 2026-12-26 · MH-1948 · Cross-check: BIH-2237 to BIH-2241 certified (two penalty bands for one act in the FBiH Krivični zakon); second formalizations in BihLaw/Findings/Bih2237CrossCheck.lean to Bih2241CrossCheck.lean

@@ -3080,9 +3080,15 @@ import BihLaw.Findings.Bih2670
 import BihLaw.Findings.Bih2671
 import BihLaw.Findings.Bih2672
 import BihLaw.Findings.Bih2673
+import BihLaw.Findings.Bih2675
+import BihLaw.Findings.Bih2677
 import BihLaw.Findings.Bih2680
+import BihLaw.Findings.Bih2681
 import BihLaw.Findings.Bih2683
+import BihLaw.Findings.Bih2685
+import BihLaw.Findings.Bih2686
 import BihLaw.Findings.Bih2687
+import BihLaw.Findings.Bih2688
 import BihLaw.Findings.Bih2690
 import BihLaw.Findings.Bih2981
 import BihLaw.Findings.Bih3016

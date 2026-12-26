@@ -37,6 +37,10 @@ istraga, pritvor) over all cantonal acts added the provisions marked +.
 | BIH-2689 | BPK | Закон о средњем образовању и одгоју čl. 144 st. 1 + | head of a secondary school |
 | BIH-2690 | BPK | Закон о високом образовању čl. 59 st. 3, 7, 10 + | employees, office holders, contractors; listed offences |
 
+**Batch 2 (MH-1949)**: BIH-2675, 2677, 2681, 2685, 2686 and 2688 proved, on the reading of BIH-2146. For the later batches: a confirmed indictment means evidence of the
+offence, so a power to suspend on that evidence, without harm to the service, is as a rule given in the same case. It is read as part of the proceedings where the article's
+heading or opening says so, with the other reading as a control. Full pay (KS, K10, BPK) makes the 'ograničenje prava' weaker; said in each finding.
+
 ## Dropped
 
 | Provision | Reason |
