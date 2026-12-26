@@ -1,0 +1,224 @@
+{
+ "issue": "MH-2352",
+ "kind": "sweep",
+ "title": "Family codes of Republika Srpska and Brčko distrikt: find candidates within each code, against the constitutions and human-rights acts, with the FBiH code as a source of readings",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/porodicni-zakon",
+   "fingerprint": "e53448c8fc44c12a428d9c341c4d032aebce544674ed55305f65c5dbcb454acd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "d5d60d04048868898b37f15450a4aae8db9a314ec6f7fc58eb862ad9afc6aa7a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "Every article of both codes read and compared within the act, with the constitutions, the human-rights acts and the other laws the leads file names, and with the findings on the FBiH code. Each lead of MH-2319 is decided in the leads file.",
+    "findings": [
+     "BIH-3700",
+     "BIH-3702",
+     "BIH-3703",
+     "BIH-3704",
+     "BIH-3705",
+     "BIH-3706",
+     "BIH-3708",
+     "BIH-3709"
+    ],
+    "related": [
+     "BIH-2094",
+     "BIH-2095",
+     "BIH-2096",
+     "BIH-2097",
+     "BIH-2098",
+     "BIH-2099",
+     "BIH-2100"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Brčko čl. 226",
+     "Brčko čl. 284"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md",
+     "scripts/discovery/schedules/brcko-pz-226.json"
+    ],
+    "note": "Interim maintenance by who claims it: two genuine collisions, both also found by reading.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-pz-226"
+    ],
+    "findings": [
+     "BIH-3704",
+     "BIH-3705"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "No other two provisions of one act sort the same cases by several features; the pairs that meet do so on one condition each and were compared by reading.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 35",
+     "Brčko čl. 26",
+     "Brčko čl. 81 st. 1, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md",
+     "scripts/discovery/schedules/rs-pz-35.json",
+     "scripts/discovery/schedules/brcko-pz-26.json",
+     "scripts/discovery/schedules/brcko-pz-81.json"
+    ],
+    "note": "Age for marriage and age of the adopter: no collision once the exceptions in the text apply.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-pz-35 brcko-pz-26 brcko-pz-81"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS čl. 292 st. 1",
+     "RS čl. 175",
+     "RS čl. 137",
+     "Brčko čl. 81 st. 2",
+     "Brčko čl. 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "RS čl. 292 st. 1: both limits are shares of amounts that depend on the wage, the income and the number of persons; compared by hand, see semantic (BIH-3700). RS čl. 175 and Brčko čl. 81 st. 2: a condition on either of two adopters. RS čl. 137 and Brčko čl. 57: 'mlađe' and 'starije od 16' leave the age of 16 itself to the reading of completed years. Compared by reading, no defect in these."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "Conditions and in-text references read. Wrong references (RS čl. 29 st. 3, 34 st. 3, 136; Brčko čl. 242 st. 2, 290 st. 1) are slips that leave the articles working.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "Every time limit read with what starts it. RS čl. 316 st. 3 counts from the law's entry into force for contracts concluded later.",
+    "findings": [
+     "BIH-3701"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "definitions.py: 15 definitions, one circle (Brčko čl. 5 st. 1), no pair of one term in one legal order.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/porodicni-zakon corpus/brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-3707"
+    ],
+    "related": [
+     "BIH-2101"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "Procedures read against their outcomes (parentage, adoption, guardianship, maintenance, property). No situation the acts expressly take up was found without an outcome; where two rules both answer, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1–351 (all)",
+     "Brčko čl. 1–294 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "RS: 27/24, 59/24, 20/25 and 61/25 are in the text used and no candidate rests on a replaced version; the clause of 61/25 čl. 3 st. 1 on čl. 141a is decided in the leads file. Pending cases stay under the earlier law (RS čl. 343, 344; Brčko čl. 291 st. 1), which is not in the corpus. Brčko: not amended.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS čl. 292 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2352-family-codes-rs-brcko.md"
+    ],
+    "note": "RS čl. 292 st. 1 is the one place where several numeric limits bind one amount. It depends on the average wage, the payer's income and the number of persons, which no tool here takes; compared by hand (BIH-3700, under semantic)."
+   }
+  ]
+ }
+}

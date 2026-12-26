@@ -1,0 +1,169 @@
+{
+ "act_dir": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+ "version": "23/07, not amended",
+ "id": "brcko-pz-226",
+ "module": "BrckoPz226",
+ "title": "Brčko Porodični zakon čl. 226 and 284: interim maintenance ordered ex officio or only on a proposal, by who claims it",
+ "situation": {
+  "name": "InterimMaintenance",
+  "doc": "A claim for maintenance in which an interim measure is considered, by whether the claimant is a minor child, an adult child under continued parental care (čl. 140), or an adult child unable to work without means (čl. 195 st. 2)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "minor",
+   "kind": "bool",
+   "name": "the claimant is a minor child",
+   "evidence": {
+    "article": "čl. 226 st. 1",
+    "quote": "maloljetnog djeteta"
+   }
+  },
+  {
+   "field": "care",
+   "kind": "bool",
+   "name": "an adult child over whom the parents exercise parental care",
+   "evidence": {
+    "article": "čl. 226 st. 1",
+    "quote": "punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje"
+   }
+  },
+  {
+   "field": "unable",
+   "kind": "bool",
+   "name": "an adult child of čl. 195 st. 2 (unable to work, without sufficient means)",
+   "evidence": {
+    "article": "čl. 284 st. 1",
+    "quote": "punoljetnog djeteta iz stava 2 člana 195 ovog zakona"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Initiative",
+  "doc": "on whose initiative the court orders the measure",
+  "values": [
+   {
+    "ctor": "exOfficio",
+    "label": "po službenoj dužnosti"
+   },
+   {
+    "ctor": "onProposal",
+    "label": "samo na prijedlog"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every proceeding for maintenance",
+  "evidence": {
+   "article": "čl. 226 st. 2",
+   "quote": "U ostalim parnicama za izdržavanje sud će odrediti privremenu mjeru radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 226 st. 1",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-226-1",
+   "given": [
+    [
+     "minor",
+     true,
+     "maloljetnog djeteta"
+    ]
+   ],
+   "when": [],
+   "out": "exOfficio",
+   "evidence": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremenu mjeru radi davanja izdržavanja.",
+   "or": [
+    {
+     "given": [
+      [
+       "care",
+       true,
+       "punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje"
+      ]
+     ],
+     "when": [],
+     "evidence": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremenu mjeru radi davanja izdržavanja."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 226 st. 2",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-226-2",
+   "given": [
+    [
+     "minor",
+     false,
+     "U ostalim parnicama za izdržavanje"
+    ],
+    [
+     "care",
+     false,
+     "U ostalim parnicama za izdržavanje"
+    ]
+   ],
+   "when": [],
+   "out": "onProposal",
+   "evidence": "U ostalim parnicama za izdržavanje sud će odrediti privremenu mjeru radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+  },
+  {
+   "cite": "čl. 284 st. 1",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-284-1",
+   "given": [
+    [
+     "minor",
+     true,
+     "maloljetnog djeteta"
+    ]
+   ],
+   "when": [],
+   "out": "exOfficio",
+   "evidence": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona sud će, ako za to postoji potreba, odrediti i sprovesti po službenoj dužnosti.",
+   "or": [
+    {
+     "given": [
+      [
+       "unable",
+       true,
+       "punoljetnog djeteta iz stava 2 člana 195 ovog zakona"
+      ]
+     ],
+     "when": [],
+     "evidence": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona sud će, ako za to postoji potreba, odrediti i sprovesti po službenoj dužnosti."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 284 st. 2",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-284-2",
+   "given": [
+    [
+     "minor",
+     false,
+     "U drugim slučajevima"
+    ],
+    [
+     "unable",
+     false,
+     "U drugim slučajevima"
+    ]
+   ],
+   "when": [],
+   "out": "onProposal",
+   "evidence": "U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja."
+  }
+ ],
+ "readings": [
+  "'Privremena mjera radi davanja izdržavanja' (čl. 226) and 'privremene mjere osiguranja radi izdržavanja' (čl. 284) are read as the same measure: čl. 282 st. 1 and 2 know one interim measure for maintenance.",
+  "A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

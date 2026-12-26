@@ -84,7 +84,7 @@ Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zak
 Acts: `brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`
 
 - The law is of 2007 and has not been amended. čl. 52 st. 1 prints 'zapisničarom' where a notary seems meant; the norm keeps the printed word.
-- **Leads, not findings**, read in the text but not searched or decided:
+- **Searched in MH-2352**; every lead below is decided in `documentation/leads/mh-2352-family-codes-rs-brcko.md`:
   - Penal provision: čl. 290 st. 1 e) and f) cite čl. 136 and h) cites čl. 165, where čl. 133, 135 and 164 seem meant; f) as printed fines taking
     away the right to live with the child, which čl. 135 gives to the court.
   - čl. 242 st. 2 cites čl. 197 for the maintenance of family members; čl. 196 seems meant.

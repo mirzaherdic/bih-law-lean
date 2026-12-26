@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2352 · Family codes of RS and Brčko searched: 10 candidates (BIH-3700 to 3709), 4 in RS (maintenance floor and ceiling of čl. 292 first) and 6 in Brčko, four of them counterparts of certified FBiH findings; every ingest lead decided; schedules brcko-pz-226, brcko-pz-26, brcko-pz-81, rs-pz-35; certify batches MH-2458 and MH-2459
 - 2026-12-26 · MH-2358 · Rest of the Constitution of Republika Srpska searched; 22 candidates (BIH-3756 to 3777)
 - 2026-12-26 · MH-2357 · Constitutions of BiH and FBiH and the High Representative's three decisions on the latter searched within themselves and against the laws on the same matters; 16 candidates (BIH-3740 to 3755)
 - 2026-12-26 · MH-2353 · FBiH and Brčko laws on non-contentious procedure searched; 5 candidates (BIH-3682 to 3686): marriage permission by an associate, Brčko boundaries, detention extension. Follow-ups MH-2456, MH-2457.

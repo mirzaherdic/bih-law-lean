@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1171** (cross-checked: **1171**) · Candidates: **1523** · Rejected: **694**
+Certified: **1171** (cross-checked: **1171**) · Candidates: **1533** · Rejected: **694**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -21391,6 +21391,21 @@ Who: directors of companies in Brčko. Witness: a company becomes insolvent on 1
 - **Brčko District**, Zakon o stečaju, čl. 295 (Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf)
   > Novčanom kaznom od 10.000 KM do 20.000 KM kaznit će se za prekršaj organ ovlašten za zastupanje stečajnog dužnika ako ne podnese prijedlog za otvaranje stečajnog postupka u roku od 30 dana od dana nastupanja platežne nesposobnosti u skladu s članom 58 stavovima 2, 6, 15, 16 i 17 ovog zakona.
 
+### BIH-3700 · Maintenance for several persons from a payer with a low income: at least 15 % of the average net wage for each of them vs at most 50 % of the payer's monthly income for all of them (RS Porodični zakon čl. 292 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+A father of three children earns 80 % of the average net wage. The court must set a fixed monthly amount (čl. 291 st. 1). The floor asks for 3 × 15 % = 45 % of the average wage; the ceiling allows half of his income, 40 % of it. No amount keeps both. In general the two collide whenever the payer's income is below 0,3 × the average wage × the number of persons: 30 % of the average wage for one child, 60 % for two, 90 % for three. Neither limit is made subject to the other, and both are in one sentence, so neither is the special or the later rule. Doubts: (1) the ceiling may be meant to prevail, because čl. 285 st. 3 has the court weigh the payer's means and own needs and čl. 287 sends a child whose parents cannot cover its needs to the guardianship authority; the text of čl. 292 does not say so; (2) the floor may be meant for one payer or for both parents together; the words 'iznos izdržavanja … za svako izdržavano lice' name no share. The figure of the average wage is not in the law; the collision depends only on the ratio. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Republika Srpska**, Porodični zakon, čl. 292 st. 1 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Iznos izdržavanja određen u skladu sa odredbama ovog zakona ne može biti manji od 15% od prosječne mjesečne neto plate u Republici Srpskoj za svako izdržavano lice
+- **Republika Srpska**, Porodični zakon, čl. 292 st. 1 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > niti veći od 50% od ukupnih mjesečnih prihoda davaoca izdržavanja za sva lica koja traže izdržavanje
+- **Republika Srpska**, Porodični zakon, čl. 291 st. 1 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Izdržavanje se određuje u fiksnom novčanom iznosu na mjesečnom nivou.
+- **Republika Srpska**, Porodični zakon, čl. 285 st. 3 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Prilikom utvrđivanja mogućnosti lica koje je dužno da daje izdržavanje, sud će uzeti u obzir sva njegova primanja i stvarne mogućnosti da stiče povećanu zaradu, kao i njegove vlastite potrebe i zakonske obaveze po osnovu izdržavanja.
+
 ### BIH-3740 · Which candidates of a list get its seats in the House of Representatives of the Federation: those at the top of the party's list (Ustav Federacije BiH čl. IV.A.3 st. 2) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 9.8 st. 2, 10.7 st. 2)
 
 Severity: high · Kind: duty conflict · Scope: entity vs state
@@ -36417,6 +36432,81 @@ Who: the liquidation trustee, and before that the applicant. The proposal must c
 - **Brčko District**, Zakon o likvidacionom postupku, čl. 43 st. 6 (Službeni glasnik Brčko distrikta BiH 16/19) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf)
   > Likvidacioni upravnik nakon unovčenja imovine, u potpunosti namiruje potraživanja svih povjerilaca ukoliko je likvidaciona masa dovoljna za namirenje svih potraživanja.
 
+### BIH-3701 · Marriage contract concluded more than 60 days after the RS Porodični zakon entered into force: the notary must deliver it to the Central Register within 60 days of that entry into force (čl. 316 st. 3 with st. 1)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Two spouses conclude a marriage contract before a notary in 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, which was in 2023. The day had passed before the contract existed. The same holds for every contract concluded after those 60 days, that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force, but those have their own rule in čl. 327 st. 2, which sets no time limit, and st. 3 refers to all contracts of st. 1; (2) a reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant, but the text names the other day; (3) the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- Duty: Porodični zakon, čl. 316 st. 3
+- Situation in its scope: A marriage contract is concluded before a notary three years after the law entered into force.
+- Why it cannot be met: The contract must reach the register within 60 days of the law's entry into force; that time had run out before the contract was concluded, and nothing the notary does can keep it.
+
+- **Republika Srpska**, Porodični zakon, čl. 316 st. 3 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Notar pred kojim je zaključen ugovor iz stava 1. ovog člana dužan je da u roku od 60 dana od dana stupanja na snagu ovog zakona dostavi bračni ugovor u Centralni registar bračnih ugovora.
+- **Republika Srpska**, Porodični zakon, čl. 316 st. 1 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Bračni ugovor se u elektronskoj formi pohranjuje u Centralni registar bračnih ugovora, koji vodi Notarska komora Republike Srpske.
+- **Republika Srpska**, Porodični zakon, čl. 327 st. 2 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Notari pred kojima su zaključeni bračni ugovori prije stupanja na snagu ovog zakona dužni su dostaviti te ugovore u elektronskom obliku radi njihovog pohranjivanja u Centralni registar bračnih ugovora.
+
+### BIH-3704 · Interim maintenance for an adult child unable to work who is not under continued parental care: only on the claimant's proposal (Brčko Porodični zakon čl. 226 st. 2) vs ordered by the court ex officio (čl. 284 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+The Brčko counterpart of BIH-2095. An adult daughter who cannot work because of an illness, and whose legal capacity was never touched, sues her parents for maintenance and does not ask for an interim measure, though she needs one. Čl. 226 st. 1 lets the court act ex officio only for a minor and for an adult over whom the parents exercise parental care (čl. 140: adults without full legal capacity); she is neither, so by st. 2 the court orders the measure only on her proposal. Čl. 284 st. 1 names the adult child of čl. 195 st. 2, which she is, and has the court order it ex officio where needed. The two articles draw the group differently and neither group contains the other. Found also by the schedule brcko-pz-226. Doubts: (1) the articles must be on one measure: čl. 282 st. 1 and 2 know one interim measure for maintenance, ordered before and during maintenance disputes, and čl. 285 st. 1 makes it a payment of maintenance; (2) čl. 284 could be called the special rule, but čl. 226 st. 2 is limited to pending actions, which čl. 284 is not. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 226 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > U ostalim parnicama za izdržavanje sud će odrediti privremenu mjeru radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 284 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona sud će, ako za to postoji potreba, odrediti i sprovesti po službenoj dužnosti.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 226 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremenu mjeru radi davanja izdržavanja.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 195 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Ako je punoljetno dijete zbog bolesti, fizičkih ili psihičkih nedostataka nesposobno za rad, a nema dovoljno sredstava za život ili ih ne može ostvariti iz svoje imovine, roditelji su dužni izdržavati ga dok ta nesposobnost traje.
+
+### BIH-3706 · Minor of 14 or more, able to understand, who wants to sue to establish maternity or paternity: may take procedural acts independently as a party (Brčko Porodični zakon čl. 248 st. 1) vs may file that action only if legal capacity was acquired before majority (čl. 60 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+The Brčko counterpart of BIH-2100. A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 248 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts alone as a party, and filing the action is the first of them. Čl. 60 st. 2 gives the action of a minor to the parent or guardian, and st. 3 lets the minor file it only with legal capacity acquired early, which he has not. Neither rule contains the other: čl. 248 covers all proceedings but only children of 14 and more, čl. 60 only these actions but minors of any age. Doubts: (1) 'može … ako' in čl. 60 st. 3 is read as barring the minors who do not meet the condition; after st. 2 it would otherwise say nothing; (2) čl. 248 st. 3 (the representative acts until the child takes over the case) suggests that čl. 248 may be meant only for cases already begun; then nothing collides; (3) čl. 60 may be held special by its subject. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 248 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Dijete koje je navršilo 14 godina i osoba kojoj je ograničena poslovna sposobnost, za koje sud utvrdi da su sposobni shvatiti značenje i pravne posljedice svojih radnji, mogu kao stranka ili sudionik u postupku samostalno poduzimati parnične radnje.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 60 st. 3 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Tužbu iz stava 1 ovog člana može podnijeti i maloljetno dijete, ako je steklo poslovnu sposobnost prije punoljetstva.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 60 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Ako je dijete maloljetno ili poslovno nesposobno tužbu u njegovo ime podnosi majka odnosno otac, ako vrše roditeljsko pravo, odnosno staratelj uz saglasnost Organa starateljstva.
+
+### BIH-3708 · Dispute between parents on the exercise of parental care: decided by the guardianship authority (Brčko Porodični zakon čl. 124 st. 3) vs by the court (čl. 249 st. 2, 275 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Two parents live apart and cannot agree with whom their daughter is to live and who decides on her schooling. Čl. 124 st. 3 says that in a dispute between parents on the exercise of parental care the guardianship authority of the child's residence decides. Čl. 249 st. 2 lists disputes on with which parent the child lives and on parental care among the disputes the court decides under this law, whether alone or with a marital dispute, and čl. 275 st. 1 has the court decide where the child lives also in other cases of separate life of the parents. No provision divides the matter or makes one decision preliminary to the other, so the parents can receive two decisions. Neither rule contains the other: čl. 124 st. 3 also covers parents who live together, čl. 275 st. 1 also cases without a dispute. Doubts: (1) čl. 124 st. 3 may be meant only for single questions between parents who exercise care together, but its words are 'spora … o ostvarivanju roditeljskog staranja'; (2) čl. 126 (the court makes a new decision when circumstances change) speaks for the court. The FBiH code gives the same dispute to the court (čl. 141 st. 3), so BIH-2099, rejected there, does not decide this one. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 124 st. 3 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > U slučaju spora između roditelja o ostvarivanju roditeljskog staranja, odluku donosi Organ starateljstva na čijem području dijete ima prebivalište.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 249 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Sporovi iz odnosa roditelja i djece su sporovi o utvrđivanju i osporavanju majčinstva ili očinstva, te sporovi o tome s kojim će roditeljem dijete živjeti, načinu održavanja ličnih odnosa i neposrednih kontakata djeteta s drugim roditeljem i o roditeljskom staranju i sporovi o izdržavanju djeteta, bez obzira na to da li se rješava samostalno ili zajedno s bračnim sporovima i sporovima o utvrđivanju majčinstva i očinstva.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 275 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Odlukom kojom se utvrđuje da brak ne postoji ili se poništava ili razvodi, kojom se utvrđuje majčinstvo ili očinstvo, kao i odlukom donesenom u drugim slučajevima odvojenog života roditelja, sud će odlučiti o tome s kojim roditeljem će živjeti maloljetno dijete ili dijete nad kojim se ostvaruje roditeljsko staranje nakon punoljetstva.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 126 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Ako to zahtijevaju promijenjene okolnosti, sud će, po tužbi jednog od roditelja ili na zahtjev Organa starateljstva, donijeti novu odluku o staranju o djetetu.
+
+### BIH-3709 · Contacts of a child with the parent it does not live with: arranged by the guardianship authority (Brčko Porodični zakon čl. 128 st. 1) vs decided by the court (čl. 249 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A father who lives apart from his son wants to see him at weekends; the mother refuses. Čl. 128 st. 1 says that the guardianship authority will arrange personal relations and direct contacts of the child with the parent it does not live with, and st. 3 and 4 let it restrict them. Čl. 249 st. 2 makes a dispute on 'načinu održavanja ličnih odnosa i neposrednih kontakata djeteta s drugim roditeljem' a court dispute, whether decided alone or with another one; in it the guardianship authority only takes part (čl. 256 st. 1), and the court may accept the parents' agreement (čl. 278), as the authority may under čl. 128 st. 2. Both have to decide on the same contacts and nothing says whose decision holds. Neither rule contains the other: čl. 128 needs no dispute, čl. 249 also covers disputes on residence, care and maintenance. Doubts: (1) čl. 128 may be read as the rule for parents without a court case and čl. 249 as the rule once there is one; the text does not say so; (2) čl. 249 st. 2 may be a mere list of kinds of dispute that gives no jurisdiction, but čl. 256 st. 1 supposes that the court decides on contacts. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 128 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Održavanje ličnih odnosa i neposrednih kontakata djeteta s roditeljem s kojim ne živi će urediti Organ starateljstva.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 249 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Sporovi iz odnosa roditelja i djece su sporovi o utvrđivanju i osporavanju majčinstva ili očinstva, te sporovi o tome s kojim će roditeljem dijete živjeti, načinu održavanja ličnih odnosa i neposrednih kontakata djeteta s drugim roditeljem i o roditeljskom staranju i sporovi o izdržavanju djeteta, bez obzira na to da li se rješava samostalno ili zajedno s bračnim sporovima i sporovima o utvrđivanju majčinstva i očinstva.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 256 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Kada se u postupku pred sudom odlučuje o tome s kojim će roditeljem dijete živjeti i o ličnim odnosima i neposrednim kontaktima djeteta s roditeljem s kojim ne živi, o izdržavanju maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona, te o drugim sadržajima roditeljskog staranja, sud poziva Organ starateljstva da učestvuje u tom postupku radi zaštite interesa djeteta.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 278 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Sud može prihvatiti sporazum roditelja o tome s kojim će roditeljem dijete živjeti i o načinu održavanja ličnih odnosa i neposrednih kontakata djeteta s drugim roditeljem i o roditeljskom staranju, ukoliko ocijeni da je sporazum u najboljem interesu djeteta.
+
 ### BIH-3717 · Annual leave of a worker in Kanton Sarajevo exposed to harmful effects, no collective agreement on it: 31 to 45 working days allowed (KS Zakon o radu čl. 6) vs at most 30 unless a collective agreement provides more (FBiH Zakon o radu čl. 47 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
@@ -43318,6 +43408,66 @@ Who: a debtor with cross-border business and its creditors. Čl. 260 st. 1 gives
   > Osnovni sud je isključivo nadležan za provođenje stečajnog postupka protiv stečajnog dužnika čiji je poslovno djelovanje na području Brčko distrikta BiH.
 - **Brčko District**, Zakon o stečaju, čl. 260 st. 2 (Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf)
   > Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio.
+
+### BIH-3702 · Child of 14 who disposes of property earned by own work: alone (RS Porodični zakon čl. 334 st. 2) vs only with the consent of the parents or guardian (čl. 94 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+A girl of 14 has earned a fee for a role in a film and sells the camera she bought with it. Čl. 334 st. 2 lets a child manage and dispose of property earned by own work alone and names no age. Čl. 94 st. 1 gives a child of 14 only purely beneficial, neutral and minor transactions; all others need the consent of the parents. Čl. 94 st. 2 frees earned property from that consent, but only from the age of 15. Neither rule contains the other: čl. 334 covers one kind of property at any age, čl. 94 st. 1 every transaction from 14. Doubts: (1) čl. 94 st. 2 can be read as the rule that fixes the age for čl. 334 st. 2; then nothing collides, but čl. 334 does not refer to it; (2) čl. 334 may be held special by its subject; (3) the case is rare, because čl. 94 st. 2 and 267 st. 1 suppose work from 15. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Republika Srpska**, Porodični zakon, čl. 334 st. 2 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Dijete samostalno upravlja i raspolaže imovinom koju je steklo svojim radom.
+- **Republika Srpska**, Porodični zakon, čl. 94 st. 1 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Dijete koje je navršilo 14 godina života može preduzimati pravne poslove kojima stiče isključivo prava, pravne poslove kojima ne stiče ni prava ni obaveze i pravne poslove manjeg značaja, kao i sve ostale pravne poslove uz prethodnu ili naknadnu saglasnost roditelja, odnosno staratelja.
+- **Republika Srpska**, Porodični zakon, čl. 94 st. 2 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Dijete koje je navršilo 15 godina života može preduzimati pravne poslove kojima upravlja i raspolaže svojom imovinom koju je steklo sopstvenim radom, pri čemu je dužno doprinositi za svoje izdržavanje, vaspitanje i obrazovanje.
+
+### BIH-3703 · Child born in the mother's new marriage 270 to 300 days after her previous marriage ended: father is the present husband as well as the former one (RS Porodični zakon čl. 127 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+A woman is divorced, marries again at once and gives birth 285 days after the end of the first marriage. The child is born 'u braku', so čl. 127 st. 2 presumes the present husband to be the father; it is also born 'u periodu do 300 dana po prestanku braka', so the same paragraph presumes the husband of that marriage. St. 4 settles the overlap for the former husband, but only for births before 270 days. For days 270 to 300 no provision chooses, though the registrar must enter one father. Doubts: (1) st. 4 read a contrario gives the child to the present husband from day 270 on; this is a natural way out, but the text does not state it; (2) the 300 days may be read as meant only for a mother who has not married again. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Republika Srpska**, Porodični zakon, čl. 127 st. 2 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Ocem djeteta rođenog u braku
+- **Republika Srpska**, Porodični zakon, čl. 127 st. 2 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > ili u periodu do 300 dana po prestanku braka smatra se muž majke djeteta
+- **Republika Srpska**, Porodični zakon, čl. 127 st. 4 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
+  > Ako je dijete rođeno u kasnijem braku majke, ali prije isteka roka od 270 dana po prestanku njenog prethodnog braka, ocem će se smatrati muž majke iz prethodnog braka, osim ako muž majke iz kasnijeg braka sa njenim pristankom prizna dijete za svoje.
+
+### BIH-3705 · Interim maintenance for an adult child under continued parental care who is able to work or has means: the court may act ex officio (Brčko Porodični zakon čl. 226 st. 1) vs only on the maintenance creditor's proposal (čl. 284 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+The Brčko counterpart of BIH-2096 and the mirror case of the finding on čl. 226 st. 2 and čl. 284 st. 1. An adult student whose legal capacity is limited and over whom a parent still exercises parental care is supported because of regular schooling (čl. 195 st. 1), not because of inability to work (st. 2). In the maintenance proceeding čl. 226 st. 1 allows an interim measure ex officio; čl. 284 allows that only for minors and the adult child of čl. 195 st. 2, and in all other cases only on the creditor's proposal. Found also by the schedule brcko-pz-226. Doubts: (1) whether the two articles are on the same measure (čl. 282 st. 1 and 2 suggest so); (2) the case is rare: a person under continued parental care is mostly also unable to work; (3) 'može odrediti samo na prijedlog' is read as a prohibition to act without one. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 226 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremenu mjeru radi davanja izdržavanja.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 284 st. 2 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 284 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona sud će, ako za to postoji potreba, odrediti i sprovesti po službenoj dužnosti.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 140 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Sud u vanparničnom postupku može odlučiti da roditelj ostvaruje roditeljsko staranje i nakon punoljetstva djeteta kojem je oduzeta ili ograničena poslovna sposobnost, a ukoliko su roditelji sposobni i pristanu na to.
+
+### BIH-3707 · Brčko Porodični zakon čl. 5 st. 1: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with others, so for a person living with two partners at once the definition fits either union and does not say which
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one. Maintenance (čl. 209) and property (čl. 240) depend on it. Doubts: (1) if the inner words mean any factual union, neither qualifies and the definition is determined; (2) the union that met the conditions first may bar the later one, but čl. 5 does not say so; (3) a court may hold that two such relations at once are no 'zajednica života'. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).
+
+- Term: Vanbračna zajednica
+- defined in: Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 5 st. 1
+- Failure: indeterminate
+- Why: With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 5 st. 1; no rule of the act chooses between them.
+- Reading it rests on: 'Vanbračnoj zajednici s drugim licima' inside čl. 5 st. 1 is taken in the sense čl. 5 itself defines ('u smislu ovog zakona').
+
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 5 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Vanbračna zajednica, u smislu ovog zakona, je zajednica života žene i muškarca koji nisu u braku ili vanbračnoj zajednici s drugim licima i koja traje najmanje tri godine ako nemaju djecu ili kraće ako je u njoj rođeno zajedničko dijete.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 209 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Vanbračni partner koji ispunjava uslove iz članova 5 i 203 ovog Zakona ima pravo na izdržavanje od drugog vanbračnog partnera nakon prestanka vanbračne zajednice.
+- **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 240 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
+  > Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uslove iz člana 5 ovog zakona smatra se njihovom vanbračnom tekovinom.
 
 ### BIH-3721 · Composition and powers of the economic and social council of Kanton Sarajevo: laid down by the agreement that founds it (KS Zakon o radu čl. 13 st. 2) vs by a special law (FBiH Zakon o radu čl. 158 st. 4)
 

@@ -1,0 +1,156 @@
+{
+ "act_dir": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+ "version": "23/07, not amended",
+ "id": "brcko-pz-81",
+ "module": "BrckoPz81",
+ "title": "Brčko Porodični zakon čl. 81 st. 1 and 3: the adopter's age and the difference in age to the adoptee",
+ "situation": {
+  "name": "AdopterAge",
+  "doc": "One person who wants to adopt one child, by age, by the difference in age and by whether personally justified reasons (st. 3) exist. Joint adoption (st. 2) is left out."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "the adopter's age in years",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 81 st. 1",
+    "quote": "osoba koja je u životnoj dobi od 25 do 45 godina"
+   }
+  },
+  {
+   "field": "diff",
+   "name": "years the adopter is older than the adoptee",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 81 st. 1",
+    "quote": "starija od usvojenika najmanje 18 godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "reasons",
+   "kind": "bool",
+   "name": "personally justified reasons exist (st. 3)",
+   "evidence": {
+    "article": "čl. 81 st. 3",
+    "quote": "Ako postoje lično opravdani razlozi"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Adopter81",
+  "doc": "whether the person may be an adopter by age",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može"
+   },
+   {
+    "ctor": "mayNot",
+    "label": "ne može biti"
+   }
+  ]
+ },
+ "no_domain_why": "st. 1 and 3 say who may adopt; that others may not is the sense of the list, so a hole in the grid (under 25) is no gap",
+ "rules": [
+  {
+   "cite": "čl. 81 st. 1",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-81-1",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     25
+    ],
+    [
+     "le",
+     "age",
+     45
+    ],
+    [
+     "ge",
+     "diff",
+     18
+    ]
+   ],
+   "out": "may",
+   "evidence": "Usvojiti može osoba koja je u životnoj dobi od 25 do 45 godina i da je starija od usvojenika najmanje 18 godina."
+  },
+  {
+   "cite": "čl. 81 st. 1 (a contrario)",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-81-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "age",
+     45
+    ]
+   ],
+   "out": "mayNot",
+   "evidence": "Usvojiti može osoba koja je u životnoj dobi od 25 do 45 godina i da je starija od usvojenika najmanje 18 godina.",
+   "contrario": {
+    "of": "may",
+    "words": "od 25 do 45 godina",
+    "reading": "'može osoba koja je u životnoj dobi od 25 do 45 godina' is read as excluding an older one; st. 3 confirms it by adding 'i osoba starija od 45 godina'"
+   },
+   "unless": [
+    {
+     "field": "reasons",
+     "is": true,
+     "cite": "čl. 81 st. 3",
+     "words": "usvojitelj može biti i osoba starija od 45 godina",
+     "reading": "st. 3 says that also a person older than 45 may adopt where such reasons exist"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 81 st. 3",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-81-3",
+   "given": [
+    [
+     "reasons",
+     true,
+     "Ako postoje lično opravdani razlozi"
+    ]
+   ],
+   "when": [
+    [
+     "gt",
+     "age",
+     45
+    ]
+   ],
+   "out": "may",
+   "evidence": "Ako postoje lično opravdani razlozi usvojitelj može biti i osoba starija od 45 godina, ali dobna razllika između usvojitelja i usvojenika ne smije biti veća od 45 godina."
+  }
+ ],
+ "readings": [
+  "Age is counted in completed years, 'od 25 do 45' including both ends.",
+  "The least difference of 18 years is not repeated in st. 3; the rule for st. 3 is encoded without it."
+ ],
+ "outside": [
+  {
+   "article": "čl. 81 st. 3",
+   "quote": "ne smije biti veća od 45 godina",
+   "status": "unsupported",
+   "why": "the paragraph has the number 45 twice with different endpoints, which the tool cannot tell apart; the greatest difference only narrows the permission"
+  },
+  {
+   "article": "čl. 81 st. 2",
+   "quote": "ako samo jedno od njih ispunjava uslove iz stava 1 ovog člana",
+   "status": "unsupported",
+   "why": "two adopters at once; a condition on either of two persons"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

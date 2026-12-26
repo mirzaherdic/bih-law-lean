@@ -1,0 +1,112 @@
+{
+ "act_dir": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+ "version": "23/07, not amended",
+ "id": "brcko-pz-26",
+ "module": "BrckoPz26",
+ "title": "Brčko Porodični zakon čl. 26: age for marriage, with and without the court's permission",
+ "situation": {
+  "name": "MarriageAge",
+  "doc": "A person who wants to marry, by completed years of age and by whether a court has given the permission of čl. 26 st. 2."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "completed years of age",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 26 st. 1",
+    "quote": "Brak ne može zaključiti lice koje nije navršilo 18 godina života."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "permitted",
+   "kind": "bool",
+   "name": "a court has permitted the marriage (st. 2, with its reasons)",
+   "evidence": {
+    "article": "čl. 26 st. 2",
+    "quote": "sud može u vanparničnom postupku dozvoliti zaključenje braka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Marriage26",
+  "doc": "whether the person may marry",
+  "values": [
+   {
+    "ctor": "barred",
+    "label": "ne može zaključiti"
+   },
+   {
+    "ctor": "allowed",
+    "label": "dozvoliti zaključenje braka"
+   }
+  ]
+ },
+ "no_domain_why": "st. 1 and 2 say only who may not marry and whom the court may permit to; that a person of 18 may marry follows from the other conditions for a marriage, not from this article",
+ "rules": [
+  {
+   "cite": "čl. 26 st. 1",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-26-1",
+   "given": [],
+   "when": [
+    [
+     "lt",
+     "age",
+     18
+    ]
+   ],
+   "out": "barred",
+   "evidence": "Brak ne može zaključiti lice koje nije navršilo 18 godina života.",
+   "unless": [
+    {
+     "field": "permitted",
+     "is": true,
+     "cite": "čl. 26 st. 2",
+     "words": "Iz opravdanih razloga sud može u vanparničnom postupku dozvoliti zaključenje braka maloljetniku",
+     "reading": "st. 2 lets the court permit the marriage of a minor, whom st. 1 bars"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 26 st. 2",
+   "norm": "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-26-2",
+   "given": [
+    [
+     "permitted",
+     true,
+     "sud može u vanparničnom postupku dozvoliti zaključenje braka"
+    ]
+   ],
+   "when": [
+    [
+     "gt",
+     "age",
+     16
+    ]
+   ],
+   "out": "allowed",
+   "evidence": "Iz opravdanih razloga sud može u vanparničnom postupku dozvoliti zaključenje braka maloljetniku starijem od 16 godina."
+  }
+ ],
+ "readings": [
+  "The feature stands for the permission itself; what the court must find is inside it.",
+  "A permission given to a person of 16 or less would be unlawful under st. 2; st. 1 still bars that marriage, so the missing rule is no gap."
+ ],
+ "outside": [
+  {
+   "article": "čl. 38 st. 3",
+   "quote": "u roku od jedne godine od punoljetnosti",
+   "status": "unsupported",
+   "why": "a time limit counted from a date, not an age condition for the marriage"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

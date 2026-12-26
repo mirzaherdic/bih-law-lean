@@ -174,7 +174,7 @@ Acts: `rs/porodicni-zakon`
   held unconstitutional in 2025 (U-4/24, 20/25); 61/25 put čl. 141a and a new čl. 149 st. 2 in their place, both without an age limit. čl. 346 was
   replaced by 27/24, before the Court found its first text unconstitutional (U-50/23, 59/24).
 - Pending cases stay under the earlier law (čl. 343, 344), which is not in the corpus.
-- **Leads, not findings**, read in the text but not searched or decided:
+- **Searched in MH-2352**; every lead below is decided in `documentation/leads/mh-2352-family-codes-rs-brcko.md`:
   - 61/25 čl. 3 st. 1 lets čl. 141a enter into force on 6. 3. 2025, before the publication of 61/25.
   - čl. 45 st. 1 with čl. 44 st. 2: a marriage without the conditions of čl. 16 is annulled on an action, while čl. 17 calls it null and void.
   - čl. 47 st. 2 leaves the guardianship authority out of the action in the case of čl. 34; čl. 45 st. 2 gives it that action.

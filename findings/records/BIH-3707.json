@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3707",
+  "title": "Brčko Porodični zakon čl. 5 st. 1: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with others, so for a person living with two partners at once the definition fits either union and does not say which",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+      "article": "čl. 5 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Vanbračna zajednica, u smislu ovog zakona, je zajednica života žene i muškarca koji nisu u braku ili vanbračnoj zajednici s drugim licima i koja traje najmanje tri godine ako nemaju djecu ili kraće ako je u njoj rođeno zajedničko dijete."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+      "article": "čl. 209 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Vanbračni partner koji ispunjava uslove iz članova 5 i 203 ovog Zakona ima pravo na izdržavanje od drugog vanbračnog partnera nakon prestanka vanbračne zajednice."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+      "article": "čl. 240 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uslove iz člana 5 ovog zakona smatra se njihovom vanbračnom tekovinom."
+    }
+  ],
+  "explanation": "The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one. Maintenance (čl. 209) and property (čl. 240) depend on it. Doubts: (1) if the inner words mean any factual union, neither qualifies and the definition is determined; (2) the union that met the conditions first may bar the later one, but čl. 5 does not say so; (3) a court may hold that two such relations at once are no 'zajednica života'. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "found_in": "MH-2352",
+  "found_at": "2026-12-26",
+  "defect": {
+    "term": "Vanbračna zajednica",
+    "definition_norms": [
+      1
+    ],
+    "failure": "indeterminate",
+    "why": "With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 5 st. 1; no rule of the act chooses between them.",
+    "reading": "'Vanbračnoj zajednici s drugim licima' inside čl. 5 st. 1 is taken in the sense čl. 5 itself defines ('u smislu ovog zakona')."
+  }
+}

@@ -1,0 +1,112 @@
+{
+ "act_dir": "rs/porodicni-zakon",
+ "act": "Porodični zakon",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+ "version": "the text in force after 61/25",
+ "id": "rs-pz-35",
+ "module": "RsPz35",
+ "title": "RS Porodični zakon čl. 35: age for marriage, with and without the court's permission",
+ "situation": {
+  "name": "MarriageAge",
+  "doc": "A person who wants to marry, by completed years of age and by whether a court has given the permission of čl. 35 st. 2."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "completed years of age",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 35 st. 1",
+    "quote": "Brak ne može zaključiti lice koje nije navršilo 18 godina života."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "permitted",
+   "kind": "bool",
+   "name": "a court has permitted the marriage (st. 2, with its reasons)",
+   "evidence": {
+    "article": "čl. 35 st. 2",
+    "quote": "sud može u vanparničnom postupku dozvoliti zaključenje braka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Marriage35",
+  "doc": "whether the person may marry",
+  "values": [
+   {
+    "ctor": "barred",
+    "label": "ne može zaključiti"
+   },
+   {
+    "ctor": "allowed",
+    "label": "dozvoliti zaključenje braka"
+   }
+  ]
+ },
+ "no_domain_why": "st. 1 and 2 say only who may not marry and whom the court may permit to; that a person of 18 may marry follows from the other conditions for a marriage, not from this article",
+ "rules": [
+  {
+   "cite": "čl. 35 st. 1",
+   "norm": "rs/porodicni-zakon#cl-35-1",
+   "given": [],
+   "when": [
+    [
+     "lt",
+     "age",
+     18
+    ]
+   ],
+   "out": "barred",
+   "evidence": "Brak ne može zaključiti lice koje nije navršilo 18 godina života.",
+   "unless": [
+    {
+     "field": "permitted",
+     "is": true,
+     "cite": "čl. 35 st. 2",
+     "words": "Iz opravdanih razloga sud može u vanparničnom postupku dozvoliti zaključenje braka maloljetniku",
+     "reading": "st. 2 lets the court permit the marriage of a minor, whom st. 1 bars"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 35 st. 2",
+   "norm": "rs/porodicni-zakon#cl-35-2",
+   "given": [
+    [
+     "permitted",
+     true,
+     "sud može u vanparničnom postupku dozvoliti zaključenje braka"
+    ]
+   ],
+   "when": [
+    [
+     "gt",
+     "age",
+     16
+    ]
+   ],
+   "out": "allowed",
+   "evidence": "Iz opravdanih razloga sud može u vanparničnom postupku dozvoliti zaključenje braka maloljetniku starijem od 16 godina, ako utvrdi da je to lice tjelesno i duševno sposobno za vršenje prava i dužnosti koje proizlaze iz braka."
+  }
+ ],
+ "readings": [
+  "The feature stands for the permission itself; what the court must find is inside it.",
+  "A permission given to a person of 16 or less would be unlawful under st. 2; st. 1 still bars that marriage, so the missing rule is no gap."
+ ],
+ "outside": [
+  {
+   "article": "čl. 51 st. 3",
+   "quote": "u roku od godinu dana od dana punoljetnosti",
+   "status": "unsupported",
+   "why": "a time limit counted from a date, not an age condition for the marriage"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

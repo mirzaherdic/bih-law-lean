@@ -4241,6 +4241,374 @@
       "known": []
     },
     {
+      "id": "brcko-pz-226",
+      "title": "Brčko Porodični zakon čl. 226 and 284: interim maintenance ordered ex officio or only on a proposal, by who claims it",
+      "module": "BihLaw.Discovery.BrckoPz226",
+      "rules": 4,
+      "features": [
+        {
+          "field": "minor",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 226 st. 1"
+        },
+        {
+          "field": "care",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 226 st. 1"
+        },
+        {
+          "field": "unable",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 284 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 226 st. 2",
+                "čl. 284 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3704",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 226 st. 1",
+                "čl. 284 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "minor": false,
+                  "care": true,
+                  "unable": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "minor": false,
+                  "care": false,
+                  "unable": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3705",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-pz-26",
+      "title": "Brčko Porodični zakon čl. 26: age for marriage, with and without the court's permission",
+      "module": "BihLaw.Discovery.BrckoPz26",
+      "rules": 2,
+      "features": [
+        {
+          "field": "permitted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 26 st. 1",
+          "exception": "čl. 26 st. 2",
+          "when": {
+            "permitted": true
+          },
+          "reading": "st. 2 lets the court permit the marriage of a minor, whom st. 1 bars"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 38 st. 3",
+          "status": "unsupported",
+          "why": "a time limit counted from a date, not an age condition for the marriage"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 26 st. 1",
+                "čl. 26 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  17
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "permitted": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  18
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 26 st. 1",
+            "čl. 26 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "permitted": true
+            },
+            "point": [
+              17
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "brcko-pz-81",
+      "title": "Brčko Porodični zakon čl. 81 st. 1 and 3: the adopter's age and the difference in age to the adoptee",
+      "module": "BihLaw.Discovery.BrckoPz81",
+      "rules": 3,
+      "features": [
+        {
+          "field": "reasons",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 81 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 81 st. 1 (a contrario)",
+          "exception": "čl. 81 st. 3",
+          "when": {
+            "reasons": true
+          },
+          "reading": "st. 3 says that also a person older than 45 may adopt where such reasons exist"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 81 st. 3",
+          "status": "unsupported",
+          "why": "the paragraph has the number 45 twice with different endpoints, which the tool cannot tell apart; the greatest difference only narrows the permission"
+        },
+        {
+          "article": "čl. 81 st. 2",
+          "status": "unsupported",
+          "why": "two adopters at once; a condition on either of two persons"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 81 st. 1 (a contrario)",
+                "čl. 81 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "reasons": true
+                },
+                "point": [
+                  46,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 81 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "reasons": false
+                },
+                "point": [
+                  46,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 81 st. 1 (a contrario)",
+            "čl. 81 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "reasons": true
+            },
+            "point": [
+              46,
+              0
+            ]
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "brcko-statut-33",
       "title": "Statut Brčko distrikta čl. 33, 46, 47, 61 and 77: the majority by which the Assembly adopts a decision, by the matter decided",
       "module": "BihLaw.Discovery.BrckoStatut33",
@@ -30385,6 +30753,119 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-pz-35",
+      "title": "RS Porodični zakon čl. 35: age for marriage, with and without the court's permission",
+      "module": "BihLaw.Discovery.RsPz35",
+      "rules": 2,
+      "features": [
+        {
+          "field": "permitted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 35 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 35 st. 1",
+          "exception": "čl. 35 st. 2",
+          "when": {
+            "permitted": true
+          },
+          "reading": "st. 2 lets the court permit the marriage of a minor, whom st. 1 bars"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 51 st. 3",
+          "status": "unsupported",
+          "why": "a time limit counted from a date, not an age condition for the marriage"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 35 st. 1",
+                "čl. 35 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  17
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "permitted": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "permitted": true
+                },
+                "point": [
+                  18
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 35 st. 1",
+            "čl. 35 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "permitted": true
+            },
+            "point": [
+              17
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
       "known": []
     },
     {

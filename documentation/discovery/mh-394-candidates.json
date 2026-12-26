@@ -3130,6 +3130,128 @@
       }
     },
     {
+      "schedule": "brcko-pz-226",
+      "pair": [
+        "čl. 226 st. 2",
+        "čl. 284 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "minor": false,
+          "care": false,
+          "unable": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoPz226",
+        "theorem": "BihLaw.Discovery.BrckoPz226.genuine_c226_2_c284_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3704",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Porodični zakon čl. 226 and 284: čl. 226 st. 2 and čl. 284 st. 1 both apply at  (minor = false, care = false, unable = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+            "article": "čl. 226 st. 2",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+            "quote": "U ostalim parnicama za izdržavanje sud će odrediti privremenu mjeru radi davanja izdržavanja samo na prijedlog osobe koja traži izdržavanje."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+            "article": "čl. 284 st. 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+            "quote": "Privremene mjere osiguranja radi izdržavanja maloljetnog djeteta ili punoljetnog djeteta iz stava 2 člana 195 ovog zakona sud će, ako za to postoji potreba, odrediti i sprovesti po službenoj dužnosti."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-pz-226: at  (minor = false, care = false, unable = true) both čl. 226 st. 2 and čl. 284 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Privremena mjera radi davanja izdržavanja' (čl. 226) and 'privremene mjere osiguranja radi izdržavanja' (čl. 284) are read as the same measure: čl. 282 st. 1 and 2 know one interim measure for maintenance. A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "brcko-pz-226",
+      "pair": [
+        "čl. 226 st. 1",
+        "čl. 284 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "minor": false,
+          "care": true,
+          "unable": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoPz226",
+        "theorem": "BihLaw.Discovery.BrckoPz226.genuine_c226_1_c284_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3705",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Porodični zakon čl. 226 and 284: čl. 226 st. 1 and čl. 284 st. 2 both apply at  (minor = false, care = true, unable = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+            "article": "čl. 226 st. 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+            "quote": "U postupku za izdržavanje maloljetnog djeteta ili punoljetnog djeteta nad kojim roditelji ostvaruju roditeljsko staranje, sud može po službenoj dužnosti odrediti privremenu mjeru radi davanja izdržavanja."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 23/07",
+            "article": "čl. 284 st. 2",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf",
+            "quote": "U drugim slučajevima mjere osiguranja radi izdržavanja sud može odrediti samo na prijedlog povjerioca izdržavanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-pz-226: at  (minor = false, care = true, unable = false) both čl. 226 st. 1 and čl. 284 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Privremena mjera radi davanja izdržavanja' (čl. 226) and 'privremene mjere osiguranja radi izdržavanja' (čl. 284) are read as the same measure: čl. 282 st. 1 and 2 know one interim measure for maintenance. A person who is both a minor and an adult child does not exist; the assignments with both flags add nothing, because every rule treats a minor alike. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "brcko-statut-33",
       "pair": [
         "čl. 33 st. 3",
