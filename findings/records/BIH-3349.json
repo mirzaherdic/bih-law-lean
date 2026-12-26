@@ -3,7 +3,7 @@
   "title": "Spontaneous assembly in the KS law on public gatherings: not a public gathering, which is organised (čl. 2 st. 1), yet a peaceful assembly, which is one (čl. 2 st. 2 a), čl. 8 st. 2)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -47,5 +47,10 @@
     "failure": "unsatisfiable",
     "why": "A spontaneous assembly without an organiser is a peaceful assembly (čl. 8 st. 2), so a public gathering by čl. 2 st. 2 a), and is not one by čl. 2 st. 1; no meaning satisfies the three.",
     "reading": "Čl. 2 st. 2 is read as saying that every peaceful assembly of the law is a public gathering ('Javna okupljanja … su'). On the reading that it only divides the organised gatherings of st. 1, there is no defect."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3349",
+    "theorem": "BihLaw.Findings.Bih3349.division_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-2367): BihLaw.Findings.Bih3349.division_satisfiable (and division_determined). On the candidate's reading, čl. 2 st. 1 and st. 2 two full definitions, the term has no meaning (closed_unsatisfiable: a spontaneous assembly without an organiser). But the act does not present them so. Čl. 2 is headed 'Pojam i vrste javnog okupljanja', the concept and the kinds: st. 1 gives the concept, st. 2 divides it, and a division does not say that everything another article counts as a peaceful assembly is a public gathering. Čl. 8 st. 2 adds the spontaneous assembly to the peaceful assemblies with 'podrazumijeva se i', and čl. 14 regulates it under that name. A spontaneous assembly is then a peaceful assembly and no public gathering. The other harmonious reading, in which st. 2 with čl. 8 st. 2 brings spontaneous assemblies in and st. 1 describes the usual case, also gives exactly one meaning (kindsDecide_satisfiable, kindsDecide_determined); čl. 38 item a and b fit it better. Which of the two holds decides whether rules written for a public gathering reach a spontaneous one: a question of interpretation, not definitions that fail."
 }

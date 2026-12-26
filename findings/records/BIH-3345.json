@@ -34,12 +34,16 @@
       "quote": "Рјешење из става (1) овог члана мора се донијети најкасније 48 сати прије пријављеног почетка одржавања мирног окупљања."
     }
   ],
-  "explanation": "Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. A lead of MH-2000. Weaker than the same defect in Kanton Sarajevo: it needs a delay between the decision and its receipt, which the law neither forbids nor limits; with a ban served at once 48 hours before, the last day for the appeal ends 24 hours before the assembly and the duty can be met. The defect is in the time limit: read as 'as soon as possible, at best 12 hours before' it would not be impossible, but the text says 'mora' and gives the number. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3345.defect : ImpossibleDuty). Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). Weaker than the same defect in Kanton Sarajevo (BIH-3344): it needs a ban received less than 36 hours before the assembly (needs_late_receipt), that is a delay of more than 12 hours between a ban issued in time and its receipt. The law sets no time for the delivery, while the time for the appeal runs from receipt. With a ban received 48 hours before, the last hour for the appeal is 24 hours before the assembly and the duty can always be met (met_if_received_48). Doubt: the time limit may be read as meant only for appeals filed while it can still be kept (met_if_only_early_appeals). The article has no such words. A lead of MH-2000. Record: documentation/leads/mh-2036-public-gatherings.md.",
   "found_in": "MH-2036",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "The ban is issued 48 hours before the assembly and received 30 hours before it; the organiser appeals in time, 10 hours before the assembly.",
     "why_impossible": "A decision on the appeal cannot be issued before the appeal is filed, and the last moment čl. 17 st. 3 allows, 12 hours before the assembly, has then passed."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3345",
+    "theorem": "BihLaw.Findings.Bih3345.defect"
   }
 }

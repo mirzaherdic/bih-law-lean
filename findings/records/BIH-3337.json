@@ -70,7 +70,19 @@
       "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest"
     }
   ],
-  "explanation": "Who: a religious community in the canton that organises a peaceful public gathering on a political question, for example against a bill. Čl. 2 st. 1 of the same law counts gatherings 'u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana' as public gatherings, open to every other organiser; čl. 2 st. 2 closes them to religious communities, without conditions and whatever the danger, and čl. 17 st. 5 fines the organiser. The Constitution and the Convention, which ranks above all other law (Ustav BiH čl. II st. 2), give the freedom to everyone. The conflict rests on the open term of čl. 11 st. 2: whether a ban with no exception and no look at the single case is 'necessary in a democratic society'; no judgment on this question was read. Doubts: (1) a State may want religious communities kept out of politics, and čl. 11 st. 2 names aims (public order, the rights of others) that such a rule could invoke; (2) the state law on freedom of religion (5/04) is not in corpus/ and was not compared; (3) 'politički skup' is not defined. MH-2085 compares the gathering laws with the Convention and the Covenant and should take up this pair, not record it again. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3337.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term). Who: a religious community in the canton that organises a peaceful public gathering on a political question, for example against a bill. Čl. 2 st. 1 of the same law counts gatherings 'u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana' as public gatherings, open to every other organiser (others_may); čl. 2 st. 2 closes them to religious communities, without conditions and whatever the danger, and čl. 17 st. 5 fines the organiser. Čl. 11 st. 1 of the Convention gives the freedom to everyone, and čl. 14 secures it without discrimination on the ground of religion. The Convention applies directly in BiH and has priority over all other law (Ustav BiH čl. II st. 2); the Constitution lists the freedom itself (čl. II st. 3 i), proved separately: conflict_constitution). The priority names the norm to apply and does not cure the ban (freedom_superior). Doubts: (1) whether the ban is necessary for one of the aims of čl. 11 st. 2 is for the courts; a State may want religious communities kept out of politics, but the ban is general, without exception, and picks its addressees by religion; if it is necessary nothing collides (no_collision_if_necessary), and no judgment on this question was read; (2) 'svako' is read as including a religious community; if only natural persons had the freedom, nothing collides (no_collision_if_only_natural_persons); (3) čl. 16 of the Convention allows limits on the political activity of foreigners, so a foreign community is left out (no_collision_if_foreign); (4) the state law on freedom of religion (5/04) is not in corpus/ and was not compared; (5) 'politički skup' is not defined; the case is one on every reading. The Covenant on Civil and Political Rights čl. 21 gives the same freedom with a like limit (MH-2085). Text of the Convention: the Bosnian translation of the Council of Europe, not the gazette's. Record: documentation/leads/mh-2036-public-gatherings.md.",
   "found_in": "MH-2036",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3337",
+    "theorem": "BihLaw.Findings.Bih3337.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to the court"
+    }
+  ]
 }
