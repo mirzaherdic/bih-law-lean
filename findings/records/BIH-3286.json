@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3286",
+  "title": "Private practice of a general nurse-technician in patient nursing: the application must enclose a contract with a doctor under whose instructions and supervision the work is done, for nurses 'svih profila' (FBiH private practice rulebook 104/13 čl. 58 st. 3) vs general nurses-technicians 'poslove zdravstvene njege bolesnika obavljaju samostalno' (FBiH Zakon o zdravstvenoj zaštiti čl. 164 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 58 st. 3",
+      "quote": "Ukoliko se podnosi zahtjev za obavljanje privatne prakse u stručnom nazivu medicinske sestre-tehničara svih profila, kao i zubnog tehničara, potrebno je priložiti i ugovor zaključen sa doktorom medicine odnosno doktorom stomatologije pod čijim uputama i stručnim nadzorom se obavlja posao medicinske sestre-tehničara"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 164 st. 3",
+      "quote": "Medicinske sestre - tehničari opšteg smjera iz stava 1. ovog člana poslove zdravstvene njege bolesnika obavljaju samostalno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 164 st. 4",
+      "quote": "Medicinske sestre - tehničari i zubni tehničari iz stava 1. ovog člana poslove privatne prakse obavljaju prema uputama i stručnom nadzoru doktora medicine ili doktora stomatologije, na način i pod uslovima utvrđenim posebnim ugovorom."
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses-technicians of the general profile who want a private practice in nursing. Situation: a nurse-technician 'opšteg smjera' applies for a private practice limited to nursing patients and has no contract with a doctor. Under čl. 164 st. 3 of the law general nurses do patient nursing independently; the rulebook asks nurses of every profile, without exception, for a contract putting their work under a doctor's instructions and supervision, and without it the request is not 'uredno dokumentiran' (čl. 60 st. 1). So the practice the law allows is refused under the rulebook. Doubts: (1) it rests on 'samostalno' meaning without a doctor's instructions and supervision, the reading on which BIH-0886 (the same federal norm against the law of Kanton 10) was proved and certified; the other reading is professional independence of a licensed worker (law čl. 148 st. 2); (2) the rulebook says 'u smislu člana 164. stav 4. Zakona', so it could be read as asking for the contract only where st. 4 does, but its words are 'svih profila'; (3) st. 4 itself names nurses-technicians 'iz stava 1' without excepting st. 3, and st. 3 is read as the special rule. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3283",
+  "title": "Contract of a private practitioner with secondary education to work for a health care institution: open to every health worker with an approved private practice, nurses and dental technicians included (FBiH private practice rulebook 104/13 čl. 5 st. 1 with čl. 2 st. 2) vs only health workers 'sa visokom stručnom spremom' (FBiH Zakon o zdravstvenoj zaštiti čl. 170 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "Zdravstveni radnici kojim je rješenjem Ministarstva odobreno obavljanje privatne prakse mogu obavljati poslove iz svoje struke na osnovu posebnog ugovora sa zdravstvenom ustanovom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 2 st. 2",
+      "quote": "Privatnu praksu iz stava (1) ovog člana mogu obavljati i zdravstveni radnici sa završenom srednjom medicinskom školom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 170 st. 1",
+      "quote": "Zdravstveni radnici sa visokom stručnom spremom koji obavljaju privatnu praksu mogu u zdravstvenim ustanovama obavljati poslove iz svoje struke na osnovu posebnog ugovora sa zdravstvenom ustanovom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 229 st. 1 tač. 4",
+      "quote": "obavlja privatnu praksu, a ne ispunjava uslove predviđene ovim zakonom i propisima donijetim na osnovu ovog zakona (čl. 162., 163., 164., 169. i 170. ovog zakona)"
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses and dental technicians in private practice and the institutions that would contract them. Situation: a nurse-technician with secondary education and an approved private practice signs a contract with a health centre (dom zdravlja) to do nursing there. The rulebook opens such contracts to every worker whose private practice is approved, and čl. 2 st. 2 counts workers with secondary education among them; čl. 57 st. 1 repeats it for every private practice. The law gives this right only to private practitioners with higher education, although its čl. 164 lets workers with secondary education run a private practice, and čl. 229 st. 1 tač. 4 cites čl. 170 among the conditions whose breach is an offence. Doubts: (1) čl. 170 st. 1 is a permission; the bar for the others is read a contrario from 'sa visokom stručnom spremom', which would otherwise do nothing; (2) čl. 170 st. 2 lets the minister regulate 'uslove za obavljanje poslova iz stava 1', which refers back to st. 1 and so does not widen its circle; (3) čl. 5 st. 1 could be read down to workers the law allows, but its text gives no sign of it. A diplomirana medicinska sestra has a faculty degree and is not the case meant. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3289",
+  "title": "Contract of a public health care institution with its former employees who now run a private practice in its leased premises: the services need not be advertised (FBiH private practice rulebook 104/13 čl. 57 st. 3) vs a contracting authority publishes a procurement notice on the public procurement portal (Zakon o javnim nabavkama BiH čl. 87 st. 2, čl. 88 st. 2; Pravilnik 2/23 čl. 3 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 57 st. 3",
+      "quote": "Oglašavanje zdravstvenih usluga iz stava (2) ovog člana, nije potrebno ukoliko se zaključuje ugovor sa zaposlenicima javne zdravstvene ustanove koji su u ranijem periodu bili u radnom odnosu u javnoj zdravstvenoj ustanovi, a sada su osnovali privatnu praksu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "article": "čl. 88 st. 2",
+      "quote": "U postupku konkurentskog zahtjeva za dostavljanje ponuda donosi se odluka o pokretanju postupka nabavke i objavljuje obavještenje o nabavci na portalu javnih nabavki."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "article": "čl. 87 st. 2",
+      "quote": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku dodjele ugovora o uslugama iz Aneksa II. Zakona o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 2/23",
+      "url": "https://www.sluzbenilist.ba/page/akt/jWEob01kuW0=",
+      "article": "čl. 3 st. 1",
+      "quote": "ugovorni organ objavljuje obavještenje o nabavci i ispravku obavještenja o nabavci na Portalu javnih nabavki"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "article": "čl. 4 st. 1 tač. b",
+      "quote": "Pravno lice koje je osnovano za određenu svrhu s ciljem zadovoljavanja potreba od općeg interesa, a koje nema industrijski ili komercijalni karakter i ispunjava najmanje jedan od sljedećih uslova:"
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: public hospitals and health centres that buy services from private practices, their former employees, and competing practices. Situation: a public health centre, financed mostly from public funds, contracts with a radiologist who left it and now practises in rooms rented from it, for 30.000 KM a year paid by the centre. The rulebook asks the institution to advertise the services it needs (čl. 57 st. 2) and in st. 3 frees it from doing so for this group. The centre is a contracting authority (Zakon o javnim nabavkama čl. 4 st. 1 tač. b), and at that value it has to publish a notice on the portal whichever regime applies: for services of Aneks II under Pravilnik 2/23 čl. 3 st. 1, for other services in the competitive request procedure under čl. 88 st. 2. Aneks II itself is not in corpus/, so it was not read whether these health services are on its list; the claim is made for both cases. Doubts: (1) čl. 57 st. 3 may waive only the rulebook's own announcement of st. 2 and leave the procurement rules untouched, and then both can be followed; this is the main doubt; (2) the contract may not be a procurement at all where another payer or the patient pays ('obveznik uplate utvrđene naknade', čl. 57 st. 4), or where it is a public-private partnership (st. 5); (3) up to 6.000 KM a direct agreement needs no notice (čl. 87 st. 3), and čl. 21 allows a negotiated procedure without notice in listed cases, a former employment not being one. Priority: a state law and state bylaw against an entity rulebook; the state rules name the norm to apply but that does not remove the collision, and neither act refers to the other. Dates: the rulebook in force from 7. 1. 2014, after which the procurement law 39/14 and Pravilnik 2/23 came; the notice duty is read in the text with 59/22 and 50/24.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

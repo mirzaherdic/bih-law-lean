@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3284",
+  "title": "Team of a private practitioner with secondary education: any private practitioner, a nurse-technician included, may practise with several health workers of secondary or higher education (FBiH private practice rulebook 104/13 čl. 13 st. 6 with čl. 2 st. 2) vs teams only for practitioners with higher education, the others one employee of the same profession (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 13 st. 6",
+      "quote": "Zdravstveni radnici iz člana 2. ovog pravilnika mogu obavljati privatnu praksu u timu sa jednim ili više zdravstvenih radnika srednje ili više stručne spreme."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 2 st. 2",
+      "quote": "Privatnu praksu iz stava (1) ovog člana mogu obavljati i zdravstveni radnici sa završenom srednjom medicinskom školom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 5",
+      "quote": "Zdravstveni radnici iz člana 162. ovog zakona mogu obavljati privatnu praksu u timu sa jednim ili više zdravstvenih radnika srednje ili više stručne spreme."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 3",
+      "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 162 st. 1",
+      "quote": "Privatnu praksu može samostalno obavljati zdravstveni radnik sa visokom stručnom spremom pod sljedećim uslovima:"
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: nurses, physiotherapy and dental technicians with a private practice who employ staff, and their employees. Situation: a nurse-technician with secondary education runs a private practice and works with a team of three other nurse-technicians. The rulebook copies čl. 168 st. 5 of the law but replaces 'iz člana 162. ovog zakona' (health workers with higher education) by 'iz člana 2. ovog pravilnika', which includes workers with secondary education. Under the law only the workers of čl. 162 may practise in a team with one or more workers of secondary or higher (viša) education; a worker of čl. 164 falls under st. 3, which allows one employee of the same profession. Using the work of others 'suprotno odobrenju i zakonu' is a ground for ending the approval (čl. 176 st. 2 tač. 3). Doubts: (1) the bar is read a contrario from st. 5 and from 'jednog' in st. 3; (2) it is open whether team members have to be employees, so that st. 3 counts them; (3) čl. 164 st. 2 sends workers of čl. 164 to conditions of čl. 162, but that does not make them 'radnici iz člana 162'. Inside the rulebook čl. 13 st. 3 (one employee of the same profession) stands beside st. 6 for every worker; for higher education that repeats the law's own pair. The cantonal laws of Kanton 10 (čl. 95) and Županija Posavska (čl. 90) widen the circle in the same way and were not made findings here. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

@@ -147,9 +147,8 @@ Act: `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-pr
 - **Amended.** Čl. 12 (ban on advertising) deleted by 16/14; the ban of the law, čl. 180, stays. Čl. 4, 55 and 59 carry 66/15, čl. 19a carries 1/26.
 - **References to the rulebook on health care institutions.** Čl. 9 cites 26/12, 23/13 and 90/13, repealed by 5/20. Čl. 27 and 28 of 5/20 still hold the rooms and equipment of family
   medicine (čl. 18 st. 5, 36 st. 1); čl. 149, cited by čl. 28 for radiotherapy, is there the definition of the general hospital.
-- **Leads, not findings.** Čl. 4 st. 2 and 55 (66/15) let health workers without an approval found a group practice; the law, čl. 169 st. 1, speaks of those 'koji obavljaju privatnu praksu'.
-  Čl. 5 st. 1 opens contracts with institutions to every approved health worker; the law, čl. 170 st. 1, to those with high education. Čl. 61 st. 1 gives the decision to the ministry, the
-  law, čl. 165 st. 1, to the cantonal minister. Čl. 13 st. 4 (a second and third dentist) stands beside čl. 168 st. 3 of the law and čl. 30 of the law on dentistry. Čl. 28 (above).
+- **Searched (MH-1849)**: BIH-3282 to BIH-3289; dropped leads in `documentation/leads/mh-1849-fbih-private-practice.md`. Čl. 61 st. 1 (ministry) against čl. 165 st. 1 of the law (minister) is no conflict: one body under
+  its head. Čl. 13 st. 4 (a second and third dentist) against čl. 168 st. 3 of the law waits for the law on dentistry, 37/12 (MH-2281).
 
 ## Law on records in health care (MH-2168)
 

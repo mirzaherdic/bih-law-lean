@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3282",
+  "title": "Group private practice of health workers who have no approval for private practice: allowed (FBiH private practice rulebook 104/13 čl. 4 st. 2, as replaced by 66/15) vs only health workers 'koji obavljaju privatnu praksu' may join in one (FBiH Zakon o zdravstvenoj zaštiti čl. 169 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj-izmjene_66.pdf.pdf",
+      "article": "čl. 4 st. 2 tač. a",
+      "quote": "Izuzetno od stava (1) ovog člana, grupnu privatnu praksu može obavljati više zdravstvenih radnika: … koji nemaju odobrenje za obavljanje privatne prakse, a koji se udružuju radi osnivanja grupne privatne prakse"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 169 st. 1",
+      "quote": "Više zdravstvenih radnika koji obavljuju privatnu praksu, mogu se udružiti u grupnu privatnu praksu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 229 st. 1 tač. 4",
+      "quote": "obavlja privatnu praksu, a ne ispunjava uslove predviđene ovim zakonom i propisima donijetim na osnovu ovog zakona (čl. 162., 163., 164., 169. i 170. ovog zakona)"
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: health workers who want to start together, and the cantonal ministry. Situation: two doctors, neither with an approval for private practice, sign a partnership contract and apply for a group practice under čl. 59 st. 3 of the rulebook. The rulebook allows it as an exception to its own rule in st. 1. The law gives the right to join in a group practice to workers who carry on private practice, which nobody may do before the minister's ruling (čl. 166), and čl. 229 st. 1 tač. 4 makes it an offence to practise without meeting the conditions of čl. 169. So the rulebook allows what the law, read a contrario, does not. Čl. 4 st. 2 tač. b (one holder, one worker without approval) has the same defect. Doubts: (1) čl. 169 st. 1 is a permission, and the bar is read a contrario from its relative clause; (2) čl. 169 st. 2 lets the minister set 'uslove za grupnu privatnu praksu', which may be read as covering who can apply; (3) under čl. 59 st. 3 each applicant files all the documents of čl. 58 st. 2, so the personal conditions of čl. 162 are checked in the same ruling and only the order of steps differs.  Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: čl. 4 as written by 66/15 is in force from 5. 9. 2015; the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

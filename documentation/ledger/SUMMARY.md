@@ -12,15 +12,15 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 157 | 282 | 0 | 0 | 0 | 381 | 482 |
-| finite_case | 13 | 25 | 208 | 204 | 10 | 59 | 322 | 22 | 450 |
-| threshold_grid | 24 | 25 | 223 | 198 | 42 | 129 | 216 | 6 | 470 |
-| dead_rule | 19 | 25 | 92 | 301 | 0 | 0 | 11 | 415 | 437 |
-| impossible_duty | 19 | 25 | 92 | 310 | 0 | 0 | 12 | 405 | 446 |
-| definition_defect | 17 | 0 | 114 | 90 | 0 | 0 | 87 | 555 | 221 |
-| gap | 19 | 25 | 95 | 388 | 0 | 0 | 12 | 324 | 527 |
-| temporal_scope | 18 | 25 | 88 | 441 | 0 | 0 | 36 | 255 | 572 |
-| joint_compliance | 11 | 25 | 218 | 132 | 0 | 37 | 439 | 1 | 386 |
+| semantic | 18 | 25 | 156 | 283 | 0 | 0 | 0 | 381 | 482 |
+| finite_case | 13 | 25 | 207 | 204 | 10 | 59 | 323 | 22 | 449 |
+| threshold_grid | 24 | 25 | 222 | 198 | 42 | 129 | 217 | 6 | 469 |
+| dead_rule | 19 | 25 | 91 | 301 | 0 | 0 | 11 | 416 | 436 |
+| impossible_duty | 19 | 25 | 91 | 310 | 0 | 0 | 12 | 406 | 445 |
+| definition_defect | 17 | 0 | 113 | 90 | 0 | 0 | 87 | 556 | 220 |
+| gap | 19 | 25 | 94 | 388 | 0 | 0 | 12 | 325 | 526 |
+| temporal_scope | 18 | 25 | 87 | 441 | 0 | 0 | 36 | 256 | 571 |
+| joint_compliance | 11 | 25 | 217 | 132 | 0 | 37 | 440 | 1 | 385 |
 | amendment_regression | 3 | 0 | 289 | 3 | 0 | 118 | 418 | 32 | 295 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 14 | 0 | 35 | 228 | 13 | 15 | 117 | 38 | 277 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
-| other | 76 | 40 | 916 | 844 | 14 | 156 | 886 | 1408 | 1876 |
+| other | 76 | 40 | 907 | 845 | 14 | 156 | 889 | 1413 | 1868 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,7 +58,7 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 | canton-unsko-sanski | 0 | 0 | 38 | 157 | 1 | 10 | 56 | 38 | 195 |
 | canton-zapadnohercegovacki | 20 | 0 | 57 | 93 | 2 | 28 | 103 | 147 | 170 |
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
-| fbih | 58 | 88 | 444 | 551 | 11 | 82 | 375 | 641 | 1141 |
+| fbih | 58 | 88 | 435 | 552 | 11 | 82 | 378 | 646 | 1133 |
 | rs | 0 | 32 | 349 | 484 | 0 | 46 | 119 | 140 | 865 |
 | state | 44 | 0 | 334 | 542 | 2 | 67 | 424 | 617 | 920 |
 
@@ -427,6 +427,7 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 | `fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -1008,6 +1009,7 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 - `documentation/screening/mh-1842.json (MH-1842)`
 - `documentation/screening/mh-1843.json (MH-1843)`
 - `documentation/screening/mh-1848.json (MH-1848)`
+- `documentation/screening/mh-1849.json (MH-1849)`
 - `documentation/screening/mh-185.json (MH-185)`
 - `documentation/screening/mh-1853.json (MH-1853)`
 - `documentation/screening/mh-1854.json (MH-1854)`
@@ -1167,4 +1169,4 @@ Acts: 863 (838 with extracted norms). Techniques: 10. Pairs: 8630.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2617.
+Findings named by `searched` entries (new or related): 2625.

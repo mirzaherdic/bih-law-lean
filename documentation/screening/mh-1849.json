@@ -1,0 +1,186 @@
+{
+ "issue": "MH-1849",
+ "kind": "sweep",
+ "title": "FBiH rulebook on the conditions for private practice (104/13 with 16/14, 66/15, 1/26) within itself and against the FBiH health care law, the rulebooks on institutions, pharmacies and leases, the state procurement rules and the cantonal health laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse",
+   "fingerprint": "55e1fffe23e89b1f2f40c459ec9875e21ea7fefa6becff6062bd196a249e7d9f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Rulebook read in full, within itself and against the provisions listed in the leads file. No conflict within the rulebook; seven candidates against the health care law and one against the state procurement rules. Dropped pairs and reasons are in the leads file. Not compared, not in corpus: the state radiation law, the rulebooks on dialysis, alternative medicine and medical waste.",
+    "findings": [
+     "BIH-3282",
+     "BIH-3283",
+     "BIH-3284",
+     "BIH-3285",
+     "BIH-3286",
+     "BIH-3287",
+     "BIH-3288",
+     "BIH-3289"
+    ],
+    "related": [
+     "BIH-0886",
+     "BIH-1675"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Pravilnik 104/13 čl. 13 st. 4",
+     "Zakon o zdravstvenoj zaštiti čl. 168 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "A dentist's second and third dentist against the limit of one employee: čl. 13 st. 4 rests on čl. 30 of the law on dentistry (37/12), not in corpus. To be compared when it is ingested.",
+    "issue": "MH-2281"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Triage leads čl. 2, 42, 43, 48, 49, 51, 57: each profession, surgery or service has its own open list of rooms or equipment, not one value among several. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Triage finds no group. The counts (one employee, two dental units, at least three commission members) and the periods of 8, 15, 30 days and 16 months are each a single rule on its measure.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Joined conditions and references that are part of a condition read. Closest misses: čl. 57 st. 3 ('zaposlenicima' read as former employees), čl. 63 st. 3, the stale reference of čl. 28.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Time limits and required documents read: čl. 8, 14, 58, 59, 63, 66. All can be met.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "The tool finds no definition, no circle and no same-term pair, only the abbreviations 'Ministarstvo' and 'kantonalni ministar'; by hand each has one meaning.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Express domain: čl. 1. Closest miss: a group of two holders and one worker without approval, which čl. 4 st. 1 answers. Procedure left open is covered by the health care law and the ZUP.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "Čl. 4, 55, 59 (5. 9. 2015) and 19a (17. 1. 2026) govern together with the rest; transitional rules (čl. 66, 67, 66/15 čl. 4) are spent. The health care law is older and in force; the procurement rules of BIH-3289 are later and in force.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik 104/13, 16/14, 66/15, 1/26 čl. 1–69 (all, with 19a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1849-fbih-private-practice.md"
+    ],
+    "note": "No quota, share or composition rule that parts of one whole must meet (triage: no lead).",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-prakse"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

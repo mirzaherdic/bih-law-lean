@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3285",
+  "title": "New employee of the same profession in a running private practice: the cantonal ministry only records the employer's notice 'bez provođenja novog upravnog postupka' (FBiH private practice rulebook 104/13 čl. 14 st. 1-2) vs practice with such an employee needs an approval issued by the cantonal minister's ruling (FBiH Zakon o zdravstvenoj zaštiti čl. 168 st. 3 and 6)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 14 st. 2",
+      "quote": "Ministarstvo evidentira navedenu prijavu zaposlenih lica iz stava (1) ovog člana bez provođenja novog upravnog postupka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 14 st. 1",
+      "quote": "dužan je/su Ministarstvu prijaviti sva zaposlena lica, u roku od 8 dana od dana zasnivanja radnog odnosa u privatnoj praksi odnosno grupnoj privatnoj praksi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 6",
+      "quote": "Odobrenje za obavljanje privatne prakse predviđene u st. 3., 4. i 5. ovog člana izdaje rješenjem nadležni kantonalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 168 st. 3",
+      "quote": "Zdravstveni radnik iz stava 1. ovog člana može primiti u radni odnos jednog zdravstvenog radnika iste struke u skladu sa djelatnosti za koju je registrovana privatna praksa."
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: private practitioners who take on staff, and the cantonal ministry. Situation: a doctor whose private practice was approved for work alone employs a second doctor of the same profession and reports it within eight days. The law treats practice with an employed worker of the same profession (st. 3), with two teams in shifts (st. 4) and in a team (st. 5) as forms that need an approval, given by the minister's ruling; a ruling in an administrative matter is the result of an administrative procedure, and čl. 177 gives an appeal against it. The rulebook lets the employment start first, has 'sva zaposlena lica' reported afterwards and tells the ministry to enter the notice without a new administrative procedure. The authority cannot both decide by ruling on the new form of practice and leave out any procedure. Doubts: (1) čl. 14 may be meant only for staff within an approval already given (the ruling of čl. 61 may name the staff planned), and then nothing collides; the text says 'sva zaposlena lica' and makes no such limit; (2) 'novi' upravni postupak may mean only that the whole verification of čl. 58-61 is not repeated; (3) the law names the minister, the rulebook the ministry: one body under its head, not a separate conflict. Compare BIH-1675 (new holder of a private pharmacy). Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}

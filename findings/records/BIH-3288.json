@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3288",
+  "title": "Private practice that no longer meets the rulebook's conditions: the cantonal minister rules that it has ceased 'po sili zakona' (FBiH private practice rulebook 104/13 čl. 63 st. 2) vs the minister ends the approval when defects are not remedied within the time set, and otherwise may end it (FBiH Zakon o zdravstvenoj zaštiti čl. 176 st. 1, st. 2 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za obavljanje privatne prakse, grupne privatne prakse, kao i uvjetima za obavljanje privatne prakse na osnovu posebnog ugovora sa zdravstvenom ustanovom",
+      "gazette": "Službene novine Federacije BiH 104/13, 16/14, 66/15, 1/26",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/grupna%2520praksa.pdf",
+      "article": "čl. 63 st. 2",
+      "quote": "U slučaju iz stava (1) ovog člana privatnoj praksi odnosno grupnoj privatnoj praksi koji više ne ispunjavaju uvjete utvrđene ovim pravilnikom, kantonalni ministar donosi rješenje kojim se utvrđuje prestanak rada privatne prakse odnosno grupne privatne prakse, po sili zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 176 st. 2 tač. 1",
+      "quote": "ne ispunjava uslove za obavljanje privatne prakse utvrđene ovim zakonom i propisima donijetim na osnovu ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 176 st. 2",
+      "quote": "Nadležni kantonalni ministar može donijeti rješenje o prestanku odobrenja za obavljanje privatne prakse zdravstvenom radniku ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 176 st. 1",
+      "quote": "Nadležni kantonalni ministar donosi rješenje o prestanku odobrenja za obavljanje privatne prakse, ako se utvrđeni nedostaci u obavljanju poslova ne otklone u roku određenom rješenjem nadležnog organa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 175 st. 1",
+      "quote": "Pravo na obavljanje privatne prakse po sili zakona prestaje ako lice koje ima odobrenje za rad:"
+    }
+  ],
+  "explanation": "Found in MH-1849 (documentation/leads/mh-1849-fbih-private-practice.md). Who is affected: every holder of a private practice. Situation: the sterilizer of a doctor's surgery breaks down for good; the doctor still has the premises and the rest of the equipment, reports the change (čl. 63 st. 1) and wants to buy a new one within a month. The surgery no longer has all the equipment of čl. 35. Under the rulebook the minister issues a ruling that the practice has ceased by force of law, with no time to remedy and no discretion. Under the law no longer meeting the conditions 'utvrđene ovim zakonom i propisima donijetim na osnovu ovog zakona' is a ground on which the minister 'može' end the approval, so the minister may let the practice go on, and where defects are found the approval ends only if they are not remedied in time (čl. 176 st. 1). The grounds for ending by force of law are listed in čl. 175 st. 1; a missing item of equipment is not among them. The minister's discretion not to close is allowed by the law and taken away by the rulebook. Doubts: (1) čl. 175 st. 1 tač. 6 ends the right by force of law on losing 'pravo raspolaganja prostorom, odnosno odgovarajućom medicinsko-tehničkom opremom', and a reader could stretch it to missing equipment, but it is about losing the right to dispose of it, not about one worn-out item; (2) 'u obavljanju poslova' in čl. 176 st. 1 may not cover defects of premises and equipment, and then st. 2 tač. 1 alone carries the claim; (3) the words 'koji više ne ispunjavaju' could be read as lasting failure. MH-950 dropped the same rule of the pharmacy rulebook (44/12 čl. 47 st. 2) only because the pharmacy law čl. 22 st. 1 lets its bylaws depart from the health regulations; no such clause exists for the practices of this rulebook. Priority: a law and a federal minister's rulebook made under it, one legal order; lex superior names the law as the norm to apply but does not settle (docs/method/conflicts.md), specialis and posterior do not reach across ranks, and no clause of the law lets the rulebook depart from it. Dates: rulebook in force from 7. 1. 2014, the law from 10. 8. 2010.",
+  "found_in": "MH-1849",
+  "found_at": "2026-12-26"
+}
