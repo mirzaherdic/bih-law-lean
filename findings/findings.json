@@ -110115,7 +110115,7 @@
     "title": "Cancelling a pre-District municipal contract: the Statute allows it with three fifths of all elected deputies (čl. 77 st. 3 with čl. 33 st. 2) and requires three quarters of them for the same decision (čl. 33 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -110146,12 +110146,17 @@
         "quote": "Skupština donosi odluke tropetinskom većinom glasova od ukupnog broja izabranih zastupnika u slučajevima kada se odluke tiču:"
       }
     ],
-    "explanation": "Who: the Assembly of Brčko District and the other party to a contract of the former municipal authorities. Witness: a contract submitted to the mayor in time; the mayor recommends cancelling it and 20 of the 31 elected deputies vote for it. Čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 votes); čl. 33 st. 3 names decisions under čl. 77 st. 3 and requires three quarters (24 votes). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision (differ_iff). Priority: one act, no clause on priority, the same conditions: čl. 33 st. 3 names two different matters, changes of the Statute 'kao i' decisions under čl. 77 st. 3, which are compared one by one; only compared whole would čl. 77 st. 3 be the narrower rule, with the three fifths prevailing (settled_if_compared_whole). The reading that čl. 33 st. 3 alone states the majority leaves the words 'u skladu s članom 33(2)' in čl. 77 st. 3 without effect, since st. 2 says nothing but a majority and its matters; that its list does not name čl. 77 suggests a cross-reference left unchanged, which explains the contradiction and does not remove it. The Assembly can meet both with 24 votes; the conflict is about whether fewer are enough, so the kind is permission_conflict. The rule is transitional (contracts had to be submitted within 30 days of the mayor taking office), so few or no contracts can still be cancelled. Proved in MH-1467. Found in MH-1462, also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json).",
+    "explanation": "Who: the Assembly of Brčko District and the other party to a contract of the former municipal authorities. Witness: a contract submitted to the mayor in time; the mayor recommends cancelling it and 20 of the 31 elected deputies vote for it. Čl. 77 st. 3 lets the Assembly cancel by a decision taken under čl. 33 st. 2, three fifths of all elected deputies (19 votes); čl. 33 st. 3 names decisions under čl. 77 st. 3 and requires three quarters (24 votes). With 19 to 23 votes one provision has the contract cancelled and the other has no valid decision (differ_iff). Priority: one act, no clause on priority, the same conditions: čl. 33 st. 3 names two different matters, changes of the Statute 'kao i' decisions under čl. 77 st. 3, which are compared one by one; only compared whole would čl. 77 st. 3 be the narrower rule, with the three fifths prevailing (settled_if_compared_whole). The reading that čl. 33 st. 3 alone states the majority leaves the words 'u skladu s članom 33(2)' in čl. 77 st. 3 without effect, since st. 2 says nothing but a majority and its matters; that its list does not name čl. 77 suggests a cross-reference left unchanged, which explains the contradiction and does not remove it. The Assembly can meet both with 24 votes; the conflict is about whether fewer are enough, so the kind is permission_conflict. The rule is transitional (contracts had to be submitted within 30 days of the mayor taking office), so few or no contracts can still be cancelled. Proved in MH-1467. Found in MH-1462, also by the finite-case search (scripts/discovery/schedules/brcko-statut-33.json). Cross-checked in MH-1803: an independent formalization proves the same conflict with the same conditions (a contract of the authorities of čl. 77 st. 2, submitted in time, on the mayor's recommendation or the initiative of five deputies), the same thresholds and the same witness vote (20 of 31). Differences, none of which removes the conflict: the second module also encodes attendance by more than half of the elected deputies (čl. 32 st. 1; all 31 attend in its witness), writes the contracting authority as its own condition where the first has it in the matter 'oldContract', and lets the Assembly also decline to cancel. It checked that čl. 33a st. 1 (votes of the constituent peoples) does not list decisions under čl. 77 st. 3. Both read the two matters of čl. 33 st. 3 one by one, for the same reason: otherwise its words on čl. 77 st. 3 would have no case left (limb_would_be_empty).",
     "found_in": "MH-1462",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih2030",
-      "theorem": "BihLaw.Findings.Bih2030.conflict"
+      "theorem": "BihLaw.Findings.Bih2030.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2030CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2030CrossCheck.conflict",
+        "issue": "MH-1803"
+      }
     }
   },
   {
