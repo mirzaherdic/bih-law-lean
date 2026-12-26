@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3794",
+  "title": "RS bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 101 st. 2) vs the two hearings may be held at the same time (čl. 101 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 101 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Skupština povjerilaca sazvana da sasluša izvještaj stečajnog upravnika (izvještajno ročište) ne može se održati prije ročišta za ispitivanje potraživanja, niti 15 dana od ročišta za ispitivanje potraživanja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 101 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Izvještajno i ispitno ročište mogu se održati istovremeno."
+    }
+  ],
+  "explanation": "Who: the bankruptcy judge, who sets both hearings in the ruling opening the procedure, and the creditors. Witness: the judge sets both hearings for the same hour of 10 March. St. 5 allows it; under st. 2 the reporting hearing may be held neither before the examination hearing nor 15 days from it, so not before 25 March. Priority: one article, one date, neither paragraph names the other. Doubts: (1) st. 5 is the narrower rule (one point of the time st. 2 closes) and may be read as its exception, which would settle the pair for st. 5; it states no condition, though, so a judge could always avoid the 15 days; (2) 'niti 15 dana od' is badly worded and may mean a time within which the hearing must be held; then a joint hearing honours both. The FBiH and Brčko laws have the same text and their own findings (BIH-3687, 3691); they are not compared with this law, but the certify sessions should read the three alike. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26"
+}

@@ -235,6 +235,8 @@ import BihLaw.Discovery.RsPosn16
 import BihLaw.Discovery.RsPous26
 import BihLaw.Discovery.RsPpsr7
 import BihLaw.Discovery.RsPz35
+import BihLaw.Discovery.RsZlp24
+import BihLaw.Discovery.RsZlp51
 import BihLaw.Discovery.RsZor192
 import BihLaw.Discovery.RsZor61
 import BihLaw.Discovery.RsZozo73

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3714",
+  "title": "RS: claim for damages against the liquidator of a company: barred one year after the company is deleted (Закон о привредним друштвима čl. 354 st. 3) vs within the general period of the law on obligations (Zakon o likvidacionom postupku čl. 19 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 354 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "Захтјеви по основу одговорности ликвидационог управника за штету из става 1. овог члана застаријевају у року од једне године од дана брисања привредног друштва из регистра пословних субјеката."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 19 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Potraživanje povjerilaca prema likvidacionom upravniku zastarijeva u roku propisanom opštim pravilima odgovornosti za štetu, koja su definisana zakonom kojim se uređuju obligacioni odnosi."
+    }
+  ],
+  "explanation": "Who: the court that decides a creditor's claim against the liquidator, who pleads limitation. Witness: a company in voluntary liquidation is deleted on 1 March 2024; its liquidator had intentionally left out a known creditor, who learns of the damage and of the liquidator on 1 April 2024 and sues on 1 October 2025. Under čl. 354 st. 3 the claim was barred on 1 March 2025. Under čl. 19 st. 5 the period is that of the law on obligations, three years from knowledge and five from the damage (čl. 376 st. 1, 2), and it is still running. For the owners čl. 18 st. 2 of the liquidation law says the same as čl. 19 st. 5, against the same one year. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) 'opšta pravila' could be said to leave room for a special period in another law; čl. 19 st. 5 names the law on obligations as the place of the period, so it does not. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26"
+}

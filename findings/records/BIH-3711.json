@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3711",
+  "title": "RS: compulsory liquidation of a business entity that owes tax: the proposal must carry certificates of settled tax and local dues (Zakon o likvidacionom postupku čl. 24 st. 2 tač. 2–4), which cannot exist, though a court must file the proposal (čl. 8 st. 4)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 24 st. 2 tač. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Uz prijedlog za pokretanje likvidacionog postupka dostavlja se i: … uvjerenje Poreske uprave Republike Srpske (u daljem tekstu: Poreska uprava) o izmirenim direktnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 8 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Prijedlog za pokretanje i otvaranje prinudnog likvidacionog postupka iz stava 1. t. 3) i 4) ovog člana podnosi sud koji je izrekao mjeru trajne zabrane obavljanje djelatnosti, odnosno nalaže sud koji je izrekao kaznu prestanka pravnog lica."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 25 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Ako predlagač ne postupi u skladu sa stavom 1. ovog člana, likvidacioni sudija rješenjem odbacuje prijedlog."
+    }
+  ],
+  "explanation": "Who: the court that permanently banned the entity's activity, as proposer; likewise the body that imposed a ban (čl. 8 st. 2, 3). Witness: a court bans a company from its activity for good; the company has 20,000 KM of unpaid profit tax and enough property to pay it. Čl. 8 st. 4 has the court file the proposal. Čl. 24 st. 2 requires with the proposal, without telling the kinds of liquidation apart, a certificate that direct taxes are settled; tač. 3 and 4 the same for indirect taxes and local dues. The tax is not settled, the proposer can neither pay it nor make the company pay, so the certificate cannot be issued; under čl. 25 st. 2 the proposal is then rejected. Yet payment of all creditors, the tax bodies among them (čl. 27 st. 4 delivers the ruling to them), is what the procedure is for (čl. 2 st. 1). Doubts: (1) 'uvjerenje o izmirenim obavezama' can be read as a certificate on the state of the tax debt, whatever it shows (the tax procedure law čl. 17 st. 1 speaks of certificates on recorded facts); then the duty can be met; the words say 'o izmirenim', and čl. 51 st. 2 uses the same words where every debt must be paid; (2) one can read čl. 24 st. 2 as meant for voluntary liquidation; čl. 24 st. 1 lists the bans and the penalty too, so the article covers compulsory liquidation. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A court that permanently banned an entity from its activity proposes compulsory liquidation, and the entity has unpaid direct tax.",
+    "why_impossible": "A certificate that the taxes are settled cannot be issued while they are not, and the proposer has no means to settle them; without it the proposal must be rejected."
+  }
+}

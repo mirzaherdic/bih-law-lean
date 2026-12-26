@@ -1,0 +1,296 @@
+{
+ "issue": "MH-2354",
+ "kind": "sweep",
+ "title": "RS bankruptcy and liquidation laws, each within itself, against each other and against the company and registration laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-stecaju",
+   "fingerprint": "a6b6a9ab28e63bfe65d2e0957f4279cde8f70991f9e5a56b2e68c322ae0d8a1b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-likvidacionom-postupku",
+   "fingerprint": "6ef01a68035fb1409fbdaadffa641fbe3784b9e0fd33226bf02ae1a50d280e27",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "Read whole, within itself and against ZS (ZS = Zakon o stečaju, ZLP = Zakon o likvidacionom postupku); pairs dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZLP čl. 2 st. 2, 13 st. 2, 14 st. 1, 19 st. 2 and 5, 45 st. 1",
+     "RS Zakon o privrednim društvima čl. 32, 204 st. 3, 344, 351, 354"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "Voluntary liquidation of companies: the later general law against the earlier special one.",
+    "findings": [
+     "BIH-3713",
+     "BIH-3714",
+     "BIH-3715",
+     "BIH-3716"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws against the company, registration, courts, misdemeanour, criminal procedure and obligations laws beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "The articles that meet the two laws were read, not those acts whole; the RS civil procedure law and the fee rulebooks are not in the corpus."
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZS čl. 1–296 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju"
+    ],
+    "note": "Read whole, within itself and against ZLP: one collision, čl. 101 st. 2 and 5; the other pairs and leads dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3794"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZLP čl. 24 st. 2 tač. 1–5",
+     "ZLP čl. 51 st. 2 tač. 3–7"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zlp-24.json",
+     "scripts/discovery/schedules/rs-zlp-51.json",
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "Greatest age of each document filed with the proposal: no collision, every rule reachable; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zlp-24 rs-zlp-51"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–23, 25–50, 52–62"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "The leads of triage.py (ZS čl. 33, 60, 100, 148, 206, 207, 288; ZLP čl. 20) are lists of contents or categories without different outcomes."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "triage.py: every group of ZS and three of ZLP have one condition with nothing to compare on a grid; the two eligible groups (ZLP čl. 24, 51) hold one limit per document and were searched as finite cases.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "Every condition read; none is unsatisfiable.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZS čl. 1–296 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju"
+    ],
+    "note": "Every condition read: čl. 256 st. 1 is excluded by čl. 255 st. 1, 2. Čl. 126 st. 3 keeps effect for leases concluded in the 15 days before the opening (BIH-3710); wrong references are in the notes.",
+    "findings": [
+     "BIH-3795"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZS čl. 126 st. 3, 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju"
+    ],
+    "note": "Every duty and period of ZS read; one cannot be met.",
+    "findings": [
+     "BIH-3710"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZLP čl. 8 st. 4, 24 st. 2, 25 st. 2, 26 st. 5, 44 st. 1, 48 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "Every duty and period of ZLP read; two cannot be met.",
+    "findings": [
+     "BIH-3711",
+     "BIH-3712"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "36 definitions, all in ZS. The circles pass through terms that name the procedure and its bodies and are harmless; 'stečajna masa kao subjekt postupka' is defined twice (čl. 15 tač. 20, 21) but told apart in brackets; čl. 15 tač. 11 is a loose description that decides nothing.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-stecaju corpus/rs/zakon-o-likvidacionom-postupku"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "ZLP čl. 4 calls in ZS, and ZS the civil procedure law, for what they do not regulate; no express domain is left without a rule.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "One version of each law; the transitional articles (ZS čl. 293–296, ZLP čl. 59–62) leave pending cases under the earlier law. The order of enactment is named in each finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZS čl. 1–296 (all)",
+     "ZLP čl. 1–62 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2354-insolvency.md"
+    ],
+    "acts": [
+     "rs/zakon-o-stecaju",
+     "rs/zakon-o-likvidacionom-postupku"
+    ],
+    "note": "No several duties on parts of one whole that could exceed it.",
+    "whole_act": true
+   }
+  ]
+ }
+}

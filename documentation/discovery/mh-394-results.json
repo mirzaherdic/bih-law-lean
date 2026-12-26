@@ -30906,6 +30906,78 @@
       "known": []
     },
     {
+      "id": "rs-zlp-24",
+      "title": "RS Zakon o likvidacionom postupku čl. 24 st. 2: greatest age of the documents filed with the proposal",
+      "module": "BihLaw.Discovery.RsZlp24",
+      "rules": 5,
+      "features": [
+        {
+          "field": "document",
+          "kind": "enum",
+          "values": [
+            "registerExtract",
+            "directTax",
+            "indirectTax",
+            "localDues",
+            "accounts"
+          ],
+          "article": "čl. 24 st. 2 tač. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zlp-51",
+      "title": "RS Zakon o likvidacionom postupku čl. 51 st. 2: greatest age of the documents filed with the proposal for the shortened procedure",
+      "module": "BihLaw.Discovery.RsZlp51",
+      "rules": 5,
+      "features": [
+        {
+          "field": "document",
+          "kind": "enum",
+          "values": [
+            "registerExtract",
+            "directTax",
+            "indirectTax",
+            "localDues",
+            "accounts"
+          ],
+          "article": "čl. 51 st. 2 tač. 3"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zor-192",
       "title": "RS Zakon o radu čl. 192 st. 2 and čl. 178 st. 3: the shortest notice of a worker who resigns, in calendar days, and whether the resignation is for the employer's breach of its obligations",
       "module": "BihLaw.Discovery.RsZor192",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3713",
+  "title": "RS: who runs the voluntary liquidation of a company that chose nobody: the persons who ran it before (Закон о привредним друштвима čl. 344 st. 1) vs a liquidator appointed by the judge from the list (Zakon o likvidacionom postupku čl. 13 st. 2, 14 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 344 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "У поступку ликвидације дјелатности послове привредног друштва воде лица која су имала иста овлашћења и прије ликвидације, ако друштво не изабере друго лице или лица."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 13 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Izuzetno od stava 1. ovog člana, ako predlagač nije predložio lice za likvidacionog upravnika, likvidacioni sudija imenuje likvidacionog upravnika iz reda likvidacionih upravnika sa liste stečajnih upravnika, koju utvrđuje ministar pravde (u daljem tekstu: ministar)."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Likvidacioni sudija imenuje likvidacionog upravnika rješenjem o otvaranju likvidacionog postupka."
+    }
+  ],
+  "explanation": "Who: the company's director, the liquidation judge and the appointed liquidator. Witness: the assembly of a limited company decides on liquidation and names no liquidator; the proposal to the court names none either; the director is not on the list of bankruptcy trustees. Under čl. 344 st. 1 and 2 the director stays, as liquidator, and čl. 347 st. 3 gives the liquidator the representation. Under čl. 13 st. 2 and 14 the judge appoints a person from the list, and that person represents the company (čl. 14 st. 2). The two cannot both run and represent it. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) čl. 13 st. 2 is narrower in one respect (only where nobody was proposed), but čl. 14 st. 1 and čl. 27 st. 1 have the judge appoint in every case; where the company proposes its director and the judge accepts, both laws are met, so the witness needs a proposal without a name. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26"
+}

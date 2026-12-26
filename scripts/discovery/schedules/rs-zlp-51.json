@@ -1,0 +1,165 @@
+{
+  "act_dir": "rs/zakon-o-likvidacionom-postupku",
+  "act": "Zakon o likvidacionom postupku",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 82/19",
+  "version": "82/19 as published (no amendments)",
+  "id": "rs-zlp-51",
+  "module": "RsZlp51",
+  "title": "RS Zakon o likvidacionom postupku čl. 51 st. 2: greatest age of the documents filed with the proposal for the shortened procedure",
+  "situation": {
+    "name": "Enclosure",
+    "doc": "A document filed with a proposal for the shortened voluntary liquidation procedure, by its kind."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "document",
+      "kind": "enum",
+      "type": "Document",
+      "name": "prilog uz prijedlog",
+      "values": [
+        {
+          "ctor": "registerExtract",
+          "label": "izvod iz Registra",
+          "evidence": {
+            "article": "čl. 51 st. 2 tač. 3",
+            "quote": "izvod iz Registra, koji nije stariji od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+          }
+        },
+        {
+          "ctor": "directTax",
+          "label": "uvjerenje Poreske uprave",
+          "evidence": {
+            "article": "čl. 51 st. 2 tač. 4",
+            "quote": "uvjerenje Poreske uprave o izmirenim direktnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+          }
+        },
+        {
+          "ctor": "indirectTax",
+          "label": "uvjerenje Uprave za indirektno oporezivanje",
+          "evidence": {
+            "article": "čl. 51 st. 2 tač. 5",
+            "quote": "uvjerenje Uprave za indirektno oporezivanje o izmirenim indirektnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+          }
+        },
+        {
+          "ctor": "localDues",
+          "label": "uvjerenje nadležnog organa jedinice lokalne samouprave",
+          "evidence": {
+            "article": "čl. 51 st. 2 tač. 6",
+            "quote": "uvjerenje nadležnog organa jedinice lokalne samouprave, na čijoj teritoriji se nalazi sjedište likvidacionog dužnika ili poslovne jedinice likvidacionog dužnika, o izmirenim obavezama prema jedinici lokalne samouprave, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+          }
+        },
+        {
+          "ctor": "accounts",
+          "label": "potvrda Centralne banke Bosne i Hercegovine",
+          "evidence": {
+            "article": "čl. 51 st. 2 tač. 7",
+            "quote": "potvrda Centralne banke Bosne i Hercegovine ili Agencije o stanju poslovnih računa, koja nije starija od osam dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 51 st. 2 tač. 3",
+        "quote": "izvod iz Registra, koji nije stariji od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "MaxAge",
+    "doc": "the greatest age of the document on the day the proposal is filed",
+    "values": [
+      {
+        "ctor": "fifteen",
+        "label": "15 dana"
+      },
+      {
+        "ctor": "eight",
+        "label": "osam dana"
+      }
+    ]
+  },
+  "no_domain_why": "the paragraph sets an age only for these five documents; for the others in the list it sets none, and that is no gap (documentation/leads/mh-2354-insolvency.md)",
+  "rules": [
+    {
+      "cite": "čl. 51 st. 2 tač. 3",
+      "norm": "rs/zakon-o-likvidacionom-postupku#cl-51-2-t3",
+      "given": [
+        [
+          "document",
+          "registerExtract",
+          "izvod iz Registra"
+        ]
+      ],
+      "when": [],
+      "out": "fifteen",
+      "evidence": "izvod iz Registra, koji nije stariji od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+    },
+    {
+      "cite": "čl. 51 st. 2 tač. 4",
+      "norm": "rs/zakon-o-likvidacionom-postupku#cl-51-2-t4",
+      "given": [
+        [
+          "document",
+          "directTax",
+          "uvjerenje Poreske uprave"
+        ]
+      ],
+      "when": [],
+      "out": "fifteen",
+      "evidence": "uvjerenje Poreske uprave o izmirenim direktnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+    },
+    {
+      "cite": "čl. 51 st. 2 tač. 5",
+      "norm": "rs/zakon-o-likvidacionom-postupku#cl-51-2-t5",
+      "given": [
+        [
+          "document",
+          "indirectTax",
+          "uvjerenje Uprave za indirektno oporezivanje"
+        ]
+      ],
+      "when": [],
+      "out": "fifteen",
+      "evidence": "uvjerenje Uprave za indirektno oporezivanje o izmirenim indirektnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+    },
+    {
+      "cite": "čl. 51 st. 2 tač. 6",
+      "norm": "rs/zakon-o-likvidacionom-postupku#cl-51-2-t6",
+      "given": [
+        [
+          "document",
+          "localDues",
+          "uvjerenje nadležnog organa jedinice lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "fifteen",
+      "evidence": "uvjerenje nadležnog organa jedinice lokalne samouprave, na čijoj teritoriji se nalazi sjedište likvidacionog dužnika ili poslovne jedinice likvidacionog dužnika, o izmirenim obavezama prema jedinici lokalne samouprave, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+    },
+    {
+      "cite": "čl. 51 st. 2 tač. 7",
+      "norm": "rs/zakon-o-likvidacionom-postupku#cl-51-2-t7",
+      "given": [
+        [
+          "document",
+          "accounts",
+          "potvrda Centralne banke Bosne i Hercegovine"
+        ]
+      ],
+      "when": [],
+      "out": "eight",
+      "evidence": "potvrda Centralne banke Bosne i Hercegovine ili Agencije o stanju poslovnih računa, koja nije starija od osam dana od dana podnošenja prijedloga za pokretanje skraćenog dobrovoljnog likvidacionog postupka"
+    }
+  ],
+  "readings": [
+    "'nije stariji od 15 dana' is compared as a limit, whatever the day the document was issued.",
+    "One document has one greatest age, so the two values exclude each other (Outcomes.exact)."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

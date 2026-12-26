@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3715",
+  "title": "RS: what is left after the voluntary liquidation of a joint-stock company with preferred shares: preferred shareholders first (Закон о привредним друштвима čl. 351 st. 2 tač. a) vs in proportion to ownership (Zakon o likvidacionom postupku čl. 2 st. 2, 45 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 351 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "расподјела из става 1. овог члана врши се у складу са правилима приоритета, и то: … за плаћање ортака, чланова или акционара са повлашћеним акцијама који имају право приоритета на плаћање у ликвидацији у складу са оснивачким актом, уговором ортака, чланова или акционара друштва и"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 204 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "Права акционара са повлашћеним акцијама укључују нарочито предност у односу на обичне акције … и код првенства наплате приликом ликвидације друштва."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "preostala imovina poslovnog subjekta raspodjeljuje se osnivačima, ortacima, članovima odnosno akcionarima poslovnog subjekta (u daljem tekstu: vlasnici kapitala poslovnog subjekta) srazmjerno učešću u vlasništvu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "preostala imovina se uručuje vlasnicima kapitala poslovnog subjekta srazmjerno učešću u vlasništvu ili njihovoj odluci o raspodjeli ostatka likvidacione mase."
+    }
+  ],
+  "explanation": "Who: the liquidator who distributes what is left. Witness: preferred and ordinary shares are each half of the capital; the founding act gives the preferred ones 80,000 KM first in liquidation; the owners made no decision on the distribution; 100,000 KM is left. Under čl. 351 st. 2 the preferred shareholders get 80,000 KM before the others get anything; under čl. 45 st. 1 each half gets 50,000 KM. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) 'njihovoj odluci' in čl. 45 st. 1 could be stretched to a founding act that all owners accepted, and then the laws agree; it speaks of a decision on the distribution of the remainder of the estate, and čl. 2 st. 2 has no such alternative; (3) 'učešće u vlasništvu' could be read as the share with all the rights attached to it. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26"
+}

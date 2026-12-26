@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3712",
+  "title": "RS: refund of the costs advanced by the court in compulsory and ex officio liquidation: after the end of the procedure and before the creditors are paid (Zakon o likvidacionom postupku čl. 26 st. 5), while the procedure ends only after all are paid (čl. 48 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 26 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Nakon okončanja likvidacionih postupaka iz člana 8. t. 3) i 4) i člana 9. t. 1) i 3) ovog zakona, a prije namirenja povjerilaca, sud obavezno vrši povrat predujma iz stava 4. ovog člana u korist računa javnih prihoda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 48 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Nakon što izvrši potpunu diobu imovine, likvidacioni sudija rješenjem zaključuje likvidacioni postupak, a likvidacionog upravnika razrješava dužnosti."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 82/19",
+      "article": "čl. 44 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip",
+      "quote": "Nakon izmirenja troškova likvidacionog postupka, likvidacioni upravnik izmiruje potraživanja povjerilaca."
+    }
+  ],
+  "explanation": "Who: the court that advanced the costs. Witness: compulsory liquidation after a permanent ban, costs advanced from the court's funds (čl. 26 st. 4), one creditor who is paid. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the property has been fully distributed (čl. 48 st. 1), and creditors are paid in that distribution (čl. 43–45). No moment is both. Doubt: 'okončanja' may loosely mean the end of realisation, or the refund may simply be one of the costs that čl. 43 has paid first; then the duty can be met before the distribution. The words 'nakon okončanja … postupaka' do not say so. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A compulsory liquidation under čl. 8 with costs advanced by the court and at least one creditor to be paid.",
+    "why_impossible": "The procedure ends only after the full distribution, in which the creditors are paid; no moment is after its end and before that payment."
+  }
+}

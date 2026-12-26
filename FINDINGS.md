@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1176** (cross-checked: **1176**) · Candidates: **1564** · Rejected: **699**
+Certified: **1176** (cross-checked: **1176**) · Candidates: **1573** · Rejected: **699**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -36885,6 +36885,90 @@ A father who lives apart from his son wants to see him at weekends; the mother r
 - **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 278 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
   > Sud može prihvatiti sporazum roditelja o tome s kojim će roditeljem dijete živjeti i o načinu održavanja ličnih odnosa i neposrednih kontakata djeteta s drugim roditeljem i o roditeljskom staranju, ukoliko ocijeni da je sporazum u najboljem interesu djeteta.
 
+### BIH-3710 · RS: withdrawal from a lease the bankruptcy debtor has not yet moved into: the notice is due within 15 days of the conclusion of the lease (Zakon o stečaju čl. 126 st. 5), but the right to withdraw arises only when bankruptcy opens (st. 3)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: the bankruptcy trustee and the lessor. Witness: a lease of business premises is concluded on 1 March, possession is due on 1 June; bankruptcy opens over the lessee on 2 May, before it moves in. From 2 May st. 3 lets both sides withdraw. St. 5 obliges each side to say within 15 days of the conclusion of the lease, so by 16 March, whether it intends to withdraw, or it loses the right. On 16 March there was no bankruptcy, no trustee and no right to withdraw; when the right arises its time has already run out. St. 3 then has effect only for leases concluded in the 15 days before the opening. Doubts: (1) 'zaključivanja ugovora' may be a slip for the other side's request or for the opening of the proceedings; the text names neither, and čl. 119 st. 2 shows that the law counts from the opening where it means that; (2) one can read st. 5 as speaking only of leases for which the 15 days are still running at the opening; then nothing is impossible, and older leases simply cannot be withdrawn from. The words 'svaka strana dužna je' make no such limit. Record: documentation/leads/mh-2354-insolvency.md.
+
+- Duty: Zakon o stečaju, čl. 126 st. 5
+- Situation in its scope: The lease was concluded more than 15 days before bankruptcy opened over the lessee, who had not taken possession.
+- Why it cannot be met: The notice is due within 15 days of the conclusion of the lease; in that time there is no bankruptcy, no trustee and no right to withdraw that the notice could be about.
+
+- **Republika Srpska**, Zakon o stečaju, čl. 126 st. 5 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Svaka strana dužna je da u roku od 15 dana od dana zaključivanja ugovora obavijesti drugu stranu da li namjerava odustati od ugovora, a ako to ne uradi, gubi pravo na odustanak od ugovora.
+- **Republika Srpska**, Zakon o stečaju, čl. 126 st. 3 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora.
+
+### BIH-3711 · RS: compulsory liquidation of a business entity that owes tax: the proposal must carry certificates of settled tax and local dues (Zakon o likvidacionom postupku čl. 24 st. 2 tač. 2–4), which cannot exist, though a court must file the proposal (čl. 8 st. 4)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: the court that permanently banned the entity's activity, as proposer; likewise the body that imposed a ban (čl. 8 st. 2, 3). Witness: a court bans a company from its activity for good; the company has 20,000 KM of unpaid profit tax and enough property to pay it. Čl. 8 st. 4 has the court file the proposal. Čl. 24 st. 2 requires with the proposal, without telling the kinds of liquidation apart, a certificate that direct taxes are settled; tač. 3 and 4 the same for indirect taxes and local dues. The tax is not settled, the proposer can neither pay it nor make the company pay, so the certificate cannot be issued; under čl. 25 st. 2 the proposal is then rejected. Yet payment of all creditors, the tax bodies among them (čl. 27 st. 4 delivers the ruling to them), is what the procedure is for (čl. 2 st. 1). Doubts: (1) 'uvjerenje o izmirenim obavezama' can be read as a certificate on the state of the tax debt, whatever it shows (the tax procedure law čl. 17 st. 1 speaks of certificates on recorded facts); then the duty can be met; the words say 'o izmirenim', and čl. 51 st. 2 uses the same words where every debt must be paid; (2) one can read čl. 24 st. 2 as meant for voluntary liquidation; čl. 24 st. 1 lists the bans and the penalty too, so the article covers compulsory liquidation. Record: documentation/leads/mh-2354-insolvency.md.
+
+- Duty: Zakon o likvidacionom postupku, čl. 24 st. 2 tač. 2
+- Situation in its scope: A court that permanently banned an entity from its activity proposes compulsory liquidation, and the entity has unpaid direct tax.
+- Why it cannot be met: A certificate that the taxes are settled cannot be issued while they are not, and the proposer has no means to settle them; without it the proposal must be rejected.
+
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 24 st. 2 tač. 2 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Uz prijedlog za pokretanje likvidacionog postupka dostavlja se i: … uvjerenje Poreske uprave Republike Srpske (u daljem tekstu: Poreska uprava) o izmirenim direktnim poreskim obavezama, koje nije starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 8 st. 4 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Prijedlog za pokretanje i otvaranje prinudnog likvidacionog postupka iz stava 1. t. 3) i 4) ovog člana podnosi sud koji je izrekao mjeru trajne zabrane obavljanje djelatnosti, odnosno nalaže sud koji je izrekao kaznu prestanka pravnog lica.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 25 st. 2 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Ako predlagač ne postupi u skladu sa stavom 1. ovog člana, likvidacioni sudija rješenjem odbacuje prijedlog.
+
+### BIH-3713 · RS: who runs the voluntary liquidation of a company that chose nobody: the persons who ran it before (Закон о привредним друштвима čl. 344 st. 1) vs a liquidator appointed by the judge from the list (Zakon o likvidacionom postupku čl. 13 st. 2, 14 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the company's director, the liquidation judge and the appointed liquidator. Witness: the assembly of a limited company decides on liquidation and names no liquidator; the proposal to the court names none either; the director is not on the list of bankruptcy trustees. Under čl. 344 st. 1 and 2 the director stays, as liquidator, and čl. 347 st. 3 gives the liquidator the representation. Under čl. 13 st. 2 and 14 the judge appoints a person from the list, and that person represents the company (čl. 14 st. 2). The two cannot both run and represent it. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) čl. 13 st. 2 is narrower in one respect (only where nobody was proposed), but čl. 14 st. 1 and čl. 27 st. 1 have the judge appoint in every case; where the company proposes its director and the judge accepts, both laws are met, so the witness needs a proposal without a name. Record: documentation/leads/mh-2354-insolvency.md.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 344 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > У поступку ликвидације дјелатности послове привредног друштва воде лица која су имала иста овлашћења и прије ликвидације, ако друштво не изабере друго лице или лица.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 13 st. 2 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Izuzetno od stava 1. ovog člana, ako predlagač nije predložio lice za likvidacionog upravnika, likvidacioni sudija imenuje likvidacionog upravnika iz reda likvidacionih upravnika sa liste stečajnih upravnika, koju utvrđuje ministar pravde (u daljem tekstu: ministar).
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 14 st. 1 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Likvidacioni sudija imenuje likvidacionog upravnika rješenjem o otvaranju likvidacionog postupka.
+
+### BIH-3714 · RS: claim for damages against the liquidator of a company: barred one year after the company is deleted (Закон о привредним друштвима čl. 354 st. 3) vs within the general period of the law on obligations (Zakon o likvidacionom postupku čl. 19 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the court that decides a creditor's claim against the liquidator, who pleads limitation. Witness: a company in voluntary liquidation is deleted on 1 March 2024; its liquidator had intentionally left out a known creditor, who learns of the damage and of the liquidator on 1 April 2024 and sues on 1 October 2025. Under čl. 354 st. 3 the claim was barred on 1 March 2025. Under čl. 19 st. 5 the period is that of the law on obligations, three years from knowledge and five from the damage (čl. 376 st. 1, 2), and it is still running. For the owners čl. 18 st. 2 of the liquidation law says the same as čl. 19 st. 5, against the same one year. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) 'opšta pravila' could be said to leave room for a special period in another law; čl. 19 st. 5 names the law on obligations as the place of the period, so it does not. Record: documentation/leads/mh-2354-insolvency.md.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 354 st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Захтјеви по основу одговорности ликвидационог управника за штету из става 1. овог члана застаријевају у року од једне године од дана брисања привредног друштва из регистра пословних субјеката.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 19 st. 5 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Potraživanje povjerilaca prema likvidacionom upravniku zastarijeva u roku propisanom opštim pravilima odgovornosti za štetu, koja su definisana zakonom kojim se uređuju obligacioni odnosi.
+
+### BIH-3715 · RS: what is left after the voluntary liquidation of a joint-stock company with preferred shares: preferred shareholders first (Закон о привредним друштвима čl. 351 st. 2 tač. a) vs in proportion to ownership (Zakon o likvidacionom postupku čl. 2 st. 2, 45 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the liquidator who distributes what is left. Witness: preferred and ordinary shares are each half of the capital; the founding act gives the preferred ones 80,000 KM first in liquidation; the owners made no decision on the distribution; 100,000 KM is left. Under čl. 351 st. 2 the preferred shareholders get 80,000 KM before the others get anything; under čl. 45 st. 1 each half gets 50,000 KM. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) 'njihovoj odluci' in čl. 45 st. 1 could be stretched to a founding act that all owners accepted, and then the laws agree; it speaks of a decision on the distribution of the remainder of the estate, and čl. 2 st. 2 has no such alternative; (3) 'učešće u vlasništvu' could be read as the share with all the rights attached to it. Record: documentation/leads/mh-2354-insolvency.md.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 351 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > расподјела из става 1. овог члана врши се у складу са правилима приоритета, и то: … за плаћање ортака, чланова или акционара са повлашћеним акцијама који имају право приоритета на плаћање у ликвидацији у складу са оснивачким актом, уговором ортака, чланова или акционара друштва и
+- **Republika Srpska**, Закон о привредним друштвима, čl. 204 st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Права акционара са повлашћеним акцијама укључују нарочито предност у односу на обичне акције … и код првенства наплате приликом ликвидације друштва.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 2 st. 2 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > preostala imovina poslovnog subjekta raspodjeljuje se osnivačima, ortacima, članovima odnosno akcionarima poslovnog subjekta (u daljem tekstu: vlasnici kapitala poslovnog subjekta) srazmjerno učešću u vlasništvu.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 45 st. 1 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > preostala imovina se uručuje vlasnicima kapitala poslovnog subjekta srazmjerno učešću u vlasništvu ili njihovoj odluci o raspodjeli ostatka likvidacione mase.
+
+### BIH-3716 · RS: liquidator of a company who harms a creditor by ordinary negligence: liable for breach of the duty of care (Закон о привредним друштвима čl. 354 st. 1, 32 st. 1) vs liable only for intent or gross negligence, up to five times the fee (Zakon o likvidacionom postupku čl. 19 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the court that decides a creditor's claim against the liquidator. Witness: in the voluntary liquidation of a company the liquidator overlooks a timely claim of 50,000 KM through a lack of the care of a good businessman that is not gross negligence, and hands the property to the owners; the fee was 2,000 KM. Under čl. 354 st. 1 with čl. 32 st. 1 the liquidator is liable for the whole damage; under čl. 19 st. 2 not at all, and with gross negligence only up to 10,000 KM. Priority: same legal order and rank. The company law is earlier (127/08, applied from 1 January 2010; none of its amendments up to 45/25 touches the article) and narrower (only companies, only voluntary liquidation, čl. 338); the liquidation law is later (82/19, in force on the eighth day after 4 October 2019) and wider (every business entity and every kind of liquidation, čl. 1, 6). Later general law against earlier special law: the principles point opposite ways, and neither law names the other's rule: čl. 61 of the liquidation law repeals only the liquidation law 64/02. Doubts: (1) the liquidation law can be read as the whole new regulation of liquidation, so that it replaced čl. 338–355 of the company law by implication; against it, čl. 338 still says that voluntary liquidation of a company is carried out under the company law, and the amendments of 17/23 and 45/25 left the articles standing; (2) čl. 19 st. 1 of the liquidation law lets creditors claim damage 'svojim radnjama prouzrokovao' without naming the degree of fault; st. 2 then sets it, and st. 3 sends the rest of the damage to the owners, which confirms the cap; (3) čl. 354 st. 2 of the company law frees careful and reasonable business decisions; overlooking a claim is none. Record: documentation/leads/mh-2354-insolvency.md.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 354 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Ликвидациони управник одговара ортацима, члановима и акционарима привредног друштва као и повјериоцима привредног друштва за штету коју им проузрокује у извршењу својих дужности, у складу са чл. 32. до 34. и чл. 36. и 37. овог закона.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 32 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > дужна су да у том својству извршавају своје послове савјесно, са пажњом доброг привредника
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 19 st. 2 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Likvidacioni upravnik odgovara za štetu prouzrokovanu u toku likvidacionog postupka namjerno ili iz krajnje nepažnje, do visine petorostrukog iznosa nagrade koju je primio za svoj rad.
+
 ### BIH-3717 · Annual leave of a worker in Kanton Sarajevo exposed to harmful effects, no collective agreement on it: 31 to 45 working days allowed (KS Zakon o radu čl. 6) vs at most 30 unless a collective agreement provides more (FBiH Zakon o radu čl. 47 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
@@ -37273,6 +37357,17 @@ Who: a deputy of the Assembly whom the Assembly elects mayor, the replacement fr
   > izabrani član zakonodavnog organa koji је svoj mandat stavio u mirovanje može ponovo obavljati svoj mandat, pod uslovom da podnese pisani zahtjev Centralnoj izbornoj komisiji BiH najkasnije u roku od osam dana od dana prestanka obavljanja izvršne funkcije
 - **BiH (state)**, Izborni zakon Bosne i Hercegovine, čl. 1.1a tač. 2 (Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs)
   > „Izvršna funkcija“ podrazumijeva člana Predsjedništva Bosne i Hercegovine, člana Vijeća ministara Bosne i Hercegovine i njihove zamjenike, predsjednika i potpredsjednika Federacije Bosne i Hercegovine, predsjednika i potpredsjednika Republike Srpske, člana Vlade Federacije Bosne i Hercegovine, uključujući premijera, člana Vlade Republike Srpske, uključujući predsjednika Vlade, člana Vlade Brčko Distrikta BiH, člana vlade kantona, gradonačelnika
+
+### BIH-3794 · RS bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 101 st. 2) vs the two hearings may be held at the same time (čl. 101 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the bankruptcy judge, who sets both hearings in the ruling opening the procedure, and the creditors. Witness: the judge sets both hearings for the same hour of 10 March. St. 5 allows it; under st. 2 the reporting hearing may be held neither before the examination hearing nor 15 days from it, so not before 25 March. Priority: one article, one date, neither paragraph names the other. Doubts: (1) st. 5 is the narrower rule (one point of the time st. 2 closes) and may be read as its exception, which would settle the pair for st. 5; it states no condition, though, so a judge could always avoid the 15 days; (2) 'niti 15 dana od' is badly worded and may mean a time within which the hearing must be held; then a joint hearing honours both. The FBiH and Brčko laws have the same text and their own findings (BIH-3687, 3691); they are not compared with this law, but the certify sessions should read the three alike. Record: documentation/leads/mh-2354-insolvency.md.
+
+- **Republika Srpska**, Zakon o stečaju, čl. 101 st. 2 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Skupština povjerilaca sazvana da sasluša izvještaj stečajnog upravnika (izvještajno ročište) ne može se održati prije ročišta za ispitivanje potraživanja, niti 15 dana od ročišta za ispitivanje potraživanja.
+- **Republika Srpska**, Zakon o stečaju, čl. 101 st. 5 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Izvještajno i ispitno ročište mogu se održati istovremeno.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
@@ -43956,6 +44051,23 @@ The Brčko counterpart of BIH-2101. A man has for more than three years lived in
 - **Brčko District**, Porodični zakon Brčko distrikta Bosne i Hercegovine, čl. 240 st. 1 (Službeni glasnik Brčko distrikta BiH 23/07) [source](https://skupstinabd.ba/3-zakon/ba/Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/000%2023-07%20Porodic--ni%20zakon%20Brc--ko%20Distrikta%20BiH.pdf)
   > Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uslove iz člana 5 ovog zakona smatra se njihovom vanbračnom tekovinom.
 
+### BIH-3712 · RS: refund of the costs advanced by the court in compulsory and ex officio liquidation: after the end of the procedure and before the creditors are paid (Zakon o likvidacionom postupku čl. 26 st. 5), while the procedure ends only after all are paid (čl. 48 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: the court that advanced the costs. Witness: compulsory liquidation after a permanent ban, costs advanced from the court's funds (čl. 26 st. 4), one creditor who is paid. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the property has been fully distributed (čl. 48 st. 1), and creditors are paid in that distribution (čl. 43–45). No moment is both. Doubt: 'okončanja' may loosely mean the end of realisation, or the refund may simply be one of the costs that čl. 43 has paid first; then the duty can be met before the distribution. The words 'nakon okončanja … postupaka' do not say so. Record: documentation/leads/mh-2354-insolvency.md.
+
+- Duty: Zakon o likvidacionom postupku, čl. 26 st. 5
+- Situation in its scope: A compulsory liquidation under čl. 8 with costs advanced by the court and at least one creditor to be paid.
+- Why it cannot be met: The procedure ends only after the full distribution, in which the creditors are paid; no moment is after its end and before that payment.
+
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 26 st. 5 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Nakon okončanja likvidacionih postupaka iz člana 8. t. 3) i 4) i člana 9. t. 1) i 3) ovog zakona, a prije namirenja povjerilaca, sud obavezno vrši povrat predujma iz stava 4. ovog člana u korist računa javnih prihoda.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 48 st. 1 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Nakon što izvrši potpunu diobu imovine, likvidacioni sudija rješenjem zaključuje likvidacioni postupak, a likvidacionog upravnika razrješava dužnosti.
+- **Republika Srpska**, Zakon o likvidacionom postupku, čl. 44 st. 1 (Službeni glasnik Republike Srpske 82/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20likvidacionom%20postupku_la.zip)
+  > Nakon izmirenja troškova likvidacionog postupka, likvidacioni upravnik izmiruje potraživanja povjerilaca.
+
 ### BIH-3721 · Composition and powers of the economic and social council of Kanton Sarajevo: laid down by the agreement that founds it (KS Zakon o radu čl. 13 st. 2) vs by a special law (FBiH Zakon o radu čl. 158 st. 4)
 
 Severity: low · Kind: duty conflict · Scope: cross jurisdiction
@@ -44186,6 +44298,23 @@ Addressee: the municipal council. Witness: a month before the elections a member
   > a u izbornom periodu, općinsko vijeće, odnosno skupština općine imenuje zamjenskog člana općinske izborne komisije, bez provođenja postupka izbora propisanog u članu 2.12 stav (5) ovog zakona, najkasnije u roku od sedam (7) dana od dana prestanka mandata prethodnog člana
 - **BiH (state)**, Izborni zakon Bosne i Hercegovine, čl. 2.15 st. 3 (Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs)
   > Mandat zamjenskog člana iz stava (2) ovog člana traje do povratka redovnog člana
+
+### BIH-3795 · RS international bankruptcy: jurisdiction over a debtor with an organisational part in Republika Srpska where the court is not already competent under čl. 255 st. 1 (Zakon o stečaju čl. 256 st. 1), though a debtor with a registered organisational part there always falls under čl. 255 st. 1, 2
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Who: a debtor with cross-border business and its creditors. Čl. 255 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in Republika Srpska; st. 2 places the activity where its organisational part is registered. Čl. 256 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 255 st. 1 and the debtor has an organisational part in Republika Srpska. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. It matters: the procedure of čl. 255 takes in all the property at home and abroad (st. 4), that of čl. 256 st. 1 only the property in Republika Srpska (st. 5). Probably 'organizacioni dio' stands in čl. 255 for the centre of business activity (čl. 15 tač. 27 and 29 use 'središte poslovnog djelovanja'). Doubts: (1) an organisational part that is not registered is left to čl. 256 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 255 st. 5 treats a debtor with its seat abroad and a part here separately. The FBiH and Brčko laws have the same text and their own findings (BIH-3690, 3694); they are not compared with this law. Record: documentation/leads/mh-2354-insolvency.md.
+
+- Condition no situation meets: Ako Sud Republike Srpske nije nadležan prema odredbi člana 255. stav 1. ovog zakona
+- in: Zakon o stečaju, čl. 256 st. 1
+- Why: the rule also asks that the debtor have an organisational part in Republika Srpska; by čl. 255 st. 2 its business activity is then there, so the court is competent under čl. 255 st. 1
+
+- **Republika Srpska**, Zakon o stečaju, čl. 256 st. 1 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Ako Sud Republike Srpske nije nadležan prema odredbi člana 255. stav 1. ovog zakona, nadležan je za sprovođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Republici Srpskoj.
+- **Republika Srpska**, Zakon o stečaju, čl. 255 st. 1 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Sud Republike Srpske isključivo je nadležan za sprovođenje stečajnog postupka protiv stečajnog dužnika čije je poslovno djelovanje na području Republike Srpske.
+- **Republika Srpska**, Zakon o stečaju, čl. 255 st. 2 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
+  > Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio.
 
 ## Rejected candidates
 

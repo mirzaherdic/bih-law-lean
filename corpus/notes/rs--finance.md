@@ -23,7 +23,8 @@ Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
   čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
   st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
   The quote and `refs` keep the printed number.
-- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.
+- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. Read in MH-2354 as a drafting slip: it says what the ruling contains, and nobody has to act within 30 days.
+- **Company law čl. 338–355** (127/08, never amended) still regulates voluntary liquidation of companies beside the later and wider liquidation law; the four differences are BIH-3713 to 3716, the rest is in `documentation/leads/mh-2354-insolvency.md`.
 
 ## Decrees on state aid (MH-2207)
 

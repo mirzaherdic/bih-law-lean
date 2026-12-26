@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3795",
+  "title": "RS international bankruptcy: jurisdiction over a debtor with an organisational part in Republika Srpska where the court is not already competent under čl. 255 st. 1 (Zakon o stečaju čl. 256 st. 1), though a debtor with a registered organisational part there always falls under čl. 255 st. 1, 2",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 256 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Ako Sud Republike Srpske nije nadležan prema odredbi člana 255. stav 1. ovog zakona, nadležan je za sprovođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Republici Srpskoj."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 255 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Sud Republike Srpske isključivo je nadležan za sprovođenje stečajnog postupka protiv stečajnog dužnika čije je poslovno djelovanje na području Republike Srpske."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 255 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio."
+    }
+  ],
+  "explanation": "Who: a debtor with cross-border business and its creditors. Čl. 255 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in Republika Srpska; st. 2 places the activity where its organisational part is registered. Čl. 256 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 255 st. 1 and the debtor has an organisational part in Republika Srpska. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. It matters: the procedure of čl. 255 takes in all the property at home and abroad (st. 4), that of čl. 256 st. 1 only the property in Republika Srpska (st. 5). Probably 'organizacioni dio' stands in čl. 255 for the centre of business activity (čl. 15 tač. 27 and 29 use 'središte poslovnog djelovanja'). Doubts: (1) an organisational part that is not registered is left to čl. 256 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 255 st. 5 treats a debtor with its seat abroad and a part here separately. The FBiH and Brčko laws have the same text and their own findings (BIH-3690, 3694); they are not compared with this law. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Ako Sud Republike Srpske nije nadležan prema odredbi člana 255. stav 1. ovog zakona",
+    "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in Republika Srpska; by čl. 255 st. 2 its business activity is then there, so the court is competent under čl. 255 st. 1"
+  }
+}

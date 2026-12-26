@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3710",
+  "title": "RS: withdrawal from a lease the bankruptcy debtor has not yet moved into: the notice is due within 15 days of the conclusion of the lease (Zakon o stečaju čl. 126 st. 5), but the right to withdraw arises only when bankruptcy opens (st. 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 126 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Svaka strana dužna je da u roku od 15 dana od dana zaključivanja ugovora obavijesti drugu stranu da li namjerava odustati od ugovora, a ako to ne uradi, gubi pravo na odustanak od ugovora."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 126 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora."
+    }
+  ],
+  "explanation": "Who: the bankruptcy trustee and the lessor. Witness: a lease of business premises is concluded on 1 March, possession is due on 1 June; bankruptcy opens over the lessee on 2 May, before it moves in. From 2 May st. 3 lets both sides withdraw. St. 5 obliges each side to say within 15 days of the conclusion of the lease, so by 16 March, whether it intends to withdraw, or it loses the right. On 16 March there was no bankruptcy, no trustee and no right to withdraw; when the right arises its time has already run out. St. 3 then has effect only for leases concluded in the 15 days before the opening. Doubts: (1) 'zaključivanja ugovora' may be a slip for the other side's request or for the opening of the proceedings; the text names neither, and čl. 119 st. 2 shows that the law counts from the opening where it means that; (2) one can read st. 5 as speaking only of leases for which the 15 days are still running at the opening; then nothing is impossible, and older leases simply cannot be withdrawn from. The words 'svaka strana dužna je' make no such limit. Record: documentation/leads/mh-2354-insolvency.md.",
+  "found_in": "MH-2354",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The lease was concluded more than 15 days before bankruptcy opened over the lessee, who had not taken possession.",
+    "why_impossible": "The notice is due within 15 days of the conclusion of the lease; in that time there is no bankruptcy, no trustee and no right to withdraw that the notice could be about."
+  }
+}
