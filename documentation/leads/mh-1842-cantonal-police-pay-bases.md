@@ -45,7 +45,7 @@ For the low ranks the product is under 70% of the average salary, so the floor o
 
 ## Not found
 
-Kanton 10 2025 and 2026; ŽZH 2024 and 2025; KS all three years. MH-1853 searched for them again without a text and ingested the BPK laws; what is left is MH-1862. Certify: MH-1855. The articles of the budget laws not read: MH-1854.
+Kanton 10 2025 and 2026; ŽZH 2024 and 2025; KS all three years. MH-1853 searched for them again without a text and ingested the BPK laws; what is left is MH-1862. Certify: MH-1855 (done: BIH-2470 to 2474 proved once, on the open term of BIH-2412 and BIH-2454); BIH-2475: MH-2288. The articles of the budget laws not read: MH-1854.
 
 ## Single-provision techniques
 
