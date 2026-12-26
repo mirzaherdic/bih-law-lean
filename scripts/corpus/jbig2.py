@@ -11,7 +11,8 @@ typical prediction. This decodes that (ITU-T T.88: the MQ arithmetic decoder of 
 of 6.2 with its adaptive pixels) and, since MH-1464, the symbol dictionaries (6.5, type 0) and text regions (6.4, types
 4, 6 and 7) of Acrobat's 'Paper Capture' scans, arithmetic coding without refinement (the Federal Geodetic
 Administration's copy of the law on the survey and cadastre of real property 22/84). It refuses anything else: Huffman
-coding, refinement, halftone, MMR, other templates. A generic region is coded pixel by pixel, so no character is
+coding, refinement, halftone, MMR, other templates. A generic region of unknown length (7.2.7; the scans of the Tax
+Administration of RS, MH-2323) ends at its marker FF AC, and its height is the row count after it. A generic region is coded pixel by pixel, so no character is
 substituted for another; a text region draws every like-looking character with one shared bitmap, so a character can
 stand for another: check doubtful letters and digits against a second text. PAGE counts from 0. An image stored
 inverted (/Decode [1 0]) is turned back. The image is turned as the page's /Rotate asks unless --rotate gives another
@@ -253,8 +254,14 @@ def segments(data: bytes):
         at += 4 if flags & 0x40 else 1
         length = struct.unpack(">I", data[at:at + 4])[0]
         at += 4
-        if length == 0xFFFFFFFF:
-            raise ValueError("a segment of unknown length is not supported")
+        if length == 0xFFFFFFFF:   # 7.2.7: allowed for an immediate generic region alone, which ends FF AC and a row count
+            end = data.find(b"\xff\xac", at + 26)
+            if flags & 63 != 38 or end < 0:
+                raise ValueError("a segment of unknown length is supported only for an arithmetic-coded generic region")
+            rows = data[end + 2:end + 6]
+            yield 38, data[at:at + 4] + rows + data[at + 8:end + 2]
+            at = end + 6
+            continue
         yield flags & 63, data[at:at + length]
         at += length
 

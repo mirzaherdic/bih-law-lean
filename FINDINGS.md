@@ -39371,7 +39371,7 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **165** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **165** · reference to a deleted provision: **43** · repeated word: **62**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -40281,6 +40281,12 @@ broken internal reference: 1
 reference to a deleted provision: 1
 
 - LINT-00080 (probable, reference to a deleted provision) čl. 194: “члана 165. став 2. овог закона” → čl. 165. rs/zakon-o-uredjenju-prostora-i-gradjenju čl. 165 reads only '(брисано)'. Deleted by 84/19 čl. 21 (Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju.lint_00080`
+
+### corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku
+
+repeated word: 1
+
+- LINT-00336 (probable, repeated word) čl. 197: “послова послова”. 'послова послова' in čl. 197 st. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiIPostupanjuSaDjecomIMaloljetnicimaUKrivicnomP.lint_00336`
 
 ### corpus/rs/zakon-o-zdravstvenoj-zastiti
 

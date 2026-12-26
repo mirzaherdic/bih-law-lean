@@ -202,6 +202,20 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
 
+## Criminal code and juvenile justice law (MH-2315)
+
+Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act, gazette | File in the register | Use |
+|---|---|---|
+| Krivični zakon, consolidated text 19/20 (10/03, 6/05, 21/10, 9/13, 26/16, 13/17, 50/18) | folder `Krivic--ni zakon Brc--ko Distrikta BiH`, '05B19-20 …' | the text; PDF with a text layer |
+| Zakon o dopuni 3/24; Zakon o izmjenama i dopunama 14/24 | the same folder, '06B3-24 …', '07B14-24 …' | applied: 83 edits, `scripts/corpus/amendments/brcko-krivicni-zakon-brcko-distrikta-bosne-i-hercegovine.json` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku, 44/11 | folder `Zakon o zas--titi i postupanju sa djecom …`, '000 44-11 …' | the text; the only file in the folder |
+
+- **Comparison**: 44/11 has the same words as the copy on the courts' portal (`portalfo1.pravosudje.ba/vijest/download/22227`). The criminal code was not compared with a second copy.
+- **Not read**: the gazette pages; the District's gazette has no free act lists, so days of publication are not known and an act the register lacks cannot be excluded.
+- **Also in the register**: 10/03 and its amendments to 50/18, all in the consolidated text. Not ingested.
+
 ## Administrative disputes (MH-2316)
 
 `corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.

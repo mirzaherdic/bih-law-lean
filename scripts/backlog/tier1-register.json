@@ -1257,7 +1257,10 @@
    "title": "Zakon o Sudu Bosne i Hercegovine",
    "gap": "courts",
    "gazette": "49/09 (consolidated), 74/09 (ispr.), 97/09",
-   "batch": "courts-state"
+   "batch": "courts-state",
+   "issues": [
+    "MH-2346"
+   ]
   },
   {
    "jurisdictions": [
@@ -1265,10 +1268,13 @@
    ],
    "topic": "courts",
    "title": "Pravila Ustavnog suda Bosne i Hercegovine",
-   "gap": "courts",
+   "gap": "constitutions",
    "gazette": "94/14 (consolidated), 47/23, 41/24",
    "batch": "courts-state",
-   "note": "If the main domain is constitutional law, use the gap constitutions."
+   "issues": [
+    "MH-2346"
+   ],
+   "note": "Main domain constitutional law, so the gap constitutions (MH-2317)."
   },
   {
    "jurisdictions": [
@@ -1375,8 +1381,11 @@
    "topic": "criminal",
    "title": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
    "gap": "criminal-procedure",
-   "gazette": "13/10 and two amending acts",
-   "batch": "criminal-brcko-juvenile"
+   "gazette": "13/10, 61/13, 68/20",
+   "batch": "criminal-brcko-juvenile",
+   "issues": [
+    "MH-2347"
+   ]
   },
   {
    "jurisdictions": [
@@ -1476,8 +1485,11 @@
    "topic": "taxes",
    "title": "Zakon o doprinosima",
    "gap": "contributions",
-   "gazette": "114/17, 112/19, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+   "gazette": "114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
    "batch": "contributions-rs",
+   "issues": [
+    "MH-2349"
+   ],
    "duplicates": [
     "31/09 (consolidated)",
     "116/12"
@@ -1600,6 +1612,9 @@
    "gap": "criminal-procedure",
    "gazette": "19/20 (consolidated), 3/24, 14/24",
    "batch": "criminal-brcko-juvenile",
+   "issues": [
+    "MH-2347"
+   ],
    "duplicates": [
     "10/03 with amendments to 50/18: in the consolidated text"
    ]
@@ -1640,7 +1655,10 @@
    "title": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
    "gap": "criminal-procedure",
    "gazette": "44/11",
-   "batch": "criminal-brcko-juvenile"
+   "batch": "criminal-brcko-juvenile",
+   "issues": [
+    "MH-2347"
+   ]
   },
   {
    "jurisdictions": [
