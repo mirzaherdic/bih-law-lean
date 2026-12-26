@@ -49,7 +49,7 @@ namespace BihLaw.Findings.Bih2686
 
 /-- A civil servant to whom the cantonal act applies, and the state of criminal proceedings before the courts of the Federation (under the ZKP). -/
 structure Servant where
-  /-- criminal proceedings are started -/
+  /-- criminal proceedings are started and still run -/
   started : Bool
   indictmentConfirmed : Bool
   /-- the convicting judgment is given, final or not -/
