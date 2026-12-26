@@ -16,6 +16,8 @@ FBiH Zakon o građevinskom zemljištu (ZGZ; Službene novine Federacije BiH 67/0
 * čl. 71, 72 st. 1: the fee 'plaćaju investitori građevine koja se gradi na tom zemljištu, prema jedinici površine objekta za čiju izgradnju se
   izdaje urbanistička saglasnost' and 'utvrđuje se rješenjem o urbanističkoj saglasnosti'.
 * čl. 72 st. 2: whoever is allotted undeveloped land and develops it himself 'nije dužan da plati naknadu za uređenje zemljišta' (exception).
+* čl. 91 st. 1: land allotted under čl. 90 'bit će oslobođena … obaveze plaćanja naknade ukoliko je podnosilac zahtjeva platio takvu naknadu prije
+  otkazivanja' of the right of use (exception; added in the cross-check, MH-1829).
 
 **Conduct**: in which act the municipal service fixes the amount for one investor. The canton has the amount set after the complete application for the permit has come in; the consent is by then issued.
 
@@ -41,6 +43,8 @@ structure Case where
   consentIssued : Bool
   /-- Undeveloped land was allotted and its user develops it (ZGZ čl. 72 st. 2). -/
   userDevelops : Bool
+  /-- Land allotted again under ZGZ čl. 90 to an applicant who had already paid the fee (ZGZ čl. 91 st. 1). -/
+  paidBefore : Bool
   deriving Repr
 
 /-- Where the amount is fixed. -/
@@ -76,16 +80,20 @@ def separateAct (r : Reading) : Norm Case FixedIn :=
 def noFee : Exception Case :=
   { source := zgzSource "čl. 72 st. 2", holds := fun s => s.userDevelops = true }
 
+/-- ZGZ čl. 91 st. 1 (quoted above): released from the fee, paid before. -/
+def alreadyPaid : Exception Case :=
+  { source := zgzSource "čl. 91 st. 1", holds := fun s => s.paidBefore = true }
+
 /-- ZGZ čl. 62 st. 3 with čl. 71 and 72 st. 1 (quoted above). Conditions encoded: town building land; a consent is issued, since without one the
 rule has no ruling to stand in. Compliant: the amount is fixed by the ruling on the consent. -/
 def consentRuling (r : Reading) : Norm Case FixedIn :=
   { source := zgzSource "čl. 62 st. 3"
     scope := fun s => s.townLand = true ∧ s.consentIssued = true
-    exceptions := [noFee]
+    exceptions := [noFee, alreadyPaid]
     deontic := .duty fun _ c => c = .consent ∨ (r = .mentions ∧ c = .both) }
 
 /-- A house on town building land without a detailed plan; the municipality develops the land and an urban planning consent is issued. -/
-def witness : Case := { townLand := true, consentIssued := true, userDevelops := false }
+def witness : Case := { townLand := true, consentIssued := true, userDevelops := false, paidBefore := false }
 
 /-- The witness in words: an investor builds on town building land for which no detailed plan exists. The land is urban building land, so the canton
 has the amount of the development fee fixed by a separate act; an urban planning consent is issued, so the federal law has it fixed by that ruling. -/
@@ -95,7 +103,10 @@ theorem conflict : GenuineConflict (separateAct .fixes) (consentRuling .fixes) :
   · intro e he h
     cases he with
     | head => cases h
-    | tail _ he => cases he
+    | tail _ he =>
+      cases he with
+      | head => cases h
+      | tail _ he => cases he
   · rintro c ⟨h1, h2⟩
     rcases h1 with h1 | ⟨h1, _⟩
     · rcases h2 with h2 | ⟨h2, _⟩
