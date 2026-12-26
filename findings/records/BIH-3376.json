@@ -1,6 +1,6 @@
 {
   "id": "BIH-3376",
-  "title": "Association fined again for not reporting a change of data that goes on working lawfully: its work must be banned (FBiH Zakon o udruženjima i fondacijama čl. 44 st. 1 tač. 3, čl. 51 st. 1 tač. 3) vs only limits necessary in a democratic society (Covenant čl. 22 st. 2; European Convention čl. 11 st. 2)",
+  "title": "Association fined again for reporting changes of data late, and late once more, that otherwise works lawfully: its work must be banned (FBiH Zakon o udruženjima i fondacijama čl. 44 st. 1 tač. 3, čl. 51 st. 1 tač. 3) vs only limits necessary in a democratic society (Covenant čl. 22 st. 2; European Convention čl. 11 st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -68,9 +68,54 @@
       "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
       "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
       "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 6",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VII.3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
     }
   ],
-  "explanation": "Found in MH-2085. Who: a charity fined twice for reporting its new address later than 30 days, which has since reported it and goes on with its lawful work. Čl. 44 says the work 'zabranit će se' if the association 'nakon prekršajnog kažnjavanja u povratu … nastavi da djeluje'; tač. 2 already covers continued work outside the statute, so tač. 3 reaches associations that merely go on. The court has no milder measure and no test of the weight of the misdemeanour. The treaties allow only limits needed for a listed aim, and none is served by dissolving this charity. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Tač. 3 cites čl. 50, which is about supervision; the misdemeanours are in čl. 51. The reference must be read as a slip, or the ground is empty. (3) 'Nastavi da djeluje' may be read as going on in the breach, which makes the rule narrower but still covers a third late report. (4) The court may read the treaties into čl. 44 when it decides on the prosecutor's motion. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Formalized and proved in MH-2376 (BihLaw.Findings.Bih3376.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant on the like term 'potrebna' (conflict_covenant). Who: a charity fined, and fined again, for reporting a new address later than 30 days (čl. 51 st. 1 tač. 3), which then moved once more, reported it ten days late, and goes on with its lawful work. On the prosecutor's motion the court must ban it ('zabranit će se'); the law has no milder measure and no test of the weight of the misdemeanour. The treaties allow only necessary limits, and the court applies the Convention itself (Ustav BiH čl. II st. 6). Doubts: (1) Necessity is for the courts. That the ban is fixed proves nothing by itself, since a legislator may draw a clear line (the same answer as for BIH-3337); if it is necessary nothing collides (no_collision_if_necessary). The European Court of Human Rights decided a close case against such a dissolution: Tebieti Mühafize Cemiyyeti and Israfilov v. Azerbaijan (37083/03), §§ 63 and 82; there no fines came first, which speaks for the law here. (2) Čl. 44 cites čl. 50, which lays down no misdemeanour; čl. 51 is meant, a slip by one article as in čl. 48 (which cites čl. 46 for the supervision of čl. 47). Read literally the ground is empty and nothing collides (no_collision_if_reference_literal). (3) 'Nastavi da djeluje' means going on working at all, or going on in the same breach. The second gives tač. 2 a use of its own, the first follows the plain words. The witness falls under both (conflict, conflict_narrow); an association that has kept to the law since falls only under the first (narrow_spares_reformed). (4) A court may read the Convention into čl. 44; it then applies the higher norm, and the order in čl. 44 stays as it is. The Convention applies directly and has priority over all other law (Ustav BiH čl. II st. 2); the Covenant prevails over the Federation's legislation (Ustav Federacije BiH čl. VII.3). That names the norm to apply and does not cure the ban. Texts of the treaties: unofficial Bosnian translations, compared with the English of the articles used. The state law on associations is not in corpus/ and was not compared. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to the court"
+    },
+    {
+      "term": "potrebna u demokratskom društvu",
+      "article": "čl. 22 st. 2",
+      "decided_by": "the court; internationally the Human Rights Committee",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to whoever applies it"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3376",
+    "theorem": "BihLaw.Findings.Bih3376.conflict"
+  }
 }

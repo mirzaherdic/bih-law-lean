@@ -1,6 +1,6 @@
 {
   "id": "BIH-3375",
-  "title": "Foreigner without residence in BiH who wants to join an association of the Federation: cannot be a member (FBiH Zakon o udruženjima i fondacijama čl. 16 st. 1) vs the freedom of association of everyone (Covenant čl. 22; European Convention čl. 11, 14)",
+  "title": "Foreigner without residence in BiH who wants to join an association of the Federation: cannot be a member (FBiH Zakon o udruženjima i fondacijama čl. 16 st. 1) vs the freedom of association of everyone (Covenant čl. 22; European Convention čl. 11)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -53,15 +53,42 @@
     },
     {
       "jurisdiction": "state",
-      "rank": "law",
-      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
-      "article": "čl. 14",
-      "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
-      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
-      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "article": "čl. VII.3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "U slučaju nesaglasnosti međunarodnog ugovora, odnosno sporazuma i zakonodavstva, preovladava međunarodni ugovor, odnosno sporazum."
     }
   ],
-  "explanation": "Found in MH-2085. Who: a foreigner who lives across the border, or stays in BiH without a visa for a month, and wants to join a mountaineering association that would accept them. A foreign member must have permanent or temporary residence in BiH; a foreign natural person without it is left out, although a legal person is not asked for a seat. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The list of members may be read as not exclusive ('može biti'), so that the statute could admit others; then there is no ban. (3) Čl. 16 st. 3 allows honorary members, who may be foreigners, but with the rights the statute gives them. (4) The Covenant binds a state towards persons on its territory and under its jurisdiction (čl. 2 st. 1): take the visitor who is in BiH. (5) No fine is laid down for admitting such a member. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Formalized and proved in MH-2376 (BihLaw.Findings.Bih3375.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant on the like term 'potrebna' (conflict_covenant). Who: a foreigner lawfully in BiH for a month without a visa who wants to join a mountaineering association that would accept them. A foreign member must have 'stalni ili privremeni boravak'; the state law on foreigners (čl. 47 st. 1) counts the stay with or without a visa as other kinds. A legal person as a member is not asked for a seat in BiH. Doubts: (1) Necessity is for the courts. That the ban is fixed proves nothing by itself, since a legislator may draw a clear line (the same answer as for BIH-3337); if it is necessary nothing collides (no_collision_if_necessary). No judgment on residence as a condition of membership was found. (2) The list of members ('može biti') is read as closed, or its words on residence would have no use; if it is open nothing collides (no_collision_if_list_open). (3) The statute may create honorary members (čl. 16 st. 3), but that is not membership and depends on the statute; only if it satisfied the freedom would nothing collide (no_collision_if_honorary_enough). (4) A person who stays abroad is left out: both treaties bind a state towards those under its jurisdiction (no_collision_if_abroad). (5) Čl. 16 of the Convention allows limits on the political activity of foreigners (no_collision_if_political). (6) No fine is laid down for admitting such a member; the membership is still not allowed. Discrimination (Convention čl. 14) is not needed for the proof and was taken out of the finding. The Convention applies directly and has priority over all other law (Ustav BiH čl. II st. 2); the Covenant prevails over the Federation's legislation (Ustav Federacije BiH čl. VII.3). That names the norm to apply and does not cure the ban. Texts of the treaties: unofficial Bosnian translations, compared with the English of the articles used. The state law on associations is not in corpus/ and was not compared. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to the court"
+    },
+    {
+      "term": "potrebna u demokratskom društvu",
+      "article": "čl. 22 st. 2",
+      "decided_by": "the court; internationally the Human Rights Committee",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to whoever applies it"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3375",
+    "theorem": "BihLaw.Findings.Bih3375.conflict"
+  }
 }

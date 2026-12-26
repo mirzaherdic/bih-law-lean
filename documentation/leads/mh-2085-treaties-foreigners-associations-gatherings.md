@@ -36,6 +36,16 @@ The HNK ban on political gatherings of religious communities (čl. 2 st. 2) is B
 names the Convention čl. 11 and 14. BIH-3330 and BIH-3331 were found in MH-1999, also meanwhile, against the Convention čl. 11. The Covenant čl. 21
 (with 2 st. 1 for BIH-3337) gives the same right and may be added to all three. No second finding was filed (BIH-3379 and BIH-3384 were withdrawn as duplicates).
 
+## Certified: associations (MH-2376)
+
+BIH-3374, 3375 and 3376 are proved once. Necessity stays an open term, as in BIH-3337: the proof supposes that it fails for the witness.
+
+- BIH-3374, 3375: Convention čl. 14 was taken out, since čl. 11 alone carries the proof. The lists of founders and members are read as closed.
+- BIH-3376: the reference to čl. 50 is a slip for čl. 51. 'Nastavi da djeluje' has two readings, and the witness falls under both.
+- The Covenant prevails over the Federation's laws by the Constitution of the Federation čl. VII.3; it is proved separately in each module.
+- The English texts of Covenant čl. 2, 22 and Convention čl. 11, 16 agree with the translations in substance. Judgments read (the paragraphs cited): Tebieti Mühafize Cemiyyeti, Sidiropoulos, Gorzelik.
+- Not compared: the state law on associations, which is not in `corpus/`.
+
 ## Dropped: gatherings
 
 | Rule | Reason |

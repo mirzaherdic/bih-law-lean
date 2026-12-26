@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2376 · BIH-3374, 3375, 3376 (FBiH law on associations vs freedom of association) proved once, each on the open term of necessity; the reference of čl. 44 to čl. 50 read as čl. 51
 - 2026-12-26 · MH-2372 · FBiH obligations law, čl. 456-685 batch 2: BIH-3366 proved once; BIH-3359, 3360, 3365 rejected with theorems
 - 2026-12-26 · MH-2356 · RS and Brčko laws on strike, safety at work and (RS) labour disputes searched; 13 candidates (BIH-3727 to 3739), 2 schedules without a defect
 - 2026-12-26 · MH-2368 · Weapons at public gatherings, two fine ranges of one canton: BIH-3351 (Kanton 10) proved once; BIH-3353, 3354, 3355 rejected (conditions cross, the later weapons law prevails); rule added to docs/method/conflicts.md
