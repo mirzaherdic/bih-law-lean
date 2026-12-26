@@ -41,6 +41,10 @@ istraga, pritvor) over all cantonal acts added the provisions marked +.
 offence, so a power to suspend on that evidence, without harm to the service, is as a rule given in the same case. It is read as part of the proceedings where the article's
 heading or opening says so, with the other reading as a control. Full pay (KS, K10, BPK) makes the 'ograničenje prava' weaker; said in each finding.
 
+**Batch 1 (MH-1951)**: BIH-2674, 2676, 2678, 2679, 2682, 2684 and 2689 proved, on the reading of BIH-2146; the shared norms are in `BihLaw/Findings/Bih2674.lean`. Weakest points:
+BIH-2684 ('donosi odluku' as a duty, though st. 9 of the same article says 'dužan je donijeti'), BIH-2679 (whether an acting head has a right to the post), BIH-2676 and 2689 (only the work
+is limited, not the pay).
+
 ## Dropped
 
 | Provision | Reason |
