@@ -19,6 +19,10 @@ such a pair is left open. The canton's clause reaches the acts of the canton; it
 | BIH-2504 | BPK26 čl. 25 st. 1, 2 / courts law čl. 71 st. 4, 6: a court's reallocation, which the ministry of justice must carry out (twin of BIH-1988) | two decisions at different stages |
 | BIH-2505 | BPK26 čl. 25 st. 5 / courts law čl. 71 st. 2: the Government lowers a court's budget by reallocation (twin of BIH-1987) | the general rule may not mean the courts |
 
+**Decided in MH-1866**: BIH-2499, BIH-2501, BIH-2503 and BIH-2504 proved once, cross-check filed. Rejected with a Lean proof: BIH-2500 (čl. 54 st. 2 is a last day, not a permission: repayment by
+31 December meets both laws), BIH-2502 (čl. 20 st. 2 speaks of the 'next' month or quarter, and the first ones had begun when the law came into force) and BIH-2505 (the federal budgets law, which
+prevails over the courts law, gives the cantonal governments the same power). The clauses of 'Priority' above belong to two legal orders, so 'the later clause counts' does not settle BIH-2499.
+
 ## Read and dropped
 
 Article numbers are those of BPK26. BPK25 has the same numbers. BPK24 has the same to čl. 43 and one lower from 45 on; it has no čl. 44.

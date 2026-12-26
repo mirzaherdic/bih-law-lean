@@ -79,7 +79,29 @@
       "article": "čl. 82",
       "url": "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
       "quote": "У случају да су одредбе других закона и прописа у супротности са овим Законом, примјењиваће се овај Закон."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 59 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Budžetska sredstva ne mogu se preraspodijeliti, osim pod uvjetima i na način kako je utvrđeno ovim zakonom i zakonom o izvršavanju budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 66",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
     }
   ],
-  "explanation": "Witness: in one quarter of 2026 the municipal court in Goražde asks a second time to move 5% of one item of its budget to another; the Government gives no consent. The federal courts law obliges the ministry of justice to grant the request and to report the reallocation as carried out; the canton's law allows a second reallocation in a quarter only with the Government's consent, and even the first only on a decision the Ministry of Finance 'may' take. The canton's rule covers all budget users (čl. 5 st. 1) and excepts no court; the canton finances the courts (courts law čl. 68 st. 2). The two ceilings of 10% (per item; per user or group of items) can be met together and are not the conflict. Priority: the courts law puts itself before other laws in the Federation (čl. 80 st. 2) and orders the cantons to align theirs (st. 4); the canton's own clause (čl. 82) cannot set a federal law aside, so the pair is a cantonal rule outside the federal law. The federal twin, courts law against budgets law, is BIH-1988; the budgets law itself has neither the quarterly limit nor the Government's consent for this case. Doubts: (1) where the Ministry of Finance and the Government agree, both are honoured; the conflict is the case in which they do not, which the canton's law leaves open to them; (2) čl. 59 st. 2 and 5 of the budgets law let the yearly law set the extent and conditions of reallocations, and čl. 105 puts the budgets law first, so the canton can point to a federal basis (as in BIH-1988, certified in MH-1770: the federal courts law is the special one, the budgets law the later one with the clause that counts); (3) the budget was not read: that the courts are entered in it as budget users follows from čl. 68 st. 4 of the courts law. The law for 2025 says the same (1/25 čl. 25 st. 1, 2); the law for 2024 (16/23 čl. 25 st. 1) asks for the minister's decision without the quarterly limit."
+  "explanation": "Witness: in one quarter of 2026 the municipal court in Goražde asks a second time to move 5% of one item of its budget to another; the Government gives no consent. The federal courts law obliges the ministry of justice to grant the request and to report the reallocation as carried out; the canton's law allows a second reallocation in a quarter only with the Government's consent, and even the first only on a decision the Ministry of Finance 'may' take. The canton's rule covers all budget users (čl. 5 st. 1) and excepts no court; the canton finances the courts (courts law čl. 68 st. 2). The two ceilings of 10% (per item; per user or group of items) can be met together and are not the conflict. Priority: the courts law puts itself before other laws in the Federation (čl. 80 st. 2) and orders the cantons to align theirs (st. 4); the canton's own clause (čl. 82) cannot set a federal law aside, so the pair is a cantonal rule outside the federal law. The federal twin, courts law against budgets law, is BIH-1988; the budgets law itself has neither the quarterly limit nor the Government's consent for this case. Doubts: (1) where the Ministry of Finance and the Government agree, both are honoured; the conflict is the case in which they do not, which the canton's law leaves open to them; (2) čl. 59 st. 2 and 5 of the budgets law let the yearly law set the extent and conditions of reallocations, and čl. 105 puts the budgets law first, so the canton can point to a federal basis (as in BIH-1988, certified in MH-1770: the federal courts law is the special one, the budgets law the later one with the clause that counts); (3) the budget was not read: that the courts are entered in it as budget users follows from čl. 68 st. 4 of the courts law. The law for 2025 says the same (1/25 čl. 25 st. 1, 2); the law for 2024 (16/23 čl. 25 st. 1) asks for the minister's decision without the quarterly limit. Formalized in MH-1866 (BihLaw.Findings.Bih2504.conflict). That a reallocation is allowed only on the terms of the canton's law follows from its čl. 25 with čl. 59 st. 5 of the budgets law (for cantons čl. 66), now cited. The collision needs only one refusal: the Government's consent to a second request (collision_without_consent) or the Ministry of Finance's decision on the first (collision_first_request); where the terms are met both laws are honoured (meet_if_agreed). On doubt (2): between the budgets law and čl. 71 st. 6 of the courts law no rule decides (BIH-1988), so the federal basis does not carry the canton's rule past the courts law; in BIH-2505 it does, because there the budgets law prevails (BIH-1987).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2504",
+    "theorem": "BihLaw.Findings.Bih2504.conflict"
+  }
 }

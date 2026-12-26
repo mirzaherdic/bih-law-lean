@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1866 · Bosansko-podrinjski kanton budget execution laws 2024 to 2026: BIH-2499 (carry-over), BIH-2501, 2503 (first plans due before the law) and BIH-2504 (reallocation inside a court's budget) proved, cross-check filed; BIH-2500, 2502, 2505 rejected with proofs
 - 2026-12-26 · MH-1867 · FBiH law on material support to families with children: BIH-2506, 2507 (conflicts with the misdemeanour law) and BIH-2508, 2509 (dead rules) proved once; cross-check filed
 - 2026-12-26 · MH-1860 · FBiH budget execution laws 2025 and 2026: BIH-2476, 2477 (first-quarter plan due before the law) and BIH-2481 (treasury bills due in the next year) proved, cross-check filed; BIH-2478, 2479, 2480 rejected (settled for the 2026 law); recheck of BIH-1582, 1584, 1587 filed
 - 2026-12-26 · MH-2281 · FBiH law on dentistry (37/12) ingested, 69 articles, 221 norms; the second employed dentist of the private practice rulebook čl. 13 st. 4 is candidate BIH-3290 (certify MH-2286; search of the law MH-2285)
