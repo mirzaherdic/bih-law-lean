@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2156 · BIH-2328, 2329 (release from citizenship: residence in the Federation, the other parent's entity citizenship) proved once against the state citizenship law; čl. 17 and parents without a declared entity citizenship added to the drafts
 - 2026-12-26 · MH-2153 · Cross-check of the state citizenship law: BIH-2320 (release: day of service vs entry into force) and BIH-2321 (dead condition on expulsion) certified; BIH-2322 (withdrawal for silence vs statelessness) proved twice as a literal collision but kept a candidate, since the text leaves open whether čl. 17 limits čl. 44 st. 3.
 - 2026-12-26 · MH-2149 · Cross-check: BIH-2307 and BIH-2308 certified; BIH-2309 and BIH-2310 proved twice but kept candidates until čl. 7, 14 and 30 of the Constitutional Court's rules are read with 26/23, 37/24 and 98/25
 - 2026-12-26 · MH-2123 · Cross-check: BIH-2289 certified (who elects the judges of the FBiH Council for the Protection of Vital Interests: law čl. 42 st. 2 vs Amendment CXVII)

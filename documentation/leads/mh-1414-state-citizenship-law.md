@@ -97,7 +97,10 @@ RL within itself and against SL: searched in MH-1765 (`mh-1765-rs-citizenship-la
 - **BIH-2326** proved once on two readings of 'u skladu s Krivičnim zakonom Federacije': that code also reaches a citizen for acts outside the Federation (KZ čl. 13 st. 2), so the witness
   is an offence only the RS code has (čl. 324). The RS code in the corpus is partial and has no article on robbery; the earlier example was replaced.
 - **BIH-2327** proved once **if** the applicant is found not to have fulfilled 'svoje vojne obaveze' (open term; the law on defence is not in the corpus).
-- **BIH-2328, 2329** left candidates (at most five formalizations per issue), with a certify issue of their own.
+- **BIH-2328, 2329** left to MH-2156 (at most five formalizations per issue), which proved both once:
+  - BIH-2328 rests on CL čl. 20 with CR čl. 69 st. 2 refusing residents of RS and Brčko; read as silent, no conflict. The Brčko law on choice and change of entity citizenship
+    (read whole) gives no power to release.
+  - BIH-2329 rests on CL čl. 21 st. 1 being a closed list. It also arises where the other parent has declared no entity citizenship (SL čl. 30 st. 2).
 
 ## Tools
 
