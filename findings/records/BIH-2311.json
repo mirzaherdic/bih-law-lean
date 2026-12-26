@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Addressee: the Council for the Protection of Vital Interests, deciding whether a case is admissible. Witness: the chair and one deputy chair of the House of Peoples decide that a law concerns a vital interest, no club votes on it, the House and the Joint Commission reach no agreement and the question is passed to the Court. Since 5. 10. 2022 the Constitution treats this path like a two-thirds decision of a club: in both the question goes to the Court for a final decision. The rules still make admissibility depend, 'in particular', on whether a two-thirds majority of the club supported the request, so the Council would have to refuse the case. Before 2022 the two agreed: čl. IV.A.18a (Amendment XL) brought to the Court only cases started by a club, and čl. IV.A.18 let the others fail. Doubts: (1) st. 1 names the conditions 'laid down in' čl. IV.A.18a or Amendment XL, and can be read as following the Constitution as it now stands, with the two-thirds majority asked only of requests started by a club; (2) the list ('а посебно') may be a list of points to check, not of conditions each of which must be met; (3) for cantonal acts čl. V.7b still asks for two thirds of a club, so they are no witness. Found in MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Text: the rules are read as published in 40/10 with 18/16 applied, in the Constitutional Court's own Serbian copies, not in the gazette. Three later decisions changing them (26/23, 37/24, 98/25) were not found. Čl. 49 st. 1 is quoted as in force, with this condition and with differences of single words only ('obavijesti' for 'obavještenja'), in U-29/23 (7. 7. 2023) and, with 37/24, in U-4/25 (4. 3. 2025); whether 98/25 changed it is not known.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1735",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2311",
+    "theorem": "BihLaw.Findings.Bih2311.not_genuine"
+  },
+  "rejected_reason": "Nothing collides (theorem BihLaw.Findings.Bih2311.not_genuine). Čl. 49 st. 1 of the rules sets no conditions of its own: the Council looks at the procedural conditions 'утврђене у члану IV. А. 4. 18а, односно у Амандману XL на Устав', and the list after 'а посебно' names the chief ones among them. As with the law's reference to the same amendment (BIH-2290), the reference reads on to čl. IV.A.18, which took its place (Amendments CXVIII and CXIX, 79/22). There two thirds of a club are a condition of the first path only; 'одговарајућег клуба', the club concerned, points to a request a club carries, and a case started by more than one chair has none. This is an inference from the words, not a priority clause; if the list were fixed conditions of every case, the pair would collide (control genuine_if_list_is_fixed)."
 }
