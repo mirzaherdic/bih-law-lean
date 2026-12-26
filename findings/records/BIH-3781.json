@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3781",
+  "title": "Party with a member in the House of Representatives of BiH that stands for the Presidency of BiH: freed from collecting signatures, as for every body at the same or a lower level (Izborni zakon BiH čl. 4.5 st. 2) vs 5,000 signatures needed, the Presidency being excepted (čl. 4.5 st. 1, čl. 4.4 st. 5 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 4.5 st. 2",
+      "quote": "Politička stranka oslobođena je obaveze prikupljanja potpisa iz člana 4.4 ovog zakona i u slučaju kada se podnosi prijava za ovjeru kandidature za organ koji je na istom ili nižem nivou od organa u kojem član političke stranke ima mandat."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 4.5 st. 1",
+      "quote": "Politička stranka čiji član je nosilac mandata u istom organu za koji politička stranka podnosi prijavu za ovjeru kandidature oslobođena je obaveze prikupljanja potpisa iz člana 4.4 ovog zakona, osim za izbore za članove Predsjedništva Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 4.4 st. 5 tač. 1",
+      "quote": "pet hiljada (5.000) potpisa birača upisanih u Centralni birački spisak za izbore za članove Predsjedništva Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Who: a political party that applies to stand in the election of the Presidency. Witness: the party has a member in the House of Representatives of the Parliamentary Assembly, a body of the level of BiH, and none in the Presidency. St. 2 frees it from the signatures for a body 'na istom ili nižem nivou' and has no exception; the Presidency is a body of the same level. Čl. 4.4 st. 5 tač. 1 asks 5,000 signatures. St. 1 excepts the Presidency, but only from the freedom it grants itself, for a mandate 'u istom organu'. Doubts: (1) the exception in st. 1 may be read as covering both paragraphs ('i u slučaju' in st. 2 continues st. 1), which settles the pair for the signatures; on the text of st. 1 alone the exception would touch only parties that already have a member of the Presidency, which makes little sense unless it was meant more widely; (2) 'organ' in st. 2 may mean only representative bodies. The Commission's rulebook on certification is not in the corpus and was not read. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "found_in": "MH-2359",
+  "found_at": "2026-12-26"
+}

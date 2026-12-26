@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3783",
+  "title": "Judge or court president as a member of a municipal election commission: may be a member (state Izborni zakon čl. 2.12 st. 4) vs may hold no other public function except in judicial bodies (state Zakon o VSTV čl. 82 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 2.12 st. 4",
+      "quote": "Član općinske izborne komisije može biti predsjednik ili sudija redovnog suda"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 82 st. 5",
+      "quote": "Sudija ili tužilac ne smije vršiti bilo kakvu drugu javnu funkciju, izuzev funkcije u pravosudnim organima, kada je to zakonom propisano."
+    }
+  ],
+  "explanation": "Who: a judge or president of a regular court who is asked to sit, or sits, on a municipal election commission. The election law names them first among the possible members; the law on the High Judicial and Prosecutorial Council forbids any other public function and excepts only functions in judicial bodies. A municipal election commission carries out elections and is not a judicial body. Of the same kind as BIH-1539 (attorneys in Zapadnohercegovački kanton, certified). Priority: two laws of the State; čl. 82 is special for judges and was rewritten later (63/23, applied since December 2023), the election law is special for the commissions, so the conditions cross and neither speciality settles it; the later date favours the ban. Doubts: (1) 'kada je to zakonom propisano' may be read with 'bilo kakvu drugu javnu funkciju', so that the election law allows it; the words stand after the exception for judicial bodies; (2) membership may not be a 'javna funkcija'; (3) čl. 2.12 st. 4 may only say who is eligible and leave the bans of each profession in force; (4) lex posterior may settle the pair, to be decided from the dates of the last change of each provision. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "found_in": "MH-2359",
+  "found_at": "2026-12-26"
+}

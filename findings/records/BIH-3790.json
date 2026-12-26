@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3790",
+  "title": "Election campaign rally in the open in Republika Srpska: may be held once the police are told 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs must be reported at least five days, exceptionally 48 hours, before, or it is banned (RS Zakon o javnom okupljanju čl. 9 st. 2, 4, čl. 13 st. 1 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 7.1b st. 1 tač. b",
+      "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 7.1b st. 2",
+      "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "article": "čl. 9 st. 2",
+      "quote": "Prijava iz stava 1. ovog člana podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "article": "čl. 9 st. 4",
+      "quote": "Izuzetno od stava 2. ovog člana, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja, uz obrazloženje neprijavljivanja u roku iz stava 2. ovog člana."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "article": "čl. 13 st. 1 tač. b",
+      "quote": "nije blagovremeno i uredno prijavljen"
+    }
+  ],
+  "explanation": "Of the kind of BIH-3321 and BIH-3339 to 3343 (cantons). Who: a party, coalition, list or independent candidate that calls a rally on a square. Witness: the rally is reported 30 hours before. The state law lets it be held without approval, on notice of 24 hours; the entity law wants five days, or 48 hours for particularly justified reasons, and has the police ban a gathering that is not reported in time. An election rally is a 'mirno okupljanje' by čl. 8 st. 1 (public expression of political convictions). Čl. 11 frees only the gatherings of registered parties in closed rooms. The law was searched for elections and campaigns and mentions neither. Reporting five days before meets both, so this is a permission against a duty. Doubts: '24 sata prije' may be a minimum beside a longer entity notice, though st. 2 is written as the whole condition ('s tim što'). Priority: two legal orders; the state law prevails in application. Text of the entity law: 118/08 as published; later amendments, if any, are not in the corpus. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "found_in": "MH-2359",
+  "found_at": "2026-12-26"
+}

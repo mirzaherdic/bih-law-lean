@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3778",
+  "title": "Vacated seat in a municipal council: goes to the next candidate by the 20 % rule of the cantonal assemblies (Izborni zakon BiH čl. 13.6 st. 1 with čl. 13.5 st. 4) vs a council's seats go first to the candidates of the list with at least 10 % (čl. 13.5 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.6 st. 1",
+      "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.5 st. 4",
+      "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 13.5 st. 5",
+      "quote": "Mandati za općinsko vijeće odnosno skupštinu općine koje je osvojila lista raspodjeljuju se najprije među kandidatima s te liste, od kojih je svaki dobio najmanje deset procenata (10%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+    }
+  ],
+  "explanation": "Addressee: the election authority that gives a vacated seat of a municipal council to the next candidate of the same list. Witness: a list wins one seat, its holder resigns; of the other candidates the second on the list got 3 % of the list's votes and the fifth got 15 %. Nobody left has 20 %, so by st. 4 the order of the list decides and the second candidate gets the seat; by st. 5 the fifth has more than 10 % and comes first. The conditions cross: čl. 13.6 covers vacated seats of cantonal assemblies and municipal councils, čl. 13.5 st. 5 all seats of a municipal council that the list won. Doubts: (1) čl. 13.6 may be read as the special rule for vacated seats, which settles the pair for the 20 % rule; against it, st. 4 speaks by its own words only of 'mandati za kantonalnu skupštinu', so for a council the reference points to a rule that does not cover it; (2) st. 5 may be held to govern only the first allotment; (3) the reference to st. 4 may be a leftover from the time when one paragraph governed both bodies, then it is a drafting slip and st. 5 applies. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "found_in": "MH-2359",
+  "found_at": "2026-12-26"
+}

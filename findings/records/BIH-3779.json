@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3779",
+  "title": "Statement of assets when a mandate ends by death: the elected person is fined if it is not filed within 30 days of the end of the mandate (Izborni zakon BiH čl. 19.10 tač. b with čl. 1.10 st. 1 tač. 3), although čl. 15.8 st. 1 exempts that case",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 19.10 tač. b",
+      "quote": "u roku od 30 dana nakon isteka mandata na koji je izabran, kao i u slučaju prestanka mandata u smislu člana 1. 10 stav (1) tačke 1., 3., 5., 6. i 7. ovog Zakona u roku od 30 dana od dana prestanka mandata, ne podnese izvještaj o imovinskom stanju (član 15.8 stav (2))"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 1.10 st. 1 tač. 3",
+      "quote": "danom smrti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 15.8 st. 1",
+      "quote": "kao i u slučaju prestanka mandata u situacijama opisanim u članu 1.10, stavu (1), osim tačke 3 ovog zakona, u roku od 30 dana od dana prestanka mandata"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A municipal councillor dies during the term; the mandate ends that day by čl. 1.10 st. 1 tač. 3.",
+    "why_impossible": "the person who must file the statement within 30 days of the end of the mandate is dead during the whole of those 30 days"
+  },
+  "explanation": "Who: a person elected to any body whose mandate ends by death. The penal provision lists tač. 3 of čl. 1.10 st. 1 (death) among the ways a mandate ends after which the elected person must file the statement within 30 days. The dead cannot file it. Čl. 15.8 st. 1, which lays down the duty, leaves tač. 3 out, so the penal provision asks for what the duty does not; it leaves out tač. 4 instead (a final prison sentence), which čl. 15.8 includes. Doubts: (1) it is most likely a slip of the pen (3 for 4), and nobody will be fined; (2) čl. 19.10 may be read as punishing only breaches of čl. 15.8, whose exception then removes the case; the reference in brackets names st. 2, which holds no duty of the elected person. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "found_in": "MH-2359",
+  "found_at": "2026-12-26"
+}

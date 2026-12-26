@@ -326604,5 +326604,68 @@
         ]
       }
     }
+  },
+  "iz-5-9": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c5d9_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c5d9_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c5d9_3_s1 c5d9_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c5d9_3_s2 c5d9_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              3
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

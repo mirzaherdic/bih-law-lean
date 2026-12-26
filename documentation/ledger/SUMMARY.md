@@ -12,14 +12,14 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 32 | 146 | 317 | 0 | 0 | 0 | 410 | 516 |
+| semantic | 20 | 32 | 146 | 318 | 0 | 0 | 0 | 410 | 516 |
 | finite_case | 13 | 32 | 193 | 230 | 12 | 115 | 304 | 27 | 468 |
 | threshold_grid | 26 | 32 | 208 | 231 | 43 | 175 | 204 | 7 | 497 |
-| dead_rule | 19 | 32 | 85 | 305 | 0 | 0 | 11 | 474 | 441 |
-| impossible_duty | 20 | 32 | 85 | 316 | 0 | 0 | 12 | 461 | 453 |
-| definition_defect | 18 | 0 | 119 | 89 | 0 | 0 | 122 | 578 | 226 |
-| gap | 20 | 32 | 88 | 409 | 0 | 0 | 17 | 360 | 549 |
-| temporal_scope | 21 | 32 | 83 | 451 | 3 | 0 | 34 | 302 | 587 |
+| dead_rule | 18 | 32 | 85 | 305 | 0 | 0 | 11 | 475 | 440 |
+| impossible_duty | 19 | 32 | 85 | 316 | 0 | 0 | 12 | 462 | 452 |
+| definition_defect | 17 | 0 | 119 | 89 | 0 | 0 | 122 | 579 | 225 |
+| gap | 19 | 32 | 88 | 409 | 0 | 0 | 17 | 361 | 548 |
+| temporal_scope | 20 | 32 | 83 | 451 | 3 | 0 | 34 | 303 | 586 |
 | joint_compliance | 11 | 32 | 208 | 126 | 0 | 40 | 508 | 1 | 377 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
@@ -32,7 +32,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | company | 0 | 64 | 13 | 0 | 1 | 2 | 3 | 7 | 77 |
 | constitutions | 13 | 0 | 6 | 33 | 0 | 39 | 43 | 126 | 52 |
 | education | 10 | 0 | 121 | 290 | 20 | 62 | 165 | 402 | 421 |
-| elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| elections | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 5 | 5 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
@@ -60,7 +60,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 72 | 393 | 593 | 13 | 109 | 397 | 682 | 1119 |
 | rs | 5 | 40 | 457 | 506 | 0 | 55 | 133 | 164 | 1008 |
-| state | 50 | 56 | 275 | 550 | 2 | 95 | 440 | 672 | 931 |
+| state | 44 | 56 | 275 | 551 | 2 | 95 | 440 | 677 | 926 |
 
 ## Acts with recorded analysis
 
@@ -692,7 +692,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `state/evropska-socijalna-povelja-revidirana` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
-| `state/izborni-zakon-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
+| `state/izborni-zakon-bosne-i-hercegovine` | partial | stale | stale | searched | searched | searched | searched | searched | stale | stale |
 | `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/konvencija-mor-broj-183-o-zastiti-materinstva` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
@@ -1157,6 +1157,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-2355.json (MH-2355)`
 - `documentation/screening/mh-2357.json (MH-2357)`
 - `documentation/screening/mh-2358.json (MH-2358)`
+- `documentation/screening/mh-2359.json (MH-2359)`
 - `documentation/screening/mh-236.json (MH-236)`
 - `documentation/screening/mh-238.json (MH-238)`
 - `documentation/screening/mh-494.json (MH-494)`
@@ -1264,4 +1265,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3004.
+Findings named by `searched` entries (new or related): 3010.

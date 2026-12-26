@@ -1,0 +1,162 @@
+{
+ "issue": "MH-2359",
+ "kind": "sweep",
+ "title": "Izborni zakon BiH (23/01 to 24/24), whole law: within the act and against the constitutions, the Brčko Statute, assembly laws, the VSTV, conflict of interest and local self-government laws in the corpus",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/izborni-zakon-bosne-i-hercegovine",
+   "fingerprint": "980dee08900007b21371662cf4f55a554c7c626c8a06d22fe700e3d87fd63403",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "Read whole; the ten leads of the issue decided; compared with the acts named in the leads file. Pairs with the constitutions already recorded by MH-2357 and MH-2358 in parallel are listed there and not added again. Rejected pairs are listed with reasons.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ],
+    "findings": [
+     "BIH-3778",
+     "BIH-3780",
+     "BIH-3781",
+     "BIH-3782",
+     "BIH-3783",
+     "BIH-3789",
+     "BIH-3790",
+     "BIH-3791"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Izborni zakon BiH čl. 1.8, 4.4–4.19, 11.1–11.9, chapters 13, 15 and 19"
+    ],
+    "note": "Only against acts that are not in corpus/: the RS and Brčko election laws, RS local self-government, entity and Brčko conflict of interest, financing of parties, the Statute of Mostar, law 21/00. No issue covers them; the final audit reports them as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "The crossing pairs turn on procedure, office and body; no finite type was written for them. Compared by reading, see semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Izborni zakon BiH čl. 5.9 st. 3"
+    ],
+    "note": "No overlap. The search shows one hole, an interruption of exactly three hours; one point of the scale between \"kraće od\" and \"duže od\" is no candidate.",
+    "evidence": [
+     "scripts/discovery/schedules/iz-5-9.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only iz-5-9"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Izborni zakon BiH čl. 4.4 st. 5, 5.5, 9.5–9.8, 13.2, 13.3, 13.5, 15.10, 19.8–19.10"
+    ],
+    "note": "Counts of voters and signatures are no unit of the grid; the allotment of seats compares votes with votes (shares of a list, quotients). Read by hand, see semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "Read for conditions that never hold together: none. Wrong cross-references (čl. 7.2a st. 1, 11.8a st. 2, 19.9 st. 1 tač. 1, 19.10 tač. b) can be read and are wording slips.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "The statement of assets after a mandate ended by death. The other duties and time limits were read and can be met.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ],
+    "findings": [
+     "BIH-3779"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "The tool finds three definitions (čl. 2.16 st. 3, 5.2 st. 4, 20.8 st. 4), no circle and no term defined twice. The list of čl. 1.1a, which it does not split, was read: each term is defined once.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/izborni-zakon-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "Read for cases of its express domain (čl. 1.1) without an outcome. Holes of one point (čl. 5.5, 5.9) are no candidates. The resting mandate of an independent member (čl. 1.8a st. 3) is noted in the leads file as open, not as a gap.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Izborni zakon BiH čl. 1.1–20.18"
+    ],
+    "note": "One consolidated version up to 24/24; the transitional articles of chapter 20 were read. Čl. 12.3, annulled by decision U-14/12 but printed, is used by no candidate.",
+    "evidence": [
+     "documentation/leads/mh-2359-state-election-law.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Izborni zakon BiH čl. 4.19, 9.1–9.2a, 9.12, 10.1, 10.10–10.16, 11.1, 11.2, 12.1, chapter 19, čl. 20.13"
+    ],
+    "note": "Composition rules, quotas and seat numbers. The sums of the seats were added by hand and agree; whether minimum numbers for the peoples, sex quotas and the allotment by votes can always be met together was not searched with a tool."
+   }
+  ]
+ }
+}

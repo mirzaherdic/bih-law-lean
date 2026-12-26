@@ -191700,5 +191700,442 @@
     "explanation": "Addressee: the workers on strike. Witness: the strikers want to carry on their strike by a peaceful, notified gathering in the town square; nobody's safety is at risk. The law on strikes forbids any place of gathering outside the employer's working environment, for no stated reason; the Constitution gives the right to peaceful assembly and public protest and lets a law limit it only to protect the safety of people and property. Doubts: (1) čl. 42 of the Constitution leaves the conditions of a strike to the law, so the rule may be read as defining what counts as a strike: the workers may gather in the square as citizens under the law on public assembly, only not as part of the strike; on that reading nothing collides; (2) the law on public assembly (`rs/zakon-o-javnom-okupljanju`) was not searched here. Čl. 11 of the European Convention points the same way. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which does not settle the pair. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3778",
+    "title": "Vacated seat in a municipal council: goes to the next candidate by the 20 % rule of the cantonal assemblies (Izborni zakon BiH čl. 13.6 st. 1 with čl. 13.5 st. 4) vs a council's seats go first to the candidates of the list with at least 10 % (čl. 13.5 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 13.6 st. 1",
+        "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 13.5 st. 4",
+        "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 13.5 st. 5",
+        "quote": "Mandati za općinsko vijeće odnosno skupštinu općine koje je osvojila lista raspodjeljuju se najprije među kandidatima s te liste, od kojih je svaki dobio najmanje deset procenata (10%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      }
+    ],
+    "explanation": "Addressee: the election authority that gives a vacated seat of a municipal council to the next candidate of the same list. Witness: a list wins one seat, its holder resigns; of the other candidates the second on the list got 3 % of the list's votes and the fifth got 15 %. Nobody left has 20 %, so by st. 4 the order of the list decides and the second candidate gets the seat; by st. 5 the fifth has more than 10 % and comes first. The conditions cross: čl. 13.6 covers vacated seats of cantonal assemblies and municipal councils, čl. 13.5 st. 5 all seats of a municipal council that the list won. Doubts: (1) čl. 13.6 may be read as the special rule for vacated seats, which settles the pair for the 20 % rule; against it, st. 4 speaks by its own words only of 'mandati za kantonalnu skupštinu', so for a council the reference points to a rule that does not cover it; (2) st. 5 may be held to govern only the first allotment; (3) the reference to st. 4 may be a leftover from the time when one paragraph governed both bodies, then it is a drafting slip and st. 5 applies. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3779",
+    "title": "Statement of assets when a mandate ends by death: the elected person is fined if it is not filed within 30 days of the end of the mandate (Izborni zakon BiH čl. 19.10 tač. b with čl. 1.10 st. 1 tač. 3), although čl. 15.8 st. 1 exempts that case",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 19.10 tač. b",
+        "quote": "u roku od 30 dana nakon isteka mandata na koji je izabran, kao i u slučaju prestanka mandata u smislu člana 1. 10 stav (1) tačke 1., 3., 5., 6. i 7. ovog Zakona u roku od 30 dana od dana prestanka mandata, ne podnese izvještaj o imovinskom stanju (član 15.8 stav (2))"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 1.10 st. 1 tač. 3",
+        "quote": "danom smrti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 15.8 st. 1",
+        "quote": "kao i u slučaju prestanka mandata u situacijama opisanim u članu 1.10, stavu (1), osim tačke 3 ovog zakona, u roku od 30 dana od dana prestanka mandata"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A municipal councillor dies during the term; the mandate ends that day by čl. 1.10 st. 1 tač. 3.",
+      "why_impossible": "the person who must file the statement within 30 days of the end of the mandate is dead during the whole of those 30 days"
+    },
+    "explanation": "Who: a person elected to any body whose mandate ends by death. The penal provision lists tač. 3 of čl. 1.10 st. 1 (death) among the ways a mandate ends after which the elected person must file the statement within 30 days. The dead cannot file it. Čl. 15.8 st. 1, which lays down the duty, leaves tač. 3 out, so the penal provision asks for what the duty does not; it leaves out tač. 4 instead (a final prison sentence), which čl. 15.8 includes. Doubts: (1) it is most likely a slip of the pen (3 for 4), and nobody will be fined; (2) čl. 19.10 may be read as punishing only breaches of čl. 15.8, whose exception then removes the case; the reference in brackets names st. 2, which holds no duty of the elected person. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3780",
+    "title": "Complaint about a paid campaign in the media before the campaign period: decided at first instance by the municipal election commission as a breach of chapter 7 (Izborni zakon BiH čl. 6.4 st. 1 with čl. 7.1) vs by the Central Election Commission as a breach of chapter 16 (čl. 6.6 st. 1, čl. 16.16 st. 2 with čl. 16.14 st. 3)",
+    "kind": "competence",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 6.4 st. 1",
+        "quote": "Općinska izborna komisija u svojoj općini ima prvostepenu nadležnost za odlučivanje po prigovorima uloženim zbog povreda pravila ponašanja iz Poglavlja 7"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 7.1",
+        "quote": "U periodu preuranjene izborne kampanje zabranjeno је vođenje izborne kampanje u elektronskim, onlajn i štampanim medijima i putem društvenih mreža ili bilo koji oblik javnog oglašavanja kampanje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 6.6 st. 1",
+        "quote": "Centralna izborna komisija BiH ima prvostepenu nadležnost za odlučivanje po prigovorima uloženim zbog povreda pravila izbornog procesa, izbornih prava, povrede Poglavlja 16. učinjene od političkog subjekta"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 16.14 st. 3",
+        "quote": "Zabranjeno je vođenje plaćene izborne kampanje putem elektronskih i printanih medija, ili bilo kojeg oblika plaćenog javnog oglašavanja, osim održavanja internih skupova organa i statutarnih tijela političkih subjekata, u periodu od dana raspisivanja izbora do dana službenog početka izborne kampanje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 16.16 st. 2",
+        "quote": "U slučaju kršenja odredbi iz ovog poglavlja od strane političkih subjekata nadležna је Centralna izborna komisija BiH"
+      }
+    ],
+    "explanation": "Who: the commission that receives a complaint. Witness: a party pays for an election spot on a local radio station after the elections are called and before the campaign begins. One act breaks čl. 7.1 (any campaign in the media) and čl. 16.14 st. 3 (a paid one). Čl. 6.4 st. 1 gives breaches of chapter 7 to the municipal commission and lists its exceptions; čl. 7.1 is not among them. Čl. 6.6 st. 1 gives breaches of chapter 16 by a political subject to the Central Election Commission. Čl. 19.9 st. 1 fines the same act twice, in tač. 3 and tač. 23. The two bans themselves do not collide. Doubt: the complaint names the breach, so each commission may decide on its own rule; then the outcome is two proceedings, not a clash. Kind competence, candidate only. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3781",
+    "title": "Party with a member in the House of Representatives of BiH that stands for the Presidency of BiH: freed from collecting signatures, as for every body at the same or a lower level (Izborni zakon BiH čl. 4.5 st. 2) vs 5,000 signatures needed, the Presidency being excepted (čl. 4.5 st. 1, čl. 4.4 st. 5 tač. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 4.5 st. 2",
+        "quote": "Politička stranka oslobođena je obaveze prikupljanja potpisa iz člana 4.4 ovog zakona i u slučaju kada se podnosi prijava za ovjeru kandidature za organ koji je na istom ili nižem nivou od organa u kojem član političke stranke ima mandat."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 4.5 st. 1",
+        "quote": "Politička stranka čiji član je nosilac mandata u istom organu za koji politička stranka podnosi prijavu za ovjeru kandidature oslobođena je obaveze prikupljanja potpisa iz člana 4.4 ovog zakona, osim za izbore za članove Predsjedništva Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 4.4 st. 5 tač. 1",
+        "quote": "pet hiljada (5.000) potpisa birača upisanih u Centralni birački spisak za izbore za članove Predsjedništva Bosne i Hercegovine"
+      }
+    ],
+    "explanation": "Who: a political party that applies to stand in the election of the Presidency. Witness: the party has a member in the House of Representatives of the Parliamentary Assembly, a body of the level of BiH, and none in the Presidency. St. 2 frees it from the signatures for a body 'na istom ili nižem nivou' and has no exception; the Presidency is a body of the same level. Čl. 4.4 st. 5 tač. 1 asks 5,000 signatures. St. 1 excepts the Presidency, but only from the freedom it grants itself, for a mandate 'u istom organu'. Doubts: (1) the exception in st. 1 may be read as covering both paragraphs ('i u slučaju' in st. 2 continues st. 1), which settles the pair for the signatures; on the text of st. 1 alone the exception would touch only parties that already have a member of the Presidency, which makes little sense unless it was meant more widely; (2) 'organ' in st. 2 may mean only representative bodies. The Commission's rulebook on certification is not in the corpus and was not read. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3782",
+    "title": "Member of a municipal election commission absent for a longer time for a good reason in the election period: replaced after a public notice (Izborni zakon BiH čl. 2.16 st. 2 with čl. 2.12 st. 5) vs by a substitute appointed without that procedure within seven days (čl. 2.15 st. 2, 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.16 st. 2",
+        "quote": "Ako je član općinske izborne komisije duže odsutan iz opravdanih razloga, u skladu s članom 2.12 stav (5) ovog zakona, imenovat će se novi član općinske izborne komisije koji će za vrijeme odsustva zamjenjivati imenovanog člana općinske izborne komisije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.12 st. 5",
+        "quote": "Članove općinske izborne komisije imenuje općinsko vijeće, odnosno skupština općine, uz saglasnost Centralne izborne komisije BiH, na osnovu javnog oglasa po proceduri koju utvrđuje Centralna izborna komisija BiH posebnim propisom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.15 st. 1",
+        "quote": "U slučaju da član općinske izborne komisije podnese ostavku, umre, bude spriječen obavljati funkciju"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.15 st. 2",
+        "quote": "a u izbornom periodu, općinsko vijeće, odnosno skupština općine imenuje zamjenskog člana općinske izborne komisije, bez provođenja postupka izbora propisanog u članu 2.12 stav (5) ovog zakona, najkasnije u roku od sedam (7) dana od dana prestanka mandata prethodnog člana"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.15 st. 3",
+        "quote": "Mandat zamjenskog člana iz stava (2) ovog člana traje do povratka redovnog člana"
+      }
+    ],
+    "explanation": "Addressee: the municipal council. Witness: a month before the elections a member of the commission falls ill for eight weeks. By čl. 2.16 st. 2, 3 illness is a good reason and the replacement is appointed under čl. 2.12 st. 5, by public notice. By čl. 2.15 a member 'spriječen obavljati funkciju' is replaced in the election period without that procedure, within seven days, until the regular member returns. The conditions cross: čl. 2.16 covers every period, čl. 2.15 st. 2 every reason. Doubts: (1) the seven days run from the end of the previous member's mandate, and an ill member keeps the mandate; but st. 3 has the substitute serve until the regular member returns, which only fits an absence; (2) the election-period sentence, added later, may be read as the special rule for all vacancies in that period; (3) the council could hold a public notice within seven days, but čl. 2.15 has it appoint 'bez provođenja postupka'. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3783",
+    "title": "Judge or court president as a member of a municipal election commission: may be a member (state Izborni zakon čl. 2.12 st. 4) vs may hold no other public function except in judicial bodies (state Zakon o VSTV čl. 82 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.12 st. 4",
+        "quote": "Član općinske izborne komisije može biti predsjednik ili sudija redovnog suda"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 82 st. 5",
+        "quote": "Sudija ili tužilac ne smije vršiti bilo kakvu drugu javnu funkciju, izuzev funkcije u pravosudnim organima, kada je to zakonom propisano."
+      }
+    ],
+    "explanation": "Who: a judge or president of a regular court who is asked to sit, or sits, on a municipal election commission. The election law names them first among the possible members; the law on the High Judicial and Prosecutorial Council forbids any other public function and excepts only functions in judicial bodies. A municipal election commission carries out elections and is not a judicial body. Of the same kind as BIH-1539 (attorneys in Zapadnohercegovački kanton, certified). Priority: two laws of the State; čl. 82 is special for judges and was rewritten later (63/23, applied since December 2023), the election law is special for the commissions, so the conditions cross and neither speciality settles it; the later date favours the ban. Doubts: (1) 'kada je to zakonom propisano' may be read with 'bilo kakvu drugu javnu funkciju', so that the election law allows it; the words stand after the exception for judicial bodies; (2) membership may not be a 'javna funkcija'; (3) čl. 2.12 st. 4 may only say who is eligible and leave the bans of each profession in force; (4) lex posterior may settle the pair, to be decided from the dates of the last change of each provision. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3789",
+    "title": "Deputy of the Assembly of Brčko District elected mayor: the office of deputy ends (Statut Brčko distrikta čl. 57 st. 5) vs the mandate only rests while the executive office is held and can be taken up again (Izborni zakon BiH čl. 1.8a st. 1, čl. 1.8b st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 57 st. 5",
+        "quote": "Nakon izbora gradonačelnika, prestaje mu funkcija zastupnika i vrši se njegova zamjena u skladu sa zakonima Bosne i Hercegovine i Distrikta."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 1.8a st. 1",
+        "quote": "Za vrijeme obavljanja njegove izvršne funkcije mandat lica u zakonodavnom organu ostaje u mirovanju."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 1.8b st. 1",
+        "quote": "izabrani član zakonodavnog organa koji је svoj mandat stavio u mirovanje može ponovo obavljati svoj mandat, pod uslovom da podnese pisani zahtjev Centralnoj izbornoj komisiji BiH najkasnije u roku od osam dana od dana prestanka obavljanja izvršne funkcije"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 1.1a tač. 2",
+        "quote": "„Izvršna funkcija“ podrazumijeva člana Predsjedništva Bosne i Hercegovine, člana Vijeća ministara Bosne i Hercegovine i njihove zamjenike, predsjednika i potpredsjednika Federacije Bosne i Hercegovine, predsjednika i potpredsjednika Republike Srpske, člana Vlade Federacije Bosne i Hercegovine, uključujući premijera, člana Vlade Republike Srpske, uključujući predsjednika Vlade, člana Vlade Brčko Distrikta BiH, člana vlade kantona, gradonačelnika"
+      }
+    ],
+    "explanation": "Who: a deputy of the Assembly whom the Assembly elects mayor, the replacement from the same list, and the authority that keeps the mandates. Witness: the mayor is removed after a year and asks within eight days to return to the Assembly. By the state law the mandate rested, the replacement held it meanwhile, and the former mayor takes it up again; by the Statute the office of deputy ended with the election as mayor and there is nothing to return to. Čl. 1.8a covers a legislative body 'bilo kojeg nivoa vlasti'; čl. 1.1a tač. 2 names the members of the Government of Brčko District and mayors among the holders of executive office; čl. 22 st. 1 of the Statute calls the Assembly the legislative body. BIH-2031 is about an outgoing mayor and other provisions. Doubts: (1) the Statute has the deputy replaced 'u skladu sa zakonima Bosne i Hercegovine': that covers the replacement, but may be read as leaving the rest or end of the mandate to the state law too; (2) 'funkcija zastupnika' may mean its exercise, not the mandate, and then nothing collides. Priority: the state law is above the acts of the District in application; the text of the Statute stands. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3790",
+    "title": "Election campaign rally in the open in Republika Srpska: may be held once the police are told 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs must be reported at least five days, exceptionally 48 hours, before, or it is banned (RS Zakon o javnom okupljanju čl. 9 st. 2, 4, čl. 13 st. 1 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 7.1b st. 2",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "article": "čl. 9 st. 2",
+        "quote": "Prijava iz stava 1. ovog člana podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "article": "čl. 9 st. 4",
+        "quote": "Izuzetno od stava 2. ovog člana, iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja, uz obrazloženje neprijavljivanja u roku iz stava 2. ovog člana."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "article": "čl. 13 st. 1 tač. b",
+        "quote": "nije blagovremeno i uredno prijavljen"
+      }
+    ],
+    "explanation": "Of the kind of BIH-3321 and BIH-3339 to 3343 (cantons). Who: a party, coalition, list or independent candidate that calls a rally on a square. Witness: the rally is reported 30 hours before. The state law lets it be held without approval, on notice of 24 hours; the entity law wants five days, or 48 hours for particularly justified reasons, and has the police ban a gathering that is not reported in time. An election rally is a 'mirno okupljanje' by čl. 8 st. 1 (public expression of political convictions). Čl. 11 frees only the gatherings of registered parties in closed rooms. The law was searched for elections and campaigns and mentions neither. Reporting five days before meets both, so this is a permission against a duty. Doubts: '24 sata prije' may be a minimum beside a longer entity notice, though st. 2 is written as the whole condition ('s tim što'). Priority: two legal orders; the state law prevails in application. Text of the entity law: 118/08 as published; later amendments, if any, are not in the corpus. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3791",
+    "title": "Election campaign rally in the open in Brčko District: may be held once the police are told 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at least five days, exceptionally 48 hours, before, with a fine (Brčko Zakon o mirnom okupljanju čl. 11 st. 1, 3, čl. 29 st. 1 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 7.1b st. 2",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "article": "čl. 11 st. 1",
+        "quote": "Organizator mirnog okupljanja dostavlja Policiji obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "article": "čl. 11 st. 3",
+        "quote": "Izuzetno od stava 1 ovog člana obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku iz stava 1 ovog člana."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "article": "čl. 29 st. 1 tač. a",
+        "quote": "ne dostavi Policiji obavještenje o održavanju mirnog okupljanja u skladu s članom 11 stavom 1 ovog zakona"
+      }
+    ],
+    "explanation": "Of the kind of BIH-3321 (Unsko-sanski kanton). Who: a party, coalition, list or independent candidate that calls a rally on a square in Brčko. Witness: it tells the police 30 hours before, with no special reason for the delay. The state law lets the rally be held; the District's law makes the notice late and fines the organiser for not giving it as čl. 11 st. 1 asks. Čl. 12 st. 1 tač. b frees only the gatherings of registered parties in closed rooms; the law does not mention elections. A late notice is not among the grounds for a ban (čl. 15 st. 1). Notice five days before meets both, so this is a permission against a duty. Doubts: (1) '24 sata prije' may be a minimum beside a longer local notice, though st. 2 is written as the whole condition ('s tim što'); (2) whether a late notice is fined like none: the penal item says 'u skladu s članom 11 stavom 1'; (3) čl. 13 st. 2 lets the police accept a telephone call where the date matters, but does not change the time limit. Priority: the state law prevails over the District's in application. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+    "found_in": "MH-2359",
+    "found_at": "2026-12-26"
   }
 ]

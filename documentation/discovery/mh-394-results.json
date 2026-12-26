@@ -21151,6 +21151,43 @@
       "known": []
     },
     {
+      "id": "iz-5-9",
+      "title": "Izborni zakon BiH čl. 5.9 st. 3: who decides on prolonging the voting after an interruption, by its length",
+      "module": "BihLaw.Discovery.Iz59",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.9 st. 4",
+          "status": "unsupported",
+          "why": "another case (a polling station opened late), with the same two outcomes; its two sentences divide the scale without a hole"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                3
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-ls-18",
       "title": "Kanton 10 law on local self-government čl. 16, 18, 21: the majority of the elected councillors a decision of the municipal council needs",
       "module": "BihLaw.Discovery.K10Ls18",
