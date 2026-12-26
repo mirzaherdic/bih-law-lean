@@ -183219,5 +183219,789 @@
     "explanation": "As BIH-3024, BIH-3267 and BIH-3277. Which legislature founds a court, say a municipal court in Čelić. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and names the eight municipal courts of this canton and its cantonal court. Čl. 58 st. 1 of the same Constitution says only 'zakonom' for the municipal courts; read with čl. 47 st. 2 that is the canton's law, so the two do not collide. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution of 7/97 with its 82 amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
     "found_in": "MH-2338",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3502",
+    "title": "Which candidates of a list get its seats in the Assembly of Zeničko-dobojski kanton: those at the top of the party's list (Constitution of the canton čl. 29) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 29 st. 2",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Poslanici u Skupštini biće birani sa vrha liste te stranke prema broju dobivenih glasova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 29 st. 3",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.6 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.5 st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      }
+    ],
+    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified), BIH-3021, 3262 and 3273, with the words of the federal čl. V.5 st. 4. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate reaches 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (st. 3, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Doubt: čl. 28 has the deputies elected 'u skladu sa Ustavom Federacije i Zakonom'; it speaks of the election by the voters and is not read as making čl. 29 give way. Priority: different legal orders. Bosansko-podrinjski kanton has no such pair: its čl. 21 st. 1 sends to the election law. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3503",
+    "title": "Vital national interests in the Assembly of Zeničko-dobojski kanton: also any other question that two thirds of a people's club considers such (Constitution of the canton čl. 38a st. 1) vs a list identical to that of the FBiH Constitution (čl. V.7a tač. 1), from which that clause was deleted in 2022 (Amendment CXVI)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 38a st. 1",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/101-amandmani-vii-lii",
+        "quote": "druga pitanja, ukoliko tako smatra dvotrećinska većina jednog od klubova poslanika konstitutivnih naroda u Skupštini Kantona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7a tač. 1",
+        "quote": "Lista vitalnih nacionalnih interesa koji se štite u kantonima identična je listi sadržanoj u članu IV.5.17.a. ovog ustava."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22, ispravka 80/22",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "article": "Amandman CXVI",
+        "quote": "U članu IV.A.17a tekst iza riječi: “sistem javnog informisanja”, a koji glasi: “i druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa, ukoliko tako smatra 2/3 jednog od klubova delegata konstitutivnih naroda u Domu naroda”, briše se."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 38b st. 3",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/101-amandmani-vii-lii",
+        "quote": "Ako sud odluči da se radi o vitalnom interesu, zakon, propis ili akt se smatra neusvojenim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7b st. 5",
+        "quote": "U slučaju da Ustavni sud odluči da se ne radi o vitalnom interesu, zakon, propis ili akt se smatra usvojenim/usvaja se prostom većinom glasova."
+      }
+    ],
+    "explanation": "The twin of BIH-3019 (Srednjobosanski kanton) and BIH-3272 (Posavina); read BIH-3019's explanation, which places the clash at the final decision and not at the vote. Addressee: the Constitutional Court of the Federation, which decides finally whether an act concerns a vital interest, and the Assembly, which must then treat the act as adopted or not. Witness: a law on communal services that touches none of the named interests; two thirds of one people's club declare it a vital interest and vote against. Under čl. 38a the club's view itself puts the question on the list, so the law fails (čl. 38b st. 3); under the federal list as it reads since 79/22 it is not on it, and the law is adopted (čl. V.7b st. 5). The canton's list was written by the amendments of 2004 (8/04), when the federal one had the clause. Reading it rests on: 'identična je listi' follows čl. IV.A.17a as amended; read as fixed at the text of 2002, nothing collides. The lists also differ in the first item ('proporcionalno zastupljeni', the federal text 'adekvatno'), a difference not claimed here. Bosansko-podrinjski kanton refers to the federal list (čl. 28a st. 1) and has no such pair. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3504",
+    "title": "One deputy chair alone claims a vital interest in the Assembly of Zeničko-dobojski kanton: a majority in every people's club is then needed (Constitution of the canton čl. 38a st. 2) vs only when more than one of the chair and deputies claim it, or two thirds of a club declare it (FBiH Constitution čl. V.7a tač. 2, 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 38a st. 2",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/101-amandmani-vii-lii",
+        "quote": "Ako predsjedavajući Skupštine Kantona ili jedan od zamjenika predsjedavajućeg Skupštine tvrde da neki zakon, drugi propis ili akt spada u listu vitalnih interesa utvrđenih u stavu 1. ovog člana, za prihvatanje tog zakona, drugog propisa ili akta potrebna je većina glasova unutar svakog od klubova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7a tač. 2",
+        "quote": "Ako više od jednog predsjedavajućeg ili zamjenika predsjedavajućeg zakonodavnog organa kantona tvrde da neki zakon spada u listu vitalnih interesa"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7a tač. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Ako samo jedan predsjedavajući ili zamjenik predsjedavajućeg tvrdi da zakon, propis ili akt potpada pod listu vitalnih interesa, dvotrećinska većina odgovarajućeg kluba jednog od konstitutivnih naroda datog zakonodavnog organa može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 38a st. 4",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/101-amandmani-vii-lii",
+        "quote": "Ako predsjedavajući Skupštine Kantona ili jedan od zamjenika predsjedavajućeg tvrdi da zakon, propis ili akt spada u listu vitalnih interesa, dvotrećinska većina odgovarajućeg kluba poslanika jednog od konstitutivnih naroda Skupštine Kantona može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa."
+      }
+    ],
+    "explanation": "Compare BIH-3020 (Srednjobosanski kanton, rejected), whose words are others: there the chair 'i' a deputy, 'odnosno zamjenici'. Here st. 2 is met by the chair 'ili jedan od zamjenika'. Addressee: the Assembly, which counts the votes. Witness: one deputy chair, without the chair and the other deputy, claims that a law is on the list; the club concerned does not declare it by two thirds; the law has a majority of all deputies but not in one club. By čl. 38a st. 2 it is not adopted; by the federal text one claim only lets the club declare the question, and without that no majority in the clubs is asked. The same facts meet st. 4 of the canton's own article, which asks for the club's declaration: st. 2 leaves st. 4 without a use, so the clash also stands inside čl. 38a. Doubts: (1) the plural 'tvrde' and st. 4 may show that st. 2 means more than one claimant, as the federal model it was taken from does ('više od jednog'); then nothing collides, and a contradiction should not be found by choosing the reading that makes it (the reason BIH-3020 was rejected); (2) the federal text does not say in so many words that a single claim without a declaration leaves the ordinary majority; that is an inference from tač. 2 and 4. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3505",
+    "title": "Number of judges of the courts in Zeničko-dobojski kanton: set by a law of the canton (Constitution of the canton čl. 62) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV BiH čl. 17 tač. 25)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 62",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Zakonom Kantona utvrđuje se broj sudija."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 25",
+        "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+      }
+    ],
+    "explanation": "The twin of BIH-3025 (Srednjobosanski kanton) and BIH-2371 (Supreme Court of the Federation). Who decides how many judges the courts have. The state law gives it to the Council for all courts within its competence, which include the cantonal and municipal courts of the Federation (čl. 18 tač. f). Recorded as competence, as decided in MH-2102: the canton's law and the Council can fix the same number, so the texts exclude each other only if the decision is reserved to one body. Čl. 93 of the state law ends provisions of laws that do not agree with it and names no constitutions. Čl. 62 stands in the chapter on the judicial power and does not say of which court; čl. 54 names both. No law of the canton on the number of judges is in the corpus. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3506",
+    "title": "Founding of the municipal courts in Zeničko-dobojski kanton: by a law of the canton (Constitution of the canton čl. 83) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 83",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Općinski sudovi osnivaju se zakonom Kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 4",
+        "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 22 st. 4",
+        "quote": "Općinski sudovi u Zeničko-dobojskom kantonu su:"
+      }
+    ],
+    "explanation": "The twin of BIH-3024 (Srednjobosanski kanton, proved once), whose reasons for the kind apply: a court is founded once, by one act. Witness: a municipal court for Maglaj, where the federal law has only a department of the court in Zavidovići. The canton's Constitution has it founded by a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and names no constitutions. Doubt: if one court could be founded by both laws together, nothing would collide. The cantonal court is not in the pair: čl. 58 says 'zakonom' without saying whose. No law of the canton that founds a court is in the corpus. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3507",
+    "title": "Person against whom proceedings for war crimes have been started, not convicted: cannot be elected to a public office in Zeničko-dobojski kanton (Constitution of the canton čl. 99) vs may stand and be elected as every voter (Izborni zakon BiH čl. 1.4 st. 1, 1.7b; FBiH Constitution čl. V.5 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.4 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Svaki državljanin Bosne i Hercegovine sa navršenih osamnaest (18) godina života ima pravo da glasa i da bude biran (u daljnjem tekstu: biračko pravo), u skladu s odredbama ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 99",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Na javne dužnosti u Kantonu ne mogu se birati osobe osuđene za ratne zločine ili one protiv kojih je pokrenut sudski postupak zbog ratnih zločina"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.7b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Nijedna osoba koja je osuđena od strane bilo kojeg međunarodnog ili domaćeg suda za zločin genocida, zločine protiv čovječnosti ili ratne zločine ne može se kandidirati na izborima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.5 st. 5",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Svaki birač može biti biran za kantonalnog poslanika."
+      }
+    ],
+    "explanation": "Addressee: the election authority that certifies candidates, and the voter who stands. Witness: a citizen of age, on the central voters' register, charged with a war crime before a court in Bosnia and Herzegovina; the person answers every summons, is not convicted and stands for the Assembly. Čl. 99 forbids the election from the start of the proceedings. The election law gives the right to be elected 'u skladu s odredbama ovog zakona' and bars for war crimes only persons who are serving a sentence or did not obey an order to appear (čl. 1.6, 1.7, 1.7a) and, by čl. 1.7b, persons who were convicted. The federal Constitution lets every voter be elected and has only the bar of čl. IX.4 st. 3 (the Tribunal in The Hague). For a convicted person čl. 99 and čl. 1.7b agree. The article also bars persons for acts that make them 'moralno nepodobnim', a judgment not needed here. Doubts: (1) čl. 99 stands among the transitional provisions of 1995 and may be thought spent; its words set no limit in time, unlike čl. 90 to 98; (2) 'birati na javne dužnosti' may mean offices filled by the canton's bodies, not the election by the voters; 'javne dužnosti' is wide and the articles on deputies and mayors use the same verb; (3) inside the canton's Constitution čl. 30 st. 1 and 80 st. 2 ('svaki birač može biti biran') give way to čl. 99 as the special rule. Not compared: the presumption of innocence of the European Convention. Priority: two legal orders, neither yields by its own words. The constitutions of Unsko-sanski (X.8) and Tuzlanski kanton (čl. 91) have a like bar (candidates of MH-2338), those of Kanton 10 (čl. 83) and Posavina (čl. 84) too, without a finding: decide them alike. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3508",
+    "title": "National structure of the deputies of the Assembly of Zeničko-dobojski kanton: reflects that of the canton's population (Constitution of the canton čl. 26) vs all seats allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "constitution",
+        "act": "Ustav Zeničko-dobojskog kantona",
+        "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+        "article": "čl. 26",
+        "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+        "quote": "Nacionalna struktura poslanika u Skupštini odražava nacionalnu strukturu stanovništva u Kantonu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalne skupštine, općinska vijeća, odnosno skupštine općina i gradska vijeća, odnosno skupštine grada, dodjeljuju se po sistemu proporcionalne zastupljenosti, u skladu s odredbom člana 13.5 ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Raspodjela mandata za kantonalnu skupštinu i općinsko vijeće, odnosno skupštinu općine vrše se u skladu sa članom 9.5 ovog zakona."
+      }
+    ],
+    "explanation": "Compare BIH-3006 (a guaranteed seat, candidate) and BIH-3263 (Kanton 10, rejected: its text speaks to the election rules). Addressee: the authority that allots the 35 seats. Witness: an election in which the lists bring in no deputy of a people that is a sizeable part of the population. Čl. 26 states the result; the state law allots all seats by votes and knows no correction. The parallel articles of Hercegovačko-neretvanski kanton (čl. 23, 'u skladu sa izbornim zakonom') and Srednjobosanski kanton (čl. 26, 'na osnovu … izbornih rezultata') subject the composition to the elections; čl. 26 here does not. Doubts, serious ones: (1) čl. 26 names no addressee and may state an aim for whoever writes the election rules, the reason BIH-3263 was rejected; (2) čl. 28 has the deputies elected 'u skladu sa Ustavom Federacije i Zakonom', which could subject čl. 26 to the election law; (3) 'odražava' leaves room; (4) the federal Constitution (čl. V.5 st. 1) links only the number of deputies to the national structure. Both rules are met when the votes happen to give the structure. Priority: different legal orders. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3509",
+    "title": "Number of judges of the courts in Bosansko-podrinjski kanton: set by a law of the canton (Constitution of the canton čl. 44) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV BiH čl. 17 tač. 25)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 44",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "Broj sudija utvrđuje se Zakonom Kantona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 25",
+        "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+      }
+    ],
+    "explanation": "The twin of BIH-3025 (Srednjobosanski kanton). The state law gives the decision to the Council for the cantonal and municipal courts of the Federation (čl. 18 tač. f). Recorded as competence, as decided in MH-2102: both bodies can fix the same number, so the texts exclude each other only if the decision is reserved to one. Čl. 44 is of 1998 and no amendment touched it. No law of the canton on the number of judges is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3510",
+    "title": "Founding of the cantonal and municipal courts in Bosansko-podrinjski kanton: by the Assembly, by a law of the canton (Constitution of the canton čl. 38, 57 st. 2, 23 tač. g) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 5, 25)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 57 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Općinski sudovi se osnivaju Zakonom Bosansko-podrinjskog kantona Goražde"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 4",
+        "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 22 st. 5",
+        "quote": "Općinski sud u Bosanskopodrinjskom kantonu – Goražde je Općinski sud u Goraždu za područje općina Goražde, Pale-Prača i Foča-Ustikolina."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 38",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "Kantonalni sudovi osnivaju se zakonom Kantona."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 23 tač. g",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "osniva kantonalne i opštinske sudove i utvrđuje njihove nadležnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 25 tač. 5",
+        "quote": "Kantonalni sud u Goraždu za područje Bosanskopodrinjskog kantona - Goražde"
+      }
+    ],
+    "explanation": "The twin of BIH-3024 (Srednjobosanski kanton, proved once), here also for the cantonal court, as in BIH-3267 (Kanton 10). A court is founded once, by one act: the canton's Constitution has it founded by a law of the canton, the federal law founds and abolishes the courts itself ('ovim Zakonom') and names both courts of this canton. Witness: the municipal court in Goražde. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', čl. V.11 tač. 1 is silent on the founding. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and names no constitutions. The jurisdiction the Assembly sets (čl. 23 tač. g) is not claimed: čl. VI.7 tač. 1 leaves room for laws of the canton. Doubt: if one court could be founded by both laws together, nothing would collide. No law of the canton that founds a court is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3511",
+    "title": "Who appoints and dismisses the judges of the cantonal and municipal courts in Bosansko-podrinjski kanton: the High Judicial and Prosecutorial Council of the Federation (Constitution of the canton čl. 45, 57 st. 3) vs the Council of Bosnia and Herzegovina (FBiH Constitution čl. IV.C.4 st. 4; Zakon o VSTV BiH čl. 17 tač. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 45 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Sudije Kantonalnog suda, uključujući i predsjednika suda, odabira, imenuje, provodi disciplinski postupak i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 17 tač. 1",
+        "quote": "imenuje sudije, uključujući predsjednike sudova, sudije porotnike i dodatne sudije u sve sudove na državnom, entitetskom, kantonalnom, okružnom, osnovnom i općinskom nivou u Bosni i Hercegovini"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 57 st. 3",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 91 st. 1",
+        "quote": "Danom stupanja na snagu ovog zakona ukidaju se Visoka sudska i tužilačka vijeća"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.4 st. 4",
+        "quote": "Visoko sudsko i tužilačko vijeće Bosne i Hercegovine, kao tijelo na državnom nivou, osigurava samostalnost, nezavisnost, nepristrasnost, stručnost i efikasnost sudova i tužilačke dužnosti u Federaciji. Nadležnosti Visokog sudskog i tužilačkog vijeća, između ostalog, uključuju imenovanje, vođenje disciplinskog postupka protiv i smjenjivanja sudija, osim sudija Ustavnog suda Federacije"
+      }
+    ],
+    "explanation": "The twin of BIH-3023 (Srednjobosanski kanton, proved once); its readings and doubts apply. Addressee: whoever is to fill a vacant judge's post in the courts in Goražde. The canton's text (Amendments of 5/03; čl. 39 st. 2 says the same) names the Council of the Federation; the state law gives the appointment in all these courts to the Council of BiH and abolished the Council of the Federation on 1 June 2004 (čl. 91 st. 1). The reading it rests on: the name in čl. 45 and 57 means the abolished body. Čl. 91 st. 2 of the state law makes the Council of BiH its successor; if the name has passed to the successor, nothing collides. The federal Constitution itself still has the old name in čl. V.11 tač. 2 and VI.7 tač. 3 (BIH-0029). Zeničko-dobojski kanton has no such pair: its čl. 63 and 86 say 'nadležno Visoko sudsko i tužilačko vijeće'. Priority: different legal orders. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26",
+    "quote_exceptions": [
+      {
+        "norm": 5,
+        "reason": "čl. IV.C.4 numbers its first two paragraphs '(1)', '(2)' and prints the next ones '3)', '4)', '5)', which the corpus keeps in the entry of '(2)'; check_norms finds no paragraph '(4)', so the quote is checked against the whole article."
+      }
+    ]
+  },
+  {
+    "id": "BIH-3512",
+    "title": "Criminal investigation of a judge in Bosansko-podrinjski kanton for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Constitution of the canton čl. 48)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 48",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "Sudije kantonalnih i opštinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 45 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Uslovi obavljanja funkcije, uključujući i imunitet za sudije Kantonalnog suda utvrđuju se Zakonom Federacije."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 57 st. 7",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se Zakonom Federacije."
+      }
+    ],
+    "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton) and BIH-3275 (Posavina); decide it alike with them and BIH-2373. Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent an investigation; čl. 48 forbids criminal prosecution for any act in office. Doubts: (1) to (3) as in BIH-3275: 'u skladu sa zakonom', whether an investigation is part of the prosecution, whether an offence can be an act in office; (4) stronger here than in Posavina: čl. 45 st. 2 and 57 st. 7 (Amendments of 5/03, later than čl. 48 of 1998) leave the immunity of these judges to a law of the Federation, so čl. 48 may be a remnant they displaced. The amendments deleted čl. 46 and 47 and left čl. 48 standing. If immunity is left to that law, čl. 48 gives way inside the act and nothing is left to collide. That who regulates the immunity is a question of competence too (čl. V.11 tač. 3, VI.7 tač. 4 of the FBiH Constitution; compare BIH-1562) is settled in the canton's own text by those two paragraphs and is not a finding of its own. Čl. 93 of the state law names laws, not constitutions. Zeničko-dobojski kanton has no such pair: its čl. 66 leaves the immunity to federal law and no article states it. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3513",
+    "title": "Requests of the premier of Bosansko-podrinjski kanton to the Constitutional Court of BiH: within the premier's powers (Constitution of the canton čl. 33a tač. c) vs only the persons and quarters of the legislatures named may start a dispute (BiH Constitution čl. VI st. 3 a)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 33a tač. c",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "podnošenje zahtjeva Ustavnom sudu Federacije i Ustavnom sudu Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. VI st. 3 tač. a",
+        "quote": "Sporove može pokrenuti član Predsjedništva, predsjedavajući Vijeća ministara, predsjedavajući, ili njegov zamjenik, bilo kojeg doma Parlamentarne skupštine; jedna četvrtina članova/ delegata bilo kojeg doma Parlamentarne skupštine, ili jedna četvrtina članova bilo kojeg doma zakonodavnog organa jednog entiteta."
+      }
+    ],
+    "explanation": "Addressee: the premier. Witness: the premier asks the Constitutional Court of BiH whether a law of the Federation accords with the BiH Constitution. The canton's Constitution gives the premier the power to submit requests to that Court; the BiH Constitution lists who may start such a dispute, and no body of a canton is on the list. The request to the Constitutional Court of the Federation in the same item has a basis (FBiH Constitution čl. IV.C.10 st. 2). No other cantonal constitution in the corpus gives this power. Doubts: (1) 'može pokrenuti' lists who has the right and forbids the others nothing in words; the list is read as closed, so that a request from anyone else is not allowed; (2) the item may mean only the proceedings a canton can have before that Court, as a party appealing against a judgment (čl. VI st. 3 b), and then nothing collides; the word 'zahtjev' stands in the Court's rules for the disputes of st. 3 a, 'apelacija' for appeals (Pravila čl. 20, 21); (3) an inadmissible request harms nobody: the practical effect is small. Priority: the BiH Constitution is higher, which names the norm to apply. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3514",
+    "title": "New municipal taxes and other revenue in Bosansko-podrinjski kanton: municipalities may introduce none without a referendum (Constitution of the canton čl. 58 st. 2) vs the municipal council adopts regulations on taxation and otherwise secures the financing it needs (FBiH Constitution čl. VI.4 tač. b; Constitution of the canton čl. 54 tač. c)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. VI.4 tač. b",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "usvaja općinski budžet i donosi propise o oporezivanju i na druge načine osigurava potrebno finansiranje koje nisu osigurali kantonalna ili federalna vlast"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 58 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "Općine ne mogu uvoditi nikakve druge poreze ili druge izvore prihoda, izuzev ako se radi o projektima za čije finansiranje se građani na području općine izjasne posebno putem referenduma."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 54 tač. c",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "usvaja općinski budžet i donosi propise o oporezivanju i na druge načine osigurava potrebno finansiranje koje nisu osigurali kantonalne ili federalna vlast"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "article": "čl. 13 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "quote": "donosi propise o porezima, taksama, naknadama i doprinosima jedinice lokalne samouprave u skladu sa zakonom"
+      }
+    ],
+    "explanation": "The twin of BIH-3001 (Kanton Sarajevo, proved once), with the same words. Addressee: a municipal council of the canton. Witness: the money the canton and the Federation provide does not cover the municipality's budget; the council introduces by regulation a source of revenue that a federal law allows and the canton's regulations do not name, without a referendum. The federal Constitution gives the council that power, čl. 58 st. 2 forbids it. The canton's own čl. 54 tač. c repeats the federal power, so the clash also stands inside the canton's Constitution. Readings: 'druge' means other than the taxes, fees and contributions the canton's Assembly introduces (st. 1) in the 'jedinstven' system of st. 2. Doubts: (1) čl. 54 tač. c and čl. 58 st. 2 may be read together, the second limiting the first; then the pair is only with the federal text; (2) the federal power may be exercised only 'u skladu sa zakonom' (49/06 čl. 13 st. 2), so a source no law allows is outside the witness; (3) 'koje nisu osigurali kantonalna ili federalna vlast' could be read as leaving the canton to decide what remains. The last sentence of st. 2, on dividing revenue by where it was collected, is not claimed (BIH-3002, rejected). Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3515",
+    "title": "Shared competences exercised by Bosansko-podrinjski kanton when there is no agreement with the Federation: 'cjelovito i samostalno' (Constitution of the canton čl. 18 st. 2) vs the Federation may set policy and pass laws on each of them, binding in the whole Federation (FBiH Constitution čl. III.3 st. 3)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 18 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "U slučaju da takav dogovor ne postoji, te nadležnosti će Kanton vršiti cjelovito i samostalno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. III.3 st. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Federlna vlast ima pravo utvrđivati politiku i donositi zakone koji se tiču svake od ovih nadležnosti."
+      }
+    ],
+    "explanation": "The twin of BIH-3003 (Kanton Sarajevo), with the same words, and as decided there (MH-2087) of the kind competence: no act is required by one text and forbidden by the other; what is left is which level may regulate. Matters: those of čl. 17, the same as in čl. III.2 of the federal Constitution. Witness: there is no agreement on health and the Parliament of the Federation has passed a law on it. Doubts: (1) čl. 18 st. 1 has the canton act also by applying the regulations of BiH and of the Federation, so st. 2 may concern only what federal laws leave open, the stronger reading; (2) 'cjelovito' may mean that the canton performs all the tasks. Zeničko-dobojski kanton has no such pair: its čl. 20 follows the federal Constitution. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3516",
+    "title": "Who concludes the international agreements of Bosansko-podrinjski kanton: the premier with the consent of the Assembly (Constitution of the canton čl. 33a tač. b) vs the Government (čl. 61 st. 1)",
+    "kind": "competence",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 33a tač. b",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "zaključivanje ugovora i drugih akata kojima se preuzimaju prava i obaveze za Kanton do iznosa od 500.000,00 KM (petstotinahiljada KM), s tim da se za ugovore veće vrijednosti od 500.000,00 KM (petstotinahiljada KM) i ugovore iz oblasti međunarodne saradnje mora pribaviti saglasnost Skupštine"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 61 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Zaključivanje sporazuma i drugih akata iz oblasti odnosa sa inostranstvom u nadležnosti je Vlade Bosansko-podrinjskog kantona Goražde."
+      }
+    ],
+    "explanation": "One act, the conclusion of an agreement with a foreign partner, is given to two bodies of the canton. Čl. 33a (added in 5/03) lists the conclusion of contracts among the premier's powers and expressly takes in those of international cooperation, with the Assembly's consent; čl. 61 st. 1, amended at the same time to replace the president of the canton, gives the conclusion of agreements with foreign countries to the Government. Witness: a town twinning agreement on which the premier and the majority of the Government disagree. Recorded as competence: each text gives a power and neither forbids the other body to act in words. Doubts: (1) the Government may decide on the conclusion and the premier, who represents the canton (čl. 33a tač. a), sign; the texts say 'zaključivanje' in both places; (2) čl. 61 may be the special rule for foreign relations; but čl. 33a names international cooperation itself; (3) 'ugovori' and 'sporazumi' may be different things. The grants of čl. 61 st. 3, which need no verification, are not claimed beside the consent of čl. 33a tač. b: BIH-3009 (Kanton Sarajevo, rejected). The consent of the two Parliaments (FBiH Constitution čl. V.2 st. 3) is not mentioned in either article: silence, no pair. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3517",
+    "title": "National structure of the police of Bosansko-podrinjski kanton: by the last census (Zakon o unutrašnjim poslovima čl. 4; Zakon o policijskim službenicima čl. 4 st. 1) vs by the 1991 census until Annex 7 is fully implemented (Constitution of the canton čl. 35 tač. f)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/15",
+        "article": "čl. 4",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-151.pdf",
+        "quote": "Sastav uposlenih u Ministarstvu i Upravi policije odražava nacionalnu strukturu stanovništva na teritoriji kantona, prema posljednjem važećem popisu stanovništva u BiH."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 35 tač. f",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Osiguranje da nacionalna struktura policije odražava nacionalnu strukturu stanovništva Kantona i Općina u sastavu Kantona sa popisom stanovništva iz 1991. godine, do potpune provedbe Aneksa 7. Dejtonskog sporazuma."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+        "article": "čl. 4 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+        "quote": "Struktura policijskih službenika u Upravi policije odražava nacionalni sastav stanovništva na teritoriji koju obuhvata Kanton prema posljednjem važećem popisu stanovništva u Bosni i Hercegovini."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 3",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+        "quote": "Sastav svih organa u Bosansko-podrinjskom kantonu Goražde i općinama Bosansko-podrinjskog kantona Goražde osigurava zastupljenost konstitutivnih naroda zajedno sa Ostalim u skladu sa popisom stanovništva iz 1991. godine do potpune provedbe Aneksa 7. Dejtonskog sporazuma."
+      }
+    ],
+    "explanation": "BIH-0748 (certified) compares the same two laws with the Constitution of the Federation; this pair stays inside the canton's own legal order, as BIH-3007 does beside BIH-1973. Its model fits. Addressee: the Government, which ensures the structure of the police, and the minister and the commissioner, who employ. Witness: the Police Administration fills posts in a year in which Annex 7 is not fully implemented, and the census of 1991 and the last one give one people a different share of the canton's population; a structure true to one is not true to the other. The Constitution names the police itself (čl. 35 tač. f, Amendments of 5/03) and all bodies of the canton (čl. 3), so also the Ministry. The compositions of the Independent board and the board for public complaints (interior law čl. 25 st. 3, 56 st. 3) use the last census too. Priority: the Constitution is higher in the same legal order, which names the norm to apply; the laws (6/15, 13/19) are later and unlawful where they collide. Doubts: (1) 'odražava' leaves a margin; where it covers the difference nothing collides; (2) the census figures are not in the corpus; (3) čl. 35 tač. f also asks for the structure of the municipalities, which the laws leave out. Zeničko-dobojski kanton has no such pair: its interior law uses the census of 1991. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "do potpune provedbe Aneksa 7. Dejtonskog sporazuma",
+        "article": "čl. 35 tač. f",
+        "decided_by": "no body named",
+        "why": "the Constitution does not say who establishes that Annex 7 has been fully implemented"
+      }
+    ]
+  },
+  {
+    "id": "BIH-3518",
+    "title": "Monthly flat payment of the deputies of the Assembly of Bosansko-podrinjski kanton: its amount set by a decision of an Assembly committee (Zakon o plaćama i naknadama u organima vlasti čl. 8 st. 2) vs the deputies' compensation set by a law of the canton and unchanged during the term (Constitution of the canton čl. 26)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+        "article": "čl. 8 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+        "quote": "Visinu paušala iz stava (1) ovog člana utvrđuje odlukom Komisija."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "constitution",
+        "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+        "article": "čl. 26",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+        "quote": "Naknada poslanicima Skupštine biće utvrđena Zakonom Kantona i neće se povećavati niti smanjivati tokom izbornog mandata, osim za prilagođavanje troškova života."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+        "quote": "Izabrani zvaničnici imaju pravo na stalno mjesečno novčano primanje (paušal) na ime povećanih materijalnih troškova u obavljanju svoje dužnosti."
+      }
+    ],
+    "explanation": "Addressee: the Assembly's committee for budget, finance and administration (čl. 7 st. 2 of the law) and the Assembly. Witness: the committee sets the monthly amount by a decision. The Constitution has the compensation of deputies laid down by a law; the law leaves its amount to a committee and sets no limit, so the amount can also be raised in the middle of a term. A deputy who does not work professionally receives no salary (čl. 7 st. 1), so the flat payment is all the deputy gets. Doubts: (1) the payment is given 'na ime povećanih materijalnih troškova' and may be a refund of costs, not the 'naknada' of čl. 26; it is however fixed, monthly and not tied to costs shown; (2) the law itself founds the right and may be thought to 'utvrditi' the compensation by naming who sets the figure; (3) the salary of the professional deputies (čl. 9) follows a base set anew each year (čl. 5), which can change it during a term for reasons other than the cost of living: the same article of the Constitution, not claimed as a pair because čl. 5 st. 4 names the consumer prices among its grounds. Priority: the Constitution is higher in the same legal order, which names the norm to apply. No decision of the committee is in the corpus. Zeničko-dobojski kanton has the same rule (čl. 35); no law on its deputies' pay is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+    "found_in": "MH-2343",
+    "found_at": "2026-12-26"
   }
 ]

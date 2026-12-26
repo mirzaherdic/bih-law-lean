@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3518",
+  "title": "Monthly flat payment of the deputies of the Assembly of Bosansko-podrinjski kanton: its amount set by a decision of an Assembly committee (Zakon o plaćama i naknadama u organima vlasti čl. 8 st. 2) vs the deputies' compensation set by a law of the canton and unchanged during the term (Constitution of the canton čl. 26)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "Visinu paušala iz stava (1) ovog člana utvrđuje odlukom Komisija."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 26",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+      "quote": "Naknada poslanicima Skupštine biće utvrđena Zakonom Kantona i neće se povećavati niti smanjivati tokom izbornog mandata, osim za prilagođavanje troškova života."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "Izabrani zvaničnici imaju pravo na stalno mjesečno novčano primanje (paušal) na ime povećanih materijalnih troškova u obavljanju svoje dužnosti."
+    }
+  ],
+  "explanation": "Addressee: the Assembly's committee for budget, finance and administration (čl. 7 st. 2 of the law) and the Assembly. Witness: the committee sets the monthly amount by a decision. The Constitution has the compensation of deputies laid down by a law; the law leaves its amount to a committee and sets no limit, so the amount can also be raised in the middle of a term. A deputy who does not work professionally receives no salary (čl. 7 st. 1), so the flat payment is all the deputy gets. Doubts: (1) the payment is given 'na ime povećanih materijalnih troškova' and may be a refund of costs, not the 'naknada' of čl. 26; it is however fixed, monthly and not tied to costs shown; (2) the law itself founds the right and may be thought to 'utvrditi' the compensation by naming who sets the figure; (3) the salary of the professional deputies (čl. 9) follows a base set anew each year (čl. 5), which can change it during a term for reasons other than the cost of living: the same article of the Constitution, not claimed as a pair because čl. 5 st. 4 names the consumer prices among its grounds. Priority: the Constitution is higher in the same legal order, which names the norm to apply. No decision of the committee is in the corpus. Zeničko-dobojski kanton has the same rule (čl. 35); no law on its deputies' pay is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

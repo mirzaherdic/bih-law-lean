@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3505",
+  "title": "Number of judges of the courts in Zeničko-dobojski kanton: set by a law of the canton (Constitution of the canton čl. 62) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV BiH čl. 17 tač. 25)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "constitution",
+      "act": "Ustav Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+      "article": "čl. 62",
+      "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+      "quote": "Zakonom Kantona utvrđuje se broj sudija."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 25",
+      "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+    }
+  ],
+  "explanation": "The twin of BIH-3025 (Srednjobosanski kanton) and BIH-2371 (Supreme Court of the Federation). Who decides how many judges the courts have. The state law gives it to the Council for all courts within its competence, which include the cantonal and municipal courts of the Federation (čl. 18 tač. f). Recorded as competence, as decided in MH-2102: the canton's law and the Council can fix the same number, so the texts exclude each other only if the decision is reserved to one body. Čl. 93 of the state law ends provisions of laws that do not agree with it and names no constitutions. Čl. 62 stands in the chapter on the judicial power and does not say of which court; čl. 54 names both. No law of the canton on the number of judges is in the corpus. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

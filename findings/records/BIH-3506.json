@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3506",
+  "title": "Founding of the municipal courts in Zeničko-dobojski kanton: by a law of the canton (Constitution of the canton čl. 83) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "constitution",
+      "act": "Ustav Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+      "article": "čl. 83",
+      "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+      "quote": "Općinski sudovi osnivaju se zakonom Kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 4",
+      "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 22 st. 4",
+      "quote": "Općinski sudovi u Zeničko-dobojskom kantonu su:"
+    }
+  ],
+  "explanation": "The twin of BIH-3024 (Srednjobosanski kanton, proved once), whose reasons for the kind apply: a court is founded once, by one act. Witness: a municipal court for Maglaj, where the federal law has only a department of the court in Zavidovići. The canton's Constitution has it founded by a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and names no constitutions. Doubt: if one court could be founded by both laws together, nothing would collide. The cantonal court is not in the pair: čl. 58 says 'zakonom' without saying whose. No law of the canton that founds a court is in the corpus. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

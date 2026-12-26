@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3512",
+  "title": "Criminal investigation of a judge in Bosansko-podrinjski kanton for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Constitution of the canton čl. 48)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 2",
+      "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 48",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+      "quote": "Sudije kantonalnih i opštinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 45 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet za sudije Kantonalnog suda utvrđuju se Zakonom Federacije."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 57 st. 7",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se Zakonom Federacije."
+    }
+  ],
+  "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton) and BIH-3275 (Posavina); decide it alike with them and BIH-2373. Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent an investigation; čl. 48 forbids criminal prosecution for any act in office. Doubts: (1) to (3) as in BIH-3275: 'u skladu sa zakonom', whether an investigation is part of the prosecution, whether an offence can be an act in office; (4) stronger here than in Posavina: čl. 45 st. 2 and 57 st. 7 (Amendments of 5/03, later than čl. 48 of 1998) leave the immunity of these judges to a law of the Federation, so čl. 48 may be a remnant they displaced. The amendments deleted čl. 46 and 47 and left čl. 48 standing. If immunity is left to that law, čl. 48 gives way inside the act and nothing is left to collide. That who regulates the immunity is a question of competence too (čl. V.11 tač. 3, VI.7 tač. 4 of the FBiH Constitution; compare BIH-1562) is settled in the canton's own text by those two paragraphs and is not a finding of its own. Čl. 93 of the state law names laws, not constitutions. Zeničko-dobojski kanton has no such pair: its čl. 66 leaves the immunity to federal law and no article states it. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

@@ -279,5 +279,4 @@ Act: `canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde` (25
 - **The words come from a copy of the canton's site with restored diacritics**, not from the gazette: a finding that turns on one word needs the gazette's page.
 - Paragraphs by position; lists with skipped letters (čl. 23, 54, 56) are norms on the paragraph with '(item x))'.
 - 'Će održavati popis' (čl. 33 st. 2, 51 st. 2) is read as 'odražavati', which čl. 39 st. 3 prints.
-- **Leads for the candidate search** (MH-2343): čl. 48 (immunity of judges) beside čl. 45 st. 2 and 57 st. 7; čl. 38, 41–44 (cantonal courts, number of judges, by a law of the canton); čl. 23 g); čl. 52 st. 2 (election of the mayor by
-  municipal statute); čl. 58 st. 2 (municipal taxes); čl. 2 st. 2 beside čl. 5 st. 1 (five municipalities or three).
+- **Candidate search done** (MH-2343): BIH-3509 to 3518; pairs dropped in `documentation/leads/mh-2343-zdk-bpk-constitutions.md`. The four paragraphs above still have to be searched once MH-2342 brings their text.

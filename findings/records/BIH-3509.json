@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3509",
+  "title": "Number of judges of the courts in Bosansko-podrinjski kanton: set by a law of the canton (Constitution of the canton čl. 44) vs set by the High Judicial and Prosecutorial Council (Zakon o VSTV BiH čl. 17 tač. 25)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 44",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+      "quote": "Broj sudija utvrđuje se Zakonom Kantona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 25",
+      "quote": "utvrđuje broj sudija, tužilaca i zamjenika glavnog tužioca za sudove i tužilaštva iz njegove nadležnosti, nakon konsultacija s predsjednikom suda ili glavnim tužiocem, tijelom nadležnim za budžet, i nadležnim ministarstvom pravde"
+    }
+  ],
+  "explanation": "The twin of BIH-3025 (Srednjobosanski kanton). The state law gives the decision to the Council for the cantonal and municipal courts of the Federation (čl. 18 tač. f). Recorded as competence, as decided in MH-2102: both bodies can fix the same number, so the texts exclude each other only if the decision is reserved to one. Čl. 44 is of 1998 and no amendment touched it. No law of the canton on the number of judges is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

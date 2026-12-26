@@ -1,0 +1,57 @@
+{
+  "id": "BIH-3517",
+  "title": "National structure of the police of Bosansko-podrinjski kanton: by the last census (Zakon o unutrašnjim poslovima čl. 4; Zakon o policijskim službenicima čl. 4 st. 1) vs by the 1991 census until Annex 7 is fully implemented (Constitution of the canton čl. 35 tač. f)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/15",
+      "article": "čl. 4",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-151.pdf",
+      "quote": "Sastav uposlenih u Ministarstvu i Upravi policije odražava nacionalnu strukturu stanovništva na teritoriji kantona, prema posljednjem važećem popisu stanovništva u BiH."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 35 tač. f",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+      "quote": "Osiguranje da nacionalna struktura policije odražava nacionalnu strukturu stanovništva Kantona i Općina u sastavu Kantona sa popisom stanovništva iz 1991. godine, do potpune provedbe Aneksa 7. Dejtonskog sporazuma."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+      "quote": "Struktura policijskih službenika u Upravi policije odražava nacionalni sastav stanovništva na teritoriji koju obuhvata Kanton prema posljednjem važećem popisu stanovništva u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+      "quote": "Sastav svih organa u Bosansko-podrinjskom kantonu Goražde i općinama Bosansko-podrinjskog kantona Goražde osigurava zastupljenost konstitutivnih naroda zajedno sa Ostalim u skladu sa popisom stanovništva iz 1991. godine do potpune provedbe Aneksa 7. Dejtonskog sporazuma."
+    }
+  ],
+  "explanation": "BIH-0748 (certified) compares the same two laws with the Constitution of the Federation; this pair stays inside the canton's own legal order, as BIH-3007 does beside BIH-1973. Its model fits. Addressee: the Government, which ensures the structure of the police, and the minister and the commissioner, who employ. Witness: the Police Administration fills posts in a year in which Annex 7 is not fully implemented, and the census of 1991 and the last one give one people a different share of the canton's population; a structure true to one is not true to the other. The Constitution names the police itself (čl. 35 tač. f, Amendments of 5/03) and all bodies of the canton (čl. 3), so also the Ministry. The compositions of the Independent board and the board for public complaints (interior law čl. 25 st. 3, 56 st. 3) use the last census too. Priority: the Constitution is higher in the same legal order, which names the norm to apply; the laws (6/15, 13/19) are later and unlawful where they collide. Doubts: (1) 'odražava' leaves a margin; where it covers the difference nothing collides; (2) the census figures are not in the corpus; (3) čl. 35 tač. f also asks for the structure of the municipalities, which the laws leave out. Zeničko-dobojski kanton has no such pair: its interior law uses the census of 1991. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "do potpune provedbe Aneksa 7. Dejtonskog sporazuma",
+      "article": "čl. 35 tač. f",
+      "decided_by": "no body named",
+      "why": "the Constitution does not say who establishes that Annex 7 has been fully implemented"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3507",
+  "title": "Person against whom proceedings for war crimes have been started, not convicted: cannot be elected to a public office in Zeničko-dobojski kanton (Constitution of the canton čl. 99) vs may stand and be elected as every voter (Izborni zakon BiH čl. 1.4 st. 1, 1.7b; FBiH Constitution čl. V.5 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.4 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Svaki državljanin Bosne i Hercegovine sa navršenih osamnaest (18) godina života ima pravo da glasa i da bude biran (u daljnjem tekstu: biračko pravo), u skladu s odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "constitution",
+      "act": "Ustav Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Federacije BiH 7/96; Službene novine Zeničko-dobojskog kantona 1/96, 10/00, 8/04, 10/04 (amandmani i ispravka)",
+      "article": "čl. 99",
+      "url": "https://zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-ustav-zenicko-dobojskog-kantona",
+      "quote": "Na javne dužnosti u Kantonu ne mogu se birati osobe osuđene za ratne zločine ili one protiv kojih je pokrenut sudski postupak zbog ratnih zločina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.7b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je osuđena od strane bilo kojeg međunarodnog ili domaćeg suda za zločin genocida, zločine protiv čovječnosti ili ratne zločine ne može se kandidirati na izborima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.5 st. 5",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Svaki birač može biti biran za kantonalnog poslanika."
+    }
+  ],
+  "explanation": "Addressee: the election authority that certifies candidates, and the voter who stands. Witness: a citizen of age, on the central voters' register, charged with a war crime before a court in Bosnia and Herzegovina; the person answers every summons, is not convicted and stands for the Assembly. Čl. 99 forbids the election from the start of the proceedings. The election law gives the right to be elected 'u skladu s odredbama ovog zakona' and bars for war crimes only persons who are serving a sentence or did not obey an order to appear (čl. 1.6, 1.7, 1.7a) and, by čl. 1.7b, persons who were convicted. The federal Constitution lets every voter be elected and has only the bar of čl. IX.4 st. 3 (the Tribunal in The Hague). For a convicted person čl. 99 and čl. 1.7b agree. The article also bars persons for acts that make them 'moralno nepodobnim', a judgment not needed here. Doubts: (1) čl. 99 stands among the transitional provisions of 1995 and may be thought spent; its words set no limit in time, unlike čl. 90 to 98; (2) 'birati na javne dužnosti' may mean offices filled by the canton's bodies, not the election by the voters; 'javne dužnosti' is wide and the articles on deputies and mayors use the same verb; (3) inside the canton's Constitution čl. 30 st. 1 and 80 st. 2 ('svaki birač može biti biran') give way to čl. 99 as the special rule. Not compared: the presumption of innocence of the European Convention. Priority: two legal orders, neither yields by its own words. The constitutions of Unsko-sanski (X.8) and Tuzlanski kanton (čl. 91) have a like bar (candidates of MH-2338), those of Kanton 10 (čl. 83) and Posavina (čl. 84) too, without a finding: decide them alike. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

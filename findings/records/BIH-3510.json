@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3510",
+  "title": "Founding of the cantonal and municipal courts in Bosansko-podrinjski kanton: by the Assembly, by a law of the canton (Constitution of the canton čl. 38, 57 st. 2, 23 tač. g) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 5, 25)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 57 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+      "quote": "Općinski sudovi se osnivaju Zakonom Bosansko-podrinjskog kantona Goražde"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 4",
+      "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 22 st. 5",
+      "quote": "Općinski sud u Bosanskopodrinjskom kantonu – Goražde je Općinski sud u Goraždu za područje općina Goražde, Pale-Prača i Foča-Ustikolina."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 38",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+      "quote": "Kantonalni sudovi osnivaju se zakonom Kantona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "constitution",
+      "act": "Ustav Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+      "article": "čl. 23 tač. g",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+      "quote": "osniva kantonalne i opštinske sudove i utvrđuje njihove nadležnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 25 tač. 5",
+      "quote": "Kantonalni sud u Goraždu za područje Bosanskopodrinjskog kantona - Goražde"
+    }
+  ],
+  "explanation": "The twin of BIH-3024 (Srednjobosanski kanton, proved once), here also for the cantonal court, as in BIH-3267 (Kanton 10). A court is founded once, by one act: the canton's Constitution has it founded by a law of the canton, the federal law founds and abolishes the courts itself ('ovim Zakonom') and names both courts of this canton. Witness: the municipal court in Goražde. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', čl. V.11 tač. 1 is silent on the founding. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and names no constitutions. The jurisdiction the Assembly sets (čl. 23 tač. g) is not claimed: čl. VI.7 tač. 1 leaves room for laws of the canton. Doubt: if one court could be founded by both laws together, nothing would collide. No law of the canton that founds a court is in the corpus. Text: no official consolidated text of today; the canton's web copies of the text of 8/98 and of the amendments of 5/03 were read, with letters restored in this project, not the gazette's pages. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
+  "found_in": "MH-2343",
+  "found_at": "2026-12-26"
+}

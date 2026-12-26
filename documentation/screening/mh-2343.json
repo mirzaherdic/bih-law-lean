@@ -1,0 +1,205 @@
+{
+ "issue": "MH-2343",
+ "kind": "sweep",
+ "title": "Zeničko-dobojski and Bosansko-podrinjski kanton: find candidates in their constitutions, within themselves, against the FBiH and BiH constitutions, laws on courts, local self-government and elections, and the cantons' own laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+   "fingerprint": "2f4c40fa72b78c1dc7a7cef93c2d1d83d9d377700ba9aaff64f52a5f28d02c89",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "6d1165fa6ab2246adc6564320c466668f4daca9fc1392db4b6f4cc5e5a552472",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "Every article of both constitutions read and compared within the act, with the findings on the other cantons' constitutions and with the state and federal provisions the leads file names. Of the cantons' own laws the ZDK law on local self-government was read (čl. 1–59), the others only by keyword. Not used, because read only in English: BPK čl. 53 st. 4, čl. 56 st. 2, 3, 5 (MH-2342).",
+    "findings": [
+     "BIH-3502",
+     "BIH-3503",
+     "BIH-3504",
+     "BIH-3505",
+     "BIH-3506",
+     "BIH-3507",
+     "BIH-3508",
+     "BIH-3509",
+     "BIH-3510",
+     "BIH-3511",
+     "BIH-3512",
+     "BIH-3513",
+     "BIH-3514",
+     "BIH-3515",
+     "BIH-3516",
+     "BIH-3517",
+     "BIH-3518"
+    ],
+    "related": [
+     "BIH-0748",
+     "BIH-1565",
+     "BIH-1826",
+     "BIH-2371",
+     "BIH-2374",
+     "BIH-3001",
+     "BIH-3003",
+     "BIH-3006",
+     "BIH-3007",
+     "BIH-3019",
+     "BIH-3020",
+     "BIH-3023",
+     "BIH-3024",
+     "BIH-3025",
+     "BIH-3263",
+     "BIH-3267",
+     "BIH-3272",
+     "BIH-3273",
+     "BIH-3275",
+     "BIH-3009",
+     "BIH-1562"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "Offices, bodies and levels of government each get one competent body or outcome; no two provisions of an act sort the same cases by several features.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "The numbers (35 and 25 deputies, two thirds, days, years, 500.000 KM in BPK čl. 33a) are single conditions or outcomes; no two provisions of an act sort the same cases by an amount. Pairs across acts were compared by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "Conditions and in-text references read. ZDK čl. 48 st. 1 still names a decision of the abolished president of the canton as one of two ways to end a term, a remnant that leaves the article working; the transitional articles (ZDK čl. 90 to 98, 101) are spent, not dead. ZDK čl. 38a st. 4 has no use beside st. 2 as printed: part of BIH-3504.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "Every time limit read with what starts it (first session, new Government, emergency regulations, vital interests); each can be kept.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "definitions.py: 2 definitions, 4 aliases, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona corpus/canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "Offices and procedures read against their outcomes: vacant or prevented offices, a Government not confirmed, dismissal of the Assembly, a deadlock over a vital interest. The silence of both acts on the consent of the State and the Federation to international agreements is filled by the FBiH Constitution. No situation the acts expressly take up was found without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–101 (all)",
+     "BPK čl. 1–71 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "The norms of every candidate are in force together today. The amendments that matter (ZDK 10/00, 8/04, 10/04; BPK 10/00, 5/03, 8/04; FBiH 79/22) are named in the explanations where a clash comes from one side being amended later.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK čl. 5",
+     "ZDK čl. 26",
+     "BPK čl. 3",
+     "BPK čl. 33",
+     "BPK čl. 35",
+     "BPK čl. 39",
+     "BPK čl. 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2343-zdk-bpk-constitutions.md"
+    ],
+    "note": "The shares of the peoples follow the population or the census of 1991, whose figures are not in the corpus. No tool searched them; read by hand, they ask for one structure and do not contradict each other inside an act."
+   }
+  ]
+ }
+}

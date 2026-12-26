@@ -292,7 +292,7 @@ Act: `canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona` (272 norms, read 
 - **Paragraphs by position.** The site runs the paragraphs of 1995 together; the division follows the English translation and the amendments' references. Where a finding turns on a paragraph number, quote the words.
 - **Amendments** are named in `conditions` ('as replaced by Amendment …'). Transitional articles say 'transitional'. Lists with dashes or skipped letters are norms on the paragraph with '(item x))'.
 - **The office of president of the canton is abolished**, but čl. 48 st. 1 and čl. 92–94, 98 still name it. Čl. 47 has no text: Amendment XXXIII deleted Amendment III and st. 2 and is silent on the first st. 1.
-- **Leads for the candidate search** (MH-2343): čl. 48 st. 1; čl. 34 st. 1; čl. 67–87 (municipalities, their courts); čl. 73 (first term of one year); čl. 62 beside 85. Printed slips: `meta.json` notes.
+- **Candidate search done** (MH-2343): BIH-3502 to 3508; pairs dropped in `documentation/leads/mh-2343-zdk-bpk-constitutions.md`. Printed slips: `meta.json` notes.
 
 ## Zakon o radu (MH-2326)
 
