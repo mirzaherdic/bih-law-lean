@@ -41,9 +41,22 @@
       "article": "čl. 11 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
       "quote": "ima pravo da dobije državljanstvo BiH naturalizacijom ako ono ima odobren privremeni ili stalni boravak na teritoriji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "ukoliko Ministarstvo ne odredi da nisu ispunjeni uslovi iz čl. 9., 10., 11., 12., 13., 14., 21. i 22."
     }
   ],
-  "explanation": "A married couple from China was naturalised in Banja Luka; their ten-year-old daughter lives with her grandmother in China and has no permit to stay in BiH. By the RS law she acquires citizenship because both parents did. The state law gives the child of a parent who acquired citizenship a right to it only if the child has a permit to stay in BiH, has no other ground for her, and lets the Ministry of Civil Affairs send back a decision that does not meet čl. 11 (čl. 32 st. 2). The ministry must grant under the one and refuse under the other. The same holds for tač. v (one naturalised parent, the other stateless or of unknown citizenship, the child settled abroad). Doubts: (1) čl. 11 may be read as giving a right on residence without forbidding a grant without it, but čl. 5 has the citizenship of BiH acquired only under the state law; (2) for tač. v the child may be stateless, and čl. 12 st. 2 frees such children from more, but it too asks for a refugee status or a permit to stay in BiH. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A married couple from China was naturalised in Banja Luka; their ten-year-old daughter lives with her grandmother in China and has no permit to stay in BiH. By the RS law she acquires citizenship because both parents did. The state law gives the child of a parent who acquired citizenship a right to it only if the child has a permit to stay in BiH, has no other ground for her (the proof keeps the other grounds as an alternative, `otherGround`), and lets the Ministry of Civil Affairs send back a decision that does not meet čl. 11 (čl. 32 st. 2). The ministry must grant under the one and refuse under the other. The same holds for tač. v (one naturalised parent, the other stateless or of unknown citizenship, the child settled abroad). Doubts: (1) čl. 11 may be read as giving a right on residence without forbidding a grant without it, and then nothing collides (`no_collision_if_only_a_right`); but čl. 5 has the citizenship of BiH acquired 'u skladu sa odredbama ovog zakona', and čl. 32 st. 2 treats what čl. 11 asks as conditions of the decision; (2) for tač. v the child may be stateless, and čl. 12 st. 2 frees such children from more, but it too asks for a refugee status or a permit to stay in BiH; (3) the RS rulebook on evidence (86/14 čl. 2) speaks of proof of residence in general, but a bylaw adds no condition to tač. a. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2164. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3122",
+    "theorem": "BihLaw.Findings.Bih3122.conflict"
+  }
 }

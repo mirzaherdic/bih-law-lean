@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2164 · BIH-3122 to 3127 proved once (RS citizenship law vs the state citizenship law, children); wrong treaty example in BIH-3123 corrected; two cross-check issues filed
 - 2026-12-26 · MH-2162 · BIH-3111, 3112 (RS citizenship law within itself), 3142, 3143 (treaty with SR Yugoslavia against the FBiH rulebook 85/16) and 3144 (RS law against the dual citizenship treaties) proved once; BIH-3113 (settled, lex specialis) and 3114 (not a dead rule) rejected
 - 2026-12-26 · MH-2159 · Blind cross-check of BIH-2336, BIH-2337, BIH-2339 (citizenship and registers, FBiH against the state law): all three certified
 - 2026-12-26 · MH-2161 · Cross-check: BIH-2340 and BIH-2341 certified (state and FBiH citizenship laws: returned emigrants from Republika Srpska, spouses of its citizens)
