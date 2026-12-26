@@ -17,7 +17,8 @@ Formalized in MH-1935, with the shared model of BIH-2662 (`BihLaw/Findings/Bih26
 **Whom tač. f reaches.** Čl. 74 is worded as an obstacle to *entering* employment only. Two readings of tač. f:
 * wide: an offence that is an obstacle to entering is enough for anybody at work in the school;
 * narrow: 'zapreka za zasnivanje' speaks to those taken on although already convicted, and somebody convicted later is reached only by an 'zapreka za dalje obavljanje poslova', which čl. 74
-  does not contain.
+  does not contain. The same law has such an obstacle for other offences (čl. 77 st. 9: life and body, sexual freedom, health and property), found in the cross-check
+  MH-2306 (`conflict_narrow` of `Bih2666CrossCheck`).
 The witness is a case of both: an employee who was already convicted when taken on (`conflict_on_either_reading`). An employee convicted later is a case of the wide reading only
 (`conflict_convicted_later`, `convicted_later_not_reached_on_narrow`).
 

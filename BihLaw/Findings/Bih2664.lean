@@ -20,6 +20,8 @@ Formalized in MH-1935, with the shared model of BIH-2662 (`BihLaw/Findings/Bih26
 * KZ čl. 118 st. 1 tač. b names the measure by content ('prestanak zaposlenja'), whatever the law that lays it down calls it.
 * Against it: the penalty is imposed by a disciplinary board and stands in the chapter on breaches of duty, so one may say that it answers the breach, with the judgment as its proof, and
   čl. 112 st. 2 keeps the two responsibilities apart. On that reading nothing collides (`no_conflict_if_not_consequence` in `Bih2662`). The question is one of interpretation.
+* Found in the cross-check MH-2306: the penalty also presupposes that the board declares the officer responsible for a breach of čl. 114 st. 1 (čl. 116 st. 2, 118, 120 st. 1), which
+  this module does not state. That strengthens the reading against, so the finding stays a candidate.
 * The ordinary way (čl. 114 st. 1 tač. e1 with čl. 119 st. 8) is `onOtherGround`: KZ does not forbid it, and the disciplinary board may use it for the same offence.
 
 Modelling choices.

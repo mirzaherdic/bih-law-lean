@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2306 · Cross-check of BIH-2662 to 2666 (loss of a post after a conviction vs FBiH Krivični zakon čl. 117 st. 2): 2662, 2663, 2665, 2666 certified; 2664 (disciplinary dismissal after a bribery judgment, Posavina) stays a candidate, the text leaves open whether the penalty is a legal consequence. Lead parked: ŽZH school laws čl. 77 st. 9, čl. 86 st. 9
 - 2026-12-26 · MH-2305 · Cross-check: BIH-2657, 2658, 2659, 2660 and 2661 certified (school workers and heads who lose the post after any conviction, against FBiH KZ čl. 117 st. 2)
 - 2026-12-26 · MH-2304 · Cross-check: BIH-2655 certified; BIH-2656 proved twice but left a candidate (whether the council is bound to dismiss, and whether KZ čl. 117 reaches a dismissal by decision, stay open)
 - 2026-12-26 · MH-2300 · Cross-check: BIH-2545, BIH-2546, BIH-2549 proved a second time and certified (fines of the contributions-system law over the limit for natural persons; two fine ranges for an unregistered worker)

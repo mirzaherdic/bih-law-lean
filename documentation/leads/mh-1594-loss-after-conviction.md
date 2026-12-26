@@ -96,3 +96,7 @@ its own decision: the law ends no mandate, so there is no consequence 'po sili z
   USK čl. 9, 48, ZDK čl. 8, 23, 37, ŽZH čl. 12, 54, BPK čl. 10, KS čl. 11, HNK čl. 10, SBK čl. 11, Posavina čl. 11), and a permit is a licence of KZ čl. 118
   st. 1 tač. c. Located only, not compared: MH-1937.
 - **KS social protection law čl. 113, 115**: bars on becoming head (čl. 113) or board member (čl. 115), missed by the word search of MH-1306. Also MH-1937.
+
+**Cross-check MH-2306:** BIH-2662, 2663, 2665 and 2666 certified. BIH-2664 stays a candidate: the penalty also presupposes a breach of duty declared by the disciplinary commission,
+so the text leaves open whether it is a legal consequence of the conviction. The search above missed ŽZH school laws čl. 77 st. 9 (osnovna) and čl. 86 st. 9 (srednja): 'pravomoćno
+proglašen krivim'. Parked in `documentation/leads/out-of-scope/mh-2306.jsonl`.
