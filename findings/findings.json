@@ -172425,9 +172425,13 @@
         "quote": "Službena pisma su latinica i ćirilica."
       }
     ],
-    "explanation": "BIH-1871 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from the amendments of 2005 (10/05). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "Proved in MH-2266 (BihLaw.Findings.Bih3278.conflict, GenuineConflict), with the model of BIH-1871 and the canton's Constitution as partner. The script alone collides, in any of the three official languages (conflict_every_language). The proof is limited to institutions founded by the canton or a municipality; institutions of national and ethnic communities or minorities (čl. 22 st. 2) are left out as an exception. It rests on one reading: an official script (čl. 10 st. 2) is one in which a public body in the canton may act; the canton and its municipalities act under this Constitution (čl. 12 st. 1 a, 55 st. 1 a). Read as fixing the scripts of the canton's own authorities only, nothing collides (no_collision_if_authorities_only). One legal order, different ranks: the Constitution is the norm to apply (constitution_prevails), which does not settle the pair. A name in Latin with a Cyrillic version beside it is outside the proof, which concerns a name in Cyrillic alone. As found: BIH-1871 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from the amendments of 2005 (10/05). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3278",
+      "theorem": "BihLaw.Findings.Bih3278.conflict"
+    }
   },
   {
     "id": "BIH-3279",
@@ -172456,16 +172460,20 @@
         "quote": "Službena pisma su latinica i ćirilica."
       }
     ],
-    "explanation": "BIH-1870 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from Amendment XXXIII (18/21). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "Proved in MH-2266 (BihLaw.Findings.Bih3279.conflict, GenuineConflict), with the model of BIH-1870 and the canton's Constitution as partner. The script alone collides, in any of the three official languages (conflict_every_language). The proof is limited to institutions founded by the canton or a municipality; institutions of national and ethnic communities or minorities (čl. 22 st. 3) are left out as an exception. It rests on one reading: an official script (čl. 10 st. 2) is one in which a public body in the canton may act; the canton and its municipalities act under this Constitution (čl. 12 st. 1 a, 55 st. 1 a). Read as fixing the scripts of the canton's own authorities only, nothing collides (no_collision_if_authorities_only). One legal order, different ranks: the Constitution is the norm to apply (constitution_prevails), which does not settle the pair. A name in Latin with a Cyrillic version beside it is outside the proof, which concerns a name in Cyrillic alone. As found: BIH-1870 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from Amendment XXXIII (18/21). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3279",
+      "theorem": "BihLaw.Findings.Bih3279.conflict"
+    }
   },
   {
     "id": "BIH-3280",
     "title": "Appointment of the secretary of a municipal council in Kanton 10: by the council (Zakon o lokalnoj samoupravi čl. 17 st. 2) vs by the mayor, who appoints and dismisses the municipal officials (Constitution of the canton čl. 69 tač. a)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -172489,7 +172497,12 @@
     ],
     "explanation": "BIH-2277 compares the same čl. 17 st. 2 with the federal Constitution (čl. VI.6 tač. a); this pair stays inside the canton's own order and stands or falls with it. Addressee: the municipal council and the mayor. Witness: the post of secretary of a municipal council is to be filled: the law has the council elect the secretary, the Constitution makes the mayor responsible for appointing the municipal 'dužnosnici'. Priority: the Constitution is of higher rank, which names the norm to apply. Doubts: (1) whether the secretary is one of the 'općinski dužnosnici' at all; the word can mean the holders of offices, and the secretary may be an official of the council itself; (2) the Constitution gives a responsibility and does not say 'only'; (3) čl. 62 tač. e lets the council adopt its own rules of procedure. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3280",
+      "theorem": "BihLaw.Findings.Bih3280.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-2266): BihLaw.Findings.Bih3280.not_genuine, on the reading that the secretary of the municipal council is not one of the 'općinski dužnosnici' of čl. 69 tač. a, whom the mayor appoints (the reading of BIH-2277 for the federal 'općinski službenici'). The Constitution does not define the word, and 'dužnosnici' does not change the result. Reasons: čl. 69 is the canton's version of čl. VI.6 of the federal Constitution, with 'dužnosnici' where that has 'službenici' (tač. a and c of both); the widest reading, every holder of a municipal office, would give the mayor also the president of the council, whose election čl. 62 tač. b leaves to the council (widest_reading_takes_the_chair), so the word is limited to the mayor's own side; čl. 26 tač. i has the cantonal Assembly elect its president, a deputy and 'ostalih dužnosnika sukladno zakonu', so a representative body electing its own officers as a law provides fits this Constitution, and čl. 17 st. 2 of the law does the same for the council; the law gives the mayor 'imenovanje i smjenjivanje općinskih službenika' (čl. 23 st. 2 item 5) beside the municipal services, and the secretary to the council next to its president (čl. 17 st. 1, 2). Against it: čl. 26 tač. i also shows that a 'dužnosnik' can be someone a representative body elects, and the law calls the secretary's work a 'dužnost', so the word fits the secretary more easily than 'službenik' does; čl. 62 does not name the secretary among the council's tasks. If the word took in the secretary, the conflict would stand (conflict_if_official): reopen the finding, with BIH-2277, if a judgment of the Constitutional Court of the Federation reads either clause so. No judgment was read."
   },
   {
     "id": "BIH-3281",
