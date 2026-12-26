@@ -3,7 +3,7 @@
   "title": "Refusal of citizenship to a person of special benefit: the decision of the Council of Ministers needs no reasons (state rulebook 67/09 čl. 3 st. 4) vs decisions refusing citizenship must give reasons in writing (Zakon o državljanstvu BiH čl. 34 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Odluke o odbijanju prijave za sticanje ili otpust ili odluke da se oduzme državljanstvo BiH, moraju sadržavati razloge u pisanoj formi."
     }
   ],
-  "explanation": "A scientist asks for citizenship as a person of special benefit and the Council of Ministers refuses. The rulebook frees the decision from reasons and has the Ministry only inform the applicant. The law says that decisions refusing an application for citizenship must contain written reasons and names no exception; čl. 34 st. 2 opens an administrative dispute against them, which reasons serve. Doubts: (1) the first sentence of čl. 34 st. 1 speaks of the bodies of čl. 31 st. 1 and 2, not of the Council of Ministers of st. 3. The second sentence, on reasons, names no body and is read as covering every refusal; limited to those bodies it would not collide (no_collision_if_only_named_bodies); (2) 'posebno obrazloženje' may be read as a special statement of reasons beyond the ordinary one (no_collision_if_only_special_reasons); the sentence draws it from the discretion and st. 5 leaves the applicant a notice, so it is read as the reasons of the decision; (3) the procedure law (ZUP čl. 200 st. 3 and 4) lets a regulation excuse the reasons of a discretionary decision in the public interest, but that is an exception from its own duty, not from čl. 34 of the citizenship law. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A scientist asks for citizenship as a person of special benefit and the Council of Ministers refuses. The rulebook frees the decision from reasons and has the Ministry only inform the applicant. The law says that decisions refusing an application for citizenship must contain written reasons and names no exception; čl. 34 st. 2 opens an administrative dispute against them, which reasons serve. Doubts: (1) the first sentence of čl. 34 st. 1 speaks of the bodies of čl. 31 st. 1 and 2, not of the Council of Ministers of st. 3. The second sentence, on reasons, names no body and is read as covering every refusal; limited to those bodies it would not collide (no_collision_if_only_named_bodies); (2) 'posebno obrazloženje' may be read as a special statement of reasons beyond the ordinary one (no_collision_if_only_special_reasons); the sentence draws it from the discretion and st. 5 leaves the applicant a notice, so it is read as the reasons of the decision; (3) the procedure law (ZUP čl. 200 st. 3 and 4) lets a regulation excuse the reasons of a discretionary decision in the public interest, but that is an exception from its own duty, not from čl. 34 of the citizenship law. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2170, BihLaw.Findings.Bih2352CrossCheck): a second, independent formalization proves the same collision on the same reading: the second sentence of čl. 34 st. 1 has its own subject and covers a refusal by the Council of Ministers, čl. 3 st. 4 frees the decision from its reasons, and ZUP čl. 200 st. 3 is no exception to čl. 34 (the cross-check adds ZUP čl. 3: that law applies only to what a special law does not regulate). Differences: (1) the cross-check limits the rulebook to acquisition by a person of special benefit, the first module to any decision of the Council; under čl. 31 st. 3 the Council decides only under čl. 15, so the cases are the same; (2) the cross-check also encodes release and deprivation in čl. 34, which the rulebook never meets; (3) both prove that nothing collides if the second sentence binds only the bodies of the first; only the first module has the control on 'posebno obrazloženje' as extra reasons, and that doubt stands as described.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2352",
-    "theorem": "BihLaw.Findings.Bih2352.conflict"
+    "theorem": "BihLaw.Findings.Bih2352.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2352CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2352CrossCheck.conflict",
+      "issue": "MH-2170"
+    }
   }
 }

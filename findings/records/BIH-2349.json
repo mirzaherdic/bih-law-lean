@@ -3,7 +3,7 @@
   "title": "Refugee or stateless person expelled before the status was recognised: the expulsion does not affect naturalisation (state evidence rulebook 7/14 čl. 7 st. 2) vs no expulsion in force among the conditions the law keeps for them (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d with čl. 12 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "bez ispunjavanja uslova iz člana 9. stav (1) tač. b), c), f), i) i j)"
     }
   ],
-  "explanation": "A foreigner overstayed a visa, was expelled with a ban on entry, asked for asylum before leaving and was recognised as a refugee; they have lived in BiH in that status for five years. The ban counts from the day of leaving (aliens law čl. 105 st. 6), so it has not begun to run and the decision still stands. The rulebook says that it does not affect the naturalisation. The law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 9 st. 1; tač. d, the condition on expulsion, stays. The body may pass over the measure under the one and may not under the other. Tač. d is read as it was meant (no such measure in force); as printed no one meets it (BIH-2321). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; then nothing collides (no_collision_if_measure_ended). No article found in the aliens or the asylum law says so: they put off or bar its execution (aliens law čl. 108 st. 2, 109, 110 st. 4), not its validity; (2) čl. 49 of the law has the Ministry specify the evidence for čl. 12, but this rule takes away a condition and not a proof. The FBiH pair is BIH-2350. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A foreigner overstayed a visa, was expelled with a ban on entry, asked for asylum before leaving and was recognised as a refugee; they have lived in BiH in that status for five years. The ban counts from the day of leaving (aliens law čl. 105 st. 6), so it has not begun to run and the decision still stands. The rulebook says that it does not affect the naturalisation. The law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 9 st. 1; tač. d, the condition on expulsion, stays. The body may pass over the measure under the one and may not under the other. Tač. d is read as it was meant (no such measure in force); as printed no one meets it (BIH-2321). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; then nothing collides (no_collision_if_measure_ended). No article found in the aliens or the asylum law says so: they put off or bar its execution (aliens law čl. 108 st. 2, 109, 110 st. 4), not its validity; (2) čl. 49 of the law has the Ministry specify the evidence for čl. 12, but this rule takes away a condition and not a proof. The FBiH pair is BIH-2350. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2170, BihLaw.Findings.Bih2349CrossCheck): a second, independent formalization proves the same collision on the same reading: tač. d is kept for refugees and stateless persons, it is met when no such measure is in force, and the order can still be in force because the ban runs only from the day of leaving (aliens law čl. 105 st. 6). Differences: (1) the first module compares whether the body passes over the measure, the cross-check whether it naturalises, with the residence and the other conditions of the article (st. 2 too) written out and required by both norms; the witness meets them all, so they remove nothing; (2) the cross-check keeps the kind of measure and the condition that a lawful body issued it, which the first module leaves out; the witness meets it, and the collision holds for the expulsion order as for the protective measure (conflict_protective), so it does not rest on reading 'mjera sigurnosti protjerivanja' as the administrative order; (3) the cross-check puts the measure in force in what the law requires, the first module in its scope; the colliding cases are the same. The first witness has exactly five years in the status, the second six; each is a case of both modules. Both show that nothing collides once the measure has ended.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2349",
-    "theorem": "BihLaw.Findings.Bih2349.conflict"
+    "theorem": "BihLaw.Findings.Bih2349.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2349CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2349CrossCheck.conflict",
+      "issue": "MH-2170"
+    }
   }
 }

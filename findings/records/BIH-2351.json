@@ -3,7 +3,7 @@
   "title": "Foreigner who can support himself or herself from savings: proof only by a constant source of income (state evidence rulebook 7/14 čl. 6) vs reliable proof of financial resources suffices (Zakon o državljanstvu BiH čl. 9 st. 1 tač. i)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje;"
     }
   ],
-  "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the body finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. All three belong to the first way (list_proves_constant_income_only), so the foreigner cannot prove the second. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 49 of the law has the Ministry specify the evidence, so the list may be read as saying what 'pouzdan dokaz' is; then nothing collides (no_collision_if_rulebook_defines_reliable). That reading is not taken because it leaves the law's second way without a case of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the body finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. All three belong to the first way (list_proves_constant_income_only), so the foreigner cannot prove the second. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 49 of the law has the Ministry specify the evidence, so the list may be read as saying what 'pouzdan dokaz' is; then nothing collides (no_collision_if_rulebook_defines_reliable). That reading is not taken because it leaves the law's second way without a case of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2170, BihLaw.Findings.Bih2351CrossCheck): a second, independent formalization proves the same collision on the same reading: two ways in tač. i, a complete list in čl. 6 that proves only a constant income, the same open term ('pouzdan dokaz') taken as given, and refugees and stateless persons outside. Differences: (1) the first module sees an application by the one means of support it relies on, the cross-check lists the papers the applicant has; the witness, savings only, is the same; (2) the first module puts the two ways of tač. i in the law's scope, the cross-check in what the law allows; the colliding cases are the same; (3) the cross-check's control is the list read as examples only (no_conflict_if_list_open), where the first module has the list as a definition of 'pouzdan dokaz' and savings as an income. Neither session takes these readings: the list closes with a general item limited to 'stalni' sources, and each would leave čl. 6 or the law's second way without effect.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2351",
-    "theorem": "BihLaw.Findings.Bih2351.conflict"
+    "theorem": "BihLaw.Findings.Bih2351.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2351CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2351CrossCheck.conflict",
+      "issue": "MH-2170"
+    }
   },
   "open_terms": [
     {
