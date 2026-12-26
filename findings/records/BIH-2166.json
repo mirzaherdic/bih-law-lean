@@ -3,7 +3,7 @@
   "title": "Single prison sentence for joined offences: heavier than each sentence determined, below their sum and at most 20 years, in full years and months (FBiH Krivični zakon čl. 54 st. 2 tač. b, čl. 43 st. 1 and 2): no such sentence for 20 years and two years, nor for one year and one month",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -57,11 +57,16 @@
     "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
     "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
   },
-  "explanation": "Who: a court that sentences one person for several offences at once (čl. 54 st. 1), or that adds a new sentence to an earlier one (čl. 56 st. 1, čl. 64 st. 3). Item b) binds it to three bounds: more than each sentence determined, less than their sum, at most 20 years. Witness 1: 20 years (the longest prison sentence, čl. 43 st. 1) for one offence and two years for another. More than 20 years is needed and more than 20 is forbidden. Item c) (long-term imprisonment, since 42/10) is open only where two or more sentences exceed ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but over six months prison is imposed only in full months (čl. 43 st. 2). Proved (MH-1604): `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 43 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 55), an independent sentence (čl. 56 st. 2) and the cases of item c). Doubts: (1) a court will probably impose 20 years, that is, absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 the court could determine the second sentence at another length, but item b) applies to the sentences once determined. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md.",
+  "explanation": "Who: a court that sentences one person for several offences at once (čl. 54 st. 1), or that adds a new sentence to an earlier one (čl. 56 st. 1, čl. 64 st. 3). Item b) binds it to three bounds: more than each sentence determined, less than their sum, at most 20 years. Witness 1: 20 years (the longest prison sentence, čl. 43 st. 1) for one offence and two years for another. More than 20 years is needed and more than 20 is forbidden. Item c) (long-term imprisonment, since 42/10) is open only where two or more sentences exceed ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but over six months prison is imposed only in full months (čl. 43 st. 2). Proved (MH-1604): `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 43 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 55), an independent sentence (čl. 56 st. 2) and the cases of item c). Doubts: (1) a court will probably impose 20 years, that is, absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 the court could determine the second sentence at another length, but item b) applies to the sentences once determined. Text: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Record: documentation/leads/mh-1305-criminal-law-general-part.md. Cross-check (MH-1943, `BihLaw.Findings.Bih2166CrossCheck.defect`): a second module, written without the first, proves the same impossible duty on the same two cases (20 years and two years; one year and one month) with the same compliance condition: above each sentence, below the sum, at most 20 years, full months above six. Differences, none of which removes a witness: item c) is an exception in the first module and another way to comply in the second, open in neither witness; the exception of čl. 56 st. 2 (independent sentence) is only in the first; the second states that the offences are tried together, which the first has in its situation type, and requires each determined sentence to have the form of čl. 43 st. 2, which both witnesses have. Item d) (at most eight years) is modelled in neither: it only narrows what complies.",
   "found_in": "MH-1305",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2166",
-    "theorem": "BihLaw.Findings.Bih2166.defect"
+    "theorem": "BihLaw.Findings.Bih2166.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2166CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2166CrossCheck.defect",
+      "issue": "MH-1943"
+    }
   }
 }
