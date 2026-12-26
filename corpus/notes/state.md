@@ -5,6 +5,7 @@ MH-638. The general rules are in `corpus/README.md`; the conventions for kinds o
 Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/state--constitution.md`: the Constitution of BiH.
 `corpus/notes/state--agriculture.md`: agriculture, animals, plants and veterinary matters.
 `corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff, and the customs policy law.
 `corpus/notes/state--criminal-law.md`: the criminal code of BiH.
