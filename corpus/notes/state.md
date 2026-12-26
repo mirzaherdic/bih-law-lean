@@ -173,7 +173,7 @@ Acts: `state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-
   neither judges nor members of the High Judicial and Prosecutorial Council; whether they are 'imenovano lice' is a reading, to be settled before comparing
   it with the Council law.
 - **Close relative and connected person** differ (čl. 4 tač. c, d): the report (čl. 16) and čl. 12 take the close relative, čl. 5, 9 and 14 the connected person.
-- **Leads, not findings** (read at extraction, not searched):
+- **Leads at extraction**, all weighed in MH-1780 (`documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md`; BIH-3156 to 3160):
   - čl. 35 st. 3 fines breaches of čl. 9 st. 2, 15 st. 4, 5 and 7, 16 st. 1, 4 and 5 with exactly 1,000 KM; st. 5 fines breaches of čl. 9, 15 and 16 as a whole with 5,000 to
     15,000 KM;
   - čl. 18 st. 5 bars a public office-holder from the Commission, čl. 32 st. 1 treats its member 'kao nosilac javne funkcije';
@@ -212,7 +212,7 @@ Acts: `state/zakon-o-upravnim-sporovima-bosne-i-hercegovine`
 - **Elections** (čl. 76–82): two days to appeal, three to decide, as in the Izborni zakon BiH čl. 6.9.
 - **References that do not fit**, kept as printed: čl. 19 st. 4 and 5 ('izuzetno od stava 1.'; the time limit is in st. 2), čl. 73 st. 3 ('rješenje iz stava 1.'; it is in st. 2), čl. 55 st. 3
   ('Apelaciono upravno vijeće'). In čl. 85 st. 4 'ovaj zakon' is 88/07.
-- **Leads, not findings** (read at extraction, not searched; for MH-1780):
+- **Leads at extraction**, all weighed in MH-1780 but the last (`documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md`; BIH-3164):
   - enforcement: čl. 12 st. 1 and čl. 18 st. 1 state the same rule with different exceptions (the Court decides otherwise; a law provides otherwise);
   - discretion: čl. 11 tač. 4 asks for both exceeding the powers and acting against their aim ('i');
   - review: čl. 49 (review) and čl. 55 (protection of legality) open two remedies to one decision; čl. 55 st. 3 closes the second only against a decision on review;

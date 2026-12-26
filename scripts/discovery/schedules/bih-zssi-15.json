@@ -1,0 +1,91 @@
+{
+ "act_dir": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+ "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 18/24",
+ "version": "18/24 as published (no amending act found, MH-1779)",
+ "id": "bih-zssi-15",
+ "module": "BihZssi15",
+ "title": "State law on conflict of interest čl. 15 st. 2 and 4: what a public office-holder may do with a gift, by its value",
+ "situation": {
+  "name": "Gift",
+  "doc": "A gift, other than money, a cheque or a security, that a public office-holder receives in connection with the office, by its market value in KM; several gifts of one giver in a year count as one (čl. 15 st. 3)."
+ },
+ "measures": [
+  {
+   "field": "value",
+   "name": "tržišna vrijednost poklona",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 15 st. 2",
+    "quote": "Poklon u vrijednosti do 300 KM"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Keep",
+  "doc": "whether the gift may be kept",
+  "values": [
+   {
+    "ctor": "keep",
+    "label": "može zadržati"
+   },
+   {
+    "ctor": "handOver",
+    "label": "ne može zadržati"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every gift other than money or securities, whatever its value",
+  "evidence": {
+   "article": "čl. 15 st. 1",
+   "quote": "vrijednost poklona predstavlja njegovu tržišnu vrijednost"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 15 st. 2",
+   "norm": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine#cl-15-2",
+   "when": [
+    [
+     "le",
+     "value",
+     300
+    ]
+   ],
+   "out": "keep",
+   "evidence": "Poklon u vrijednosti do 300 KM nosilac javne funkcije može zadržati i ne treba ga prijaviti."
+  },
+  {
+   "cite": "čl. 15 st. 4",
+   "norm": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine#cl-15-4",
+   "when": [
+    [
+     "gt",
+     "value",
+     300
+    ]
+   ],
+   "out": "handOver",
+   "evidence": "Poklon vrijednosti iznad 300 KM nosilac javne funkcije ne može zadržati"
+  }
+ ],
+ "readings": [
+  "'do 300 KM' includes 300 KM: st. 4 begins 'iznad 300 KM'.",
+  "Gifts of money are left out of the situation: čl. 15 st. 6 bans them in any amount."
+ ],
+ "outside": [
+  {
+   "article": "čl. 14 tač. a",
+   "quote": "primiti ili zahtijevati poklon ili drugu korist",
+   "status": "unsupported",
+   "why": "a ban by the purpose of the gift ('radi obavljanja javne funkcije'), an open term; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

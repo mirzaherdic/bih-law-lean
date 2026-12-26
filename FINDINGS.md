@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1004** (cross-checked: **1004**) · Candidates: **1261** · Rejected: **627**
+Certified: **1004** (cross-checked: **1004**) · Candidates: **1270** · Rejected: **627**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -18636,6 +18636,17 @@ A citizen of Republika Srpska living in Vienna renounces her citizenship. The RS
 - **BiH (state)**, Zakon o državljanstvu Bosne i Hercegovine, čl. 31 st. 1 (Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)) [source](https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=)
   > Odluke o sticanju ili prestanku državljanstva BiH donosi Ministarstvo civilnih poslova Bosne i Hercegovine (u daljem tekstu: Ministarstvo), osim odluka iz čl. 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 21., 22. i 42.
 
+### BIH-3157 · Public office-holder who votes on a question of personal interest, keeps a gift over 300 KM or does not file the report: fined exactly 1.000 KM (state Zakon o sprečavanju sukoba interesa čl. 35 st. 3) vs 5.000 to 15.000 KM (čl. 35 st. 5)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Addressee: the Commission for deciding on conflicts of interest. Witness: a public office-holder votes on a contract of a relative's firm, against čl. 9 st. 2. St. 3 names that paragraph and fixes the fine at 1.000 KM; st. 5 fines a breach of 'čl. 9' with at least 5.000 KM. The same holds for čl. 15 st. 4 and 7 and čl. 16 st. 1, 4 and 5, which both paragraphs name. No single fine meets both. Both provisions punish the breach of the same rule by the same person, so there is one breach described twice, not two. Priority: one act, one date, no clause such as 'osim' in either paragraph. Main doubt: st. 3 names single paragraphs and st. 5 whole articles, so for čl. 9, 15 and 16 st. 3 may be the special rule and st. 5 the rule for their other paragraphs; then lex specialis settles the pair and each has its own cases (čl. 9 st. 1, čl. 15 st. 6, čl. 16 st. 3). Against it: st. 5 lists the three articles whole beside articles it alone covers, st. 7 and 9 attach dismissal to a breach of čl. 16 as a whole 'osim izrečene novčane kazne', and on that reading voting in one's own interest costs less than not telling the Commission of it. The certify session decides. The fines are measures of the Commission, not misdemeanours, so the state Zakon o prekršajima is not applied. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 35 st. 3 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona.
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 35 st. 5 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -30851,6 +30862,93 @@ A foreigner with permanent residence and a shop in Banja Luka applies to the min
 - **Republika Srpska**, Закон о општем управном поступку, čl. 124 st. 3 (Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18) [source](https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf)
   > Службено лице прибавиће по службеној дужности податке о чињеницама о којима се води службена евиденција.
 
+### BIH-3156 · Gift worth up to 300 KM given to a public office-holder for performing the office: may be kept and need not be reported (state Zakon o sprečavanju sukoba interesa čl. 15 st. 2) vs may not be received at all (čl. 14 tač. a)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: a public office-holder in an institution at the level of BiH. Witness: a visitor gives the office-holder a pen worth 100 KM for handling the visitor's case. Čl. 4 tač. h defines a gift as a benefit given in connection with performing the office; čl. 15 st. 2 lets such a gift worth up to 300 KM be kept without a report. Čl. 14 tač. a forbids receiving a gift 'radi obavljanja javne funkcije', whatever its value. Priority: one act, one date, no clause; the conditions cross (čl. 14 has no value but a purpose, čl. 15 a value but only 'u vezi'), so specialis does not order them. Doubts: (1) 'radi obavljanja' may mean only a gift meant to bring about an official act, as tač. c and d do; then tač. a is an exception for bribes and the usual courtesy gift stays under čl. 15; (2) čl. 15 is the article on gifts and may be read as the whole rule on them. Money is left out: čl. 15 st. 6 bans it in any amount. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 15 st. 2 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Poklon u vrijednosti do 300 KM nosilac javne funkcije može zadržati i ne treba ga prijaviti.
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 14 tač. a (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > primiti ili zahtijevati poklon ili drugu korist ili obećanje poklona ili druge koristi radi obavljanja javne funkcije;
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 4 tač. h (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > "poklon" je novac, stvar, pravo i usluga izvršena bez odgovarajuće naknade i svaka druga korist koja je data nosiocu javne funkcije ili povezanom licu u vezi s obavljanjem javne funkcije;
+
+### BIH-3159 · Gift worth between 25 and 300 KM received in connection with the office by a member of the High Judicial and Prosecutorial Council: must be stated in the report on property and interests (Zakon o VSTV čl. 86 st. 1, 2 tač. i, 86k) vs need not be reported (state Zakon o sprečavanju sukoba interesa čl. 15 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law); the same for a judge of the Court of BiH. Witness: in 2025 the member receives a book worth 100 KM in connection with the office. The Council law has it stated in the yearly report to the Council, and leaving it out is a disciplinary offence (čl. 57a tač. l); the law on conflict of interest says the gift 'ne treba prijaviti'. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank. The law on conflict of interest is later (18/24, applied since September 2024; čl. 86 comes from 63/23, applied from 28. 2. 2025). The Council law is the special one for the judiciary, but the conditions also cross (gifts over 300 KM fall only under it), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Further doubt: 'ne treba ga prijaviti' may speak only of the report to the institution under čl. 15 st. 4, not of reports other laws ask for; then nothing collides. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 15 st. 2 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Poklon u vrijednosti do 300 KM nosilac javne funkcije može zadržati i ne treba ga prijaviti.
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 86 st. 2 tač. i (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > podatke o poklonima i donacijama primljenim u vezi s vršenjem funkcije u vrijednosti preko 25 KM;
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 86k (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Odredbe ovog poglavlja o izvještajima o imovini i interesima jednako se primjenjuju na sve članove Vijeća.
+
+### BIH-3160 · Judge of the Court of BiH or prosecutor of the Prosecutor's Office of BiH on the management board of an association not financed from a budget: allowed (state Zakon o sprečavanju sukoba interesa čl. 11 st. 2) vs forbidden (Zakon o VSTV čl. 82 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: a judge of the Court of BiH or a prosecutor of the Prosecutor's Office of BiH, appointed persons in institutions at the level of BiH. Witness: such a judge sits on the management board of a mountaineering association that gets no budget money. Čl. 11 st. 2 lets a public office-holder hold an executive office in it; čl. 82 st. 4 forbids a judge to be a member of the management board of 'drugih pravnih lica', and an association is a legal person. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank; the law on conflict of interest is later (18/24 against 63/23), the Council law is the special one for judges. The conditions also cross (the ban covers all legal persons and the judges of all courts), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Doubts: (1) čl. 11 st. 2 is an exception from st. 1 ('Izuzetno od stava (1)') and may lift only the ban of its own act; (2) 'izvršna funkcija' may be an office other than membership of the board; (3) the 'preduzeća ili drugih pravnih lica' of čl. 82 may be read as business entities only. A professional association of judges is not used as witness, since čl. 83 st. 2 tač. d lets a judge work in its bodies. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 11 st. 2 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > nosilac javne funkcije može obavljati izvršnu funkciju u udruženju i fondaciji, koje se ne finansiraju iz budžeta bilo kojeg nivoa vlasti u Bosni i Hercegovini.
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 82 st. 4 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Sudija ili tužilac ne smije biti advokat ili notar niti smije biti član upravnog ili nadzornog odbora javnog ili privatnog preduzeća ili drugih pravnih lica ili preduzetništva.
+
+### BIH-3161 · Abstaining from a vote in the High Judicial and Prosecutorial Council: a right of the member (Poslovnik VSTV čl. 32i st. 1 tač. c) vs forbidden (Zakon o VSTV čl. 14 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: a member of the Council voting at a session. Witness: in a vote on an appointment a member abstains. The rules of procedure give the right to abstain on matters within the Council's competence; the law says members cannot abstain. The exception in tač. c does not remove the clash: it names čl. 14 st. 4 of the law, and today's čl. 14 has three paragraphs. The earlier st. 4, which 63/23 deleted (the Assembly's consolidation still prints it, struck through), forbade abstaining only to members of the disciplinary commissions when deciding on disciplinary liability ('nemaju pravo biti uzdržani prilikom glasanja o odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti'), so the exception never covered the general ban. Priority: the law is the higher act, which names the norm to apply without settling the conflict. Doubt: if the reference is corrected to st. 3, the exception swallows the right and nothing collides, but then the words 'i da se uzdrži od glasanja' have no case. Recusal for a conflict of interest is another matter: a recused member does not vote. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine, čl. 32i st. 1 tač. c (Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26) [source](https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=)
+  > pravo da glasa i da se uzdrži od glasanja o pitanjima iz nadležnosti Vijeća, izuzev ograničenja iz člana 14. stav (4) Zakona;
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 14 st. 3 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > U postupku glasanja članovi Vijeća ne mogu biti suzdržani.
+
+### BIH-3162 · Member of the High Judicial and Prosecutorial Council facing removal: must be let answer the report orally at the Council's session (Poslovnik VSTV čl. 32m st. 3) vs may not attend or take part in the discussion on any question of that procedure (čl. 32n)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the member against whom the removal procedure runs, and the Council that holds the session. Witness: the Council considers the commission's report; the member comes to the session to answer it orally. Čl. 32m st. 3 says the member must be given the chance to do so, 'pismeno ili usmeno na sjednici Vijeća'; čl. 32n says the member cannot attend, for 'bilo kojem pitanju' of that procedure. Priority: one act, both articles in the wording of 27/24, no clause. Doubts: (1) čl. 32m st. 3 deals with one moment of the procedure and may be the special rule, an unwritten exception from čl. 32n, which would settle the pair; (2) if the Council may choose the form, it meets both by asking for a written answer, though st. 3 reads as the member's choice; (3) 'prisustvovati, te učestvovati u diskusiji i odlučivanju' may forbid only presence as a member who debates and votes, not being heard. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine, čl. 32m st. 3 (Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26) [source](https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=)
+  > Članu Vijeća protiv kojeg je pokrenut postupak razrješenja mora se pružiti mogućnost da se, pismeno ili usmeno na sjednici Vijeća, izjasni o navodima iz Izvještaja
+- **BiH (state)**, Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine, čl. 32n (Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26) [source](https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=)
+  > Član Vijeća protiv kojeg je podnesen zahtjev za pokretanje postupka razrješenja ili je pokrenut postupak razrješenja ne može prisustvovati, te učestvovati u diskusiji i odlučivanju o bilo kojem pitanju koje se odnosi na taj postupak.
+
+### BIH-3163 · Member of the High Judicial and Prosecutorial Council with a 'minimal' conflict of interest: the Council may ask the member to go on taking part in the procedure (Poslovnik VSTV čl. 32u st. 4) vs any part in debate or decision is forbidden (state Zakon o sprečavanju sukoba interesa čl. 9 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law). Witness: a business partner of the member applies for a post and the member has a small financial interest in the partner's success; the member steps out, the Council finds the conflict minimal and asks the member to go on, and the member votes. The rules of procedure allow it; čl. 9 st. 2 forbids taking part in debate and decision on such a question, with no exception for small interests (st. 3 excepts only laws and general acts). Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: a law against a bylaw; the higher rank names the norm to apply without settling. Doubts: (1) the reading on coverage above; the Council law has its own rules on conflicts of interest (čl. 10a) and sends the details to the Council's rules (st. 3), which may make it the special regime; (2) a 'minimal' conflict may be one below what čl. 9 st. 2 calls an interest. Within the rules of procedure čl. 32u st. 4 is the special rule against čl. 32t st. 1, so that pair is settled. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine, čl. 32u st. 4 (Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26) [source](https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=)
+  > Ukoliko Vijeće smatra da ne postoji osnov za izuzeće ili da se radi o minimalnom sukobu interesa, Vijeće može od člana Vijeća zatražiti da nastavi učestvovati u postupku iz kojeg se izuzeo.
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 9 st. 2 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Nosiocu javne funkcije zabranjeno je preduzimanje bilo koje službene radnje, učestvovanje u raspravi, glasanju ili odlučivanju o pitanju koje je u vezi s ličnim i finansijskim interesom njega ili povezanog lica.
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 4 tač. a (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > "nosilac javne funkcije u institucijama na nivou Bosne i Hercegovine" (u daljnjem tekstu: nosilac javne funkcije) jeste izabrano ili imenovano lice
+
+### BIH-3164 · Action against a general act of an institution of BiH: the Court rules on its lawfulness (state Zakon o upravnim sporovima čl. 1, 19 st. 2) vs must reject the action, because only an act deciding a particular right or obligation can be challenged (čl. 25 st. 1 tač. 2, with čl. 8)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the Administrative Division of the Court of BiH. Witness: a company brings an action against a rulebook of a state ministry 30 days after its publication. Čl. 1 says that in the dispute the lawfulness of individual and general final administrative acts is decided, and čl. 19 st. 2 counts the time limit 'od dana objavljivanja pobijanog propisa'. Čl. 25 has the Court reject an action against an act that is not a final administrative act under čl. 8, and čl. 8 st. 2 defines that as an act deciding a particular right or obligation in an administrative matter, which a rulebook does not do. Priority: one act, both sides in the wording of 19/02 (čl. 8 st. 2 as defined there), no clause. Doubts: (1) čl. 1 states the subject of the law and may give the Court no duty by itself; (2) 'opći konačni upravni akt' may be an act that settles an administrative matter for a group of persons (a general administrative act), which can meet čl. 8 st. 2; then only the words 'pobijanog propisa' are left without a case. Text: the project's consolidation of 19/02, 88/07, 83/08 and 74/10. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o upravnim sporovima Bosne i Hercegovine, čl. 1 (Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10) [source](https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf)
+  > ovim zakonom utvrđuju se pravila upravnog spora u kojem se odlučuje o zakonitosti pojedinačnih i općih konačnih upravnih akata
+- **BiH (state)**, Zakon o upravnim sporovima Bosne i Hercegovine, čl. 19 st. 2 (Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10) [source](https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf)
+  > odnosno od dana objavljivanja pobijanog propisa
+- **BiH (state)**, Zakon o upravnim sporovima Bosne i Hercegovine, čl. 25 st. 1 tač. 2 (Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10) [source](https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf)
+  > da akt koji se tužbom osporava nije konačni upravni akt (član 8.);
+- **BiH (state)**, Zakon o upravnim sporovima Bosne i Hercegovine, čl. 8 st. 2 (Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10) [source](https://web.archive.org/web/20220120183850id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20upravnom%20sporu%2019-02.pdf)
+  > Konačni upravni akt, u smislu ovog zakona, jeste akt kojim nadležna institucija iz člana 4. ovog zakona, rješava o izvjesnom pravu ili obavezi građanina ili pravnog lica u nekoj upravnoj stvari
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -36860,6 +36958,17 @@ The RS ministry issues a guarantee to a foreigner in Banja Luka. It is one of th
   > Sadržaj garancije propisuje Ministarstvo. Obrazac garancije se nalazi u prilogu ovog pravilnika i čini njegov sastavni dio
 - **BiH (state)**, Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine, čl. 6 st. 1 tač. c (Službeni glasnik BiH 7/14) [source](https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=)
   > broj akta i datum davanja saglasnosti Ministarstva;
+
+### BIH-3158 · First report on finances and property of a public office-holder: data as of the day of election or appointment (state Zakon o sprečavanju sukoba interesa čl. 16 st. 1) vs accurate and complete data as of the day of filing (čl. 16 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Addressee: a newly elected or appointed public office-holder. Witness: he or she is appointed on 1 March, sells a car on 10 March and files the report on 25 March, within the 30 days. St. 1 wants the state of the day of appointment (with the car), st. 3 accurate and complete data as of the day of filing (without it). False data can bring a fine (čl. 35 st. 6). Priority: one act, one date; st. 3 is worded for every report, st. 1 for the first one, so st. 1 may be the special rule for the first report, which would settle the pair. Doubts: (1) 'na dan podnošenja izvještaja' may belong only to the market value: then the property is that of the day of appointment, valued on the day of filing, and both can be met; (2) a report that gives both states might satisfy both paragraphs. Low: the days between appointment and filing are few. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).
+
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 16 st. 1 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > podnijeti izvještaj o finansijskom stanju i imovini (u daljnjem tekstu: izvještaj), za sebe i bliske srodnike, u skladu sa stanjem na dan izbora ili imenovanja.
+- **BiH (state)**, Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine, čl. 16 st. 3 (Službeni glasnik BiH 18/24) [source](https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=)
+  > Nosilac javne funkcije dužan je u izvještaju navesti tačne i potpune podatke, u skladu s tržišnom vrijednosti imovine iz stava (2) ovog člana, na dan podnošenja izvještaja.
 
 ## Rejected candidates
 

@@ -1,0 +1,200 @@
+{
+ "act_dir": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+ "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 18/24",
+ "version": "18/24 as published (no amending act found, MH-1779)",
+ "id": "bih-zssi-35",
+ "module": "BihZssi35",
+ "title": "State law on conflict of interest čl. 35 st. 3 and 5: fine for a public office-holder's breach, by the provision breached",
+ "situation": {
+  "name": "Breach",
+  "doc": "A breach of one provision of the law by a public office-holder, by the provision breached. One provision of each kind stands for its like: čl. 8 st. 1; čl. 9 st. 2 (named by both paragraphs, as are čl. 15 st. 4, 7 and čl. 16 st. 1, 4, 5); čl. 10."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "breached",
+   "kind": "enum",
+   "type": "Breached",
+   "name": "prekršena odredba",
+   "evidence": {
+    "article": "čl. 35 st. 3",
+    "quote": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona."
+   },
+   "values": [
+    {
+     "ctor": "cl8",
+     "label": "Nosilac javne funkcije dužan je podnijeti ostavku na svaku od nespojivih i nedozvoljenih funkcija i poslova",
+     "evidence": {
+      "article": "čl. 8 st. 1",
+      "quote": "Nosilac javne funkcije dužan je podnijeti ostavku na svaku od nespojivih i nedozvoljenih funkcija i poslova"
+     }
+    },
+    {
+     "ctor": "cl9",
+     "label": "Nosiocu javne funkcije zabranjeno je preduzimanje bilo koje službene radnje",
+     "evidence": {
+      "article": "čl. 9 st. 2",
+      "quote": "Nosiocu javne funkcije zabranjeno je preduzimanje bilo koje službene radnje"
+     }
+    },
+    {
+     "ctor": "cl15",
+     "label": "Poklon vrijednosti iznad 300 KM nosilac javne funkcije ne može zadržati",
+     "evidence": {
+      "article": "čl. 15 st. 4",
+      "quote": "Poklon vrijednosti iznad 300 KM nosilac javne funkcije ne može zadržati"
+     }
+    },
+    {
+     "ctor": "cl16",
+     "label": "podnijeti izvještaj o finansijskom stanju i imovini",
+     "evidence": {
+      "article": "čl. 16 st. 1",
+      "quote": "podnijeti izvještaj o finansijskom stanju i imovini"
+     }
+    },
+    {
+     "ctor": "cl10",
+     "label": "nosilac javne funkcije dužan je konkretan posao ustupiti drugom zakonom ovlaštenom licu",
+     "evidence": {
+      "article": "čl. 10 st. 2",
+      "quote": "nosilac javne funkcije dužan je konkretan posao ustupiti drugom zakonom ovlaštenom licu"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Fine",
+  "doc": "the fine the Commission imposes",
+  "values": [
+   {
+    "ctor": "fixed",
+    "label": "u iznosu od 1.000 KM"
+   },
+   {
+    "ctor": "range",
+    "label": "u iznosu od 5.000 KM do 15.000 KM"
+   }
+  ]
+ },
+ "no_domain_why": "the provisions listed stand for groups of provisions; which breaches have no fine (čl. 5) is answered by čl. 35 st. 2 (warning), read by hand",
+ "rules": [
+  {
+   "cite": "čl. 35 st. 3",
+   "norm": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine#cl-35-3",
+   "given": [
+    [
+     "breached",
+     "cl8",
+     "člana 8. stav (1)"
+    ]
+   ],
+   "when": [],
+   "out": "fixed",
+   "evidence": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona.",
+   "or": [
+    {
+     "given": [
+      [
+       "breached",
+       "cl9",
+       "člana 9. stav (2)"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona."
+    },
+    {
+     "given": [
+      [
+       "breached",
+       "cl15",
+       "člana 15. st. (4), (5) i (7)"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona."
+    },
+    {
+     "given": [
+      [
+       "breached",
+       "cl16",
+       "člana 16. st. (1), (4) i (5)"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 35 st. 5",
+   "norm": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine#cl-35-5",
+   "given": [
+    [
+     "breached",
+     "cl9",
+     "čl. 6, 7, 9"
+    ]
+   ],
+   "when": [],
+   "out": "range",
+   "evidence": "Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona.",
+   "or": [
+    {
+     "given": [
+      [
+       "breached",
+       "cl10",
+       "9, 10, 11"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona."
+    },
+    {
+     "given": [
+      [
+       "breached",
+       "cl15",
+       "14, 15"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona."
+    },
+    {
+     "given": [
+      [
+       "breached",
+       "cl16",
+       "15. i 16"
+      ]
+     ],
+     "when": [],
+     "evidence": "Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "A breach of čl. 9 st. 2 is a breach of čl. 9: st. 5 names whole articles. Whether st. 3, which names paragraphs, is the special rule for them is not decided here (the finding's explanation).",
+  "The amounts exclude each other: 1.000 KM lies below the range of st. 5."
+ ],
+ "outside": [
+  {
+   "article": "čl. 35 st. 11",
+   "quote": "Komisija može izreći novčanu kaznu u iznosu do 20.000 KM",
+   "status": "unsupported",
+   "why": "a ceiling for one who goes on with the breach after a sanction, not a fine fixed by the provision breached; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

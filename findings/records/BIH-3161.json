@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3161",
+  "title": "Abstaining from a vote in the High Judicial and Prosecutorial Council: a right of the member (Poslovnik VSTV čl. 32i st. 1 tač. c) vs forbidden (Zakon o VSTV čl. 14 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+      "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+      "article": "čl. 32i st. 1 tač. c",
+      "quote": "pravo da glasa i da se uzdrži od glasanja o pitanjima iz nadležnosti Vijeća, izuzev ograničenja iz člana 14. stav (4) Zakona;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 14 st. 3",
+      "quote": "U postupku glasanja članovi Vijeća ne mogu biti suzdržani."
+    }
+  ],
+  "explanation": "Addressee: a member of the Council voting at a session. Witness: in a vote on an appointment a member abstains. The rules of procedure give the right to abstain on matters within the Council's competence; the law says members cannot abstain. The exception in tač. c does not remove the clash: it names čl. 14 st. 4 of the law, and today's čl. 14 has three paragraphs. The earlier st. 4, which 63/23 deleted (the Assembly's consolidation still prints it, struck through), forbade abstaining only to members of the disciplinary commissions when deciding on disciplinary liability ('nemaju pravo biti uzdržani prilikom glasanja o odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti'), so the exception never covered the general ban. Priority: the law is the higher act, which names the norm to apply without settling the conflict. Doubt: if the reference is corrected to st. 3, the exception swallows the right and nothing collides, but then the words 'i da se uzdrži od glasanja' have no case. Recusal for a conflict of interest is another matter: a recused member does not vote. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+  "found_in": "MH-1780",
+  "found_at": "2026-12-26"
+}

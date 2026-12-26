@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3158",
+  "title": "First report on finances and property of a public office-holder: data as of the day of election or appointment (state Zakon o sprečavanju sukoba interesa čl. 16 st. 1) vs accurate and complete data as of the day of filing (čl. 16 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=",
+      "article": "čl. 16 st. 1",
+      "quote": "podnijeti izvještaj o finansijskom stanju i imovini (u daljnjem tekstu: izvještaj), za sebe i bliske srodnike, u skladu sa stanjem na dan izbora ili imenovanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=",
+      "article": "čl. 16 st. 3",
+      "quote": "Nosilac javne funkcije dužan je u izvještaju navesti tačne i potpune podatke, u skladu s tržišnom vrijednosti imovine iz stava (2) ovog člana, na dan podnošenja izvještaja."
+    }
+  ],
+  "explanation": "Addressee: a newly elected or appointed public office-holder. Witness: he or she is appointed on 1 March, sells a car on 10 March and files the report on 25 March, within the 30 days. St. 1 wants the state of the day of appointment (with the car), st. 3 accurate and complete data as of the day of filing (without it). False data can bring a fine (čl. 35 st. 6). Priority: one act, one date; st. 3 is worded for every report, st. 1 for the first one, so st. 1 may be the special rule for the first report, which would settle the pair. Doubts: (1) 'na dan podnošenja izvještaja' may belong only to the market value: then the property is that of the day of appointment, valued on the day of filing, and both can be met; (2) a report that gives both states might satisfy both paragraphs. Low: the days between appointment and filing are few. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+  "found_in": "MH-1780",
+  "found_at": "2026-12-26"
+}

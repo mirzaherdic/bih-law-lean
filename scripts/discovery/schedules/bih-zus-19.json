@@ -1,0 +1,182 @@
+{
+ "act_dir": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+ "act": "Zakon o upravnim sporovima Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 19/02, 88/07, 83/08, 74/10",
+ "version": "consolidated by the project (MH-1778)",
+ "id": "bih-zus-19",
+ "module": "BihZus19",
+ "title": "State law on administrative disputes čl. 19 st. 2, 4 and 5: time limit for the action, by the act challenged",
+ "situation": {
+  "name": "Action",
+  "doc": "An action against a final administrative act, by the kind of act challenged."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "act",
+   "kind": "enum",
+   "type": "Challenged",
+   "name": "pobijani akt",
+   "evidence": {
+    "article": "čl. 19 st. 2",
+    "quote": "Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje"
+   },
+   "values": [
+    {
+     "ctor": "alien",
+     "label": "stavljanju stranca pod nadzor",
+     "evidence": {
+      "article": "čl. 19 st. 4",
+      "quote": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja o stavljanju stranca pod nadzor podnosi se u roku od 24 sata od uručenja"
+     }
+    },
+    {
+     "ctor": "asylumRefused",
+     "label": "odbijanja zahtjeva za međunarodnom zaštitom kao neosnovanog",
+     "evidence": {
+      "article": "čl. 19 st. 5",
+      "quote": "u slučaju odbijanja zahtjeva za međunarodnom zaštitom kao neosnovanog u roku od osam dana od dana dostave rješenja"
+     }
+    },
+    {
+     "ctor": "asylumOther",
+     "label": "predmetima povodom zahtjeva za međunarodnom zaštitom",
+     "evidence": {
+      "article": "čl. 19 st. 5",
+      "quote": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja ili zaključka u predmetima povodom zahtjeva za međunarodnom zaštitom, uključujući i ograničenje kretanja podnosioca zahtjeva i predmetima koji se odnose na prestanak važenja međunarodne zaštite podnosi se u roku od 15 dana od dana dostave pobijanog konačnog upravnog akta"
+     }
+    },
+    {
+     "ctor": "other",
+     "label": "konačni upravni akt",
+     "evidence": {
+      "article": "čl. 19 st. 2",
+      "quote": "Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limit",
+  "doc": "the time limit for the action",
+  "values": [
+   {
+    "ctor": "d60",
+    "label": "60 dana"
+   },
+   {
+    "ctor": "h24",
+    "label": "24 sata"
+   },
+   {
+    "ctor": "d15",
+    "label": "15 dana"
+   },
+   {
+    "ctor": "d8",
+    "label": "osam dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every action against a final administrative act of čl. 8",
+  "evidence": {
+   "article": "čl. 19 st. 1",
+   "quote": "Upravni spor pokreće se tužbom."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 st. 2",
+   "norm": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine#cl-19-2",
+   "given": [],
+   "when": [],
+   "out": "d60",
+   "evidence": "Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje",
+   "unless": [
+    {
+     "field": "act",
+     "is": "alien",
+     "cite": "čl. 19 st. 4",
+     "words": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja o stavljanju stranca pod nadzor",
+     "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+    },
+    {
+     "field": "act",
+     "is": "asylumOther",
+     "cite": "čl. 19 st. 5",
+     "words": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja ili zaključka u predmetima povodom zahtjeva za međunarodnom zaštitom",
+     "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+    },
+    {
+     "field": "act",
+     "is": "asylumRefused",
+     "cite": "čl. 19 st. 5",
+     "words": "u slučaju odbijanja zahtjeva za međunarodnom zaštitom kao neosnovanog u roku od osam dana",
+     "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 19 st. 4",
+   "norm": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine#cl-19-4",
+   "given": [
+    [
+     "act",
+     "alien",
+     "stavljanju stranca pod nadzor"
+    ]
+   ],
+   "when": [],
+   "out": "h24",
+   "evidence": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja o stavljanju stranca pod nadzor podnosi se u roku od 24 sata od uručenja"
+  },
+  {
+   "cite": "čl. 19 st. 5 clause 1",
+   "norm": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine#cl-19-5",
+   "given": [
+    [
+     "act",
+     "asylumOther",
+     "predmetima povodom zahtjeva za međunarodnom zaštitom"
+    ]
+   ],
+   "when": [],
+   "out": "d15",
+   "evidence": "Izuzetno od stava 1. ovog člana, tužba protiv rješenja ili zaključka u predmetima povodom zahtjeva za međunarodnom zaštitom, uključujući i ograničenje kretanja podnosioca zahtjeva i predmetima koji se odnose na prestanak važenja međunarodne zaštite podnosi se u roku od 15 dana od dana dostave pobijanog konačnog upravnog akta"
+  },
+  {
+   "cite": "čl. 19 st. 5 clause 2",
+   "norm": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine#cl-19-5.2",
+   "given": [
+    [
+     "act",
+     "asylumRefused",
+     "u slučaju odbijanja zahtjeva za međunarodnom zaštitom kao neosnovanog"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "u slučaju odbijanja zahtjeva za međunarodnom zaštitom kao neosnovanog u roku od osam dana od dana dostave rješenja"
+  }
+ ],
+ "readings": [
+  "One action has one time limit, so the values exclude each other.",
+  "A refusal of international protection as unfounded is taken out of the 15 days by the words 'a u slučaju odbijanja'; 'asylumOther' is every other act on such a request."
+ ],
+ "outside": [
+  {
+   "article": "čl. 21 st. 1",
+   "quote": "stranka može pokrenuti upravni spor kao da joj je žalba odbijena",
+   "status": "unsupported",
+   "why": "silence of the institution: no act and no time limit for the action; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

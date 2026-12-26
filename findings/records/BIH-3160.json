@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3160",
+  "title": "Judge of the Court of BiH or prosecutor of the Prosecutor's Office of BiH on the management board of an association not financed from a budget: allowed (state Zakon o sprečavanju sukoba interesa čl. 11 st. 2) vs forbidden (Zakon o VSTV čl. 82 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=",
+      "article": "čl. 11 st. 2",
+      "quote": "nosilac javne funkcije može obavljati izvršnu funkciju u udruženju i fondaciji, koje se ne finansiraju iz budžeta bilo kojeg nivoa vlasti u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 82 st. 4",
+      "quote": "Sudija ili tužilac ne smije biti advokat ili notar niti smije biti član upravnog ili nadzornog odbora javnog ili privatnog preduzeća ili drugih pravnih lica ili preduzetništva."
+    }
+  ],
+  "explanation": "Addressee: a judge of the Court of BiH or a prosecutor of the Prosecutor's Office of BiH, appointed persons in institutions at the level of BiH. Witness: such a judge sits on the management board of a mountaineering association that gets no budget money. Čl. 11 st. 2 lets a public office-holder hold an executive office in it; čl. 82 st. 4 forbids a judge to be a member of the management board of 'drugih pravnih lica', and an association is a legal person. Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: same order and rank; the law on conflict of interest is later (18/24 against 63/23), the Council law is the special one for judges. The conditions also cross (the ban covers all legal persons and the judges of all courts), so on the bare conditions lex posterior may point to the later law; the certify session has to settle that. Doubts: (1) čl. 11 st. 2 is an exception from st. 1 ('Izuzetno od stava (1)') and may lift only the ban of its own act; (2) 'izvršna funkcija' may be an office other than membership of the board; (3) the 'preduzeća ili drugih pravnih lica' of čl. 82 may be read as business entities only. A professional association of judges is not used as witness, since čl. 83 st. 2 tač. d lets a judge work in its bodies. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+  "found_in": "MH-1780",
+  "found_at": "2026-12-26"
+}

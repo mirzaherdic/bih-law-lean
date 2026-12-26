@@ -1436,6 +1436,117 @@
       "known": []
     },
     {
+      "id": "bih-zssi-15",
+      "title": "State law on conflict of interest čl. 15 st. 2 and 4: what a public office-holder may do with a gift, by its value",
+      "module": "BihLaw.Discovery.BihZssi15",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 14 tač. a",
+          "status": "unsupported",
+          "why": "a ban by the purpose of the gift ('radi obavljanja javne funkcije'), an open term; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-zssi-35",
+      "title": "State law on conflict of interest čl. 35 st. 3 and 5: fine for a public office-holder's breach, by the provision breached",
+      "module": "BihLaw.Discovery.BihZssi35",
+      "rules": 2,
+      "features": [
+        {
+          "field": "breached",
+          "kind": "enum",
+          "values": [
+            "cl8",
+            "cl9",
+            "cl15",
+            "cl16",
+            "cl10"
+          ],
+          "article": "čl. 35 st. 3"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 35 st. 11",
+          "status": "unsupported",
+          "why": "a ceiling for one who goes on with the breach after a sanction, not a fine fixed by the provision breached; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 35 st. 3",
+                "čl. 35 st. 5"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "breached": "cl9"
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "breached": "cl8"
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "breached": "cl10"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3157",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-ztp-38",
       "title": "State Zakon o zaštiti tajnih podataka čl. 38 and 43: the kind of security check by level of secrecy",
       "module": "BihLaw.Discovery.BihZtp38",
@@ -1511,6 +1622,203 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-zus-19",
+      "title": "State law on administrative disputes čl. 19 st. 2, 4 and 5: time limit for the action, by the act challenged",
+      "module": "BihLaw.Discovery.BihZus19",
+      "rules": 4,
+      "features": [
+        {
+          "field": "act",
+          "kind": "enum",
+          "values": [
+            "alien",
+            "asylumRefused",
+            "asylumOther",
+            "other"
+          ],
+          "article": "čl. 19 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 19 st. 2",
+          "exception": "čl. 19 st. 4",
+          "when": {
+            "act": "alien"
+          },
+          "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+        },
+        {
+          "rule": "čl. 19 st. 2",
+          "exception": "čl. 19 st. 5",
+          "when": {
+            "act": "asylumOther"
+          },
+          "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+        },
+        {
+          "rule": "čl. 19 st. 2",
+          "exception": "čl. 19 st. 5",
+          "when": {
+            "act": "asylumRefused"
+          },
+          "reading": "st. 4 and 5 open with 'Izuzetno od stava 1.', a wrong number for st. 2, the only paragraph with a time limit; each sets its own limit for its acts and is the exception"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 21 st. 1",
+          "status": "unsupported",
+          "why": "silence of the institution: no act and no time limit for the action; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 19 st. 2",
+                "čl. 19 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "act": "alien"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 19 st. 4",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "act": "asylumRefused"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 2",
+                "čl. 19 st. 5 clause 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "act": "asylumRefused"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 19 st. 5 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "act": "alien"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 2",
+                "čl. 19 st. 5 clause 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "act": "asylumOther"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 19 st. 5 clause 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "act": "alien"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 19 st. 2",
+            "čl. 19 st. 4"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "act": "alien"
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 19 st. 2",
+            "čl. 19 st. 5 clause 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "act": "asylumRefused"
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 19 st. 2",
+            "čl. 19 st. 5 clause 1"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "act": "asylumOther"
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
       "known": []
     },
     {

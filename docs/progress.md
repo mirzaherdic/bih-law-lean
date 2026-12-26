@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1780 · State laws on administrative disputes and on conflict of interest searched, within themselves and with the law and the rules of procedure (čl. 32i–32z) of the High Judicial and Prosecutorial Council: 9 candidates (BIH-3156 to 3164), 3 discovery schedules; certify MH-2178, MH-2179
 - 2026-12-26 · MH-1786 · Cross-check of BIH-2022: certified (injury report due in seven days, the inspector's opinion it must contain given later), on the reading that a report without the opinion is not the report of čl. 62
 - 2026-12-26 · MH-1785 · Cross-check of BIH-2015, BIH-2016, BIH-2017, BIH-2020 (FBiH rulebooks on safety at work against the law): all four certified. Filed the ingest of the FBiH law on the federal ministries.
 - 2026-12-26 · MH-1784 · BIH-2369, 2372, 2373, 2374 proved once (state law on the Judicial Council against the constitutions of RS, FBiH and ZZH and the Statute of Brčko); BIH-2375 rejected

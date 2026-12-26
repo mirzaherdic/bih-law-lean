@@ -1,0 +1,374 @@
+{
+ "issue": "MH-1780",
+ "kind": "sweep",
+ "title": "State laws on administrative disputes and on conflict of interest within themselves and against the law on the High Judicial and Prosecutorial Council, with čl. 32i to 32z of the Council's rules of procedure",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+   "fingerprint": "a8b4f47629ef47769921aebd0538c711065e5a2e349f44bba7221e543c8ad1f0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+   "fingerprint": "9d37f745c656debdf05f91f7b90b8ea288af615ec21121b3efc17cb7fa976add",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine",
+   "fingerprint": "8800fbb3da862823e41392c8349a4123f3ca226dee94b32b3802ea5dbbd39078",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+   "fingerprint": "cd1349dadccdb25ec6c50aca76a936311f237b7ee00ca6f2e930da5692e7f0f5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "ZV čl. 3–10a, 14, 17, 44, 45, 56–61b, 79, 80, 82–86k, 93–95",
+     "PV čl. 32i–32z"
+    ],
+    "note": "Both laws read whole within themselves; the named articles of the Council law and čl. 32i to 32z of the rules of procedure read against them and each other. Settled and dropped pairs with reasons in the leads file. ZV within itself was searched in MH-1437.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "findings": [
+     "BIH-3156",
+     "BIH-3157",
+     "BIH-3158",
+     "BIH-3159",
+     "BIH-3160",
+     "BIH-3161",
+     "BIH-3162",
+     "BIH-3163",
+     "BIH-3164"
+    ],
+    "related": [
+     "BIH-2404"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZSSI čl. 35 st. 3, 5"
+    ],
+    "note": "Fine by the provision breached: st. 3 and st. 5 give two fines to a breach of čl. 9 st. 2, 15 st. 4 and 16 st. 1.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-zssi-35.json",
+     "BihLaw/Discovery/BihZssi35.lean"
+    ],
+    "acts": [
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zssi-35"
+    ],
+    "findings": [
+     "BIH-3157"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 19 st. 2, 4, 5"
+    ],
+    "note": "Time limit for the action by the act challenged: with the exceptions of st. 4 and 5 every act has one limit and none is left out.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-zus-19.json",
+     "BihLaw/Discovery/BihZus19.lean"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zus-19"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZSSI čl. 4–14, 35 st. 1, 2, 7–11",
+     "ZUS čl. 2, 8–11, 25",
+     "PV čl. 32s–32u"
+    ],
+    "note": "Lists joined with open terms (interest, close connection, consequence of the breach, minimal conflict): no fixed values to compare. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZSSI čl. 15 st. 2, 4"
+    ],
+    "note": "What may be done with a gift by its value: no overlap and no gap at 300 KM.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-zssi-15.json",
+     "BihLaw/Discovery/BihZssi15.lean"
+    ],
+    "acts": [
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zssi-15"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZSSI čl. 7, 11 st. 1, 35 st. 4–6, 10, 11",
+     "ZUS čl. 21, 28 st. 2, 43, 50, 55, 62, 64, 80",
+     "ZV čl. 6a st. 10, 11, 44 st. 5, 60 st. 8, 61a st. 7",
+     "PV čl. 32l–32o, 32z"
+    ],
+    "note": "Time limits counted from different events, fines by different breaches, amounts for different things, and limits of two acts: not one measure sorted by several rules of one act. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "PV čl. 32i–32z"
+    ],
+    "note": "Every condition read. ZUS čl. 11 tač. 4 joins two conditions with 'i' that can hold together; the fines of ZSSI čl. 35 st. 3 for čl. 15 st. 5 and of st. 4 for čl. 17 st. 4 have no office-holder to hit, but can meet other persons; ZUS čl. 85 st. 4 is spent in time.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "PV čl. 32i–32z"
+    ],
+    "note": "Every duty read with what starts its time limit. Gifts added up over a year (ZSSI čl. 15 st. 3, 4), the engagement of a relative (čl. 12) and the new act in 15 days (ZUS čl. 62) are hard, not impossible; reasons in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "PV čl. 32i–32z"
+    ],
+    "note": "The tool lists three circles, each a term described with its own words (ZUS čl. 8 st. 2, ZSSI čl. 4 tač. m, n): harmless, the words that follow fix the meaning. No term is defined twice in one act; 'srodnici' (PV čl. 32s st. 2) and 'bliski srodnik' (ZSSI čl. 4 tač. c) belong to two acts.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-upravnim-sporovima-bosne-i-hercegovine corpus/state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine corpus/state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine corpus/state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1, 6–10, 21, 25, 67",
+     "ZSSI čl. 1, 5–17, 31, 35",
+     "PV čl. 32i–32z"
+    ],
+    "note": "The domains of ZUS čl. 1 and ZSSI čl. 1 read against their chapters: an action outside čl. 8 is rejected (čl. 25), what ZUS leaves out goes to civil procedure (čl. 60a) and what ZSSI leaves out to the procedure law (čl. 33); a breach without a fine gets a warning (čl. 35 st. 2).",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine",
+     "state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine",
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The rest of the rules of procedure is the subject of an open search issue.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "issue": "MH-1805"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "ZV čl. 3–10a, 14, 17, 44, 45, 56–61b, 79, 80, 82–86k, 93–95",
+     "PV čl. 32i–32z"
+    ],
+    "note": "Dates from meta.json and the amending acts: ZUS 2002, čl. 19 st. 2 changed by 88/07; ZV čl. 6a, 10a, 44, 61a, 82–86k of 63/23, čl. 86–86e applied from 28. 2. 2025; ZSSI applied six months after entry into force in March 2024; PV čl. 32k–32o, 32r–32t of 27/24. The norms of every candidate govern together today; the later special rules on court review settle their pairs with ZUS.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUS čl. 1–86, 60a",
+     "ZSSI čl. 1–41",
+     "ZV čl. 3–10a, 14, 17, 44, 45, 56–61b, 79, 80, 82–86k, 93–95",
+     "PV čl. 32i–32z"
+    ],
+    "note": "No quotas or shares of one whole. The composition of the Commission (ZSSI čl. 18 st. 4: seven members, equal representation of three peoples and one of the others) can be met: two of each and one.",
+    "evidence": [
+     "documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md"
+    ]
+   }
+  ]
+ }
+}

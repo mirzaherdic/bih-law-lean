@@ -360,7 +360,7 @@ def endpoint(before: str) -> str | None:
         w = stripped
     pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|(^|\s)i više od$"),
             ("le", r"jednaka ili manja od$|jednak ili manji od$"),
-            ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$|(^|\s)preko$"),  # MH-508: 'preko X' is above X
+            ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$|(^|\s)(preko|iznad)$"),  # MH-508: 'preko X' is above X; MH-1780: so is 'iznad X'
             ("lt", r"(manja|manje|manjem|manji|niža|ispod)( od)?$"),
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$")]

@@ -543,6 +543,18 @@ class Mh221(unittest.TestCase):
         self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
 
 
+class Mh1780(unittest.TestCase):
+    """MH-1780: 'iznad' before a KM amount is above it, as it already was for counted units; with a negative control."""
+
+    def test_iznad_km(self):
+        self.assertEqual(run.endpoint("Poklon vrijednosti iznad "), "gt")
+        self.assertEqual(run.endpoint("Poklon u vrijednosti do "), "le")
+        self.assertEqual(run.validate(schedule("bih-zssi-15")), [])
+        t = copy.deepcopy(schedule("bih-zssi-15"))
+        rule(t, "čl. 15 st. 4")["when"] = [["ge", "value", 300]]  # the words say 'iznad' (gt)
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+
 class Mh714(unittest.TestCase):
     """MH-714: mass and volume counted in their own units (kg, tona, litra), items numbered '1.' and their lettered
     sub-items ('čl. 10 tač. 1 c'), and the upper end of a range 'od 50 - 100 t'; each with a negative control."""

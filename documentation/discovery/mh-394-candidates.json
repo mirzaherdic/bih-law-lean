@@ -1340,6 +1340,65 @@
       }
     },
     {
+      "schedule": "bih-zssi-35",
+      "pair": [
+        "čl. 35 st. 3",
+        "čl. 35 st. 5"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "breached": "cl9"
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZssi35",
+        "theorem": "BihLaw.Discovery.BihZssi35.genuine_c35_3_c35_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3157",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State law on conflict of interest čl. 35 st. 3 and 5: čl. 35 st. 3 and čl. 35 st. 5 both apply at  (breached = cl9)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 18/24",
+            "article": "čl. 35 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=",
+            "quote": "Novčanu kaznu u iznosu od 1.000 KM Komisija izriče za povredu odredbi iz člana 8. stav (1), člana 9. stav (2), člana 15. st. (4), (5) i (7) i člana 16. st. (1), (4) i (5) ovog zakona."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o sprečavanju sukoba interesa u institucijama na nivou Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 18/24",
+            "article": "čl. 35 st. 5",
+            "url": "https://www.sluzbenilist.ba/page/akt/3fEplgztz5k76kjn45hVDUNs=",
+            "quote": "Novčanu kaznu u iznosu od 5.000 KM do 15.000 KM Komisija izriče nosiocu javne funkcije za povredu odredbi iz čl. 6, 7, 9, 10, 11, 12, 13, 14, 15. i 16. ovog zakona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zssi-35: at  (breached = cl9) both čl. 35 st. 3 and čl. 35 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A breach of čl. 9 st. 2 is a breach of čl. 9: st. 5 names whole articles. Whether st. 3, which names paragraphs, is the special rule for them is not decided here (the finding's explanation). The amounts exclude each other: 1.000 KM lies below the range of st. 5. Not modelled: čl. 35 st. 11 (a ceiling for one who goes on with the breach after a sanction, not a fine fixed by the provision breached; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-kup-22",
       "pair": [
         "čl. 22 st. 1 tač. e",

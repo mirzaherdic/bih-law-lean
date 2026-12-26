@@ -73,7 +73,7 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
 - **Unnamed bodies.** Many sentences are passive ('objavljuje se', 'dostavlja se'): the addressee says '(not named)'. Points tables (čl. 54a–54e, 59a) have one norm per item, `points`, `points_max` or `points_min`.
 - **Versions.** Čl. 32k to 32o and 32r to 32t stand in the wording of 27/24 (in force about 27. 4. 2024), čl. 32v and 32z in that of 68/21. The čl. 32o of 35/21 was another article.
 - **Norms**: every paragraph and list item. Addressees as in the law on the Council (MH-1431), and `special commission for the removal of a member of the Council (Komisija)`.
-- **Leads, not findings** (read at extraction, not searched; MH-1780 takes them):
+- **Leads in čl. 32i–32z**, weighed in MH-1780 (BIH-3161 to 3163; `documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md`):
   - čl. 32i st. 1 tač. c gives members the right to abstain, within the limits of 'čl. 14 stav (4)' of the law; čl. 14 of the law has three paragraphs and st. 3 forbids abstaining;
   - čl. 32j st. 5 cites 'stava (1) tačka d)', the duties are in st. 2 (LINT-00254); čl. 32l st. 2 says 'izuzeće' for 'razrješenje'; čl. 32o st. 7 publishes the decisions of st. 4 and 5, not the
     one of st. 6 that changes a suspension;

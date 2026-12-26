@@ -69,7 +69,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
-  it, is read as the amount; 'preko X' is above X, MH-508; 'ne prelazi iznos od X' is at most X, MH-683; whole amounts without decimals, 'preko 30.000 KM', MH-531;
+  it, is read as the amount; 'preko X' is above X, MH-508, and 'iznad X', MH-1780; 'ne prelazi iznos od X' is at most X, MH-683; whole amounts without decimals, 'preko 30.000 KM', MH-531;
   the currency written out, '800 konvertibilnih maraka', MH-538). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
   'član', 'lice' for lice/osoba, 'učenik', 'student' (also 'studenata', MH-221), 'glas', …) or a date as days from an epoch written in the unit ('dan od
