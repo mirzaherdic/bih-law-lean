@@ -249,11 +249,14 @@ ACTS = [
                        # section titles as the gazette numbers them
                        ("4. Nepriznavanje strane odluke o otvaranju stečajnog postupka", "5. Nepriznavanje strane odluke o otvaranju stečajnog postupka"),
                        ("5. Strana prinudna poravnanja i drugi stečajni postupci", "6. Strana prinudna poravnanja i drugi stečajni postupci")],
-        # titles the .doc breaks over two lines
+        # titles and one sentence (čl. 58 st. 7) the .doc breaks over two lines
         "join_lines": ["3. Dejstva potvrđenog stečajnog plana i nadzor nad", "3.1. Priznanje strane odluke nakon otvaranja stečajnog postupka",
                        "3.2. Priznanje strane odluke bez posljedice otvaranja stečajnog", "3.3. Priznanje strane odluke sa posljedicom otvaranja",
                        "4. Otvaranje posebnog stečajnog postupka u Republici Srpskoj kao posljedica",
-                       "Prijedlog za priznanje strane odluke"], "text_fixes": GAZETTE_16_16,
+                       "Prijedlog za priznanje strane odluke", "Trajni obligacioni odnosi za vrijeme prethodnog postupka,",
+                       "dužan je da dostavi izvještaj stečajnom",
+                       "Sud obavezno dostavlja APIF-u, osim rješenja iz stava 1. ovog člana, i",
+                       "Međunarodna nadležnost prema poslovnoj jedinici,"], "text_fixes": GAZETTE_16_16,
         "gazette_pages": {
             "16/16": {"url": "https://web.archive.org/web/20250620071446id_/https://www.rgurs.org/uploads/laws/66_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D1%81%D1%82%D0%B5%D1%87%D0%B0%D1%98%D1%83.pdf",
                       "file": "16-16.pdf",
