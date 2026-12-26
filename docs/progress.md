@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1782 · Cross-check: BIH-2012 and 2013 certified (48 months to pass the safety examination vs the FBiH law on safety at work); BIH-2014 left a candidate (whether the examination is a protective measure of the employer is open)
 - 2026-12-26 · MH-1781 · Cross-check of BIH-2009, BIH-2010, BIH-2011 (FBiH rulebook 34/21 on safety work vs the law on safety at work): all three certified, BIH-2009 and BIH-2010 on an open term
 - 2026-12-26 · MH-1777 · Cross-check of BIH-1997 (council's vs mayor's consent to borrowing), BIH-1999 (notice 30 days before the due date) and BIH-2005 (risk premium at exactly 10 or 15 years): all three certified
 - 2026-12-26 · MH-1774 · RS rulebooks 86/14 on evidence for naturalisation and on citizenship records searched within themselves and against the RS law, the state law and the three state rulebooks 7/14: 11 candidates (BIH-3145 to BIH-3155), all from the evidence rulebook; the records rulebook gave none
