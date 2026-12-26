@@ -52,6 +52,9 @@ and every rule in the modules applies as written. Read them in full before start
 | Plan (only an issue the owner filed; the old plan is closed) | `docs/roadmap.md` |
 | Bootstrap / tooling / anything else | the modules of what you change (`docs/method.md`, "Modules"); do what the issue says, in the smallest change |
 
+Before giving a helper several fixed proofs or a long list of fields, ask which model it gets: `documentation/routing/README.md`,
+"Helpers" (MH-2329). Repository maintenance is always done on Opus.
+
 If the issue turns out much bigger than one session, finish a coherent part, file the rest
 as a new issue if it is in Tier 1 (step 4; else park it) and say so in the report.
 

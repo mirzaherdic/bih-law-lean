@@ -1,0 +1,16 @@
+{
+ "models": {"opus": "claude-opus-5-6", "sonnet": "claude-sonnet-5-6", "haiku": "claude-haiku-5-5"},
+ "tasks": {
+  "maintenance": {"scope": "session", "first": "opus", "escalate": []},
+  "certification": {"scope": "session", "first": "opus", "escalate": []},
+  "discovery": {"scope": "session", "first": "opus", "escalate": []},
+  "norm_extraction": {"scope": "session", "first": "sonnet", "escalate": ["opus"]},
+  "mixed": {"scope": "session", "first": "opus", "escalate": []},
+  "unrecognized": {"scope": "session", "first": "opus", "escalate": []},
+  "field_extraction": {"scope": "helper", "first": "haiku", "escalate": ["sonnet", "opus"]},
+  "norm_fields": {"scope": "helper", "first": "sonnet", "escalate": ["opus"]},
+  "second_opinion": {"scope": "helper", "first": "sonnet", "escalate": []},
+  "proof_fixed": {"scope": "helper", "first": "sonnet", "tries": 2, "escalate": ["opus"]},
+  "proof_compile_error": {"scope": "helper", "first": "sonnet", "escalate": ["opus"]}
+ }
+}
