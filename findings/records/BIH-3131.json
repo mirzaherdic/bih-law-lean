@@ -3,7 +3,7 @@
   "title": "Release of a citizen who has not fulfilled military obligations: allowed (Zakon o državljanstvu RS čl. 20) vs excluded (Zakon o državljanstvu BiH čl. 21 tač. e)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "da je ispunio svoje vojne obaveze"
     }
   ],
-  "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. The treaty on dual citizenship with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 7), still reckons with a military obligation. Read into the RS law, the condition would remove the clash (apart_if_read_in); not taken, as the list names its own conditions and the RS law nowhere says that it follows the state law's. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. The treaty on dual citizenship with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 7), still reckons with a military obligation. Read into the RS law, the condition would remove the clash (apart_if_read_in); not taken, as the list names its own conditions and the RS law nowhere says that it follows the state law's. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3131CrossCheck): a second, independent formalization proves the conflict (conflict_open) if the applicant is found not to have fulfilled his military obligations, on the same conditions. Differences: (1) the cross-check first took the unfulfilled obligation as a given fact (conflict); the first module is right that it is an open term, and conflict_open, added after the comparison, says so; (2) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (3) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27). Neither session could check whether anyone outside the forces has a military obligation today, as the laws on defence are not in the corpus. The BiH criminal code still punishes a member of the forces who leaves the country to avoid service (čl. 246o st. 4). Certified as a conflict under that condition, like its twin BIH-2327.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3131",
-    "theorem": "BihLaw.Findings.Bih3131.conflict"
+    "theorem": "BihLaw.Findings.Bih3131.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3131CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3131CrossCheck.conflict_open",
+      "issue": "MH-2391"
+    }
   },
   "open_terms": [
     {

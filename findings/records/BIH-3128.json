@@ -3,7 +3,7 @@
   "title": "Release from citizenship at 16 after emancipation: allowed (Zakon o državljanstvu RS čl. 20 tač. a) vs only from 18 (Zakon o državljanstvu BiH čl. 21 tač. a)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "da ima 18 godina"
     }
   ],
-  "explanation": "A girl of 17 from Bijeljina, married and emancipated, has acquired Serbian citizenship and asks for release. The RS law allows it; the state law lists 18 years among the conditions of release and has a decision that does not meet čl. 21 sent back (čl. 32 st. 2). Loss of the citizenship of Republika Srpska ends that of BiH (čl. 2 st. 2; state law čl. 27). Under the state law a minor is released only together with a parent (čl. 22). The FBiH law keeps 18 (čl. 20 tač. a), and the RS law itself keeps it for renunciation (čl. 23 st. 1). Doubts: (1) release may be granted, not must; the clash is between what the one law allows and the other excludes; (2) the age may be read as standing for legal capacity, but the state law names the age. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 (conflict): a girl of 17 emancipated by a marriage the court allowed (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3 and 4). Read with the state age as standing for full legal capacity, nothing would collide (apart_if_capacity); not taken, as the state law names a number of years and no capacity. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A girl of 17 from Bijeljina, married and emancipated, has acquired Serbian citizenship and asks for release. The RS law allows it; the state law lists 18 years among the conditions of release and has a decision that does not meet čl. 21 sent back (čl. 32 st. 2). Loss of the citizenship of Republika Srpska ends that of BiH (čl. 2 st. 2; state law čl. 27). Under the state law a minor is released only together with a parent (čl. 22). The FBiH law keeps 18 (čl. 20 tač. a), and the RS law itself keeps it for renunciation (čl. 23 st. 1). Doubts: (1) release may be granted, not must; the clash is between what the one law allows and the other excludes; (2) the age may be read as standing for legal capacity, but the state law names the age. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 (conflict): a girl of 17 emancipated by a marriage the court allowed (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3 and 4). Read with the state age as standing for full legal capacity, nothing would collide (apart_if_capacity); not taken, as the state law names a number of years and no capacity. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3128CrossCheck): a second, independent formalization proves the conflict on the same conditions and the same reading, that the state law's 18 years are an age and not a stand-in for legal capacity. Differences: (1) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (2) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27); (3) it writes out the single debts and criminal conditions of both laws, which the first module takes together as met; the witnesses have none against them. None removes the conflict.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3128",
-    "theorem": "BihLaw.Findings.Bih3128.conflict"
+    "theorem": "BihLaw.Findings.Bih3128.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3128CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3128CrossCheck.conflict",
+      "issue": "MH-2391"
+    }
   }
 }

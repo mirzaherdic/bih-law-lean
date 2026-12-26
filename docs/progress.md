@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2391 · Cross-check of BIH-3128 to BIH-3132 (release from citizenship, RS law against the BiH law): all five certified, BIH-3131 on an open term
 - 2026-12-26 · MH-2393 · Cross-check: BIH-3136 and BIH-3137 certified (day citizenship ends when the address is unknown); BIH-3135 and BIH-3138 stay candidates, each on a reading the state law leaves open
 - 2026-12-26 · MH-2394 · Cross-check: BIH-3139 (naturalisation of foreigners living in Brčko), BIH-3140 (who decides on renunciation, withdrawal and agreements) and BIH-3141 (60 days against two months), RS citizenship law against the state law: all three certified.
 - 2026-12-26 · MH-2387 · Cross-check of the RS citizenship law against the state law: BIH-3115 (naturalisation at 16), 3116 (years of residence outside Republika Srpska), 3117 (expulsion no longer in force) and 3118 (sentence passed outside Republika Srpska) certified; example of BIH-3118 corrected

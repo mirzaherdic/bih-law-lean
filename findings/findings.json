@@ -165619,7 +165619,7 @@
     "title": "Release from citizenship at 16 after emancipation: allowed (Zakon o državljanstvu RS čl. 20 tač. a) vs only from 18 (Zakon o državljanstvu BiH čl. 21 tač. a)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -165641,12 +165641,17 @@
         "quote": "da ima 18 godina"
       }
     ],
-    "explanation": "A girl of 17 from Bijeljina, married and emancipated, has acquired Serbian citizenship and asks for release. The RS law allows it; the state law lists 18 years among the conditions of release and has a decision that does not meet čl. 21 sent back (čl. 32 st. 2). Loss of the citizenship of Republika Srpska ends that of BiH (čl. 2 st. 2; state law čl. 27). Under the state law a minor is released only together with a parent (čl. 22). The FBiH law keeps 18 (čl. 20 tač. a), and the RS law itself keeps it for renunciation (čl. 23 st. 1). Doubts: (1) release may be granted, not must; the clash is between what the one law allows and the other excludes; (2) the age may be read as standing for legal capacity, but the state law names the age. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 (conflict): a girl of 17 emancipated by a marriage the court allowed (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3 and 4). Read with the state age as standing for full legal capacity, nothing would collide (apart_if_capacity); not taken, as the state law names a number of years and no capacity. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A girl of 17 from Bijeljina, married and emancipated, has acquired Serbian citizenship and asks for release. The RS law allows it; the state law lists 18 years among the conditions of release and has a decision that does not meet čl. 21 sent back (čl. 32 st. 2). Loss of the citizenship of Republika Srpska ends that of BiH (čl. 2 st. 2; state law čl. 27). Under the state law a minor is released only together with a parent (čl. 22). The FBiH law keeps 18 (čl. 20 tač. a), and the RS law itself keeps it for renunciation (čl. 23 st. 1). Doubts: (1) release may be granted, not must; the clash is between what the one law allows and the other excludes; (2) the age may be read as standing for legal capacity, but the state law names the age. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 (conflict): a girl of 17 emancipated by a marriage the court allowed (RS Porodični zakon čl. 35 st. 2, čl. 94 st. 3 and 4). Read with the state age as standing for full legal capacity, nothing would collide (apart_if_capacity); not taken, as the state law names a number of years and no capacity. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3128CrossCheck): a second, independent formalization proves the conflict on the same conditions and the same reading, that the state law's 18 years are an age and not a stand-in for legal capacity. Differences: (1) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (2) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27); (3) it writes out the single debts and criminal conditions of both laws, which the first module takes together as met; the witnesses have none against them. None removes the conflict.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3128",
-      "theorem": "BihLaw.Findings.Bih3128.conflict"
+      "theorem": "BihLaw.Findings.Bih3128.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3128CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3128CrossCheck.conflict",
+        "issue": "MH-2391"
+      }
     }
   },
   {
@@ -165654,7 +165659,7 @@
     "title": "Release of a citizen with unsettled employment or family obligations: excluded (Zakon o državljanstvu RS čl. 20 tač. v, g) vs not among the conditions unless a final decision sets the debt (Zakon o državljanstvu BiH čl. 21 tač. c)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -165694,12 +165699,17 @@
         "quote": "da je izmirio sve nužne doprinose, poreze ili druge zakonske obaveze plaćanja utvrđene pravosnažnim odlukama nadležnih organa"
       }
     ],
-    "explanation": "A man in Banja Luka has acquired German citizenship. His former wife claims a share of their property and his former employer damages; no court has decided either. The state law asks for release only that he has paid contributions, taxes and other legal payment obligations set by final decisions, so he meets it. The RS law asks him to prove that he has settled the obligations of employment and those of marriage and parenthood, and does not ask for a final decision there, while its tač. b asks for an enforceable instrument for the others; the ministry must refuse. He cannot renounce, as he lives in BiH. Doubts: (1) 'može biti odobren' gives no right to release, and the entity may be thought free to add grounds of refusal; but the state law has a closed list of conditions, and the entity law closes what it leaves open; (2) an obligation may be thought to exist only once a decision sets it, which removes the clash, but then tač. v and g add little to tač. b. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for a debt of parenthood (conflict, maintenance no court has yet set, which a parent owes by law: RS Porodični zakon čl. 91, 99 st. 5) and for one of employment alone (conflict_employment). Two readings would remove the clash, and neither is taken: tač. v and g as debts an enforceable decision has set (apart_if_final_decision), since tač. b of the same article asks for an instrument and they do not; and the state list as the least that must be met, to which an entity may add (apart_if_minimum), since the state law names the conditions and leaves the entity only the decision in the single case. The second doubt touches BIH-3132 and 2328 too. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A man in Banja Luka has acquired German citizenship. His former wife claims a share of their property and his former employer damages; no court has decided either. The state law asks for release only that he has paid contributions, taxes and other legal payment obligations set by final decisions, so he meets it. The RS law asks him to prove that he has settled the obligations of employment and those of marriage and parenthood, and does not ask for a final decision there, while its tač. b asks for an enforceable instrument for the others; the ministry must refuse. He cannot renounce, as he lives in BiH. Doubts: (1) 'može biti odobren' gives no right to release, and the entity may be thought free to add grounds of refusal; but the state law has a closed list of conditions, and the entity law closes what it leaves open; (2) an obligation may be thought to exist only once a decision sets it, which removes the clash, but then tač. v and g add little to tač. b. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for a debt of parenthood (conflict, maintenance no court has yet set, which a parent owes by law: RS Porodični zakon čl. 91, 99 st. 5) and for one of employment alone (conflict_employment). Two readings would remove the clash, and neither is taken: tač. v and g as debts an enforceable decision has set (apart_if_final_decision), since tač. b of the same article asks for an instrument and they do not; and the state list as the least that must be met, to which an entity may add (apart_if_minimum), since the state law names the conditions and leaves the entity only the decision in the single case. The second doubt touches BIH-3132 and 2328 too. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3129CrossCheck): a second, independent formalization proves the conflict for an employment debt (conflict) and for a family debt (conflict_family), on the same two readings: tač. v and g reach obligations nobody has ruled on, and the state law's list leaves the entity no room for further conditions. Differences: (1) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (2) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27); (3) the first module has the state law ask that every enforceable debt be paid, the cross-check that debts set by a final decision and all contributions and taxes be paid, decided or not, since 'utvrđene pravosnažnim odlukama' may belong to the last kind of debt only; both ask at least what the text does, and the witnesses owe none of these. For unpaid social insurance contributions the clash is therefore not claimed. None removes the conflict.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3129",
-      "theorem": "BihLaw.Findings.Bih3129.conflict"
+      "theorem": "BihLaw.Findings.Bih3129.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3129CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3129CrossCheck.conflict",
+        "issue": "MH-2391"
+      }
     }
   },
   {
@@ -165707,7 +165717,7 @@
     "title": "Release of a citizen prosecuted or sentenced outside Republika Srpska: allowed (Zakon o državljanstvu RS čl. 20 tač. d) vs excluded by any proceedings prosecuted ex officio (Zakon o državljanstvu BiH čl. 21 tač. b)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -165729,12 +165739,17 @@
         "quote": "da se protiv njega ne vodi krivični postupak zbog učinjenog krivičnog djela koje se goni po službenoj dužnosti"
       }
     ],
-    "explanation": "A citizen of Republika Srpska living in Banja Luka is on trial in Sarajevo for robbery, or before the Court of BiH for smuggling of persons. He has acquired Serbian citizenship and asks for release. The RS law counts only proceedings in Republika Srpska under its own criminal code, so he meets its conditions and may be released. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for one sentenced to prison in the Federation who has not served the sentence. Twin of BIH-2326 (FBiH law), but wider: the FBiH law at least counts the code of BiH. Doubts: (1) release may be granted, not must, so the ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for a trial for robbery in Sarajevo (Krivični zakon FBiH čl. 289), on either reading of 'ili' in the state law's tač. b (conflict_either), and for a prison sentence passed in the Federation and not begun, if both parts of tač. b are demanded (conflict_sentenced). The RS words 'u Republici Srpskoj' tie the proceedings to its territory, so it does not matter that the RS code reaches its citizens for acts done elsewhere (Krivični zakonik RS čl. 12); the two readings needed for the twin do not arise here. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A citizen of Republika Srpska living in Banja Luka is on trial in Sarajevo for robbery, or before the Court of BiH for smuggling of persons. He has acquired Serbian citizenship and asks for release. The RS law counts only proceedings in Republika Srpska under its own criminal code, so he meets its conditions and may be released. The state law excludes him: proceedings for an offence prosecuted ex officio are pending. The same holds for one sentenced to prison in the Federation who has not served the sentence. Twin of BIH-2326 (FBiH law), but wider: the FBiH law at least counts the code of BiH. Doubts: (1) release may be granted, not must, so the ministry can refuse; the clash is between what the one law allows and the other forbids; (2) the Ministry of Civil Affairs may send the decision back (state law čl. 32 st. 2), a remedy which does not make the two agree. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for a trial for robbery in Sarajevo (Krivični zakon FBiH čl. 289), on either reading of 'ili' in the state law's tač. b (conflict_either), and for a prison sentence passed in the Federation and not begun, if both parts of tač. b are demanded (conflict_sentenced). The RS words 'u Republici Srpskoj' tie the proceedings to its territory, so it does not matter that the RS code reaches its citizens for acts done elsewhere (Krivični zakonik RS čl. 12); the two readings needed for the twin do not arise here. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3130CrossCheck): a second, independent formalization proves the conflict for proceedings outside Republika Srpska (conflict) and for a prison sentence passed there and not begun (conflict_sentence), on the same conditions. Differences: (1) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (2) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27); (3) the cross-check demands both parts of the state law's tač. b, no proceedings and a sentence being served or served; the first module also proves the clash on proceedings where 'ili' is an alternative (conflict_either), and the cross-check's witness on trial has no sentence, so it holds there too. The clash on sentences rests in both modules on demanding both parts. None removes the conflict.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3130",
-      "theorem": "BihLaw.Findings.Bih3130.conflict"
+      "theorem": "BihLaw.Findings.Bih3130.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3130CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3130CrossCheck.conflict",
+        "issue": "MH-2391"
+      }
     }
   },
   {
@@ -165742,7 +165757,7 @@
     "title": "Release of a citizen who has not fulfilled military obligations: allowed (Zakon o državljanstvu RS čl. 20) vs excluded (Zakon o državljanstvu BiH čl. 21 tač. e)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -165764,12 +165779,17 @@
         "quote": "da je ispunio svoje vojne obaveze"
       }
     ],
-    "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. The treaty on dual citizenship with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 7), still reckons with a military obligation. Read into the RS law, the condition would remove the clash (apart_if_read_in); not taken, as the list names its own conditions and the RS law nowhere says that it follows the state law's. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. The treaty on dual citizenship with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 7), still reckons with a military obligation. Read into the RS law, the condition would remove the clash (apart_if_read_in); not taken, as the list names its own conditions and the RS law nowhere says that it follows the state law's. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3131CrossCheck): a second, independent formalization proves the conflict (conflict_open) if the applicant is found not to have fulfilled his military obligations, on the same conditions. Differences: (1) the cross-check first took the unfulfilled obligation as a given fact (conflict); the first module is right that it is an open term, and conflict_open, added after the comparison, says so; (2) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (3) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27). Neither session could check whether anyone outside the forces has a military obligation today, as the laws on defence are not in the corpus. The BiH criminal code still punishes a member of the forces who leaves the country to avoid service (čl. 246o st. 4). Certified as a conflict under that condition, like its twin BIH-2327.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3131",
-      "theorem": "BihLaw.Findings.Bih3131.conflict"
+      "theorem": "BihLaw.Findings.Bih3131.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3131CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3131CrossCheck.conflict_open",
+        "issue": "MH-2391"
+      }
     },
     "open_terms": [
       {
@@ -165785,7 +165805,7 @@
     "title": "Citizen of Republika Srpska living in the Federation or the Brčko Distrikt who has acquired a foreign citizenship: release only for residents of Republika Srpska (Zakon o državljanstvu RS čl. 20) vs for anyone living in BiH (Zakon o državljanstvu BiH čl. 21)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -165807,12 +165827,17 @@
         "quote": "Otpust iz državljanstva BiH može biti odobren na osnovu zahtjeva lica koje živi na teritoriji Bosne i Hercegovine"
       }
     ],
-    "explanation": "A citizen of Republika Srpska living in Brčko has acquired Serbian citizenship and asks for release. The state law allows release to whoever lives in BiH and has an entity decide (čl. 31 st. 2). The RS law allows it only to one who lives in Republika Srpska, so the ministry must refuse her. She cannot renounce either: that is for those who reside abroad (čl. 23 st. 1; state law čl. 19 st. 1). The Federation releases only its own citizens who live there (FBiH law čl. 20). Mirror of BIH-2328; for a child the same limit stands in čl. 22 st. 1 against state law čl. 22 st. 1. Doubts: (1) one living in the Federation could first take its citizenship (FBiH law čl. 27) and then ask for release there, which the state law does not require, and for one living in Brčko that way fails too; (2) 'može biti odobren' gives no right to release. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for Brčko (conflict) and the Federation (conflict_federation), on the reading that the RS law refuses the release of a citizen living elsewhere: release is one of its four ways for citizenship to end (čl. 19), čl. 20 opens it to residents of Republika Srpska, and čl. 31 st. 2, on where to file, knows no applicant from the rest of BiH. Unlike in the twin, no rulebook says that such a request is refused. Read as silent on other residents, the RS law would not collide (apart_if_silent); nor would it if the state list were only the least that must be met (apart_if_minimum, see BIH-3129). The person already has the other citizenship; with only a guarantee, the ban on statelessness comes in (BIH-3111). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A citizen of Republika Srpska living in Brčko has acquired Serbian citizenship and asks for release. The state law allows release to whoever lives in BiH and has an entity decide (čl. 31 st. 2). The RS law allows it only to one who lives in Republika Srpska, so the ministry must refuse her. She cannot renounce either: that is for those who reside abroad (čl. 23 st. 1; state law čl. 19 st. 1). The Federation releases only its own citizens who live there (FBiH law čl. 20). Mirror of BIH-2328; for a child the same limit stands in čl. 22 st. 1 against state law čl. 22 st. 1. Doubts: (1) one living in the Federation could first take its citizenship (FBiH law čl. 27) and then ask for release there, which the state law does not require, and for one living in Brčko that way fails too; (2) 'može biti odobren' gives no right to release. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 for Brčko (conflict) and the Federation (conflict_federation), on the reading that the RS law refuses the release of a citizen living elsewhere: release is one of its four ways for citizenship to end (čl. 19), čl. 20 opens it to residents of Republika Srpska, and čl. 31 st. 2, on where to file, knows no applicant from the rest of BiH. Unlike in the twin, no rulebook says that such a request is refused. Read as silent on other residents, the RS law would not collide (apart_if_silent); nor would it if the state list were only the least that must be met (apart_if_minimum, see BIH-3129). The person already has the other citizenship; with only a guarantee, the ban on statelessness comes in (BIH-3111). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2391, BihLaw.Findings.Bih3132CrossCheck): a second, independent formalization proves the conflict for the Federation (conflict) and for Brčko (conflict_brcko), on the same conditions and the same reading, that the RS law refuses whoever lives elsewhere: čl. 19 lists the ways citizenship ends and no other article gives release on one's own request. Differences: (1) the cross-check first left out the bar on statelessness (čl. 18 of the RS law, čl. 17 of the state law) and carries it since the comparison; it does not touch a person who has acquired the other citizenship; (2) it writes as conditions what the first module supposes in its situation: RS citizenship, the applicant's own request (a child on a parent's request falls under čl. 22 of both laws), and that the applicant does not acquire the citizenship of the Federation instead, in which case BiH citizenship goes on (RS law čl. 2 st. 2, state law čl. 27); (3) it writes out the single debts and criminal conditions, which the first module takes together as met. None removes the conflict.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3132",
-      "theorem": "BihLaw.Findings.Bih3132.conflict"
+      "theorem": "BihLaw.Findings.Bih3132.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3132CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3132CrossCheck.conflict",
+        "issue": "MH-2391"
+      }
     }
   },
   {
