@@ -52,7 +52,55 @@
       "quote": "Nijedan zastupnik neće biti pritvoren ili uhićen od strane bilo kojeg tijela federalne ili županijske vlasti bez odobrenja Skupštine."
     }
   ],
-  "explanation": "The twin of BIH-2286 (Zapadnohercegovački kanton) and BIH-1861 (both certified); čl. 25 st. 2 has the words of the former, whose model fits. Addressee: the police, the prosecutor and the court. Witness: a deputy suspected of a bribe outside the work of the Assembly is in hiding, the canton's police find the deputy, the Assembly has decided nothing. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest; the law on immunity sends criminal proceedings against members of cantonal legislatures to the ordinary law (čl. 5) and provides nothing on arrest. Priority: two legal orders and no clause of either yields. Doubts: as in BIH-2286, above all whether a cantonal constitution can bind federal bodies in criminal procedure. The amendments of 2021 (18/21) left čl. 25 as it was. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "explanation": "The twin of BIH-2286 (Zapadnohercegovački kanton) and BIH-1861 (both certified); čl. 25 st. 2 has the words of the former, whose model fits. Addressee: the police, the prosecutor and the court. Witness: a deputy suspected of a bribe outside the work of the Assembly is in hiding, the canton's police find the deputy, the Assembly has decided nothing. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest; the law on immunity sends criminal proceedings against members of cantonal legislatures to the ordinary law (čl. 5) and provides nothing on arrest. Priority: two legal orders and no clause of either yields. Doubts: as in BIH-2286, above all whether a cantonal constitution can bind federal bodies in criminal procedure. The amendments of 2021 (18/21) left čl. 25 as it was. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2264 (BihLaw.Findings.Bih3271.conflict) for the police and for the court that orders detention (conflict_detention), on the model of BIH-2286 and BIH-1861. As there: ZKP čl. 223 is not read as reaching an arrest (if it did, nothing would collide: no_collision_if_223_extends); čl. 8 of the law on immunity ends earlier bars to prosecution and to starting civil proceedings, not this approval, without which a deputy can still be investigated, indicted and tried at liberty (if it had ended the approval, nothing would collide: no_collision_if_repealed); and a law of the Federation cannot delete a provision of a canton's constitution. The finding is to be read for acts outside the office: for acts in office the law on immunity čl. 3 st. 1 itself excludes liability. A municipal body or one of the state is outside čl. 25 st. 2.",
   "found_in": "MH-2254",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "osnovi sumnje",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 153 st. 1",
+      "decided_by": "the police body, then the prosecutor (čl. 153 st. 5)",
+      "why": "whether the known facts point to the person is a judgment on the evidence of the case"
+    },
+    {
+      "term": "osnovana sumnja",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "čl. 21 m) calls it a higher degree of suspicion based on collected evidence; the degree is weighed in each case (needed for the court's detention only)"
+    },
+    {
+      "term": "samo ako se isti cilj ne može ostvariti drugom mjerom",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 145 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "whether a milder measure is enough depends on the case (needed for the court's detention only)"
+    },
+    {
+      "term": "druge okolnosti koje ukazuju na opasnost od bjekstva",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. a",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness, who is in hiding ('ako se krije')"
+    },
+    {
+      "term": "osnovana bojazan … ili ako naročite okolnosti ukazuju da će ometati krivični postupak",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. b",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    },
+    {
+      "term": "naročite okolnosti opravdavaju bojazan da će ponoviti krivično djelo",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. c",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    },
+    {
+      "term": "u vanrednim okolnostima … stvarnom prijetnjom narušavanja javnog reda",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. d",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3271",
+    "theorem": "BihLaw.Findings.Bih3271.conflict"
+  }
 }

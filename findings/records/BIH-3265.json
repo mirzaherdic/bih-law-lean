@@ -34,7 +34,19 @@
       "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
     }
   ],
-  "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act in the performance of the office. Priority: different legal orders. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act in the performance of the office. Priority: different legal orders. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2264 (BihLaw.Findings.Bih3265.conflict), on the model of BIH-2374, for an act in office that is neither opinion nor decision, on well-founded suspicion, and for a decision in office (conflict_decision). DECIDED ALIKE WITH BIH-2374 AND BIH-2373, whose cross-check (MH-2183) left them candidates on readings the text leaves open. THE READING IT RESTS ON is doubt (2): an investigation is taken to be part of 'krivično gonjenje'. For it: ZKP čl. 223 treats opening or continuing an investigation as a step of the prosecution, and čl. 231 st. 3 rules an investigation out where prosecution is excluded. Against it: čl. 87 itself forbids prosecution in st. 1 and lets the investigation go on in st. 2; read so, only charges are barred and nothing collides (no_collision_if_from_indictment). On doubt (1): if 'u skladu sa zakonom' takes in ZKP čl. 231 st. 3, the immunity itself makes the investigation unlawful and nothing collides (no_collision_if_immunity_makes_unlawful). Because these readings are real alternatives, a cross-check that proves the conflict on the first only does not by itself make the finding certain. Čl. 54 st. 2 says 'u vršenju svoje funkcije' where the twin says 'u obavljanju svoje dužnosti': no difference for the witness. Čl. 52 st. 2 leaves the conditions of service to a law of the canton and does not name immunity.",
   "found_in": "MH-2254",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "osnovana sumnja da je izvršeno krivično djelo",
+      "article": "čl. 231 st. 1 Zakona o krivičnom postupku FBiH",
+      "decided_by": "the prosecutor who orders the investigation",
+      "why": "whether the evidence gathered points to an offence is weighed in each case"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3265",
+    "theorem": "BihLaw.Findings.Bih3265.conflict"
+  }
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2264 · BIH-3264, 3265, 3271, 3275 proved once (Kanton 10 and Posavina constitutions: immunity of ministers and judges, detention of deputies), on the models of BIH-3022, 2374 and 2286; 3265 and 3275 rest on the reading left open for BIH-2374
 - 2026-12-26 · MH-2226 · State law on customs misdemeanours (28/22) searched within itself, against the state Zakon o prekršajima (all settled for 28/22) and against the indirect tax procedure law: 15 candidates (BIH-3405 to 3419)
 - 2026-12-26 · MH-2266 · BIH-3278, 3279 proved once (Kanton 10, Posavina: institution names in Latin only vs the cantons' own constitutions); BIH-3280 rejected (council secretary not one of the 'općinski dužnosnici')
 - 2026-12-26 · MH-2263 · BIH-3262, 3273 (seats of a list in the assemblies of Kanton 10 and Posavina) and BIH-3261, 3274 (final decisions of their cantonal courts) proved once; cross-check filed. BIH-3262 restated: its main theorem rests on the sentence on vacant seats, since the one on the seats is misprinted in 3/96
