@@ -214,6 +214,18 @@ Notes for later sessions:
 - **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
   records of the Register).
 
+## Administrative disputes (MH-2316)
+
+`corpus/rs/zakon-o-upravnim-sporovima`, built by `scripts/corpus/rs_administrative_disputes.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Zakon o upravnim sporovima | 109/05 (8. 12. 2005) | Assembly's adopted text (`zakon_o_upravnim_sporovima_0.zip`); Government's Cyrillic copy `www.vladars.net/pdf/zakon_o_upravnim_sporovima.pdf` (Wayback Machine, 15. 11. 2007) |
+| izmjene i dopune | 63/11 (21. 6. 2011) | printed on the Assembly's law page itself, no file; most letters 'e' are the Cyrillic 'е' |
+
+- The Government's copy is the text as promulgated, not a gazette page. A Latin one is beside it (`…_lat.pdf`), not used.
+- **Amendment check**: act lists 2005 to 124/26 (`gazette_toc.py --match 'UPRAVNIM SPOROVIMA' --match 'UPRAVNOM SPORU'`): no other amending law; 32 issues list no act and were not conclusive (`meta.json`).
+
 ## RS Criminal Code, the whole act (MH-2314)
 
 Replaces the excerpt of MH-584 (above: sources of the text, the amending laws and the RS Constitutional Court's decisions). Act lists of

@@ -119,6 +119,11 @@ TWO_WORDS = {
         "'… sukladno međunarodnim obvezama Bosne i i lercegovinc, nijedna osoba …': the conjunction 'i' followed by the "
         "page's slip 'i lercegovinc' for 'Hercegovine' (the act prints 'H' as 'I I' or 'i l' elsewhere: 'I Icrcegovini', "
         "'I lercegovinc'); not a word repeated. Glyph ids read in the issue's PDF (11/23); MH-233",
+    # "Ако је друштво са ограниченом одговорношћу друштво стицалац, а акционарско друштво друштво које престаје …": the
+    # subject 'акционарско друштво' followed by its predicate 'друштво које престаје' / 'друштво стицалац'; MH-303
+    ("rs/zakon-o-privrednim-drustvima", "čl. 397", "друштво друштво"): "subject and predicate noun ('друштво које престаје')",
+    ("rs/zakon-o-privrednim-drustvima", "čl. 398", "друштво друштво"): "subject and predicate noun ('друштво стицалац')",
+    ("rs/zakon-o-privrednim-drustvima", "čl. 416", "друштво друштво"): "subject and predicate noun ('друштво стицалац')",
 }
 
 

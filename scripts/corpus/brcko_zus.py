@@ -54,7 +54,8 @@ NOTES = [
     "(Mirsad Đapo). The table of contents reads 'ZAMJAMČENIH' in the title of chapter VI, the chapter title itself "
     "'ZAJAMČENIH'; the title runs over two lines ('… ZAJAMČENIH' / 'USTAVOM BiH I STATUTOM DISTIKTA', 'DISTIKTA' as "
     "published) and is joined into the 'part' of čl. 38–48.",
-    "No norms extracted (the act was ingested to settle BIH-0010, MH-254).",
+    "Ingested to settle BIH-0010 (MH-254); norms extracted in MH-2316, when the register's folder still held only 4/00 and "
+    "1/01 (26 December 2026).",
 ]
 
 

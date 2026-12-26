@@ -71,6 +71,13 @@ class Operations(unittest.TestCase):
         with self.assertRaisesRegex(amend.EditError, "has 3 paragraphs, not 5"):
             run([{"op": "delete_paragraph", "by": "x", "article": "čl. 2", "paragraph": 5}])
 
+    def test_deleted_article_drops_its_heading(self):
+        edit = {"op": "replace_article", "by": "x", "article": "čl. 1", "paragraphs": ["(brisano)"], "drop_heading": True}
+        a, _ = run([edit])
+        self.assertEqual((a[0]["paragraphs"], "heading" in a[0]), (["(brisano)"], False))
+        with self.assertRaises(amend.EditError):   # čl. 2 has no heading to drop
+            run([dict(edit, article="čl. 2")])
+
     def test_not_applied_keeps_the_positions(self):
         before = run([])[0][1]["paragraphs"]
         a, log = run([{"op": "not_applied", "by": "56/18", "article": "čl. 2", "paragraph": 2, "expect": before[1][:5]}])
