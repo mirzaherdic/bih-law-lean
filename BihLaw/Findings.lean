@@ -2363,9 +2363,12 @@ import BihLaw.Findings.Bih1913
 import BihLaw.Findings.Bih1914
 import BihLaw.Findings.Bih1914CrossCheck
 import BihLaw.Findings.Bih1915
+import BihLaw.Findings.Bih1915CrossCheck
 import BihLaw.Findings.Bih1916
+import BihLaw.Findings.Bih1916CrossCheck
 import BihLaw.Findings.Bih1917
 import BihLaw.Findings.Bih1918
+import BihLaw.Findings.Bih1918CrossCheck
 import BihLaw.Findings.Bih1919
 import BihLaw.Findings.Bih1919CrossCheck
 import BihLaw.Findings.Bih1920
