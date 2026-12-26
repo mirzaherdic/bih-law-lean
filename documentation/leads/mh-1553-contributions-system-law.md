@@ -22,6 +22,8 @@ BIH-2550 and BIH-2551 were rejected in MH-1895 (`rejected_reason` of each).
 
 The fines of čl. 30 and 31 were raised tenfold and more by 86/15 (in force 7. 11. 2015); no other law was changed with them, and the first five candidates come from that.
 
+MH-1894: BIH-2545, 2546, 2549 proved once; BIH-2547 rejected ('nadležno pravno lice' is the cantonal institute, so another omission) and BIH-2548 rejected (settled for the later pension law).
+
 ## The leads of the issue
 
 - **Registering and deregistering (čl. 14)** vs the insurance laws. ZPIO čl. 16 and 18, ZZO čl. 54 and ZR čl. 4 st. 2 order the application or tie the status to it and set no time limit of their own

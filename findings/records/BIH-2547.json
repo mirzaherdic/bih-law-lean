@@ -35,6 +35,15 @@
     {
       "jurisdiction": "fbih",
       "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 95 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Kantonalni zavodi osiguranja i Federalni zavod osiguranja i reosiguranja su pravna lica"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
       "act": "Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa",
       "gazette": "Službene novine Federacije BiH 42/09, 109/12, 86/15, 30/16, 96/21",
       "article": "čl. 31 st. 1",
@@ -69,8 +78,13 @@
       "quote": "U roku od šest mjeseci od dana stupanja na snagu ovog Zakona uskladit će se odredbe drugih zakona koji reguliraju pitanja obuhvaćena ovim Zakonom sa odredbama ovog Zakona."
     }
   ],
-  "explanation": "Who: the court fining a farmer who pays their own contributions. Situation: the farmer does not file the application for insurance with the Tax Administration. Čl. 54 of the health insurance law makes that filing the duty, on the forms of the contributions-system law; čl. 114 tač. 2 fines a farmer who breaks čl. 54 with 250 to 400 KM. Čl. 31 st. 1 tač. 1 of the contributions-system law fines a person insured on their own account for the same omission with 1.500 to 20.000 KM. No fine lies in both ranges. Priority: one order and rank. The health insurance law is earlier (30/97; čl. 114 was never amended) and its rule narrower (farmers, health insurance only); the contributions-system law is later (42/09, the amounts from 86/15) and general. Lex specialis and lex posterior point opposite ways. Čl. 34 of the later law only orders other laws to be aligned; 48/11 aligned čl. 54, not the fines. Doubts: (1) 'nadležnom pravnom licu' in čl. 114 was written when the data went to the cantonal institute, and the Tax Administration is an administrative body; if the words still mean the institute, čl. 114 punishes another omission and nothing collides; (2) čl. 34 may be read as showing that the later law was to displace the older rules; (3) one application covers more than health insurance, so the two offences may be held to stand side by side. Compared with čl. 115 of the health insurance law (300 to 1.500 KM for others): not recorded, see the leads file. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
-  "status": "candidate",
+  "explanation": "Rejected in MH-1894 (see rejected_reason). The case considered: a farmer who pays their own contributions does not file the application for insurance with the Tax Administration. Čl. 114 tač. 2 of the health insurance law seemed to fine that with 250 to 400 KM, čl. 31 st. 1 tač. 1 of the contributions-system law with 1.500 to 20.000 KM (amounts of 86/15). Only the second governs it. Text: the laws in corpus/ (copies of the Tax Administration, the Government and the Parliament with the amendments applied), not gazette pages. Record: documentation/leads/mh-1553-contributions-system-law.md.",
+  "status": "rejected",
   "found_in": "MH-1553",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2547",
+    "theorem": "BihLaw.Findings.Bih2547.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1894): BihLaw.Findings.Bih2547.not_genuine (no_collision). 'Nadležno pravno lice' of čl. 114 tač. 2 is the cantonal health insurance institute, not the Tax Administration: (1) čl. 54 as 30/97 wrote it, which čl. 114 cites and repeats, sent the data 'kantonalnom zavodu osiguranja' (read on the gazette pages posted by the Ministry of Health); (2) čl. 95 st. 1 calls the institutes 'pravna lica'; (3) čl. 115 names the institute for the same omission of everyone but farmers; (4) the Tax Administration is a 'Federalna uprava u sastavu Ministarstva' (Zakon o Poreznoj upravi čl. 4 st. 1), and 48/11, which sent the application there, left čl. 114 unchanged. So čl. 114 fines data withheld from the institute and čl. 31 an application not filed with the Tax Administration: two omissions. Since 48/11 čl. 54 no longer orders those data to be given to the institute, so čl. 114 tač. 2 is a remainder of the old text. Were the words read as the Tax Administration, the ranges would collide (collide_if_tax), but the later contributions-system law would prevail (settled_if_tax: čl. 114 also fines the household and is not strictly narrower); the pair would be open only if čl. 114 were besides cut down to the farmer's own application, against its words (unsettled_if_tax_and_own_only)."
 }

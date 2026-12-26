@@ -74,6 +74,8 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
+- **A federal law earlier than 63/14 whose fine a later amendment set** (MH-1894): date the fine by the amendment that replaced the amount, so it counts as later (BIH-2545, 2546). An amendment that
+  left the amount alone does not count. Prove the result of the other date as a control.
 - **A federal law with a priority clause of its own** (MH-1711): the next section. An earlier one, as the law on courts (38/05 čl. 80 st. 2), gives way to 63/14 (BIH-2284).
 - **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
   applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
