@@ -55,3 +55,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     for using a firearm (čl. 145 st. 1) is a `permission`, one per item, with the restrictions of the article in its conditions.
   - Value keys: `term_years`, `salary_months`, `salaries_min`, `reference_months` (the months an average salary is taken from), `experience_years_min`, `duration_days_max`, `duration_days_over`, `absence_days_over`, `persons_per_educator_max`,
     `minors_per_educator`, `interval_months`, `leave_working_days_min`, `leave_working_days_max`, `rest_hours_per_day_min`, `share_percent`.
+- The state criminal code (MH-2313, `state/krivicni-zakon-bosne-i-hercegovine`, čl. 1–252) follows the same rules: `official or responsible person in the institutions of BiH`, `military person (vojno lice)`,
+  `military commander (vojni starješina)`, `prosecutor (tužitelj) or juvenile judge (sudija za maloljetnike)` for the educational recommendations, `social welfare body (nadležni organ socijalne zaštite)`. An act listed as an item of one
+  offence (genocide, crimes against humanity, war crimes, čl. 171–175; čl. 164 st. 3, 246m st. 2) has a norm of its own with the penalty of the paragraph. Penalties and `threshold_km` are read from the text by the script, not typed.
+  Further value keys: `offence_prison_over_years`, `offence_prison_max_years` (the punishment the offence must carry, as `offence_prison_from_years`), `duration_min_months`, `duration_max_months`, `duration_min_years`, `duration_max_years`.
