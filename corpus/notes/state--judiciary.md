@@ -103,3 +103,19 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 72a: neighbouring bands share their limit (6,5; 7,5; 8,5; 9,5; on the other scale 2,5; 3; 3,5; 4), and st. 3 'do 2', 'do 3', 'do 4', 'do 5 godina' are nested;
   - čl. 115 st. 3 and 5 name a standing commission 'nadležna za pitanja spojivosti' that čl. 17 st. 1 does not list; čl. 78 st. 2 sets no time for the request of st. 1 tač. a;
   - čl. 108 st. 3 cites čl. 77 of the law by points alone, čl. 111 as 'član 77. stav (1)'; that article has no numbered paragraphs.
+## Civil procedure and enforcement laws (MH-85)
+
+Acts: `state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine`, `state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine`
+
+The two Brčko laws are noted here too: `corpus/brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`,
+`corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine`. The FBiH pair is in `fbih--legal-profession.md`.
+Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/state--courts-and-officials.md`, `corpus/sources/brcko.md`.
+
+- **State, old cases**: 58/13 čl. 90 keeps the text before 58/13 for cases with a first-instance judgment given before 31. 7. 2013. It is in no article of the corpus.
+- **State, not yet applied unless the rulebook exists**: čl. 369a ties čl. 20a to 20c and čl. 34 st. 1 tač. 9 to a rulebook; check it before citing them as applicable.
+- **State, paragraph 1 without a number**: čl. 40, 81, 91, 131, 176, 191, 192, 208, 211 and 270 have an unnumbered first paragraph beside a printed "(2)"; it is st. 1.
+- **State enforcement law**: no paragraph has a number; the law cites them by position.
+- **References that lead nowhere** (as printed): state civil procedure čl. 169 st. 2 (čl. 198 st. 2) and čl. 362 st. 3 (čl. 262 st. 2), LINT-00323 and LINT-00324; čl. 366c (čl. 20 st. 5);
+  Brčko enforcement law čl. 268 st. 3 (tač. 4 of st. 1), LINT-00322: item 3 joins two grounds that seem to have been items 3 and 4.
+- **Brčko, old cases**: a case begun before 28/18 goes on under the law of 8/09 (čl. 458), unless its first-instance decision is set aside later (čl. 459).
+- **Brčko enforcement čl. 75** has no text: ended by the Constitutional Court of BiH (U-24/25) on 6. 6. 2026. Do not cite it as in force.

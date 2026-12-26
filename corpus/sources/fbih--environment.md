@@ -111,3 +111,23 @@ Read on 2026-12-25. The Government's site answered every request with a bot chec
   2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Not read**: the gazette pages; U-15/10 itself and the later rulings in it (59/16, 8/17, 29/18); the bylaws on notaries (61/02, 23/15, 59/15, 59/16, 57/17); the Zakon o vanparničnom
   postupku and the Zakon o izvršnom postupku.
+## Civil procedure and enforcement laws (MH-85)
+
+`corpus/fbih/zakon-o-izvrsnom-postupku`, built by `scripts/corpus/civil_procedure.py` (notes `civil_procedure_notes.py`; edits `scripts/corpus/amendments/fbih-zakon-o-izvrsnom-postupku.json`). Read on 2026-12-26;
+the Government's register answered. The Zakon o parničnom postupku is above (MH-1981).
+
+| Gazette | Source | SHA-256 |
+|---|---|---|
+| 32/03 (18. 7. 2003) | `https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm` | `4de8025232b3ca277e21123c998a3279e028bc13de83c724019c9f0aba52b8ac` |
+| 33/06 (28. 6. 2006) | the same register, `2006/zakoni/25bos.htm` | `2841026f445475d7c73820c8c98bcd1c86c04235c72b89a5f5965f9722f07c8e` |
+| 39/09 (16. 6. 2009) | `2009/zakoni/25bos.htm` | `ad0203a302deecb9377c92a70e07545405e9fe6307a7be8bd42122aaf58bf6e2` |
+| 35/12 (25. 4. 2012) | `2012/zakoni/16.html` | `3cb8c6e505065a5547825642b9bba68665bcf3754b56d3490e9c1ce04c040455` |
+| 46/16 (15. 6. 2016) | `2016/zakoni/14.html` | `73d0bbba11f75a5c868bf40cef32986f23fa3eae08785781dab434cf20410512` |
+| 19/25 (14. 3. 2025) | `https://fbihvlada.gov.ba/bs/15-zakon-o-izmjenama-i-dopunama-zakona-o-izvrsnom-postupku` | `66e344181355d4832707c02dce792b5f350e462d328c4acf3081bb0321523a59` |
+
+- **Compared, 19/25**: the Parliament's PDF of the adopted law (`parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf`, SHA-256
+  `e1427d22710a105b637d0738e723bc29b0a305dea4ecc7288ddd65adc34a4864`): the same words; it has the paragraph numbers the Government's page leaves out in several articles.
+- **Not found**: the corrections 52/03 (not in the act lists) and 39/06 (26. 7. 2006, corrects 33/06).
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py --match PARNI --match IZVRSNOM --match OVRSN`): the issues above only. Issues 2012/072, 2018/090, 2019/059, 061,
+  2022/004, 005 not conclusive.
+- **Not read**: the gazette pages; decisions of the Constitutional Courts on this law.

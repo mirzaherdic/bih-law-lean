@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00323",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+  "article": "čl. 169",
+  "quote": "člana 198. stav 2. ovog zakona",
+  "target": "čl. 198 st. 2",
+  "target_act": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+  "target_article": "čl. 198",
+  "target_paragraph": 2,
+  "evidence": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine čl. 198 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOParnicnomPostupkuPredSudomBosneIHercegovine.lint_00323",
+  "found_in": "MH-85"
+ },
+ {
+  "id": "LINT-00324",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+  "article": "čl. 362",
+  "quote": "(član 262. stav 2.)",
+  "target": "čl. 262 st. 2",
+  "target_act": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+  "target_article": "čl. 262",
+  "target_paragraph": 2,
+  "evidence": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine čl. 262 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOParnicnomPostupkuPredSudomBosneIHercegovine.lint_00324",
+  "found_in": "MH-85"
+ }
+]

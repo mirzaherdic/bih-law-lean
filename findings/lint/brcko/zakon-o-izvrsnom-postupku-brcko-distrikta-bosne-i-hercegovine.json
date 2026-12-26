@@ -1,0 +1,21 @@
+[
+ {
+  "id": "LINT-00322",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 268",
+  "quote": "stava 1, tački 2, 3 i 4 i stava 2 ovog člana",
+  "target": "čl. 268 st. 1 tač. 4",
+  "target_act": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 268",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "4"
+  },
+  "evidence": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 268 st. 1 lists 3 numbered points (1, 2, 3) and no point 4.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOIzvrsnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00322",
+  "found_in": "MH-85"
+ }
+]

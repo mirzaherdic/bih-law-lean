@@ -174,3 +174,17 @@ The Government of Brčko District is one of the bodies that carry out the state 
 | Government (bdcentral.net), which publishes Službeni glasnik Brčko distrikta | not reachable from the runner | **Not searched**: a decree would be the Government's act, so the gap stays open |
 
 The search went by file names; some name no subject ('Zaključak'). Files are not opened.
+## Civil procedure and enforcement laws (MH-85)
+
+Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act, gazette | File in the register | SHA-256 |
+|---|---|---|
+| Zakon o parničnom postupku, 28/18 | folder 'Zakon o parnic--nom postupku Brc--ko Distrikta BiH', '000 28-18 …' | `d0abb60cce2a397394b7c80b10d7f0df1b2c48de2c26115f3a68ac4253703be6` |
+| 6/21 | the same folder, '04B6-21 …' | `3a8e6f6769076ee98888973e80d3c94028f39c4a9790ff7e4446ca790040fe43` |
+| Zakon o izvršnom postupku, consolidated text 29/26 | folder 'Zakon o izvrs--nom postupku Brc--ko Distrikta BiH', '004B29-26 …' | `a508b70f47bee946c421f3d538b53f0f59b27fcb091b4a6d9dd3a7c1c64defe6` |
+| Constitutional Court of BiH U-24/25 (Službeni glasnik BiH 39/26), čl. 75 | the same folder, '003B Odluka Ustavnog suda …' | `56686089727fadeb534132bb57a4b8b97f52727224a14bbea55f0ddcdf2bc63e` |
+
+- **Also in the register**: the enforcement law as adopted (39/13) with 47/17, 2/21 and 19/26, and the earlier civil procedure law (8/09, 52/10, 27/14), which still governs cases begun
+  before 28/18 (its čl. 458, 462). Not ingested.
+- **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.

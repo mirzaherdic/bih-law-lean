@@ -1,0 +1,35 @@
+{
+  "title": "Zakon o izvršnom postupku",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/25bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/25bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/16.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/14.html",
+    "https://fbihvlada.gov.ba/bs/15-zakon-o-izmjenama-i-dopunama-zakona-o-izvrsnom-postupku",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf"
+  ],
+  "fetched_at": "2026-12-26T09:57:21Z",
+  "consolidated": false,
+  "articles": 238,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 32/03 (18. 7. 2003), in force the next day (čl. 230: 19. 7. 2003), applied after 60 days from its entry into force.",
+    "Not an official consolidated text: 32/03 with 33/06 (28. 6. 2006), 39/09 (16. 6. 2009), 35/12 (25. 4. 2012) and 46/16 (15. 6. 2016), each in force the day after publication, and 19/25 (14. 3. 2025, in force 22. 3. 2025), applied by scripts/corpus/civil_procedure.py (amend.py).",
+    "Rules outside the law's own text: 33/06 čl. 2 says that the limit of enforcement to the sums planned in the budget (st. 3 and 4 it added to čl. 138, now st. (5) and (6)) does not bind final judgments on acts of terrorism, murder and serious bodily injury; 19/25 čl. 19 leaves cases with an enforcement decision given before it entered into force under the earlier rules. So the text before 19/25 still governs old cases.",
+    "Not found as texts: the corrections in 52/03 (cited in other acts, not in the act lists) and 39/06 (26. 7. 2006, corrects 33/06). They are not applied.",
+    "The act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --match PARNI --match IZVRSNOM --match OVRSN, read 26. 12. 2026) list the acts above and no other act on this law. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive.",
+    "Text: the Government of FBiH's registers of laws, Bosnian edition, not the gazette pages. 19/25 is the Government's page, which leaves out the numbers of paragraphs in several articles (among them čl. 69, 79, 87, 89); those are taken from the Parliament's PDF of the adopted law. Both have the same words except 'lzuzeta' in the PDF ('Izuzeta').",
+    "The duty of every level of government to plan a least sum in its budget for enforcement of judgments (čl. 138, now st. (8)): added by 33/06 as st. (6) (5% of the budget), deleted by 35/12, added again by 46/16 (0,3% of planned revenue); 19/25 writes the whole article anew (0,5%).",
+    "Kept as printed: čl. 225 numbers its paragraphs (1) and (3); čl. 50 st. (9) cites 'stava 7.' after 19/25 changed the paragraphs, and the references of čl. 8 and 63 to paragraph numbers are not changed by it either; 39/09 writes '79 a.' for čl. 79a.",
+    "Lines a page end breaks inside a sentence joined (13×): 'šenja o izvršenju na' + 'osnovu vjerodostojne'; 'i i druga prava koja' + 'prestaju prodajom'; 'znato mjesto gdje se' + 'pokretne stvari nala'; 'nije poznato gdje se' + 'pokretne stvari nala'; 'rana založnim pravom' + 'upisanim u javni reg'; 'ijenos u razne dane,' + 'sud će prenijeti pot'; ' koji je prvi podnio' + 'prijedlog, a ako je '; 'rijedlog istog dana,' + 'potraživanje će se p'; 'čije je potraživanje' + 'najveće.'; 'dinih računa pravnih' + 'lica'; 'i koje se nisu mogle' + 'naći kod izvršenika '; 'jivih stvari koje se' + 'nalaze kod izvršenik'; 'aveze na radnju koju' + 'može obaviti samo iz'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-izvrsnom-postupku.json; every inserted text was found in the amending act's page): 33/06 čl. 1: insert_paragraph čl. 138; 33/06 čl. 1: insert_paragraph čl. 138; 33/06 čl. 1: insert_paragraph čl. 138; 33/06 čl. 1: insert_paragraph čl. 138; 39/09 čl. 1: insert_article čl. 79a; 39/09 čl. 1: insert_article čl. 79b; 39/09 čl. 2: insert_article čl. 117a; 39/09 čl. 2: insert_article čl. 117b; 39/09 čl. 3: insert_article čl. 137a; 39/09 čl. 3: insert_article čl. 137b; 35/12 čl. 1: delete_paragraph čl. 138; 46/16 čl. 1: replace_paragraph čl. 89; 46/16 čl. 2: insert_paragraph čl. 138; 46/16 čl. 3: insert_article čl. 187a; 19/25 čl. 1: replace_paragraph čl. 8; 19/25 čl. 2: insert_paragraph čl. 12; 19/25 čl. 2: replace čl. 12; 19/25 čl. 2: replace čl. 12; 19/25 čl. 3: insert_paragraph čl. 50; 19/25 čl. 3: replace čl. 50; 19/25 čl. 3: replace čl. 50; 19/25 čl. 3: replace čl. 50; 19/25 čl. 4: insert_paragraph čl. 60; 19/25 čl. 5: replace_article čl. 61; 19/25 čl. 6: replace_paragraph čl. 63; 19/25 čl. 6: replace_paragraph čl. 63; 19/25 čl. 7: replace_article čl. 69; 19/25 čl. 8: set_title čl. 79; 19/25 čl. 8: replace_article čl. 79; 19/25 čl. 9: set_title čl. 87; 19/25 čl. 9: replace_article čl. 87; 19/25 čl. 10: replace_article čl. 89; 19/25 čl. 11: replace_paragraph čl. 93; 19/25 čl. 12: replace_paragraph čl. 95; 19/25 čl. 13: replace_article čl. 125; 19/25 čl. 14: set_title čl. 137a; 19/25 čl. 14: replace_article čl. 137a; 19/25 čl. 15: set_title čl. 137b; 19/25 čl. 15: replace_article čl. 137b; 19/25 čl. 16: replace_article čl. 138; 19/25 čl. 17: insert_article čl. 138a; 19/25 čl. 18: replace_paragraph čl. 166; 19/25 čl. 18: replace čl. 166; 19/25 čl. 18: replace čl. 166."
+  ],
+  "published": {
+    "issue": "32/03",
+    "date": "2003-07-18",
+    "source": "act list of Službene novine FBiH 32/03 on sluzbenilist.ba (gazette_toc.py, MH-85)"
+  }
+}

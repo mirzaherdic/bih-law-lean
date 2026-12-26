@@ -37,6 +37,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state--judiciary.md` |
 | Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state--judiciary.md` |
 | Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state--judiciary.md` |
+| Civil procedure and enforcement laws (MH-85) | `notes/state--judiciary.md` |
 | Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
@@ -140,6 +141,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o advokaturi Federacije Bosne i Hercegovine (MH-1635) | `notes/fbih--legal-profession.md` |
 | Zakon o parničnom postupku (MH-1981) | `notes/fbih--legal-profession.md` |
 | Zakon o notarima (MH-1981) | `notes/fbih--legal-profession.md` |
+| Zakon o izvršnom postupku (MH-85) | `notes/fbih--legal-profession.md` |
 | Zakon o obligacionim odnosima (MH-1994, MH-2009) | `notes/fbih--obligations.md` |
 | Zakon o zaštiti od klevete Federacije BiH (MH-2030) | `notes/fbih--obligations.md` |
 | Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067, MH-2068) | `notes/fbih--obligations.md` |

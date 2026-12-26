@@ -74,3 +74,10 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 - Items printed "1." have no `tač.` form here: each is a further norm on its paragraph, with "(item N)" in `action`.
 - čl. 6 st. 1 is a transitional rule for eight years from entry into force (28. 9. 2002); its norm has the period in `values`.
 - Leads noticed while reading: `documentation/leads/mh-2020-notaries.md`.
+## Zakon o izvršnom postupku (MH-85)
+
+`corpus/fbih/zakon-o-izvrsnom-postupku` (32/03 to 19/25): 238 articles, no norms yet. Sources: `corpus/sources/fbih--environment.md`.
+
+- **Old cases**: 19/25 čl. 19 keeps the text before 19/25 for cases with a decision allowing enforcement given before 22. 3. 2025. It is in no article of the corpus.
+- **Enforcement on budgets**: čl. 138 st. (5) to (8). 33/06 čl. 2, also in no article, lifts the limit of the present st. (5) and (6) for judgments on terrorism, murder and serious bodily injury.
+- Čl. 225 numbers its paragraphs (1) and (3). References of čl. 8, 50 and 63 to paragraph numbers were not changed when 19/25 renumbered the paragraphs: check each before citing it as a defect.

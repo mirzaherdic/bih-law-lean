@@ -39146,7 +39146,13 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **161** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **164** · reference to a deleted provision: **43** · repeated word: **61**
+
+### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00322 (certain, broken internal reference) čl. 268: “stava 1, tački 2, 3 i 4 i stava 2 ovog člana” → čl. 268 st. 1 tač. 4. brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 268 st. 1 lists 3 numbered points (1, 2, 3) and no point 4. Lean: `BihLaw.Lint.Generated.BrckoZakonOIzvrsnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00322`
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -40159,6 +40165,13 @@ reference to a deleted provision: 1 · repeated word: 1
 
 - LINT-00157 (probable, reference to a deleted provision) čl. 252: “(član 202.)” → čl. 202. state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini čl. 202 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00157`
 - LINT-00158 (probable, repeated word) čl. 9: “je je”. 'je je' in čl. 9, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00158`
+
+### corpus/state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine
+
+broken internal reference: 2
+
+- LINT-00323 (certain, broken internal reference) čl. 169: “člana 198. stav 2. ovog zakona” → čl. 198 st. 2. state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine čl. 198 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonOParnicnomPostupkuPredSudomBosneIHercegovine.lint_00323`
+- LINT-00324 (probable, broken internal reference) čl. 362: “(član 262. stav 2.)” → čl. 262 st. 2. state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine čl. 262 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.StateZakonOParnicnomPostupkuPredSudomBosneIHercegovine.lint_00324`
 
 ### corpus/state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine
 

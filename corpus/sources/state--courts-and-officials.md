@@ -269,3 +269,25 @@ Recipe: `scripts/corpus/state_council_of_ministers_interpretation.py`; page: ohr
 
 - **Not read**: the gazette page of 94/07, and the Bosnian and Serbian wordings, which were not looked for.
 - ohr.int refuses (406) a bare `Mozilla/5.0` user agent and answers one that names a client.
+## Civil procedure and enforcement laws (MH-85)
+
+Built by `scripts/corpus/civil_procedure.py` (notes `civil_procedure_notes.py`). Read on 2026-12-26. FBiH: `fbih--environment.md`; Brčko: `brcko.md`.
+
+| Act, gazette | Source | SHA-256 |
+|---|---|---|
+| Zakon o parničnom postupku pred Sudom BiH, 36/04 (3. 8. 2004) | Ministry of Justice's library, Internet Archive (`20140514065754id_`, address in `meta.json`) | `9affd86da485a96378dff564bfb350e5c3e34e01ef1eed72ea8e0b10b723d5e7` |
+| 84/07 (6. 11. 2007) | `https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_parnicnom_postupku_-_izmjene_84_07_-_bos.pdf` | `837e2eff2e1aaef03aec2c419da06530bd6480ac004e5382bde578fe5aae193c` |
+| 58/13 (23. 7. 2013) | `https://www.tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_parnicnom_postupku_pred_Sudom_BiH-izmjene.bos.pdf` | `8ca03dae0ded1050a8fad85c08e1c4bd4192671fe7e83b2535ce472676cffe5b` |
+| 94/16 (23. 12. 2016) | `https://www.tuzilastvobih.gov.ba/files/docs/Zakon_o_parnicnom_postupku_pred_Sudom_BiH_dopune_94_16_bos.pdf` | `71fdeb64c3c1600aea940416e2e29936ae9d1059e4e27178dae1bca122f356d0` |
+| 34/21 (4. 6. 2021) | `https://www.tuzilastvobih.gov.ba/files/docs/Zakon_o_parnicnom_postupku_pred_Sudom_BiH_dopune_34_21_bos.pdf` | `41df78807768250150a931bf0998df2545efec43f76363fb3741b4310a6115c6` |
+| Zakon o izvršnom postupku pred Sudom BiH, 18/03 (1. 7. 2003) | `https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf` | `8c1fa705ca231bdbd94a84dd177259a56d3535f74485c454c15de4d02b5c5092` |
+
+- **Prosecutor's Office of BiH** (`www.tuzilastvobih.gov.ba/files/docs/…`, answers the runner): retyped copies of state laws on courts and procedure, each amending law its own file
+  (`…_-_bos.pdf`), also those of 2003–2009 whose act pages are not free.
+- **Compared, 18/03**: the Ministry of Justice's copy (`mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20izvrsnom%20postupku%2018-03.pdf`, Internet Archive, SHA-256
+  `29c1450a583f4cf25bc3db349fabd1e448dc65256393af0a3123c4c42686316c`), word by word: only the masthead, the signature and four signs differ.
+- **Amendment check**: act lists of Službeni glasnik BiH 2003–2026 (`gazette_toc.py --match PARNI --match IZVRSNOM --match OVRSN`): the issues above only. Not
+  conclusive: 2007: 017, 025; 2013: 016; 2014: 091; 2015: 015, 047, 049, 064, 066; 2016: 027, 050, 073; 2017: 031, 061, 063, 065; 2018: 073; 2019: 018, 031, 047, 049, 051, 057, 058, 067, 071;
+  2020: 003, 005, 009, 011, 019, 037, 042, 050; 2021: 037, 055, 072; 2022: 002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088; 2023: 033, 067, 069, 073, 089; 2024: 001, 030, 045, 076;
+  2025: 019, 027, 055, 061, 080; 2026: 001, 005.
+- **Not read**: the gazette pages; the rulebook of čl. 369a of the civil procedure law; decisions of the Constitutional Court of BiH on these two laws.
