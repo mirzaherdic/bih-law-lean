@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3738",
+  "title": "Brčko legal person as employer: fine for a safety breach from 300 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 69 st. 1) vs no fine under 500 KM for a legal person (Zakon o prekršajima čl. 12 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sigurnosti i zaštiti zdravlja radnika na radu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 20/13, 7/21",
+      "article": "čl. 69 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf",
+      "quote": "Novčanom kaznom od 300 do 3.000 KM kaznit će se za prekršaj poslodavac"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 12 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/004B6-22%20%20Zakon%20o%20izmjeni%20Zakona%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "za pravno lice u iznosu nižem od 500,00 KM"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 12 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/004B6-22%20%20Zakon%20o%20izmjeni%20Zakona%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "sud može učiniocu ublažiti novčanu kaznu do visine propisane stavom 4 ovog člana"
+    }
+  ],
+  "explanation": "Who: a company that breaks one of the duties of čl. 69 st. 1, and the court. Witness: a company does not mark danger spots (tač. e) and is fined 400 KM. That is within the safety law's range, which is one for all employers; the misdemeanour law says no fine under 500 KM may be prescribed for a legal person, and even a mitigated one may not go below that (st. 3). Priority: same order and rank; the safety rule is special (20/13). The limit was in the first text of the misdemeanour law too (24/07 čl. 12 st. 3, 500 KM for a legal person); 6/22 replaced the paragraphs and printed it again as st. 4. Doubts: (1) if the 500 KM keep their date of 2007, the safety law is both special and later and settles the pair; only if 6/22 enacted the limit anew is it a later general rule against an earlier special one; (2) 'ne može se propisati' speaks to the legislator, not to the court; (3) every fine from 500 to 3.000 KM follows both laws. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "found_in": "MH-2356",
+  "found_at": "2026-12-26"
+}

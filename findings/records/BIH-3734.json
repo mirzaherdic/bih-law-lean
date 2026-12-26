@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3734",
+  "title": "RS worker who fails the special health conditions of a post of increased risk: no ground for dismissal (Zakon o zaštiti na radu čl. 43 st. 4) vs dismissal for lacking the abilities needed for the job (Zakon o radu čl. 179 st. 1 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/08, 13/10",
+      "article": "čl. 43 st. 4",
+      "url": "https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf",
+      "quote": "Neispunjavanje posebnih zdravstvenih uslova za rad na radnom mjestu sa povećanim rizikom ne može biti razlog za otkaz ugovora o radu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 179 st. 1 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "ako ne ostvaruje rezultate rada ili nema potrebna znanja i sposobnosti za obavljanje poslova na kojima radi"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 181",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "ako radnik ne poboljša rad u ostavljenom roku, a poslodavac ne može da mu obezbijedi drugi odgovarajući posao"
+    }
+  ],
+  "explanation": "Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds that a crane operator no longer meets the special health conditions, a written warning and a period for improvement have passed, and the employer has no other suitable job. The labour law then allows dismissal for lack of the abilities needed; the safety law says this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (1/08), the labour rule general and later (1/16), so the two principles point opposite ways. Doubts: (1) 'sposobnosti' in čl. 179 may mean skill, not health, and the warning of čl. 181 fits skill better; then nothing collides; (2) reduced working capacity established by the competent body has its own rule, čl. 117 st. 3, which also ends in dismissal, but that is another finding of fact; (3) if the safety rule is only one of several crossing scopes, the later law prevails. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "found_in": "MH-2356",
+  "found_at": "2026-12-26"
+}

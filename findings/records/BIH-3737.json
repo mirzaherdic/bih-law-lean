@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3737",
+  "title": "RS employer who is a natural person: fine for a safety breach up to 15.000 KM (Zakon o zaštiti na radu čl. 64 st. 1) vs no fine over 10.000 KM for a natural person (Zakon o prekršajima čl. 43 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/08, 13/10",
+      "article": "čl. 64 st. 1",
+      "url": "https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf",
+      "quote": "Novčanom kaznom od 2.500 do 15.000 KM kazniće se za prekršaj poslodavac"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti na radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/08, 13/10",
+      "article": "čl. 3 st. 1",
+      "url": "https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf",
+      "quote": "svako pravno i fizičko lice koje zapošljava jednog ili više radnika, uključujući i javne službe (u daljem tekstu: poslodavac)"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 43 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Za prekršaj propisan zakonom novčana kazna ne može se propisati za fizičko lice u iznosu većem od 10.000 KM"
+    }
+  ],
+  "explanation": "Who: a natural person who employs someone without being an entrepreneur, and the court. Witness: a person employs household help (labour law čl. 46), does not report a fatal injury (čl. 64 st. 1 tač. f) and is fined 12.000 KM. The safety law makes every natural person with a worker an employer and sets one range for all employers; the misdemeanour law allows no fine over 10.000 KM for a natural person. For an entrepreneur the limit is 20.000 KM and nothing collides. Priority: same order and rank; the safety law is special and earlier (1/08), the misdemeanour law general and later (63/14), so the principles point opposite ways. Doubts: (1) čl. 43 st. 3 and čl. 4 st. 2 speak to whoever prescribes fines ('ne može se propisati'), not to the court that applies an existing one; (2) čl. 43 could be read as cutting the range for natural persons down to 10.000 KM, which leaves the fines up to that amount in common. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "found_in": "MH-2356",
+  "found_at": "2026-12-26"
+}

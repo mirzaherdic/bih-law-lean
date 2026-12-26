@@ -1,0 +1,380 @@
+{
+ "issue": "MH-2356",
+ "kind": "sweep",
+ "title": "RS and Brčko laws on strike, safety at work and (RS) peaceful settlement of labour disputes, each within itself, with each other and against the labour and misdemeanour laws of its legal order",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-strajku",
+   "fingerprint": "13f9767f23ee5aaab4c364c1dcdb24e05df8ba0b65cff60abbd43c21c319c491",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-na-radu",
+   "fingerprint": "8ed23a2dd4450373c437291a016a5881192969f2688c8b19d82477e86c787487",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+   "fingerprint": "ddd3a0daa89b0f10d9290fb556e1e44e14b4d565987cd2a629a5abf4ac985214",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-strajku",
+   "fingerprint": "b5bd3b89b5da9d377400eb290f8d84d01be6b3441e57a7d13fcc0ebe36b9bce0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu",
+   "fingerprint": "3e816bdfdf03553e293dc3bc59e1e1d2f321afa0ae83ece30531af294ff6b2b4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "Each law read whole within itself; dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3728",
+     "BIH-3729",
+     "BIH-3730",
+     "BIH-3731",
+     "BIH-3732",
+     "BIH-3733"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 32, 33 st. 1",
+     "RS Zakon o štrajku čl. 7 st. 2",
+     "RS Zakon o zaštiti na radu čl. 3 st. 1, 43 st. 4, 64 st. 1",
+     "RS Zakon o radu čl. 179 st. 1 tač. 1, 181",
+     "RS Zakon o prekršajima čl. 43 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova"
+    ],
+    "note": "The RS acts with each other and against the labour and misdemeanour laws.",
+    "findings": [
+     "BIH-3727",
+     "BIH-3734",
+     "BIH-3737"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 43 st. 4, 69 st. 1",
+     "BD Zakon o štrajku čl. 14",
+     "BD Zakon o radu čl. 112, 173",
+     "BD Zakon o prekršajima čl. 12 st. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "The Brčko acts with each other and against the labour and misdemeanour laws.",
+    "findings": [
+     "BIH-3735",
+     "BIH-3736",
+     "BIH-3738"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 6 st. 1, 13"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-strajk-6.json",
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku"
+    ],
+    "note": "Announcement of a strike by kind and activity: the only collisions are removed by the exception čl. 6 states itself; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-strajk-6"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–5, 7–12, 14–27",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 45 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-szzr-45.json",
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "Number of representatives by number of workers: the bands meet from 21 workers up.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-szzr-45"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–44, 46–79"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "Single conditions and single time limits, none with another to compare on a grid; the fine ranges were compared by reading (semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "Every condition read; the wrong references have one evident reading each. The fine for conciliation 'in the time limit' that no longer exists is BIH-3728.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "Every duty and period read; each can be met by itself.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "55 definitions; three harmless circles; one term described twice in the RS safety law (čl. 1 st. 2, čl. 2 tač. b), the two agree.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-strajku corpus/rs/zakon-o-zastiti-na-radu corpus/rs/zakon-o-mirnom-rjesavanju-radnih-sporova corpus/brcko/zakon-o-strajku corpus/brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova"
+    ],
+    "note": "Express domain of čl. 1: the end of a collective dispute over applying an agreement.",
+    "findings": [
+     "BIH-3739"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "No express domain with a case left out; BD čl. 45 sets no number for up to 20 workers, čl. 44 still lets them elect.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "One version of each act in the corpus; the transitional articles leave no pending case without a rule. The order of enactment is named in each finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS Zakon o štrajku čl. 1–27 (all)",
+     "RS Zakon o zaštiti na radu čl. 1–75 (all)",
+     "RS Zakon o mirnom rješavanju radnih sporova čl. 1–55 (all)",
+     "BD Zakon o štrajku čl. 1–16 (all)",
+     "BD Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 1–79 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2356-strike-safety-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-strajku",
+     "rs/zakon-o-zastiti-na-radu",
+     "rs/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "brcko/zakon-o-strajku",
+     "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu"
+    ],
+    "note": "No several duties on parts of one whole. The three bodies with composition rules (RS safety law čl. 5: nine members from listed bodies; BD safety law čl. 47 st. 2: equal halves, čl. 49 st. 2: at least seven) have one size rule each; read, no search run.",
+    "whole_act": true
+   }
+  ]
+ }
+}

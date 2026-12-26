@@ -1,0 +1,131 @@
+{
+  "act_dir": "rs/zakon-o-strajku",
+  "act": "Zakon o štrajku",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 111/08, 23/20",
+  "version": "111/08 with 23/20 applied",
+  "id": "rs-strajk-6",
+  "module": "RsStrajk6",
+  "title": "RS Zakon o štrajku čl. 6 st. 1 and čl. 13: how long before its start a strike is announced to the employer",
+  "situation": {
+    "name": "StrikeNotice",
+    "doc": "One strike at an employer that is about to be announced, by whether it is a warning strike and whether the activity is one of čl. 11."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "warning",
+      "kind": "bool",
+      "name": "štrajk upozorenja",
+      "evidence": {
+        "article": "čl. 1 st. 4",
+        "quote": "Štrajk se može organizovati i kao štrajk upozorenja, koji može trajati najduže jedan sat."
+      }
+    },
+    {
+      "field": "general",
+      "kind": "bool",
+      "name": "djelatnost iz člana 11.",
+      "evidence": {
+        "article": "čl. 13",
+        "quote": "U djelatnostima iz člana 11. ovog zakona štrajk se najavljuje poslodavcu najkasnije deset dana prije početka štrajka, dostavljanjem pisane odluke o stupanju u štrajk."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Notice6",
+    "doc": "the time limit for the announcement",
+    "values": [
+      {
+        "ctor": "days7",
+        "label": "najkasnije sedam dana"
+      },
+      {
+        "ctor": "hours24",
+        "label": "24 časa"
+      },
+      {
+        "ctor": "days10",
+        "label": "najkasnije deset dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every strike: čl. 6 st. 1 obliges the strike committee to announce it",
+    "evidence": {
+      "article": "čl. 6 st. 1",
+      "quote": "Štrajkački odbor dužan je da štrajk najavi poslodavcu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 6 st. 1 clause 1",
+      "norm": "rs/zakon-o-strajku#cl-6-1",
+      "given": [
+        [
+          "warning",
+          false,
+          "najkasnije sedam dana prije dana određenog za početak štrajka"
+        ]
+      ],
+      "when": [],
+      "out": "days7",
+      "evidence": "najkasnije sedam dana prije dana određenog za početak štrajka",
+      "unless": [
+        {
+          "field": "general",
+          "is": true,
+          "cite": "čl. 13",
+          "words": "U djelatnostima iz člana 11. ovog zakona štrajk se najavljuje poslodavcu najkasnije deset dana prije početka štrajka",
+          "reading": "čl. 6 st. 1 yields where the law sets another time limit ('ako ovim zakonom nije utvrđen drugi rok'); čl. 13 sets one for the activities of čl. 11"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 6 st. 1 clause 2",
+      "norm": "rs/zakon-o-strajku#cl-6-1",
+      "given": [
+        [
+          "warning",
+          true,
+          "prije početka štrajka upozorenja"
+        ]
+      ],
+      "when": [],
+      "out": "hours24",
+      "evidence": "24 časa prije početka štrajka upozorenja",
+      "unless": [
+        {
+          "field": "general",
+          "is": true,
+          "cite": "čl. 13",
+          "words": "U djelatnostima iz člana 11. ovog zakona štrajk se najavljuje poslodavcu najkasnije deset dana prije početka štrajka",
+          "reading": "čl. 6 st. 1 yields where the law sets another time limit ('ako ovim zakonom nije utvrđen drugi rok'); čl. 13 sets one for the activities of čl. 11"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 13",
+      "norm": "rs/zakon-o-strajku#cl-13",
+      "given": [
+        [
+          "general",
+          true,
+          "U djelatnostima iz člana 11. ovog zakona"
+        ]
+      ],
+      "when": [],
+      "out": "days10",
+      "evidence": "U djelatnostima iz člana 11. ovog zakona štrajk se najavljuje poslodavcu najkasnije deset dana prije početka štrajka, dostavljanjem pisane odluke o stupanju u štrajk."
+    }
+  ],
+  "readings": [
+    "Čl. 6 st. 1 has two time limits: seven days for a strike in general and 24 hours for a warning strike ('odnosno').",
+    "Čl. 13 names every strike in the activities of čl. 11, so a warning strike there is announced ten days ahead as well."
+  ],
+  "outside": [],
+  "known": []
+}

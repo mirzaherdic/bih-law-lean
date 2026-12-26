@@ -7574,6 +7574,29 @@
       "known": []
     },
     {
+      "id": "brcko-szzr-45",
+      "title": "Brčko Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 45 st. 1: least number of workers' representatives for safety, by the number of workers",
+      "module": "BihLaw.Discovery.BrckoSzzr45",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "brcko-zdm-56",
       "title": "Brčko law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
       "module": "BihLaw.Discovery.BrckoZdm56",
@@ -33807,6 +33830,176 @@
             "point": [
               17
             ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "rs-strajk-6",
+      "title": "RS Zakon o štrajku čl. 6 st. 1 and čl. 13: how long before its start a strike is announced to the employer",
+      "module": "BihLaw.Discovery.RsStrajk6",
+      "rules": 3,
+      "features": [
+        {
+          "field": "warning",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 1 st. 4"
+        },
+        {
+          "field": "general",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 6 st. 1 clause 1",
+          "exception": "čl. 13",
+          "when": {
+            "general": true
+          },
+          "reading": "čl. 6 st. 1 yields where the law sets another time limit ('ako ovim zakonom nije utvrđen drugi rok'); čl. 13 sets one for the activities of čl. 11"
+        },
+        {
+          "rule": "čl. 6 st. 1 clause 2",
+          "exception": "čl. 13",
+          "when": {
+            "general": true
+          },
+          "reading": "čl. 6 st. 1 yields where the law sets another time limit ('ako ovim zakonom nije utvrđen drugi rok'); čl. 13 sets one for the activities of čl. 11"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 6 st. 1 clause 1",
+                "čl. 13"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "warning": false,
+                  "general": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "warning": false,
+                  "general": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "warning": true,
+                  "general": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 6 st. 1 clause 2",
+                "čl. 13"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "warning": true,
+                  "general": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "warning": true,
+                  "general": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "warning": false,
+                  "general": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 6 st. 1 clause 1",
+            "čl. 13"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "warning": false,
+              "general": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 6 st. 1 clause 2",
+            "čl. 13"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "warning": true,
+              "general": true
+            },
+            "point": []
           },
           "verdict_without": "genuine"
         }

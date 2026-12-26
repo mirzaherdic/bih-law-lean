@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1183** (cross-checked: **1183**) · Candidates: **1622** · Rejected: **707**
+Certified: **1183** (cross-checked: **1183**) · Candidates: **1635** · Rejected: **707**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -22078,6 +22078,32 @@ A father of three children earns 80 % of the average net wage. The court must se
 - **Republika Srpska**, Porodični zakon, čl. 285 st. 3 (Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip)
   > Prilikom utvrđivanja mogućnosti lica koje je dužno da daje izdržavanje, sud će uzeti u obzir sva njegova primanja i stvarne mogućnosti da stiče povećanu zaradu, kao i njegove vlastite potrebe i zakonske obaveze po osnovu izdržavanja.
 
+### BIH-3729 · RS employer that hires a licensed organisation for safety at work: it must still appoint a worker for safety by written act (Zakon o zaštiti na radu čl. 15 st. 1 tač. a) vs it may choose the organisation instead (čl. 37 st. 2)
+
+Severity: high · Kind: permission conflict · Scope: intra act
+
+Who: every employer. Witness: a firm contracts all its safety work to a licensed organisation and appoints no worker of its own. Čl. 37 st. 2 allows that choice; čl. 15 st. 1 tač. a orders every employer to appoint a worker, and čl. 64 st. 1 tač. d fines the one that does not, 2.500 to 15.000 KM. Priority: one act and one time; both rules speak to every employer about the same work, so neither is special or later. Doubts: (1) systematic reading: čl. 15 may state only how a worker is appointed when the employer chooses to use its own; čl. 37 st. 4 and 5 regulate the choice in detail; (2) the fine speaks of 'lice', which may include a person of the organisation. The same pair in Brčko is a separate finding. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 15 st. 1 tač. a (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > Poslodavac je dužan da: … pisanim aktom odredi radnika za obavljanje poslova za zaštitu i zdravlje na radu
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 37 st. 2 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > poslodavac može da odredi jednog ili više od svojih radnika (u daljem tekstu: radnik za zaštitu i zdravlje na radu) ili da angažuje ovlašćene organizacije koje imaju licencu
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 64 st. 1 tač. d (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > aktom ne odredi lice za zaštitu i zdravlje na radu (član 15. stav 1. tačka a)
+
+### BIH-3730 · Brčko employer that engages an authorised organisation for safety at work: it must still name a worker for safety in writing (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 13 st. 1 tač. a) vs a worker or an authorised organisation, as it chooses (čl. 37 st. 2)
+
+Severity: high · Kind: permission conflict · Scope: intra act
+
+Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 13 st. 1 tač. a (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Poslodavac je dužan da: … aktom u pismenoj formi, imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 37 st. 2 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > poslodavac je dužan odrediti radnika za sigurnost i zaštitu zdravlja ili angažovati ovlaštenu organizaciju
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 67 st. 1 tač. d (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > aktom u pisanoj formi ne imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja (član 13 stav 1 tačka a))
+
 ### BIH-3740 · Which candidates of a list get its seats in the House of Representatives of the Federation: those at the top of the party's list (Ustav Federacije BiH čl. IV.A.3 st. 2) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 9.8 st. 2, 10.7 st. 2)
 
 Severity: high · Kind: duty conflict · Scope: entity vs state
@@ -37752,6 +37778,144 @@ Addressees: the parties to a collective dispute and the ministries. Witness: a d
 - **Federation of BiH**, Zakon o mirnom rješavanju radnih sporova, čl. 3 st. 2 (Službene novine Federacije BiH 49/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf)
   > Strane u individualnom, odnosno kolektivnom sporu same biraju miritelje i arbitre sa Liste miritelja i arbitara
 
+### BIH-3727 · RS strike in an activity of general interest: the parties must bring the dispute to the Agency within five days (Zakon o mirnom rješavanju radnih sporova čl. 32, 33 st. 1) vs they may bring it to a conciliation body once the strike has lasted eight days (Zakon o štrajku čl. 7 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the union and the employer in a collective dispute in an activity of general interest. Witness: hospital workers strike over the renewal of the collective agreement and the strike has lasted nine days; nobody has gone to the Agency. The disputes law obliges both parties to propose conciliation within five days of the dispute arising. The strike law leaves it to them ('mogu') whether to call in representatives or go to conciliation. Priority: same order and rank. The strike law's čl. 7 is later (23/20 against 91/16), and 23/20 also deleted its čl. 14. But neither rule is narrower: čl. 32 covers disputes with no strike, čl. 7 covers strikes in every activity, so lex specialis does not help and lex posterior would favour the strike law. Doubts: (1) 'mogu' may only open the way and not give leave to stay out of conciliation where another law orders it; (2) čl. 7 st. 2 itself sends to the disputes law ('u skladu sa zakonom …'), which may bring čl. 32 in; (3) the five days usually pass before the strike begins; (4) if the later law prevails the pair is settled. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 32 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > strane u kolektivnom pravnom i interesnom sporu dužne su da podnesu prijedlog Agenciji za mirno rješavanje nastalog spora
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 33 st. 1 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > Prijedlog iz člana 32. ovog zakona strane u sporu dužne su da podnesu u roku od pet dana od dana nastanka kolektivnog spora.
+- **Republika Srpska**, Zakon o štrajku, čl. 7 st. 2 (Službeni glasnik Republike Srpske 111/08, 23/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zakona%20o%20strajku_1_la.zip)
+  > Ako se spor ne riješi u roku od osam dana od početka štrajka, strane u sporu mogu pozvati da u rješavanju spora učestvuje predstavnik organa Republike … ili mogu iznijeti spor pred posebno tijelo za mirenje, u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova.
+
+### BIH-3728 · RS strike: going to conciliation is left to the employer and the strike committee (Zakon o štrajku čl. 7 st. 1) vs the employer and the union are fined for not going to it 'in the time limit set by this law' (čl. 23 st. 1 tač. a, čl. 24 st. 1 tač. b)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the employer (fine 1.000 to 5.000 KM) and the union that organises the strike (500 to 3.000 KM). Witness: after the decision to strike is delivered the employer negotiates in good faith, no agreement is reached, and it does not go to a conciliation body. Čl. 7 st. 1 obliges the parties to try to settle and says they 'may' bring the dispute before a conciliation body that they set up by agreement. Čl. 23 and 24 punish failing to enter conciliation, and cite čl. 7 st. 1. After 23/20 the law sets no time limit for conciliation. Priority: one act; both texts are in their 23/20 wording, neither is narrower in its words. Doubts: (1) the penal items cite čl. 7 st. 1 and may punish only what it orders, the failure to try to settle; read so nothing collides; (2) a court may hold that a fine whose time limit does not exist cannot be imposed. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o štrajku, čl. 7 st. 1 (Službeni glasnik Republike Srpske 111/08, 23/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zakona%20o%20strajku_1_la.zip)
+  > dužni su da od dana dostavljanja pisane odluke o stupanju u štrajk, kao i za vrijeme trajanja štrajka pokušaju da sporazumno riješe nastali spor ili mogu iznijeti spor pred posebno tijelo za mirenje, koje strane u sporu sporazumno osnivaju.
+- **Republika Srpska**, Zakon o štrajku, čl. 23 st. 1 tač. a (Službeni glasnik Republike Srpske 111/08, 23/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zakona%20o%20strajku_1_la.zip)
+  > ne pristupi postupku mirenja u roku utvrđenim ovim zakonom, odnosno postupku posredovanja (član 7. stav 1.)
+- **Republika Srpska**, Zakon o štrajku, čl. 24 st. 1 tač. b (Službeni glasnik Republike Srpske 111/08, 23/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zakona%20o%20strajku_1_la.zip)
+  > ne pristupi postupku mirenja u roku utvrđenim ovim zakonom, odnosno postupku posredovanja (član 7. stav 1.)
+
+### BIH-3731 · Brčko employer with neither a worker nor an organisation for safety at work: fine of 1.000 to 7.000 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 67 st. 1 tač. d) vs 500 to 5.000 KM (čl. 68 st. 1 tač. g)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the employer and the court or inspector that sets the fine. Witness: an employer names no worker and engages no organisation. That one omission falls under both items. A fine of 700 KM is allowed by čl. 68 and too low under čl. 67; one of 6.000 KM is allowed by čl. 67 and too high under čl. 68. The responsible person: 300 to 1.500 KM against 200 to 900 KM (st. 2 of each). Priority: one act and one time. Čl. 68 tač. g is narrower on its words (both omissions), so lex specialis may point to the lower range. Doubts: (1) if čl. 68 is the special rule, the pair is settled; (2) if the two items punish different duties (čl. 13 and čl. 37) they are two misdemeanours, for which čl. 14 of the misdemeanour law (sticaj) sets a fine for each, and both ranges are used side by side. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 67 st. 1 tač. d (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Novčanom kaznom od 1.000 do 7.000 KM kaznit će se za prekršaj poslodavac ako: … aktom u pisanoj formi ne imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 68 st. 1 tač. g (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Novčanom kaznom od 500 do 5.000 KM kaznit će se za prekršaj poslodavac ako: … za obavljanje poslova sigurnosti i zaštite zdravlja ne odredi radnika za sigurnost i zaštitu zdravlja ili angažuje ovlaštenu organizaciju
+
+### BIH-3732 · Brčko injury at work: data on it may go to others only with the worker's written consent (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 42 st. 3) vs the employer must report it to the inspection and the police and send the form to the health institution and the family doctor (čl. 21 st. 1, 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the employer. Witness: a worker is badly hurt and unconscious, or refuses consent. Within 24 hours the employer must report the injury to the labour inspection and the police and must send the form to the health institution and the family doctor. Čl. 42 st. 2 names only the pension and disability insurance funds; st. 3 allows the data to reach anyone else 'only' with the worker's written consent, and makes no exception for čl. 21. Priority: one act. Čl. 21 is narrower in recipients and čl. 42 st. 3 in consent being absent, so the scopes cross. Doubts: (1) čl. 21 may be read as a special duty that čl. 42 does not touch; (2) 'druga lica' may mean outsiders, not the authorities the law itself names; (3) čl. 42 deals mainly with data from medical examinations, and st. 2 may mean the funds' data only. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 42 st. 3 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Podaci iz stava 2 ovog člana mogu se dostavljati drugim licima, samo uz pismenu saglasnost radnika.
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 42 st. 2 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Podaci o povredama na radu, profesionalnim oboljenjima i bolestima u vezi s radom dostavljaju se nadležnim fondovima penzijskog i invalidskog osiguranja u skladu sa zakonom.
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 21 st. 1 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Poslodavac je dužan odmah, a najkasnije u roku od 24 sata od nastanka, usmeno ili pismeno prijaviti Inspekciji rada i Policiji Brčko distrikta Bosne i Hercegovine, svaku smrtnu, kolektivnu ili tešku povredu na radu
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 21 st. 2 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > poslodavac dostavlja radniku koji je pretrpio povredu, odnosno oboljenje, i ovlaštenoj zdravstvenoj ustanovi i porodičnom ljekaru
+
+### BIH-3733 · RS worker for safety (povjerenik) found unfit for a post of increased risk: the employer must move them to another post (Zakon o zaštiti na radu čl. 43 st. 3) vs may not move them while they hold the office (čl. 47 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: the employer of an elected workers' representative for safety (povjerenik) who works on a post of increased risk. Witness: the periodic examination finds that the representative no longer meets the special health conditions; they have acted within their powers throughout. Čl. 43 st. 3 obliges the employer to transfer them (fine 2.500 to 15.000 KM, čl. 64 st. 1 tač. u); čl. 47 st. 1 says the employer may not assign them to another post during the office. The law does not make consent of the representative or of the union an exception. Priority: one act, and the scopes cross (all unfit workers; all representatives), so neither is special or later. Doubts: (1) the ban ends '… ili ga na drugi način dovesti u nepovoljniji položaj': it may forbid only a transfer that is a disadvantage or a reprisal, and one ordered for health is neither; (2) the protection of life may be held to prevail. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 43 st. 3 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > zaposleni ne ispunjava posebne zdravstvene uslove za obavljanje poslova na radnom mjestu sa povećanim rizikom, poslodavac je dužan da ga premjesti na drugo radno mjesto koje odgovara njegovim zdravstvenim sposobnostima
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 47 st. 1 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > tokom obavljanja dužnosti ne može rasporediti na drugo radno mjesto ili drugom poslodavcu, otkazati mu ugovor o radu, smanjiti mu platu ili ga na drugi način dovesti u nepovoljniji položaj, ukoliko je povjerenik postupao u skladu sa svojim ovlašćenjima
+
+### BIH-3734 · RS worker who fails the special health conditions of a post of increased risk: no ground for dismissal (Zakon o zaštiti na radu čl. 43 st. 4) vs dismissal for lacking the abilities needed for the job (Zakon o radu čl. 179 st. 1 tač. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds that a crane operator no longer meets the special health conditions, a written warning and a period for improvement have passed, and the employer has no other suitable job. The labour law then allows dismissal for lack of the abilities needed; the safety law says this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (1/08), the labour rule general and later (1/16), so the two principles point opposite ways. Doubts: (1) 'sposobnosti' in čl. 179 may mean skill, not health, and the warning of čl. 181 fits skill better; then nothing collides; (2) reduced working capacity established by the competent body has its own rule, čl. 117 st. 3, which also ends in dismissal, but that is another finding of fact; (3) if the safety rule is only one of several crossing scopes, the later law prevails. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 43 st. 4 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > Neispunjavanje posebnih zdravstvenih uslova za rad na radnom mjestu sa povećanim rizikom ne može biti razlog za otkaz ugovora o radu.
+- **Republika Srpska**, Zakon o radu, čl. 179 st. 1 tač. 1 (Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip)
+  > ako ne ostvaruje rezultate rada ili nema potrebna znanja i sposobnosti za obavljanje poslova na kojima radi
+- **Republika Srpska**, Zakon o radu, čl. 181 (Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip)
+  > ako radnik ne poboljša rad u ostavljenom roku, a poslodavac ne može da mu obezbijedi drugi odgovarajući posao
+
+### BIH-3735 · Brčko worker who fails the health conditions of a post of increased risk: no ground for dismissal (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 43 st. 4) vs dismissal of a worker unable to perform the duties of employment (Zakon o radu čl. 112 st. 1 tač. b)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds a welder unfit for the post; the employer has told them fifteen days ahead and cannot reasonably be expected to give other work or retraining. Under the labour law it may dismiss, since the worker cannot perform the duties of the employment. The safety law says that this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (20/13), the labour rule general and later (34/19), so the two principles point opposite ways. Doubts: (1) the reason may be described as the lack of other work, not the unfitness; (2) the inability of čl. 112 may be read as subject to the ban; (3) čl. 87 st. 3 has its own dismissal for changed working capacity established by the medical assessment body, another fact. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 43 st. 4 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Neispunjavanje potrebnih zdravstvenih uslova za rad na radnom mjestu s povećanim rizikom ne može biti razlog za otkaz ugovora o radu.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 112 st. 1 tač. b (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Poslodavac može, uz propisani otkazni rok, otkazati radniku ugovor o radu ako za to postoje opravdani razlozi i to: … ako radnik nije u mogućnosti da izvršava svoje obaveze iz radnog odnosa
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 112 st. 2 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > ako se ne može osnovano očekivati od poslodavca da zaposli radnika na druge poslove ili da ga prekvalifikuje i dokvalifikuje za rad na drugim poslovima
+
+### BIH-3736 · Brčko legal person that prevents its workers from striking: fine of 500 to 5.000 KM (Zakon o štrajku čl. 14 st. 1 tač. a) vs 1.000 to 3.000 KM (Zakon o radu čl. 173 st. 1 tač. ssss)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the employer and the court that sets the fine. Witness: a company locks its workers in to stop them joining a lawful strike. A fine of 700 KM, or of 4.000 KM, is within the strike law's range and outside the labour law's. For the responsible person the ranges share only 500 KM (100 to 500 against 500 to 1.000); for an entrepreneur 200 to 1.000 KM (strike law čl. 14 st. 3) against 1.000 to 1.500 KM (labour law čl. 173 st. 5). The labour law also has a range for a repeated misdemeanour (st. 2, 4, 6), the strike law none. Priority: same order and rank; the strike law is of 3/06, the labour law of 34/19. Doubts: (1) if both items have the same scope the later labour law settles the pair; only if the labour item is wider (it speaks of the right to strike as a whole) is the strike item an earlier special rule against a later general one; (2) the labour item cites čl. 163, which forbids putting strikers at a disadvantage and forcing workers to strike, so it may not cover preventing; (3) two misdemeanours with a fine for each (sticaj, misdemeanour law čl. 14) are possible. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o štrajku, čl. 14 st. 1 tač. a (Službeni glasnik Brčko distrikta BiH 3/06) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20s--trajku/000%2003-06%20Zakon%20o%20s--trajku.pdf)
+  > Novčanom kaznom u iznosu od 500 do 5.000 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice: … ako uposlenike sprječava da učestvuju u štrajku suprotno članu 2 ovog zakona
+- **Brčko District**, Zakon o štrajku, čl. 14 st. 2 (Službeni glasnik Brčko distrikta BiH 3/06) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20s--trajku/000%2003-06%20Zakon%20o%20s--trajku.pdf)
+  > kaznit će se za prekršaj odgovorno lice u preduzeću ili drugom pravnom licu novčanom kaznom u iznosu od 100 do 500 KM
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 173 st. 1 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Novčanom kaznom od 1.000,00 KM do 3.000,00 KM, kaznit će se za prekršaj poslodavac – pravno lice ako: … onemogući pravo na štrajk i učestvovanje u štrajku u skladu s članom 163 ovog zakona
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 173 st. 3 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > kaznit će se i odgovorno lice u pravnom licu, novčanom kaznom od 500,00 KM do 1.000,00 KM
+
+### BIH-3737 · RS employer who is a natural person: fine for a safety breach up to 15.000 KM (Zakon o zaštiti na radu čl. 64 st. 1) vs no fine over 10.000 KM for a natural person (Zakon o prekršajima čl. 43 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: a natural person who employs someone without being an entrepreneur, and the court. Witness: a person employs household help (labour law čl. 46), does not report a fatal injury (čl. 64 st. 1 tač. f) and is fined 12.000 KM. The safety law makes every natural person with a worker an employer and sets one range for all employers; the misdemeanour law allows no fine over 10.000 KM for a natural person. For an entrepreneur the limit is 20.000 KM and nothing collides. Priority: same order and rank; the safety law is special and earlier (1/08), the misdemeanour law general and later (63/14), so the principles point opposite ways. Doubts: (1) čl. 43 st. 3 and čl. 4 st. 2 speak to whoever prescribes fines ('ne može se propisati'), not to the court that applies an existing one; (2) čl. 43 could be read as cutting the range for natural persons down to 10.000 KM, which leaves the fines up to that amount in common. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 64 st. 1 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > Novčanom kaznom od 2.500 do 15.000 KM kazniće se za prekršaj poslodavac
+- **Republika Srpska**, Zakon o zaštiti na radu, čl. 3 st. 1 (Službeni glasnik Republike Srpske 1/08, 13/10) [source](https://web.archive.org/web/20220125011847id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon%20o%20zastiti%20na%20radu.pdf)
+  > svako pravno i fizičko lice koje zapošljava jednog ili više radnika, uključujući i javne službe (u daljem tekstu: poslodavac)
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 43 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Za prekršaj propisan zakonom novčana kazna ne može se propisati za fizičko lice u iznosu većem od 10.000 KM
+
+### BIH-3739 · RS collective dispute over applying a collective agreement (pravni kolektivni radni spor) with no agreement reached: no rule says how the procedure ends (Zakon o mirnom rješavanju radnih sporova čl. 12 st. 5, 25, 31 st. 2)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Addressee: the director of the Agency. When no agreement is reached the law tells the director to stop the procedure in an individual dispute (čl. 12 st. 5, which also sends the parties to court) and in an interest dispute (čl. 31 st. 2). For the third kind, a collective dispute over applying a collective agreement or another general act (čl. 3 st. 1 tač. 4), čl. 25 st. 1 says only that parties who do not sign do not agree. Whether the director stops the procedure, and whether the parties are sent to court, is not said. Čl. 13 calls in the Zakon o opštem upravnom postupku; its articles on stopping a procedure cover withdrawal, death and settlement, not failure to agree. Doubts: (1) čl. 12 st. 5 opens with 'strana u radnom sporu', which čl. 3 defines as individual and collective, so 'individualnog' may be a slip and the rule meant for both; (2) analogy with čl. 31 st. 2 closes the case in practice; (3) nothing bars a claim in court meanwhile. A gap has no proof predicate and stays a candidate. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- Intended domain: every individual and collective labour dispute brought into the peaceful settlement procedure (čl. 1, čl. 3 st. 1 tač. 1 to 5)
+- declared in: Zakon o mirnom rješavanju radnih sporova, čl. 1
+- Situation with no applicable outcome: A union and an employer dispute how the collective agreement's pay clause applies. A conciliator is appointed, holds the hearing and sends a draft agreement; the employer does not sign it within seven days. The conciliator reports to the Agency.
+- Provisions read: Zakon o mirnom rješavanju radnih sporova whole: čl. 11, 12, 21 to 26 (this kind of dispute), 28, 30 and 31 (interest disputes), 34 to 36 (arbitration commission); Zakon o opštem upravnom postupku RS, called in by čl. 13: the articles on stopping the procedure (withdrawal čl. 119, death čl. 42, settlement čl. 122); Zakon o radu RS and Zakon o štrajku: no rule on ending the Agency's procedure
+- Why not silence or a discretion: No article leaves the end of this procedure to the director: čl. 25 st. 2 allows only an additional time limit, and čl. 12 st. 5 and 31 st. 2 order the conclusion for the two other kinds.
+
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 1 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > Ovim zakonom uređuju se način i postupak mirnog rješavanja individualnih i kolektivnih radnih sporova
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 12 st. 5 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > direktor Agencije donosi zaključak kojim se postupak mirnog rješavanja individualnog radnog spora obustavlja, a strane u sporu se upućuju na sudsku zaštitu
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 25 st. 1 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > U slučaju da strane u sporu u roku iz člana 24. stav 2. ovog zakona ne potpišu dostavljeni sporazum, smatraće se da nisu saglasne sa sporazumom.
+- **Republika Srpska**, Zakon o mirnom rješavanju radnih sporova, čl. 31 st. 2 (Službeni glasnik Republike Srpske 91/16) [source](https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf)
+  > postupak mirnog rješavanja interesnog kolektivnog radnog spora obustavlja zaključkom
+
 ### BIH-3745 · Foreigner naturalised without giving up the earlier citizenship because that is not allowed or cannot reasonably be asked: becomes a dual citizen without a bilateral treaty (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) vs dual citizenship only where a treaty approved by the Parliamentary Assembly exists (Ustav BiH čl. I st. 7 tač. d)
 
 Severity: medium · Kind: permission conflict · Scope: law vs law
@@ -44977,6 +45141,19 @@ Addressees: the two inspectorates and the employer. Witness: a worker of a compa
   > osim poslova nadzora za koje je ovim ili drugim zakonom utvrđeno da ih obavljaju federalni inspektori rada.
 - **Federation of BiH**, Zakon o radu, čl. 159 st. 1 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
   > Nadzor nad primjenom ovog zakona i na osnovu njega donesenih propisa, obavlja federalni, odnosno kantonalni inspektor rada.
+
+### BIH-3738 · Brčko legal person as employer: fine for a safety breach from 300 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 69 st. 1) vs no fine under 500 KM for a legal person (Zakon o prekršajima čl. 12 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+Who: a company that breaks one of the duties of čl. 69 st. 1, and the court. Witness: a company does not mark danger spots (tač. e) and is fined 400 KM. That is within the safety law's range, which is one for all employers; the misdemeanour law says no fine under 500 KM may be prescribed for a legal person, and even a mitigated one may not go below that (st. 3). Priority: same order and rank; the safety rule is special (20/13). The limit was in the first text of the misdemeanour law too (24/07 čl. 12 st. 3, 500 KM for a legal person); 6/22 replaced the paragraphs and printed it again as st. 4. Doubts: (1) if the 500 KM keep their date of 2007, the safety law is both special and later and settles the pair; only if 6/22 enacted the limit anew is it a later general rule against an earlier special one; (2) 'ne može se propisati' speaks to the legislator, not to the court; (3) every fine from 500 to 3.000 KM follows both laws. Record: documentation/leads/mh-2356-strike-safety-disputes.md.
+
+- **Brčko District**, Zakon o sigurnosti i zaštiti zdravlja radnika na radu, čl. 69 st. 1 (Službeni glasnik Brčko distrikta BiH 20/13, 7/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu/000%2020-13%20Zakon%20o%20sigurnosti%20i%20zas--titi%20zdravlja%20radnika%20na%20radu.pdf)
+  > Novčanom kaznom od 300 do 3.000 KM kaznit će se za prekršaj poslodavac
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 12 st. 4 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/004B6-22%20%20Zakon%20o%20izmjeni%20Zakona%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > za pravno lice u iznosu nižem od 500,00 KM
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 12 st. 3 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/004B6-22%20%20Zakon%20o%20izmjeni%20Zakona%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > sud može učiniocu ublažiti novčanu kaznu do visine propisane stavom 4 ovog člana
 
 ### BIH-3748 · Length of the term of a city council and the way it is elected: set by the city's statute (Ustav Federacije BiH čl. VI.A st. 4) vs four years and proportional allotment fixed by the state law (Izborni zakon BiH čl. 13.11, 13.10 st. 2)
 

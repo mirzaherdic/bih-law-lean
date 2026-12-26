@@ -57,6 +57,7 @@ import BihLaw.Discovery.BrckoPz226
 import BihLaw.Discovery.BrckoPz26
 import BihLaw.Discovery.BrckoPz81
 import BihLaw.Discovery.BrckoStatut33
+import BihLaw.Discovery.BrckoSzzr45
 import BihLaw.Discovery.BrckoZdm56
 import BihLaw.Discovery.BrckoZdm72
 import BihLaw.Discovery.BrckoZus17
@@ -245,6 +246,7 @@ import BihLaw.Discovery.RsPosn16
 import BihLaw.Discovery.RsPous26
 import BihLaw.Discovery.RsPpsr7
 import BihLaw.Discovery.RsPz35
+import BihLaw.Discovery.RsStrajk6
 import BihLaw.Discovery.RsZdm56
 import BihLaw.Discovery.RsZdm72
 import BihLaw.Discovery.RsZlp24

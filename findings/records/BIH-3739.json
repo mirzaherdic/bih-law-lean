@@ -1,0 +1,60 @@
+{
+  "id": "BIH-3739",
+  "title": "RS collective dispute over applying a collective agreement (pravni kolektivni radni spor) with no agreement reached: no rule says how the procedure ends (Zakon o mirnom rješavanju radnih sporova čl. 12 st. 5, 25, 31 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službeni glasnik Republike Srpske 91/16",
+      "article": "čl. 1",
+      "url": "https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf",
+      "quote": "Ovim zakonom uređuju se način i postupak mirnog rješavanja individualnih i kolektivnih radnih sporova"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službeni glasnik Republike Srpske 91/16",
+      "article": "čl. 12 st. 5",
+      "url": "https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf",
+      "quote": "direktor Agencije donosi zaključak kojim se postupak mirnog rješavanja individualnog radnog spora obustavlja, a strane u sporu se upućuju na sudsku zaštitu"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službeni glasnik Republike Srpske 91/16",
+      "article": "čl. 25 st. 1",
+      "url": "https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf",
+      "quote": "U slučaju da strane u sporu u roku iz člana 24. stav 2. ovog zakona ne potpišu dostavljeni sporazum, smatraće se da nisu saglasne sa sporazumom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službeni glasnik Republike Srpske 91/16",
+      "article": "čl. 31 st. 2",
+      "url": "https://web.archive.org/web/20220308195855id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-Mirno-rjesavanje-sporova.pdf",
+      "quote": "postupak mirnog rješavanja interesnog kolektivnog radnog spora obustavlja zaključkom"
+    }
+  ],
+  "explanation": "Addressee: the director of the Agency. When no agreement is reached the law tells the director to stop the procedure in an individual dispute (čl. 12 st. 5, which also sends the parties to court) and in an interest dispute (čl. 31 st. 2). For the third kind, a collective dispute over applying a collective agreement or another general act (čl. 3 st. 1 tač. 4), čl. 25 st. 1 says only that parties who do not sign do not agree. Whether the director stops the procedure, and whether the parties are sent to court, is not said. Čl. 13 calls in the Zakon o opštem upravnom postupku; its articles on stopping a procedure cover withdrawal, death and settlement, not failure to agree. Doubts: (1) čl. 12 st. 5 opens with 'strana u radnom sporu', which čl. 3 defines as individual and collective, so 'individualnog' may be a slip and the rule meant for both; (2) analogy with čl. 31 st. 2 closes the case in practice; (3) nothing bars a claim in court meanwhile. A gap has no proof predicate and stays a candidate. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "found_in": "MH-2356",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "every individual and collective labour dispute brought into the peaceful settlement procedure (čl. 1, čl. 3 st. 1 tač. 1 to 5)",
+    "domain_norm": 1,
+    "situation": "A union and an employer dispute how the collective agreement's pay clause applies. A conciliator is appointed, holds the hearing and sends a draft agreement; the employer does not sign it within seven days. The conciliator reports to the Agency.",
+    "searched": [
+      "Zakon o mirnom rješavanju radnih sporova whole: čl. 11, 12, 21 to 26 (this kind of dispute), 28, 30 and 31 (interest disputes), 34 to 36 (arbitration commission)",
+      "Zakon o opštem upravnom postupku RS, called in by čl. 13: the articles on stopping the procedure (withdrawal čl. 119, death čl. 42, settlement čl. 122)",
+      "Zakon o radu RS and Zakon o štrajku: no rule on ending the Agency's procedure"
+    ],
+    "not_discretion": "No article leaves the end of this procedure to the director: čl. 25 st. 2 allows only an additional time limit, and čl. 12 st. 5 and 31 st. 2 order the conclusion for the two other kinds."
+  }
+}

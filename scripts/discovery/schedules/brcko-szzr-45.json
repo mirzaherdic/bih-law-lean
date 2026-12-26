@@ -1,0 +1,116 @@
+{
+  "act_dir": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu",
+  "act": "Zakon o sigurnosti i zaštiti zdravlja radnika na radu",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 20/13, 7/21",
+  "version": "20/13 with 7/21 applied",
+  "id": "brcko-szzr-45",
+  "module": "BrckoSzzr45",
+  "title": "Brčko Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 45 st. 1: least number of workers' representatives for safety, by the number of workers",
+  "situation": {
+    "name": "SafetyRepresentatives",
+    "doc": "One employer in the Brčko District, by the number of workers it employs."
+  },
+  "measures": [
+    {
+      "field": "workers",
+      "name": "broj zaposlenih kod poslodavca",
+      "unit": "radnik",
+      "evidence": {
+        "article": "čl. 45 st. 1 tač. a",
+        "quote": "jedan predstavnik radnika kod poslodavca koji zapošljava od 21 do 100 radnika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Representatives45",
+    "doc": "the least number of workers' representatives",
+    "values": [
+      {
+        "ctor": "one",
+        "label": "jedan predstavnik"
+      },
+      {
+        "ctor": "two",
+        "label": "dva predstavnika"
+      },
+      {
+        "ctor": "three",
+        "label": "tri predstavnika"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "workers",
+        21
+      ]
+    ],
+    "doc": "every employer with at least 21 workers, where the first band begins; for fewer workers the article sets no number and čl. 44 still lets the workers elect a representative, which is not a gap",
+    "evidence": {
+      "article": "čl. 45 st. 1",
+      "quote": "Broj predstavnika radnika zavisi od broja zaposlenih kod poslodavca i to najmanje"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 45 st. 1 tač. a",
+      "norm": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu#cl-45-1-ta",
+      "when": [
+        [
+          "ge",
+          "workers",
+          21
+        ],
+        [
+          "le",
+          "workers",
+          100
+        ]
+      ],
+      "out": "one",
+      "evidence": "jedan predstavnik radnika kod poslodavca koji zapošljava od 21 do 100 radnika"
+    },
+    {
+      "cite": "čl. 45 st. 1 tač. b",
+      "norm": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu#cl-45-1-tb",
+      "when": [
+        [
+          "ge",
+          "workers",
+          101
+        ],
+        [
+          "le",
+          "workers",
+          500
+        ]
+      ],
+      "out": "two",
+      "evidence": "dva predstavnika radnika kod poslodavca koji zapošljava od 101 do 500 radnika"
+    },
+    {
+      "cite": "čl. 45 st. 1 tač. c",
+      "norm": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu#cl-45-1-tc",
+      "when": [
+        [
+          "gt",
+          "workers",
+          500
+        ]
+      ],
+      "out": "three",
+      "evidence": "tri predstavnika kod poslodavca koji zapošljava više od 500 radnika"
+    }
+  ],
+  "readings": [
+    "'od 21 do 100' takes both ends in, 'više od 500' is above 500.",
+    "The numbers are the least number of each band ('najmanje'); they are compared as different values, although three representatives also satisfy a lower minimum."
+  ],
+  "outside": [],
+  "known": []
+}
