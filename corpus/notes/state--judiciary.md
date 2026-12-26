@@ -124,6 +124,8 @@ Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/s
 
 ## Zakon o Sudu BiH (MH-2317)
 
+The leads below were searched in MH-2346: `documentation/leads/mh-2346-courts-of-bih.md`.
+
 Acts: `state/zakon-o-sudu-bosne-i-hercegovine`
 
 - **Addressees.** 'Sud' is the Court of BiH. A 'secretary' (sekretar, čl. 18 to 20) serves one division or section; the secretary general heads the Joint Secretariat, the registrar the Registry of Sections I and II (čl. 17).
@@ -136,6 +138,8 @@ Acts: `state/zakon-o-sudu-bosne-i-hercegovine`
   - čl. 19 is headed 'Odjela III. Upravnog odjeljenja', a division that has no sections (čl. 10 st. 3).
 
 ## Pravila Ustavnog suda BiH (MH-2317)
+
+The leads below were searched in MH-2346: `documentation/leads/mh-2346-courts-of-bih.md`.
 
 Acts: `state/pravila-ustavnog-suda-bosne-i-hercegovine`
 

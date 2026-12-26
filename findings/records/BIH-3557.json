@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3557",
+  "title": "Representative of a party in civil proceedings before the Court of BiH who is not an attorney (a spouse, a relative, an employee): allowed (Zakon o parničnom postupku pred Sudom BiH čl. 241 st. 1) vs must be entered in the register of attorneys unless the Court gives leave in the single case (Zakon o Sudu BiH čl. 6 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+      "article": "čl. 241 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_parnicnom_postupku_pred_Sudom_BiH-izmjene.bos.pdf",
+      "quote": "Punomoćnik može biti advokat, advokatsko društvo ili zaposlenik službe za besplatnu pravnu pomoć, kao i, za pravna lica, zaposlenik tog pravnog lica, a za fizička lica bračni, odnosno vanbračni drug stranke"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Da bi se opunomoćenik pojavio, odnosno postupao pred Sudom, mora biti upisan u imenik advokata nadležnog organa u Bosni i Hercegovini priznatog od Suda."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Sud može u svakom pojedinačnom slučaju posebno dozvoliti postupanje pred Sudom opunomoćeniku koji ne ispunjava uslove iz prethodnog stava."
+    }
+  ],
+  "explanation": "Addressee: the representative and the Court. Witness: a claimant in a claim for damages against an institution of BiH is represented at first instance by the claimant's spouse, who is not an attorney, and the Court has given no special leave. The civil procedure law lets a spouse act; the law on the Court lets nobody act who is not in a register of attorneys unless the Court gives leave in the case. Priority: the civil procedure law is the special one (civil cases only). Its rule is of 36/04 (August 2004), with the degrees of kinship changed by 58/13. The law on the Court is of 2000, amended until 32/07; the amending laws are not in the corpus, so the date of čl. 6 st. 1 and 2 is open. If they are older than August 2004, or if čl. 241 counts as written by 58/13, the civil procedure law is special and later and the pair is settled; if not, the two rules point opposite ways. The certify session must date čl. 6 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

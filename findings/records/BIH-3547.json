@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3547",
+  "title": "Judge of the Constitutional Court of BiH who turns 70 before a successor is elected: goes on in office until the successor takes over (Pravila Ustavnog suda čl. 99a st. 1) vs serves until the age of 70 (Ustav BiH čl. VI st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravila Ustavnog suda Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 94/14 (prečišćeni tekst), 47/23, 41/24",
+      "article": "čl. 99a st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/GyWWxd0hdaQ=",
+      "quote": "Izuzetno, ukoliko nadležni organ ne izabere sudiju do dana prestanka mandata sudije zbog starosne dobi, taj sudija će nastaviti vršiti sudijsku dužnost sve dok nadležni organ ne izabere novog sudiju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. VI st. 1 tač. c",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Sudije koje će biti imenovani nakon prvog saziva služiće do navršenih 70 godina života, izuzev ako podnesu ostavku ili budu s razlogom razriješeni na osnovu konsenzusa ostalih sudija."
+    }
+  ],
+  "explanation": "Addressee: a judge appointed after the first composition of the Court. Witness: the judge turns 70 and the parliament that elects the successor has not done so. The Rules (čl. 99a, added by 41/24) say the judge 'će nastaviti vršiti sudijsku dužnost' until a new judge takes over; the Constitution has the judge serve 'do navršenih 70 godina života' and names only two exceptions, resignation and dismissal, both of which end the office earlier. The Rules themselves call age 70 the end of the term ('prestanka mandata sudije zbog starosne dobi') and the time after it an extension. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt: the constitutional sentence can be read as fixing the length of the term and not as forbidding a temporary continuation where the seat would stay empty, a purpose the Court may invoke to keep its quorum (čl. VI st. 2 tač. a). Against that: the Constitution lists its exceptions and has none for a late election. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

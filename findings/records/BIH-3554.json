@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3554",
+  "title": "Appeal in enforcement proceedings before the Court of BiH: decided by a panel of the Administrative Division (Zakon o izvršnom postupku pred Sudom BiH čl. 10 st. 1) vs by Section III of the Appellate Division, which decides appeals against decisions of the Administrative Division (Zakon o Sudu BiH čl. 16 st. 1 tač. c, čl. 9 st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 10 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "Izvršni postupak i postupak obezbjeđenja provodi i odluke donosi sudija pojedinac Upravnog odjeljenja Suda (u daljem tekstu: sudija pojedinac), a po žalbi, odnosno prigovoru odlučuje Vijeće Upravnog odjeljenja Suda, sastavljeno od trojice sudija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 16 st. 1 tač. c",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Odjel III. odlučuje po žalbama na odluke Odjela III. Krivičnog odjeljenja i na odluke Upravnog odjeljenja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 9 st. 1 tač. b",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "žalbama protiv presuda ili odluka koje donese Upravno odjeljenje ovog Suda;"
+    }
+  ],
+  "explanation": "Addressee: the Court of BiH. Witness: a debtor appeals against an enforcement order that a single judge of the Administrative Division made. The enforcement law gives the appeal to a panel of three judges of the same division (čl. 10 st. 1, čl. 42 st. 1). The order is a decision of the Administrative Division, and the law on the Court gives appeals against its decisions, without exception, to the Appellate Division, Section III. One appeal cannot be decided by both. Priority: the enforcement law is the special one. It is of 2003 (18/03). The law on the Court is of 2000 and was amended until 32/07 before the consolidated text 49/09; the corpus does not hold the amending laws, so it is open which of them wrote čl. 9 and 16. If čl. 16 with its three sections was written after July 2003, the later general and the earlier special law point opposite ways and the pair stays unsettled; if it is older, the enforcement law is special and later and the pair is settled. The certify session must date čl. 9 and 16 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

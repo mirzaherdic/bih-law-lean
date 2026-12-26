@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3555",
+  "title": "First-instance enforcement decisions of the Court of BiH: made by a single judge of the Administrative Division (Zakon o izvršnom postupku pred Sudom BiH čl. 10 st. 1) vs the divisions of the Court decide in panels of three judges (Zakon o Sudu BiH čl. 13 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 10 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "Izvršni postupak i postupak obezbjeđenja provodi i odluke donosi sudija pojedinac Upravnog odjeljenja Suda (u daljem tekstu: sudija pojedinac)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 13 st. 4",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Odjeljenja sude u vijećima sastavljenim od po trojice sudija."
+    }
+  ],
+  "explanation": "Addressee: the Court of BiH. Witness: a creditor asks for enforcement of a final judgment of the Court; the enforcement law has a single judge of the Administrative Division decide, the law on the Court has its divisions sit in panels of three and names no single judge but those for preliminary proceedings in criminal cases (čl. 14 st. 2). Priority: the enforcement law (18/03, July 2003) is the special one. It is open which act wrote čl. 13 st. 4 (the law is of 2000, amended until 32/07; the amending laws are not in the corpus): if it is later than July 2003, the special and the later rule point opposite ways; if it is older, the pair is settled for the enforcement law. Doubt: 'sude' may mean trying a case and leave enforcement out. The same question for civil cases is settled: čl. 18 st. 1 of the civil procedure law (single judge) was written by 84/07 (November 2007), after the last amendment of the law on the Court before its consolidation, and is special. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

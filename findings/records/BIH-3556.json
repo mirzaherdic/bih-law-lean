@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3556",
+  "title": "Request to reopen a property dispute finally decided by the Court of BiH: decided by a single judge of the Appellate Division (Zakon o parničnom postupku pred Sudom BiH čl. 18 st. 4) vs within the administrative jurisdiction of the Court and left out of the appellate one (Zakon o Sudu BiH čl. 8 st. 2 tač. d, čl. 9 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+      "article": "čl. 18 st. 4",
+      "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+      "quote": "U postupku po prijedlogu za ponavljanje postupka odlučuje sudija Apelacionog odjeljenja Suda, kao sudija pojedinac."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 9 st. 1 tač. c",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "vanrednim pravnim lijekovima protiv pravosnažnih odluka koje su donijela odjeljenja Suda, osim zahtjeva za ponavljanje postupka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 8 st. 2 tač. d",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "odlučuje o ponavljanju postupka u sporovima iz stava (1) i stava (2) tač. a) i b)."
+    }
+  ],
+  "explanation": "Addressee: the Court of BiH. Witness: an entity that lost a property dispute with the state (law on the Court čl. 8 st. 2 tač. b; civil procedure law čl. 1 st. 1) asks for the proceedings to be reopened because of new evidence. The civil procedure law gives the request to a judge of the Appellate Division sitting alone (čl. 18 st. 4, repeated in čl. 225). The law on the Court puts reopening in these very disputes under 'Upravna nadležnost' and takes requests for reopening out of the 'Apelaciona nadležnost'. Priority: the scopes cross (the civil procedure law covers other property disputes too, čl. 8 st. 2 tač. d also administrative disputes), so only the date can decide. Čl. 18 st. 4 is of 36/04 (August 2004); which act wrote čl. 8 and 9 of the law on the Court (2000, amended until 32/07) is not known, because the amending laws are not in the corpus. If they are older, the civil procedure law is later and settles the pair; if they are later, the law on the Court does. Doubt: čl. 7 to 9 may give jurisdiction to the Court as a whole and not to its divisions; but čl. 9 speaks of one division reviewing the others, and čl. 10 st. 2 names the divisions after the three jurisdictions. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

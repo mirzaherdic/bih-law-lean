@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3551",
+  "title": "Case before the Constitutional Court of BiH decided without a public hearing: allowed unless the Court finds one necessary (Pravila Ustavnog suda čl. 46 st. 1, čl. 14) vs the Court is to hold public hearings (Ustav BiH čl. VI st. 2 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravila Ustavnog suda Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 94/14 (prečišćeni tekst), 47/23, 41/24",
+      "article": "čl. 46 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/Cgztz5k76kjn45hHzUG4GZm4=",
+      "quote": "Kada je u postupku pred Ustavnim sudom potrebno neposredno raspraviti pitanje značajno za donošenje odluke, Ustavni sud će u Plenarnoj sjednici održati javnu raspravu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravila Ustavnog suda Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 94/14 (prečišćeni tekst), 47/23, 41/24",
+      "article": "čl. 14",
+      "url": "https://www.sluzbenilist.ba/page/akt/Cgztz5k76kjn45hHzUG4GZm4=",
+      "quote": "Javnost postupka pred Ustavnim sudom isključena je na sjednicama Suda, osim na javnoj raspravi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. VI st. 2 tač. b",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Sud će voditi javne rasprave, a svoje odluke će javno obrazlagati i objavljivati."
+    }
+  ],
+  "explanation": "Addressee: the Constitutional Court. Witness: the Court decides a dispute between the entities on the file, in a session closed to the public, because no judge proposes a hearing. The Rules allow it: a public hearing is held only when a question has to be discussed directly (čl. 46 st. 1, read a contrario; st. 2 leaves the need to the Court), and every other session is closed (čl. 14). The Constitution says 'Sud će voditi javne rasprave'. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt, and a serious one: the constitutional sentence may only say that the hearings the Court holds are public, not that every case needs one; on that reading nothing collides. For the strict reading speaks that the same sentence states two more duties for all decisions (reasons and publication). The certify session must choose the reading first; the a contrario permission is an inference too. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

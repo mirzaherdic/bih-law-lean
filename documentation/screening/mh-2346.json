@@ -1,0 +1,200 @@
+{
+ "issue": "MH-2346",
+ "kind": "sweep",
+ "title": "Law on the Court of BiH and Rules of the Constitutional Court of BiH, within themselves and against the Constitution, procedure, Council and election laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-sudu-bosne-i-hercegovine",
+   "fingerprint": "991f63c1906e2494c72c59a2ef6d42475246beac859228d8a795bc26d84bef81",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravila-ustavnog-suda-bosne-i-hercegovine",
+   "fingerprint": "3d0db5fe73709db5fc44d4aa073cad1ec190a8ffd550892d6575a7f4b89c121d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "Both acts read whole and compared with the Constitution čl. IV and VI and the relevant provisions of the election, Council, civil procedure and enforcement laws named in the leads file; the rest of the last two was only searched by word. Criminal procedure, administrative disputes, pay and budget laws not compared. Dropped pairs with reasons in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-3547",
+     "BIH-3548",
+     "BIH-3549",
+     "BIH-3550",
+     "BIH-3551",
+     "BIH-3552",
+     "BIH-3553",
+     "BIH-3554",
+     "BIH-3555",
+     "BIH-3556",
+     "BIH-3557",
+     "BIH-3558"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZS čl. 7–9, 13, 14, 16",
+     "PUS čl. 9, 10, 12"
+    ],
+    "note": "Who decides which matter (divisions and sections; Plenary Session, Grand and Small Chamber): the categories overlap by open clauses (cases put on the agenda, other matters). Not put on a finite type; read by hand in the ordinary reading.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZS čl. 13, 23, 24",
+     "PUS čl. 10, 11, 18, 22, 37, 43, 48, 61, 63, 66–68, 75, 84, 99, 101"
+    ],
+    "note": "Time limits counted from different events (adoption, receipt, publication, knowledge) and single numbers of judges; no two bands on one measure within an act. The election appeal (15 days from adoption, two days from receipt) is two measures and was read by hand (BIH-3558).",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "Every condition read; none excludes itself. ZS čl. 24 st. 1–5 are spent by time, not dead by their conditions; the wrong references (ZS čl. 22 st. 2; PUS čl. 36 st. 5, 42 st. 8, 90 st. 3) leave a case to apply to.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "Every duty read with what starts it. A judge who may not abstain (PUS čl. 42 st. 3) and one who is recused (čl. 90) are different cases; the four groups of PUS čl. 86 st. 3 can be filled if st. 2 opens the post to all judges.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "The tool lists two definitions, both headings read as terms (PUS čl. 4, 25), no circle and no term defined twice; the law has none.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-sudu-bosne-i-hercegovine corpus/state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "PUS čl. 1 read against the parts: procedure not regulated is decided in each case (čl. 76), also a Small Chamber without unanimity and the incapacity of a member of the Presidency. ZS leaves the procedure to the procedural laws and the Poslovnik (čl. 4), which is not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS čl. 1–25",
+     "PUS čl. 1–118, 99a"
+    ],
+    "note": "All norms of the candidates are in force today by meta.json (PUS last changed by 41/24, ZS by 97/09). The transition of ZS čl. 24 st. 1–5 is over; PUS čl. 116 chooses the version for old cases. Which act wrote ZS čl. 6, 8, 9, 13, 16 and 23 is not known: a question of lex posterior, stated in BIH-3554 to 3558, not of validity.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PUS čl. 12, 83, 86",
+     "ZS čl. 13"
+    ],
+    "note": "No shares of one whole. The composition rules of PUS čl. 12, 83 and 86 were read together: president and vice-presidents from four groups can be elected and the Small Chamber formed.",
+    "evidence": [
+     "documentation/leads/mh-2346-courts-of-bih.md"
+    ],
+    "acts": [
+     "state/zakon-o-sudu-bosne-i-hercegovine",
+     "state/pravila-ustavnog-suda-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}

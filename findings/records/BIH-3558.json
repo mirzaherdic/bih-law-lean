@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3558",
+  "title": "Appeal to the Court of BiH against a decision of the Central Election Commission: within 15 days of its adoption (Zakon o Sudu BiH čl. 23 st. 3) vs within two days of its receipt (Izborni zakon BiH čl. 6.9 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Žalba se ulaže u roku od 15 dana od dana donošenja odluke posljednje instance."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Sudu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+      "quote": "Protiv odluke bilo kojeg tijela u Bosni i Hercegovini, u entitetima i protiv odluke sudova posljednje instance u Brčko Distriktu BiH može se uložiti žalba Odjelu III. Apelacionog odjeljenja, u smislu člana 9. stav (2) tačka a), ako to nije predmet druge redovne žalbe."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 6.9 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Žalba se podnosi Apelacionom odjelu Suda Bosne i Hercegovine u roku od dva dana od dana prijema odluke Centralne izborne komisije BiH."
+    }
+  ],
+  "explanation": "Addressee: a party or candidate who appeals against a decision of the Central Election Commission, and the Court. Witness: the decision is adopted and received on the same day and the appeal is lodged on the tenth day. The law on the Court gives 15 days, so the appeal is in time; the Izborni zakon gives two, so it is out of time. (The times for deciding, 10 days in čl. 23 st. 4 and three in čl. 6.9 st. 3, can be met together.) Priority: the Izborni zakon is the special law, since čl. 23 covers decisions of any body in an election matter and čl. 6.9 those of the Commission. It is of 2001 (23/01) and its čl. 6.9 was changed since (33/08 for st. 3, 24/24 for st. 4). The law on the Court is of 2000, amended until 32/07; the corpus does not hold its amending laws, so it is open which act wrote čl. 23, and the act that wrote the two days of čl. 6.9 st. 1 was not traced here. If čl. 6.9 st. 1 is the later one, it is special and later and the pair is settled, which is the likelier result; the certify session must date both first and reject with that proof if so. Second doubt: 'ako to nije predmet druge redovne žalbe' may take decisions with an appeal of their own, such as this one, out of čl. 23 altogether. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The Izborni zakon from the Parliamentary Assembly's unofficial consolidated text (May 2024). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "found_in": "MH-2346",
+  "found_at": "2026-12-26"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2346 · Law on the Court of BiH and Rules of the Constitutional Court of BiH searched against the Constitution, election, Council, civil procedure and enforcement laws; 12 candidates (BIH-3547 to BIH-3558)
 - 2026-12-26 · MH-2342 · Bosnian text of Amendments XLVI-XLVIII to the Constitution of Bosansko-podrinjski kanton (8/04, items 398-399, p. 663) searched on the official sites, not found; no change to the act; handed back for a copy of the page
 - 2026-12-26 · MH-2344 · RS (109/05, 63/11) and Brčko (4/00, 1/01) laws on administrative disputes searched: 5 candidates (BIH-3519 to 3523), 2 schedules (rs-zus-15, brcko-zus-17), record mh-2344.json
 - 2026-12-26 · MH-2343 · Constitutions of Zeničko-dobojski and Bosansko-podrinjski kanton searched: 17 candidates (BIH-3502 to 3518), 7 and 10, most twins of findings on parallel constitutions; certify batches MH-2426 to MH-2428. Four BPK paragraphs read only in English stay unsearched (MH-2342)
