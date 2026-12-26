@@ -318,3 +318,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on the seal of the Federation (MH-2124) | `fbih--administration` |
 | Authentic interpretation of the amendments to the law on the Council of Ministers (MH-2128) | `state--courts-and-officials` |
 | FBiH law on records in health care (MH-2168) | `fbih--health-and-pensions` |
+| FBiH rulebook on individual report forms in health care (MH-2176) | `fbih--health-records` |

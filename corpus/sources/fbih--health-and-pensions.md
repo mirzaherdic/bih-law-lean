@@ -224,7 +224,7 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 - **Text used**: gazette pages of the Federal Ministry of Health, `https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf`
   (SHA-256 `c440039ca8e7…`): Unicode text layer, all three language versions. The page of the law (`/zakoni/16/…`) links nothing else.
   The scan on lkhnzk.org was not needed.
-- **Amendments**: none in the act lists 2012–2026 (the six usual issues not conclusive). Rulebooks seen there, **not read**: 61/18 (3. 8. 2018),
+- **Amendments**: none in the act lists 2012–2026 (the six usual issues not conclusive). Rulebooks seen there (sources: MH-2176, `fbih--health-records.md`): 61/18 (3. 8. 2018),
   two (basic medical documentation; individual report forms), each amended in 72/22 (9. 9. 2022).
   A search engine lists the second under `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/fmz-pravilnik-o-obliku-i-nacinu-vodenja-obrazaca-sl-n-61-18-.pdf`;
   the address answered with an HTML page.

@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o obliku, sadržaju i načinu vođenja individualnih izvještajnih obrazaca i drugih pomoćnih obrazaca za vođenje evidencija",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 61/18, 72/22",
+  "source_urls": [
+    "https://www.zzjzfbih.ba/wp-content/uploads/2018/10/FMZ-Pravilnici-medicinska-dokumentacija-sl-N-61-18-ilovepdf-compressed.pdf",
+    "https://www.zzjzfbih.ba/wp-content/uploads/2022/11/2-Pravilnik-o-izmj.idop_.Pravilnika-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvj.obrazaca_Sl.n.FBiH-br.-72-12.pdf"
+  ],
+  "fetched_at": "2026-12-26T02:44:03Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 55 st. 1 of the Zakon o evidencijama u oblasti zdravstva (37/12; corpus/fbih/zakon-o-evidencijama-u-oblasti-zdravstva), Službene novine Federacije BiH 61/18 of 3. 8. 2018 (act 1174), in force on the eighth day after publication (čl. 12), 11. 8. 2018, applied from 1. 1. 2019. Amended by 72/22 of 9. 9. 2022 (act 1604), in force 17. 9. 2022: its čl. 2 (čl. 4 st. 1 tač. i to k, st. 6 and three forms of Prilog 2) applies from that day, its čl. 1 and 3 (form 17-I-PDM, čl. 8a) from 1. 1. 2023 (72/22 čl. 4).",
+    "Text: gazette pages posted by the Institute of Public Health of the Federation of BiH (scripts/corpus/fbih_health_report_forms.py). The Bosnian text of 61/18 is taken; the script checks on every run that the Croatian and the Serbian text have the same articles, paragraphs, list items and numbers. The copy of the Kanton Sarajevo ministry of internal affairs (three pages, Wayback Machine) has the same Bosnian text. The text layer of 72/22 lacks the letters with diacritics; its Bosnian text was read on the page. The enacting clause and the signature are left out.",
+    "Amendments: 72/22 (9. 9. 2022) only, in the act lists of Službene novine FBiH 2018–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match EVIDENCIJ --match 'MEDICINSK\\w* DOKUMENTACIJ' --match 'IZVJE.TAJNIH OBRAZACA'; read 2026-12-26, MH-2176; issues whose page lists no act and whose PDF was not conclusive are not covered: 2018/090, 2019/059, 061, 2022/004, 005).",
+    "Amendments applied by amend.py (scripts/corpus/amendments/fbih-<slug>.json). 72/22 čl. 2 st. 1 adds the items i), j), k) after h) and leaves the full stop of h); its items i) and j) have no comma. The gazette prints no consolidated text.",
+    "Forms: 'Obrazac 10' is the birth report form of Prilog 1 ('Prijava porođaja'), printed with the mark 'Obr.br. 10-I-PP', transcribed from the page images (61/18 pp. 75 and 76). 'Prilog 2' holds the auxiliary forms of 61/18 (p. 92) and, after 'Ljekarsko uvjerenje', the three certificates 72/22 added (pp. 73 to 75). Boxes and drawn lines are written [ ] and ___.",
+    "Not ingested: the other forms of Prilog 1 (61/18 pp. 70 to 74 and 77 to 91: 1-I-BSL, 1-I-BSL-ONKO, 1-I-BSL-PSIH, 11-I-PT with the report of complications, 12-I-NP, 13-I-PB, 15-I-PPS, 16-I-PMN, 18-I-PBI, 19-I-PKM, 20-I-PHP, 21-I-PLO) and form 17-I-PDM as replaced by 72/22 čl. 1.",
+    "Kept as printed: 'Prijava povrede u promet' (čl. 2 st. 2 tač. o), 'Izuzetak je stav (8) člana 2. ovog pravilnika individualni izvještaj' (čl. 3), 'ovisnika o psihoaktivnim supstancama' (čl. 6); in Prilog 2 'nosioc', 'tarapeutski', 'koii unućuie', 'davna ili privatna praksa)', 'liekarsko', 'Addres', 'unitil' and, in the certificate of recovery, the row on the country where the vaccine was given."
+  ],
+  "published": {
+    "issue": "61/18",
+    "date": "2018-08-03",
+    "source": "act list of Službene novine FBiH 61/18 on sluzbenilist.ba (gazette_toc.py, MH-2176)"
+  }
+}

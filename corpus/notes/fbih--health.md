@@ -161,8 +161,22 @@ Act: `fbih/zakon-o-evidencijama-u-oblasti-zdravstva`
   natural persons doing health care work (izvještajne jedinice)` for the reporting units of čl. 6. A passive provision has a condition saying that it names no body.
 - **Parents' data at a birth (BIH-2347).** The record of deliveries (čl. 19) names no identity data of the parents. The basic documentation holds the patient's own identity data and the
   'ime roditelja' (čl. 39 st. 1 a), taken from the examination, the patient's documents or a statement of the patient or the person accompanying (čl. 40). No provision has the
-  hospital receive data from the registrar. The form 'Prijava porođaja' is named (čl. 54 st. 3 item 2 i); its content is in the rulebook 61/18, 72/22 (čl. 55), not read.
+  hospital receive data from the registrar. The form 'Prijava porođaja' is named (čl. 54 st. 3 item 2 i); its content is in the rulebook 61/18, 72/22 (čl. 55; MH-2176, below).
 - **References as printed.** Čl. 56 st. 3 ('iz stava 1.', the list is in st. 2), čl. 63 st. 3 ('izvještaje iz stava 1.', st. 1 names none), čl. 72 st. 1 ('član 34. stav 2.', the rulebook is in st. 3).
 - **Leads, not findings.** Čl. 64 st. 1 keeps the health file 10 years after discharge from hospital, though it is opened in primary care and follows the patient for life (čl. 43). Čl. 57 st. 2
   and 63 (secrecy, guarding from access) have no fine in čl. 70 and 71. Čl. 70 st. 1 item 5 cites the documentation up to čl. 52 and item 6 the forms as 'čl. 53. i 54.' (čl. 53 is on the books).
   Čl. 69 st. 1: 'bez odgađanja' and at the latest 15 days. Čl. 63 st. 5 (release from secrecy) to compare with the laws on patients' rights and on personal data (12/25).
+
+## Rulebook on individual report forms in health care (MH-2176)
+
+Act: `fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestajnih-obrazaca-i-drugih-pomocnih-obrazaca-za-vodjenje-evidencija`
+
+- **All 13 articles extracted**, with the birth report form and the auxiliary forms, by `scripts/corpus/fbih_health_report_forms_norms.py` (rerun it after a rebuild). Paragraphs are numbered
+  "(1)", but for the articles of one paragraph. A list of forms or registers is one norm naming every item, with a `covered` record.
+- **Forms.** `Obrazac 10` is the form 'Prijava porođaja', printed 'Obr.br. 10-I-PP' (`#obrazac-10`); `Prilog 2` holds the auxiliary forms, one norm each. The other forms of Prilog 1 are not ingested.
+- **Birth report (BIH-2347).** The health institution enters the child's and the mother's data (fields 1–25) and sends the form to the cantonal institute of public health (čl. 3, 8), not to the registrar.
+  No field is about the child's father: 'Prezime /ime oca/ ime' in field 11 is the mother's surname, father's name and name. It is another form than the 'prijava rođenja djeteta' of the rulebook 68/12, 83/14.
+- **Dates.** 72/22 čl. 2 (čl. 4 st. 1 i–k, st. 6) applies from 17. 9. 2022, čl. 3 (čl. 8a) from 1. 1. 2023; the norms carry `applies_from`.
+- **Leads, not findings.** Čl. 3 gives the report on incapacity for work the schedule of the statistics Programme, čl. 8 st. 2 the 5th of the month. Čl. 2 st. 2 puts the duty on 'zdravstvene ustanove', čl. 3 also on
+  private practice; čl. 8 and 8a name only institutions. The birth report carries the mother's name and identity number to the institute of public health although it serves statistics: to compare with čl. 62 st. 2
+  of the law 37/12 and the state law on personal data (12/25).

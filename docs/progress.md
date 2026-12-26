@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2176 · FBiH rulebook on individual report forms in health care (61/18, 72/22) ingested: 13 articles, the birth report form and the auxiliary forms, 43 norms, all read; the form has the child's and the mother's data, nothing on the father, and goes to the institute of public health, so doubt 1 of BIH-2347 falls; the rulebook on basic medical documentation filed
 - 2026-12-26 · MH-1792 · State Zakon o zabrani diskriminacije searched within itself and against the misdemeanour, labour and civil service laws; 6 candidates (BIH-3166 to 3171)
 - 2026-12-26 · MH-1787 · Certify batch of MH-1445 (FBiH rulebooks 23/21, 24/21 on authorised organisations): BIH-2377 (seat), 2378 (insurance in Republika Srpska), 2380 (age), 2381 (disability, only on the wide reading of 'odnosno') proved once, each on open terms; BIH-2379 rejected (Zakon o radu čl. 94 speaks of the contract, not the job). Cross-check: MH-2186.
 - 2026-12-26 · MH-1780 · State laws on administrative disputes and on conflict of interest searched, within themselves and with the law and the rules of procedure (čl. 32i–32z) of the High Judicial and Prosecutorial Council: 9 candidates (BIH-3156 to 3164), 3 discovery schedules; certify MH-2178, MH-2179

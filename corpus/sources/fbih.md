@@ -14,6 +14,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/fbih--social-protection.md`: support of persons with disabilities, foster care (the law on the basics of social protection: `fbih--health-and-pensions.md`).
 `corpus/sources/fbih--civil-protection.md`: fire protection and firefighting.
 `corpus/sources/fbih--administration.md`: organisation of the administration, inspections, institutions, local self-government, office work, archival material, administrative procedure and fees.
+`corpus/sources/fbih--health-records.md`: rulebooks on report forms and documentation in health care.
 
 ## Education bylaws (MH-143)
 
