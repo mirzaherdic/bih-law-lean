@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2339 · Cross-check: BIH-2675, 2677, 2681 (civil servants suspended when criminal proceedings start, USK, KS, TK, against ZKP FBiH čl. 19) certified; differences in each explanation
 - 2026-12-26 · MH-2336 · Other bars because of started criminal proceedings (civil service, schools, police, boards, weapons, founders in ten cantons; notaries in the Federation) compared with čl. 19 of the FBiH ZKP: 37 candidates (BIH-3424 to 3460); federal laws later than the ZKP settled, SBK fire protection čl. 105 and HNK police officials čl. 127 dropped (documentation/leads/mh-2336-bars-on-indictment.md)
 - 2026-12-26 · MH-2301 · Labour law of Zapadnohercegovački kanton: BIH-3291 to 3298 proved once (3292 and 3293 on open terms; 3294 rests on reading 'može' as a choice, 3297 on comparing čl. 165 group by group); federal twin of BIH-3298 added as BIH-3423
 - 2026-12-26 · MH-2333 · BIH-3299, 3300, 3301 (heads of schools in USK, ZDK, KS) and BIH-3310, 3311 (weapon approvals in KS and ŽZH) proved once against čl. 19 of the FBiH ZKP; decided that a bar on a post or permit is a 'ograničenje određenih prava' (KZ čl. 121 st. 1), other readings proved as controls; the withdrawal of approvals and weapons already held added to BIH-3310 and 3311
