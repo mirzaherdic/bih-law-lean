@@ -1,7 +1,7 @@
 {
   "id": "BIH-3024",
   "title": "Founding of the municipal courts in Srednjobosanski kanton: by a law of the canton (Constitution of the canton čl. 84 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 6)",
-  "kind": "competence",
+  "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -34,7 +34,11 @@
       "quote": "Općinski sudovi u Srednjobosanskom kantonu su:"
     }
   ],
-  "explanation": "Which legislature founds a municipal court, say one in Vitez, where the federal law now has only a department of the court in Travnik. Čl. 84 st. 1 leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (Travnik, Bugojno, Kiseljak, Jajce). The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', without saying whose. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions. The financing of the courts by the canton (čl. 84 st. 2) agrees with čl. 68 of that law. Each legislature can pass its law, so the texts exclude each other only if the subject is reserved to one: a question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "explanation": "Which legislature founds a municipal court, say one in Vitez, where the federal law now has only a department of the court in Travnik. Čl. 84 st. 1 leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (Travnik, Bugojno, Kiseljak, Jajce). The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom', without saying whose. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and had the cantons align 'svoje zakone i druge propise' within 90 days (čl. 80 st. 4); it does not name their constitutions. The financing of the courts by the canton (čl. 84 st. 2) agrees with čl. 68 of that law. No law of the canton that founds a court is in the corpus. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md. Restated from competence to duty_conflict and proved once in MH-2102 (BihLaw.Findings.Bih3024.conflict). Why: neither text speaks of a general power to regulate courts; each says by which law a municipal court comes into being. A court is founded once, by one act: founded by the federal law ('ovim Zakonom') it is not founded by a law of the canton, and the reverse. BIH-2371 and BIH-3025 differ, since two bodies can set the same number of judges. The reading not taken: if one court could be founded by both laws together, nothing would collide (no_collision_if_joint). Čl. 80 st. 2 and 4 are no exception of čl. 84: they name laws and other regulations, not constitutions. The finding does not say which legislature is competent under the federal Constitution.",
   "found_in": "MH-2083",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3024",
+    "theorem": "BihLaw.Findings.Bih3024.conflict"
+  }
 }

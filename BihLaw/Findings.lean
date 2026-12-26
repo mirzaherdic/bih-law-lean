@@ -3150,6 +3150,9 @@ import BihLaw.Findings.Bih3009
 import BihLaw.Findings.Bih3016
 import BihLaw.Findings.Bih3017
 import BihLaw.Findings.Bih3018
+import BihLaw.Findings.Bih3023
+import BihLaw.Findings.Bih3024
+import BihLaw.Findings.Bih3026
 import BihLaw.Findings.Bih3087
 import BihLaw.Findings.Bih3097
 import BihLaw.Findings.Bih3208
