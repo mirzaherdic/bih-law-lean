@@ -133215,9 +133215,13 @@
         "quote": "Disciplinske mjere za lakše povrede službene dužnosti izriče nadležni rukovodilac."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that decide on the light breach of a head of a basic organisational unit. The law splits the work by class of breach: light breaches to the competent head (st. 1), serious ones to the commission (st. 2). The rulebook takes the light breaches of one group of staff to the commission. Witness: a head of a sector is found to have committed a light breach: under the law the director, the superior head, imposes the measure; under the rulebook the commission. Doubts: (1) the rulebook says 'provodi' (conducts the procedure), the law 'izriče' (imposes the measure), and the commission could conduct it and leave the measure to the director, though the rulebook does not say so; (2) čl. 57 st. 4 of the law lets the rulebook regulate 'organi za vođenje postupka'; (3) čl. 37 st. 2 lets the director himself conduct the procedure against every member of staff, so the law can be followed by choice.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that decide on the light breach of a head of a basic organisational unit. The law splits the work by class of breach: light breaches to the competent head (st. 1), serious ones to the commission (st. 2). The rulebook takes the light breaches of one group of staff to the commission. Witness: a head of a sector is found to have committed a light breach: under the law the director, the superior head, imposes the measure; under the rulebook the commission. Doubts: (1) the rulebook says 'provodi' (conducts the procedure), the law 'izriče' (imposes the measure), and the commission could conduct it and leave the measure to the director, though the rulebook does not say so; (2) čl. 57 st. 4 of the law lets the rulebook regulate 'organi za vođenje postupka'; (3) čl. 37 st. 2 lets the director himself conduct the procedure against every member of staff, so the law can be followed by choice. Formalized in MH-1851 (BihLaw.Findings.Bih2460.conflict). On the doubts: (1) in the rulebook whoever conducts the procedure for a light breach also decides it (čl. 38 st. 2), and the decision contains the measure imposed (čl. 40), so the commission imposes it; (2) čl. 57 st. 4 of the law leaves the bodies that conduct the procedure to the rulebook, but čl. 61 itself says who imposes the measure, by class of breach, and does not give way to the rulebook; (3) čl. 37 st. 3 and 4 are the special rule for heads of basic units, and the theorem takes a procedure the director opened under st. 3. For serious breaches the two acts agree (no_collision_serious).",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2460",
+      "theorem": "BihLaw.Findings.Bih2460.conflict"
+    }
   },
   {
     "id": "BIH-2461",
@@ -133255,9 +133259,13 @@
         "quote": "Prilikom donošenja odluke o suspenziji uzimaju se u obzir sve okolnosti konkretnog slučaja. Odlukom se određuje trajanje suspenzije i visina plaće koju zaposleni prima za vrijeme njenog trajanja."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who decides on suspension (čl. 63 st. 7). Witness: the director suspends an employee and, weighing the circumstances, wants to set the pay at 85%. The law tells the director to set the amount in the decision after weighing the case; the rulebook leaves one figure for each kind of suspension. Doubts: (1) the percentages can be read as the least the employee has a right to, leaving more open; the text says 'ima pravo na 70%', not 'najmanje'; (2) Zakon o radu u institucijama BiH čl. 63 st. 3 and čl. 66 st. 3 have the same 70% and 60%, but give way to the law on the Authority (its čl. 34 st. 4); (3) the rulebook may regulate 'ostala pitanja disciplinske … odgovornosti' (čl. 57 st. 4), and a figure written in advance may be seen as the director using the power in a general way.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who decides on suspension (čl. 63 st. 7). Witness: the director suspends an employee and, weighing the circumstances, wants to set the pay at 85%. The law tells the director to set the amount in the decision after weighing the case; the rulebook leaves one figure for each kind of suspension. Doubts: (1) the percentages can be read as the least the employee has a right to, leaving more open; the text says 'ima pravo na 70%', not 'najmanje'; (2) Zakon o radu u institucijama BiH čl. 63 st. 3 and čl. 66 st. 3 have the same 70% and 60%, but give way to the law on the Authority (its čl. 34 st. 4); (3) the rulebook may regulate 'ostala pitanja disciplinske … odgovornosti' (čl. 57 st. 4), and a figure written in advance may be seen as the director using the power in a general way. Formalized in MH-1851 (BihLaw.Findings.Bih2461.conflict for the 70%, conflict_mandatory for the 60%). Readings followed: (1) the percentage is the pay, not a minimum: the text has no 'najmanje', and the difference to full pay is due only if the employee is cleared (rulebook čl. 88); as a minimum it would leave room for 85% (no_collision_if_minimum); (2) čl. 63 st. 5 gives the director a choice of the amount, made after weighing the case. If 'određuje' only meant that the decision states an amount fixed elsewhere, nothing would collide (no_collision_if_formal); but then the duty to weigh all the circumstances would do nothing for the amount. This is the reading the finding rests on; (3) čl. 57 st. 4 leaves the rulebook the questions the law has not settled, and who sets the pay, and how, it has settled. The full pay of the civil service law (čl. 58 st. 5) does not reach this staff: its chapter VIII is excluded (Zakon o sistemu indirektnog oporezivanja čl. 12).",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2461",
+      "theorem": "BihLaw.Findings.Bih2461.conflict"
+    }
   },
   {
     "id": "BIH-2462",
@@ -133326,14 +133334,38 @@
         "quote": "neizvršavanje ili nesavjesno, nepravovremeno i nemarno vršenje povjerenih poslova"
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach, which decides who imposes the measure and which measures there are (čl. 60, 61 of the law). Witness: an official does the entrusted work late and carelessly, with slight consequences. The law's tač. b makes late and negligent performance a serious breach whatever the consequences; the rulebook makes it light. The rulebook also repeats the law's words as a serious breach (čl. 21, tač. d and i), so within the rulebook the consequences are the only dividing line, and the law does not know it. Doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, so it may be meant to draw this line; (2) 'neuredno' (untidy) is not the same word as 'nemarno' (negligent), and the law's three adjectives are joined by 'i', so work that is late and untidy but conscientious may fall outside tač. b; (3) Zakon o radu u institucijama BiH čl. 60 st. 3 tač. j also counts late and untidy performance among the serious breaches, but gives way to the law on the Authority.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach, which decides who imposes the measure and which measures there are (čl. 60, 61 of the law). Witness: an official does the entrusted work late and carelessly, with slight consequences. The law's tač. b makes late and negligent performance a serious breach whatever the consequences; the rulebook makes it light. The rulebook also repeats the law's words as a serious breach (čl. 21, tač. d and i), so within the rulebook the consequences are the only dividing line, and the law does not know it. Doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, so it may be meant to draw this line; (2) 'neuredno' (untidy) is not the same word as 'nemarno' (negligent), and the law's three adjectives are joined by 'i', so work that is late and untidy but conscientious may fall outside tač. b; (3) Zakon o radu u institucijama BiH čl. 60 st. 3 tač. j also counts late and untidy performance among the serious breaches, but gives way to the law on the Authority. Formalized in MH-1851 (BihLaw.Findings.Bih2463.conflict), as a conflict if the body finds the work unconscientious and negligent and its possible consequences slight. On the doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, but do not let it move to the light ones conduct that čl. 58 st. 2 itself names as serious; (2) each norm keeps its own words, and the witness meets all of them (late, untidy, unconscientious, negligent); late and untidy work that is conscientious is outside the law's point, and there the rulebook stands (no_collision_conscientious). A doubt that remains: since the rulebook repeats the law's words in čl. 21, a body could read čl. 19 tač. a as meant only for work below that level, and then nothing collides (no_collision_if_residual); the text draws the line by the consequences instead.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2463",
+      "theorem": "BihLaw.Findings.Bih2463.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "može imati lakše posljedice",
+        "article": "čl. 19 tač. a",
+        "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+        "why": "the rulebook gives no measure of slight consequences"
+      },
+      {
+        "term": "nesavjesno",
+        "article": "čl. 58 st. 2 tač. b",
+        "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+        "why": "the law does not say when work is unconscientious"
+      },
+      {
+        "term": "nemarno",
+        "article": "čl. 58 st. 2 tač. b",
+        "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+        "why": "the law does not say when work is negligent"
+      }
+    ]
   },
   {
     "id": "BIH-2464",
     "kind": "duty_conflict",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "title": "Staff of the Indirect Taxation Authority: private use of entrusted means and of working time a light breach (rulebook čl. 19 tač. l) vs a serious one, as conduct contrary to the law (Zakon o Upravi za indirektno oporezivanje čl. 58 st. 2 tač. o with čl. 36 st. 1 tač. c, f)",
     "scope": "law_vs_bylaw",
@@ -133375,9 +133407,14 @@
         "quote": "poštuje radno vrijeme i da ga koristi za izvršavanje svojih službenih dužnosti"
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach. Witness: an official uses the Authority's car for a private trip in working time. Čl. 36 of the law forbids it in so many words, so it is conduct contrary to the law and serious under čl. 58 st. 2 tač. o; the rulebook calls it light. Within the rulebook čl. 20 tač. b (unauthorised use of entrusted means, serious) also covers it, and čl. 19 tač. l is there the special rule. Doubts: (1) čl. 58 st. 1 leaves the light breaches to the rulebook; tač. o read to the letter would leave no light breach of any duty of čl. 36, so it may have to be read narrowly, for conduct as grave as that of tač. a to n; (2) čl. 36 st. 2 says only that a breach of these duties brings disciplinary liability, not of which class.",
+    "explanation": "Rejected in MH-1851 (see rejected_reason); the candidate as recorded: Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach. Witness: an official uses the Authority's car for a private trip in working time. Čl. 36 of the law forbids it in so many words, so it is conduct contrary to the law and serious under čl. 58 st. 2 tač. o; the rulebook calls it light. Within the rulebook čl. 20 tač. b (unauthorised use of entrusted means, serious) also covers it, and čl. 19 tač. l is there the special rule. Doubts: (1) čl. 58 st. 1 leaves the light breaches to the rulebook; tač. o read to the letter would leave no light breach of any duty of čl. 36, so it may have to be read narrowly, for conduct as grave as that of tač. a to n; (2) čl. 36 st. 2 says only that a breach of these duties brings disciplinary liability, not of which class.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2464",
+      "theorem": "BihLaw.Findings.Bih2464.settled"
+    },
+    "rejected_reason": "Settled by an express clause, proved in Lean (MH-1851): BihLaw.Findings.Bih2464.settled (and not_genuine). Čl. 58 st. 1 of the law on the Authority leaves it to the rulebook to lay down the light breaches. St. 2 tač. o ('drugo ponašanje suprotno odredbama ovog zakona') names no conduct of its own; it is the residual item and gives way where the rulebook names the conduct as light. To the letter (literal_reading_collides) it would make every breach of a duty of čl. 36 serious: also an absence of one day, though tač. d starts at more than two days (literal_swallows_threshold), and the light breaches of st. 1 would have no case left under čl. 36. Čl. 36 st. 2 says that private use brings disciplinary liability, not of which class. The points of st. 2 that name the conduct themselves are different (BIH-2463)."
   },
   {
     "id": "BIH-2465",
@@ -133486,7 +133523,7 @@
         "quote": "Drugostepenu komisiju za štete imenuje poslodavac na mandatni period koji ne može biti duži od četiri godine, a sastoji se od predsjednika i četiri člana i isto toliko zamjenika."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who appoints the commission (rulebook čl. 95 st. 3). Witness: any appointment: three members or five. The labour law applies to the Authority's employees unless the law on the Authority provides otherwise (čl. 34 st. 4 of the latter), and that law says nothing about the damages commissions. A commission of the wrong size can cost its decisions on appeal. Doubts: (1) čl. 64 st. 2 of the law on the Authority leaves the procedure for establishing material liability to the rulebook, and the make-up of the body may be part of the procedure; (2) čl. 70 st. 5 of the labour law also leaves the 'način i postupak rada' of the commissions to a rulebook, but after fixing their number itself.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the director, who appoints the commission (rulebook čl. 95 st. 3). Witness: any appointment: three members or five. The labour law applies to the Authority's employees unless the law on the Authority provides otherwise (čl. 34 st. 4 of the latter), and that law says nothing about the damages commissions. A commission of the wrong size can cost its decisions on appeal. Doubts: (1) čl. 64 st. 2 of the law on the Authority leaves the procedure for establishing material liability to the rulebook, and the make-up of the body may be part of the procedure; (2) čl. 70 st. 5 of the labour law also leaves the 'način i postupak rada' of the commissions to a rulebook, but after fixing their number itself. Read in MH-1851 and left a candidate, not formalized: the doubt is about which norm governs, and the text supports both answers. For a conflict: the labour law gives way only to what the law on the Authority or the system law itself provides (čl. 34 st. 4), neither gives a number of members, and the labour law fixes five before it leaves the 'način i postupak rada' to a rulebook (čl. 70 st. 4, 5). Against it: čl. 57 st. 4 of the law on the Authority expressly leaves to its rulebook the 'organi za vođenje postupka kao i ostala pitanja disciplinske i materijalne odgovornosti', and čl. 64 st. 2 the procedure for establishing liability for damage; if the bodies in čl. 57 st. 4 include the damages commissions, that law does provide otherwise, through its rulebook, and čl. 70 st. 4 does not apply. What would settle it: a court decision or an official opinion on whether čl. 57 st. 4 covers the damages commissions. This differs from BIH-2460, where the law on the Authority itself names the body, and from BIH-2468, where the matter is how much each debtor owes, not a body or a procedure.",
     "found_in": "MH-1848",
     "found_at": "2026-12-25"
   },
@@ -133526,9 +133563,13 @@
         "quote": "Ako je više zaposlenika prouzrokovalo štetu krivičnim djelom s umišljajem, za štetu odgovaraju solidarno."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority as creditor and the workers as debtors. Witness: three workers cause damage of 3,000 KM through gross negligence, their shares cannot be determined, and one cannot pay. Joint and several liability lets the Authority claim the whole from one; under the law each owes 1,000 KM, as only an intentional crime makes them jointly liable. Doubts: (1) the rulebook adds 'u jednakim dijelovima', which may mean that the Authority too collects only equal parts, and then nothing clashes; or that the parts are for the workers among themselves; (2) čl. 64 st. 2 of the law on the Authority leaves only the procedure to the rulebook, not the extent of liability, which speaks for the clash.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority as creditor and the workers as debtors. Witness: three workers cause damage of 3,000 KM through gross negligence, their shares cannot be determined, and one cannot pay. Joint and several liability lets the Authority claim the whole from one; under the law each owes 1,000 KM, as only an intentional crime makes them jointly liable. Doubts: (1) the rulebook adds 'u jednakim dijelovima', which may mean that the Authority too collects only equal parts, and then nothing clashes; or that the parts are for the workers among themselves; (2) čl. 64 st. 2 of the law on the Authority leaves only the procedure to the rulebook, not the extent of liability, which speaks for the clash. Formalized in MH-1851 (BihLaw.Findings.Bih2468.conflict), for employees without civil servant status, to whom the labour law applies through čl. 34 st. 4 of the law on the Authority. On the doubts: (1) 'solidarno odgovorni' is read as letting the Authority claim the whole from any of them, the equal parts being what each bears in the end; the labour law itself sets 'solidarno' (st. 4) against 'jednakim dijelovima' (st. 3). If the Authority too were limited to equal parts, 'solidarno' would do nothing and nothing would collide (no_collision_if_parts_only); (2) the labour law gives way only to the law on the Authority and the system law, which say nothing on several debtors. Čl. 57 st. 4 of the former also leaves 'ostala pitanja disciplinske i materijalne odgovornosti' to the rulebook; that names no rule on how much each debtor owes, and is not read as one that displaces the labour law. For an intentional criminal offence both acts have joint liability (no_collision_crime).",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2468",
+      "theorem": "BihLaw.Findings.Bih2468.conflict"
+    }
   },
   {
     "id": "BIH-2469",

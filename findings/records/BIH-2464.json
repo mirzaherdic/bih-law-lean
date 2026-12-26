@@ -1,7 +1,7 @@
 {
   "id": "BIH-2464",
   "kind": "duty_conflict",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "title": "Staff of the Indirect Taxation Authority: private use of entrusted means and of working time a light breach (rulebook čl. 19 tač. l) vs a serious one, as conduct contrary to the law (Zakon o Upravi za indirektno oporezivanje čl. 58 st. 2 tač. o with čl. 36 st. 1 tač. c, f)",
   "scope": "law_vs_bylaw",
@@ -43,7 +43,12 @@
       "quote": "poštuje radno vrijeme i da ga koristi za izvršavanje svojih službenih dužnosti"
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach. Witness: an official uses the Authority's car for a private trip in working time. Čl. 36 of the law forbids it in so many words, so it is conduct contrary to the law and serious under čl. 58 st. 2 tač. o; the rulebook calls it light. Within the rulebook čl. 20 tač. b (unauthorised use of entrusted means, serious) also covers it, and čl. 19 tač. l is there the special rule. Doubts: (1) čl. 58 st. 1 leaves the light breaches to the rulebook; tač. o read to the letter would leave no light breach of any duty of čl. 36, so it may have to be read narrowly, for conduct as grave as that of tač. a to n; (2) čl. 36 st. 2 says only that a breach of these duties brings disciplinary liability, not of which class.",
+  "explanation": "Rejected in MH-1851 (see rejected_reason); the candidate as recorded: Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach. Witness: an official uses the Authority's car for a private trip in working time. Čl. 36 of the law forbids it in so many words, so it is conduct contrary to the law and serious under čl. 58 st. 2 tač. o; the rulebook calls it light. Within the rulebook čl. 20 tač. b (unauthorised use of entrusted means, serious) also covers it, and čl. 19 tač. l is there the special rule. Doubts: (1) čl. 58 st. 1 leaves the light breaches to the rulebook; tač. o read to the letter would leave no light breach of any duty of čl. 36, so it may have to be read narrowly, for conduct as grave as that of tač. a to n; (2) čl. 36 st. 2 says only that a breach of these duties brings disciplinary liability, not of which class.",
   "found_in": "MH-1848",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2464",
+    "theorem": "BihLaw.Findings.Bih2464.settled"
+  },
+  "rejected_reason": "Settled by an express clause, proved in Lean (MH-1851): BihLaw.Findings.Bih2464.settled (and not_genuine). Čl. 58 st. 1 of the law on the Authority leaves it to the rulebook to lay down the light breaches. St. 2 tač. o ('drugo ponašanje suprotno odredbama ovog zakona') names no conduct of its own; it is the residual item and gives way where the rulebook names the conduct as light. To the letter (literal_reading_collides) it would make every breach of a duty of čl. 36 serious: also an absence of one day, though tač. d starts at more than two days (literal_swallows_threshold), and the light breaches of st. 1 would have no case left under čl. 36. Čl. 36 st. 2 says that private use brings disciplinary liability, not of which class. The points of st. 2 that name the conduct themselves are different (BIH-2463)."
 }

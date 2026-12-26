@@ -25,7 +25,31 @@
       "quote": "neizvršavanje ili nesavjesno, nepravovremeno i nemarno vršenje povjerenih poslova"
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach, which decides who imposes the measure and which measures there are (čl. 60, 61 of the law). Witness: an official does the entrusted work late and carelessly, with slight consequences. The law's tač. b makes late and negligent performance a serious breach whatever the consequences; the rulebook makes it light. The rulebook also repeats the law's words as a serious breach (čl. 21, tač. d and i), so within the rulebook the consequences are the only dividing line, and the law does not know it. Doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, so it may be meant to draw this line; (2) 'neuredno' (untidy) is not the same word as 'nemarno' (negligent), and the law's three adjectives are joined by 'i', so work that is late and untidy but conscientious may fall outside tač. b; (3) Zakon o radu u institucijama BiH čl. 60 st. 3 tač. j also counts late and untidy performance among the serious breaches, but gives way to the law on the Authority.",
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that classify the breach, which decides who imposes the measure and which measures there are (čl. 60, 61 of the law). Witness: an official does the entrusted work late and carelessly, with slight consequences. The law's tač. b makes late and negligent performance a serious breach whatever the consequences; the rulebook makes it light. The rulebook also repeats the law's words as a serious breach (čl. 21, tač. d and i), so within the rulebook the consequences are the only dividing line, and the law does not know it. Doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, so it may be meant to draw this line; (2) 'neuredno' (untidy) is not the same word as 'nemarno' (negligent), and the law's three adjectives are joined by 'i', so work that is late and untidy but conscientious may fall outside tač. b; (3) Zakon o radu u institucijama BiH čl. 60 st. 3 tač. j also counts late and untidy performance among the serious breaches, but gives way to the law on the Authority. Formalized in MH-1851 (BihLaw.Findings.Bih2463.conflict), as a conflict if the body finds the work unconscientious and negligent and its possible consequences slight. On the doubts: (1) čl. 58 st. 1 and čl. 57 st. 4 leave the light breaches and the forms of the serious ones to the rulebook, but do not let it move to the light ones conduct that čl. 58 st. 2 itself names as serious; (2) each norm keeps its own words, and the witness meets all of them (late, untidy, unconscientious, negligent); late and untidy work that is conscientious is outside the law's point, and there the rulebook stands (no_collision_conscientious). A doubt that remains: since the rulebook repeats the law's words in čl. 21, a body could read čl. 19 tač. a as meant only for work below that level, and then nothing collides (no_collision_if_residual); the text draws the line by the consequences instead.",
   "found_in": "MH-1848",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2463",
+    "theorem": "BihLaw.Findings.Bih2463.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "može imati lakše posljedice",
+      "article": "čl. 19 tač. a",
+      "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+      "why": "the rulebook gives no measure of slight consequences"
+    },
+    {
+      "term": "nesavjesno",
+      "article": "čl. 58 st. 2 tač. b",
+      "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+      "why": "the law does not say when work is unconscientious"
+    },
+    {
+      "term": "nemarno",
+      "article": "čl. 58 st. 2 tač. b",
+      "decided_by": "the body conducting the disciplinary procedure, on appeal the second-instance disciplinary commission",
+      "why": "the law does not say when work is negligent"
+    }
+  ]
 }

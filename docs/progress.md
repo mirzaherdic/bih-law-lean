@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1851 · Indirect Taxation Authority's disciplinary rulebook, batch 2: BIH-2460, 2461, 2463, 2468 proved in Lean; BIH-2464 rejected (settled by čl. 58 st. 1 of the law on the Authority); BIH-2467 left a candidate (whether čl. 57 st. 4 delegates the make-up of the damages commissions)
 - 2026-12-26 · MH-1846 · Cross-check: BIH-2095, BIH-2096 (FBiH Porodični zakon, interim maintenance čl. 249 vs 376) certified
 - 2026-12-26 · MH-2249 · Norms of the state decision implementing the customs policy law (13/19), čl. 288 to 341 (simplified transit procedures): 358 norms, every paragraph and list item; seven leads for MH-2251 in the notes
 - 2026-12-26 · MH-1849 · FBiH rulebook on private practice (104/13, 16/14, 66/15, 1/26) searched within itself and against the health care law, the related rulebooks, the cantonal laws and the procurement rules: 8 candidates (BIH-3282 to BIH-3289); certify MH-2282, law on dentistry to ingest MH-2281
