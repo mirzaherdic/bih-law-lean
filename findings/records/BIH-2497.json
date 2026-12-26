@@ -29,6 +29,15 @@
     {
       "jurisdiction": "canton:Srednjobosanski",
       "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+      "article": "čl. 34",
+      "quote": "Odredbe članova 24. i 25. ovoga zakona počet će se primjenjivati idućega mjeseca od dana potpisivanja izmjena i dopuna Kolektivnog ugovora za službenike organa uprave i sudske vlasti u Federaciji Bosne i Hercegovine, kojim su regulirane ove naknade."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
       "act": "Zakon o izvršavanju Budžeta Srednjobosanskog kantona za 2026. godinu",
       "gazette": "Službene novine Srednjobosanskog kantona 1/26, 2/26, 9/26",
       "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%201-26.pdf",
@@ -36,5 +45,9 @@
       "quote": "Ako drugi zakoni i propisi sadrže odredbe o načinu izvršavanja Budžeta te o pravima i obavezama korisnika budžetskih sredstava koje su u suprotnosti s ovim Zakonom, primjenjuju se odredbe ovog Zakona."
     }
   ],
-  "explanation": "Witness: for 2026 the Government of the canton sets the allowance for all budget users at an amount below 50% of the average net pay; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law fixes it. Both laws are cantonal and of equal rank. Priority is the main doubt: čl. 57 of the budget execution law puts it before other laws with contrary provisions 'o pravima i obavezama korisnika budžetskih sredstava'. If a police officer's allowance is such a right, čl. 57 settles the pair for the budget law; it is left open because the 'korisnici' are the bodies that use the budget, not their employees, and because the pay law is the more special one. The pay law was amended in 8/26, after the budget law of 1/26 and before its amendment 9/26. Second doubt: the Government may set 50% for the police and another amount for the rest; read so, both are met. No decision of the Government on the allowance for 2026 was looked for. The same pair in Zeničko-dobojski kanton is a finding of its own. Earlier years (MH-1863): the laws for 2024 and 2025 have no rule on the allowance, so the power of the Government in čl. 21 st. 3 is new in 2026 and the pair begins with that year."
+  "explanation": "Found in MH-1854, formalized and proved in MH-1865 (BihLaw.Findings.Bih2497.conflict : GenuineConflict). Witness: the average net pay is 1.700 KM (an example figure); for 2026 the Government of the canton sets the allowance for all budget users at 600 KM; a police officer with the right to annual leave claims it. The budget execution law lets the Government set the amount for all users and names no limit; the police pay law requires 50%, 850 KM. Priority: both laws are cantonal and of equal rank. The police pay law is the narrower one (police officers only); the budget law is later (in force 6 January 2026; čl. 25 of the pay law was last changed by 6/19, and 8/26 left it alone). Čl. 57 also points to the budget law, if an allowance owed to officers is among the 'obaveze korisnika budžetskih sredstava'. Rules that point opposite ways leave the pair open, as in BIH-1988, so the reach of čl. 57 decides nothing (conflict_without_clause). Main doubt: The Government may 'utvrditi' the amount for the police by working out the 50% and choose another amount only for the rest; read so, both laws are met (no_collision_if_within_other_laws). Čl. 21 st. 1 (the money is provided 'na osnovu zakona i drugih propisa kojima su uređene plate i naknade') speaks for that reading; the words 'za sve korisnike Budžeta', with no reference to other laws, speak against it. Čl. 34 of the pay law starts čl. 25 only after the federal servants' collective agreement is changed; the date of that change was not looked up. The Government's decree on police allowances, which cites the pay law with 8/26, pays the allowance (čl. 15), so čl. 25 is taken to apply. No decision of the Government on the allowance for 2026 was looked for. The same pair in Zeničko-dobojski kanton is BIH-2496. Earlier years (MH-1863): the laws for 2024 and 2025 have no rule on the allowance, so the power of the Government in čl. 21 st. 3 is new in 2026 and the pair begins with that year.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2497",
+    "theorem": "BihLaw.Findings.Bih2497.conflict"
+  }
 }
