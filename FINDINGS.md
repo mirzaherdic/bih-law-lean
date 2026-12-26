@@ -39371,7 +39371,7 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **171** · reference to a deleted provision: **43** · repeated word: **62**
+Total: broken reference to another act: **3** · broken internal reference: **173** · reference to a deleted provision: **45** · repeated word: **62**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -40282,6 +40282,12 @@ reference to a deleted provision: 1
 
 - LINT-00065 (probable, reference to a deleted provision) čl. 335: “члана 331. овог закона” → čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(брисано)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065`
 
+### corpus/rs/zakon-o-sudovima-republike-srpske
+
+broken internal reference: 1
+
+- LINT-00338 (probable, broken internal reference) čl. 100: “člana 27. tačka ž) ovog zakona” → čl. 27 st. 1 tač. ž. rs/zakon-o-sudovima-republike-srpske čl. 27 st. 1 (čl. 27 has a single paragraph) lists 7 lettered points (a, b, v, g, d, đ, e) and no point ž. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske.lint_00338`
+
 ### corpus/rs/zakon-o-upravnim-sporovima
 
 broken internal reference: 1
@@ -40416,6 +40422,14 @@ broken internal reference: 2
 
 - LINT-00192 (certain, broken internal reference) čl. 19: “člana 32. stav 4. ovog zakona” → čl. 32 st. 4. state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00192`
 - LINT-00193 (certain, broken internal reference) čl. 19: “članom 32. stav 4. ili članom 33. ovog zakona” → čl. 32 st. 4. state/zakon-o-drzavnoj-sluzbi-u-institucijama-bosne-i-hercegovine čl. 32 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine.lint_00193`
+
+### corpus/state/zakon-o-krivicnom-postupku-bosne-i-hercegovine
+
+broken internal reference: 1 · reference to a deleted provision: 2
+
+- LINT-00328 (certain, reference to a deleted provision) čl. 174: “čl. 408. i 409. ovog zakona” → čl. 408. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 408 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00328`
+- LINT-00329 (certain, reference to a deleted provision) čl. 174: “čl. 408. i 409. ovog zakona” → čl. 409. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 409 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00329`
+- LINT-00334 (certain, broken internal reference) čl. 368: “člana 283. tačke d) do f) ovog zakona” → čl. 283 st. 1 tač. f. state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 283 st. 1 (čl. 283 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Lean: `BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00334`
 
 ### corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini
 

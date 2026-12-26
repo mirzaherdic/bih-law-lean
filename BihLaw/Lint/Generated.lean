@@ -134,6 +134,7 @@ import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj
 import BihLaw.Lint.Generated.RsZakonOStrajku
 import BihLaw.Lint.Generated.RsZakonOStvarnimPravima
+import BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske
 import BihLaw.Lint.Generated.RsZakonOUpravnimSporovima
 import BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju
 import BihLaw.Lint.Generated.RsZakonOZastitiIPostupanjuSaDjecomIMaloljetnicimaUKrivicnomP
@@ -154,6 +155,7 @@ import BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINaci
 import BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini
 import BihLaw.Lint.Generated.StateZakonOAzilu
 import BihLaw.Lint.Generated.StateZakonODrzavnojSluzbiUInstitucijamaBosneIHercegovine
+import BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine
 import BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc
 import BihLaw.Lint.Generated.StateZakonOParnicnomPostupkuPredSudomBosneIHercegovine
 import BihLaw.Lint.Generated.StateZakonOPlacamaINaknadamaUInstitucijamaBosneIHercegovine

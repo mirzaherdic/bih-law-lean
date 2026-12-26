@@ -25,6 +25,10 @@ class OffenceListTest(unittest.TestCase):
     def test_offences_on_the_line_of_the_introduction(self):
         self.assertEqual(hits("c) krivičnih djela: Ubistvo (član 166.), Silovanje (član 203.),"), [])
 
+    def test_offences_separated_by_semicolons(self):
+        self.assertEqual(hits("d) krivičnih djela: Otmica (član 177); Prinuda na spolni odnos (203), Primanje dara i drugih oblika "
+                              "koristi (član 374); Davanje poklona (član 376a);"), [])
+
     def test_penal_provision_is_still_read_as_this_act(self):
         self.assertEqual(hits("Novčanom kaznom kaznit će se organ ako:\na) ne izda rješenje (član 210. stav 1.);"), ["čl. 210"])
 

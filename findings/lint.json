@@ -4357,6 +4357,55 @@
   "found_in": "MH-85"
  },
  {
+  "id": "LINT-00328",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "article": "čl. 174",
+  "quote": "čl. 408. i 409. ovog zakona",
+  "target": "čl. 408",
+  "target_act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "target_article": "čl. 408",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 408 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed').",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00328",
+  "found_in": "MH-92"
+ },
+ {
+  "id": "LINT-00329",
+  "category": "ref_to_deleted",
+  "act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "article": "čl. 174",
+  "quote": "čl. 408. i 409. ovog zakona",
+  "target": "čl. 409",
+  "target_act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "target_article": "čl. 409",
+  "target_paragraph": null,
+  "evidence": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 409 was repealed by 93/09 čl. 5, which reads 'Čl. 407., 408., 409., 410., 412. i 413. brišu se.'; it is kept without text (meta.json 'repealed').",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00329",
+  "found_in": "MH-92"
+ },
+ {
+  "id": "LINT-00334",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "article": "čl. 368",
+  "quote": "člana 283. tačke d) do f) ovog zakona",
+  "target": "čl. 283 st. 1 tač. f",
+  "target_act": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+  "target_article": "čl. 283",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine čl. 283 st. 1 (čl. 283 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOKrivicnomPostupkuBosneIHercegovine.lint_00334",
+  "found_in": "MH-92"
+ },
+ {
   "id": "LINT-00336",
   "category": "repeated_word",
   "act": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
@@ -4385,6 +4434,25 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOUpravnimSporovima.lint_00337",
   "found_in": "MH-2316"
+ },
+ {
+  "id": "LINT-00338",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-sudovima-republike-srpske",
+  "article": "čl. 100",
+  "quote": "člana 27. tačka ž) ovog zakona",
+  "target": "čl. 27 st. 1 tač. ž",
+  "target_act": "rs/zakon-o-sudovima-republike-srpske",
+  "target_article": "čl. 27",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "ž"
+  },
+  "evidence": "rs/zakon-o-sudovima-republike-srpske čl. 27 st. 1 (čl. 27 has a single paragraph) lists 7 lettered points (a, b, v, g, d, đ, e) and no point ž. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske.lint_00338",
+  "found_in": "MH-2318"
  },
  {
   "id": "LINT-00343",

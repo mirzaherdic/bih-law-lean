@@ -73,6 +73,17 @@ Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` 
 - **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
 - **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.
 
+## Courts and review of legal acts (MH-2318)
+
+Acts: `brcko/zakon-o-sudovima-brcko-distrikta-bih`, `brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih`
+
+- **Conventions**: as in the FBiH law on courts (`corpus/notes/fbih--courts.md`). In the courts law the lines '(1)' to '(4)' of čl. 21 are its paragraphs; dashes and items
+  printed '1.' sit on the paragraph as further norms.
+- **Leads for the candidate search, not searched or decided.** Courts law čl. 21 st. 3 gives the Basic Court 'sporove za ocjenu statutarnosti i zakonitosti', while review law čl. 2 gives
+  the review to the Appellate Court. Courts law čl. 23 st. 2, 3 has every court start proceedings before the Constitutional Court of BiH; review law čl. 52 st. 2, 3 names the
+  Appellate Court. Review law čl. 27 tač. e does not accept an initiative, čl. 33 st. 3 rejects it. Courts law čl. 50 st. 2 lets associates decide cases: the
+  Constitutional Court of RS struck a like rule there (U-6/13).
+
 ## Strike and safety at work in Brčko District (MH-2325)
 
 Acts: `brcko/zakon-o-strajku`, `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu`

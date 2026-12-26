@@ -12,6 +12,7 @@ Every section of the source records in this directory and the files that hold it
 | Company bylaws: the dependency check (MH-80) | `fbih--business` |
 | Civil procedure and enforcement laws (MH-85) | `state--courts-and-officials`, `fbih--environment`, `brcko` |
 | Civil procedure bylaws: the dependency check (MH-86) | `state--courts-and-officials` |
+| Criminal procedure and execution of sanctions (MH-92) | `state`, `rs`, `brcko` |
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Misdemeanour bylaws: the dependency check (MH-99) | `fbih--criminal-law-and-registers` |
 | Data protection laws (MH-104) | `state` |
@@ -355,6 +356,8 @@ Every section of the source records in this directory and the files that hold it
 | Juvenile justice law (MH-2315) | `rs--criminal-law` |
 | Administrative disputes (MH-2316) | `rs`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
+| Courts and review of legal acts (MH-2318) | `brcko` |
+| Courts and the Constitutional Court (MH-2318) | `rs` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
 | Strike and safety at work (MH-2325) | `brcko` |

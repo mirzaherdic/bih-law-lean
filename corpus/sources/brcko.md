@@ -187,6 +187,14 @@ The search went by file names; some name no subject ('Zaključak'). Files are no
 
 The folder holds no later act and no consolidated text. The District's gazette has no free act lists to check it against.
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku Brčko distrikta BiH**, 33/13 (official consolidated text), 27/14, 3/19, 16/20. **Ingested** from the Assembly's
+  register of laws (its file name says 34/13), compared with the Prosecutor's Office of BiH's copies (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BDBiH_precisceni_tekst_33_13_bos.pdf` and others).
+- **Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu BiH**, 31/11. **Ingested** from the Assembly's register; no second copy found.
+- **Amendments**: the register lists no others (read 2026-12-25). The gazette itself (bdcentral.net) was not reachable.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Civil procedure and enforcement laws (MH-85)
 
 Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
@@ -231,6 +239,18 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 - The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
 - **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.
+
+## Courts and review of legal acts (MH-2318)
+
+Built by `scripts/corpus/courts_rs_brcko.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act | Gazette | File |
+|---|---|---|
+| Zakon o sudovima Brčko distrikta BiH | 18/20, official consolidated text | '05B18-20 …' |
+| Zakon o postupku ocjene usklađenosti pravnih akata Brčko Distrikta BiH | 20/10 | '000 20-10 … - Nalog Supervizora' |
+
+The register also holds 19/07, its correction 20/07, 39/09 and 31/11, which the consolidated text covers; it lists nothing later for either act. The gazette has no free act lists to
+check it against, and its pages were not read.
 
 ## Strike and safety at work (MH-2325)
 
