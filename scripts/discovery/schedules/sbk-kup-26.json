@@ -1,0 +1,264 @@
+{
+  "act_dir": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+  "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+  "version": "the corpus text of 7/25 as published (8/26 only prolongs it)",
+  "id": "sbk-kup-26",
+  "module": "SbkKup26",
+  "title": "Srednjobosanski kanton collective agreement for police officers (7/25) čl. 26 st. 1 b): the increase of annual leave by years of work service",
+  "situation": {
+    "name": "LeaveIncreaseSbkKup",
+    "doc": "A police officer's annual leave for a year (čl. 19), by the officer's work service (radni staž) in completed years, for the increase of čl. 26 st. 1 b)."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radni staž (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 26 st. 1",
+        "quote": "po osnovu radnog staža:"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the number of working days by which čl. 26 st. 1 b) increases the starting annual leave for work service",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "2 radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "4 radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "5 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "6 radnih dana"
+      },
+      {
+        "ctor": "d7",
+        "label": "7 radnih dana"
+      },
+      {
+        "ctor": "d9",
+        "label": "9 radnih dana"
+      },
+      {
+        "ctor": "d11",
+        "label": "11 radnih dana"
+      },
+      {
+        "ctor": "d12",
+        "label": "12 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "at least three years of work service, where the bands begin",
+    "reading": "At least three years of work service: the bands begin at 3 years; below that the list gives no increase, which is an outcome (the starting number of čl. 19), not a gap",
+    "evidence": {
+      "article": "čl. 26 st. 1",
+      "quote": "Polazna osnova godišnjeg odmora (najmanji broj radnih dana) iz člana 19. ovog Ugovora za policijske službenike uvećava se prema sljedećim osnovama i mjerilima:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 26 st. 1 tač. b row 1",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "za ostvareni radni staž od 3 do 5 godina, 2 radna dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 2",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d4",
+      "evidence": "za ostvareni radni staž od 5 do 7 godina, 4 radna dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 3",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d5",
+      "evidence": "za ostvareni radni staž od 7 do 10 godina, 5 radnih dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 4",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d6",
+      "evidence": "za ostvareni radni staž od 10 do 12 godina, 6 radnih dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 5",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d7",
+      "evidence": "za ostvareni radni staž od 12 do 15 godina, 7 radnih dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 6",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d9",
+      "evidence": "za ostvareni radni staž od 15 do 20 godina, 9 radnih dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 7",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d11",
+      "evidence": "za ostvareni radni staž od 20 do 25 godina, 11 radnih dana"
+    },
+    {
+      "cite": "čl. 26 st. 1 tač. b row 8",
+      "norm": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona#cl-26-1-tb.8",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d12",
+      "evidence": "za ostvareni radni staž preko 25 godina, 12 radnih dana"
+    }
+  ],
+  "readings": [
+    "Work service in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (ge) and 'do' (le): both ends inclusive, so each band shares its upper end with the next (5, 7, 10, 12, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means.",
+    "'preko 25 godina' is above 25 (gt); the band before ends at 25 inclusive, so 25 years falls there only.",
+    "Two different increases for one officer and year clash (Outcomes.exact): the bands are steps of one ground, not increases that add up; st. 2 adds the days of the different grounds."
+  ],
+  "outside": [
+    {
+      "article": "čl. 26 st. 1",
+      "quote": "po osnovu stručne spreme:",
+      "status": "unsupported",
+      "why": "an increase by another ground, which adds to the band"
+    },
+    {
+      "article": "čl. 26 st. 1",
+      "quote": "po osnovu zdravstvenog i socijalnog stanja i drugih uslova u kojima zaposlenik živi i radi:",
+      "status": "unsupported",
+      "why": "increases by another ground, which add to the band"
+    },
+    {
+      "article": "čl. 26 st. 2",
+      "quote": "ukupno trajanje godišnjeg odmora ne može biti duže od 30 radnih dana u jednoj godini.",
+      "status": "unsupported",
+      "why": "a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band"
+    }
+  ],
+  "known": [],
+  "table_rows": [
+    {
+      "article": "čl. 26 st. 1 tač. b",
+      "header": "b) po osnovu radnog staža:",
+      "rows": [
+        "- za ostvareni radni staž od 3 do 5 godina, 2 radna dana",
+        "- za ostvareni radni staž od 5 do 7 godina, 4 radna dana",
+        "- za ostvareni radni staž od 7 do 10 godina, 5 radnih dana",
+        "- za ostvareni radni staž od 10 do 12 godina, 6 radnih dana",
+        "- za ostvareni radni staž od 12 do 15 godina, 7 radnih dana",
+        "- za ostvareni radni staž od 15 do 20 godina, 9 radnih dana",
+        "- za ostvareni radni staž od 20 do 25 godina, 11 radnih dana",
+        "- za ostvareni radni staž preko 25 godina, 12 radnih dana"
+      ]
+    }
+  ]
+}

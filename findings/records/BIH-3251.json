@@ -1,0 +1,42 @@
+{
+  "id": "BIH-3251",
+  "title": "Surplus list in the Srednjobosanski kanton police: the criteria give points for the assessments 'naročito uspješan', 'uspješan' and 'zadovoljava' only (police collective agreement 7/25 Kriterijumi, 1 d), so a police officer assessed 'dobar', 'vrlo dobar' or 'odličan' (Zakon o policijskim službenicima čl. 81 st. 1) has no points by any rule",
+  "kind": "gap",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+      "article": "Kriterijumi",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf",
+      "quote": "d) ocjena zaposlenika u posljednje dvije godine\n1. naročito uspješan, 15 bodova\n2. uspješan, 10 bodova\n3. zadovoljava, 5 bodova"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "article": "čl. 81 st. 1",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "quote": "Policijski službenik ocjenjuje se slijedećim ocjenama:\na) ne zadovoljava;\nb) zadovoljava;\nc) dobar;\nd) vrlo dobar;\ne) odličan."
+    }
+  ],
+  "explanation": "Found in MH-2225. The annex of the agreement gives the points by which workers who are surplus are ranked, among them for the assessment in the last two years. Its scale of three grades is not the scale of the police officials law. Only 'zadovoljava' is in both, and there it is the lowest passing grade. Witness: two police officers equal in all else, one assessed 'odličan' in both years, the other 'zadovoljava': the second gets five points, the first none by the words, though the better assessment. Twin of BIH-2453. Time: the agreement applies from 1 May 2025 (čl. 80) for one year and 90 days more (čl. 74), and by the extension in 8/26 again from 1 August 2026 to 31 July 2027 (the year of the Croatian edition; the Bosnian one prints 2026). Doubts: (1) no article of the agreement refers to the annex, so it is weaker here than in BIH-2453 that the points decide anything; its title alone says what they are for. (2) The grades may be matched by sense, but three passing grades above 'zadovoljava' stand against two in the criteria. (3) The scale may have been taken from the rules for civil servants; the agreement's čl. 2 leaves those to another agreement. (4) The Government's bylaw on surplus (law čl. 68 st. 5) may have a rule; it is not in corpus/. Record: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "found_in": "MH-2225",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "surplus workers are ranked by points, among them for 'ocjena zaposlenika u posljednje dvije godine'",
+    "domain_norm": 1,
+    "situation": "a police officer whose assessments in the last two years are 'dobar', 'vrlo dobar' or 'odličan' under the police officials law",
+    "searched": [
+      "the agreement 7/25 čl. 1-80 and the annex Kriterijumi: no other rule on points or on turning one scale into the other",
+      "police officials law čl. 68 (surplus) and 81 (assessment): neither names the points",
+      "extension agreement 8/26: no rule on it"
+    ],
+    "not_discretion": "the annex gives a fixed number of points for each grade and leaves nobody the choice for another grade; the officer's assessment comes in one of the five grades of the law"
+  }
+}

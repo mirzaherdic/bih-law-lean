@@ -127,6 +127,12 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   (ministar unutrašnjih poslova)` (who decides on pay), `ministry (Ministarstvo unutrašnjih poslova Srednjobosanskog kantona)` (the payer),
   `government (Vlada Kantona)`. The table of čl. 9 is one norm per row. The second (1), (2) and the (3) of čl. 20 are cited on the
   article. Further value keys: `average_salaries`, `child_age_years_max`, `working_time_fraction`, `increase_percent_min` / `_max`.
+- Srednjobosanski kanton decree on police allowances, police collective agreement and its extension (MH-2225, 13/26, 7/25, 8/26; Bosnian) use the
+  MH-977 bodies and the agreement's addressees of MH-1053 (`Union (Sindikat)`, `parties to the agreement (ugovorne strane)`, `strike committee
+  (Štrajkački odbor)`, `arbitration council (Arbitražno vijeće)`). A right is a `permission` of its holder; a payment ordered without naming the
+  payer is an `obligation` of the ministry with the condition "the text names no actor". The leave bands (čl. 26 st. 1 a to c), printed as dashes, are
+  one `permission` per dash on the item; the table of čl. 34 and the annex `Kriterijumi` one `definition` per row. The decree's second čl. 24 is cited
+  `čl. 24`, the first by its paragraphs. Further value keys: `document_age_months_max`, `pension_service_years_max` / `_above`, `severance_months`.
 
 - Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima
   9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) uses the MH-152 addressees with the act's terms: `ministry

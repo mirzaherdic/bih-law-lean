@@ -27514,6 +27514,280 @@
       "known": []
     },
     {
+      "id": "sbk-kup-26",
+      "title": "Srednjobosanski kanton collective agreement for police officers (7/25) čl. 26 st. 1 b): the increase of annual leave by years of work service",
+      "module": "BihLaw.Discovery.SbkKup26",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 26 st. 1",
+          "status": "unsupported",
+          "why": "an increase by another ground, which adds to the band"
+        },
+        {
+          "article": "čl. 26 st. 1",
+          "status": "unsupported",
+          "why": "increases by another ground, which add to the band"
+        },
+        {
+          "article": "čl. 26 st. 2",
+          "status": "unsupported",
+          "why": "a ceiling on the total leave, a computed sum; it cuts the sum and collides with no band"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 1",
+                "čl. 26 st. 1 tač. b row 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 2",
+                "čl. 26 st. 1 tač. b row 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 3",
+                "čl. 26 st. 1 tač. b row 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 4",
+                "čl. 26 st. 1 tač. b row 5"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 5",
+                "čl. 26 st. 1 tač. b row 6"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 1 tač. b row 6",
+                "čl. 26 st. 1 tač. b row 7"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3248",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-ocj-31",
       "title": "SBK Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi čl. 31: the make-up examination or repeating the grade, by the number of insufficient grades",
       "module": "BihLaw.Discovery.SbkOcj31",

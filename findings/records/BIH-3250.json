@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3250",
+  "title": "Entry into force of the Srednjobosanski kanton decree on police allowances: on the day after its adoption, 30 October 2026, two weeks before its publication (13/26 čl. 25) vs cantonal regulations enter into force not before they are published in the canton's gazette (Constitution of the canton čl. 34 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o načinu ostvarivanja prava na naknade i dodatke na platu policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 13/26",
+      "article": "čl. 25",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/Binder1%20sluzbene%20novine%2013-26.pdf",
+      "quote": "Ova Uredba stupa na snagu sljedećeg dana od dana donošenja"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "constitution",
+      "act": "Ustav Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
+      "article": "čl. 34 st. 1",
+      "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
+      "quote": "Kantonalni propisi stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni u službenim novinama Kantona."
+    }
+  ],
+  "explanation": "Found in MH-2225. Witness: on 5 November 2026 a police officer files a request for an allowance and the ministry asks which decree governs it. The Government adopted the decree on 29 October 2026; čl. 25 puts it into force on the next day, and the second čl. 24 ends the earlier decree (14/11 to 10/25) with it. The issue that publishes it, 13/26, is of 13 November 2026. Under čl. 34 st. 1 of the Constitution a cantonal regulation is not in force before it is published in the canton's gazette. The clash is about 30 October to 12 November 2026. A decree with general rules made on the basis of a law is a regulation. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. Twin: BIH-3088, BIH-2994. Doubts: (1) the days are over, so the finding matters only for requests and decisions of that time; (2) no earlier publication in the canton's gazette was found; one elsewhere was not looked for. Record: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "found_in": "MH-2225",
+  "found_at": "2026-12-26"
+}

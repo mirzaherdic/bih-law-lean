@@ -292,6 +292,8 @@ class CheckNorms(unittest.TestCase):
             line["id"] = line["id"].replace("state/probni-zakon", rel)
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#kriteriji", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog")])))
+        # MH-2225: the SBK police collective agreement prints the annex as "Kriterijumi"
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Kriterijumi")), "kriterijumi")
 
     def test_paragraphs_numbered_without_a_stop(self):   # MH-1970: the European Social Charter prints "1 predvide …", "2 smatra …" under a lead-in
         charter = ["Zemlje potpisnice preuzimaju obavezu da:", "1 predvide dopust;", "2 smatra nezakonitim otkaz;"]

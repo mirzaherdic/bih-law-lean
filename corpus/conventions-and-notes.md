@@ -149,6 +149,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233 …) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika Kantona 10, 8/22 with 1/24; Croatian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Srednjobosanski kanton police salaries law (MH-977, the Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona, 11/11 with 5/14, 6/19, 8/26; Bosnian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
+| Srednjobosanski kanton decree on police allowances, police collective agreement and its extension (MH-2225, 13/26, 7/25, 8/26; Bosnian) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima 9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) | `conventions/internal-affairs--cantons-hnk-zzh-sbk-k10.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869 …) | `conventions/internal-affairs--civil-service.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06 with 6/20; Croatian) | `conventions/internal-affairs--civil-service.md` |

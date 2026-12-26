@@ -80,7 +80,7 @@ Annexes of a bylaw printed after its signature that are short and normative are 
 Points of an annex printed as text (MH-1211): one paragraph per numbered point in `"Prilog"`, cited `Prilog tač. 1.3.1`, ids `#prilog-t1-3-1`, `#prilog-t1-3-1.2`. Once one point is cited, each needs a norm; titles ("1. …") do not.
 
 The appendix of a treaty (MH-1970) is the entry `"Dodatak"`, `#dodatak`. A paragraph printed "2 smatra …", without a stop, is `st. 2` where the article has both a "1 …" and a "2 …".
-The criteria annexed to a collective agreement (MH-1825) are the entry `"Kriteriji"`, cited whole: `#kriteriji`, `#kriteriji.2`, … (the older entry of that name in the education conventions keeps its norms on its article).
+The criteria annexed to a collective agreement (MH-1825) are the entry `"Kriteriji"`, cited whole: `#kriteriji`, `#kriteriji.2`, …; one printed as "Kriterijumi" keeps that name: `#kriterijumi`, `#kriterijumi.2` (MH-2225) (the older entry of that name in the education conventions keeps its norms on its article).
 
 Printed forms of a rulebook (MH-1739) are entries named as printed (`"Obrazac broj 3"`, the form's title as `heading`): one paragraph per printed line, instruction or table row (cells joined by " | ", then the row of column numbers; empty rows left out, `___` for a blank to fill in). The printed format mark is a paragraph of its own; the orientation, which the forms only draw, is in the transcription and the `meta.json` notes. Cited by name (`#obrazac-broj-3`, `#obrazac-broj-3.2`; `Obrazac 1` is `#obrazac-1`, MH-1791): one norm for the mark, one for the columns, one for each instruction. `coverage.py` does not count forms.
 

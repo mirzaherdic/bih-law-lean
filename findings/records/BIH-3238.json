@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3238",
+  "title": "Night work and work on state holidays of a Srednjobosanski kanton police officer: basic salary raised by 35% (police collective agreement 7/25 čl. 38 st. 1 tač. a, b) vs by 15% to 20%, more only by a Government decree (police pay law čl. 17 st. 3, 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+      "article": "čl. 38 st. 1 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf",
+      "quote": "35% za rad noću između 22 i 07 sati"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+      "article": "čl. 38 st. 1 tač. b",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf",
+      "quote": "35% za rad državnim praznikom"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+      "quote": "Osnovna plaća policijskoga službenika uvećava se za iznos od 15% do 20% za noćni rad i rad u vrijeme državnih praznika."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+      "article": "čl. 17 st. 5",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+      "quote": "visina uvećanja plate može se utvrditi u većem iznosu uredbom Vlade Kantona, u skladu s Kolektivnim ugovorom"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o načinu ostvarivanja prava na naknade i dodatke na platu policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 13/26",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/Binder1%20sluzbene%20novine%2013-26.pdf",
+      "quote": "uredit će se Pravilnikom o izmjenama i dopunama Pravilnika o uvećanju osnovne plate policijskog službenika za noćni rad i rad u vrijeme državnih praznika koji donosi ministar, u skladu sa stavom (4) člana 17. Zakona"
+    }
+  ],
+  "explanation": "Found in MH-2225. Addressee: the ministry, which calculates the pay. Witness: a police officer works a night shift in December 2026 within regular hours. The agreement raises the basic salary by 35%; the law by 15% to 20%, with the figure in the minister's rulebook (st. 4). The law lets the figure be higher, but by a decree of the Government that follows the agreement. The decree 13/26 sets no figure: its čl. 3 st. 2 sends the matter back to the minister's rulebook and čl. 8 st. 1 to čl. 17 of the law. No other decree with a figure was found. Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law; its own čl. 5 st. 3 (the more favourable right applies) stands in the lower act and does not settle a clash with a law (MH-1070). Time: the agreement applies from 1 May 2025 (čl. 80) for one year and 90 days more (čl. 74), and by the extension in 8/26 again from 1 August 2026 to 31 July 2027 (the year of the Croatian edition; the Bosnian one prints 2026). Doubts: (1) the strongest: čl. 17 st. 5 itself looks to the agreement, and the Government gave its prior consent to it (8/26 and 7/25 say so before the signatures); if that consent is taken as the Government's decision, the higher figure is the law's own and nothing collides. It is not a decree. (2) The minister's rulebook is not in corpus/; if it has 35%, it goes above the ceiling the law gives it. (3) The agreement binds the ministry to pay more, and the law may be read to bind only the rulebook. Record: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "found_in": "MH-2225",
+  "found_at": "2026-12-26"
+}

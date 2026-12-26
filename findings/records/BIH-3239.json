@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3239",
+  "title": "Meal allowance of a Srednjobosanski kanton police officer: 1% of the latest published average net pay (decree on allowances 13/26 čl. 14 st. 1; police collective agreement 7/25 čl. 41 st. 1) vs 1% of the average last published before the canton's Budget was adopted (police pay law čl. 24 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o načinu ostvarivanja prava na naknade i dodatke na platu policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 13/26",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/images/NOVINE/Binder1%20sluzbene%20novine%2013-26.pdf",
+      "quote": "u iznosu od 1 % prosječne neto plate u Federaciji, prema posljednjem objavljenom statističkom podatku"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+      "article": "čl. 41 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf",
+      "quote": "u visini 1% prosječne neto plate u Federaciji Bosne i Hercegovine prema posljednjem objavljenom statističkom podatku"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf",
+      "quote": "u iznosu od 1% prosječne netoplaće u Federaciji, prema posljednjem objavljenom statističkom podatku prije donošenja Budžeta Kantona"
+    }
+  ],
+  "explanation": "Found in MH-2225. Addressee: the ministry, which pays the allowance each month. Witness: the average net pay last published before the Budget for 2026 is 1.500 KM; the figure published before the payment for November 2026 is 1.600 KM. The law gives 15 KM a day for the whole budget year, the decree and the agreement 16 KM. (The figures are an example.) One allowance is paid for a day, and the two amounts differ whenever the average has changed since the Budget. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Time: the decree is in force from 30 October 2026, the law with the wording of 8/26 from 4 August 2026. The agreement stands below the law too. Doubts: (1) the strongest: the decree may be read with the law it carries out, so that its 'posljednji objavljeni' means the figure the law names; the words are complete without that and are those the decree uses for the other allowances. (2) Where the average rises, the officer gets more by the decree; but the law names one figure and no minimum. (3) A change of the Budget within the year may be read as a new adoption. Record: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "found_in": "MH-2225",
+  "found_at": "2026-12-26"
+}

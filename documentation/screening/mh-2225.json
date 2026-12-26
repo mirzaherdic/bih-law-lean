@@ -1,0 +1,339 @@
+{
+ "issue": "MH-2225",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton decree on police allowances (13/26), police collective agreement (7/25) and its extension (8/26) against the police pay law, the police officials law, the Constitution of the canton, the FBiH police pay law and the FBiH Zakon o radu",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+   "fingerprint": "1779ae6af8a4234e75f7f21680a1f366ed3496c651c679869b6438d65dd61a5a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike",
+   "fingerprint": "27f916c0d188a45d3f2721af6bf86287da889c5c035ac182d9695b2274a91e77",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+   "fingerprint": "af15b46a8fb39f0d162349552bd664266be97699a9d3df02c33fd4e442be23f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+   "fingerprint": "997b9722278b4c197ad6295f1cc324573583f64c9123ade78a29c8353837649e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+   "fingerprint": "d8929f759e06b45ebfdaf2d4668d1110c0065082b19e4f930c070e9058512287",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+   "fingerprint": "a797c8de8ee1a917048843e627448f72668f817aeb4daf14a586671f58153e3d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 1–25",
+     "SBK police agreement 7/25 čl. 1–80 and Kriterijumi",
+     "extension agreement 8/26 čl. 1–3",
+     "SBK police pay law čl. 6–11, 13–28, 31, 35",
+     "SBK police officials law čl. 41, 63, 64, 68, 81, 90–102",
+     "Constitution of the canton čl. 34",
+     "FBiH police pay law čl. 6, 7, 9, 16, 31–34",
+     "FBiH Zakon o radu čl. 44–52, 111, 137–141"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "The three acts read article by article against each other and the laws; the dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-3238",
+     "BIH-3239",
+     "BIH-3240",
+     "BIH-3241",
+     "BIH-3242",
+     "BIH-3243",
+     "BIH-3244",
+     "BIH-3245",
+     "BIH-3246",
+     "BIH-3247",
+     "BIH-3249",
+     "BIH-3250"
+    ],
+    "related": [
+     "BIH-2050",
+     "BIH-2415",
+     "BIH-2451",
+     "BIH-2531",
+     "BIH-3088",
+     "BIH-3090",
+     "BIH-3091",
+     "BIH-3092",
+     "BIH-2497",
+     "BIH-2498",
+     "BIH-1490"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK police agreement 7/25 čl. 34, 38"
+    ],
+    "acts": [
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "No schedule was written: ten fixed coefficients, equal to those of the pay law čl. 9, and rates for cases that do not exclude each other. Read by hand; the clash of the rates with the pay law is under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK police agreement 7/25 čl. 26 st. 1 tač. b"
+    ],
+    "acts": [
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/sbk-kup-26.json",
+     "BihLaw/Discovery/SbkKup26.lean",
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "Fresh Lean search: the leave bands overlap at 5, 7, 10, 12, 15 and 20 years; no gap from 3 years.",
+    "findings": [
+     "BIH-3248"
+    ],
+    "related": [
+     "BIH-0759"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Discovery.Core",
+     "python3 scripts/discovery/run.py --search --only sbk-kup-26"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 7, 9, 11, 13, 14",
+     "SBK police agreement 7/25 čl. 33, 35–38, 41–43, 46–48, 51, 54"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "Computed amounts: percentages and multiples of salaries and averages. No tool takes them; read by hand. The two severance bands of čl. 54 (up to 15, over 15 years) meet without overlap or gap."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 1–25",
+     "SBK police agreement 7/25 čl. 1–80 and Kriterijumi",
+     "extension agreement 8/26 čl. 1–3",
+     "SBK police pay law čl. 13–28"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike",
+     "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "Read whether one act empties a rule of another or of itself: none. The period of 8/26 čl. 1, which in the Bosnian text ends before it begins, is a misprint (the Croatian edition has 2027)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 1–25",
+     "SBK police agreement 7/25 čl. 1–80 and Kriterijumi",
+     "extension agreement 8/26 čl. 1–3"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "No duty that cannot be performed; the deadlines of decree čl. 13 st. 7 and agreement čl. 24, 53, 59, 69, 73, 76 can be kept."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 2, 7 st. 2, 13",
+     "SBK police agreement 7/25 čl. 33, 50"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "definitions.py on the three acts: one definition, no circle, no pair of one term; čl. 50 of the agreement (close family) read by hand against the pay law čl. 16 and 20.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika corpus/canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona corpus/canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK police agreement 7/25 Kriterijumi",
+     "SBK police officials law čl. 81 st. 1"
+    ],
+    "acts": [
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "The annex gives points for three grades, the law has five. Other bands and lists have no hole that a rule promises to fill.",
+    "findings": [
+     "BIH-3251"
+    ],
+    "related": [
+     "BIH-2453"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 24, 25",
+     "SBK police agreement 7/25 čl. 74, 80",
+     "extension agreement 8/26 čl. 1",
+     "FBiH Zakon o radu čl. 140",
+     "Constitution of the canton čl. 34"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike",
+     "fbih/zakon-o-radu",
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "The late extension and the entry into force before publication.",
+    "findings": [
+     "BIH-3249",
+     "BIH-3250"
+    ],
+    "related": [
+     "BIH-1547",
+     "BIH-2414",
+     "BIH-3088",
+     "BIH-2994"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK police allowances decree 13/26 čl. 1–25",
+     "SBK police agreement 7/25 čl. 1–80 and Kriterijumi",
+     "extension agreement 8/26 čl. 1–3"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika",
+     "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",
+     "canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2225-sbk-police-allowances-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3246",
+  "title": "Srednjobosanski kanton police officer finally found to have a security obstacle to access to secret data: the police commissioner may declare the officer surplus (Zakon o policijskim službenicima čl. 68 st. 1 tač. c, st. 2) vs a surplus may arise only from reorganisation or less work (police collective agreement 7/25 čl. 14 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "article": "čl. 68 st. 1 tač. c",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "quote": "ako je konačnom odlukom mjerodavnoga tijela utvrđeno postojanje sigurnosne smetnje za pristup tajnim podatcima"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "article": "čl. 68 st. 2",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "quote": "Policijski komesar može rješenjem proglasiti policijskoga službenika prekobrojnim u slučajevima iz stavka (1) ovoga članka"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/25",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf",
+      "quote": "Višak policijskih službenika može se pojaviti isključivo u slučaju preustroja ili smanjenja opsega posla policijskog tijela."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+      "article": "čl. 97",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf",
+      "quote": "kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ako nije drugačije određeno ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-2225. Addressee: the police commissioner. Witness: a final decision finds a security obstacle to an officer's access to secret data; the police body is not reorganised and its work has not decreased; the officer cannot be transferred internally. The law (as amended by 7/24) lists this as the third case of surplus and lets the commissioner declare the officer surplus. The agreement, of 2025, says a surplus may arise 'isključivo' in the other two cases, so the act the law permits is one it excludes. The reverse of BIH-2415 (Unsko-sanski kanton, where the agreement has the case and the law excludes it). Priority: the agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law; its own čl. 5 st. 3 (the more favourable right applies) stands in the lower act and does not settle a clash with a law (MH-1070); čl. 97 of the police officials law lets agreements in only where that law does not provide otherwise. Read as in MH-1070 (docs/method/conflicts.md), such a clause names the norm to apply and the lower rule stays a finding. Time: the agreement applies from 1 May 2025 (čl. 80) for one year and 90 days more (čl. 74), and by the extension in 8/26 again from 1 August 2026 to 31 July 2027 (the year of the Croatian edition; the Bosnian one prints 2026). Doubts: (1) the strongest: čl. 97 may be read as settling the pair for the law; (2) čl. 6 of the agreement has the end of service follow the police officials law, which may put čl. 14 behind it. Record: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "found_in": "MH-2225",
+  "found_at": "2026-12-26"
+}
