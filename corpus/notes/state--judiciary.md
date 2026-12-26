@@ -80,7 +80,7 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 32s st. 1 tač. a, b and e with čl. 10a st. 1 of the law: which relatives, and whether a relative's application falls under tač. a or b of the law;
   - čl. 32t st. 1 tač. a leaves out the situations that end the term; čl. 6 st. 1 tač. d of the law ends it for all of čl. 10a st. 1 tač. a, čl. 10a st. 2 only when the member applies;
   - čl. 32u st. 4 lets the Council ask a member with a 'minimal' conflict of interest to go on; čl. 32t st. 1 excludes a member in any conflict, čl. 57a tač. e of the law punishes not asking for recusal.
-- **Leads in čl. 1–67, not findings** (read at extraction, for the candidate search filed by MH-1794):
+- **Leads in čl. 1–67** (read at extraction), weighed in MH-1805 (BIH-3184 to 3193; `documentation/leads/mh-1805-judicial-council-rules-of-procedure.md`):
   - čl. 61 st. 2: the condition for appointing another candidate breaks off after 83/23 čl. 22; no text says what the candidates must be;
   - čl. 54e st. 12 sends to 'st. (1) do (9) tačka a)', but st. 1 has no items; čl. 49 st. 7 still cites the deleted st. 6 tač. a; čl. 30 st. 7 sends to st. 5 for an introduction that is in st. 3;
   - čl. 46 st. 6 and 8: 'Kandidati' must deliver a programme of work or be excluded; only candidates for leading posts have one (st. 5);
@@ -88,7 +88,7 @@ Acts: `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine`
   - čl. 62b sends only to st. 2 and 3 of čl. 59b, čl. 60 st. 2 and 62c also to st. 4 (minimum success);
   - čl. 10 st. 2 (president elected at most 'dva puta uzastopno') and čl. 11, 12 with the law on the Council čl. 11; čl. 31 st. 2 (votes by e-mail and telephone) with čl. 14 of the law (quorum of members present);
   - čl. 65 st. 4 names a 'stalna komisija … nadležna za pitanja pravosudne uprave' that čl. 17 st. 1 does not list.
-- **Leads in čl. 68–121, not findings** (read at extraction in MH-1804, not searched; 'law' is the law on the Council):
+- **Leads in čl. 68–121** (read at extraction in MH-1804), weighed in the same file; 'law' is the law on the Council:
   - čl. 110 st. 1 has the Council decide on temporary suspension for incapacity; čl. 79 st. 1 of the law gives decisions under čl. 76 and 77 (tač. e: mental, emotional or physical state) to the First-instance Commission,
     čl. 75 st. 1 brings incapacity before the Council. Čl. 111 st. 3 sends the request for an extension to the Council, čl. 110 st. 2 has the First-instance Commission extend;
   - čl. 113f st. 4 closes the sound recording to everyone who inspects the file, parties included; čl. 92a st. 3 and 4 lets a party get it and makes it part of the file;

@@ -303852,6 +303852,816 @@
       ]
     }
   },
+  "bih-pvstv-48": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c48_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c48_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c48_1_b c48_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c48_1_c c48_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "bih-pvstv-54d-a": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                8
+              ],
+              "čl. 54d st. 3 tač. a 1",
+              "čl. 54d st. 3 tač. a 2"
+            ],
+            [
+              [
+                8
+              ],
+              "čl. 54d st. 3 tač. a 2",
+              "čl. 54d st. 3 tač. a 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c54d_3_a1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c54d_3_a1 c54d_3_a2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a1 c54d_3_a3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a2 c54d_3_a1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                9
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a2 c54d_3_a3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a3 c54d_3_a1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c54d_3_a3 c54d_3_a2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "bih-pvstv-54d-b": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                10
+              ],
+              "čl. 54d st. 3 tač. b 1",
+              "čl. 54d st. 3 tač. b 2"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 54d st. 3 tač. b 2",
+              "čl. 54d st. 3 tač. b 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c54d_3_b1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c54d_3_b1 c54d_3_b2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b1 c54d_3_b3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b2 c54d_3_b1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b2 c54d_3_b3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b3 c54d_3_b1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c54d_3_b3 c54d_3_b2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "bih-pvstv-54d-c": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                13
+              ],
+              "čl. 54d st. 3 tač. c 1",
+              "čl. 54d st. 3 tač. c 2"
+            ],
+            [
+              [
+                13
+              ],
+              "čl. 54d st. 3 tač. c 2",
+              "čl. 54d st. 3 tač. c 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c54d_3_c1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c54d_3_c1 c54d_3_c2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c1 c54d_3_c3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c2 c54d_3_c1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                14
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c2 c54d_3_c3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c3 c54d_3_c1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ],
+        "c54d_3_c3 c54d_3_c2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                19
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "bih-pvstv-72a": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. a",
+              "čl. 72a st. 3 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. a",
+              "čl. 72a st. 3 tač. c"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. a",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. b",
+              "čl. 72a st. 3 tač. a"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. b",
+              "čl. 72a st. 3 tač. c"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. b",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. a"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. a"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. c"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. b",
+              "čl. 72a st. 3 tač. c"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. b",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. b"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. b"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. c"
+            ],
+            [
+              [
+                4
+              ],
+              "čl. 72a st. 3 tač. c",
+              "čl. 72a st. 3 tač. d"
+            ],
+            [
+              [
+                4
+              ],
+              "čl. 72a st. 3 tač. d",
+              "čl. 72a st. 3 tač. c"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c72a_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c72a_3_a c72a_3_b": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_a c72a_3_c": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_a c72a_3_d": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_a c72a_3_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_b c72a_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c72a_3_b c72a_3_c": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_b c72a_3_d": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_b c72a_3_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_c c72a_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c72a_3_c c72a_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c72a_3_c c72a_3_d": [
+          {
+            "result": "none"
+          }
+        ],
+        "c72a_3_c c72a_3_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_d c72a_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c72a_3_d c72a_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c72a_3_d c72a_3_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c72a_3_d c72a_3_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72a_3_e c72a_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c72a_3_e c72a_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c72a_3_e c72a_3_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c72a_3_e c72a_3_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "bih-vstv-imovina-19": {
     "text": {
       "overlaps": [

@@ -580,6 +580,495 @@
       }
     },
     {
+      "schedule": "bih-pvstv-54d-a",
+      "pair": [
+        "čl. 54d st. 3 tač. a 1",
+        "čl. 54d st. 3 tač. a 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          8
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv54dA",
+        "theorem": "BihLaw.Discovery.BihPvstv54dA.genuine_c54d_3_a1_c54d_3_a2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3188",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. a: čl. 54d st. 3 tač. a 1 and čl. 54d st. 3 tač. a 2 both apply at radno iskustvo nakon položenog pravosudnog ispita (godina) = 8 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. a 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo do 8 godina – 1 bod"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. a 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo od 8 do 12 godina – 2 boda"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-54d-a: at radno iskustvo nakon položenog pravosudnog ispita (godina) = 8 godina both čl. 54d st. 3 tač. a 1 and čl. 54d st. 3 tač. a 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od' is read as from (ge) and 'do' as up to (le), both inclusive, so the first two bands share 8 years. The other reading ('do' ends before the number where the next band opens with it) removes the collision; the text does not say which it means. 'preko' is above, so 12 years fall in the middle band only. The three lettered items sort the posts by the years they require, so each is its own schedule. Experience in completed years; below 3 years there is no candidate (čl. 36 st. 2). Not modelled: čl. 54d st. 2 (the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-54d-b",
+      "pair": [
+        "čl. 54d st. 3 tač. b 1",
+        "čl. 54d st. 3 tač. b 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv54dB",
+        "theorem": "BihLaw.Discovery.BihPvstv54dB.genuine_c54d_3_b1_c54d_3_b2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3188",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. b: čl. 54d st. 3 tač. b 1 and čl. 54d st. 3 tač. b 2 both apply at radno iskustvo nakon položenog pravosudnog ispita (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. b 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo do 10 godina – 1 bod"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. b 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo od 10 do 15 godina – 2 boda"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-54d-b: at radno iskustvo nakon položenog pravosudnog ispita (godina) = 10 godina both čl. 54d st. 3 tač. b 1 and čl. 54d st. 3 tač. b 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od' is read as from (ge) and 'do' as up to (le), both inclusive, so the first two bands share 10 years. The other reading ('do' ends before the number where the next band opens with it) removes the collision; the text does not say which it means. 'preko' is above, so 15 years fall in the middle band only. The three lettered items sort the posts by the years they require, so each is its own schedule. Experience in completed years; below 5 years there is no candidate (čl. 36 st. 2). Not modelled: čl. 54d st. 2 (the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-54d-c",
+      "pair": [
+        "čl. 54d st. 3 tač. c 1",
+        "čl. 54d st. 3 tač. c 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          13
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv54dC",
+        "theorem": "BihLaw.Discovery.BihPvstv54dC.genuine_c54d_3_c1_c54d_3_c2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3188",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. c: čl. 54d st. 3 tač. c 1 and čl. 54d st. 3 tač. c 2 both apply at radno iskustvo nakon položenog pravosudnog ispita (godina) = 13 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. c 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo do 13 godina – 1 bod"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 54d st. 3 tač. c 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "radno iskustvo od 13 do 18 godina – 2 boda"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-54d-c: at radno iskustvo nakon položenog pravosudnog ispita (godina) = 13 godina both čl. 54d st. 3 tač. c 1 and čl. 54d st. 3 tač. c 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od' is read as from (ge) and 'do' as up to (le), both inclusive, so the first two bands share 13 years. The other reading ('do' ends before the number where the next band opens with it) removes the collision; the text does not say which it means. 'preko' is above, so 18 years fall in the middle band only. The three lettered items sort the posts by the years they require, so each is its own schedule. Experience in completed years; below 8 years there is no candidate (čl. 36 st. 2). Not modelled: čl. 54d st. 2 (the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. a",
+        "čl. 72a st. 3 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_a_c72a_3_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. b both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "1 bod za radno iskustvo u trajanju do 2 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. b",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "2 boda za radno iskustvo u trajanju do 3 godine"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. a is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. a",
+        "čl. 72a st. 3 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_a_c72a_3_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. c both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "1 bod za radno iskustvo u trajanju do 2 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "3 boda za radno iskustvo u trajanju do 4 godine"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. a is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. a",
+        "čl. 72a st. 3 tač. d"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_a_c72a_3_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. d both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "1 bod za radno iskustvo u trajanju do 2 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "4 boda za radno iskustvo u trajanju do 5 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. a and čl. 72a st. 3 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. a is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. b",
+        "čl. 72a st. 3 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_b_c72a_3_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. b and čl. 72a st. 3 tač. c both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. b",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "2 boda za radno iskustvo u trajanju do 3 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "3 boda za radno iskustvo u trajanju do 4 godine"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. b and čl. 72a st. 3 tač. c apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. b is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. b",
+        "čl. 72a st. 3 tač. d"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_b_c72a_3_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. b and čl. 72a st. 3 tač. d both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. b",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "2 boda za radno iskustvo u trajanju do 3 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "4 boda za radno iskustvo u trajanju do 5 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. b and čl. 72a st. 3 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. b is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pvstv-72a",
+      "pair": [
+        "čl. 72a st. 3 tač. c",
+        "čl. 72a st. 3 tač. d"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPvstv72a",
+        "theorem": "BihLaw.Discovery.BihPvstv72a.settled_c72a_3_c_c72a_3_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: čl. 72a st. 3 tač. c and čl. 72a st. 3 tač. d both apply at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "3 boda za radno iskustvo u trajanju do 4 godine"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+            "article": "čl. 72a st. 3 tač. d",
+            "url": "https://www.sluzbenilist.ba/page/akt/XO21E1tq96Y=",
+            "quote": "4 boda za radno iskustvo u trajanju do 5 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. c and čl. 72a st. 3 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. c is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bih-zospi-26",
       "pair": [
         "čl. 26 st. 5",

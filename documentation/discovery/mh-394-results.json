@@ -563,6 +563,433 @@
       "known": []
     },
     {
+      "id": "bih-pvstv-48",
+      "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 48 st. 1 tač. b and c: years a candidate is unsuitable after a pay cut, by the months of the cut",
+      "module": "BihLaw.Discovery.BihPvstv48",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 48 st. 1 tač. a",
+          "status": "unsupported",
+          "why": "tač. a, d and e sort other measures by kind, each named once; read by hand. Several measures in one decision run side by side, the longest bar decides"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-pvstv-54d-a",
+      "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. a: points for length of experience, posts that require at least 3 years",
+      "module": "BihLaw.Discovery.BihPvstv54dA",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 54d st. 2",
+          "status": "unsupported",
+          "why": "the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 54d st. 3 tač. a 1",
+                "čl. 54d st. 3 tač. a 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  9
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3188",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-pvstv-54d-b",
+      "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. b: points for length of experience, posts that require at least 5 years",
+      "module": "BihLaw.Discovery.BihPvstv54dB",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 54d st. 2",
+          "status": "unsupported",
+          "why": "the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 54d st. 3 tač. b 1",
+                "čl. 54d st. 3 tač. b 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3188",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-pvstv-54d-c",
+      "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. c: points for length of experience, posts that require at least 8 years",
+      "module": "BihLaw.Discovery.BihPvstv54dC",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 54d st. 2",
+          "status": "unsupported",
+          "why": "the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 54d st. 3 tač. c 1",
+                "čl. 54d st. 3 tač. c 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  14
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3188",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bih-pvstv-72a",
+      "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: points of a candidate for legal associate, by years of experience",
+      "module": "BihLaw.Discovery.BihPvstv72a",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 72a st. 1 tač. b",
+          "status": "unsupported",
+          "why": "averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends"
+        },
+        {
+          "article": "čl. 72a st. 2 tač. c",
+          "status": "unsupported",
+          "why": "activities that can stand side by side, without a rule for several; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. a",
+                "čl. 72a st. 3 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. a",
+                "čl. 72a st. 3 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. a",
+                "čl. 72a st. 3 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. b",
+                "čl. 72a st. 3 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. b",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  4
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. b",
+                "čl. 72a st. 3 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. b",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  4
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 72a st. 3 tač. c",
+                "čl. 72a st. 3 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 72a st. 3 tač. c",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-vstv-23",
       "title": "State law on the High Judicial and Prosecutorial Council čl. 23–32: term of the presidents of courts and of chief prosecutors and their deputies",
       "module": "BihLaw.Discovery.BihVstv23",

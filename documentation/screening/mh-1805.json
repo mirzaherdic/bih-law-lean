@@ -1,0 +1,264 @@
+{
+ "issue": "MH-1805",
+ "kind": "sweep",
+ "title": "Rules of procedure of the High Judicial and Prosecutorial Council within themselves and against the law on the Council",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+   "fingerprint": "cd1349dadccdb25ec6c50aca76a936311f237b7ee00ca6f2e930da5692e7f0f5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine",
+   "fingerprint": "8800fbb3da862823e41392c8349a4123f3ca226dee94b32b3802ea5dbbd39078",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "PV čl. 1–32h, 33–121",
+     "ZV čl. 1–95"
+    ],
+    "note": "Both acts read whole; the rules of procedure compared within themselves and with every article of the law. Every lead of the notes and every dropped pair has its reason in the leads file. PV čl. 32i–32z were searched in MH-1780, ZV within itself in MH-1437.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-3184",
+     "BIH-3185",
+     "BIH-3186",
+     "BIH-3187",
+     "BIH-3188",
+     "BIH-3189",
+     "BIH-3190",
+     "BIH-3191",
+     "BIH-3192",
+     "BIH-3193"
+    ],
+    "related": [
+     "BIH-3161",
+     "BIH-3162",
+     "BIH-3163"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "PV čl. 17, 36b, 41, 47, 48 st. 1 tač. a, d, e, 54e, 59a, 72a st. 2"
+    ],
+    "note": "Points and bars by post, measure or activity: each category is named once, or several can stand side by side without a rule for more than one. Not put on a finite type; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "PV čl. 54d st. 3"
+    ],
+    "note": "Points by years of experience: neighbouring bands share 8, 10 and 13 years; no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-pvstv-54d-a.json",
+     "scripts/discovery/schedules/bih-pvstv-54d-b.json",
+     "scripts/discovery/schedules/bih-pvstv-54d-c.json",
+     "BihLaw/Discovery/BihPvstv54dA.lean",
+     "BihLaw/Discovery/BihPvstv54dB.lean",
+     "BihLaw/Discovery/BihPvstv54dC.lean",
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-pvstv-54d-a bih-pvstv-54d-b bih-pvstv-54d-c"
+    ],
+    "findings": [
+     "BIH-3188"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 48 st. 1 tač. b, c",
+     "PV čl. 72a st. 3"
+    ],
+    "note": "Years of unsuitability by the months of a pay cut: no overlap, no gap. Points of a legal associate by years: the literal overlaps come from steps written only with their upper end and are dropped on reading them as a ladder.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-pvstv-48.json",
+     "scripts/discovery/schedules/bih-pvstv-72a.json",
+     "BihLaw/Discovery/BihPvstv48.lean",
+     "BihLaw/Discovery/BihPvstv72a.lean",
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-pvstv-48 bih-pvstv-72a"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "PV čl. 56 st. 2–7, 59b st. 2, 3, 72a st. 1",
+     "PV čl. 5, 18, 26–28, 31–33, 37, 49, 60, 66, 87, 88, 92, 94, 96–99, 102, 103, 106–108, 110, 113b"
+    ],
+    "note": "Averages with decimals, a computed formula, counts of posts with a computed outcome, and time limits counted from different events. Read by hand; čl. 72a st. 1 gave BIH-3189 in the ordinary reading.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "Every condition read. Čl. 3 st. 1 ('do provođenja novog popisa') and čl. 4 (until a new law) depend on facts and time, not on conditions that exclude each other; čl. 49 st. 7 names a deleted item beside a live one.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "Every duty read with what starts it. Čl. 61b st. 1 (three candidates) with st. 2 (fewer passed): the panel proposes those there are. Čl. 46 st. 6 and 7 leave three days for the programme.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 1–32h, 33–121",
+     "ZV čl. 1–95"
+    ],
+    "note": "The tool lists 11 definitions, no circle and no term defined twice.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+     "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine corpus/state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 1–32h, 33–121"
+    ],
+    "note": "The domain of čl. 1 read against the chapters. What disciplinary procedure leaves out goes to the law on civil procedure (čl. 79); the standing commissions not listed in čl. 17 st. 1 are a matter of the Council's decision (st. 2). The averages between the bands of čl. 56 st. 2 are a question of rounding.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "PV čl. 1–32h, 33–121",
+     "ZV čl. 14, 25, 27, 28, 40, 44, 45, 58, 75, 77, 79, 87, 88"
+    ],
+    "note": "Dates from meta.json and its notes: the norms of every candidate govern together today (last change 66/26; ZV čl. 14 and 44 of 63/23, applied). Čl. 4 is not applied until a new law; the transitional rules of the amending acts choose the version by the day of the competition and create no pair.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+     "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "PV čl. 3, 41, 54a–54c, 76"
+    ],
+    "note": "No shares that press against one whole: six members of the other sex as two, two and two of three groups of five, and the numbers by people (6 + 5 + 3 + 1 = 15), can be met together; the points of čl. 54a to 54c are ceilings that add up to the total.",
+    "evidence": [
+     "documentation/leads/mh-1805-judicial-council-rules-of-procedure.md"
+    ],
+    "acts": [
+     "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-1780"
+    ]
+   }
+  ]
+ }
+}

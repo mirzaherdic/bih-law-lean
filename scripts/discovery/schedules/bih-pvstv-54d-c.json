@@ -1,0 +1,113 @@
+{
+ "act_dir": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+ "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+ "version": "the corpus text (MH-1794, MH-1804): 55/13 with the amending acts up to 66/26 applied",
+ "id": "bih-pvstv-54d-c",
+ "module": "BihPvstv54dC",
+ "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 54d st. 3 tač. c: points for length of experience, posts that require at least 8 years",
+ "situation": {
+  "name": "Candidate",
+  "doc": "A candidate interviewed for a post as judge or prosecutor that requires at least 8 years of experience (tač. c), by the years since the bar exam."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "radno iskustvo nakon položenog pravosudnog ispita (godina)",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 54d st. 3 tač. c 1",
+    "quote": "radno iskustvo do 13 godina – 1 bod"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Points",
+  "doc": "the points for length of experience (at most three, čl. 54d st. 1)",
+  "values": [
+   {
+    "ctor": "p1",
+    "label": "1 bod"
+   },
+   {
+    "ctor": "p2",
+    "label": "2 boda"
+   },
+   {
+    "ctor": "p3",
+    "label": "3 boda"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every candidate for a post that requires at least 8 years of experience",
+  "evidence": {
+   "article": "čl. 54d st. 3 tač. c",
+   "quote": "za kandidate koji su se prijavili na pozicije za koje je potrebno najmanje 8 godina radnog iskustva:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 54d st. 3 tač. c 1",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-54d-3-tc",
+   "when": [
+    [
+     "le",
+     "years",
+     13
+    ]
+   ],
+   "out": "p1",
+   "evidence": "radno iskustvo do 13 godina – 1 bod"
+  },
+  {
+   "cite": "čl. 54d st. 3 tač. c 2",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-54d-3-tc",
+   "when": [
+    [
+     "ge",
+     "years",
+     13
+    ],
+    [
+     "le",
+     "years",
+     18
+    ]
+   ],
+   "out": "p2",
+   "evidence": "radno iskustvo od 13 do 18 godina – 2 boda"
+  },
+  {
+   "cite": "čl. 54d st. 3 tač. c 3",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-54d-3-tc",
+   "when": [
+    [
+     "gt",
+     "years",
+     18
+    ]
+   ],
+   "out": "p3",
+   "evidence": "radno iskustvo preko 18 godina – 3 boda"
+  }
+ ],
+ "readings": [
+  "'od' is read as from (ge) and 'do' as up to (le), both inclusive, so the first two bands share 13 years. The other reading ('do' ends before the number where the next band opens with it) removes the collision; the text does not say which it means.",
+  "'preko' is above, so 18 years fall in the middle band only.",
+  "The three lettered items sort the posts by the years they require, so each is its own schedule. Experience in completed years; below 8 years there is no candidate (čl. 36 st. 2)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 54d st. 2",
+   "quote": "Preostalih 8 bodova dodjeljuju se za radno iskustvo kandidata u odnosu na poziciju na koju se prijavio",
+   "status": "unsupported",
+   "why": "the points of čl. 54e by the candidate's present post: lists of posts for eight kinds of vacancy, read by hand"
+  }
+ ],
+ "known": []
+}

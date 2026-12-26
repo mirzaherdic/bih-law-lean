@@ -1,0 +1,146 @@
+{
+ "act_dir": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+ "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+ "version": "the corpus text (MH-1794, MH-1804): 55/13 with the amending acts up to 66/26 applied",
+ "id": "bih-pvstv-72a",
+ "module": "BihPvstv72a",
+ "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 72a st. 3: points of a candidate for legal associate, by years of experience",
+ "situation": {
+  "name": "Associate",
+  "doc": "A candidate for legal associate, by the years of experience in legal work after graduation."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "radno iskustvo na pravnim poslovima nakon diplomiranja (godina)",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 72a st. 3 tač. a",
+    "quote": "radno iskustvo u trajanju do 2 godine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Grade",
+  "doc": "the points for previous experience",
+  "values": [
+   {
+    "ctor": "p1",
+    "label": "1 bod"
+   },
+   {
+    "ctor": "p2",
+    "label": "2 boda"
+   },
+   {
+    "ctor": "p3",
+    "label": "3 boda"
+   },
+   {
+    "ctor": "p4",
+    "label": "4 boda"
+   },
+   {
+    "ctor": "p5",
+    "label": "5 bodova"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every candidate for legal associate",
+  "evidence": {
+   "article": "čl. 72a st. 3",
+   "quote": "ocjena se dodjeljuje za radno iskustvo na pravnim poslovima stečeno nakon diplomiranja, i to na sljedeći način:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 72a st. 3 tač. a",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-72a-3-ta",
+   "when": [
+    [
+     "le",
+     "years",
+     2
+    ]
+   ],
+   "out": "p1",
+   "evidence": "1 bod za radno iskustvo u trajanju do 2 godine"
+  },
+  {
+   "cite": "čl. 72a st. 3 tač. b",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-72a-3-tb",
+   "when": [
+    [
+     "le",
+     "years",
+     3
+    ]
+   ],
+   "out": "p2",
+   "evidence": "2 boda za radno iskustvo u trajanju do 3 godine"
+  },
+  {
+   "cite": "čl. 72a st. 3 tač. c",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-72a-3-tc",
+   "when": [
+    [
+     "le",
+     "years",
+     4
+    ]
+   ],
+   "out": "p3",
+   "evidence": "3 boda za radno iskustvo u trajanju do 4 godine"
+  },
+  {
+   "cite": "čl. 72a st. 3 tač. d",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-72a-3-td",
+   "when": [
+    [
+     "le",
+     "years",
+     5
+    ]
+   ],
+   "out": "p4",
+   "evidence": "4 boda za radno iskustvo u trajanju do 5 godina"
+  },
+  {
+   "cite": "čl. 72a st. 3 tač. e",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-72a-3-te",
+   "when": [
+    [
+     "gt",
+     "years",
+     5
+    ]
+   ],
+   "out": "p5",
+   "evidence": "5 bodova za radno iskustvo u trajanju preko 5 godina"
+  }
+ ],
+ "readings": [
+  "The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 72a st. 1 tač. b",
+   "quote": "2 boda za prosjek ocjena od 6,5 do 7,5, odnosno prosjek ocjena od 2,5 do 3",
+   "status": "unsupported",
+   "why": "averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends"
+  },
+  {
+   "article": "čl. 72a st. 2 tač. c",
+   "quote": "3 boda za objavljeni stručni rad",
+   "status": "unsupported",
+   "why": "activities that can stand side by side, without a rule for several; read by hand"
+  }
+ ],
+ "known": []
+}

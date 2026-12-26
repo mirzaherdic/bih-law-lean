@@ -1,0 +1,89 @@
+{
+ "act_dir": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine",
+ "act": "Poslovnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 55/13, 96/13, 46/14, 61/14, 78/14, 27/15, 46/15, 93/16, 48/17, 88/17, 41/18, 64/18, 12/21, 26/21, 35/21, 68/21, 1/22, 26/23, 83/23, 9/24, 27/24, 72/24, 79/25, 27/26, 63/26, 66/26",
+ "version": "the corpus text (MH-1794, MH-1804): 55/13 with the amending acts up to 66/26 applied",
+ "id": "bih-pvstv-48",
+ "module": "BihPvstv48",
+ "title": "Rules of procedure of the High Judicial and Prosecutorial Council čl. 48 st. 1 tač. b and c: years a candidate is unsuitable after a pay cut, by the months of the cut",
+ "situation": {
+  "name": "PayCut",
+  "doc": "A judge or prosecutor on whom the measure of a pay cut was imposed by a final decision, by the months of the cut."
+ },
+ "measures": [
+  {
+   "field": "months",
+   "name": "trajanje smanjenja plate (mjesec)",
+   "unit": "mjesec",
+   "evidence": {
+    "article": "čl. 48 st. 1 tač. b",
+    "quote": "disciplinska mjera smanjenja plate na period do šest mjeseci"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Bar",
+  "doc": "the years from the final decision in which the candidate is unsuitable",
+  "values": [
+   {
+    "ctor": "y2",
+    "label": "2 godine"
+   },
+   {
+    "ctor": "y3",
+    "label": "3 godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every pay cut imposed as a disciplinary measure",
+  "evidence": {
+   "article": "čl. 48 st. 1",
+   "quote": "Smatra se da kandidat koji je sudija ili tužilac nije podoban da bude predložen za imenovanje na upražnjenu poziciju u pravosuđu:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 48 st. 1 tač. b",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-48-1-tb",
+   "when": [
+    [
+     "le",
+     "months",
+     6
+    ]
+   ],
+   "out": "y2",
+   "evidence": "u periodu od 2 godine od pravosnažnosti odluke kojom mu je izrečena disciplinska mjera smanjenja plate na period do šest mjeseci"
+  },
+  {
+   "cite": "čl. 48 st. 1 tač. c",
+   "norm": "state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine#cl-48-1-tc",
+   "when": [
+    [
+     "gt",
+     "months",
+     6
+    ]
+   ],
+   "out": "y3",
+   "evidence": "u periodu od 3 godine od pravosnažnosti odluke kojom mu je izrečena disciplinska mjera smanjenja plate na period duži od šest mjeseci"
+  }
+ ],
+ "readings": [
+  "The cut is counted in whole months; the law on the Council allows at most one year (čl. 58 st. 1 tač. c)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 48 st. 1 tač. a",
+   "quote": "u periodu od godinu dana od pravosnažnosti odluke kojom mu je izrečena disciplinska mjera pismene opomene koja se javno ne objavljuje ili javne opomene",
+   "status": "unsupported",
+   "why": "tač. a, d and e sort other measures by kind, each named once; read by hand. Several measures in one decision run side by side, the longest bar decides"
+  }
+ ],
+ "known": []
+}
