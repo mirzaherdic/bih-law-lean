@@ -188,6 +188,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o oružju i streljivu (MH-1684) | `notes/canton-10.md` |
 | Zakon o lokalnoj samoupravi (MH-1685) | `notes/canton-10.md` |
 | Law on the execution of the budget for 2024 (MH-1842) | `notes/canton-10.md` |
+| Zakon o arhivskoj građi (MH-2140) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
 | Preschool and adult education laws (MH-759) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |
@@ -225,6 +226,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o oružju i streljivu (MH-1665) | `notes/canton-posavski.md` |
 | Police pay decree and police collective agreement (MH-1818) | `notes/canton-posavski.md` |
 | Conclusion on the base for salaries (MH-1842) | `notes/canton-posavski.md` |
+| Zakon o arhivskoj građi (MH-2140) | `notes/canton-posavski.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25, canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo) | `notes/canton-sarajevo.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881 …) | `notes/canton-sarajevo.md` |
 | The KS collective agreement for the police (MH-1053; 13/26, canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo) | `notes/canton-sarajevo.md` |
@@ -300,6 +302,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Salary base decisions and the police pay decree (MH-1862) | `notes/canton-zapadnohercegovacki.md` |
 | Police collective agreement (MH-1871) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o radu (MH-1884) | `notes/canton-zapadnohercegovacki.md` |
+| Zakon o arhivskoj djelatnosti (MH-2140) | `notes/canton-zapadnohercegovacki.md` |
 | Spatial planning and construction laws (MH-217) | `notes/canton-zapadnohercegovacki--spatial-planning.md` |
 | Health care laws (MH-177) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o prostornom uređenju i građenju (MH-181) | `notes/canton-zenicko-dobojski.md` |

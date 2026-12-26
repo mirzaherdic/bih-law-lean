@@ -177,3 +177,12 @@ Acts: `canton-posavski/zakljucak-o-visini-osnovice-za-obracun-placa-uposlenika-k
 - **The text shows only the current amount** (185 KM from 1. 1. 2026); the earlier ones and their dates are in `meta.json`. Points II and III are those of 2023.
 - **The base looks low because the coefficients are high** (police pay decree čl. 3: 5,5 to 15): never compare it with another canton's base alone.
 - **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.
+
+## Zakon o arhivskoj građi (MH-2140)
+
+Act: `canton-posavski/zakon-o-arhivskoj-gradji` (9/22, as published; 137 norms)
+
+- Close to the FBiH law 45/02, with the same article numbers in čl. 11 to 38 and other ones after it. Addressees and actions use the words of `corpus/notes/fbih.md` (MH-2105), with `Cantonal Archive (Županijski arhiv; Arhiv)`. The Kanton 10 law
+  10/26 is its sister: its norms have the same words wherever the texts agree.
+- 'imatelj' alone (čl. 7, 8, 14 c), 23, 32) is `holder`; 'stvaratelj i imatelj' is `creator or holder`.
+- **References that do not fit**, in the norms' `conditions`: čl. 21 st. 3 (čl. 11 and 12; the duties on archival material are in čl. 14), čl. 33 (čl. 39, titles; the departments are in čl. 40), čl. 44 j) ('predaje' for 'prodaje').

@@ -213,3 +213,12 @@ Acts: `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-g
 - **In force on adoption, before publication** (čl. 45; both amending laws too). Leads: `documentation/leads/mh-1863-budget-execution-laws-2024-2025.md`.
 - **One base for all**: čl. 21 st. 2 (380 KM net) does not name the police; st. 1 pays the salaries under the police pay law too, whose čl. 8 has the Government and the union agree the base.
 - **Čl. 44** puts the law before contrary cantonal rules. **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.
+
+## Zakon o arhivskoj građi (MH-2140)
+
+Act: `canton-10/zakon-o-arhivskoj-gradji` (10/26, as published; 166 norms)
+
+- Sister of the Županija Posavska law 9/22: the norms have the same words wherever the texts agree (`corpus/notes/canton-posavski.md`, MH-2140). Its own: čl. 4, 10 st. 1, 17 st. 3, 32 st. 2, 33 to 35, 44 st. 2 (the Government decides on departments),
+  48 m) and n), the second half of čl. 50, čl. 51.
+- **Items without a `tač.` form**: the dashes of čl. 34 st. 2 and item 'đ)' of čl. 36 st. 1 are further norms on their paragraph, the item named in `action`.
+- **Not said in the text**: who establishes that the conditions of čl. 35 are met, and who founds the Arhiv. Čl. 48 j) prints 'predaje' for 'prodaje' (`conditions`).

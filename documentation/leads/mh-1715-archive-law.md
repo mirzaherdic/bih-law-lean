@@ -132,3 +132,30 @@ Read while extracting; none was searched or tested. They add to the list of MH-2
 - čl. 29 has the Government approve taking material abroad; čl. 30 st. 2 the same for an exchange.
 - čl. 33 lists čl. 39 (the titles of the Archive's own employees) among the duties of holders the Archive supervises.
 - čl. 46 fines a natural person for čl. 28, whose first part only permits a sale.
+
+## Leads from the norm extraction in Zapadnohercegovački, Posavski and Kanton 10 (MH-2140)
+
+Read while extracting, for MH-2141; none was searched or tested. The leads of MH-2113 above stand.
+
+**Zapadnohercegovački (14/26)**
+
+- čl. 14 st. 1 and 2 let 'arhivska građa' be destroyed with the consent of the Archive by their words; čl. 13 st. 4 forbids destroying archival material. Probably a slip for registry material.
+- čl. 6 and 9 st. 4 (public registry material is inalienable) and čl. 14 st. 1 (what is left after selection may go to a waste company).
+- čl. 7 st. 2 limits the sale of private material to the cases of čl. 32; čl. 32 st. 1 lets the owner sell to anyone, after the offer of st. 3.
+- čl. 44 st. 1 i) fines a bankruptcy or liquidation administrator for čl. 12, which binds only the body that adopted the act on the end of work (as in Kanton Sarajevo čl. 50).
+- čl. 33 st. 1 and 2 both ask for the approval of the Archive; čl. 45 st. 1 d) fines by reference to st. 2 only.
+- čl. 24 st. 6 and 33: the Archive approves taking material abroad; FBiH čl. 29 gives it to the Government, and FBiH čl. 10 st. 3 binds the canton to the principles of čl. 29.
+- čl. 20 st. 1 with čl. 50 (five years) and čl. 17 st. 1 (30 years): the material of 1992 to 1995.
+- čl. 35 and 40 st. 2 and 3: the Ministry can order the founder to abolish an archive; čl. 40 st. 1 leaves abolishing to the founder ('može').
+
+**Posavski (9/22) and Kanton 10 (10/26)**
+
+- Posavski čl. 8 st. 1 (Kanton 10 čl. 9 st. 1) makes the material of every holder of čl. 2, private legal and natural persons included, the property of the Canton; čl. 9 (čl. 10 st. 2) leaves private persons theirs. FBiH čl. 8 and 9 are the same.
+- Posavski čl. 21 st. 3 applies čl. 11 and 12 to the Ministry of the Interior, Kanton 10 čl. 22 st. 3 its čl. 12 and 15: in Posavina the duties on archival material (čl. 14) are not named. FBiH čl. 21 st. 3 names čl. 11 and 14.
+- Posavski čl. 40 st. 2 asks for the opinion of the Archive on special departments and names nobody who decides; Kanton 10 čl. 44 st. 2 gives it to the Government.
+- Posavski čl. 47 and Kanton 10 čl. 51 count three months from the appointment of the director: with no director there is no deadline.
+- Posavski čl. 44 h) and Kanton 10 čl. 48 h) fine not securing 'opremu' and 'kadar'; the duty (čl. 16 st. 1; čl. 17 st. 1) names space, professional workers and 'druge mjere'.
+- Posavski čl. 46 and Kanton 10 čl. 50 fine a natural person for čl. 26 (27): not reporting private material; čl. 44 (48) has no such item for the responsible person.
+- Kanton 10 čl. 50 also fines 'nepropisno postupanje' with digital material in private ownership and names no duty: a candidate for a defect of clarity.
+- Kanton 10 čl. 35 st. 1 sets conditions for starting work and names nobody who establishes that they are met; no article founds the Arhiv.
+- Kanton 10 čl. 34 st. 2 item 7 has the Arhiv microfilm important material 'u slučaju rata ili neposredne ratne opasnosti'; čl. 36 st. 1 h) has it microfilm without that limit.

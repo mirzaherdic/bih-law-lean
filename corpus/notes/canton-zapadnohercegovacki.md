@@ -332,3 +332,14 @@ Act: `canton-zapadnohercegovacki/zakon-o-radu`
 - **Differs from the federal law**, seen while reading and not yet searched: up to 45 days between contracts are no interruption (čl. 23 g; 60 there); the lowest hourly wage is set by the canton's Government (čl. 78 st. 1; there the lowest salary, by the Federation's). Breaks, daily rest, leave, notice and severance (čl. 44–53, 105, 111) have the same measures.
 - **The law's čl. 19 st. 3** (the most favourable right applies) speaks of 'ovim Zakonom', so it does not settle a clash of an agreement with another law. It dates from 23/25 (29. 10. 2025). The text of 11/17 said the opposite: a right that the law, a federal law or an agreement regulates differently is governed by 'odredbe ovog zakona', and an agreement applies only to what the law leaves open. Look at the date of the facts before citing čl. 19.
 - **Comparison with the interior ministry's agreement**: `documentation/leads/mh-1884-zzh-labour-law-police-agreement.md`.
+
+## Zakon o arhivskoj djelatnosti (MH-2140)
+
+Act: `canton-zapadnohercegovacki/zakon-o-arhivskoj-djelatnosti` (14/26, as published; 239 norms)
+
+- Close to the Kanton Sarajevo law 50/16: addressees, actions and value keys (`period_years_min`, `period_years_from_birth_min`, `period_years_max`) follow its norms. `Cantonal Archive (Županijski arhiv; Arhiv)` stands for 'Arhiv',
+  `competent archive (nadležni arhiv)` and `archives (arhivi)` where the text prints those words; whether 'nadležni arhiv' is always the Arhiv is not said.
+- **Čl. 2 a)**: the sub-items 1) to 4) have no `tač.` form; one norm names them all.
+- **References and words that do not fit**, each in the norm's `conditions`: čl. 14 st. 2 ('arhivske građe' for registry material), čl. 22 st. 6 (cites st. 1, which sets no period), čl. 39 st. 2 (čl. 37 has no st. 1),
+  čl. 44 st. 1 g) (cites čl. 10 for duties of čl. 15), čl. 44 st. 1 i) (cites čl. 12, which binds another body), čl. 45 st. 1 d) (cites only čl. 33 st. 2).
+- **Fines** (čl. 44 to 46): one norm per item; st. 2 and 3 are one norm each on 'an offence of st. 1'.

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2140 · Norms of the archive laws of Zapadnohercegovački (14/26, 239), Posavski (9/22, 137) and Kanton 10 (10/26, 166); every paragraph and item linked; leads for MH-2141 in documentation/leads/mh-1715-archive-law.md
 - 2026-12-26 · MH-1757 · BIH-2317 to 2322 proved once (state citizenship law 22/16 and guarantee rulebook 7/14); BIH-2319 and 2322 also with čl. 17 read as a limit on the power
 - 2026-12-26 · MH-1760 · BIH-2336 (second change of entity citizenship in Brčko), BIH-2337 (later entry of citizenship without or on a decision) and BIH-2339 (who issues the certificate for persons entered in Brčko) proved as genuine conflicts, FBiH laws against the state citizenship law; cross-check issue filed
 - 2026-12-26 · MH-2115 · Norms of the archive laws of Kanton Sarajevo (50/16, 275) and Srednjobosanski kanton (10/01, 132); every paragraph and item linked; leads in documentation/leads/mh-2115-archive-laws-ks-sbk.md
