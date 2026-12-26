@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1798 · Cross-check of BIH-0566 (Županija Posavska) and BIH-0868 (Kanton 10), legal personality of a university's scientific institute against the state framework law: both certified on the reading both modules state; the 'dependent personality' reading stays written as a doubt
 - 2026-12-26 · MH-1797 · BIH-2383 proved once (Tuzlanski kanton čl. 74 st. 4, conditions fulfilled earlier counted at re-election, vs framework law čl. 32); cross-check filed
 - 2026-12-26 · MH-1796 · Cross-check: BIH-2025, BIH-2027 and BIH-2028 (FBiH debt law against the guarantee rulebook) certified; first modules corrected (issuers of čl. 54; the state aid decision only where one is needed)
 - 2026-12-26 · MH-1793 · State rulebook on data on cases of discrimination (51/23) searched within itself and against the state laws on discrimination and personal data: 4 candidates (BIH-3172 to BIH-3175)
