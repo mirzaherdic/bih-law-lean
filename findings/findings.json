@@ -108539,7 +108539,7 @@
     "title": "Guarantee for the rescue or restructuring of an enterprise in financial difficulty: allowed (FBiH Zakon o dugu čl. 41 st. 1 tač. b) vs excluded, as the applicant may not be in financial difficulty (guarantee rulebook čl. 3 st. 1 tač. a, st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -108568,11 +108568,25 @@
         "article": "čl. 3 st. 2",
         "url": "https://fmf.gov.ba/Content/Open/102882",
         "quote": "U smislu ovog pravilnika smatra se da je tražilac garancije, odnosno vanbudžetski korisnik, javno preduzeće, banka ili drugi subjekt u finansijskim poteškoćama ako nije u stanju da, bilo svojim vlastitim sredstvima ili sredstvima koja može dobiti od svojih vlasnika ili povjerilaca, zaustavi gubitke koji bi bez intervencije javnih organa, gotovo sigurno doveli do prestanka njegovog djelovanja u kratkom ili srednjem roku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 39 st. 6",
+        "quote": "Garancija Federacije, kantona, grada i općine može se izdati samo dužniku, odnosno tražiocu garancije koji ispunjava kriterije podobnosti koje utvrđuje federalni ministar finansija."
       }
     ],
     "explanation": "Who: the issuer of a guarantee and a public enterprise that asks for one. Witness: a city's heating company cannot stop its losses without public help; its rescue programme agrees with the State aid rules and the council has approved it. Čl. 41 st. 1 b of the law names the financing of just such a programme as a purpose for which a guarantee may be issued. Čl. 3 st. 1 a of the rulebook allows a guarantee only if the applicant is not in financial difficulty, defined in st. 2 almost word for word as in čl. 2 tač. 28 of the law. An enterprise that needs a rescue is as a rule in that state. The rulebook itself asks for the approved programme of restructuring or rescue (čl. 5 st. 3 a, l). Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 44 gives the minister the criteria of the applicant's eligibility, and 'mogu' in čl. 41 gives nobody a right to a guarantee; (2) a restructuring may be done before the enterprise reaches the state of st. 2, so some guarantees under tač. b stay possible. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2001",
+      "theorem": "BihLaw.Findings.Bih2001.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1776): BihLaw.Findings.Bih2001.not_genuine. The candidate missed čl. 39 st. 6 of the law: a guarantee may be issued only to an applicant who meets the criteria of eligibility the federal minister of finance lays down (čl. 44 has the minister do so in a rulebook). The law thus makes the criteria of čl. 3 st. 1 of the rulebook a condition of every guarantee. Čl. 41 st. 1 b names a purpose and does not let a guarantee be issued to an applicant who fails them; for an enterprise in financial difficulty čl. 39 st. 6 defeats the permission (defeated_in_difficulty). The criterion does not empty tač. b (purpose_b_left): tač. b speaks of a restructuring or rescue programme and not of 'privredni subjekti u poteškoćama', a term the law defines (čl. 2 tač. 28) and does not use there, so a programme adopted while the enterprise can still stop its losses is covered. Whether the minister may draw the criteria so narrowly is a question of the use of the delegated power, not a collision of two norms. Control: read without čl. 39 st. 6 the two provisions would collide (collision_without_art39)."
   },
   {
     "id": "BIH-2002",
@@ -108610,9 +108624,13 @@
         "quote": "U slučaju da se garancija ne izda, iznos uplaćene provizije se vraća tražiocu garancije, umanjen za iznos administrativne takse iz člana 8. ovog pravilnika."
       }
     ],
-    "explanation": "Who: the Federal Ministry of Finance, as manager of the Guarantee Fund, and the applicant. Witness: the applicant pays the commission into the Fund before issue, as čl. 9 st. 6 of the rulebook wants, and the guarantee is then not issued. The rulebook orders the commission returned. The law calls it non-refundable, a precondition of the issue, and lets the Fund pay out only for activated guarantees and returned earmarked deposits; the commission goes to the Fund (čl. 50 st. 2, čl. 52 st. 7). Čl. 9 st. 1 of the rulebook also calls the commission non-refundable. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 52 st. 1 has the commission charged 'za svaku izdatu garanciju', so where none is issued no commission may be owed and what was paid is returned as not owed; (2) 'bespovratna' may mean only that it is not returned once the guarantee is issued. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+    "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2002.conflict, GenuineConflict) on the reading that 'bespovratna' covers the commission paid as a precondition also when no guarantee follows. For it: čl. 52 st. 3 calls the commission non-refundable 'kao preduslov za izdavanje', so the word speaks of the time before the issue; st. 2 uses it for the fee, which stays paid whatever becomes of the request; čl. 47 c and 48 put the payment before the issue. Against it: čl. 52 st. 1 has the commission charged 'za svaku izdatu garanciju' and st. 3 measures it by the guarantee 'koja se izdaje', so for a guarantee never issued none may be owed; on that reading čl. 52 st. 3 does not reach the case (no_conflict_onceIssued). A second theorem does not depend on the word (conflict_fund): the commission goes to the Guarantee Fund (čl. 52 st. 7), and čl. 50 st. 3 lets the Fund pay out only for activated guarantees and returned earmarked deposits, so its return out of the Fund is forbidden. That one needs the return to come from the Fund; if other budget money can be used, čl. 50 st. 3 is kept (no_conflict_other_money). A commission of up to 5.000 KM is used up by the fee the rulebook deducts, and nothing collides (no_collision_small). The Federal Government's decision 3/26 repeats both rules of the law (tač. IV, VII st. 1). Priority: the law prevails over the rulebook issued under it, which does not settle the pair. Earlier note: Who: the Federal Ministry of Finance, as manager of the Guarantee Fund, and the applicant. Witness: the applicant pays the commission into the Fund before issue, as čl. 9 st. 6 of the rulebook wants, and the guarantee is then not issued. The rulebook orders the commission returned. The law calls it non-refundable, a precondition of the issue, and lets the Fund pay out only for activated guarantees and returned earmarked deposits; the commission goes to the Fund (čl. 50 st. 2, čl. 52 st. 7). Čl. 9 st. 1 of the rulebook also calls the commission non-refundable. Priority: the law prevails over the rulebook, which does not remove the finding. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2002",
+      "theorem": "BihLaw.Findings.Bih2002.conflict"
+    }
   },
   {
     "id": "BIH-2003",
@@ -108657,11 +108675,24 @@
         "article": "čl. 1 st. 2",
         "url": "https://fmf.gov.ba/Content/Open/102882",
         "quote": "Odredbe ovog pravilnika primjenjuju se na sve garancije koje izdaje Federacija, kanton, grad ili općina, u skladu sa Zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 52 st. 2",
+        "quote": "Administrativna taksa predstavlja iznos koji se utvrđuje propisom Vlade Federacije iz člana 51. Zakona"
       }
     ],
-    "explanation": "Who: a canton's government that regulates its guarantee fund, and an applicant for its guarantee. Witness: the government sets the fee at 1.000 KM. Under čl. 51 st. 1, which cantons apply accordingly (čl. 54), the government's act sets the amount of the fee; čl. 52 st. 2 says so again. The rulebook of the federal minister fixes 5.000 KM for the guarantees of every issuer, so the applicant must prove a payment of 5.000 KM. Čl. 44 lets the minister prescribe how the premium and the commission are calculated and collected, and does not name the fee. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) 'na odgovarajući način' may leave the fee to the Federal Government's act for everybody, and then the canton has no such power, though the minister has none either; (2) for the Federation's own guarantees the fee is the same question of who sets it, with no other amount seen in the corpus (the decision 3/26 sets none). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+    "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2003.conflict, GenuineConflict) for a canton, on the reading that čl. 51 st. 1, applied accordingly (čl. 54), has the canton's government set the fee for the canton's guarantees. For it: čl. 51 is the article on who adopts the act, each issuer has its own fund, and the fee pays the issuer's own costs of processing (čl. 52 st. 2). The Federal Government reads its power so: its decision 3/26 sets the fee only for guarantees issued by the Federation (tač. I), at 5.000 KM (tač. VI). On the other reading, that the Federal Government's amount holds for every issuer, the amounts are the same and nothing collides (no_conflict_federalAct). Correction of the candidate note: the decision 3/26 does set the fee, and for the Federation's own guarantees it equals the rulebook's, so nothing collides there today. conflict_applicant proves the same from the applicant's side: once the canton's act sets 1.000 KM, the law has 1.000 KM paid and the rulebook 5.000 KM. A canton that sets 5.000 KM itself meets both (no_collision_same_amount). Čl. 44 lets the minister regulate how the premium and the commission are calculated and collected and does not name the fee. Who takes the Government's place in a city or municipality is not modelled. Priority: the law prevails over the rulebook issued under it, which does not settle the pair. Earlier note: Who: a canton's government that regulates its guarantee fund, and an applicant for its guarantee. Witness: the government sets the fee at 1.000 KM. Under čl. 51 st. 1, which cantons apply accordingly (čl. 54), the government's act sets the amount of the fee; čl. 52 st. 2 says so again. The rulebook of the federal minister fixes 5.000 KM for the guarantees of every issuer, so the applicant must prove a payment of 5.000 KM. Čl. 44 lets the minister prescribe how the premium and the commission are calculated and collected, and does not name the fee. Priority: the law prevails over the rulebook, which does not remove the finding. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2003",
+      "theorem": "BihLaw.Findings.Bih2003.conflict"
+    }
   },
   {
     "id": "BIH-2004",
@@ -108688,11 +108719,24 @@
         "article": "čl. 5 st. 4",
         "url": "https://fmf.gov.ba/Content/Open/102736",
         "quote": "Vanbudžetski korisnici, javna preduzeća i drugi subjekti čiji su osnivači kantoni, gradovi i općine ne mogu biti direktni dužnici prema Federaciji"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 2 tač. 18",
+        "quote": "Indirektni dug Federacije je dug Federacije nastao u ime i za račun dužnika i koji dužnik servisira prema Federaciji u skladu sa uslovima definiranim ugovorom."
       }
     ],
-    "explanation": "Who: the Federal Ministry of Finance and a canton's public enterprise. Witness: the obligation from an external loan of the Federation is allocated to a cantonal water company. Čl. 25 st. 8 of the law has the Ministry prepare a sub-agreement that passes the rights and obligations to the enterprise, which makes it the Federation's debtor; the law names public enterprises and extra-budgetary users without limiting them to federal ones. Čl. 5 st. 4 of the rulebook says that such an enterprise founded by a canton, city or municipality cannot be a direct debtor to the Federation. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 25 st. 8 starts from a debt already allocated, and the rulebook may be read as only keeping such an allocation from being made, the canton standing between; (2) čl. 25 st. 12 lets the minister regulate the request and its documents only, so whether the rule is within the minister's power is a further question. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+    "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2004.conflict, GenuineConflict) on the reading that čl. 5 st. 4 of the rulebook forbids such an enterprise or user to be the Federation's debtor, whoever allocated the debt. The words say so: they forbid being a debtor and add the ban on starting requests as a second rule ('niti mogu'). On the other reading the rulebook only steers new requests, so that no debt is allocated to such a body, and says nothing of a debt already allocated; then nothing collides (no_conflict_newRequests). A debt so allocated is possible under the law: the Parliament decides on the borrowing (čl. 25 st. 7), čl. 25 st. 9 sends amendments of existing loan agreements through st. 1 to 8, and čl. 92 st. 2 keeps earlier final allocations to a public enterprise valid. The body bound by the sub-agreement is a debtor to the Federation by čl. 2 tač. 18. The law does not limit čl. 25 st. 8 to federal bodies: čl. 2 tač. 43 names users of cantons, cities and municipalities, tač. 19 defines a public enterprise without regard to its founder, and čl. 32 st. 3 applies the measures for late payment of indirect debt to both. A debt allocated to the canton, city or municipality itself, or to a federal enterprise, is no collision (no_collision_otherwise). Whether the rule is within the minister's power under čl. 25 st. 12 is a further question. The rulebook is read in the Ministry's file, not in the gazette. Priority: the law prevails over the rulebook issued under it, which does not settle the pair. Earlier note: Who: the Federal Ministry of Finance and a canton's public enterprise. Witness: the obligation from an external loan of the Federation is allocated to a cantonal water company. Čl. 25 st. 8 of the law has the Ministry prepare a sub-agreement that passes the rights and obligations to the enterprise, which makes it the Federation's debtor; the law names public enterprises and extra-budgetary users without limiting them to federal ones. Čl. 5 st. 4 of the rulebook says that such an enterprise founded by a canton, city or municipality cannot be a direct debtor to the Federation. Priority: the law prevails over the rulebook, which does not remove the finding. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2004",
+      "theorem": "BihLaw.Findings.Bih2004.conflict"
+    }
   },
   {
     "id": "BIH-2005",
@@ -108859,11 +108903,32 @@
         "article": "čl. 2 tač. 20",
         "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
         "quote": "Javna zdravstvena ustanova je ustanova koja obavlja zdravstvenu djelatnost u javnom interesu u skladu sa propisima o zdravstvenoj zaštiti i registraciji ustanova u Federaciji čiji je osnivač Parlament Federacije, skupština kantona, gradsko ili općinsko vijeće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "article": "čl. 14 st. 2",
+        "quote": "Odredbe stava (1) ovog člana ne odnose se na javnu zdravstvenu ustanovu koja se prema pravilima statističke metodologije Evropske unije ne razvrstava u sektor opće države."
       }
     ],
-    "explanation": "Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Doubts: (1) čl. 14 st. 2 takes out institutions that the European Union's statistical method does not place in the general government sector, and the corpus does not say how the Institute is classified; (2) the Institute also does veterinary and plant health work, and the cantonal power may be read as subject to the general rules on borrowing. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+    "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2008.conflict, GenuineConflict) if the Institute is classified in the general government sector. Čl. 14 st. 2 of the federal law takes institutions outside that sector out of the ban; the corpus does not say how the Institute is classified, so this is an open term and the theorem's hypothesis. The Institute has regular transfers from the canton's budget (čl. 14 st. 2, 3 of its law) but also sells services (čl. 15 h). Outside the sector nothing collides (no_collision_outside_sector). The theorem also rests on the reading that čl. 20 p gives the board the power to take loans. For it: tač. p names the purposes for which loans are used, which a mere division of tasks would not need, and where the act wants a further condition it writes it (tač. i, o, r: consent of the founder or the ministers). On the other reading čl. 20 only says which organ decides if a loan may be taken at all; the Institute then keeps both laws by taking none (no_conflict_internal). The Institute is a public health institution (čl. 2 tač. 20 of the federal law): founded by the canton's assembly (čl. 1), it does the work of the canton's public health institute (čl. 2 st. 1) and succeeded it (čl. 3), and that institute is a health institution by čl. 119 st. 1 of the Zakon o zdravstvenoj zaštiti; its veterinary and plant health work does not change that. Priority: two legal orders and no clause by which either gives way; čl. 14 st. 3 and čl. 91 of the federal law point to the federal law, which makes the cantonal norm unlawful where it collides and does not settle the pair. Earlier note: Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
     "found_in": "MH-1090",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2008",
+      "theorem": "BihLaw.Findings.Bih2008.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "prema pravilima statističke metodologije Evropske unije … razvrstava u sektor opće države",
+        "article": "čl. 14 st. 2",
+        "decided_by": "the body that classifies institutional units under the European Union's statistical method; čl. 14 names none",
+        "why": "the classification follows from financial data and a statistical assessment, and no act in the corpus gives it for the Institute"
+      }
+    ]
   },
   {
     "id": "BIH-2009",

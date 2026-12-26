@@ -41,9 +41,22 @@
       "article": "čl. 1 st. 2",
       "url": "https://fmf.gov.ba/Content/Open/102882",
       "quote": "Odredbe ovog pravilnika primjenjuju se na sve garancije koje izdaje Federacija, kanton, grad ili općina, u skladu sa Zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 52 st. 2",
+      "quote": "Administrativna taksa predstavlja iznos koji se utvrđuje propisom Vlade Federacije iz člana 51. Zakona"
     }
   ],
-  "explanation": "Who: a canton's government that regulates its guarantee fund, and an applicant for its guarantee. Witness: the government sets the fee at 1.000 KM. Under čl. 51 st. 1, which cantons apply accordingly (čl. 54), the government's act sets the amount of the fee; čl. 52 st. 2 says so again. The rulebook of the federal minister fixes 5.000 KM for the guarantees of every issuer, so the applicant must prove a payment of 5.000 KM. Čl. 44 lets the minister prescribe how the premium and the commission are calculated and collected, and does not name the fee. Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) 'na odgovarajući način' may leave the fee to the Federal Government's act for everybody, and then the canton has no such power, though the minister has none either; (2) for the Federation's own guarantees the fee is the same question of who sets it, with no other amount seen in the corpus (the decision 3/26 sets none). Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2003.conflict, GenuineConflict) for a canton, on the reading that čl. 51 st. 1, applied accordingly (čl. 54), has the canton's government set the fee for the canton's guarantees. For it: čl. 51 is the article on who adopts the act, each issuer has its own fund, and the fee pays the issuer's own costs of processing (čl. 52 st. 2). The Federal Government reads its power so: its decision 3/26 sets the fee only for guarantees issued by the Federation (tač. I), at 5.000 KM (tač. VI). On the other reading, that the Federal Government's amount holds for every issuer, the amounts are the same and nothing collides (no_conflict_federalAct). Correction of the candidate note: the decision 3/26 does set the fee, and for the Federation's own guarantees it equals the rulebook's, so nothing collides there today. conflict_applicant proves the same from the applicant's side: once the canton's act sets 1.000 KM, the law has 1.000 KM paid and the rulebook 5.000 KM. A canton that sets 5.000 KM itself meets both (no_collision_same_amount). Čl. 44 lets the minister regulate how the premium and the commission are calculated and collected and does not name the fee. Who takes the Government's place in a city or municipality is not modelled. Priority: the law prevails over the rulebook issued under it, which does not settle the pair. Earlier note: Who: a canton's government that regulates its guarantee fund, and an applicant for its guarantee. Witness: the government sets the fee at 1.000 KM. Under čl. 51 st. 1, which cantons apply accordingly (čl. 54), the government's act sets the amount of the fee; čl. 52 st. 2 says so again. The rulebook of the federal minister fixes 5.000 KM for the guarantees of every issuer, so the applicant must prove a payment of 5.000 KM. Čl. 44 lets the minister prescribe how the premium and the commission are calculated and collected, and does not name the fee. Priority: the law prevails over the rulebook, which does not remove the finding. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2003",
+    "theorem": "BihLaw.Findings.Bih2003.conflict"
+  }
 }

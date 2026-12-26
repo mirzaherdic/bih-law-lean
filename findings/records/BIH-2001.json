@@ -3,7 +3,7 @@
   "title": "Guarantee for the rescue or restructuring of an enterprise in financial difficulty: allowed (FBiH Zakon o dugu čl. 41 st. 1 tač. b) vs excluded, as the applicant may not be in financial difficulty (guarantee rulebook čl. 3 st. 1 tač. a, st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,23 @@
       "article": "čl. 3 st. 2",
       "url": "https://fmf.gov.ba/Content/Open/102882",
       "quote": "U smislu ovog pravilnika smatra se da je tražilac garancije, odnosno vanbudžetski korisnik, javno preduzeće, banka ili drugi subjekt u finansijskim poteškoćama ako nije u stanju da, bilo svojim vlastitim sredstvima ili sredstvima koja može dobiti od svojih vlasnika ili povjerilaca, zaustavi gubitke koji bi bez intervencije javnih organa, gotovo sigurno doveli do prestanka njegovog djelovanja u kratkom ili srednjem roku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 39 st. 6",
+      "quote": "Garancija Federacije, kantona, grada i općine može se izdati samo dužniku, odnosno tražiocu garancije koji ispunjava kriterije podobnosti koje utvrđuje federalni ministar finansija."
     }
   ],
   "explanation": "Who: the issuer of a guarantee and a public enterprise that asks for one. Witness: a city's heating company cannot stop its losses without public help; its rescue programme agrees with the State aid rules and the council has approved it. Čl. 41 st. 1 b of the law names the financing of just such a programme as a purpose for which a guarantee may be issued. Čl. 3 st. 1 a of the rulebook allows a guarantee only if the applicant is not in financial difficulty, defined in st. 2 almost word for word as in čl. 2 tač. 28 of the law. An enterprise that needs a rescue is as a rule in that state. The rulebook itself asks for the approved programme of restructuring or rescue (čl. 5 st. 3 a, l). Priority: the law prevails over the rulebook, which does not remove the finding. Doubts: (1) čl. 44 gives the minister the criteria of the applicant's eligibility, and 'mogu' in čl. 41 gives nobody a right to a guarantee; (2) a restructuring may be done before the enterprise reaches the state of st. 2, so some guarantees under tač. b stay possible. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2001",
+    "theorem": "BihLaw.Findings.Bih2001.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1776): BihLaw.Findings.Bih2001.not_genuine. The candidate missed čl. 39 st. 6 of the law: a guarantee may be issued only to an applicant who meets the criteria of eligibility the federal minister of finance lays down (čl. 44 has the minister do so in a rulebook). The law thus makes the criteria of čl. 3 st. 1 of the rulebook a condition of every guarantee. Čl. 41 st. 1 b names a purpose and does not let a guarantee be issued to an applicant who fails them; for an enterprise in financial difficulty čl. 39 st. 6 defeats the permission (defeated_in_difficulty). The criterion does not empty tač. b (purpose_b_left): tač. b speaks of a restructuring or rescue programme and not of 'privredni subjekti u poteškoćama', a term the law defines (čl. 2 tač. 28) and does not use there, so a programme adopted while the enterprise can still stop its losses is covered. Whether the minister may draw the criteria so narrowly is a question of the use of the delegated power, not a collision of two norms. Control: read without čl. 39 st. 6 the two provisions would collide (collision_without_art39)."
 }

@@ -32,9 +32,30 @@
       "article": "čl. 2 tač. 20",
       "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
       "quote": "Javna zdravstvena ustanova je ustanova koja obavlja zdravstvenu djelatnost u javnom interesu u skladu sa propisima o zdravstvenoj zaštiti i registraciji ustanova u Federaciji čiji je osnivač Parlament Federacije, skupština kantona, gradsko ili općinsko vijeće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "article": "čl. 14 st. 2",
+      "quote": "Odredbe stava (1) ovog člana ne odnose se na javnu zdravstvenu ustanovu koja se prema pravilima statističke metodologije Evropske unije ne razvrstava u sektor opće države."
     }
   ],
-  "explanation": "Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Doubts: (1) čl. 14 st. 2 takes out institutions that the European Union's statistical method does not place in the general government sector, and the corpus does not say how the Institute is classified; (2) the Institute also does veterinary and plant health work, and the cantonal power may be read as subject to the general rules on borrowing. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "explanation": "Proved in MH-1776 (BihLaw.Findings.Bih2008.conflict, GenuineConflict) if the Institute is classified in the general government sector. Čl. 14 st. 2 of the federal law takes institutions outside that sector out of the ban; the corpus does not say how the Institute is classified, so this is an open term and the theorem's hypothesis. The Institute has regular transfers from the canton's budget (čl. 14 st. 2, 3 of its law) but also sells services (čl. 15 h). Outside the sector nothing collides (no_collision_outside_sector). The theorem also rests on the reading that čl. 20 p gives the board the power to take loans. For it: tač. p names the purposes for which loans are used, which a mere division of tasks would not need, and where the act wants a further condition it writes it (tač. i, o, r: consent of the founder or the ministers). On the other reading čl. 20 only says which organ decides if a loan may be taken at all; the Institute then keeps both laws by taking none (no_conflict_internal). The Institute is a public health institution (čl. 2 tač. 20 of the federal law): founded by the canton's assembly (čl. 1), it does the work of the canton's public health institute (čl. 2 st. 1) and succeeded it (čl. 3), and that institute is a health institution by čl. 119 st. 1 of the Zakon o zdravstvenoj zaštiti; its veterinary and plant health work does not change that. Priority: two legal orders and no clause by which either gives way; čl. 14 st. 3 and čl. 91 of the federal law point to the federal law, which makes the cantonal norm unlawful where it collides and does not settle the pair. Earlier note: Who: the Institute's management board and director. Witness: the board decides to take a loan from a bank to keep the Institute liquid. The cantonal law gives the board that decision. The federal law forbids a public health institution to borrow. The Institute was founded by the canton's assembly, does the work of the canton's public health institute under the Zakon o zdravstvenoj zaštiti (čl. 2 st. 1) and succeeded it (čl. 3). Priority: čl. 14 st. 3 of the federal law gives itself precedence over a health care law, and the federal law is later; the two acts are of different legal orders, so the finding stays. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
   "found_in": "MH-1090",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2008",
+    "theorem": "BihLaw.Findings.Bih2008.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "prema pravilima statističke metodologije Evropske unije … razvrstava u sektor opće države",
+      "article": "čl. 14 st. 2",
+      "decided_by": "the body that classifies institutional units under the European Union's statistical method; čl. 14 names none",
+      "why": "the classification follows from financial data and a statistical assessment, and no act in the corpus gives it for the Institute"
+    }
+  ]
 }
