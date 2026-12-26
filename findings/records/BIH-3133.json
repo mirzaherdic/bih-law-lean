@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3133",
+  "title": "Release of a child whose other parent is a citizen of the Federation and agrees: not among the cases (Zakon o državljanstvu RS čl. 22 st. 1 tač. v, a parent who is a citizen of Republika Srpska) vs citizenship ends (Zakon o državljanstvu BiH čl. 22 st. 1 tač. c, a parent who is a citizen of BiH)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 22 st. 1 tač. v",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "a drugi roditelj, koji je državljanin Republike Srpske, saglasan je"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 22 st. 1 tač. b",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "ako drugi roditelj nije živ ili su mu oduzeta roditeljska prava, ili je strani državljanin ili lice bez državljanstva"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 22 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "a drugi roditelj, koji je državljanin Bosne i Hercegovine, se slaže"
+    }
+  ],
+  "explanation": "A father in Trebinje who has the care of his child was released from citizenship and is now a citizen of Serbia, as is the child, who still has the citizenship of Republika Srpska; the mother is a citizen of the Federation and agrees to the child's release. Under the state law the child's citizenship ends on the father's request. Under the RS law the consenting parent must be a citizen of Republika Srpska; the mother is not, and she is neither dead nor a foreigner nor without parental rights (tač. b), so the request is refused. For renunciation the two laws differ in the same way (čl. 24 st. 1 tač. v; state law čl. 19 st. 2). Mirror of BIH-2329. Doubt: the consent of the parent from the Federation might be accepted by reading the RS law in line with the state law. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

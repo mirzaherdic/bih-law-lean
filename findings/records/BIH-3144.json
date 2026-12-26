@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3144",
+  "title": "Dual citizen who is in Croatia or Serbia during proceedings before an RS authority: treated only as a citizen of Republika Srpska (Zakon o državljanstvu RS čl. 3) vs only as a citizen of the state where the person is (Ugovor BiH – RH o dvojnom državljanstvu čl. 3; Ugovor BiH – SRJ čl. 5)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "Državljanin Republike Srpske koji ima i strano državljanstvo u postupku pred organima vlasti Republike Srpske smatra se isključivo državljaninom Republike Srpske."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Ugovor između Bosne i Hercegovine i Republike Hrvatske o dvojnom državljanstvu",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 10/11",
+      "article": "čl. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/pbhNpKs2kkg=",
+      "quote": "smatra se isključivo državljaninom one ugovorne strane na čijem se državnom području nalazi, ukoliko ovim Ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Ugovor o dvojnom državljanstvu između Bosne i Hercegovine i Savezne Republike Jugoslavije",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 4/03",
+      "article": "čl. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/rlwaCRsDwqc=",
+      "quote": "kada se nalazi na teritoriji Savezne Republike Jugoslavije smatra se jugoslovenskim državljaninom"
+    }
+  ],
+  "explanation": "A citizen of Republika Srpska and of Croatia lives in Zagreb and, through a lawyer, is party to proceedings before an authority in Banja Luka in which citizenship counts. The RS law has the authority treat him only as a citizen of Republika Srpska. The treaty with Croatia says that a dual citizen who is in the territory of Croatia is held to be exclusively a Croatian citizen; that with SR Yugoslavia, now applied to Serbia, says the same without 'exclusively'. The treaties bind BiH and name no exception for proceedings at home. While he is in BiH the rules agree. Doubts: (1) the treaty rules may be meant only for how each state treats the persons in its own territory, the usual purpose of such a clause, and then nothing collides; the words do not say so; (2) the case needs a matter where citizenship decides and the party is abroad. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found); the treaties were read in the gazette's Bosnian edition (Međunarodni ugovori 10/11 and 4/03; the days of entry into force were not found). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3135",
+  "title": "Citizenship a child acquired without the conditions for children: may be withdrawn (Zakon o državljanstvu RS čl. 26 tač. v with čl. 15) vs not among the grounds of withdrawal (Zakon o državljanstvu BiH čl. 23 tač. c, only čl. 9 and 10)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 26 tač. v",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "ako je državljanstvo Republike Srpske stečeno nakon stupanja na snagu ovog zakona, a nisu ispunjeni uslovi iz čl. 11, 12, 13, 15, 16. i 28. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 23",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Državljanstvo BiH može biti oduzeto u slijedećim slučajevima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 23 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "kada je državljanstvo BiH stečeno nakon stupanja na snagu ovog zakona, bez ispunjenja uslova iz čl. 9. i 10."
+    }
+  ],
+  "explanation": "A child was granted citizenship as the child of a naturalised father; years later it turns out that it had no permit to stay when it applied, which nobody had hidden. It also has Turkish citizenship. The RS law allows withdrawal, since the conditions of čl. 15 were not met. The state law lists the grounds of withdrawal; missing conditions are one only for čl. 9 and 10, not for the child's acquisition under čl. 11, and there was no fraud. Withdrawal of the entity's citizenship ends that of BiH (čl. 2 st. 2), so the RS ground takes a citizenship the state law protects. Doubts: (1) for čl. 12 to 14 of the state law (stateless persons, emigrants, regaining) the conditions of čl. 9 still count, so there the two may agree; the case taken here is the child's; (2) čl. 11 speaks of 'naturalizacijom', which may bring in čl. 9 and with it tač. c; (3) the state Ministry decides on withdrawal (čl. 31 st. 1) and would not apply the entity's ground. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

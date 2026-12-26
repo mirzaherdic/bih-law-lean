@@ -1,0 +1,392 @@
+{
+ "issue": "MH-1765",
+ "kind": "sweep",
+ "title": "RS law on citizenship (59/14) within itself and against the state citizenship law; the dual citizenship treaties against the state law and the FBiH rulebook 85/16",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-drzavljanstvu-republike-srpske",
+   "fingerprint": "46475a4c26fe3da09f07acdbd3a9e13837f783da3376eb989389f1e6de12882a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+   "fingerprint": "0b3c399b8877c095136d1de62e47986ef0f44fca4c10688336b5cd5dbefff703",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+   "fingerprint": "2f0f788e5a831f299f1850bba11874de3de7d30de6a363cced1929104359658d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+   "fingerprint": "70e398e961a5999636b989d33da68f056388f70c7b22d9d0b36adfab8217a0b7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu",
+   "fingerprint": "cbfed8fc12b569c03e1b18b51be7168978552db739becc0d834a704b522d782e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+   "fingerprint": "c2e2b04d3e74432b91071bcecce3e8f0a4f832925658f425441c7e5ec9318697",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine",
+   "fingerprint": "72f2cc55ccd3365081502ea5701fd6c0b151e44c08aa05293e807b365597a279",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "note": "The RS law read whole, within itself; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-3111",
+     "BIH-3112",
+     "BIH-3113"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "State citizenship law čl. 1–50 (all)",
+     "FBiH citizenship law čl. 25 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The RS law against the state law, article by article. The FBiH law was read for the other way open to each person; its čl. 25 st. 2 gave one pair of its own (BIH-3137).",
+    "findings": [
+     "BIH-3115",
+     "BIH-3116",
+     "BIH-3117",
+     "BIH-3118",
+     "BIH-3119",
+     "BIH-3120",
+     "BIH-3121",
+     "BIH-3122",
+     "BIH-3123",
+     "BIH-3124",
+     "BIH-3125",
+     "BIH-3126",
+     "BIH-3127",
+     "BIH-3128",
+     "BIH-3129",
+     "BIH-3130",
+     "BIH-3131",
+     "BIH-3132",
+     "BIH-3133",
+     "BIH-3134",
+     "BIH-3135",
+     "BIH-3136",
+     "BIH-3137",
+     "BIH-3138",
+     "BIH-3139",
+     "BIH-3140",
+     "BIH-3141"
+    ],
+    "related": [
+     "BIH-2323",
+     "BIH-2324",
+     "BIH-2325",
+     "BIH-2326",
+     "BIH-2327",
+     "BIH-2328",
+     "BIH-2329",
+     "BIH-2330",
+     "BIH-2331",
+     "BIH-2332",
+     "BIH-2333",
+     "BIH-2334",
+     "BIH-2335",
+     "BIH-2336",
+     "BIH-2340",
+     "BIH-2341"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)",
+     "State citizenship law čl. 1–50 (all)",
+     "FBiH citizenship rulebook čl. 24–26, 28–33, 37, 39–41, 59, 60, 68, 69",
+     "RS citizenship law čl. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "note": "The three treaties read whole against the state law (no candidate), the FBiH rulebook and RS law čl. 3.",
+    "findings": [
+     "BIH-3142",
+     "BIH-3143",
+     "BIH-3144"
+    ],
+    "related": [
+     "BIH-2317",
+     "BIH-2325"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS citizenship law čl. 6–10 with state citizenship law čl. 28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine"
+    ],
+    "note": "Entity citizenship by place of birth and the parents' citizenship is a finite case, but across two acts of two legal orders; a schedule takes one act. Read by hand (semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "Within each act no two rules sort one case to different outcomes; triage.py names no finite-case group in them."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "triage.py: no eligible group in the RS law and the treaties with Sweden and Croatia; in the treaty with SR Yugoslavia čl. 1 (three years, or one in marriage). Read by hand: each threshold is a condition of its own ground with one outcome.",
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS citizenship law čl. 33 st. 1 with state citizenship law čl. 32 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine"
+    ],
+    "note": "60 days from delivery against two months from sending: units are never converted and the terms start from different events. Read by hand: BIH-3141."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "Every condition read; one applies to nobody as printed.",
+    "findings": [
+     "BIH-3114"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "Every duty and time limit read, among them the 60 days of RS law čl. 32 beside the guarantee of čl. 11 st. 1 k.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "definitions.py: one definition in the RS law (čl. 37 st. 1), none in the treaties, no circle, no term defined twice; RS law čl. 14 (emigrant) and the dual citizen of the treaties (čl. 1, 3) read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-drzavljanstvu-republike-srpske corpus/state/zakon-o-drzavljanstvu-bosne-i-hercegovine corpus/state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije corpus/state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine corpus/state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu corpus/fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "Domain: RS law čl. 1 (manner, conditions and procedure of acquiring and losing the citizenship). Births in Brčko and children whose other parent is a citizen of the Federation have no rule in it; state law čl. 19, 22 and 28 st. 1 answer them, and the rest is BIH-2338. The treaties name no domain they leave open: čl. 1 of each sends to national law.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS citizenship law čl. 37–46",
+     "State citizenship law čl. 41–50",
+     "Treaties: SR Yugoslavia čl. 14, Sweden čl. 5, Croatia čl. 11, 12",
+     "FBiH citizenship rulebook čl. 30"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu",
+     "fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige",
+     "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+    ],
+    "note": "One version of each act; the RS law (2014) governs beside the state law, which its čl. 17 cites by the numbers before the consolidation. The days of entry into force of the treaties with SR Yugoslavia and Croatia were not found; the FBiH rulebook čl. 30 treats both as in force."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS citizenship law čl. 1–46 (all)",
+     "Treaties with SR Yugoslavia čl. 1–14, Sweden čl. 1–5, Croatia čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1765-rs-citizenship-law.md"
+    ],
+    "acts": [
+     "rs/zakon-o-drzavljanstvu-republike-srpske",
+     "state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije",
+     "state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine",
+     "state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

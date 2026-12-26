@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3129",
+  "title": "Release of a citizen with unsettled employment or family obligations: excluded (Zakon o državljanstvu RS čl. 20 tač. v, g) vs not among the conditions unless a final decision sets the debt (Zakon o državljanstvu BiH čl. 21 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 20 tač. v",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "da je izmirio obaveze iz socijalnog osiguranja i radnog odnosa"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 20 tač. g",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "da je izmirio imovinsko-pravne obaveze iz bračnih i roditeljskih odnosa prema licima koja imaju prebivalište na teritoriji Republike Srpske"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 21",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Otpust iz državljanstva BiH može biti odobren na osnovu zahtjeva lica koje živi na teritoriji Bosne i Hercegovine, koje ispunjava slijedeće uslove"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 21 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "da je izmirio sve nužne doprinose, poreze ili druge zakonske obaveze plaćanja utvrđene pravosnažnim odlukama nadležnih organa"
+    }
+  ],
+  "explanation": "A man in Banja Luka has acquired German citizenship. His former wife claims a share of their property and his former employer damages; no court has decided either. The state law asks for release only that he has paid contributions, taxes and other legal payment obligations set by final decisions, so he meets it. The RS law asks him to prove that he has settled the obligations of employment and those of marriage and parenthood, and does not ask for a final decision there, while its tač. b asks for an enforceable instrument for the others; the ministry must refuse. He cannot renounce, as he lives in BiH. Doubts: (1) 'može biti odobren' gives no right to release, and the entity may be thought free to add grounds of refusal; but the state law has a closed list of conditions, and the entity law closes what it leaves open; (2) an obligation may be thought to exist only once a decision sets it, which removes the clash, but then tač. v and g add little to tač. b. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

@@ -86,7 +86,7 @@ citizenship law ("RL", 59/14) and the three dual citizenship treaties came with 
 | BIH-2331: children under the treaties | only the one with Yugoslavia (čl. 4); the case (Sweden) stays |
 | BIH-2338: RL on a child born in Brčko | no rule (čl. 8, 9); stays |
 
-RL within itself and against SL is not searched; leads in `corpus/notes/rs.md`.
+RL within itself and against SL: searched in MH-1765 (`mh-1765-rs-citizenship-law.md`).
 
 ## Certification of batch 2 (MH-1758)
 

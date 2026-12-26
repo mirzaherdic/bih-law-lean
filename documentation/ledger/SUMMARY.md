@@ -12,15 +12,15 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 146 | 267 | 0 | 0 | 0 | 375 | 456 |
-| finite_case | 13 | 25 | 196 | 195 | 10 | 57 | 313 | 22 | 429 |
-| threshold_grid | 24 | 25 | 212 | 189 | 43 | 126 | 206 | 6 | 450 |
-| dead_rule | 19 | 25 | 82 | 290 | 0 | 0 | 11 | 404 | 416 |
-| impossible_duty | 19 | 25 | 82 | 299 | 0 | 0 | 12 | 394 | 425 |
-| definition_defect | 17 | 0 | 99 | 87 | 0 | 0 | 81 | 547 | 203 |
-| gap | 19 | 25 | 82 | 379 | 0 | 0 | 12 | 314 | 505 |
-| temporal_scope | 18 | 25 | 78 | 425 | 0 | 0 | 35 | 250 | 546 |
-| joint_compliance | 11 | 25 | 210 | 134 | 0 | 38 | 412 | 1 | 380 |
+| semantic | 18 | 25 | 143 | 269 | 0 | 0 | 0 | 376 | 455 |
+| finite_case | 13 | 25 | 192 | 195 | 10 | 58 | 316 | 22 | 425 |
+| threshold_grid | 24 | 25 | 208 | 189 | 43 | 127 | 209 | 6 | 446 |
+| dead_rule | 19 | 25 | 78 | 290 | 0 | 0 | 11 | 408 | 412 |
+| impossible_duty | 19 | 25 | 78 | 299 | 0 | 0 | 12 | 398 | 421 |
+| definition_defect | 17 | 0 | 95 | 87 | 0 | 0 | 81 | 551 | 199 |
+| gap | 19 | 25 | 79 | 378 | 0 | 0 | 12 | 318 | 501 |
+| temporal_scope | 18 | 25 | 74 | 429 | 0 | 0 | 35 | 250 | 546 |
+| joint_compliance | 11 | 25 | 206 | 134 | 0 | 38 | 416 | 1 | 376 |
 | amendment_regression | 3 | 0 | 282 | 3 | 0 | 117 | 394 | 32 | 288 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 21 | 37 | 175 |
-| other | 76 | 40 | 783 | 818 | 14 | 152 | 839 | 1368 | 1717 |
+| other | 76 | 40 | 749 | 823 | 14 | 154 | 849 | 1385 | 1688 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -59,8 +59,8 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | canton-zapadnohercegovacki | 20 | 0 | 57 | 93 | 2 | 28 | 103 | 147 | 170 |
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 351 | 553 | 11 | 82 | 365 | 642 | 1050 |
-| rs | 0 | 32 | 303 | 482 | 0 | 44 | 104 | 125 | 817 |
-| state | 44 | 0 | 372 | 475 | 2 | 65 | 391 | 591 | 891 |
+| rs | 0 | 32 | 296 | 481 | 0 | 46 | 105 | 130 | 809 |
+| state | 44 | 0 | 345 | 481 | 2 | 65 | 400 | 603 | 870 |
 
 ## Acts with recorded analysis
 
@@ -605,7 +605,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | `rs/ustav-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-agenciji-za-bankarstvo-republike-srpske` | searched | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-bankama-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `rs/zakon-o-drzavljanstvu-republike-srpske` | partial | pending | pending | pending | pending | pending | partial | pending | pending | not_applicable |
+| `rs/zakon-o-drzavljanstvu-republike-srpske` | searched | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `rs/zakon-o-koncesijama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/zakon-o-nasljedjivanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -737,6 +737,9 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `state/ugovor-izmedju-bosne-i-hercegovine-i-republike-hrvatske-o-dvojnom-drzavljanstvu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -968,6 +971,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 - `documentation/screening/mh-1740.json (MH-1740)`
 - `documentation/screening/mh-176.json (MH-176)`
 - `documentation/screening/mh-1761.json (MH-1761)`
+- `documentation/screening/mh-1765.json (MH-1765)`
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-1816.json (MH-1816)`
@@ -1137,4 +1141,4 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2444.
+Findings named by `searched` entries (new or related): 2478.

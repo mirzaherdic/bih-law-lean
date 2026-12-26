@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1765 · RS citizenship law (59/14) searched within itself and against the state law, and the dual citizenship treaties against the state law, the FBiH rulebook 85/16 and RS law čl. 3: 34 candidates (BIH-3111 to 3144), among them returned emigrants (čl. 13), sentences passed outside RS and who decides on renunciation; one FBiH twin (BIH-3137)
 - 2026-12-26 · MH-1769 · BIH-2342, 2343, 2344, 2345, 2348 proved once (FBiH registers vs the state data protection and personal number laws), BIH-2346 rejected, BIH-2347 waits for the health records law (MH-2168); rules for the 2025 data protection law in docs/method/conflicts.md
 - 2026-12-26 · MH-1763 · Cross-check of BIH-1978, BIH-1979, BIH-1980, BIH-1981 (FBiH rulebook on the registrars' exam): second formalizations made blind, all four proved again and certified; differences in each explanation.
 - 2026-12-26 · MH-2148 · Srednjobosanski kanton: the amending rulebooks 7/16 and 7/20 on the assessment of primary school pupils ingested as acts of their own (2 articles each, 9 norms); both in force on adoption, before publication: candidates BIH-3109 and BIH-3110 against čl. 34 st. 1 of the canton's Constitution; the temporal entry deferred by MH-2144 is closed.

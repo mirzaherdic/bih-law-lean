@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3124",
+  "title": "Child of parents who are citizens of the Federation: acquires citizenship of Republika Srpska if they agree (Zakon o državljanstvu RS čl. 8 st. 2 and 3, čl. 9 st. 1 and 2) vs the citizenship of the parents' entity (Zakon o državljanstvu BiH čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 9 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "Dijete rođeno na teritoriji Republike Srpske, čiji roditelji u vrijeme rođenja djeteta imaju državljanstvo Federacije Bosne i Hercegovine, stiče državljanstvo Republike Srpske ukoliko su roditelji djeteta s tim saglasni."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "stiče državljanstvo Republike Srpske ukoliko su roditelji djeteta s tim saglasni"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "Dijete rođeno u inostranstvu, čiji roditelji u trenutku rođenja djeteta imaju državljanstvo Federacije Bosne i Hercegovine i prebivalište na teritoriji Republike Srpske, stiče državljanstvo Republike Srpske ukoliko su roditelji djeteta s tim saglasni."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "stiče državljanstvo Republike Srpske ukoliko su roditelji djeteta s tim saglasni"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH."
+    }
+  ],
+  "explanation": "A child is born in Banja Luka to two citizens of the Federation who agree that it should be a citizen of Republika Srpska. The RS law gives it that citizenship. The state law gives a child who acquires citizenship of BiH by descent the citizenship of its parents' entity, here the Federation; the FBiH law does too (čl. 5 st. 1 tač. a). An agreement of the parents counts only where they are of different entities and the birth was abroad (state law čl. 28 st. 2 tač. b). The registrar must enter one or the other. The same holds for a birth abroad to Federation citizens residing in Republika Srpska (čl. 8 st. 2), and where one parent is a citizen of the Federation and the other a foreigner with a permit to stay (čl. 8 st. 3, čl. 9 st. 2). Mirror of BIH-2332 (FBiH law). Doubts: (1) a person who moves may change entity citizenship (state law čl. 29), but the RS law gives it at birth, not by change, and čl. 9 st. 1 does not even ask that the parents live there; (2) nothing says outright that a person cannot hold both entity citizenships, but the state law speaks throughout of one (čl. 25, 27 to 30). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3125",
+  "title": "Child born in the Federation with one parent a citizen of Republika Srpska and the other a foreigner: citizenship of Republika Srpska only if reported before the age of 23 (Zakon o državljanstvu RS čl. 7 st. 1) vs by descent without a report (Zakon o državljanstvu BiH čl. 28 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 59/14",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_drzavljanstvu_RS_0.zip",
+      "quote": "Dijete rođeno u Federaciji Bosne i Hercegovine ili inostranstvu čiji jedan roditelj u trenutku rođenja djeteta ima državljanstvo Republike Srpske, a čiji drugi roditelj nema državljanstvo Republike Srpske, odnosno Federacije Bosne i Hercegovine, stiče državljanstvo Republike Srpske ako do navršene 23 godine života bude prijavljeno radi upisa kao državljanin Republike Srpske"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 6 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "čiji je jedan roditelj bio državljanin Bosne i Hercegovine u vrijeme rođenja djeteta i dijete je rođeno na teritoriji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "A child is born in Tuzla; the mother is a citizen of Republika Srpska, the father of Serbia. Nobody reports the child to an authority of Republika Srpska. By the state law it is a citizen of BiH by descent, because it was born in BiH, and has the citizenship of its mother's entity from birth and without any act. By the RS law it has that citizenship only if it is reported before it turns 23; at 23 the way is closed. Without a report it is a citizen of BiH with no entity citizenship, which the state law excludes (čl. 25). Only for a birth abroad does the state law ask for a report too (čl. 6 tač. d), so there the two agree. Mirror of BIH-2333. Doubts: (1) the report may be read as how the citizenship is entered, not as a condition of it, but 'ako … bude prijavljeno' and the age limit speak for a condition; (2) the child might get the citizenship of the Federation on request of the RS parent who lives there (FBiH law čl. 6 st. 3), itself doubtful (BIH-2332). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "found_in": "MH-1765",
+  "found_at": "2026-12-26"
+}

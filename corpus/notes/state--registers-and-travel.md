@@ -259,4 +259,4 @@ Acts: `state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezn
 
 - Paragraphs are not numbered: `st. N` is the N-th. Entry `odluka` is the Presidency's ratification decision.
 - None names the body that decides (BIH-2325). Only the treaty with Yugoslavia (čl. 4) has a rule on children (BIH-2331).
-- **Lead** (not searched): the conditions of the treaty with Yugoslavia čl. 1, 4 against the FBiH rulebook 85/16 čl. 31.
+- Searched in MH-1765 against the state law and the FBiH rulebook 85/16 čl. 31: BIH-3142, 3143 (children), 3144 (RS law čl. 3); dropped pairs in `documentation/leads/mh-1765-rs-citizenship-law.md`.
