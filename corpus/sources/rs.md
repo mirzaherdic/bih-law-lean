@@ -125,6 +125,19 @@ Council's portal (downloads 18127 and 17285, typed copies posted by courts); act
 | rs | Zakon o vanparničnom postupku (National Assembly) | 36/09, 91/16, 16/23, 27/24 | Assembly ZIPs: 36/09 `Zakon_o_vanparnicnom_postupku_0.zip` (legacy .doc, paragraph and section numbers kept as Word list numbering), 91/16 `Zakon o izmj i dop Zakona o van postupku_la.zip` (.doc; 'lj'/'nj' typed with a Cyrillic 'ј'), 16/23 `Zak o izmj Zakona o vanparnicnom postupku_la.zip` (DOCX), 27/24 `lat_zakon_o_izmj_i_dop_zakona_o_vanparnicnom_postupku_la.zip` (.doc; zero-width non-joiners in 'd‌jeteta'). No gazette page found; the base text was compared with the Ministry of Justice of RS's Cyrillic PDF of the law as adopted (`vladars.net/sr-sp-cyrl/vlada/ministarstva/mpr/Documents/zakon o vanparnicnom postupku.pdf`, Wayback Machine capture of 23 May 2012, the same file through February 2024): the same token for token once its paragraph and section numbers were put back. The courts' typed copies on the judicial portal (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/18127`: 36/09; `…/17285`: with 91/16) are edited (not the text) but agree with the 91/16 edits as applied. The Assembly's pages date 16/23 and 27/24 three to seven days after the act lists (20. 2. 2023, 26. 3. 2024); the act lists' dates are taken | **Ingested** (270 articles, 74 edits; 704 norms, coverage complete) |
 | rs | Constitutional Court decisions on the law | — | Act lists name decisions by number only; a web search and the citations in 91/16, 16/23, 27/24 and the rulebook 6/26 name none | None found (not conclusive) |
 
+## Family law (MH-2319)
+
+`corpus/rs/porodicni-zakon`, built by `scripts/corpus/rs_family.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Porodični zakon | 17/23 (22. 2. 2023) | Assembly's adopted text; gazette pages (the whole issue, text layer), Chamber of Commerce: `infobiz.komorars.ba/wp-content/uploads/2023/03/Broj-017.pdf` |
+| izmjene i dopune | 27/24 (26. 3. 2024), 61/25 (16. 7. 2025) | adopted texts only; no gazette page found |
+| Constitutional Court of RS | U-4/24 (20/25), U-50/23 (59/24) | the Court's PDFs, `ustavnisud.org/database/pdf/U-4_24.pdf` and `U-50_23.pdf` |
+
+- **Amendment check**: act lists 2023 to 124/26 (`gazette_toc.py`): no other amending law; 74/24 and 104/24 were not conclusive.
+- **Not reached**: the Internet Archive and vladars.net were down on the day, so gazette copies of 27/24 and 61/25 may exist there.
+
 ## Rulebook on election to academic titles (MH-484)
 
 The RS Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања, the rulebook the

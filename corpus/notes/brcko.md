@@ -78,6 +78,20 @@ Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zak
   - K čl. 213 st. 1 (extramarital union with a child under 16) next to čl. 207d st. 9 and the marriage age of the District's family law.
   - M čl. 162 st. 4 cites čl. 163 st. 4 for an age limit that stands in st. 6.
 
+## Porodični zakon Brčko distrikta BiH (MH-2319)
+
+Acts: `brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`
+
+- The law is of 2007 and has not been amended. čl. 52 st. 1 prints 'zapisničarom' where a notary seems meant; the norm keeps the printed word.
+- **Leads, not findings**, read in the text but not searched or decided:
+  - Penal provision: čl. 290 st. 1 e) and f) cite čl. 136 and h) cites čl. 165, where čl. 133, 135 and 164 seem meant; f) as printed fines taking
+    away the right to live with the child, which čl. 135 gives to the court.
+  - čl. 242 st. 2 cites čl. 197 for the maintenance of family members; čl. 196 seems meant.
+  - Who decides on the exercise of parental care and on contacts: the guardianship authority (čl. 124 st. 3, čl. 128) or the court (čl. 126, 275).
+  - čl. 276 st. 1 names a person authorised to mediate, whom no other provision of the law creates.
+  - čl. 249 st. 4 bars revision in marital disputes and disputes on parents and children.
+  - čl. 284 lets the court order security measures ex officio only for children, čl. 226 st. 2 and čl. 251 are to be read with it.
+
 ## Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316)
 
 Acts: `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine`

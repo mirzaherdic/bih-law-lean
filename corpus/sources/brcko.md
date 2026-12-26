@@ -126,6 +126,14 @@ Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only brck
 | brcko | Pravilnik o visini nagrade i naknade troškova notara kao povjerenika suda u ostavinskom postupku (2018; gazette number not found) | judicial portal, download 78975 | **Ingested** (13 articles) |
 | brcko | Uputstvo o primjeni Pravilnika o načinu vođenja Registra testamenata … (2018; gazette number not found) | judicial portal, download 78976 | **Ingested** (55 points as articles); forms not in the PDF |
 
+## Family law (MH-2319)
+
+`corpus/brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/brcko_family.py` from the Assembly's register
+(`skupstinabd.ba/3-zakon/ba/`, address in `meta.json`). Read on 2026-12-26.
+
+- The law's folder holds only 23/07 as adopted: a Bosnian and a Serbian PDF; the Croatian page lists none. No amendment, no consolidated text.
+- **Not read**: the gazette page, so the day of publication is not known.
+
 ## Property and inheritance bylaws, part 2 (MH-419)
 
 - **Brčko District**: the zemljišnoknjižni poslovnik (Zakon o registru zemljišta i prava na zemljištu čl. 262 st. 1) is not

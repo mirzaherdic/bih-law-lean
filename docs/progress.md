@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2319 · Family codes of RS (17/23 with 27/24, 20/25, 61/25: 351 articles, 918 norms) and Brčko (23/07: 294 articles, 748 norms) ingested, every paragraph and item read; gap `family` filled; one candidate search filed
 - 2026-12-26 · MH-2024 · FBiH Zakon o parničnom postupku searched within itself and against the FBiH laws that lean on it: 3 candidates (BIH-3332 to 3334); the leads of the issue decided
 - 2026-12-26 · MH-2084 · the Covenant and the European Convention with its protocols searched within themselves and against the FBiH criminal procedure and the FBiH and state misdemeanour laws: 4 candidates (BIH-3367 to 3370), certify issue MH-2371
 - 2026-12-26 · MH-2086 · Kanton Sarajevo Constitution, Assembly: BIH-2997 (now duty_conflict), 2998, 2999, 3000, 3006 proved once

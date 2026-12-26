@@ -1,0 +1,121 @@
+# Notes on single acts: Republika Srpska: taxes, contributions, companies, insolvency, state aid and free zones
+
+Part of `corpus/notes/rs.md`, which names the other parts; moved here word for word.
+
+## Закон о привредним друштвима Републике Српске (MH-303)
+
+Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25)
+
+- **Text**: consolidated here (`scripts/corpus/company.py`, entry `rs-companies`; 291 edits in `scripts/corpus/amendments/rs-zakon-o-privrednim-drustvima.json`), in Cyrillic as the gazette prints it; article ids are Latin (`čl. 416đ`). Sources and their gaps: `corpus/sources/rs--finance.md`, "Company law (MH-303)".
+- **Structure**: general čl. 1–47; ortačko društvo čl. 48–84; komanditno čl. 85–98; d.o.o. čl. 99–178; a.d. čl. 179–337; liquidation čl. 338–356; connected companies čl. 357–367; reorganisation čl. 368–432; large property čl. 433, 434; dissenting shareholders čl. 435–437; squeeze-out čl. 438–440; fines čl. 441; final čl. 442–446.
+- **As printed**: no item г) in čl. 165 st. 2 and čl. 323 st. 2; no title on čl. 231, 329, 421.
+- **Leads, not searched** (seen at ingestion):
+  - squeeze-out: default interest runs from the delivery of the court's decision to the company (čl. 438a st. 3) or from the entry in the register (čl. 438v st. 7);
+  - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
+  - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
+
+## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
+
+Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
+
+- **Norms**: every paragraph and list item, written by hand in `scripts/corpus/rs_insolvency_norms/`; change them there and run `rs_insolvency_norms.py`. Conventions: `corpus/conventions/insolvency--rs.md`.
+- **References that do not fit, as printed** (bankruptcy law; in brackets what the subject suggests): čl. 52 st. 5 (čl. 34 'stav 5'; the article has only items); čl. 87 st. 1 (čl. 21 st. 3, on hearing the debtor);
+  čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
+  st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
+  The quote and `refs` keep the printed number.
+- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.
+
+## Decrees on state aid (MH-2207)
+
+Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (P), `rs/uredba-o-dodjeli-drzavne-pomoci-privrednim-subjektima-za-obavljanje-javnih-usluga-od-opsteg-ekonomskog-interesa` (S), `rs/uredba-o-uslovima-i-postupku-za-dodjelu-drzavne-pomoci-male-vrijednosti-de-minimis-pomoc` (M), `rs/uredba-o-nacinu-i-postupku-prijavljivanja-drzavne-pomoci-u-republici-srpskoj` (N), `rs/uredba-o-metodologiji-izrade-godisnjeg-izvjestaja-i-popisa-dodijeljene-drzavne-pomoci-u-republici-srpskoj` (R)
+
+- Language: P, S, M (111/20) and N (105/13) are the Cyrillic edition of the gazette, R (54/14) the Bosnian one in Latin.
+- Structure of P, S and M: paragraphs '(1)', items '1)', sub-items '1.' ('подтачка') and, in P čl. 15 st. 1, dashes. N čl. 9 st. 1 has items 'а)', 'б)', 'в)'. Forms are the entries `Prilog 1` (N) and `Prilog 1` to `Prilog 3` (M).
+- N and R were written under 10/12 before 39/20 amended the state law; P, S and M cite both.
+- **Leads** (seen at ingest, not searched): S čl. 9 (approval of compensation goes through the Ministry within 30 days) next to N čl. 9 st. 1; P čl. 2 (sizes of undertakings) next to the RS law on small and medium enterprises, which is not in `corpus/rs`; R čl. 3 st. 3 (data by 15 May) next to S čl. 9 st. 7 and čl. 18 st. 1 (by 30 April); M čl. 7 st. 1 (200.000 euro) next to S čl. 13 st. 1 (500.000 euro) and the later FBiH and state de minimis rules (22/25, 70/26).
+- **Norms (MH-2221)**: S 108, M 93, N 30, R 70, every paragraph and item linked; P is MH-2222. Read as printed: M čl. 9 st. 3 says 'из става 2. ове уредбе' for the paragraph of the same article; S čl. 8 st. 2 says 'износ накнаде' where the 10% can only
+  mean the excess; the columns of M Prilog 3 are numbered 1 to 9, 11, 12.
+- **More leads from the extraction (MH-2221), not searched**:
+  - S čl. 10 st. 1 wants items 1) to 5) met cumulatively, but item 4) (chosen by procurement) and item 5) (not chosen by procurement) exclude each other;
+  - S čl. 18 st. 1 (de minimis data by 30 April) next to M čl. 14 st. 2 (15 days from the grant); S čl. 18 st. 3 (20 days to answer the Council) next to M čl. 15 (30 days);
+  - S čl. 14 st. 1 tač. 4 (no de minimis aid to road carriers of goods) next to M čl. 7 st. 2 (100.000 euro), each for its own aid; S čl. 16 st. 3 next to M čl. 16 st. 2 on cumulation;
+  - N čl. 2 st. 1 and R čl. 2 st. 1 (grantors are bodies and public enterprises) next to S čl. 3 st. 3, M čl. 4 st. 1 and the state law čl. 3 st. 2 (every legal person that grants aid);
+  - N čl. 9 st. 1 lists no decision refusing aid; its 30 days have no starting point, S čl. 9 st. 2 counts them from receipt; N čl. 4 st. 1 sends the applicant to the form of the Council of Ministers' decision 64/13;
+  - M čl. 13 st. 1 asks for a statement on de minimis aid, its form (Prilog 1) also for other state aid; M čl. 11 tač. 7 prints 'или' only between sub-items 3. and 4.
+
+## Decree on the purpose and criteria of state aid: norms (MH-2222)
+
+Act: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (111/20)
+
+- The norms are written in `scripts/corpus/rs_state_aid_norms.txt` and expanded by `rs_state_aid_norms.py`; change them there, never in `norms.jsonl`.
+- Read as printed, said in `conditions` or `action`: '3 mW' of wind capacity (čl. 90 st. 3, 92 st. 1) as 3 MW; 'налог за санацију' after a negative decision (čl. 30 st. 5), where recovery would be expected; 'LPG' for liquefied natural gas (čl. 93 st. 2 tač. 2).
+- **Leads** (seen at extraction, not searched; for MH-2224):
+  - čl. 28 st. 5 bars rescue and restructuring aid to steel undertakings; čl. 103 allows restructuring aid to a steel undertaking in difficulty;
+  - čl. 12 st. 4: the 10% increase needs a development index of 50% to 75%, the 20% one an index below 75%, so the ranges overlap;
+  - čl. 36 st. 2: the Council must approve the simplified restructuring plan within six months of the first instalment, while čl. 36 st. 1 lets the beneficiary submit a plan until the aid ends (up to 18 months, čl. 34 st. 1);
+  - čl. 22 st. 4 asks for one of four conditions for intangible assets, čl. 10 st. 9 for all four;
+  - references: čl. 91 st. 2 to the competition 'из члана 90' (it is in čl. 89; čl. 90 is aid without one), čl. 114 st. 2 to st. 1 tač. 1 for the catchment area (it is in tač. 3);
+  - čl. 89 st. 8 explains negative prices as a production price above the market price;
+  - čl. 28, 34, 36, 38 to 41 and 43 to 45 give the State Aid Council, a state body, powers and duties in an entity decree (compare the state law's list of its powers).
+
+## Закон о слободним зонама Републике Српске (MH-2256)
+
+Act: `rs/zakon-o-slobodnim-zonama-republike-srpske` (15/21)
+
+- **Norms**: all 34 articles, every paragraph and list item (96), written by hand in `scripts/corpus/entity_free_zones_norms.txt` (with the FBiH law's); change them there. Conventions: `corpus/conventions/tax.md`.
+- **Structure**: scope, aim, terms čl. 1–8; founding and the Government's consent čl. 9–16; state decisions, rulebook, managing company, start čl. 17–20; business in the zone čl. 21–27; reports and end čl. 28, 29; supervision, fines, final provisions čl. 30–34.
+- **Leads, not searched** (seen at extraction; state law = 99/09, `state/zakon-o-slobodnim-zonama-u-bosni-i-hercegovini`):
+  - the leads on management, contract, rulebook, fines, report and refusal of the FBiH law (`corpus/notes/fbih--trade-and-tourism.md`) arise here too: čl. 9 st. 2, 18 st. 1, 19 st. 1 and 3, 31, 28 st. 2, 16 st. 3;
+  - indirect taxes: čl. 26 (no quantitative limits; VAT, duty on goods released to the market; free trade between users) and čl. 27 st. 3 (VAT reliefs apply to imports and to trade within the zone) next to the state VAT law and customs law 58/15,
+    and to the state's competence for indirect taxation;
+  - places: motorway, main road, river port, airport, main railway line 'and similar places' (čl. 5 st. 1); separate parts only if they form one functional whole (čl. 5 st. 3), which the state law čl. 3 st. 2 does not ask;
+  - activities must not endanger 'безбједност Републике Српске' (čl. 8); state law čl. 4: the security of the country;
+  - users: legal persons and entrepreneurs (čl. 7); state law čl. 2 st. 3: also natural persons;
+  - čl. 16 st. 4 bars an appeal against the 'рјешења' of st. 2, which speaks of a proposal; no provision gives the Government a time limit (FBiH čl. 13 st. 3: 30 days);
+  - čl. 13 st. 4: the ministry checks ex officio the local consent (čl. 12 st. 2 tač. 7) that the founder must attach (čl. 13 st. 3 tač. 7); čl. 32 names the report rulebook otherwise than čl. 28 st. 4.
+
+## Rulebooks on free zones (MH-2257)
+
+Acts: `rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-slobodne-zone` (54/21),
+`rs/pravilnik-o-sadrzaju-izvjestaja-o-poslovanju-slobodne-zone` (87/21)
+
+- **Norms**: 15 and 12, every paragraph and list item linked or covered, written by hand in `scripts/corpus/rs_free_zone_rulebooks_norms.py`; change them there. The form of 87/21 is `Prilog`, cited whole (one norm per table, one for the declaration, one for the footnote).
+- **54/21**: a zone is justified only if all five criteria are positive (čl. 8): over 3 million KM of investment, 1 million of it in the first year (čl. 3); development of the area or of firms outside the zone (čl. 4); 100 workers in two years (čl. 5); technology (čl. 6); 50 % exported (čl. 7).
+- **Leads, not searched** (law = RS law on free zones 15/21; state law = 99/09):
+  - report: by the end of March (87/21 čl. 3 st. 1), as the state law čl. 14 st. 1; the law čl. 28 st. 2 gives 90 days after the year, which is 31 March, but 30 March in a leap year; the law čl. 31 tač. 3 fines by the 90 days;
+  - the fixed thresholds of 54/21 čl. 3 and 5 are not in the law čl. 14 st. 1, which asks for 'positive effects', nor in the state law čl. 7 st. 2: whether 'детаљније уређује' covers them;
+  - 54/21 čl. 9 applies the same criteria (investment in the zone's first year, 100 workers in its first two years) to a change of the boundaries of a zone already at work;
+  - 54/21 čl. 5: items 1) and 2) are joined by a comma only, čl. 4 by 'или'; čl. 7 'најмање 50%', the law čl. 14 st. 1 'прелазити најмање 50%';
+  - 87/21 čl. 2 tač. 6 asks for the founder's stamp without exception, the form's footnote not from natural persons; the law čl. 19 st. 5 lets the founder manage the zone itself, 87/21 čl. 3 st. 1 knows only a report through the managing company.
+
+## Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
+
+Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dobit`, `rs/zakon-o-porezu-na-dohodak`
+
+- Conventions: `corpus/conventions/tax.md`, the MH-75 entry. In the procedure law čl. 34, paragraph (6) is printed inside the line of paragraph (5), so
+  its norm sits on `čl. 34 st. 5`. Čl. 48 st. 3 prints 'od dana otpočinjanja' where 'do dana' is meant; the norm reads it as the latest day and says so.
+- Leads for the candidate search (MH-77), read in the text but not searched or decided:
+  - Procedure law: a change of the main place of business is reported by the end of the year (čl. 34 st. 5) or within eight days (čl. 35 st. 3, 4). A
+    return may be amended within one year (čl. 48 st. 2) or, 'izuzetno', until limitation (st. 6). A certificate is due in eight days, silence counts as
+    refusal after 15 (čl. 17 st. 2, 4). Collection ends when the taxpayer is deleted from the register (čl. 64 st. 3), a ground čl. 65 does not list.
+    Čl. 112 st. 2 tač. 3 fines conduct in a field control but names documents for an office control. Čl. 117 st. 1 tač. 1 fines the debtor's debtor and
+    speaks of 'svom dužniku' and 'njegovog dužnika', the reverse of čl. 69 st. 1 tač. 3.
+  - Income tax: **čl. 44 sets no tax for an income over 30,000,000 and up to 40,000,000 KM** (tač. 4 ends at 30, tač. 5 starts at 40 million). A net
+    capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
+    References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
+  - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
+
+## Zakon o doprinosima (MH-2323)
+
+Acts: `rs/zakon-o-doprinosima`
+
+- **Conventions**: `corpus/conventions/tax.md`, and the FBiH Zakon o doprinosima: who is liable is a `definition` of the `taxpayer (obveznik doprinosa)`, one per item. New addressees:
+  `payer of contributions (uplatilac doprinosa)`, `contribution base (osnovica doprinosa)` with `percent` or `percent_min` of the average gross wage,
+  `contribution rate (stopa doprinosa)` with `rate_percent`. `day_of_month` is a monthly due day. Provisions an amending law wrote say so in `conditions`.
+- **Leads, not searched** (seen at extraction):
+  - Čl. 19 tač. 7 cites 'člana 6. stav 1.'; čl. 6 has one paragraph with nine items, and item 1 (youth cooperatives) is meant. Čl. 14 and 18 cite items of čl. 8 and 3 without the paragraph.
+  - Čl. 16b (132/22) sets a base; čl. 24 st. 1 names it, st. 2 (income not paid) names only čl. 16a.
+  - Čl. 16a: the base is the 'najniža plata'; čl. 10a st. 1 says 'najniža bruto plata', st. 2 both. A person sent to work abroad fits both čl. 3 st. 1 tač. 1 and tač. 13.
+  - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
+  - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
+  - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
