@@ -321,3 +321,13 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-ugostiteljskoj-djelatnosti`
   without numbered paragraphs: `refs` read `čl. 43 tač. c`.
 - **Past dates.** The temporary rulings of čl. 32, 37 and 45 st. (4) end on 31 December 2019 (`latest_date`) unless an act of the Government extends the term; none is in the corpus.
 - Leads: `documentation/leads/mh-2075-catering.md`.
+
+## Zakon o arhivskoj građi (MH-2134)
+
+Act: `canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji` (7/04, as published; 132 norms)
+
+- The text runs close to the FBiH law 45/02 and the Srednjobosanski law 10/01; addressees and actions use the same words (`corpus/notes/fbih.md`, MH-2105; MH-2115), with `Cantonal Archive (Kantonalni arhiv; Arhiv)`.
+- Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
+- **Čl. 25 st. 1** excepts 'vlasnike arhivske građe koja nije vlasništvo Kantona': whether such owners need no approval or their material is excluded is open, and the norm says so.
+- **Čl. 44 t. 10** speaks of 'predaja' and cites čl. 27 st. 1, which is about 'prodaja'; **čl. 47 st. 2** cites a čl. 38 st. 2 that does not exist. Both are kept as printed, with the doubt in `conditions`.
+- Leads for the candidate search: `documentation/leads/mh-1715-archive-law.md`.

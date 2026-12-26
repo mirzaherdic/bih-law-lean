@@ -366,4 +366,4 @@ Recipe: `scripts/corpus/archival_acts_2.py` (the readers of `tk_education.py`). 
 | Its bylaws: rulebooks of 2001 (item 312), 2009, 2013, 2014, 2018; instruction on transfer, 2002 (item 149) | named in the registers | Not ingested |
 
 Not used: `fmks.gov.ba` `tk/2.pdf` (a retyped 15/00). The Archive's own file (arhivtk.ba, 2024/08) was not found: the site answers 406 to scripts; the text was not compared with it.
-Norms: MH-2134. Amendment check: registers 2000 to 2025 and 1/26 to 14/26, only these four. The work programme in 2/26 plans a **new law** (proposal September 2026).
+Norms: MH-2134. Amendment check: registers 2000 to 2025 and 1/26 to 14/26, only these four. The work programme in 2/26 plans a **new law** (proposal September 2026); on 2026-12-26 the list still ends at 14/26 (MH-2134).

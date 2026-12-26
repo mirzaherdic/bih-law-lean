@@ -328,3 +328,15 @@ Acts: `canton-tuzlanski/zakon-o-oruzju-i-municiji`
 - **Readings.** Čl. 10 st. 4 lets the approval be given from 18 but says that it 'ne uključuje kupnju i posjedovanje': kept in the condition, not resolved. Čl. 55 st. 4 joins its two grounds of refusal by 'i'. Čl. 6 st. 3 and 48 st. 7
   ('neće se posebno obrazlagati') are a `prohibition` with those words in `conditions`: they could also be read as freeing the police from the duty.
 - **Leads**: `documentation/leads/mh-1645-weapons-tk.md` (for MH-1650).
+
+## Zakon o arhivskoj djelatnosti (MH-2134)
+
+Act: `canton-tuzlanski/zakon-o-arhivskoj-djelatnosti` (15/00 with 2/02, 13/11 and 11/21 applied; 388 norms)
+
+- **In force**: the Assembly's gazette list was read again on 2026-12-26 and still ends at 14/26 (15/26 to 21/26 answer 404), which MH-2112 had searched. No adoption of the new law planned for 2026 was found, also not by a web search.
+- **Addressees** follow the FBiH law 45/02 (`corpus/notes/fbih.md`, MH-2105) and the Kanton Sarajevo law (MH-2115), with `Archive of Tuzlanski kanton (Arhiv Tuzlanskog kantona; Arhiv)`. The text uses 'imalac', 'stvaralac' and 'vlasnik' and the terms
+  'registraturna građa' and 'registraturski materijal' side by side (čl. 3 st. 3 makes the second a part of the first, čl. 4 uses the first for the whole); each norm keeps the word of its provision.
+- Paragraphs are cited by position; dashes, '1.' and the Cyrillic letters of čl. 24a are further norms on their paragraph, the Latin letters of čl. 22b and 33a are `tač.`. The task after the dash inside the thirteenth indent of čl. 37 is in that norm.
+- **Value keys**: `period_years_min` in čl. 24 and 25 (the material opens after that time) with `period_years_from_birth_min`; `deadline_years` for the handover (čl. 18); `period_years` for terms of office.
+- **References that do not fit**, each in the norm's `conditions`: čl. 15 st. 3 (the ruling is in čl. 16), čl. 57 st. 2 (the exam rule is čl. 58 st. 3).
+- Leads for the candidate search: `documentation/leads/mh-1715-archive-law.md`.

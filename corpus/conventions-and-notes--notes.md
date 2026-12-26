@@ -213,6 +213,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Constitution and Government law (MH-1326) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o oružju i municiji (MH-1679) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o arhivskoj građi (MH-2134) | `notes/canton-hercegovacko-neretvanski.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
 | Zakon o državnim službenicima i namještenicima (MH-934) | `notes/canton-posavski.md` |
@@ -264,6 +265,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona (MH-980) | `notes/canton-tuzlanski.md` |
 | Zakon o visokom obrazovanju: final articles of 16/22 and the earlier čl. 62 and 28 (MH-735) | `notes/canton-tuzlanski.md` |
 | Zakon o oružju i municiji (MH-1645) | `notes/canton-tuzlanski.md` |
+| Zakon o arhivskoj djelatnosti (MH-2134) | `notes/canton-tuzlanski.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |

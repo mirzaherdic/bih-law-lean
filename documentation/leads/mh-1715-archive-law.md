@@ -70,3 +70,27 @@ Leads for the norm extraction and candidate search:
 - TK čl. 67 (3.000 to 10.000 KM, breach of čl. 12) and čl. 68 st. 1 t. 2 (2.000 to 5.000 KM, breach of čl. 15): both reach a holder without proper space and equipment (čl. 12 st. 1, čl. 15 st. 1).
 - TK čl. 22e and čl. 22f st. 4 to 6 say the same twice.
 - Three rules on the time of transfer: TK 30 years, digital material five (čl. 18 st. 2, 3); HNK 30 years, changed by agreement (čl. 19).
+
+## Leads from the norm extraction (MH-2134)
+
+Read while extracting; none was searched or tested. They add to the list of MH-2112 above.
+
+**Tuzlanski kanton (15/00 to 11/21)**
+
+- čl. 10 st. 1 makes the material of every creator and holder the Canton's property; st. 3 leaves private persons theirs 'izuzetno'; čl. 11 st. 4 forbids public material to pass into private ownership.
+- čl. 24 st. 1 and 3 and čl. 25 open material after 30, 50 and 70 or 100 years ('odnosno': which one governs is not said). čl. 18 st. 5 lets material stay with its creator beyond 30 years.
+- čl. 22d st. 2 lets originals kept longer than five years be destroyed after digitisation, with no word on the Archive; čl. 13 st. 2 and čl. 12 st. 1 indents 7 and 20 need its approval.
+- čl. 13 st. 2 lets the holder give worthless material to a paper buyer or destroy it; st. 5 (11/21) says the creators and holders must destroy it.
+- čl. 15 st. 3, 22 st. 2 and 28 st. 4 give an appeal with no period; čl. 33b st. 2 gives 15 days.
+- čl. 46 st. 6 dismisses board members for 'neuspješan ili nezakonit' work, čl. 49a st. 1 members of the supervisory board for 'neuspješan i nezakonit' work.
+- čl. 19 st. 3 (the body ending the holder hands over in 60 days) and st. 4 (the administrator hands over before deletion from the register): both reach a legal person ended by bankruptcy or liquidation.
+- čl. 58 st. 1 and 2 speak of 'visoka stručna sprema', čl. 50 st. 2 of degree VII or 240 ECTS points; čl. 56 st. 4 and čl. 75 set different times for the examination, the second only for those employed in 2000.
+- čl. 68 st. 1 t. 5 fines silence on the terms of sale for čl. 34, which has no such duty in words, only the right of pre-emption and the offer.
+
+**Hercegovačko-neretvanski kanton (7/04)**
+
+- čl. 8 st. 1 makes the material of every holder of čl. 2, associations and 'druga pravna i fizička lica' included, the Canton's property; čl. 9 leaves private persons theirs. čl. 10 extends the law to the municipal level, and čl. 8 names no municipal property.
+- čl. 21 st. 1 lets the Ministry of the Interior set the time with no upper limit; FBiH čl. 21 st. 1 stops at 50 years for the federal ministries, and FBiH čl. 10 st. 3 binds the canton to the principles of čl. 21.
+- čl. 29 has the Government approve taking material abroad; čl. 30 st. 2 the same for an exchange.
+- čl. 33 lists čl. 39 (the titles of the Archive's own employees) among the duties of holders the Archive supervises.
+- čl. 46 fines a natural person for čl. 28, whose first part only permits a sale.

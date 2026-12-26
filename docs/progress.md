@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2134 · Norms of the archive laws of Tuzlanski kanton (15/00 to 11/21, 388) and Hercegovačko-neretvanski kanton (7/04, 132); every paragraph and item linked; the new Tuzlanski law planned for 2026 not found adopted; leads in documentation/leads/mh-1715-archive-law.md
 - 2026-12-26 · MH-1744 · Cross-check: BIH-1929, 1930, 1931, 1935 certified (office-work rulebooks, FBiH against Zapadnohercegovački kanton)
 - 2026-12-26 · MH-1741 · Cross-check: BIH-1915, BIH-1916, BIH-1918 certified (second formalizations agree; BIH-1918 on the open term 'značajne troškove', and without it where the addressee is not the competent body)
 - 2026-12-26 · MH-1742 · Cross-check of BIH-1919 and BIH-1920 (seal over the signatory's function; wrongly delivered item, ŽZH office-work rulebook against the federal one): both certified
