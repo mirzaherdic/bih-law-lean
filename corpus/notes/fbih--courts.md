@@ -62,3 +62,16 @@ Acts: `fbih/poslovnik-ustavnog-suda-federacije-bosne-i-hercegovine` (40/10, 18/1
 - **Čl. 49 st. 1 names čl. IV.A.18a and Amendment XL**, deleted by 79/22; the content is in čl. IV.A.18, where two chairs can now start a case too.
 - **The rules fill what the law leaves open** (law čl. 5 st. 2, čl. 51; rules čl. 1), so a difference from the law is a collision, not a special rule.
 - **Searched for candidates in MH-1735** (`documentation/leads/mh-1735-constitutional-court-rules.md`): BIH-2306 to BIH-2313.
+
+## Zakon o vanparničnom postupku (MH-2324)
+
+Acts: `fbih/zakon-o-vanparnicnom-postupku` (2/98, 39/04, 73/05, 11/21); 444 norms, every paragraph and list item linked.
+
+- **Compare** the parallel Brčko law (`corpus/notes/brcko.md`, MH-2324; same order of articles, other numbers) and the RS law of the same title.
+- **The estate is elsewhere.** Čl. 91–145 ended with the inheritance law 80/14 and have no text; čl. 16 st. 3 still names the hearing of the estate.
+- **Family matters**: the Porodični zakon (čl. 268, 312 and following) goes first; čl. 74–90 fill what it leaves open. Read both before a finding on marriage permission or parental right.
+- **General and special time limits**: appeal 15 days (čl. 18), 3 days on legal capacity (čl. 42), 8 days on detention (čl. 58). The second-instance court has 3 days there and 30 days on births (čl. 73j).
+- **Leads, not findings.** Čl. 26 still allows a revision in housing matters, although 39/04 deleted the panel for them (old čl. 16 st. 2). Čl. 177 st. 2, 187: the law's rules on court wills stand beside those of
+  the inheritance law 80/14. Čl. 209 st. 1 names the 'zavod za platni promet'. Čl. 215: an uncollected deposit becomes state property 'odnosno' the municipality's.
+  Proceedings on legal capacity end within 30 days (čl. 29 st. 2), but the person may be placed for an opinion for up to three months (čl. 37) and the decision postponed for six to twelve (čl. 39 st. 3).
+  Proceedings on a birth end within 90 days (čl. 73j) and are interrupted while a foreign state is asked (čl. 73d st. 5). The Brčko law has the first of these too (čl. 27, 34, 36).

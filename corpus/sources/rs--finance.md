@@ -199,3 +199,18 @@ Decrees of the Government of Republika Srpska under the state Zakon o sistemu dr
 - **Gazette pages**: `vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/` (times out; Wayback Machine, snapshots of January 2026).
 - **Differences**: the adopted texts differ from the gazette in single words, commas and quotation marks (lists `CORRECTIONS_127_08`, `MARKS_127_08`, `GAZETTE_WORDING_…` of the recipe); the text follows the gazette.
 - **Amendment check**: 45/25 čl. 1 lists every earlier amending law applied here (and no Constitutional Court decision). The act lists of all 116 issues of 2025 and 124 issues of 2026 (to 26 December 2026) name no other law amending it (`gazette_toc.py`). They print Constitutional Court decisions without the act's name, so a decision after 45/25 would not show.
+
+## Law on contributions (MH-2323)
+
+`corpus/rs/zakon-o-doprinosima`, 114/17 with eight amending laws, built by `scripts/corpus/rs_contributions.py` (`rs_education.build`). Read on 2026-12-26.
+
+| Law | Adopted text (narodnaskupstinars.net, `?combine=doprinosima`) | Gazette page |
+|---|---|---|
+| 114/17 | `Zakon o doprinosima_la.zip` (the numbers of čl. 2 st. 1 are lost) | not found; the Ministry of Finance's `Закон о доприносима СГ 114_17.pdf` (`mf/Documents/`, Wayback) is a Cyrillic copy of the adopted text |
+| 112/19, 49/21, 119/21 | one ZIP each (112/19 in Cyrillic) | Ministry of Finance, `mf/PAO/PublishingImages/Pages/default/`, Wayback, text layer; the 119/21 snapshot of 9 August 2024 is whole, the one of 2022 is cut off at 1 MB |
+| 56/22, 112/23, 110/24, 114/25 | one ZIP each | Tax Administration (poreskaupravars.org, `wp-content/uploads/`): `2022/06/Zakon-o-izmjenama-…-dohodak-.pdf`, `2023/12/doprinosi.pdf`, `2024/12/Scan25122024-1.pdf`, `2025/12/Doprinosi.pdf`; scans, read with `jbig2.py` |
+| 132/22 | `lat Zak o dopunama Zakona o doprinosima_la.zip` | not found |
+
+- **132/22** was missing from the list in the Tier 1 register; the Assembly's list and the citations in 112/23, 110/24 and 114/25 name it.
+- **Scans**: the Tax Administration's PDFs code the page as a JBIG2 region of unknown length, which `jbig2.py` reads since this issue. They also print the income tax amendments of the same issues.
+- **Amendment check**: the act lists of the 124 issues of 2026 (to 26 December 2026) name no law amending this one; 114/25 čl. 1 cites every earlier amending law applied.

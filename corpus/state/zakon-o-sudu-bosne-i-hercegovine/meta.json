@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o Sudu Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
+  "source_urls": [
+    "https://www.sudbih.gov.ba/Content/Open/102?n=Zakon_o_Sudu_BiH_-_precisceni_tekst.pdf",
+    "https://www.sudbih.gov.ba/Content/Open/103?n=Ispravka_zakona_o_sudu_BiH_74_09_-_bos.pdf",
+    "https://www.sudbih.gov.ba/Content/Open/104?n=Izmjene_zakona_o_sudu_97_09_-_bos.pdf"
+  ],
+  "fetched_at": "2026-12-26T11:44:54Z",
+  "consolidated": false,
+  "articles": 25,
+  "notes": [
+    "Source: the Bosnian copy of the consolidated text on the website of the Court of BiH. It is a retyped copy, not a page of the gazette; the gazette's site has no act page for 49/09, 74/09 or 97/09 and its issue PDFs need a login. Compared with the Court's Croatian edition (all articles, paragraphs, items, numbers and references: the same) and, for čl. 7, 8, 13, 14 and 22 to 24, with its English edition. That one differs in čl. 22 st. 2 ('in cases under paragraph 1' where the Bosnian and Croatian editions cite čl. 14 st. 1) and čl. 8 st. 2 tač. d ('items a) and b) of this Article').",
+    "49/09 is the consolidated text that the constitutional-legal committees of both houses of the Parliamentary Assembly established on 18. 5. 2009 from 29/00, 16/02, 24/02, 3/03, 37/03, 42/03, 4/04, 9/04, 35/04, 61/04 and 32/07.",
+    "97/09 is the law that the High Representative enacted by Decision 18/09 of 14. 12. 2009, in force on an interim basis until the Parliamentary Assembly adopts it unchanged. No adopting law was found in the act lists.",
+    "Amendment check (2026-12-26): act lists of Službeni glasnik BiH 2009 to 2026 on sluzbenilist.ba, nothing on the law after 97/09 and no new law on the courts of BiH. The issues with no readable list are named in corpus/sources/state--courts-and-officials.md. Decisions of the Constitutional Court on the law were not searched.",
+    "Čl. 24 st. 1 to 5: the transition period ended on 31. 12. 2012 (st. 5 adds at least six months); st. 6 and 7 have no end date.",
+    "Čl. 13 numbers its paragraphs '1.' to '5.'; they are cited as st. 1 to 5.",
+    "Slips kept as printed in the copy: 'Parlamentarne skupštinu' (čl. 5 st. 4), 'osuđnog' (čl. 7 st. 3 tač. c), 'kreterijima' (čl. 11 st. 2), 'skadu' (čl. 18 st. 2, čl. 20 st. 2).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-sudu-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 74/09: replace čl. 16; 74/09: replace čl. 23; 97/09 čl. 1: replace_paragraph čl. 24; 97/09 čl. 1: replace_paragraph čl. 24; 97/09 čl. 1: replace_paragraph čl. 24; 97/09 čl. 1: replace_paragraph čl. 24; 97/09 čl. 1: replace_paragraph čl. 24; 97/09 čl. 1: delete_paragraph čl. 24; 97/09 čl. 1: delete_paragraph čl. 24; 97/09 čl. 1: replace čl. 24; 97/09 čl. 1: replace čl. 24."
+  ],
+  "published": {
+    "issue": "49/09",
+    "date": "2009-06-22",
+    "source": "the correction 74/09 ('br. 49/09, od 22. juna 2009. godine'); the act list on sluzbenilist.ba prints 22. 7. 2009, between 48/09 and 51/09 (29. 6. 2009)"
+  }
+}

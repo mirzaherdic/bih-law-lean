@@ -1,0 +1,35 @@
+{
+  "title": "Pravila Ustavnog suda Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 94/14 (prečišćeni tekst), 47/23, 41/24",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/Cgztz5k76kjn45hHzUG4GZm4=",
+    "https://www.sluzbenilist.ba/page/akt/khwDXDLsu5I=",
+    "https://www.sluzbenilist.ba/page/akt/GyWWxd0hdaQ=",
+    "https://www.ustavnisud.ba/uploads/documents/pravila-bs_1611132311.pdf"
+  ],
+  "fetched_at": "2026-12-26T11:44:54Z",
+  "consolidated": false,
+  "articles": 119,
+  "notes": [
+    "Source: the act page of the consolidated text 94/14 on sluzbenilist.ba. The page says the act 'nije unešen na bosanskom jeziku' but shows a text in Bosnian wording; it was compared word by word with the Bosnian PDF of the Constitutional Court (state_courts.py --compare): accents, spacing and the name of the gazette differ, no wording.",
+    "94/14 is the consolidated text of 22/14 and 57/14 that the Court's Editorial Commission established on 27. 11. 2014.",
+    "Not ingested: the form for the appeal (Obrazac, čl. 21 st. 3), which the Rules call a constituent part. It is not on the gazette page and stands in the Court's PDF as images (pp. 37 to 43).",
+    "Čl. 99a: the page of 41/24 leaves out the full stop at the end of st. 2; it is taken from the Court's PDF.",
+    "Čl. 54 (heading) and čl. 114: one Cyrillic look-alike letter each on the page, written here in Latin script.",
+    "Amendment check (2026-12-26): act lists of Službeni glasnik BiH 2014 to 2026 on sluzbenilist.ba, nothing on the Rules after 41/24. The issues with no readable list are named in corpus/sources/state--courts-and-officials.md.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-pravila-ustavnog-suda-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 47/23 čl. 1: repeal čl. 39; 41/24 čl. 1: insert_article čl. 99a."
+  ],
+  "published": {
+    "issue": "94/14",
+    "date": "2014-12-08",
+    "source": "act list of Službeni glasnik BiH 94/14 on sluzbenilist.ba (gazette_toc.py, MH-2317)"
+  },
+  "repealed": {
+    "čl. 39": {
+      "by": "47/23 čl. 1",
+      "footnote": "briše se član 39 (Obavezno odgađanje sjednice)."
+    }
+  }
+}

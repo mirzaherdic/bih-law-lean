@@ -39,6 +39,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state--judiciary.md` |
 | Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state--judiciary.md` |
 | Civil procedure and enforcement laws (MH-85) | `notes/state--judiciary.md` |
+| Zakon o Sudu BiH (MH-2317) | `notes/state--judiciary.md` |
+| Pravila Ustavnog suda BiH (MH-2317) | `notes/state--judiciary.md` |
 | Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
@@ -88,6 +90,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
 | Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
 | Poslovnik Ustavnog suda Federacije BiH (MH-1735) | `notes/fbih--courts.md` |
+| Zakon o vanparničnom postupku (MH-2324) | `notes/fbih--courts.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
@@ -202,10 +205,16 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
+| Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
+| Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Strike, safety at work and labour disputes (MH-2325) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
+| Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
+| Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
+| Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
 | Strike and safety at work in Brčko District (MH-2325) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
@@ -236,6 +245,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Yearly acts on the execution of the budget (MH-1853) | `notes/canton-bosansko-podrinjski.md` |
 | Laws on the execution of the budget, the whole texts (MH-1861) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-bosansko-podrinjski.md` |
+| Ustav Bosansko-podrinjskog kantona Goražde (MH-2312) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -354,3 +364,4 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1644) | `notes/canton-zenicko-dobojski.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-zenicko-dobojski.md` |
+| Ustav Zeničko-dobojskog kantona (MH-2312) | `notes/canton-zenicko-dobojski.md` |

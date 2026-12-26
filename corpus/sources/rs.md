@@ -3,6 +3,7 @@
 Records of the sources of particular acts of Republika Srpska (`rs`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/rs--criminal-law.md`: juvenile justice (the Criminal Code is below).
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
@@ -200,6 +201,18 @@ Notes for later sessions:
   ones; of the later issues only 74/24 and 104/24 were not conclusive.
 - **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
   records of the Register).
+
+## Administrative disputes (MH-2316)
+
+`corpus/rs/zakon-o-upravnim-sporovima`, built by `scripts/corpus/rs_administrative_disputes.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Zakon o upravnim sporovima | 109/05 (8. 12. 2005) | Assembly's adopted text (`zakon_o_upravnim_sporovima_0.zip`); Government's Cyrillic copy `www.vladars.net/pdf/zakon_o_upravnim_sporovima.pdf` (Wayback Machine, 15. 11. 2007) |
+| izmjene i dopune | 63/11 (21. 6. 2011) | printed on the Assembly's law page itself, no file; most letters 'e' are the Cyrillic 'е' |
+
+- The Government's copy is the text as promulgated, not a gazette page. A Latin one is beside it (`…_lat.pdf`), not used.
+- **Amendment check**: act lists 2005 to 124/26 (`gazette_toc.py --match 'UPRAVNIM SPOROVIMA' --match 'UPRAVNOM SPORU'`): no other amending law; 32 issues list no act and were not conclusive (`meta.json`).
 
 ## RS Criminal Code, the whole act (MH-2314)
 

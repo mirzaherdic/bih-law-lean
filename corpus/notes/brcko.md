@@ -29,6 +29,50 @@ Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
 - **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
   speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.
 
+## Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315)
+
+Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (M)
+
+- **Norms**: K 1,187, M 850, every paragraph and item read. The wording started from the norms of the parallel FBiH act (MH-1303 and later); every
+  provision whose text differs was read against the Brčko text and rewritten, and each penalty value was parsed from the Brčko text itself.
+  Conventions: `corpus/conventions/criminal-law.md`, `criminal-procedure.md`.
+- **Numbering**: K numbers its articles about three to six lower than the FBiH code (theft 280, not 286). K čl. 43a and 43b number paragraphs '1)', which
+  the corpus reads as items (`čl. 43b tač. 5`). In K čl. 302 and 387 one paragraph has no number; its norm is on the article or on the paragraph before.
+- **Read as printed**: K čl. 201 st. 6 'zatvora najmanje deset' without a unit (read as years); čl. 267a st. 2 '100.0000 KM' (no threshold value is
+  recorded); čl. 2 st. 12, 49 st. 2, 125a st. 5, 368 and 394 cite a paragraph or article the text no longer has there.
+- **Leads, not searched** (seen at extraction, K against M, the FBiH and RS acts and itself):
+  - K čl. 14 st. 2 applies the general part to juveniles unless a law says otherwise, čl. 10 sends them to M; after 14/24 'child' is everyone under 18 while
+    čl. 10, 14, 167 and 202 keep 'maloljetnik', which čl. 2 no longer defines. čl. 167 st. 2 (juvenile: 1 to 10 years) and st. 3 (child: at least 5 years) then cover the same persons.
+  - K čl. 207a (trafficking in persons, at least 5 years) and 207b (children, at least 10 years); čl. 207a st. 4 (use of a victim's services, 6 months to
+    5 years) and 207b st. 3 (10 to 20 years); čl. 207b st. 3 next to 207h st. 2 (sexual services of a child from 15, 6 months to 5 years).
+  - K čl. 218 st. 1 and st. 2 (domestic violence; the same penalty with and without a common household), st. 6 next to čl. 163 st. 2.
+  - K čl. 49 st. 2 cites the definition of hatred at čl. 2 st. 37 (nuclear material); it is st. 42. čl. 127 st. 3 cites čl. 11 for conditions that are in čl. 13.
+    čl. 64 st. 2 cites čl. 62 st. 2 and 3 for the two-year limit of st. 1. čl. 368 punishes under čl. 369 'Krivotvorenje isprave', which is čl. 367.
+  - K čl. 213 st. 1 (extramarital union with a child under 16) next to čl. 207d st. 9 and the marriage age of the District's family law.
+  - M čl. 162 st. 4 cites čl. 163 st. 4 for an age limit that stands in st. 6.
+
+## Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316)
+
+Acts: `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine`
+
+- **Norms**: all 52 articles, in `scripts/corpus/entity_administrative_disputes_norms.txt` (with the RS law). Addressees as in the FBiH law (`corpus/notes/fbih.md`), with `Basic Court of the Brčko District (Osnovni sud)`,
+  `Appellate Court of the Brčko District (Apelacioni sud)`, `mayor (gradonačelnik)`. Items printed '1.' (čl. 9, 10, 23, 49) are further norms on the paragraph.
+- **References that do not fit**, kept as printed: čl. 27 st. 2 ('stavu 2 ovog člana'; the reasons are in st. 1), čl. 45 st. 3 ('člana 40 stav 1'; one paragraph), čl. 46 st. 3 ('zahtjevu iz člana 42').
+- **Leads for the candidate search, read but not searched or decided**:
+  - čl. 3 speaks of final decisions of the Appellate Court and čl. 32 sends legal remedies to the Zakon o parničnom postupku, while an appeal is expressly given only in čl. 46;
+  - čl. 48 st. 3 fines the responsible person 500 to 2,000 KM for not executing a decision, čl. 49 st. 2 the same range for a misdemeanour with the same act; fines against the Zakon o prekršajima čl. 12;
+  - čl. 24 (may annul an act whose lawfulness cannot be assessed) and čl. 30 st. 3 (must annul a null act);
+  - čl. 19 st. 1 gives the Appeals Commission 30 days; compare the time limits of the Zakon o upravnom postupku.
+
+## Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324)
+
+Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (5/01, 36/17); 382 norms, every paragraph and list item linked.
+
+- **It follows the FBiH law 2/98 article by article** with other numbers (FBiH čl. 91–145 are čl. 88–141 here, both ended by an inheritance law) and some other time limits: appeal 8 days (čl. 16) for 15, detention
+  at most six months (čl. 51) for one year, an uncollected deposit one year (čl. 203) for three. These are laws of different legal orders: a difference is not a conflict.
+- **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
+- **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.
+
 ## Strike and safety at work in Brčko District (MH-2325)
 
 Acts: `brcko/zakon-o-strajku`, `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu`

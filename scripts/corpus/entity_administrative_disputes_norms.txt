@@ -1,0 +1,366 @@
+# Norms of the RS (109/05, 63/11) and Brčko (4/00, 1/01) laws on administrative disputes, written by hand after reading each article (MH-2316).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes and quotes: entity_administrative_disputes_norms.py.
+@ rs/zakon-o-upravnim-sporovima
+1 | d | LAW | in administrative disputes the courts decide on the lawfulness of acts by which republic administrative bodies and organisations, bodies of units of local self-government, and companies, institutions and other legal persons exercising public powers decide on rights and obligations of natural and legal persons or other parties in individual administrative matters
+2.1 | p | natural or legal person | start an administrative dispute | they consider that an administrative act violated a right or a direct personal interest based on law
+2.2 | p | body of a unit of local self-government, business unit of a company, settlement, group of persons and the like without legal personality | start an administrative dispute | they hold the rights and obligations decided on in the administrative procedure
+2.3 | p | competent public attorney (nadležni pravobranilac) | start an administrative dispute | an administrative act violated the law to the detriment of Republika Srpska, the city or the municipality the attorney represents, or in other cases set by law
+2.4 | o | bodies of the unit of local self-government; legal persons | inform the competent public attorney of such acts | the case of st. 3; when they learn of the acts
+3 | d | judgments of the courts in administrative disputes | are binding
+4 | d | body (organ, "nadležni organ") | means republic administrative bodies and organisations, bodies of units of local self-government, companies, institutions and other legal persons when they decide in administrative matters in exercising public powers
+5 | c | O | decides administrative disputes, by the seat of the first-instance body or of its organisational unit | unless a special law provides otherwise
+6 | c | S | tries administrative disputes | | | U upravnim...sudija pojedinac.
+6 | c | panel of three judges (vijeće od troje sudija) | tries the administrative dispute | exceptionally, in complex cases; the grounds are wrongly and incompletely established facts and/or wrong application of substantive law that affect the correct decision of the matter | count_judges=3 | Izuzetno, u složenim...troje sudija.
+7.1 | d | administrative dispute | can be conducted only against a final administrative act (konačan upravni akt)
+7.2 | d | administrative act | is an act by which the competent body of čl. 4 decides on a right or obligation, or a direct personal interest, of natural and legal persons or other parties in an administrative matter
+8 | p | P | start an administrative dispute | the competent body did not issue the corresponding administrative act on the party's request or appeal; under the conditions of čl. 17
+9.1.1 | x | any person | conduct an administrative dispute against acts issued in matters in which judicial protection is secured outside the administrative dispute
+9.1.2 | x | any person | conduct an administrative dispute against acts issued in matters in which an administrative dispute cannot be conducted by an express provision of law | except in the case of st. 2 | | | čl. 9 st. 2
+9.1.3 | x | any person | conduct an administrative dispute in matters which the National Assembly, the President or one of the Vice-Presidents of the Republic decides directly on the basis of constitutional powers | except in the case of st. 2 | | | čl. 9 st. 2
+9.2 | p | any person | conduct an administrative dispute in the matters of st. 1 tač. 2 and 3 | the body exceeded the limits of its competence in issuing the act, or did not issue it directly on the basis of constitutional powers
+10..1 | p | T | contest an administrative act | the act has defects that prevent assessing its lawfulness or that make it null
+10..2 | p | T | contest an administrative act | the law, a regulation based on law or a general act was not applied in it, or not correctly
+10..3 | p | T | contest an administrative act | the act was issued by a body without competence
+10..4 | p | T | contest an administrative act | the rules of procedure were not followed in the procedure before the act, in particular the facts were not fully and correctly established or a wrong conclusion on the facts was drawn from them
+10..5 | p | T | contest an administrative act | the competent body, deciding at its discretion, exceeded the limits of the powers given by law and decided contrary to the power given
+11 | p | T | claim in the administrative dispute the return of things taken and damages for harm caused by the execution of the contested act | only if the action also seeks the annulment of the act
+12.1 | p | social organisation or association of citizens | file an action and conduct the administrative dispute in the name of its member | an administrative act violated a right or interest of the member which the organisation has the task to protect under its rules (statute); written consent of the member
+12.2 | p | social organisation or association of citizens | join a pending dispute on the member's side as an intervener, take all actions and use all legal remedies for the member | at every stage of the procedure
+13.1 | d | D | is the competent body whose administrative act is contested
+13.2 | d | I | a third person to whom the annulment of the contested act would be directly detrimental has the position of a party in the dispute
+14.1 | d | action (tužba) | as a rule does not prevent the execution of the administrative act against which it is filed
+14.2 | o | X | postpone the execution of the act until the final court decision | at the claimant's request; execution would cause the claimant damage hard to repair; the postponement is not against the public interest; it would not cause the opposing party greater irreparable damage | | Po zahtjevu tužioca...protivnoj stranci.
+14.2 | o | T | attach proof that the action was filed to the request for postponement | | | Uz zahtjev za odlaganje...podnesenoj tužbi.
+14.2 | o | X | issue a decision on the request for postponement at the latest within eight days of receiving it | | deadline_days=8; deadline_from=receipt of the request | Po takvom zahtjevu...prijema zahtjeva.
+14.3 | p | X | postpone the execution of the contested act until the court decision for other reasons too | the public interest allows it
+14.4 | p | C | decide on postponing the execution of the act | under the conditions of st. 2 and 3; the claimant asks for it in writing | | Pod uslovima...zatraži tužilac.
+14.4 | p | C | postpone the execution of the act for up to 60 days from the day of the decision on postponement | | deadline_days_max=60; deadline_from=decision on postponement | Sud može odgoditi...odluke o odgađanju.
+14.5 | o | C | decide on the request for postponement (the request of the preceding paragraph) within 15 days | | deadline_days=15 | | čl. 14 st. 4
+15.1 | d | administrative dispute | is started by an action (tužba)
+15.2 | o | T | file the action within 30 days of the service of the administrative act on the party filing it | | deadline_days=30; deadline_from=service of the act on the party
+15.3 | o | competent public attorney (nadležni pravobranilac) | file the action within the time limit of st. 2 | authorised to file the action; the act was served on the attorney | deadline_days=30; deadline_from=service of the act on the attorney | Rok iz stava 2....upravni akt dostavljen
+15.3 | p | competent public attorney (nadležni pravobranilac) | file the action within 60 days of the service of the act on the party whose right or obligation was decided | the act was not served on the attorney | deadline_days=60; deadline_from=service of the act on the party | a ako mu akt nije dostavljen...odlučeno.
+16.1 | o | T | hand the action to the competent court directly or send it by post | | | Tužba se predaje...poštom.
+16.1 | d | day of handing the action to the post by registered mail | counts as the day of handing it to the competent court | | | Dan predaje tužbe pošti...nadležnom sudu.
+16.2 | d | action handed to another body | counts as filed in time | it reaches the competent court after the time limit; its filing with that body can be ascribed to ignorance or an obvious mistake of the person filing it
+16.3 | d | day of handing the action to the military unit, institution or headquarters | counts as the day of handing it to the competent court | persons serving there or on compulsory military service
+16.4 | d | day of handing the action to the management of the institution where the person is held | counts as the day of handing it to the competent court | persons deprived of liberty
+17.1 | p | P | start an administrative dispute as if the appeal had been rejected | the second-instance body did not decide the appeal against the first-instance decision within 60 days or a shorter time set by a special regulation; nor within a further 15 days on a repeated request | deadline_days=60; further_deadline_days=15
+17.2 | p | P | proceed as in st. 1 | the first-instance body, against whose act no appeal lies, did not decide the party's request within the time set by law
+17.3 | p | P | appeal to the second-instance body | the first-instance body, against whose act an appeal lies, did not decide the request within 60 days or a shorter time set by a special regulation | deadline_days=60 | Ako prvostepeni organ...drugostepenom organu.
+17.3 | p | P | start an administrative dispute against the decision of the second-instance body, and, under the conditions of st. 1, also when that body does not decide | | | Protiv rješenja drugostepenog...ne donese rješenje.
+18.1 | o | T | state in the action the names and addresses or seats of the claimant, the defendant and the interested persons, the number and date of the contested act, the grounds for contesting it, the extent in which its annulment is proposed, and sign it | | | U tužbi se mora navesti...potpis podnosioca.
+18.1 | o | T | file the action and its attachments in the number of copies needed for the court, the defendant and the interested persons | | | Tužba i prilozi...zainteresovana lica.
+18.2 | o | T | attach the final administrative act in the original, a certified transcript or a certified photocopy
+19.1 | x | T | state new facts or propose new evidence in the action | except where they undoubtedly show that the facts are obviously different from those established in the administrative procedure; and the claimant proves that they could not be presented before its end without the claimant's fault
+19.2 | o | P | prove the facts it relies on | | | Svaka stranka dužna je...se poziva.
+19.2 | o | C | decide on the existence of a decisive fact by the rules on the burden of proof | the party offers no evidence for its statements, or the fact cannot be established with certainty from the evidence taken | | Ako stranka ne predoči...teretu dokazivanja.
+20 | p | T | withdraw the action until the court decision is issued | | | Tužilac može odustati...sudske odluke.
+20 | o | C | discontinue the procedure by a decision (rješenje) | the action was withdrawn | | U tom slučaju...obustavlja postupak.
+21.1 | o | C | call on the claimant to remove the defects of the action within a set time and point to the consequences of not complying | the action is incomplete or unintelligible
+21.2 | o | C | reject the action as irregular (odbaciti) by a decision | the claimant does not remove the defects within the set time
+22..1 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | the action is late, premature or filed by an unauthorised person
+22..2 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | the contested act is not an administrative act
+22..3 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | the contested act does not violate a right of the claimant or the claimant's direct personal interest based on law
+22..4 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | an appeal could have been filed against the contested act and was not
+22..5 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | under this Law no administrative dispute can be conducted on the matter
+22..6 | o | C | reject the action (odbaciti) by a decision at every stage of the procedure | a final court decision in an administrative dispute on the same matter already exists
+23.1 | o | A | inform the court as well as the claimant in time and in writing, and send the court the new act | during the court procedure it issues another act changing or setting aside the contested act, or subsequently issues the act in the case of čl. 17 | | Ako nadležni organ...novi upravni akt.
+23.1 | o | C | call on the claimant to state in writing within eight days whether they are satisfied with the subsequent act or maintain the action and to what extent, or extend it to the new act | | deadline_days=8 | Sud će u tom slučaju...i na novi upravni akt.
+23.2 | o | C | issue a decision discontinuing the procedure | the claimant states that they are satisfied with the subsequent act, or makes no statement in time
+23.3 | o | C | continue the procedure against the new act | the claimant states that they are not satisfied with it
+24.1 | o | C | send a copy of the action with attachments for an answer to the defendant and to the interested persons | the action is not rejected under čl. 21 st. 2 or čl. 22
+24.2 | o | C | set the time for the answer to the action in each case, not shorter than eight and not longer than 30 days | | deadline_days_min=8; deadline_days_max=30
+24.3 | o | D | send the court all files relating to the case | within the time of st. 2 | | U roku iz stava 2....odnose na predmet.
+24.3 | p | C | decide the administrative matter without the files | the defendant does not send them in time or states that it cannot; the action contests the act for wrong application of substantive law | | Ako tužena strana u tom roku...materijalnog prava.
+25.1 | c | C | decides administrative disputes by a single judge or in a session of the panel
+25.2 | p | C | decide to hold an oral hearing | the matter is complex, or it finds that this is needed to clarify the matter better | | Zbog složenosti...usmena rasprava.
+25.2 | p | C | hold an oral hearing | a party proposed it in the action or in a timely answer to it | | Sud može održati...rasprava održi.
+26.1 | c | president of the panel (predsjednik vijeća) | conducts the hearing
+26.2 | o | C | keep a record of the hearing with only the essential facts and circumstances and the operative part of the decision | | | O raspravi se vodi...dispozitiv odluke.
+26.2 | o | president of the panel (predsjednik vijeća); recording clerk (zapisničar) | sign the record of the hearing | | | Zapisnik potpisuju...zapisničar.
+26.3 | o | members of the panel; recording clerk (zapisničar) | keep and sign a record of the deliberation and voting | | | O vijećanju...i zapisničar.
+26.3 | o | V | deliberate and vote without the parties present | | | Vijećanje i glasanje vrši...stranaka.
+27.1 | d | absence of a party from the hearing | does not hold up the work of the court | | | Izostanak stranke...rad suda.
+27.1 | o | C | not take the parties' absence as abandoning their claims, and read their submissions | the parties do not come to the hearing | | Zbog izostanka...pročitati.
+27.2 | o | C | consider the dispute without the parties | neither the claimant nor the defendant comes to the hearing
+28.1 | d | reporting judge (izvjestilac, member of the panel) | is the first to speak at the hearing
+28.2 | o | reporting judge (izvjestilac, member of the panel) | present the state of the case and the substance of the dispute without giving an opinion | | | Izvjestilac izlaže...svoje mišljenje.
+28.2 | o | C | then give the floor to the claimant to explain the action, and to the defendant and the interested person to explain their statements | | | Poslije toga...svoje navode.
+29.1 | o | C | decide the dispute, as a rule, on the facts established in the administrative procedure
+29.2 | o | C | annul the contested act, and the first-instance act if it had the same defects, and decide the administrative matter itself (dispute of full jurisdiction) | at the hearing it establishes facts different from those of the administrative procedure and remedies the violations of the rules of administrative procedure
+29.3 | o | C | establish the facts, as a rule, at a hearing or through one member of the panel or another requested court | the case of st. 2 | | U slučaju iz stava 2....zamolbenog suda.
+29.3 | o | requested court (zamolbeni sud) | act on the request and inform the parties that they may attend the hearing for taking evidence | the court establishes the facts through it | | Ako sud činjenično...izvođenje dokaza.
+30.1 | o | C | examine the lawfulness of the contested act within the limits of the claim in the action, without being bound by its grounds
+30.2 | o | C | watch over the nullity of the administrative act ex officio
+31.1 | o | C | decide the dispute by a judgment
+31.2 | o | C | uphold the action or reject it as unfounded by the judgment
+31.3 | o | C | annul the administrative act and decide the administrative matter by the judgment | the action is upheld; the cases of čl. 29 st. 2 and other cases provided by this Law | | Ako se tužba uvažava...ovim zakonom.
+31.3 | d | judgment deciding the administrative matter | replaces the annulled administrative act in everything | | | Takva presuda...upravni akt.
+31.4 | o | C | uphold the action by a judgment and order the competent body to issue the corresponding decision within a time not longer than 30 days from the service of the judgment | the action was filed on the basis of čl. 17; the court finds it justified | deadline_days_max=30; deadline_from=service of the judgment
+31.5 | p | C | decide the administrative matter by a judgment | it annuls the act; the nature of the matter allows it; the results of the procedure give a reliable basis | | Ako sud poništi...upravnu stvar.
+31.5 | d | judgment deciding the administrative matter | replaces the annulled act in everything | | | Takva presuda...poništeni akt.
+32.1 | o | C | issue the decision and make the written copy at the latest within 30 days of the closing of the hearing | a hearing was held | deadline_days=30; deadline_from=closing of the hearing
+32.2 | o | C | inform the parties present of the date on which they must collect the decision | after the hearing is closed | | Nakon zaključenja...preuzeti odluku.
+32.2 | o | C | inform the party in writing of the date for collecting the decision | the party was not at the hearing | | Ako jedna od stranaka...preuzimanje odluke.
+32.3 | o | P; representatives; proxies | collect the decision themselves in the court building | | | Stranke, odnosno...zgradi suda
+32.3 | o | C | serve the decision by post or in another way set by law | they do not collect it at the set time | | a ako to ne učine...određen zakonom.
+33.1 | o | C | include in the judgment or decision the name of the court, the number and date of the contested act, the introduction (judges, recording clerk, parties and their representatives, subject and day), the operative part and the reasoning | | | Presuda, odnosno...i obrazloženje.
+33.1 | o | C | keep the operative part separate from the reasoning | | | Izreka mora...obrazloženja.
+33.1 | o | C | assess in the judgment the legally relevant statements of the action | | | U presudi se...navodi tužbe.
+33.2 | o | president of the panel (predsjednik vijeća) or single judge; recording clerk (zapisničar) | sign the original of the judgment or decision | | | Izvornik presude...zapisničar.
+33.3 | o | C | issue the judgment or decision to the parties in a certified transcript
+34 | x | P | appeal against a decision made in an administrative dispute | except where a special law provides for it
+35.1 | p | P | file a request for extraordinary review of a court decision with the Supreme Court, through the competent court | against a final (pravosnažna) decision of the district court in an administrative dispute
+35.2 | d | request for extraordinary review (zahtjev za vanredno preispitivanje) | is filed for a violation of the law, another regulation or a general act, or for a violation of procedural rules that could have affected the decision of the matter
+36.1 | o | P | hand the request for extraordinary review to the district court against whose decision it is filed, in the way of čl. 16
+36.2 | o | P | file the request for extraordinary review within 30 days of the service of the court decision | | deadline_days=30; deadline_from=service of the court decision
+36.3 | c | competent court (nadležni sud), in a panel of three judges | decides on the request for extraordinary review | | count_judges=3
+37.1 | o | P | name in the request for extraordinary review the court decision, the grounds and the extent of the review proposed
+37.2 | o | C | proceed as čl. 21 provides, with the necessary changes | the request is incomplete or unintelligible
+38.1 | o | C | reject the request for extraordinary review by a decision | the request is inadmissible or late, or was filed by an unauthorised person
+38.2 | o | C | send the request to the opposing party | the request is not rejected | | Ako sud ne odbaci...protivnoj stranci
+38.2 | p | opposing party (protivna stranka) | answer the request within 30 days | | deadline_days=30 | koja može...odgovor na zahtjev.
+38.3 | o | court against whose decision the request is filed | ask the defendant for the files at once | the Supreme Court demands it
+38.4 | o | D | send the files at the latest within 30 days | | deadline_days=30 | Tuženi organ...dostaviti spise
+38.4 | o | court against whose decision the request is filed | forward all files of the case to the Supreme Court within three days of receiving them | | deadline_days=3; deadline_from=receipt of the files | a sud protiv...prijemu spisa.
+39 | c | VS | decides on the request for extraordinary review in a panel of three judges | | count_judges=3 | Vrhovni sud rješava...troje sudija
+39 | o | VS | examine the contested decision only within the limits of the request and of the violations of čl. 35 st. 2 | | | a pobijanu odluku...ovog zakona.
+40.1 | o | VS | reject or uphold the request for extraordinary review by a judgment
+40.2 | p | VS | quash or alter the court decision against which the request was filed | the request is upheld
+40.3 | o | VS | return the case to the district court whose decision was quashed | it quashes the decision
+41.1.1 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the party learns of new facts, or finds or gains the possibility to use new evidence, on which the dispute would have been decided more favourably for it
+41.1.2 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the court decision came from an act that is a criminal offence of a judge or court employee, or from fraud of the party's representative or proxy, its opponent or the opponent's representative or proxy
+41.1.3 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the decision rests on a judgment in a criminal or civil matter later quashed by another final court decision
+41.1.4 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the document on which the decision rests is false or falsified, or a witness, expert witness or party gave false testimony on which the decision rests
+41.1.5 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the party finds or gains the possibility to use an earlier court decision in the same administrative dispute
+41.1.6 | o | C | reopen a procedure ended by a judgment or decision at a party's request | the party or interested person was not given the possibility to take part in the dispute
+41.2 | d | reopening for the circumstances of st. 1 tač. 1 and 5 | is allowed only if the party could not present them in the earlier procedure without its own fault
+42.1 | o | P | file the proposal for reopening within 30 days of learning of the ground | | deadline_days=30; deadline_from=learning of the ground | Prijedlog za ponavljanje...razlog ponavljanja.
+42.1 | p | P | seek the reopening within 30 days of the service of the court decision | the party learned of the ground before the procedure ended but could not use it in its course | deadline_days=30; deadline_from=service of the court decision | Ako je stranka saznala...sudske odluke.
+42.2 | x | P | seek the reopening after five years from the finality of the court decision | except on the grounds of čl. 41 st. 1 tač. 2, 3 and 4 | deadline_years=5; deadline_from=finality of the court decision | Po proteku pet godina...ne može tražiti.
+42.2 | p | P | seek the reopening also after five years | exceptionally; on the grounds of čl. 41 st. 1 tač. 2, 3 and 4 | | Izuzetno, i poslije...ovog zakona.
+43.1 | d | reopening of the procedure | is started by a proposal
+43.2 | c | court that made the decision to which the ground for reopening relates | decides on the proposal for reopening
+44.1 | o | P | file the proposal for reopening with the court competent to decide it
+44.2.1 | o | P | name in the proposal the judgment or decision whose procedure is to be reopened
+44.2.2 | o | P | state in the proposal the legal ground of the reopening and the evidence or circumstances that make it probable
+44.2.3 | o | P | state in the proposal the circumstances showing that it was filed in time and how this is proved
+44.2.4 | o | P | state in the proposal in what direction and to what extent a change of the judgment or decision is proposed
+45.1 | c | S | decides on the proposal for reopening without a hearing
+45.2 | o | C | reject the proposal by a decision | it was filed by an unauthorised person, or is not timely, or the party did not make the legal ground probable
+45.3 | o | C | send the proposal to the opposing party and the interested persons and call on them to answer within 15 days | the proposal is not rejected under st. 2 | deadline_days=15
+46.1 | o | C | decide on the proposal for reopening by a judgment | after the time for the answer has run out
+46.2 | o | C | set aside the earlier court decision in whole or in part | the reopening is allowed
+46.3 | x | C | repeat earlier procedural actions not affected by the grounds for reopening
+46.4 | o | C | decide the main matter too in the judgment allowing the reopening
+47 | d | law governing civil procedure | its corresponding provisions apply with the necessary changes in the reopening procedure | | | | zakon kojim je uređen parnični postupak
+48 | o | C | apply the Law on Civil Procedure to questions this Law does not regulate | | | | Zakon o parničnom postupku
+49.1 | d | costs of administrative disputes | are the expenses made because of the dispute, from its start to its end
+49.2 | o | P | pay in advance the amount needed for the costs of the actions it seeks | by order of the court
+49.3 | d | costs of the procedure | include the fee for the work of attorneys and other persons to whom the Law on Civil Procedure gives a right to a fee | | | | Zakon o parničnom postupku
+49.4 | o | C | decide in the decision ending the procedure who bears the costs and how much they are
+49a.1 | o | P | reimburse the costs of the dispute to the opposing party | it loses the dispute
+49a.2 | p | C | order that each party bears its own costs or that one party reimburses the other a proportionate part | a party succeeds in part; having regard to the success achieved
+49a.3 | d | party that started the dispute because of the silence of the administration | does not pay the costs of the dispute, also when it does not succeed
+50 | d | matter in which the court annulled the contested act, or it and the first-instance act | returns to the state in which it was before the annulled act | | | Kad sud poništi...akt donesen.
+50 | o | A | issue a new administrative act without delay, at the latest within 30 days of the service of the judgment | the nature of the matter requires a new act in place of the annulled one | deadline_days=30; deadline_from=service of the judgment | Ako prema prirodi...dostavljanja presude.
+50 | o | A | follow the legal view of the court and its remarks on the procedure | issuing the new act | | Nadležni organ je pri tome...pogledu postupka.
+51 | o | C | annul the contested act and decide the matter itself by a judgment | after the annulment the competent body issues an act contrary to the legal view of the court or its remarks on the procedure; the claimant files a new action | | Ako nadležni organ...stvar presudom.
+51 | d | judgment deciding the matter | replaces the act of the competent body in everything | | | Takva presuda...nadležnog organa.
+52.1 | p | P | seek by a separate submission that the competent body issue the act | after the annulment the body does not issue a new act within the prescribed time, or an act executing a judgment under čl. 31 st. 4 | | Ako nadležni organ poslije...takvog akta.
+52.1 | p | P | seek the act from the court that issued the judgment | the competent body does not issue it within 15 days of the party's demand | deadline_days=15; deadline_from=demand of the party | Ako nadležni organ ne donese akt ni...donio presudu.
+52.2 | o | C | ask the competent body for information on why it did not issue the act | the request of st. 1 | | Po takvom zahtjevu...nije donio.
+52.2 | o | A | give the information at once, at the latest within seven days | | deadline_days=7 | Nadležni organ je dužan dati...sedam dana.
+52.2 | o | C | issue a decision that replaces the act of the competent body in everything | the body does not give the information, or in the court's assessment it does not justify the failure to execute the court decision | | Ako on to ne učini...akt nadležnog organa.
+52.2 | o | C | send the decision to the authority competent for enforcement and inform the supervising body at the same time | | | Sud će ovo rješenje...vrši nadzor.
+52.2 | o | X | execute the decision without delay | | | Organ nadležan za izvršenje...ovakvo rješenje.
+53 | p | natural person | seek protection of rights and freedoms from the court | a final individual act of a body violated rights or basic freedoms guaranteed by the Constitution of Republika Srpska; no other legal protection is secured | | | Ustav Republike Srpske
+54.1 | c | O | decides on the request of čl. 53 for protecting the freedoms and rights guaranteed by the Constitution | | | | Ustav Republike Srpske
+54.2 | d | provisions of this Law on the administrative dispute | apply with the necessary changes to filing and deciding the request for protection
+54.3 | o | C | decide on the request by a decision (rješenje)
+55 | d | protection of freedoms and rights guaranteed by the Constitution | is secured also when they are violated by an action of an official of a republic or local body, or of a responsible person of a legal person exercising public powers, that directly prevents or limits their exercise by a certain individual contrary to the Constitution | | | | Ustav Republike Srpske
+56.1 | o | natural person whose right and freedom were violated by the action | file the request with the competent district court | | | | čl. 55
+56.2 | o | natural person whose right and freedom were violated by the action | state in the request the action, its place and time, the body or legal person, the data on the official or responsible person, the evidence, and the demand that the obstacle or limitation be removed
+57.1 | p | person against whom the unlawful action is taken | file the request for protection as long as the action lasts
+57.2 | p | spouse, parent, adoptive parent, adopted child or relative in the direct line | file the request for protection | the person against whom the action is taken is not able to file it
+58 | c | O | decides on the request for protection from an unlawful action in a panel of three judges | | count_judges=3
+59 | o | C | proceed on the request urgently, in a way that secures effective protection of citizens' rights and interests while respecting the basic principles of the procedure
+60.1 | o | C | send the request for an answer to the body or legal person that took the action, without delay and at the latest within 30 days | | deadline_days=30 | | čl. 55
+60.2 | p | C | decide on the request at once without first sending it for an answer | the data in the request give a reliable basis; according to the circumstances
+61.1 | o | C | forbid by a decision the further performance of the unlawful action | it finds the request founded | | Kad sud nađe...nezakonite radnje.
+61.1 | o | C | reject the request by a decision | it does not find the request founded | | U protivnom...rješenjem.
+61.2 | o | C | set in the decision the measures to restore the lawful state, the time for execution and the legal sanctions for not executing it
+61.3 | o | body or legal person whose official or responsible person took the unlawful action | execute the decision of the court within the time it sets
+62 | x | P | appeal against the decision on the request for protection | | | Protiv rješenja...izjaviti žalba | čl. 61 st. 1
+62 | p | P | file a request for extraordinary review of the court decision with the Supreme Court within eight days of the service of the decision | | deadline_days=8; deadline_from=service of the decision on the party | ali se može...rješenja stranci. | čl. 61 st. 1
+63 | o | court that issued the decision | take at once what is needed to secure its execution, according to the circumstances of the case | | | Radi osiguranja...izvršenja rješenja,
+63 | p | court that issued the decision | inform the Government of Republika Srpska, or in a city or municipality the mayor, of the decision, depending on whose body is concerned | | | a može o rješenju...u pitanju
+63 | o | Government of Republika Srpska; mayor (gradonačelnik, načelnik) | take the measures needed to restore the lawful state in the way set in the court's decision | | | koji su dužni...rješenju suda.
+64.1 | o | C | execute the decision directly or through another court or body | it is not executed within the set time; at the party's request
+64.2 | d | execution of the decision | is carried out at the expense of the body, company or other legal person, or of the official or responsible person who took the unlawful action | according to the circumstances of the case
+64.3 | p | C | ask the competent body or legal person to remove the official or responsible person from duty | in order to execute the decision
+65.1 | x | L | not issue a decision on the party's request within the prescribed time | | fine_min_km=1500; fine_max_km=5000 | 1. ako po zahtjevu
+65.1 | x | L | not send the court all files relating to the case | | fine_min_km=1500; fine_max_km=5000 | 2. ako ne dostavi
+65.1 | x | L | not issue a decision under the judgment | | fine_min_km=1500; fine_max_km=5000 | 3. ako ne donese
+65.1 | x | L | (text: "if the court does not send all files of the case at its request") | the cited čl. 37 has no st. 3; the duty to send files is in čl. 38 | fine_min_km=1500; fine_max_km=5000 | 4. ako sud
+65.1 | x | L | not issue the new administrative act in time, or issue it contrary to the legal view or the remarks of the court | | fine_min_km=1500; fine_max_km=5000 | 5. ako ne donese
+65.1 | x | L | not issue the new act within the prescribed time after the annulment, or issue it contrary to the court's remarks on the facts | | fine_min_km=1500; fine_max_km=5000 | 6. ako ne donese
+65.1 | x | L | not execute the decision of čl. 60 st. 1 and 2 (as cited; the decision is in čl. 61) | | fine_min_km=1500; fine_max_km=5000 | 7. ako ne izvrši
+65.1 | x | L | not execute the decision (čl. 63 as cited) | | fine_min_km=1500; fine_max_km=5000 | 8. za neizvršenja
+65.2 | x | responsible person in a company, institution or other legal person exercising public powers | commit the misdemeanours of st. 1 | | fine_min_km=200; fine_max_km=800
+65.3 | x | responsible person in an administrative body, republic administrative organisation or bodies of a unit of local self-government | commit the misdemeanour of st. 1 | | fine_min_km=200; fine_max_km=800
+65.4 | o | C | inform the republic administrative inspection of the misdemeanour so that misdemeanour proceedings are started | | | O prekršaju...prekršajnog postupka.
+65.4 | o | republic administrative inspection (Republička upravna inspekcija) | inform the court of the measures taken within 60 days of the notice | | deadline_days=60; deadline_from=notice of the court | Republička upravna...preuzetim mjerama.
+66 | d | responsible person in a republic or local body | is the head of the body or organisation and the civil servant charged with directly performing the task
+67.1 | d | actions pending before the Supreme Court when this Law enters into force | are continued before that court under the Law on Courts and Judicial Service | filed before the entry into force; not finished | | | Zakon o sudovima i sudskoj službi (13/00, 15/00, 16/00, 70/01, 77/02, 85/03)
+67.2 | d | further procedure after the Supreme Court upholds the action and annuls the contested act | is conducted under this Law before the competent district court | after the entry into force of this Law
+68.1 | d | procedures on extraordinary legal remedies filed before the entry into force and not finished | are continued before the Supreme Court under the Law on Courts and Judicial Service | | | | Zakon o sudovima i sudskoj službi (13/00, 15/00, 16/00, 70/01, 77/02, 85/03)
+68.2 | d | further procedure after a court decision is quashed | is conducted under this Law before the competent district court | after the entry into force of this Law
+69.1 | d | Zakon o upravnim sporovima (12/94) | ceases to be in force on the day this Law enters into force | | | | Zakon o upravnim sporovima (Službeni glasnik Republike Srpske 12/94)
+69.2 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske
+@ brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine
+1 | d | LAW | in administrative disputes the courts decide on the lawfulness of acts by which departments of the Brčko District, or companies, institutions and other legal persons with public powers, decide on rights and obligations of citizens and legal persons in individual administrative matters
+2.1 | p | citizen or legal person | start an administrative dispute | they consider that an administrative act violated a right or a direct personal interest based on law
+2.2 | p | business unit of a company, settlement, group of persons and the like without legal personality | start an administrative dispute | they can hold the rights and obligations decided on in the administrative procedure
+2.3 | p | OMB | start an administrative dispute, and intervene in a pending procedure in line with the law | in performing the duties of the office the Ombudsman finds that an administrative act violated human dignity, rights and freedoms of citizens guaranteed by the Constitution of BiH | | | Ustav Bosne i Hercegovine
+3 | d | judgments of the courts in administrative disputes | are binding, and decisions of the Appellate Court of the District also final, in line with this Law
+4 | d | body (organ) | means the departments (odjeli) and legal and other persons with public powers of čl. 1
+5.1 | c | B | decides administrative disputes
+5.2 | c | S | decides administrative disputes
+6.1 | d | administrative dispute | can be conducted only against an administrative act
+6.2 | d | administrative act | is an act by which a body of čl. 4 decides on a right or obligation of a citizen or legal person in an administrative matter
+7.1 | p | P | start an administrative dispute against an administrative act issued in the second instance
+7.2 | p | P | start an administrative dispute against a first-instance administrative act | the law allows no appeal against it in the administrative procedure
+8 | p | P | start an administrative dispute | the competent body did not issue the corresponding administrative act on the party's request or appeal; under the conditions of čl. 19
+9.1 | x | any person | conduct an administrative dispute against acts issued in matters in which judicial protection is secured outside the administrative dispute | | | 1. protiv akata
+9.1 | x | any person | conduct an administrative dispute against acts issued in matters in which an administrative dispute cannot be conducted by an express provision of law | except in the case of st. 2 | | 2. protiv akata | čl. 9 st. 2
+9.1 | x | any person | conduct an administrative dispute in matters which the Assembly of the District decides directly on the basis of its powers under the Statute | | | 3. u stvarima
+9.2 | p | any person | conduct an administrative dispute in the matters of st. 1 tač. 2 | the competent body exceeded the limits of its competence in issuing the act
+10 | p | T | contest an administrative act | the law, a regulation based on law or a general act was not applied in it, or not correctly | | 1. u aktu
+10 | p | T | contest an administrative act | the act was issued by a body without competence | | 2. je akt
+10 | p | T | contest an administrative act | the rules of procedure were not followed in the procedure before the act, in particular the facts were not fully and correctly established or a wrong conclusion on the facts was drawn from them | | 3. se u upravnom
+10 | p | T | contest an administrative act | the competent body, deciding at its discretion, exceeded the limits of its powers and acted contrary to the aim for which the power was given | | 4. je nadležni
+11 | p | T | claim in the administrative dispute the return of things taken and damages for harm caused by the execution of the contested act
+12 | d | T | can be a citizen, a legal person and the other persons of čl. 2, under its conditions
+13.1 | p | social organisation or association of citizens | file an action and conduct the administrative dispute in the name of its member | an administrative act violated a right or interest of the member which the organisation has the task to protect under its rules (statute); written consent of the member
+13.2 | p | social organisation or association of citizens | join a pending dispute on the member's side as an intervener, take all actions and use all legal remedies for the member | at every stage of the procedure; not contrary to the statements and actions of the member
+14 | d | I | a third person to whom the annulment of the contested act would be directly detrimental has the position of a party in the dispute
+15 | d | D | is the competent body whose administrative act is contested
+16.1 | d | action (tužba) | as a rule does not prevent the execution of the administrative act against which it is filed | unless the law provides otherwise
+16.2 | o | C | order the postponement of the execution of the act until the final decision | at the claimant's reasoned request; execution would cause the claimant damage hard to repair; the postponement is not against the public interest; it would not cause the opposing party damage hard to repair | | Po obrazloženom...protivnoj stranci.
+16.2 | p | C | postpone the execution of the contested act until the final court decision for other reasons too | the public interest allows it | | Sud može i iz drugih...interes dozvoljava.
+16.3 | o | C | decide on the claimant's request for postponement within 24 hours of its filing | | deadline_hours=24; deadline_from=filing of the request | Sud će o zahtjevu...podnošenja zahtjeva.
+16.3 | d | appeal against the court's decision on postponement | does not postpone its execution | | | Žalba izjavljena...njegovo izvršenje.
+17.1 | d | administrative dispute | is started by an action (tužba)
+17.2 | o | T | file the action within 30 days of the service of the administrative act on the party filing it | | deadline_days=30; deadline_from=service of the act on the party
+17.3 | o | OMB | file the action within the time limit of st. 2 | authorised to file the action; the act was served on the Ombudsman | deadline_days=30; deadline_from=service of the act on the Ombudsman | Rok iz stava 2...upravni akt dostavljen
+17.3 | p | OMB | file the action within 60 days of the service of the act on the party whose dignity, rights and freedoms it violated | the act was not served on the Ombudsman | deadline_days=60; deadline_from=service of the act on the party | a ako mu akt nije...Ustavom BiH.
+18.1 | o | T | hand the action to the Basic Court directly or send it by registered post
+18.2 | p | T | declare the action on the record at the Basic Court | | | Tužba se može izjaviti...Osnovnog suda.
+18.2 | d | day of handing the action to the post by registered mail, or of declaring it on the record | counts as the day of handing it to the competent court | | | Dan predaje tužbe...nadležnom sudu.
+18.3 | d | action handed to another body | counts as filed in time | it reaches the court after the time limit of čl. 17 st. 2; its filing with that body can be ascribed to ignorance or an obvious mistake of the person filing it | | | čl. 17 st. 2
+18.4 | d | day of handing the action to the management of the institution where the person is held | counts as the day of handing it to the court | persons deprived of liberty
+19.1 | p | P | start an administrative dispute as if the appeal had been rejected | the Appeals Commission did not decide the appeal against the first-instance decision within 30 days or a shorter time set by a special regulation; nor within a further seven days on the party's written request | deadline_days=30; further_deadline_days=7
+19.2 | p | P | proceed as in st. 1 | the first-instance body, against whose act the law allows no appeal, did not decide the party's request
+20.1 | o | T | state in the action the claimant's name and residence or seat, the number and date of the contested act, a short account of the grounds, the direction and extent in which annulment is proposed, and sign it | | | U tužbi se mora navesti...potpis podnosioca.
+20.1 | o | T | attach the administrative act in the original, a transcript or a photocopy | | | Uz tužbu se mora...fotokopiji.
+20.2 | o | T | make a definite claim as to the things or the amount of the damage | the action seeks the return of things or damages
+20.3 | o | T | file one copy of the action and attachments for the defendant and for each interested person
+21 | p | T | withdraw the action until the court decision is issued, by a written submission or a statement on the record | | | Tužilac može odustati...kod suda
+21 | o | C | discontinue the procedure by a decision (rješenje) | the action was withdrawn | | u kom slučaju...obustavlja postupak.
+22.1 | o | S | call on the claimant to remove the defects of the action within a set time and point to the consequences of not complying | the action is incomplete or unintelligible
+22.2 | o | C | reject the action as irregular (odbaciti) by a decision | the claimant does not remove the defects within the set time; the defects prevent the work of the court; the court does not find the contested act null by law
+23.1 | o | C | reject the action (odbaciti) by a decision | the action is late or premature, or was filed by an unauthorised person | | 1. da je
+23.1 | o | C | reject the action (odbaciti) by a decision | the contested act is not an administrative act | | 2. da akt
+23.1 | o | C | reject the action (odbaciti) by a decision | it is obvious that the contested act does not touch a right of the claimant or the claimant's direct personal interest based on law | | 3. da je
+23.1 | o | C | reject the action (odbaciti) by a decision | an appeal could have been filed against the act and was not filed in time or at all | | 4. da se
+23.1 | o | C | reject the action (odbaciti) by a decision | by an express provision of this Law no administrative dispute can be conducted on the matter | | 5. da je
+23.1 | o | C | reject the action (odbaciti) by a decision | a final court decision in an administrative dispute on the same matter already exists | | 6. da već
+23.2 | o | C | reject the action for the reasons of st. 1 at every stage of the procedure
+24 | p | C | annul the administrative act by a judgment without sending the action for an answer | the action is not rejected under čl. 23; the act has such essential defects that its lawfulness cannot be assessed
+25.1 | o | A | inform the court as well as the claimant at the same time in writing, and send the court the new act | during the court procedure it issues an act changing or setting aside the contested act, or subsequently issues the act in the case of čl. 19 | | Ako nadležni organ...novi upravni akt.
+25.1 | o | C | call on the claimant to state in writing within 15 days whether they are satisfied with the subsequent act or maintain the action and to what extent, or extend it to the new act, and warn of the consequences of missing the time | | deadline_days=15 | Sud će u tom slučaju...ovog roka.
+25.2 | o | C | issue a decision discontinuing the procedure | the claimant states that they are satisfied with the subsequent act, or makes no statement in time
+25.3 | o | C | continue the procedure | the claimant states that they are not satisfied with the new act
+26.1 | o | C | send one copy of the action with attachments for an answer to the body whose act is contested and to the interested persons | the action is not rejected under čl. 22 st. 2 or čl. 23, nor the act annulled under čl. 24
+26.2 | o | A | send the court all documents on the subject of the dispute with the answer to the action within 8 days of receiving the action | | deadline_days=8; deadline_from=receipt of the action
+27.1 | o | C | decide administrative disputes without the parties and the public present | | | O upravnim sporovima...i javnosti.
+27.1 | p | C | decide to hold an oral hearing | the matter is complex, or it finds that this is needed to clarify the matter better | | Zbog složenosti...tekstu: rasprava).
+27.2 | p | P | propose that a hearing be held | for the reasons stated (the text cites "stav 2"; they are in st. 1) | | | čl. 27 st. 1
+27.3 | o | C | always hold a main hearing | the action is one of čl. 20 st. 2 (return of things or damages)
+28 | o | S | set the day of the hearing and summon the parties and interested persons | the judge decides to hold a hearing
+29.1 | o | C | decide the dispute, as a rule, on the facts established in the administrative procedure
+29.2 | o | C | annul the contested act and the first-instance act by a judgment and return the matter for a new decision | the dispute cannot be decided on the facts of the administrative procedure because the files contradict each other, the facts are incomplete in essential points or a wrong conclusion was drawn from them, or rules of procedure that would affect the decision were not observed | | Ako sud nađe...ponovno rješavanje.
+29.2 | d | annulment | covers the first-instance act if the failures were made in the first-instance procedure, and the contested act if they were made in the second-instance procedure | | | Prvostepeni upravni akt se poništava...drugostepenom upravnom postupku.
+29.2 | o | A | proceed as the judgment determines and issue a new administrative act | | | U ovim slučajevima...novi upravni akt.
+29.3 | o | C | establish the facts itself and decide the administrative matter on them by a judgment or decision | annulment under st. 2 and a new procedure would cause the claimant damage hard to repair; or public documents or other evidence in the files show that the facts are obviously different; or an act was already annulled once in the same dispute, in particular if the body did not fully comply with the judgment
+29.4 | o | C | establish the facts at a hearing | the case of st. 3
+30.1 | o | C | examine the lawfulness of the contested act within the limits of the claim in the action, without being bound by its grounds
+30.2 | o | C | watch over the nullity of the administrative act ex officio
+30.3 | o | C | annul the contested act, and the first-instance act if it has the grounds of nullity too | it finds that the contested act is null
+31.1 | o | C | decide the dispute by a judgment
+31.2 | o | C | uphold the action or reject it as unfounded by the judgment | | | Presudom se tužba...neosnovana.
+31.2 | o | C | annul the contested act | the action is upheld | | Ako se tužba...upravni akt.
+31.3 | o | C | annul the act by the judgment and return the case to the competent body for a new decision | the cases of čl. 29 st. 2 and other cases provided by this Law
+31.4 | o | C | annul the act by the judgment and decide the administrative matter | the cases of čl. 29 st. 3 and other cases provided by this Law | | Presudom se upravni...ovim Zakonom.
+31.4 | d | judgment deciding the administrative matter | replaces the annulled administrative act in everything | | | Takva presuda...upravni akt.
+31.4 | o | C | decide by the same judgment on the claim for the return of things or damages | the data of the procedure give a reliable basis | | Ovom presudom...pouzdan osnov.
+31.4 | o | C | refer the claimant to a civil action with that claim | the data give no reliable basis | | U protivnom...u parnici.
+31.5 | o | C | uphold the action by a judgment and determine in what sense the competent body is to decide, or decide the administrative matter itself by a judgment | the action was filed on the basis of čl. 19; the court finds it justified
+31.6 | o | C | issue a decision (rješenje) | the cases not decided by a judgment
+32 | d | Zakon o parničnom postupku | its provisions apply with the necessary changes to the procedure on legal remedies and other procedural questions this Law does not regulate | except its provisions on review (revizija) | | | Zakon o parničnom postupku
+33 | d | matter in which the court annulled the contested act | returns to the state in which it was before the annulled act | | | Kad sud poništi
+33 | o | A | issue a new administrative act without delay, at the latest within 15 days of the service of the judgment | the nature of the matter requires a new act in place of the annulled one | deadline_days=15; deadline_from=service of the judgment | Ako prema prirodi
+33 | o | A | follow the legal view of the court and its remarks on the procedure | issuing the new act | | Nadležni organ je pri
+34 | o | C | annul the contested act and decide the matter itself by a judgment | after the annulment the competent body issues an act contrary to the legal view of the court or its remarks on the procedure; the claimant files a new action | | Ako nadležni organ...stvar presudom.
+34 | d | judgment deciding the matter | replaces the act of the competent body in everything | | | Takva presuda...nadležnog organa.
+35.1 | p | P | seek by a separate submission that the competent body issue the act | after the annulment the body does not issue a new act within the time of čl. 33, or on the basis of čl. 31 st. 5 | | Ako nadležni organ poslije...takvog akta.
+35.1 | p | P | seek the act from the court | the competent body does not issue it within seven days of the party's demand | deadline_days=7; deadline_from=demand of the party | Ako nadležni organ ne donese upravni akt ni...od suda.
+35.2 | o | C | ask the competent body for the case file and information on why it did not issue the act | the party's request of st. 1 | | Po zahtjevu stranke...nije donio.
+35.2 | o | A | send the file and give the information at once, at the latest within eight days | | deadline_days=8 | Nadležni organ je dužan...osam dana.
+35.2 | o | C | issue a decision that replaces the act of the competent body in everything | the body does not comply, or in the court's assessment the information does not justify the failure to execute the judgment | | Ako on to ne učini...akt nadležnog organa.
+35.2 | o | C | send the decision to the authority competent for enforcement | | | Sud će ovo rješenje...za izvršenje
+35.2 | o | X | execute the court's decision without delay | | | koji je dužan bez odlaganja...rješenje suda.
+35.3 | d | responsible person in the competent body who does not comply with čl. 33, 34 and 35 | commits a serious breach of duty | | | | čl. 34; čl. 35
+35.4 | o | C | propose the disciplinary procedure ex officio
+36.1 | o | C | inform the mayor in writing of the conduct of the competent body under čl. 34 and 35, so that the mayor takes measures within the powers of the office | | | O ponašanju...odluci suda. | čl. 35
+36.2 | o | GM | secure the execution of every court decision in an administrative dispute | where needed; on the proposal of the court or the request of the party
+37 | d | reopening of the administrative procedure on an act issued in execution of a judgment | can be allowed if the ground for it arose in relation to the act issued by that body | a judgment annulled the contested act; the body issued a new act in executing it; the party asks that body for the reopening
+38 | p | citizen | seek protection of rights and freedoms from the court | a final individual act of the competent body violated rights or basic freedoms guaranteed by the Constitution of BiH and the Statute of the District; no other judicial protection is secured | | | Ustav Bosne i Hercegovine; Statut Brčko Distrikta BiH
+39.1 | c | B | decides on requests for protecting the freedoms and rights of citizens
+39.2 | d | provisions of this Law on the administrative dispute | apply to filing and deciding the request for protection (text: "slobodnom primjenom", free application)
+39.3 | o | C | decide on the requests by a decision (rješenje)
+40 | d | protection of freedoms and rights guaranteed by the Constitution and the Statute | is secured also when they are violated by an action of an official in a department, or of a responsible person of a legal person with public powers, that directly prevents or limits their exercise by a certain individual contrary to law | | | | Ustav Bosne i Hercegovine; Statut Brčko Distrikta BiH
+41.1 | c | B | decides on requests for protection from an unlawful action
+41.2 | o | person seeking protection | state in the request the action, its place and time, the data on the official or responsible person, the evidence, and the demand that the obstacle or limitation be removed
+42.1 | p | person against whom the unlawful action is taken | file the request for protection as long as the action lasts
+42.2 | p | spouse, child, parent or other close relative | file the request for protection | the person against whom the action is taken is not able to file it
+43 | o | C | proceed on the request urgently and decide as soon as possible, at the latest within 15 days of receiving it, while keeping the basic principles of the procedure | | deadline_days=15; deadline_from=receipt of the request
+44.1 | o | C | send the request for an answer without delay to the department or legal person that took the action | | | Sud će bez odlaganja...ovog Zakona.
+44.1 | o | department or legal person that took the action | answer the request within the time the court sets | | | Odgovor na zahtjev
+44.2 | p | C | decide on the request at once without first sending it for an answer | the data in the request give a reliable basis; according to the circumstances
+45.1 | o | C | forbid by a decision the further performance of the unlawful action | it finds the request founded | | Kad sud nađe...nezakonite radnje.
+45.1 | o | C | reject the request by a decision | it does not find the request founded | | U protivnom...rješenjem.
+45.2 | o | C | set in the decision the measures to restore the lawful state, the time for execution and the legal sanctions for not executing it
+45.3 | o | department or legal person whose official or responsible person took the unlawful action | execute the decision of the court
+46.1 | p | P | appeal to the Appellate Court against the decision of čl. 45 within three days of its service on the party | | deadline_days=3; deadline_from=service of the decision on the party
+46.2 | d | appeal | does not postpone the execution of the decision | | | Žalba ne odlaže izvršenje rješenja
+46.2 | p | AC | postpone the execution at the party's request | according to the circumstances it finds this necessary | | Apelacion sud...potrebno.
+46.3 | d | decision of the Appellate Court on the request of čl. 42 or the appeal of st. 1 | is final and binding
+47 | o | court that issued the decision | take at once the actions needed to secure its execution, according to the circumstances, and inform the mayor of the decision | | | Radi osiguranja...donesenom rješenju.
+47 | o | GM | take the measures needed to restore the lawful state in the way set in the court's decision | | | Gradonačelnik je dužan...rješenju suda.
+48.1 | o | C | execute the decision directly or through another body | it is not executed within the set time; at the party's request
+48.2 | d | execution of the decision | is carried out at the expense of the department, the legal person with public powers, or the official or responsible person who took the unlawful action | according to the circumstances of the case
+48.3 | p | C | ask the mayor to remove the official or responsible person from duty | in order to execute the decision | | Radi izvršenja...odgovornog lica
+48.3 | p | C | fine the official or responsible person 500 to 2,000 KM | the person does not execute the decision within the set time | fine_min_km=500; fine_max_km=2000 | i može protiv...2000 KM.
+49.1 | x | IP | not send the court all files relating to the case | | fine_min_km=5000; fine_max_km=25000 | 1. ako ne
+49.1 | x | IP | not proceed as the judgment determines, not issue a new act, or not act on the court's demand | | fine_min_km=5000; fine_max_km=25000 | 2. ako ne
+49.1 | x | IP | not issue the new act in time, or issue it contrary to the legal view or the remarks of the court | | fine_min_km=5000; fine_max_km=25000 | 3. ako ne
+49.1 | x | IP | not issue the act in time or on the party's separate submission, not send the court the files and the information, or not execute the court's decision | | fine_min_km=5000; fine_max_km=25000 | 4. ako ne
+49.1 | x | IP | not answer in time at the court's demand, or not comply with the court's decision | | fine_min_km=5000; fine_max_km=25000 | 5. ako na
+49.2 | x | responsible person in an institution with public powers; responsible person in a department (Odjel) | commit the misdemeanours of st. 1 | | fine_min_km=500; fine_max_km=2000
+50 | d | responsible person in an institution with public powers and in a department | is its head, and the employee charged with directly performing a task who did not perform it or acted contrary to the duty given
+51 | d | procedures on actions and extraordinary legal remedies filed before the entry into force and not finished | are conducted under this Law
+52.1 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Brčko Distrikta BiH and applies from 1 April 2001
+52.2 | d | laws on the administrative dispute applied in Republika Srpska and in the Federation of BiH | cease to apply on the day this Law begins to apply | | | | Zakon o upravnom sporu (Republika Srpska); Zakon o upravnom sporu (Federacija BiH)

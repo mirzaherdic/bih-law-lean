@@ -328,3 +328,20 @@ Amendments: the issues 2012 to 29/26 and the yearly registers 2007–2025 name n
 8/22 and 5/25 still cite '4/06'. **Not checked:** the rest of 2006 after 4/06 except 10/06 (scans, no register).
 
 The archive had not been founded by 2022 (strategy in 8/22); until it is, čl. 55 leaves the FBiH law 45/02 in application.
+
+## Zeničko-dobojski kanton: Constitution (MH-2312)
+
+Recipe: `scripts/corpus/zdk_bpk_constitutions.py zdk` (URLs, readings and notes in `zdk_bpk_constitutions_notes.py`). Edits: `scripts/corpus/amendments/`; the amendments
+as read on the gazette's page images: `scripts/corpus/transcribed/canton-zenicko-dobojski-amandmani-na-ustav-1-96-10-04.txt`.
+
+| Text | Gazette | Read where |
+|---|---|---|
+| Constitution of 20. 9. 1995 | Službene novine Federacije BiH 7/96 | the Assembly's site only (`zdk.ba/skupstina-zdk-osnovni-akti/ustav-kantona/98-…`); the issue is behind the publisher's subscription |
+| Amendments I–V | 1/96 (16. 12. 1996) | gazette, fileId 6855 |
+| Amendment VI | 10/00 (9. 6. 2000) | gazette, fileId 6929 |
+| Amendments VII–LII | 8/04 (14. 7. 2004; in force 29. 6. 2004) | gazette, fileId 7008 |
+| Amendments LIII–LXI | 10/04 (12. 8. 2004; in force 20. 8. 2004) | gazette, fileId 7012 |
+| Corrigendum to Amendment XXX | 10/04 | the Assembly's site only (`…/114-ispravka`) |
+
+Amendment check (2026-12-26): the issue of 15. 12. 2026 cites the same issues; the registers of 2007–2012 and 2015–2025 list no other. **Not checked:** 2005, 2006, 2013, 2014.
+A draft Amendment LXII (2017) is on the site; no register lists its adoption. The site refuses some requests: retry one at a time.
