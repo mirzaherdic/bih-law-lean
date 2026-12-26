@@ -1,0 +1,129 @@
+{
+ "issue": "MH-1740",
+ "kind": "sweep",
+ "title": "Certify issue with one lead of MH-1394: the election of the council of a city of several municipalities in Unsko-sanski kanton (USK Zakon o lokalnoj samoupravi čl. 18 st. 1) against the FBiH Constitution čl. VI.A st. 4 and the Izborni zakon BiH čl. 13.10 st. 1",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona",
+   "fingerprint": "82d5c663561b892fdeee633b14ea10597c23f9583f6f205966f4d23285b41bbc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "By reading. Čl. 18 st. 1 has the voters elect the city council, the Izborni zakon the municipal councils: BIH-3087. The Constitution čl. VI.A st. 4 fixes an equal number of councillors from each municipality, leaves the procedure to the statute and does not say who elects: no collision. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394.",
+    "evidence": [
+     "documentation/leads/mh-1394-municipal-mayors.md"
+    ],
+    "findings": [
+     "BIH-3087"
+    ],
+    "related": [
+     "BIH-2297"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "Within the USK law one provision says who elects the council and one who elects the mayor; no two rules sort one case. The comparison with the other acts was made by reading (semantic). Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "No amounts or limits sort cases in these provisions; the four years of čl. 18 st. 3 agree with the Izborni zakon čl. 13.11. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "By reading: no joined conditions that can never hold together. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "By reading: no step is asked for that cannot be taken when it is due. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the USK law's definitions, as the tool finds them (4)"
+    ],
+    "note": "definitions.py: 4 definitions, no pair of one term in one scope; its one circle (čl. 65) is a heading read as a term, as MH-1380 found.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "By reading: the USK law says who elects the council and the mayor of every municipality and city. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "The USK law is in force since 28. 5. 2011; čl. 13.10 of the Izborni zakon stands in the consolidated text of May 2024. Neither is replaced or postponed. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK Zakon o lokalnoj samoupravi čl. 8, 16–18, 24–26",
+     "Izborni zakon BiH čl. 13.1, 13.7, 13.10, 13.11",
+     "Ustav Federacije BiH čl. VI.A"
+    ],
+    "note": "No duties on parts of one whole in the USK provisions. Only the provisions named were read for this; the rest of the act was searched in MH-1380 and MH-1394."
+   }
+  ]
+ }
+}

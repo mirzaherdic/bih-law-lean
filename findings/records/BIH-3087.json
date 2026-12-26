@@ -1,0 +1,44 @@
+{
+  "id": "BIH-3087",
+  "title": "Election of the council of a city formed of several municipalities in Unsko-sanski kanton: by the voters in direct elections (USK Zakon o lokalnoj samoupravi čl. 18 st. 1) vs by the councils of those municipalities (Izborni zakon BiH čl. 13.10 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Članove vijeća biraju demokratskim putem birači na neposrednim i tajnim izborima na cijelom području općine/grada na način utvrđen zakonom."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+      "article": "čl. 17",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+      "quote": "Predstavnički organ jedinice lokalne samouprave je općinsko vijeće u općini, a gradsko vijeće u gradu (u daljnjem tekstu: vijeće)."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.10 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Članove gradskog vijeća, odnosno skupštine grada biraju općinska vijeća, odnosno skupštine općina koje sačinjavaju taj grad."
+    }
+  ],
+  "explanation": "A lead of MH-1394 (documentation/leads/mh-1394-municipal-mayors.md), found and proved in MH-1740 (BihLaw.Findings.Bih3087.conflict). Witness: two municipalities of the canton unite in a city under USK čl. 8 st. 2 ('na osnovu sporazuma o udruživanju dviju ili više općina') and its council is to be elected. The cantonal law has the voters of the whole city elect the councillors directly; the state law has the councils of the municipalities that make up the city elect them. The same councillors have one election. The same city as in BIH-2297 (its mayor). Against the FBiH Constitution čl. VI.A st. 4 nothing collides: it fixes an equal number of councillors from each municipality, leaves the electoral procedure to the city's statute, which must agree with cantonal legislation, and does not say who elects. Priority: a state and a cantonal act, so neither the later nor the special rule settles the pair; the state act prevails as the higher one. Doubts: (1) 'na način utvrđen zakonom' could be read as leaving the electors too to the Izborni zakon, and the cantonal norm would then yield (settled_if_manner_covers_electors); but the same sentence names the electors, and the words leave to the law only the manner; (2) a city that one municipality became (USK čl. 8 st. 2, second case) is not made up of 'općine' and is outside the conflict (no_collision_single_municipality); (3) no city of several municipalities is known in the canton: the case is one the cantonal law provides for, hence the low severity. The seats of national minorities (Izborni zakon čl. 13.14) are left out. Text of the state law: technical consolidated text of May 2024 (corpus meta.json).",
+  "status": "candidate",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3087",
+    "theorem": "BihLaw.Findings.Bih3087.conflict"
+  },
+  "found_in": "MH-1740",
+  "found_at": "2026-12-25"
+}

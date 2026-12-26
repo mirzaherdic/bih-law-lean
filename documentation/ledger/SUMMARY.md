@@ -14,7 +14,7 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 18 | 35 | 132 | 265 | 0 | 0 | 0 | 371 | 450 |
 | finite_case | 13 | 35 | 180 | 195 | 10 | 57 | 309 | 22 | 423 |
-| threshold_grid | 24 | 35 | 196 | 188 | 43 | 126 | 203 | 6 | 443 |
+| threshold_grid | 24 | 35 | 196 | 188 | 43 | 125 | 204 | 6 | 443 |
 | dead_rule | 19 | 35 | 66 | 290 | 0 | 0 | 11 | 400 | 410 |
 | impossible_duty | 19 | 35 | 66 | 299 | 0 | 0 | 12 | 390 | 419 |
 | definition_defect | 17 | 0 | 93 | 87 | 0 | 0 | 81 | 543 | 197 |
@@ -36,7 +36,7 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 21 | 37 | 175 |
-| other | 76 | 120 | 650 | 816 | 14 | 153 | 833 | 1368 | 1662 |
+| other | 76 | 120 | 650 | 816 | 14 | 152 | 834 | 1368 | 1662 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -55,7 +55,7 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 | canton-sarajevo | 0 | 40 | 29 | 65 | 2 | 20 | 63 | 91 | 134 |
 | canton-srednjobosanski | 3 | 8 | 33 | 79 | 3 | 10 | 71 | 103 | 123 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
-| canton-unsko-sanski | 0 | 8 | 31 | 158 | 1 | 11 | 52 | 39 | 197 |
+| canton-unsko-sanski | 0 | 8 | 31 | 158 | 1 | 10 | 53 | 39 | 197 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 93 | 2 | 28 | 102 | 147 | 161 |
 | canton-zenicko-dobojski | 3 | 8 | 35 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 112 | 327 | 553 | 11 | 82 | 365 | 642 | 1050 |
@@ -262,7 +262,7 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 | `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-unsko-sanski/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
-| `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -958,6 +958,7 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 - `documentation/screening/mh-1735.json (MH-1735)`
 - `documentation/screening/mh-1737.json (MH-1737)`
 - `documentation/screening/mh-1739.json (MH-1739)`
+- `documentation/screening/mh-1740.json (MH-1740)`
 - `documentation/screening/mh-176.json (MH-176)`
 - `documentation/screening/mh-1761.json (MH-1761)`
 - `documentation/screening/mh-178.json (MH-178)`
@@ -1125,4 +1126,4 @@ Acts: 821 (786 with extracted norms). Techniques: 10. Pairs: 8210.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2428.
+Findings named by `searched` entries (new or related): 2429.

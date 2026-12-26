@@ -33,8 +33,12 @@
       "quote": "sa radnim stažom od 15 do 25 godina, devet mjeseci naknadu plaće koju su ostvarivali dok su bili na javnoj dužnosti, a sljedeća tri mjeseca 50% od te plaće"
     }
   ],
-  "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). The boundary shape of BIH-1308 and BIH-0804. Addressee: the municipality that pays the former mayor. Search: schedule fbih-nacelnici-12 (BihLaw/Discovery/FbihNacelnici12.lean), collisions at five and at 15 years and nowhere else, no gap. Witness: a mayor with exactly five completed years of service leaves office and has no other pay: the first line gives three months of full pay and nine at 50%, the second six and six. At exactly 15 years the second line gives six months and the third nine. One pay is due for each month. Priority: lines of one list, the ranges cross at the end point, no clause. Reading: 'do' includes its end; the last line, 'preko 25 godina', supports it, since exactly 25 years have a line only if 'od 15 do 25 godina' includes 25. Doubts: (1) 'do pet' may be read as below five where the next line begins with the same number, which removes both collisions; (2) service may be counted in days, so that exactly five years is one day. The lines are printed without labels; the article is cited by its only paragraph.",
+  "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md); proved in MH-1740 (BihLaw.Findings.Bih2296.conflict). The boundary shape of BIH-1308 and BIH-0804. Addressee: the municipality that pays the former mayor. Search: schedule fbih-nacelnici-12 (BihLaw/Discovery/FbihNacelnici12.lean), collisions at five and at 15 years and nowhere else, no gap. Witness: a mayor with exactly five completed years of service leaves office and has no other pay: the first line gives three months of full pay and nine at 50%, the second six and six. At exactly 15 years the second line gives six months and the third nine. One pay is due for each month: at five years the lines differ in months four to six, at 15 years in months seven to nine (conflict_at_fifteen); in the first three months the first two agree (no_collision_first_months). Priority: lines of one list, the ranges cross at the end point, no clause. Reading: 'do' includes its end; the last line, 'preko 25 godina', supports it, since exactly 25 years have a line only if 'od 15 do 25 godina' includes 25. Doubts: (1) 'do pet' may be read as below five where the next line begins with the same number, which removes both collisions (apart_if_exclusive); (2) service may be counted in days, so that exactly five years is one day. The lines are printed without labels; the article is cited by its only paragraph.",
   "status": "candidate",
   "found_in": "MH-1394",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2296",
+    "theorem": "BihLaw.Findings.Bih2296.conflict"
+  }
 }

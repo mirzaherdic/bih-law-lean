@@ -62,7 +62,7 @@ Already recorded: BIH-1973 (KS čl. 28 st. 1; also čl. 29 item 5 and 33 st. 1, 
 
 ## Leads for others
 
-- USK čl. 18 st. 1 (members of the city council elected directly by the voters) against the Constitution čl. VI.A st. 4 and Izborni zakon čl. 13.10 st. 1 (elected by the municipal councils) for a city of several municipalities: the same question as BIH-2297; the certifying session decides both.
+- USK čl. 18 st. 1 (members of the city council elected directly by the voters) against the Constitution čl. VI.A st. 4 and Izborni zakon čl. 13.10 st. 1 (elected by the municipal councils) for a city of several municipalities: the same question as BIH-2297; the certifying session decides both. Decided in MH-1740: nothing collides with čl. VI.A st. 4, which does not say who elects the councillors; the pair with the Izborni zakon is BIH-3087 (proved).
 
 ## Techniques
 

@@ -124136,10 +124136,14 @@
         "quote": "Ako općinsko vijeće donese odluku o prihvaćanju inicijative opoziva načelnika, provodi se postupak u kojem građani odlučuju direktnim tajnim glasanjem. Mandat načelnika prestaje ukoliko natpolovična većina građana koji su glasali donese odluku o opozivu načelnika."
       }
     ],
-    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Witness: two thirds of the elected councillors vote to remove the mayor. Under the cantonal law the mayor is thereby dismissed; under 19/08 the council's decision only opens the procedure in which the citizens decide by direct secret vote, and the mayor stays in office unless a majority of those voting recalls them. The mayor cannot be both out of office and in it until the vote. The council's power to dismiss stands also in čl. 29 item 5. The same defect as BIH-2273 (Kanton 10). The cantonal law is the official consolidated text 22/00 of a law of 1997; no later amendment or repeal was found (MH-1360). Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, which does not say how a mayor is dismissed. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'smjena' could be read as another institution than 'opoziv', but 19/08 regulates the end of the term and the recall of mayors (čl. 1) and names only the cases of čl. 5 (Izborni zakon čl. 1.10) and čl. 6, neither a dismissal by the council; (2) the rule belongs to the election by the council (čl. 28 st. 1, BIH-1973) and is a text left standing with it.",
+    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md); proved in MH-1740 (BihLaw.Findings.Bih2294.conflict). Witness: in the second year of the term 20 of a council's 30 members vote to remove the mayor, and the council so accepts the initiative for the recall. Under the cantonal law the mayor is thereby dismissed; under 19/08 the council's decision only opens the procedure in which the citizens decide by direct secret vote, and the mayor stays in office unless a majority of those voting recalls them. The mayor cannot be both out of office and in it until the vote; once the citizens have voted for the recall the laws agree (no_collision_after_recall). 19/08 is read with its exceptions: čl. 5 (other grounds that end the term) and čl. 11 (no recall for 100 days after the election and in the year of local elections). The council's power to dismiss stands also in čl. 29 item 5. The same defect and the same reading as BIH-2273 (Kanton 10). The cantonal law is the official consolidated text 22/00 of a law of 1997; no later amendment or repeal was found (MH-1360). Čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, which does not say how a mayor is dismissed. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Reading of 'smjena': it could be taken for another institution than 'opoziv', but the cantonal sentence asks only that two thirds declare for the removal, so a vote of two thirds for the recall meets it, and 19/08 regulates the end of the term and the recall of mayors (čl. 1) and names only the cases of čl. 5 (Izborni zakon čl. 1.10) and čl. 6, neither a dismissal by the council. Doubt: the rule belongs to the election by the council (čl. 28 st. 1, BIH-1973) and is a text left standing with it. If it reached only a mayor the council elected, it would have no case today and nothing would collide (no_collision_if_only_council_elected); the paragraph says 'općinski načelnik' without that limit.",
     "status": "candidate",
     "found_in": "MH-1394",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2294",
+      "theorem": "BihLaw.Findings.Bih2294.conflict"
+    }
   },
   {
     "id": "BIH-2295",
@@ -124185,10 +124189,14 @@
         "quote": "Izabranom članu organa vlasti na bilo kom nivou prestaje mandat danom nastupanja nekog od razloga za prestanak mandata utvrđenih zakonom. Centralna izborna komisija BiH donosi odluku o prestanku mandata izabranom članu organa vlasti u roku koji ne može biti duži od 15 dana od dana kada su nastupili razlozi za prestanak mandata, odnosno od saznanja o razlogu za prestanak mandata"
       }
     ],
-    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Addressee: the Central Election Commission, which calls and holds the early elections. Witness: a mayor's term ends on the day a judgment becomes final (Izborni zakon čl. 1.10 st. 1 tač. 4, st. 2); the Commission learns of it on day 40 and calls the election at once. The state law allows no polling day before day 70 (st. 3), and day 70 to 90 keeps its own limit of st. 2; the FBiH law wants the election by day 60. No polling day honours both. The state law foresees late knowledge: čl. 1.10 st. 2 counts the Commission's 15 days also from learning of the ground. The bare difference of 60 and 90 days is not the conflict: an election by day 60 keeps both limits, and a period for performing a duty is no permission to use all of it (BIH-1700). Čl. 14.3 reaches mayors: čl. 14.3a speaks of early elections for the mayor, and 19/08 čl. 9 sends early elections to the Izborni zakon. Priority: a state and an entity act, so neither the later nor the special rule settles the pair; the state act prevails as the higher one. Doubts: (1) 19/08 čl. 9 has the Izborni zakon applied directly to early elections, and Izborni zakon čl. 13.7 st. 3 names both laws for this very election; read together they may leave čl. 8 only the cases where the state law's periods allow it; (2) the witness needs knowledge after more than 30 days, which is rare; (3) if the Commission's decision, not the ground, were taken as the start, the 60 days could be kept, but st. 2 says that the term ends on the day of the ground. Text: technical consolidated text of May 2024 (corpus meta.json).",
+    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md); proved in MH-1740 (BihLaw.Findings.Bih2295.conflict). Addressee: the Central Election Commission, which calls and holds the early elections. Witness: a mayor's term ends on the day a judgment becomes final (Izborni zakon čl. 1.10 st. 1 tač. 4, st. 2); the Commission learns of it on day 40 and calls the election at once. The state law allows no polling day before day 70 (st. 3), and day 70 to 90 keeps its own limit of st. 2; the FBiH law wants the election by day 60. No polling day honours both, though each law alone can be kept (each_alone_possible). The state law foresees late knowledge: čl. 1.10 st. 2 counts the Commission's 15 days also from learning of the ground. The bare difference of 60 and 90 days is not the conflict: an election by day 60 keeps both limits, and a period for performing a duty is no permission to use all of it (BIH-1700); if the Commission knows by day 30 nothing collides (no_collision_if_known_in_time). Čl. 14.3 reaches mayors: čl. 14.3a speaks of early elections for the mayor, and 19/08 čl. 9 sends early elections to the Izborni zakon. Priority: a state and an entity act, so neither the later nor the special rule settles the pair; the state act prevails as the higher one. What 19/08 čl. 9 and Izborni zakon čl. 13.7 st. 3 do to čl. 8, decided first: neither makes it give way. Čl. 9 has early elections governed by the Izborni zakon, applied directly; it does not say that čl. 8 applies only where that law provides nothing else. The Izborni zakon has its own period for every early election (čl. 14.3 st. 2), so a čl. 8 that yielded to it would never apply, although the same act says that the elections 'moraju se održati u roku od 60 dana'. Čl. 13.7 st. 3 has the mayor elected in accordance with both laws and names neither as the one that yields. This is an inference from the words, not a clause. Doubts: (1) read as a clause by which čl. 8 yields, čl. 9 settles the pair for the state law and there is no defect (settled_if_article_9_yields); (2) the witness needs knowledge after more than 30 days, which is rare; (3) if the Commission's decision, not the ground, were taken as the start, the 60 days could be kept, but čl. 1.10 st. 2 says that the term ends on the day of the ground. Text: technical consolidated text of May 2024 (corpus meta.json).",
     "status": "candidate",
     "found_in": "MH-1394",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2295",
+      "theorem": "BihLaw.Findings.Bih2295.conflict"
+    }
   },
   {
     "id": "BIH-2296",
@@ -124225,10 +124233,14 @@
         "quote": "sa radnim stažom od 15 do 25 godina, devet mjeseci naknadu plaće koju su ostvarivali dok su bili na javnoj dužnosti, a sljedeća tri mjeseca 50% od te plaće"
       }
     ],
-    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). The boundary shape of BIH-1308 and BIH-0804. Addressee: the municipality that pays the former mayor. Search: schedule fbih-nacelnici-12 (BihLaw/Discovery/FbihNacelnici12.lean), collisions at five and at 15 years and nowhere else, no gap. Witness: a mayor with exactly five completed years of service leaves office and has no other pay: the first line gives three months of full pay and nine at 50%, the second six and six. At exactly 15 years the second line gives six months and the third nine. One pay is due for each month. Priority: lines of one list, the ranges cross at the end point, no clause. Reading: 'do' includes its end; the last line, 'preko 25 godina', supports it, since exactly 25 years have a line only if 'od 15 do 25 godina' includes 25. Doubts: (1) 'do pet' may be read as below five where the next line begins with the same number, which removes both collisions; (2) service may be counted in days, so that exactly five years is one day. The lines are printed without labels; the article is cited by its only paragraph.",
+    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md); proved in MH-1740 (BihLaw.Findings.Bih2296.conflict). The boundary shape of BIH-1308 and BIH-0804. Addressee: the municipality that pays the former mayor. Search: schedule fbih-nacelnici-12 (BihLaw/Discovery/FbihNacelnici12.lean), collisions at five and at 15 years and nowhere else, no gap. Witness: a mayor with exactly five completed years of service leaves office and has no other pay: the first line gives three months of full pay and nine at 50%, the second six and six. At exactly 15 years the second line gives six months and the third nine. One pay is due for each month: at five years the lines differ in months four to six, at 15 years in months seven to nine (conflict_at_fifteen); in the first three months the first two agree (no_collision_first_months). Priority: lines of one list, the ranges cross at the end point, no clause. Reading: 'do' includes its end; the last line, 'preko 25 godina', supports it, since exactly 25 years have a line only if 'od 15 do 25 godina' includes 25. Doubts: (1) 'do pet' may be read as below five where the next line begins with the same number, which removes both collisions (apart_if_exclusive); (2) service may be counted in days, so that exactly five years is one day. The lines are printed without labels; the article is cited by its only paragraph.",
     "status": "candidate",
     "found_in": "MH-1394",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2296",
+      "theorem": "BihLaw.Findings.Bih2296.conflict"
+    }
   },
   {
     "id": "BIH-2297",
@@ -124283,10 +124295,14 @@
         "quote": "Za područje dvije ili više općina koje su urbano i teritorijalno povezane svakodnevnim potrebama građana, formira se grad kao jedinica lokalne uprave i samouprave, u skladu sa federalnim zakonom."
       }
     ],
-    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Witness: two municipalities of the canton unite in a city under USK čl. 8 st. 2 ('na osnovu sporazuma o udruživanju dviju ili više općina'), and its first mayor is to be elected. The cantonal law calls the city mayor 'načelnik' too (čl. 24) and applies 19/08 to the election of the 'načelnik' (čl. 26), so the voters elect; the Constitution has the city council elect. One office has one election. The Izborni zakon BiH says as the Constitution for such cities (čl. 13.10 st. 1, 3) and in čl. 13.7 leaves the way of election to the constitutions and entity laws. Priority: the Federation's Constitution and a cantonal act, so neither the later nor the special rule settles the pair; the Constitution prevails as the higher act, which makes this subordinate illegality. Doubts: (1) the USK law may be read to apply 19/08, whose title and čl. 1 speak only of municipal mayors, to municipal mayors alone; but čl. 24 gives 'načelnik' both meanings for the rest of the law and čl. 21 st. 1 tač. j speaks of the recall of the 'općinskog načelnika/gradonačelnika'; (2) čl. VI.A st. 1 speaks of a city formed of two or more municipalities, so a city that one municipality became (USK čl. 8 st. 2, second case) is outside the witness; (3) no such city of several municipalities in the canton was found or looked for: the case is one the cantonal law itself provides for, not one known to exist. The other cantonal laws (Posavina čl. 22, Zapadnohercegovački čl. 23) apply 19/08 to the 'općinski načelnik' only and are not touched.",
+    "explanation": "Found in MH-1394 (documentation/leads/mh-1394-municipal-mayors.md); proved in MH-1740 (BihLaw.Findings.Bih2297.conflict). Witness: two municipalities of the canton unite in a city under USK čl. 8 st. 2 ('na osnovu sporazuma o udruživanju dviju ili više općina'), and its first mayor is to be elected. The cantonal law calls the city mayor 'načelnik' too (čl. 24) and applies 19/08 to the election of the 'načelnik' (čl. 26), so the voters elect; the Constitution has the city council elect. One office has one election. The Izborni zakon BiH says as the Constitution for such cities (čl. 13.10 st. 1, 3) and in čl. 13.7 leaves the way of election to the constitutions and entity laws. Priority: the Federation's Constitution and a cantonal act, so neither the later nor the special rule settles the pair; the Constitution prevails as the higher act, which makes this subordinate illegality. Whether čl. 26 reaches the city mayor, decided first: it does. Čl. 24 gives 'načelnik' both meanings for the rest of the law, čl. 25 says 'općinskog načelnika' where only that one is meant, and čl. 21 st. 1 tač. j speaks of the recall of the 'općinskog načelnika/gradonačelnika'. 19/08 itself speaks only of municipal mayors (title, čl. 1); for a city mayor it applies because the cantonal law says so, so the norm that collides is the cantonal one. Doubts: (1) read as applying 19/08 to municipal mayors alone, čl. 26 would leave nothing to collide (no_collision_if_only_municipal); (2) čl. VI.A st. 1 speaks of a city formed of two or more municipalities, so a city that one municipality became (USK čl. 8 st. 2, second case) is outside the conflict (no_collision_single_municipality); (3) no such city of several municipalities in the canton was found or looked for: the case is one the cantonal law itself provides for, not one known to exist, hence the low severity. The council of such a city: BIH-3087. The other cantonal laws (Posavina čl. 22, Zapadnohercegovački čl. 23) apply 19/08 to the 'općinski načelnik' only and are not touched.",
     "status": "candidate",
     "found_in": "MH-1394",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2297",
+      "theorem": "BihLaw.Findings.Bih2297.conflict"
+    }
   },
   {
     "id": "BIH-2298",
@@ -160616,6 +160632,50 @@
       "condition": "U postupku izdavanja lokacijske dozvole prema posebnom zakonu",
       "why_unsatisfiable": "the planning law 11/14 provides only the urban planning consent and the location information (čl. 67), and the construction law 10/14 only the building and use permits, so no such procedure can be opened"
     }
+  },
+  {
+    "id": "BIH-3087",
+    "title": "Election of the council of a city formed of several municipalities in Unsko-sanski kanton: by the voters in direct elections (USK Zakon o lokalnoj samoupravi čl. 18 st. 1) vs by the councils of those municipalities (Izborni zakon BiH čl. 13.10 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+        "article": "čl. 18 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+        "quote": "Članove vijeća biraju demokratskim putem birači na neposrednim i tajnim izborima na cijelom području općine/grada na način utvrđen zakonom."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/11",
+        "article": "čl. 17",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2011/sl_gl_br_8.pdf",
+        "quote": "Predstavnički organ jedinice lokalne samouprave je općinsko vijeće u općini, a gradsko vijeće u gradu (u daljnjem tekstu: vijeće)."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.10 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Članove gradskog vijeća, odnosno skupštine grada biraju općinska vijeća, odnosno skupštine općina koje sačinjavaju taj grad."
+      }
+    ],
+    "explanation": "A lead of MH-1394 (documentation/leads/mh-1394-municipal-mayors.md), found and proved in MH-1740 (BihLaw.Findings.Bih3087.conflict). Witness: two municipalities of the canton unite in a city under USK čl. 8 st. 2 ('na osnovu sporazuma o udruživanju dviju ili više općina') and its council is to be elected. The cantonal law has the voters of the whole city elect the councillors directly; the state law has the councils of the municipalities that make up the city elect them. The same councillors have one election. The same city as in BIH-2297 (its mayor). Against the FBiH Constitution čl. VI.A st. 4 nothing collides: it fixes an equal number of councillors from each municipality, leaves the electoral procedure to the city's statute, which must agree with cantonal legislation, and does not say who elects. Priority: a state and a cantonal act, so neither the later nor the special rule settles the pair; the state act prevails as the higher one. Doubts: (1) 'na način utvrđen zakonom' could be read as leaving the electors too to the Izborni zakon, and the cantonal norm would then yield (settled_if_manner_covers_electors); but the same sentence names the electors, and the words leave to the law only the manner; (2) a city that one municipality became (USK čl. 8 st. 2, second case) is not made up of 'općine' and is outside the conflict (no_collision_single_municipality); (3) no city of several municipalities is known in the canton: the case is one the cantonal law provides for, hence the low severity. The seats of national minorities (Izborni zakon čl. 13.14) are left out. Text of the state law: technical consolidated text of May 2024 (corpus meta.json).",
+    "status": "candidate",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3087",
+      "theorem": "BihLaw.Findings.Bih3087.conflict"
+    },
+    "found_in": "MH-1740",
+    "found_at": "2026-12-25"
   },
   {
     "id": "BIH-3088",

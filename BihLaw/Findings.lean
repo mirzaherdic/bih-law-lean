@@ -2705,10 +2705,15 @@ import BihLaw.Findings.Bih2287
 import BihLaw.Findings.Bih2289
 import BihLaw.Findings.Bih2290
 import BihLaw.Findings.Bih2291
+import BihLaw.Findings.Bih2294
+import BihLaw.Findings.Bih2295
+import BihLaw.Findings.Bih2296
+import BihLaw.Findings.Bih2297
 import BihLaw.Findings.Bih2981
 import BihLaw.Findings.Bih3016
 import BihLaw.Findings.Bih3017
 import BihLaw.Findings.Bih3018
+import BihLaw.Findings.Bih3087
 
 /-!
 # BihLaw.Findings
