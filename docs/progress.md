@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1831 · Cross-check: BIH-2076 and BIH-2077 certified; BIH-2078 proved a second time but left a candidate: the SBK construction law ties the permit also to the conditions of special regulations (čl. 37 st. 2), which may take in the federal ban
 - 2026-12-26 · MH-1829 · Cross-check of BIH-2079, 2080, 2082, 2083, 2084 (development fee set by a separate cantonal act vs in the federal consent ruling): all five certified; the first modules gained the exception of ZGZ čl. 91 st. 1
 - 2026-12-26 · MH-2256 · FBiH (25/22) and RS (15/21) laws on free zones ingested: 30 and 34 articles, 90 and 96 norms, coverage complete, no lint entry; Brčko has no such law in its register. Leads in the notes; filed MH-2257 (RS rulebooks 54/21, 87/21) and MH-2258 (candidate search).
 - 2026-12-26 · MH-1826 · USK police collective agreement (13/24): BIH-2414 and 2416 proved; BIH-2412, 2413 and 2415 proved on open terms; reading of čl. 97 st. 2 of the USK police law left open (BIH-1759 noted); new candidate BIH-3281 (Kanton Sarajevo, 70% floor vs federal 90% cap)
