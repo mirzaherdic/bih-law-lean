@@ -92,3 +92,13 @@ RL čl. 13 is the same in the gazette (MH-1767, `meta.json`), so BIH-3120 and 31
 - `definitions.py` on all six acts: two definitions (RL čl. 37 st. 1, CR čl. 64 st. 1), no circle, no term defined twice. RL čl. 14 (emigrant) read by hand: used in čl. 13 and 40, once.
 - `triage.py`: no eligible group in RL, TS, TC; TY čl. 1 (three years or one), SL as in MH-1414, CR čl. 22, 26, 36. Each threshold is a condition of its own ground with one outcome: nothing to compare on a grid.
 - Entity citizenship by place of birth and the parents' citizenship (RL čl. 6 to 10) is a finite case, but against SL čl. 28 it spans two acts and a schedule takes one: read by hand.
+
+## Certification, batch 4 (MH-2165)
+
+BIH-3128 to 3134 proved once, with the readings of their twins.
+
+- BIH-3129 and 3132 fall if the state list is only the least that must be met, to which an entity law may add; not taken, as for BIH-2328.
+- BIH-3131 rests on an open term (military obligations), as BIH-2327.
+- BIH-3134 has the doubt that kept BIH-2324 a candidate: RL čl. 2 st. 3 ends the entity citizenship together with that of BiH.
+- New, proved in the module of BIH-3133 (`conflict_adopted_child`) and no finding of its own: a released adopter asks for the release of a child over 14. RL čl. 22 st. 2 needs the child's
+  consent in every case, SL čl. 22 st. 2 only in those of tač. a to c.

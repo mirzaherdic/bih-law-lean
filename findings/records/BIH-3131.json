@@ -25,7 +25,19 @@
       "quote": "da je ispunio svoje vojne obaveze"
     }
   ],
-  "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The state law has five conditions of release, the last that the applicant has fulfilled his military obligations. The RS law lists six, none of them on military obligations. An applicant with an unmet military obligation may be released under the one and not under the other. Twin of BIH-2327 (FBiH law). Doubts: (1) the law on defence is not in the corpus; if no citizen has a military obligation today, the condition is always met and the case does not arise; (2) 'druge zakonske obaveze prema fizičkim i pravnim licima' in čl. 20 tač. b might be stretched to it, but it speaks of debts for which there is an enforceable instrument. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved in MH-2165 as a conflict if the applicant is found not to have fulfilled his military obligations: the state law does not say what they are, so the condition is an open term. The treaty on dual citizenship with SR Yugoslavia, now Serbia (Međunarodni ugovori 4/03, čl. 7), still reckons with a military obligation. Read into the RS law, the condition would remove the clash (apart_if_read_in); not taken, as the list names its own conditions and the RS law nowhere says that it follows the state law's. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3131",
+    "theorem": "BihLaw.Findings.Bih3131.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "da je ispunio svoje vojne obaveze",
+      "article": "čl. 21 tač. e",
+      "decided_by": "the entity authority deciding on the release and the Ministry of Civil Affairs reviewing it, under the legislation on defence",
+      "why": "the law does not say which obligations are meant or who has them; the law on defence is not in the corpus"
+    }
+  ]
 }

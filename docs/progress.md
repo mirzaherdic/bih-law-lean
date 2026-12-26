@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2165 · BIH-3128 to 3134 (release and renunciation, RS citizenship law vs the state citizenship law) proved once, with the readings that would remove each clash as controls; BIH-3131 rests on an open term
 - 2026-12-26 · MH-2170 · Cross-check: BIH-2349, BIH-2350, BIH-2351, BIH-2352 certified (state and FBiH citizenship rulebooks against the citizenship laws)
 - 2026-12-26 · MH-2094 · FBiH law on obligations, licence to allotment (čl. 686–896) searched within itself, against the general part and (čl. 747, 748) the bills law; 5 candidates (BIH-3386 to 3390), 3 schedules
 - 2026-12-26 · MH-2163 · BIH-3115 to 3121 proved once (RS law on citizenship 59/14 vs the state citizenship law 22/16: naturalisation, spouses, returned emigrants)
