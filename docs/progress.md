@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1893 · Cross-check: BIH-2109 certified (repeated requests for information: no decision, or a refusal by a decision; state law 61/23 čl. 26); the 90th day corrected in the first module
 - 2026-12-26 · MH-2250 · Norms of the state decision implementing the customs policy law (13/19), čl. 354 to 446 (procedures with economic effect): 368 norms, every paragraph and list item; the excerpt is complete; 9 leads for the candidate search MH-2251
 - 2026-12-26 · MH-1864 · SBK and ZDK budget execution laws 2026: BIH-2491 (reserve approved by the minister of finance), BIH-2493 (base of the 10% debt service ceiling) and BIH-2494 (reallocation with no ceiling) proved; BIH-2492 (short-term debt) rejected, two longest terms that the shorter one meets
 - 2026-12-26 · MH-1866 · Bosansko-podrinjski kanton budget execution laws 2024 to 2026: BIH-2499 (carry-over), BIH-2501, 2503 (first plans due before the law) and BIH-2504 (reallocation inside a court's budget) proved, cross-check filed; BIH-2500, 2502, 2505 rejected with proofs

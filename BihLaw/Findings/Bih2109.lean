@@ -56,10 +56,12 @@ def abuse : OpenTerm Request :=
     decidedBy := "the institution deciding on the request, under review by the appeals council and the court",
     why := "the act gives examples ('a posebno kad'), no measure of frequency or burden" }
 
-/-- Čl. 26 st. 2 tač. a (quoted above). Conditions: the same information was received, and 90 days have not passed since the previous request. Compliant: no decision is made. -/
+/-- Čl. 26 st. 2 tač. a (quoted above). Conditions: the same information was received, and 90 days have not passed since the previous request. The day of that request
+is not counted (state Zakon o upravnom postupku čl. 91 st. 2, by čl. 51 of this law), so the 90th day is still within the period (corrected in the cross-check, MH-1893; it was `< 90`).
+Compliant: no decision is made. -/
 def noDecision : Norm Request Answer :=
   { source := src "čl. 26 st. 2 tač. a"
-    scope := fun r => r.alreadyReceived = true ∧ r.daysSincePrevious < 90
+    scope := fun r => r.alreadyReceived = true ∧ r.daysSincePrevious ≤ 90
     deontic := .duty fun _ a => a.refusesByDecision = false }
 
 /-- Čl. 26 st. 6 tač. d (quoted above). Condition: a plain abuse of the right. Compliant: a decision that refuses. -/
