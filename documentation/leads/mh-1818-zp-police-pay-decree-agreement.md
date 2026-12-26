@@ -44,6 +44,8 @@ Still applied: čl. 2 st. 1, 3, 7 to 10, 11 st. 1, 3 to 5, 12 to 16, 18, 19. Čl
 | BIH-2430 | leave bands of KU čl. 23 st. 1 meeting at 5, 10, 15 and 20 years (twin of BIH-0601) |
 | BIH-2431 | paid leave above seven days: ZPS čl. 109 st. 5 vs KU čl. 25 st. 5 |
 
+Certified once in MH-1834: BIH-2425 to 2428 and 2430 proved. BIH-2429 ('proveden na poslu') and BIH-2431 ('odlučiti o pravu') stay candidates: the words leave open whether anything collides. Newest gazette issue then: 15/26, without the new bylaw of 17/25 čl. 102.
+
 ## Read and dropped
 
 | Lead | Reason |

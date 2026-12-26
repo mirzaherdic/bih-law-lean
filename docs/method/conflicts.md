@@ -180,6 +180,16 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   very persons that law governs it is read like čl. 113 above: the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
 
+### A collective agreement against a decree
+
+Decided in MH-1834 on the Županija Posavska police agreement, signed by the Government whose decree gives less (BIH-2425 to 2429):
+
+- **The agreement stands below the decree too.** Čl. 141 st. 1 names 'drugi propisi' beside the law. `Rank` has one level for both, so give the decree's norm `outranks` the agreement, sourced to that
+  sentence. The agreement's clause (`overrides`) and later date point the other way: nothing settles the pair (`unsettled_of_outranks`). This is an inference: the agreement is not issued under the decree.
+  Say so in `explanation` and prove the other reading (both equal, the agreement prevails) as a control; `BihLaw/Findings/Bih2426.lean` has both lemmas (not to be opened in the cross-check of BIH-2425 to 2428).
+- **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
+- **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.
+
 ## The state data protection law of 2025 against older acts
 
 State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of October 2025. Decided in MH-1769 (BIH-2342 to 2348):
