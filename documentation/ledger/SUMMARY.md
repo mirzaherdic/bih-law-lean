@@ -12,12 +12,12 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 138 | 276 | 0 | 0 | 0 | 378 | 457 |
-| finite_case | 13 | 25 | 188 | 200 | 10 | 58 | 319 | 22 | 426 |
+| semantic | 18 | 25 | 138 | 275 | 0 | 0 | 0 | 379 | 456 |
+| finite_case | 13 | 25 | 188 | 199 | 10 | 59 | 319 | 22 | 425 |
 | threshold_grid | 24 | 25 | 204 | 193 | 43 | 129 | 211 | 6 | 446 |
 | dead_rule | 19 | 25 | 74 | 293 | 0 | 0 | 11 | 413 | 411 |
 | impossible_duty | 19 | 25 | 74 | 302 | 0 | 0 | 12 | 403 | 420 |
-| definition_defect | 17 | 0 | 91 | 91 | 0 | 0 | 80 | 556 | 199 |
+| definition_defect | 17 | 0 | 91 | 90 | 0 | 0 | 82 | 555 | 198 |
 | gap | 19 | 25 | 75 | 382 | 0 | 0 | 12 | 322 | 501 |
 | temporal_scope | 18 | 25 | 70 | 434 | 0 | 0 | 35 | 253 | 547 |
 | joint_compliance | 11 | 25 | 202 | 134 | 0 | 37 | 425 | 1 | 372 |
@@ -36,7 +36,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
-| other | 76 | 40 | 706 | 849 | 14 | 155 | 862 | 1408 | 1671 |
+| other | 76 | 40 | 706 | 846 | 14 | 156 | 864 | 1408 | 1668 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -58,9 +58,9 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | canton-unsko-sanski | 0 | 0 | 38 | 159 | 1 | 10 | 53 | 39 | 197 |
 | canton-zapadnohercegovacki | 20 | 0 | 57 | 93 | 2 | 28 | 103 | 147 | 170 |
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
-| fbih | 58 | 88 | 390 | 553 | 11 | 82 | 366 | 642 | 1089 |
+| fbih | 58 | 88 | 390 | 551 | 11 | 82 | 368 | 642 | 1087 |
 | rs | 0 | 32 | 277 | 484 | 0 | 46 | 111 | 140 | 793 |
-| state | 44 | 0 | 291 | 513 | 2 | 66 | 407 | 617 | 848 |
+| state | 44 | 0 | 291 | 512 | 2 | 67 | 407 | 617 | 847 |
 
 ## Acts with recorded analysis
 
@@ -403,7 +403,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | `fbih/pravilnik-o-postupku-izdavanja-garancija` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | partial | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
@@ -422,7 +422,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | `fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-utvrdjivanju-procenta-vojnog-invaliditeta` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/program-osnovnih-i-dodatnih-edukacija-hranitelja-u-federaciji-bosne-i-hercegovine-za-2026-godinu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | unsupported |
@@ -810,7 +810,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | `state/zakon-o-upravnom-postupku` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/zakon-o-veterinarstvu-u-bosni-i-hercegovini` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
-| `state/zakon-o-zabrani-diskriminacije` | searched | partial | partial | searched | searched | partial | searched | partial | not_applicable | pending |
+| `state/zakon-o-zabrani-diskriminacije` | searched | unsupported | partial | searched | searched | partial | searched | partial | not_applicable | pending |
 | `state/zakon-o-zastiti-i-dobrobiti-zivotinja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `state/zakon-o-zastiti-licnih-podataka` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
@@ -982,6 +982,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 - `documentation/screening/mh-1774.json (MH-1774)`
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-1780.json (MH-1780)`
+- `documentation/screening/mh-1789.json (MH-1789)`
 - `documentation/screening/mh-1792.json (MH-1792)`
 - `documentation/screening/mh-1793.json (MH-1793)`
 - `documentation/screening/mh-180.json (MH-180)`
@@ -1153,4 +1154,4 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2515.
+Findings named by `searched` entries (new or related): 2517.

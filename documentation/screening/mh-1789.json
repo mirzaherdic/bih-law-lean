@@ -1,0 +1,290 @@
+{
+ "issue": "MH-1789",
+ "kind": "sweep",
+ "title": "Find candidates: conditions for authorised organisations (FBiH rulebooks 23/21, 24/21) and the FBiH labour law against the state law on discrimination",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+   "fingerprint": "8ec89b1b1e2a9e75fb2cfa55805dd34905148354a44461d61282480972025192",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+   "fingerprint": "542c9a3202c704016d58c6a7454d69130711bef3999e5702663dc7f46b462e24",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-zabrani-diskriminacije",
+   "fingerprint": "dc33bafc22eb2bd2578165a8833e245d455a7f2081b303b2699f386e9aab028f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZZD čl. 2, 3, 5, 6, 24 against them"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "The state law is a second counterpart of four findings of MH-1445, named in their explanations and not added again; it is to be proved in MH-2188. Closes the part MH-1445 deferred. Read with Ustav BiH čl. II st. 2–4, Protocol 12 čl. 1, Covenant čl. 26. The condition on directors was dropped.",
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom",
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "related": [
+     "BIH-2377",
+     "BIH-2378",
+     "BIH-2380",
+     "BIH-2381"
+    ],
+    "replaces": [
+     "MH-1445"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Two new candidates: the ban on women working underground, and half-time work for fathers. Grounds, exceptions, periods and burden of proof of čl. 8–12 were compared and dropped, each with its reason in the leads file.",
+    "acts": [
+     "fbih/zakon-o-radu",
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "findings": [
+     "BIH-3165",
+     "BIH-3183"
+    ],
+    "related": [
+     "BIH-0053",
+     "BIH-3168"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Bans with open grounds and open justifications; no closed set of cases with different outcomes to list."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "No amount, age or period in the provisions themselves: they refer to the labour and pension laws.",
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOR čl. 12 st. 1, 2, 114 st. 1, 2",
+     "ZZD čl. 13 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Periods for a request and a suit that run from dates, in acts of two legal orders: a schedule takes one act of one order. Not searched by a tool; read by hand under semantic.",
+    "acts": [
+     "fbih/zakon-o-radu",
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOR čl. 171 st. 1",
+     "ZZD čl. 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Fine ranges in acts of two legal orders. Not searched by a tool; under semantic they are two misdemeanours.",
+    "acts": [
+     "fbih/zakon-o-radu",
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "The conditions of each provision can hold together."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Each ban and each condition can be met taken alone; an organisation or employer can choose other staff."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions definitions.py lists in ZOR and ZZD",
+     "ZOR čl. 8 st. 3, 4, 9 and ZZD čl. 2–4, read"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Five definitions, no circle, no term defined twice in one legal order. Discrimination, harassment and mobbing are defined in each law for that law only.",
+    "acts": [
+     "fbih/zakon-o-radu",
+     "state/zakon-o-zabrani-diskriminacije"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-radu corpus/state/zakon-o-zabrani-diskriminacije"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "No definition in these provisions; MH-1445 ran definitions.py on both rulebooks.",
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOR čl. 12 st. 2, 13",
+     "ZZD čl. 12, 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "The job seeker, not named in čl. 12 st. 2, has the civil action of čl. 13 and the suit of the state law.",
+    "acts": [
+     "fbih/zakon-o-radu",
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "Whoever is outside the conditions gets no licence or may not do the work, which is an outcome.",
+    "acts": [
+     "fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu",
+     "fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "State law of 2009 with the changes of 2016, labour law of 2016 to 2024, rulebooks of 2021: all in force together; no transitional clause of theirs touches the pairs."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "23/21 čl. 6, 12 st. 2",
+     "24/21 čl. 6, 9",
+     "ZOR čl. 1, 2, 8–13, 20, 38, 41, 57–74, 77, 94, 96–98, 102, 114, 157, 171 st. 1 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the FBiH labour law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1789-state-discrimination-law.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
