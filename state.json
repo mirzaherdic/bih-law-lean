@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -293,7 +293,7 @@
    "austria-devskale-bvergg": {
     "h": {
      "approach": "30ac12dcf843",
-     "audit": "b07755234e4a",
+     "audit": "4c28b3874821",
      "corpus": "6005d431dd79",
      "derived_projects": "97d170e1550e",
      "id": "892a36777cc0",
@@ -313,7 +313,7 @@
      "approach.route": "B",
      "audit.faults_proved": 6,
      "audit.refs_checked": 4518,
-     "audit.units": 15,
+     "audit.units": 16,
      "corpus.size": "4 laws and 5 notices; 3,641 RIS XML documents; 77 statements (55 modelled, 22 documented only); 18 Lean files (0.6 MB)",
      "replication.ci": "green"
     },
@@ -509,7 +509,7 @@
    "bosnia-bih-law-lean-herdic": {
     "h": {
      "approach": "738f00c75e9b",
-     "audit": "1c930ad4663f",
+     "audit": "21f49e33fc33",
      "corpus": "0d884bac6b5f",
      "id": "4cedb90f8bff",
      "jurisdiction": "80be17b540c7",
@@ -526,7 +526,7 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "C",
-     "audit.faults_proved": 352,
+     "audit.faults_proved": 835,
      "corpus.size": "10 certified conflicts, 22 candidates, 37 rejected (FINDINGS.md, 14 Dec 2026)",
      "replication.ci": "green"
     },
@@ -1690,7 +1690,7 @@
    "china-lean-cn-law": {
     "h": {
      "approach": "5c12c0c8e98b",
-     "audit": "6a6bbb42e21d",
+     "audit": "ad9f9e74a14b",
      "corpus": "7cca5b71a632",
      "derived_projects": "97d170e1550e",
      "id": "6b8036e8177f",
@@ -1709,7 +1709,7 @@
      "approach.bommarito_level": "L1 + L3 (boundary rules)",
      "approach.route": "A+B",
      "audit.confirmed": 16,
-     "audit.faults_proved": 544,
+     "audit.faults_proved": 545,
      "audit.units": 23256,
      "corpus.size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
      "replication.ci": "green"
@@ -4458,7 +4458,7 @@
      "jurisdiction": "3f5395ee1127",
      "kind": "835df9df5902",
      "legal_domain": "62cc56afab63",
-     "posts": "8bf598257799",
+     "posts": "7b3dda36f784",
      "replication": "ba9715046c67",
      "repo": "fd54b1662a2a",
      "sources": "97d170e1550e",
@@ -4575,6 +4575,40 @@
      "procedure",
      "source-fidelity",
      "three-valued",
+     "versions"
+    ]
+   },
+   "indonesia-kuhp-pasalid": {
+    "h": {
+     "approach": "a2fce1549d16",
+     "audit": "4a33e3fc8845",
+     "corpus": "1e1cc0536761",
+     "derived_projects": "97d170e1550e",
+     "id": "4bb82286afbe",
+     "jurisdiction": "b609db89f09d",
+     "kind": "835df9df5902",
+     "legal_domain": "45e71173b2f7",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "b6386d691f8f",
+     "sources": "08633bce0ca6",
+     "techniques": "4b041d176e26",
+     "title": "7582455156f3",
+     "who": "6ac06ddb0040"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "A+B",
+     "audit.refs_checked": 669,
+     "audit.units": 623,
+     "corpus.size": "623 articles after the 2026 amendment; 669 internal references; 44 theorems",
+     "replication.ci": "green"
+    },
+    "t": [
+     "calc-properties",
+     "conflicts",
+     "proved-vs-read",
+     "ref-resolve",
      "versions"
     ]
    },
@@ -4713,7 +4747,7 @@
      "jurisdiction": "da9dd11d7d0e",
      "kind": "835df9df5902",
      "legal_domain": "2292974bf9e1",
-     "posts": "e5b1da4d506d",
+     "posts": "357ca2e83b8b",
      "replication": "ba9715046c67",
      "repo": "fdd26649f96e",
      "sources": "8f34e7db68ab",
@@ -5471,10 +5505,10 @@
      "jurisdiction": "b36a45bdc8f1",
      "kind": "835df9df5902",
      "legal_domain": "024928b776d5",
-     "posts": "7945f150db35",
+     "posts": "dbd640817bef",
      "replication": "2821cf4bc012",
      "repo": "2be88ca4242c",
-     "sources": "d5e54e4c57e8",
+     "sources": "edc6311062b4",
      "techniques": "afc673f19ed4",
      "title": "99e531f42366",
      "who": "66243d4ca17e"
@@ -8228,7 +8262,7 @@
      "jurisdiction": "5b66cae19528",
      "kind": "835df9df5902",
      "legal_domain": "b6e5d5ffd56f",
-     "posts": "a8b63bb54fd8",
+     "posts": "d419979e99a7",
      "replication": "ba9715046c67",
      "repo": "c4a93165f8e6",
      "sources": "c00903c7fdb6",
@@ -9027,6 +9061,39 @@
      "versions"
     ]
    },
+   "taiwan-traffic-xunhaoz": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "befc0e2d4436",
+     "corpus": "24e1d1caf6fe",
+     "derived_projects": "97d170e1550e",
+     "id": "6a20d0841f33",
+     "jurisdiction": "5e736d5d7cd0",
+     "kind": "835df9df5902",
+     "legal_domain": "bfcdb6f3e9a6",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "4b062a36956a",
+     "sources": "f2b81b648fa9",
+     "techniques": "6a458a9c0075",
+     "title": "97e86cd30ded",
+     "who": "b67dcbe7bc7a"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.faults_proved": 53,
+     "audit.units": 626,
+     "corpus.size": "626 articles plus one article of the penalty standards; 192 theorems in 9 Lean modules",
+     "replication.ci": "none"
+    },
+    "t": [
+     "calc-properties",
+     "conflicts",
+     "deontic-types",
+     "source-fidelity"
+    ]
+   },
    "taiwan-tw-law-lean-yanadsl": {
     "h": {
      "approach": "05205b332f83",
@@ -9733,6 +9800,42 @@
      "source-fidelity"
     ]
    },
+   "uruguay-uylaw-cambre": {
+    "h": {
+     "approach": "a2fce1549d16",
+     "audit": "56efb1492913",
+     "corpus": "8869a776600e",
+     "derived_projects": "97d170e1550e",
+     "id": "563d722bebcf",
+     "jurisdiction": "3169cbb4843d",
+     "kind": "835df9df5902",
+     "legal_domain": "d97b4b48d743",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "e7f851d37951",
+     "sources": "6955ae8223c0",
+     "techniques": "577e4f86714c",
+     "title": "7ba4c2974e3f",
+     "who": "3dd150994142"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "A+B",
+     "audit.confirmed": 10,
+     "audit.faults_proved": 156,
+     "audit.refs_checked": 41437,
+     "audit.units": 4807,
+     "corpus.size": "4,807 of 5,180 catalogued norms; 98,938 structural elements; 24,145 generated theorems, 34 on constitutional rules and 26 on subdivisions",
+     "replication.ci": "green"
+    },
+    "t": [
+     "in-force",
+     "procedure",
+     "proved-vs-read",
+     "ref-resolve",
+     "source-fidelity"
+    ]
+   },
    "us-ca-tax-trinkle": {
     "h": {
      "approach": "c7c1354eaba1",
@@ -10381,7 +10484,7 @@
      "kind": "835df9df5902",
      "legal_domain": "ccc28c97b453",
      "posts": "97d170e1550e",
-     "replication": "ba9715046c67",
+     "replication": "2821cf4bc012",
      "repo": "631195516ad8",
      "sources": "97d170e1550e",
      "techniques": "3a06ea304850",
@@ -10393,7 +10496,7 @@
      "approach.route": "C",
      "audit.units": 15,
      "corpus.size": "15 articles coded (77 norms), 21 out of scope, 36/36 with a status; 117 .lean files",
-     "replication.ci": "green"
+     "replication.ci": "no_repo"
     },
     "t": [
      "conflicts",
@@ -10564,11 +10667,16 @@
    "wales"
   ],
   "spotted": [
+   "ad-he-nx/mgk-stationary-law-lean",
    "aturio/indonesia-law-lean",
    "domgag96/dvns-law",
    "emberian/deodeflog",
+   "fierthraix/rectangular-rook-mobility",
+   "goodvernance/govlean",
    "j0ss3/lean-honduran-law",
    "jacoposchenetti/osservatorio-spesa-pubblica",
+   "kaloorfali/lean-ihl",
+   "king-ty/sizhi",
    "linas-p/lean-lithuanian-law",
    "mohitsethi1/canada-merger-control-lean",
    "moise-daniel-sci/universal-law-reentrant-flutter-lean4",
@@ -10581,7 +10689,7 @@
    "xunhaoz/taiwan-traffic-law-lean",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -11891,6 +11999,7 @@
   "aaronher1030-glitch/lean-formalization-tax-code-of-the-philippines": "2026-12-19",
   "aaronher1030-glitch/lean-ph-law": "2026-12-19",
   "activetk/hourei-lean": "2026-12-19",
+  "ad-he-nx/mgk-stationary-law-lean": "2026-12-26",
   "advocu/lean-indian-constitution": "2026-12-19",
   "ae-hackathons/longest-overlap": "2026-12-21",
   "ai-yang/china-law-lean-atlas": "2026-12-19",
@@ -11998,6 +12107,7 @@
   "feixukeji/heisenberg-spin-superdiffusion": "2026-12-25",
   "felixgraeber/leanrecht": "2026-12-19",
   "festy23/lean-russian-laws": "2026-12-19",
+  "fierthraix/rectangular-rook-mobility": "2026-12-26",
   "fink692/lean-law": "2026-12-19",
   "fiscalisto/leyes-mexico-lean": "2026-12-19",
   "flecart/deontic": "2026-12-19",
@@ -12018,12 +12128,14 @@
   "ghoulrabbit/monitored-fermion-area-law": "2026-12-22",
   "gmann14/lean-nova-scotia-law": "2026-12-19",
   "godeloop/us-constitution-lean": "2026-12-19",
+  "goodvernance/govlean": "2026-12-26",
   "gustavfredrikson/lean-eu-law": "2026-12-19",
   "gustavfredrikson/lean-swedish-law": "2026-12-19",
   "guustgoossens/belgian-law-formal": "2026-12-19",
   "gxh2932/sharp-circular-law": "2026-12-21",
   "haibo18/doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill": "2026-12-19",
   "haibo18/doubao-nobel-state-capacity-besley-persson-skill": "2026-12-19",
+  "hamiltoneyeinc/aldp-reveal-mixture-law": "2026-12-26",
   "hamiltoneyeinc/p07-thermal-mgd-dose-law": "2026-12-19",
   "hamley241/we-the-provers": "2026-12-19",
   "haraldschilly/austrian-law-lean": "2026-12-19",
@@ -12063,11 +12175,13 @@
   "jyrkialakuijala/swisslaw-lean": "2026-12-19",
   "kaijin7/constitution-ec": "2026-12-19",
   "kalbornoz-vibe/br-tax-lean": "2026-12-19",
+  "kaloorfali/lean-ihl": "2026-12-26",
   "kaminskypavel/lean-israeli-law": "2026-12-19",
   "karstenkreh/gesetz-lean": "2026-12-19",
   "kayarabettu-gif/lean-madison-law": "2026-12-19",
   "kds5601/korean_law_lean": "2026-12-19",
   "khaliloukarl/normvm": "2026-12-19",
+  "king-ty/sizhi": "2026-12-26",
   "kingsley1116/macau-law-lean": "2026-12-19",
   "kkostrzewa/ear-ala": "2026-12-21",
   "kkris0/lean-slovenian-law": "2026-12-19",
