@@ -62,7 +62,8 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
   revised European Social Charter čl. 8 st. 2 forbids the dismissal too, and its Dodatak lets a state lay down an exception for misconduct but makes none; ILO
   Convention 183 čl. 8 and CEDAW čl. 11 st. 2 a are minimum standards, and more favourable national law is kept (Charter čl. H, CEDAW čl. 23). Going below the
   Charter is another matter: state čl. 34, a ban by reason, leaves grounds the Charter forbids (BIH-2791, 2792), and so does RS
-  čl. 37 st. 7 on probation (BIH-2824).
+  čl. 37 st. 7 on probation (BIH-2824). A special law on public employment that is silent on pregnancy has the protection of the labour law it sends to: a full ban
+  in the FBiH and cantons, the ban by reason in the state laws (BIH-3316 to 3320; `documentation/leads/mh-1995-civil-service-police-maternity.md`).
 
 ## 'Smatra se' with and without a proviso on proof
 

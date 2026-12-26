@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1995 · Civil service and police laws vs Social Charter čl. 8 st. 2 (dismissal of pregnant women): five state candidates (BIH-3316 to 3320); none in the FBiH and cantons, whose labour laws ban the dismissal fully; RS and Brčko laws not in corpus/.
 - 2026-12-26 · MH-1997 · BIH-2250 rejected: forging a bill of exchange or cheque for circulation falls under KZ FBiH čl. 256 alone, special to čl. 373 as a whole (proved); the other readings leave no collision either
 - 2026-12-26 · MH-2331 · Ingested the state gender equality law (32/10) and the access to information laws of FBiH (32/01, 48/11), RS (20/01) and Brčko (38/25), with all norms (588); 72/12 in the Tier 1 register was a bylaw, not an amendment; candidate search: MH-2361
 - 2026-12-26 · MH-2320 · Law on obligations as applied in RS (1090 articles, 2479 norms; 17/93, 3/96, 74/04; 39/03 not found) and in Brčko (the SFRJ law, 1032 articles, 2367 norms), `scripts/corpus/rs_brcko_obligations.py`; candidate search MH-2350

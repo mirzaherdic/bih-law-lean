@@ -173201,5 +173201,376 @@
     "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. A decree of the cantonal Government applies the federal law 'kao kantonalni zakon' (1/12, 1/14); čl. 59 is not among its exceptions. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. (3) Whether a decree may do this at all is BIH-1392 (čl. 74a asks for laws of the canton); if it may not, čl. 59 does not bind in this canton and nothing collides. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: the suspension rests on a decree of the canton, a lower rank in another legal order. The higher rank of the ZKP names the norm to apply but does not settle the pair, and no clause of either act does. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
     "found_in": "MH-1947",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3316",
+    "title": "Pregnant civil servant of an institution of BiH with an unsatisfactory probation or two negative ratings in a row: relieved of duty and employment ends (state Zakon o državnoj službi čl. 29 st. 3, čl. 50 st. 1) vs a dismissal is unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 29 st. 3",
+        "quote": "b) nezadovoljavajuća, institucija razrješava dužnosti državnog službenika, kojem prestaje radni odnos bez prava na otpremninu.",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 50 st. 1",
+        "quote": "i) nezadovoljavajućeg probnog perioda; j) dvije uzastopno negativne ocjene rada;",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 45",
+        "quote": "Na državnog službenika primjenjuju se Zakon o radu u institucijama Bosne i Hercegovine i drugi zakoni koji reguliraju prava i obaveze iz radnih odnosa, osim ako ovim zakonom nije drugačije utvrđeno.",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "article": "čl. 34",
+        "quote": "Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "čl. 8 st. 2",
+        "quote": "2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "Dodatak",
+        "quote": "Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      }
+    ],
+    "explanation": "Found in MH-1995. Who: a civil servant of an institution of BiH who has told the institution that she is pregnant, or is on maternity leave, and whose twelve-month probation was rated unsatisfactory (čl. 29 st. 1, 3 b), or whose work was rated negative twice in a row (čl. 50 st. 1 j). The institution relieves her of duty and her employment ends. A rating can fall in the leave: where she worked too little to be rated, the results of the year before count (čl. 30 st. 6). Čl. 45 sends to the labour law of the institutions for what it does not settle, but čl. 34 of that law forbids only a dismissal because of the pregnancy, and no article of the special law speaks of the dismissal of a pregnant woman. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; a poor result at work is none of them. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 50 says that the employment ends ('prestaje radni odnos'), which may be an ending by law and no notice. For probation čl. 29 st. 3 names the institution's own act ('razrješava dužnosti'), so that ground is the stronger one. The end of probation might also be compared with the end of a fixed term (exception c), but she was appointed without a term and only confirmed after it. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than the law of 2002; whether the words of čl. 29 st. 3 b and čl. 50 st. 1 i, j were enacted again after it (43/09, 8/10, 40/12, 93/17, 18/24) must be settled first, as lex posterior may otherwise decide the pair for the Charter. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way.",
+    "found_in": "MH-1995",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3317",
+    "title": "Pregnant civil servant of an institution of BiH declared surplus and not placed elsewhere: relieved of duty (state Zakon o državnoj službi čl. 33 st. 3, čl. 50 st. 1) vs a dismissal is unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 33 st. 3",
+        "quote": "b) ukoliko je prijevremeno penzionisanje nemoguće, organ nadležan za postavljenje razrješava dužnosti prekobrojnog državnog službenika",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 33 st. 1",
+        "quote": "Prekobrojnost nastaje isključivo kao posljedica reorganizacije ili smanjenja obima poslova institucije.",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 50 st. 1",
+        "quote": "f) prekobrojnosti;",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u institucijama Bosne i Hercegovine",
+        "article": "čl. 45",
+        "quote": "Na državnog službenika primjenjuju se Zakon o radu u institucijama Bosne i Hercegovine i drugi zakoni koji reguliraju prava i obaveze iz radnih odnosa, osim ako ovim zakonom nije drugačije utvrđeno.",
+        "gazette": "Službeni glasnik BiH 12/02, 19/02, 8/03, 35/03, 4/04, 17/04, 26/04, 37/04, 48/05, 2/06, 32/07, 43/09, 8/10, 40/12, 93/17, 18/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=0ceb9d17-d541-47be-a2e1-b9e2296de5ba&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "article": "čl. 34",
+        "quote": "Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "čl. 8 st. 2",
+        "quote": "2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "Dodatak",
+        "quote": "Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      }
+    ],
+    "explanation": "Found in MH-1995. Who: a civil servant of an institution of BiH who has told the institution that she is pregnant, or is on maternity leave, when a reorganisation or less work makes her surplus (čl. 33 st. 1). If no similar vacant post is found and early retirement is impossible, the appointing body relieves her of duty (čl. 33 st. 3 b) and her employment ends (čl. 50 st. 1 f). Nothing postpones it. Čl. 45 sends to the labour law of the institutions for what it does not settle, but čl. 34 of that law forbids only a dismissal because of the pregnancy, and no article of the special law speaks of the dismissal of a pregnant woman. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as an exception that the undertaking ceases to operate, not that there is less work or a reorganisation while the body goes on. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 50 says that the employment ends ('prestaje radni odnos'), but čl. 33 st. 3 b names an act of the body ('razrješava dužnosti'), which is easier to read as a dismissal than an ending by law. Where the reorganisation abolishes the whole institution, exception b covers the case: leave it out. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than the law of 2002; the notes on the text show only 18/24 changing čl. 33 after it, and there only st. 3 c (severance pay), so lex posterior may decide the pair for the Charter. Date st. 3 b first. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way.",
+    "found_in": "MH-1995",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3318",
+    "title": "Pregnant police officer of the institutions of BiH rated 'ne zadovoljava' after probation or twice in a row: dismissed (state Zakon o policijskim službenicima čl. 63 st. 3, čl. 82 st. 1, čl. 119) vs a dismissal is unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 63 st. 3",
+        "quote": "b) \"ne zadovoljava\" - policijski organ otpušta tog policijskog službenika koji gubi svoj status bez prava na nadoknadu zbog otpuštanja iz službe.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 82 st. 1",
+        "quote": "Po proteku tog roka, ukoliko nije došlo do zadovoljavajućeg stepena poboljšanja u radu, može se poduzeti sljedeće: … 2. prestanak radnog odnosa.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 119",
+        "quote": "2. kada dobije ocjenu \"ne zadovoljava\" na kraju probnog rada; … 5. kada dva puta uzastopno dobije negativnu ocjenu za rad (član 82.);",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 95",
+        "quote": "Zakon o radnim odnosima i ostali zakoni kojima se uređuju prava i obaveze iz radnog odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim zakonom.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "article": "čl. 34",
+        "quote": "Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "čl. 8 st. 2",
+        "quote": "2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "Dodatak",
+        "quote": "Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      }
+    ],
+    "explanation": "Found in MH-1995. Who: a police officer of the institutions of BiH (among them the Border Police) who has told the police body that she is pregnant, or is on maternity leave, and who was rated 'ne zadovoljava' at the end of the twelve-month probation (čl. 63 st. 3 b), or again three months after a negative yearly rating (čl. 82 st. 1, čl. 119 t. 5). After probation the police body dismisses her ('otpušta'); after the second rating it may end her employment or move her to another post. Čl. 95 sends to the labour law of the institutions for what it does not settle, but čl. 34 of that law forbids only a dismissal because of the pregnancy, and no article of the special law speaks of the dismissal of a pregnant woman. Čl. 40 of the police law forbids a dismissal only because of a temporary incapacity or an injury on duty. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; a poor result at work is none of them. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 119 says that the employment ends and the status is lost 'automatski', which may be an ending by law and no notice; čl. 63 st. 3 b and čl. 82 st. 1 name an act of the police body. For the second rating čl. 82 lets the body choose a transfer, so it can honour the Charter there: the clash is only that the law permits what the Charter calls unlawful. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than the law of 2004; whether 35/09 or 7/12 enacted čl. 63, 82 or 119 again must be settled first, as lex posterior may otherwise decide the pair for the Charter. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way.",
+    "found_in": "MH-1995",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3319",
+    "title": "Pregnant police officer of the institutions of BiH declared surplus and not placed elsewhere: dismissed (state Zakon o policijskim službenicima čl. 68 st. 5) vs a dismissal is unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 68 st. 5",
+        "quote": "Ukoliko ne postoji mogućnost prijevremenog penzionisanja, policijski organ otpustit će policijskog službenika koji je proglašen viškom.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 68 st. 1",
+        "quote": "Višak radne snage može se pojaviti isključivo u slučaju reorganizacije ili smanjenja obima rada policijskog organa.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 119",
+        "quote": "8. zbog viška radnika;",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
+        "article": "čl. 95",
+        "quote": "Zakon o radnim odnosima i ostali zakoni kojima se uređuju prava i obaveze iz radnog odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim zakonom.",
+        "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=a73cb72c-d51b-48f4-a6e7-b849ba2540b9&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "article": "čl. 34",
+        "quote": "Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "čl. 8 st. 2",
+        "quote": "2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "Dodatak",
+        "quote": "Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      }
+    ],
+    "explanation": "Found in MH-1995. Who: a police officer of the institutions of BiH who has told the police body that she is pregnant, or is on maternity leave, when a reorganisation or less work makes her surplus (čl. 68 st. 1, 2). If she cannot be moved and early retirement is impossible, the police body must dismiss her ('otpustit će', st. 5). Nothing postpones it. Čl. 95 sends to the labour law of the institutions for what it does not settle, but čl. 34 of that law forbids only a dismissal because of the pregnancy, and no article of the special law speaks of the dismissal of a pregnant woman. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as an exception that the undertaking ceases to operate, not that there is less work or a reorganisation while the body goes on. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 119 speaks of an automatic loss of status, but čl. 68 st. 5 plainly orders the employer to dismiss, so the doubt of BIH-2792 (an ending by law) is weak here. Where the police body itself is abolished, exception b covers the case: leave it out. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than the law of 2004; whether 35/09 or 7/12 enacted čl. 68 again must be settled first, as lex posterior may otherwise decide the pair for the Charter. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way.",
+    "found_in": "MH-1995",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3320",
+    "title": "Pregnant employee of the Indirect Taxation Authority with poor results after extra training or an unsatisfactory probation: employment ends (Zakon o Upravi za indirektno oporezivanje čl. 51 st. 3, čl. 52 st. 8) vs a dismissal is unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Upravi za indirektno oporezivanje",
+        "article": "čl. 51 st. 3",
+        "quote": "Ako i nakon obuke iz stava (1) ovog člana u narednom periodu ocjenjivanja ne postigne zadovoljavajuće rezultate, zaposlenom prestaje radni odnos.",
+        "gazette": "Službeni glasnik BiH 89/05",
+        "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Upravi za indirektno oporezivanje",
+        "article": "čl. 52 st. 8",
+        "quote": "Ako ocjena o radu zaposlenog ne zadovoljava, neposredni rukovodilac predalaže prestanak radnog odnosa.",
+        "gazette": "Službeni glasnik BiH 89/05",
+        "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Upravi za indirektno oporezivanje",
+        "article": "čl. 34 st. 3",
+        "quote": "Na državne službenike u UIO primjenjuju se odredbe Zakona o državnoj službi u institucijama BiH, osim ako nije drugačije propisano ovim zakonom",
+        "gazette": "Službeni glasnik BiH 89/05",
+        "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Upravi za indirektno oporezivanje",
+        "article": "čl. 34 st. 4",
+        "quote": "Na zaposlenike se primjenjuju odredbe Zakona o radu u institucijama BiH, osim ako nije drugačije propisano ovim zakonom",
+        "gazette": "Službeni glasnik BiH 89/05",
+        "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "article": "čl. 34",
+        "quote": "Poslodavac ne može odbiti zaposliti ženu zbog njene trudnoće ili joj zbog toga stanja otkazati ugovor o radu",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "čl. 8 st. 2",
+        "quote": "2 smatra nezakonitim da poslodavac da ženi otkaz tokom vremena od kada obavijesti poslodavca da je trudna, do kraja porodiljskog odsustva, ili da joj da otkaz tako da otkazni rok ističe tokom tog razdoblja;",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Evropska socijalna povelja (revidirana)",
+        "article": "Dodatak",
+        "quote": "Ova se odredba neće tumačiti na način da predviđa apsolutnu zabranu. Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima: a ako je zaposlena žena kriva zbog kršenja pravila ponašanja, čime se opravdava raskid radnog odnosa; b ako odnosno poduzeće prestane djelovati; c ako je istekao rok predviđen ugovorom o zapošljavanju.",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/08",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
+      }
+    ],
+    "explanation": "Found in MH-1995. Who: a civil servant or employee of the Indirect Taxation Authority who has told it that she is pregnant, or is on maternity leave, and who after a negative rating and extra training again does not reach satisfactory results (čl. 51 st. 1, 3), or whose probation of six months was rated unsatisfactory (čl. 52 st. 2, 4, 8). Her employment ends, or her superior proposes that it end. Čl. 34 sends to the civil service law and to the labour law of the institutions for what this law does not settle. Čl. 34 of that labour law forbids only a dismissal because of the pregnancy, and neither the civil service law nor this one speaks of the dismissal of a pregnant woman. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; a poor result at work is none of them. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 51 st. 3 says that the employment ends ('prestaje radni odnos'), which may be an ending by law and no notice; čl. 52 st. 8 speaks only of the superior's proposal, and the decision itself follows from the civil service law čl. 29 st. 3 or the labour law čl. 71 st. 1 f. Čl. 52 st. 5 lets the probation be prolonged for a long justified absence ('može'), which helps her only if the Authority chooses it. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than this law, which no later act in the corpus changes (89/05), so lex posterior may decide the pair for the Charter. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way. The surplus staff of the Authority fall under the civil service law or the labour law (see the other findings).",
+    "found_in": "MH-1995",
+    "found_at": "2026-12-26"
   }
 ]
