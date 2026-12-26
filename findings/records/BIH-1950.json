@@ -3,7 +3,7 @@
   "title": "Naturalisation: no expulsion or removal imposed 'and that this decision is still in force' (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. d)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -16,7 +16,7 @@
       "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranca iz Bosne i Hercegovine, odnosno Federacije ili zaštitna mjera udaljavanja stranca sa teritorije Bosne i Hercegovine, odnosno Federacije od nadležnog organa uspostavljenog Ustavom Bosne i Hercegovine ili Ustavom Federacije Bosne i Hercegovine i da je ova odluka još na snazi"
     }
   ],
-  "explanation": "An Austrian who has lived in Sarajevo for ten years and was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions the applicant must meet ('ako ispunjava sljedeće uvjete', all of tač. a to l), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody can meet tač. d, so nobody could be naturalised under čl. 8. What was meant is that no such measure is in force. The state citizenship law (22/16) čl. 9 st. 1 tač. d has the same words ('i da je ova odluka još uvijek na snazi'), so it does not cure the fault. The rulebook 85/16 čl. 24 st. 3 tač. b words the evidence rightly: no measure imposed 'koja je još na snazi'. Doubts: (1) a court or the Ministry would read the point as the rulebook does, since the literal text empties čl. 8; so read it has cases (live_as_meant); (2) 'ova odluka' has no other decision in the item to refer to. The proof leaves the other eleven points open: the rule is dead whatever they ask. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md); proved in MH-1406.",
+  "explanation": "An Austrian who has lived in Sarajevo for ten years and was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions the applicant must meet ('ako ispunjava sljedeće uvjete', all of tač. a to l), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody can meet tač. d, so nobody could be naturalised under čl. 8. What was meant is that no such measure is in force. The state citizenship law (22/16) čl. 9 st. 1 tač. d has the same words ('i da je ova odluka još uvijek na snazi'), so it does not cure the fault. The rulebook 85/16 čl. 24 st. 3 tač. b words the evidence rightly: no measure imposed 'koja je još na snazi'. Doubts: (1) a court or the Ministry would read the point as the rulebook does, since the literal text empties čl. 8; so read it has cases (live_as_meant); (2) 'ova odluka' has no other decision in the item to refer to. The proof leaves the other eleven points open: the rule is dead whatever they ask. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md); proved in MH-1406. Cross-check (MH-1752, BihLaw.Findings.Bih1950CrossCheck): a second, independent formalization proves the same dead rule. Same conditions: points a to l cumulative, the other eleven left open as a parameter, two clauses of tač. d joined by 'i', 'ova odluka' read as the decision that imposed the measure. Differences: (1) the cross-check makes 'od nadležnog organa uspostavljenog Ustavom' a condition of the measure in both clauses, the first module counts only such measures from the start; the cases are the same; (2) the controls differ in form only: both show the rulebook's wording live. The doubt that an authority would read the point as the rulebook does is about its application, not about the text as printed, and does not remove the defect.",
   "found_in": "MH-1404",
   "found_at": "2026-12-24",
   "defect": {
@@ -26,6 +26,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih1950",
-    "theorem": "BihLaw.Findings.Bih1950.defect"
+    "theorem": "BihLaw.Findings.Bih1950.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1950CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1950CrossCheck.defect",
+      "issue": "MH-1752"
+    }
   }
 }

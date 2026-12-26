@@ -3,7 +3,7 @@
   "title": "Release from citizenship: citizenship ends on the day the decision is served (FBiH Zakon o državljanstvu čl. 25 st. 1) vs the decision enters into force 60 days after delivery to the Ministry of Civil Affairs (čl. 36 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "rješenja o prestanku državljanstva Federacije prema čl. 20. i 21. ovog zakona moraju se dostaviti Ministarstvu civilnih poslova u roku 21 dan od dana donošenja rješenja. Ta rješenja stupaju na snagu 60 dana nakon što se dostave Ministarstvu civilnih poslova."
     }
   ],
-  "explanation": "The Federal Ministry releases a woman from citizenship under čl. 20, serves the decision on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 25 st. 1 her citizenship ended on 1 March; by čl. 36 st. 1 the decision has no force until 9 May, so until then she is still a citizen. A registry asked for a certificate of citizenship in April must refuse it under the one and issue it under the other (čl. 43 st. 1). Neither article mentions the other. The state citizenship law (22/16) has the same two rules (čl. 24 st. 1, čl. 32 st. 2) and does not settle them. Doubts: (1) the clash is avoided if the decision is served only after it enters into force (no_collision_if_served_in_force), as the rulebook 85/16 čl. 60 st. 2 orders for acquisition, but nothing orders it for loss (čl. 68 to 70); (2) čl. 36 may be read as the special rule for decisions under čl. 20 and 21, with čl. 25 left for the other grounds, but čl. 39 st. 4 applies čl. 25 to release, and čl. 36 also covers decisions not yet served, so neither is narrower (conflict_release_part). BIH-1943 concerns the moment of the entry in the register, not the day of the end. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md); proved in MH-1406.",
+  "explanation": "The Federal Ministry releases a woman from citizenship under čl. 20, serves the decision on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 25 st. 1 her citizenship ended on 1 March; by čl. 36 st. 1 the decision has no force until 9 May, so until then she is still a citizen. A registry asked for a certificate of citizenship in April must refuse it under the one and issue it under the other (čl. 43 st. 1). Neither article mentions the other. The state citizenship law (22/16) has the same two rules (čl. 24 st. 1, čl. 32 st. 2) and does not settle them. Doubts: (1) the clash is avoided if the decision is served only after it enters into force (no_collision_if_served_in_force), as the rulebook 85/16 čl. 60 st. 2 orders for acquisition, but nothing orders it for loss (čl. 68 to 70); (2) čl. 36 may be read as the special rule for decisions under čl. 20 and 21, with čl. 25 left for the other grounds, but čl. 39 st. 4 applies čl. 25 to release, and čl. 36 also covers decisions not yet served, so neither is narrower (conflict_release_part). BIH-1943 concerns the moment of the entry in the register, not the day of the end. Text: the citizenship law is 34/16 (no amending act found). Found in MH-1404 (documentation/leads/mh-1404-citizenship-law.md); proved in MH-1406. Cross-check (MH-1752, BihLaw.Findings.Bih1952CrossCheck): a second, independent formalization proves the conflict on the same conditions (a served decision, residence known; a decision under čl. 20 or 21 delivered to the Ministry of Civil Affairs, not returned under čl. 36 st. 2) and the same reading of čl. 36: a decision not yet in force ends nothing, which is an inference from 'stupaju na snagu'. Each witness falls under both articles in the other module too. Differences: (1) the first module has decisions on acquisition among its situations, the cross-check only those that end citizenship, with an international agreement (čl. 24) as a further ground; the conditions cross either way; (2) the cross-check shows that doubt (2) is exact: if only decisions already served, of persons with a known residence, are compared, čl. 36 is the narrower rule and would prevail (settled_if_only_served). Čl. 39 st. 4 answers it, since it names release and sends it to čl. 25; with release alone compared the conditions are equal and nothing orders the articles (conflict_release). None removes the conflict.",
   "found_in": "MH-1404",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1952",
-    "theorem": "BihLaw.Findings.Bih1952.conflict"
+    "theorem": "BihLaw.Findings.Bih1952.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1952CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1952CrossCheck.conflict",
+      "issue": "MH-1752"
+    }
   }
 }
