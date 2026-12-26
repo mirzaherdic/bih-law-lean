@@ -1,6 +1,6 @@
 {
   "id": "BIH-2393",
-  "title": "Temporary connection of a building without a building permit to the electricity network in Unsko-sanski kanton: may be made where the area has no planning documents (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs it may not be connected unless legalisation is under way (USK Zakon o prostornom uređenju i građenju čl. 125 st. 2)",
+  "title": "Temporary connection of a building without a building permit to the electricity network in Unsko-sanski kanton: may be made where the area has no planning documents or legalisation is under way (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs it may not be connected, unless it is a finished dwelling or holiday house being legalised (USK Zakon o prostornom uređenju i građenju čl. 125 st. 2–3)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -23,6 +23,15 @@
       "article": "čl. 78 st. 2 tač. a",
       "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
       "quote": "ako se izgrađeni objekat nalazi na području gdje nisu doneseni planski dokumenti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o električnoj energiji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 78 st. 2 tač. b",
+      "url": "https://fbihvlada.gov.ba/bs/8-zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine",
+      "quote": "ako je izgrađeni objekat u postupku legalizacije"
     },
     {
       "jurisdiction": "canton:Unsko-sanski",
@@ -50,9 +59,31 @@
       "article": "čl. 125 st. 3",
       "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
       "quote": "Izuzetno, objekti (stambeni i vikend objekti) izgrađeni bez odobrenja za građenje mogu se privremeno priključiti na komunalne instalacije i drugu infrastrukturu"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 125 st. 3 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "da je u toku postupak njegove legalizacije"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 127",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Građevine izgrađene do 23.05.1974. godine bez odobrenja za građenje ne smatraju se bespravno izgrađenim građevinama."
     }
   ],
-  "explanation": "Situation: a house in Unsko-sanski kanton, built without a building permit in an area without planning documents, not in a legalisation procedure; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily (tač. a); the canton's law forbids it: its only exception (čl. 125 st. 3) asks both that legalisation is under way and that the building is a finished dwelling or holiday house. The responsible person who approves the connection commits the criminal offence of čl. 164 st. 2. The same holds for a business building in legalisation, which the federal tač. b covers and the cantonal exception does not. Priority: two legal orders, neither law yields to the other by a clause; the federal law may prevail, and is the more specific on electricity, but naming the norm to apply does not settle the conflict (docs/method/conflicts.md). Doubt: 'može' in čl. 78 st. 2 leaves the operator free not to connect, so both can be kept by refusing; the conflict is between a permission and a prohibition. Related: BIH-0770 (Srednjobosanski kanton and the federal planning law). Electricity text: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); the canton's text as in its corpus/ folder (meta.json).",
+  "explanation": "Proved in MH-1802 (theorem conflict: GenuineConflict). Situation: a house of 250 m² in Unsko-sanski kanton, built without a building permit after 1974 in an area without planning documents, not being legalised; its owner has the certificate of the competent body. The federal law allows the distribution system operator to connect it temporarily; the canton's law forbids it, because its exception (čl. 125 st. 3) asks that legalisation is under way. The responsible person who approves the connection commits the criminal offence of čl. 164 st. 2, and the legal person is fined (čl. 176). 'Planski dokumenti' in tač. a is not defined in the electricity law, and the planning laws count the canton's spatial plan among them. The conflict is proved on both readings: where no planning document of any level covers the area (conflict, whichever reading), and, if a plan of a wider area does not exclude the case, also where only such a plan exists (conflict_widerPlan). If any plan counts, tač. a is rarely met; conflict_legalisation rests on tač. b alone. The case of tač. b is a business building being legalised: the canton's exception covers only finished dwellings and holiday houses, with a written consent (st. 4). The title was widened to include it. The witness is over 200 m² because the canton asks no building permit for a smaller house (čl. 107 st. 1 tač. a); buildings finished by 23. 5. 1974 are outside the ban (čl. 127). Priority: two legal orders, and neither law yields to the other by a clause; the federal law may prevail, which names the norm to apply and does not settle the conflict (docs/method/conflicts.md, unsettled_of_order_ne). The FBiH planning law čl. 100 st. 2 does not stand in the way of the federal permission: čl. 78 st. 2 prevails over it (BihLaw.Findings.Bih0946.electricity_settled). Doubt: 'može' leaves the operator free not to connect, so refusing keeps both laws; the conflict is between a permission and a prohibition. 'Izuzetno od stava (1)' can also be read as lifting only the federal law's own ban; the conflict is proved on the words 'može izvršiti'. Related: BIH-0770, BIH-2390 to 2394. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (60/23); corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (consolidated text 8/25 with 8/26 applied).",
   "found_in": "MH-1457",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2393",
+    "theorem": "BihLaw.Findings.Bih2393.conflict"
+  }
 }

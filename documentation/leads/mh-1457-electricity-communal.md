@@ -52,7 +52,7 @@
 
 | Provisions | Reason |
 |---|---|
-| E čl. 78 st. 2 vs ZPP čl. 100 st. 2 (prison for approving the connection of an unlawful building) | Same order and rank; E is later and special |
+| E čl. 78 st. 2 vs ZPP čl. 100 st. 2 (prison for approving the connection of an unlawful building) | Same order and rank; E is later and special (proved in MH-1802: `BihLaw.Findings.Bih0946.electricity_settled`) |
 | SBK ZG čl. 45 st. 2 vs E čl. 78 st. 1, 2 | The cantonal permission is 'u skladu sa zakonskim propisima iz navedenih oblasti', which brings in E čl. 78. BIH-0770 says so already |
 | SBK ZG čl. 59 st. 6 (certificate of connection) vs E čl. 77 st. 2 tač. b (use permit first) | St. 6 is about the documents of st. 3, buildings finished by 23. 5. 1974, not the use permit |
 | USK čl. 107 st. 1 tač. n, st. 2 vs E čl. 139 st. 3 (no building permit for a low-voltage connection) | The canton asks no building permit either, only an urban-planning consent |

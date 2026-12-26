@@ -40,8 +40,9 @@ Second formalization, written without reading `BihLaw.Findings.Bih0946` or the f
   the electricity network. The finding's explanation pointed to the FBiH Zakon o električnoj energiji (60/23), which was then
   read: čl. 78 st. 1 forbids connecting a building without a permit, st. 2 tač. b lets the operator connect it temporarily
   "ako je izgrađeni objekat u postupku legalizacije", with a certificate of the body competent for building permits. That law
-  is of the same order and rank as čl. 100 st. 2, later, and special to electricity. Whether it takes the case out of the offence
-  is not decided here; it is written as an exception, so that nothing proved rests on electricity. The witness is now water.
+  is of the same order and rank as čl. 100 st. 2, later, and special to electricity. It takes the case out of the offence
+  (`BihLaw.Findings.Bih0946.electricity_settled`, MH-1802; MH-1202 had left that open); it is written as an exception, so that nothing
+  proved rests on electricity. The witness is now water.
 * 'Dozvolit će se' is a duty to allow, so also a permission to approve: modelled as the permission. The addressee is the
   person who approves for the provider, a legal person (čl. 6 st. 4 'pravni subjekti ovlašteni za pružanje usluga').
 -/
