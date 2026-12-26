@@ -306,12 +306,14 @@ Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20
 
 ## State bylaws on state aid (MH-2206)
 
-Acts: `state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj-pomoci-i-pracenje-drzavne-pomoci` (64/13), `state/poslovnik-o-radu-vijeca-za-drzavnu-pomoc-bosne-i-hercegovine` (4/17); no norms yet
+Acts: `state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj-pomoci-i-pracenje-drzavne-pomoci` (64/13), `state/poslovnik-o-radu-vijeca-za-drzavnu-pomoc-bosne-i-hercegovine` (4/17); norms: MH-2219 (26 and 123, every paragraph and item linked)
 
 - **FBiH decrees**, and the leads that join both: `corpus/notes/fbih--state-aid.md`.
 - **64/13** is older than the amendment 39/20 of the law. The Council asks for corrections within 15 days (čl. 2 st. 5), the grantor corrects within 15 (st. 6). Yearly data by 15 March through the implementing body (čl. 3).
 - **Rules of procedure**: seven members for a session (čl. 11) and seven votes for a decision (čl. 15).
 - **Leads, not searched**: 4/17 čl. 22 puts the rules in force on the day of adoption (8. 11. 2016), before publication (20. 1. 2017) (MH-2220); the 90 days of 64/13 čl. 4 st. 1 run after the recovery decision, those of the law (čl. 18 st. 3) before it.
+- **More leads from the extraction (MH-2219), not searched** (MH-2220): 4/17 čl. 10 st. 7 makes the materials an official secret, čl. 19 st. 4 makes all information on the work available under the law on access to information; čl. 14 st. 4 bars abstaining, čl. 14 st. 10 provides for a vote without a decision;
+  čl. 12 st. 2 lets at most two members take part from afar, čl. 10 st. 6 and 14 st. 9 whole sessions; čl. 18 is printed with paragraphs (1) to (3), then (6) to (8); 64/13 čl. 2 st. 6 gives 15 days without a starting point; its st. 1 has every aid notified, the law čl. 12 st. 1 excepts aid of čl. 6 st. 1.
 
 ## State decision on de minimis aid (MH-2223)
 
