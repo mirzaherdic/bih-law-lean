@@ -359,6 +359,7 @@ Every section of the source records in this directory and the files that hold it
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Courts and review of legal acts (MH-2318) | `brcko` |
 | Courts and the Constitutional Court (MH-2318) | `rs` |
+| Law on obligations (MH-2320) | `rs--obligations`, `brcko` |
 | Bankruptcy and liquidation laws (MH-2321) | `fbih--insolvency`, `brcko` |
 | Bankruptcy and liquidation laws (MH-2322) | `rs--insolvency` |
 | Law on contributions (MH-2323) | `rs--finance` |

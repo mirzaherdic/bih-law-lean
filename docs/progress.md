@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2320 · Law on obligations as applied in RS (1090 articles, 2479 norms; 17/93, 3/96, 74/04; 39/03 not found) and in Brčko (the SFRJ law, 1032 articles, 2367 norms), `scripts/corpus/rs_brcko_obligations.py`; candidate search MH-2350
 - 2026-12-26 · MH-1972 · Cross-check: BIH-2266 and BIH-2268 certified; second formalizations agree on the conditions (BIH-2268 with the open term on the prison's assessment). BIH-2266 arose when 42/10 čl. 26 deleted KZ čl. 56 st. 3.
 - 2026-12-26 · MH-1968 · Cross-check of four FBiH criminal code findings: BIH-2251 (čl. 387), BIH-2258 (čl. 380/381) and BIH-2260 (čl. 382b/383) certified; BIH-2252 (čl. 345 st. 3/4) proved twice but kept a candidate, because st. 4 may be the exception to st. 3. The blind modules were written and built before, but committed after, the first modules were opened (a failed git add).
 - 2026-12-26 · MH-1971 · Blind cross-check of BIH-2257, 2259, 2263, 2264 (FBiH Krivični zakon, two penalty bands for one act): all four proved a second time and certified.

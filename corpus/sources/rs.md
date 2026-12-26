@@ -7,6 +7,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
+`corpus/sources/rs--obligations.md`: law on obligations.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 `corpus/sources/rs--labour.md`: labour, strike, safety at work and labour disputes.
 
