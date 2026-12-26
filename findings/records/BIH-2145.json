@@ -3,7 +3,7 @@
   "title": "Substitute panel of the higher court when a first-instance court has too few judges (FBiH Zakon o krivičnom postupku čl. 450 st. 1): tied to the panel 'predviđeno u članu 25. stav 5.', but čl. 25 st. 5 provides for no panel; the three-judge panel stands in st. 6",
   "kind": "dead_rule",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "U vijeću sastavljenom od trojice sudija, sud odlučuje o žalbama protiv rješenja kada je to određeno ovim zakonom i donosi druge odluke izvan glavnog pretresa."
     }
   ],
-  "explanation": "The rule is meant for small first-instance courts: when three judges cannot be found, the panel of the next higher court takes over, among other things the appeals on detention with a time limit of 48 hours (čl. 153 st. 9). By its letter it never applies, because the paragraph it names speaks only of single judges and presidents. The other articles that need this panel cite st. 6 (čl. 58, 95, 140b, 148, 149, 150, 153, 243, 337 and others). The linter does not report the reference, since a st. 5 exists. The same shape as BIH-0624, BIH-0441 and BIH-0431. Doubt: the purpose is clear and a court will probably read st. 6 for st. 5. Found in MH-1298 (documentation/screening/mh-1298.json). Proved in MH-1590 (BihLaw.Findings.Bih2145.defect : DeadRule). How it arose, read in the acts: čl. 25 has had the same six paragraphs since 35/03, and čl. 450 st. 1 then cited st. 6; 9/09 čl. 141 changed the number itself ('U članu 450. u stavu (1) broj \"6\" zamjenjuje se brojem \"5\"'). No paragraph was moved, so unlike BIH-0624, BIH-0441 and BIH-0431 this is an amendment that broke a good reference. The reading: a panel is 'predviđeno' in the paragraph that sets it up (čl. 25 st. 1, 3, 4 and 6); st. 5 names the 'predsjednik vijeća' only as one of four who decide alone. If that mention were enough, the rule would live for the trial panel of st. 1 (mention_live) and send whole trials to the higher court, against čl. 450 st. 2, which has 'vijeće' decide at the trial. With 'stav 6.' the rule lives (repaired_live).",
+  "explanation": "The rule is meant for small first-instance courts: when three judges cannot be found, the panel of the next higher court takes over, among other things the appeals on detention with a time limit of 48 hours (čl. 153 st. 9). By its letter it never applies, because the paragraph it names speaks only of single judges and presidents. The other articles that need this panel cite st. 6 (čl. 58, 95, 140b, 148, 149, 150, 153, 243, 337 and others). The linter does not report the reference, since a st. 5 exists. The same shape as BIH-0624, BIH-0441 and BIH-0431. Doubt: the purpose is clear and a court will probably read st. 6 for st. 5. Found in MH-1298 (documentation/screening/mh-1298.json). Proved in MH-1590 (BihLaw.Findings.Bih2145.defect : DeadRule). How it arose, read in the acts: čl. 25 has had the same six paragraphs since 35/03, and čl. 450 st. 1 then cited st. 6; 9/09 čl. 141 changed the number itself ('U članu 450. u stavu (1) broj \"6\" zamjenjuje se brojem \"5\"'). No paragraph was moved, so unlike BIH-0624, BIH-0441 and BIH-0431 this is an amendment that broke a good reference. The reading: a panel is 'predviđeno' in the paragraph that sets it up (čl. 25 st. 1, 3, 4 and 6); st. 5 names the 'predsjednik vijeća' only as one of four who decide alone. If that mention were enough, the rule would live for the trial panel of st. 1 (mention_live) and send whole trials to the higher court, against čl. 450 st. 2, which has 'vijeće' decide at the trial. With 'stav 6.' the rule lives (repaired_live). Cross-check (MH-1924): certified. The second formalization (BihLaw.Findings.Bih2145CrossCheck.defect, DeadRule) was written from the claim and the articles, built and committed (f7bab8bdd) before the first module and this explanation were opened. Both read the same joined conditions (a court that tries only at first instance, too few judges, a panel that čl. 25 st. 5 provides for) and the same exceptions (čl. 450 st. 2 and 3), and take 'predviđeno' as a panel the paragraph itself sets up. Both prove that the rule would live with 'stav 6.' and also if the mention of the 'predsjednik vijeća' were enough. Differences, none of which gives the rule a case: (1) the second lists every body čl. 25 names, single judges included, with the size of each panel, and derives that st. 5 has no panel (no_panel_in_stav_5); the first says directly which paragraph provides for which panel; (2) the second counts judges (fewer than three), the first has one field for too few; (3) the second takes the panels of st. 1 and st. 4 as one body and makes reopening a kind of business, the first keeps two panels; (4) the second writes 'poslovi iz nadležnosti tog vijeća' as a condition, the first takes the panel from the task.",
   "found_in": "MH-1298",
   "found_at": "2026-12-24",
   "defect": {
@@ -44,6 +44,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih2145",
-    "theorem": "BihLaw.Findings.Bih2145.defect"
+    "theorem": "BihLaw.Findings.Bih2145.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2145CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2145CrossCheck.defect",
+      "issue": "MH-1924"
+    }
   }
 }

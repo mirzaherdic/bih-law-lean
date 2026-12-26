@@ -2683,8 +2683,10 @@ import BihLaw.Findings.Bih2140
 import BihLaw.Findings.Bih2141
 import BihLaw.Findings.Bih2142
 import BihLaw.Findings.Bih2143
+import BihLaw.Findings.Bih2143CrossCheck
 import BihLaw.Findings.Bih2144
 import BihLaw.Findings.Bih2145
+import BihLaw.Findings.Bih2145CrossCheck
 import BihLaw.Findings.Bih2146
 import BihLaw.Findings.Bih2147
 import BihLaw.Findings.Bih2148
