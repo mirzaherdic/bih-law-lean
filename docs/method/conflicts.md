@@ -136,6 +136,15 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
   neither, so st. 3 and 5 apply (BIH-3196, 3197).
 - **The indirect tax procedure law** (89/05) has a clause on contrary laws (čl. 2 st. 2) but is earlier than this law, which has none: a candidate, as under "Two laws that each claim priority" (BIH-3194 to 3198, 3202, 3203).
 
+## The priority clause of the state discrimination law
+
+State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.' Used in MH-2190:
+
+- **It reaches only proceedings under that law**: the lawsuit of čl. 12 and, on the law's own usage (čl. 7 st. 2 tač. j, čl. 15 st. 1 with st. 8), misdemeanour proceedings for its čl. 19 to 21. The second is an inference: say so.
+  It does not reach what an employer or a superior decides before any proceeding: leave the clause out of `overrides` there.
+- **Dates**: čl. 19 to 23 and 24 st. 1 to 3 are from 59/09 (in force 5. 8. 2009). An older state law whose conditions cross with it gives way by *posterior* alone (BIH-3166, 3171, rejected).
+- **A later state law** in such proceedings: the clause and the later date point opposite ways, as in BIH-1600.
+
 ## The milder later law and misdemeanours
 
 A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):

@@ -23,6 +23,10 @@ Read in part: Ustav BiH čl. II; European Convention čl. 6 st. 2, čl. 14; CEDA
 
 Certify issue: MH-2190. The weakest are BIH-3169 (st. 3 may be meant for lawsuits only) and BIH-3171 (two open terms).
 
+**Results of MH-2190**: BIH-3166 and BIH-3171 rejected (the ZZD is later and the conditions cross, so *posterior* settles both). BIH-3167, 3168, 3169 and 3170 proved once; the readings each rests on are in its
+`explanation`. The Krivični zakon BiH and the state law on gender equality are in `corpus/` now and were read for BIH-3167 and BIH-3168. BIH-3168 is a permission conflict (the employer may refuse the father, it need not);
+its twin BIH-3183 (MH-2188) raises the same question.
+
 ## Leads of the extraction (`corpus/notes/state.md`)
 
 | Lead | Result |

@@ -1,7 +1,7 @@
 {
   "id": "BIH-3168",
-  "title": "Half-time work after maternity leave in the institutions of BiH: a mother has the right without a condition, a father only while the mother works full time (state Zakon o radu u institucijama BiH čl. 38 st. 1 and 2) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
-  "kind": "duty_conflict",
+  "title": "Half-time work after maternity leave in the institutions of BiH: a mother has the right without a condition, a father may be refused it while the mother does not work full time (state Zakon o radu u institucijama BiH čl. 38 st. 1 and 2) vs no different treatment by sex in working conditions, in a lawsuit under the state Zakon o zabrani diskriminacije (čl. 2, 6, 24 st. 1)",
+  "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
   "severity": "medium",
@@ -56,12 +56,39 @@
       "rank": "law",
       "act": "Zakon o zabrani diskriminacije",
       "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 5",
+      "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
       "article": "čl. 24 st. 1",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
       "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: an institution of BiH that decides on the requests of two employees with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 38 gives the mother half-time work (with pay compensation for the other half, čl. 42 st. 2), and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu', so he is turned down although nothing but sex tells the two apart. The discrimination law forbids that difference in working conditions and binds state bodies (čl. 6). Čl. 86d st. 2 of the labour law itself forbids unequal treatment by sex during employment, with its own exceptions. Priority: čl. 38 has its wording from 88/23, so it is later and special, while čl. 24 st. 1 puts the discrimination law first in proceedings under it: the rules point opposite ways (as BIH-1600), and in the employer's own decision there is no such proceeding. Doubts: (1) čl. 38 refuses the father only a contrario; an employer that may grant the same by its own act could follow both laws, though compensation 'saglasno zakonu' has then no basis; (2) čl. 5 of the discrimination law excepts statutory measures with an objective and reasonable justification, and tač. a temporary special measures for women, an open term for a court; the right begins after maternity leave, so recovery from birth does not explain it, and breastfeeding has its own right (čl. 39); čl. 86b of the labour law allows special protection of categories of employees, but only 'u smislu člana 6. ovog zakona'; (3) the state law on gender equality is not in corpus/. Same shape as BIH-2707. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
+  "explanation": "Formalized and proved in MH-2190 (BihLaw.Findings.Bih3168.conflict : GenuineConflict), for the court in a lawsuit under čl. 12 of the discrimination law and only if that court finds the difference neither justified nor proportionate (čl. 5, open terms). Who: an institution of BiH that decides on the requests of two employees with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 38 gives the mother half-time work (with pay compensation for the other half, čl. 42 st. 2) and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu'. The institution refuses him, although nothing but sex tells the two apart, and he sues. The discrimination law forbids that difference in working conditions and binds state bodies (čl. 6). The a contrario reading (settled in MH-2190): from the condition of st. 2 follows that the father has no right and may be refused, not that he must be: čl. 7 of the labour law forbids employers to give less than the law, not more. So the kind was changed from duty_conflict to permission_conflict; an employer that grants both honours both laws (both_granted). Priority: čl. 38 has its wording from 88/23 (published 29. 12. 2023), so it is later and special. Čl. 24 st. 1 puts the discrimination law first 'u postupcima po ovom zakonu'. In the lawsuit the rules therefore disagree, as in BIH-1600; when the employer decides there is no such proceeding and the labour law prevails (settled_outside_lawsuit). Doubts: (1) the clause of 2009 may be held not to bind the later lawmaker; then the labour law prevails in the lawsuit too; (2) čl. 5: for a justification speaks that a lawmaker may protect mothers of small children (čl. 86b of the labour law, but only 'u smislu člana 6. ovog zakona'); against it, that the right begins after maternity leave, that breastfeeding has its own right (čl. 39), that čl. 38 is not temporary (tač. a) and that the mother has the right also when the father is at home; (3) granting the father the hours may leave him without the compensation, which is due 'saglasno zakonu'. The state Zakon o ravnopravnosti spolova (32/10, now in corpus/) forbids the same (čl. 12 st. 2, čl. 13 st. 1 tač. f, g), with an exception for justified rules (čl. 2 st. 5); it has no clause on other laws and is earlier, so čl. 38 prevails over it. Čl. 86d st. 2 of the labour law stands in the same act as the narrower čl. 38. Same shape as BIH-2707; FBiH twin BIH-3183. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
   "found_in": "MH-1792",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3168",
+    "theorem": "BihLaw.Findings.Bih3168.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "čl. 5",
+      "decided_by": "the court deciding the lawsuit",
+      "why": "the law gives no criteria for the justification of a difference a law makes"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "čl. 5",
+      "decided_by": "the court deciding the lawsuit",
+      "why": "a weighing of means and aim for the measures of the list"
+    }
+  ]
 }

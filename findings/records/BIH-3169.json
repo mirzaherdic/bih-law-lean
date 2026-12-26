@@ -1,6 +1,6 @@
 {
   "id": "BIH-3169",
-  "title": "Misdemeanour of discrimination by failing to make a reasonable accommodation: the accused bears the burden of proof (state Zakon o zabrani diskriminacije čl. 15 st. 3, which st. 8 does not exclude) vs presumed innocent until responsibility is proved (state Zakon o prekršajima čl. 5 st. 1 tač. a; European Convention čl. 6 st. 2)",
+  "title": "Misdemeanour of discrimination by failing to make a reasonable accommodation: the accused bears the burden of proof (state Zakon o zabrani diskriminacije čl. 15 st. 3, which st. 8 does not exclude) vs presumed innocent until guilt is proved according to law (European Convention čl. 6 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
@@ -27,15 +27,6 @@
     {
       "jurisdiction": "state",
       "rank": "law",
-      "act": "Zakon o prekršajima",
-      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
-      "article": "čl. 5 st. 1 tač. a",
-      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
-      "quote": "se smatraju nevinim dok se ne dokaže njihova odgovornost u skladu sa zakonom"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
       "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
       "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
       "article": "čl. 6 st. 2",
@@ -52,7 +43,19 @@
       "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the court trying an employer for discrimination (čl. 19 st. 1) because it did not adapt a workplace for an employee with a disability. The evidence is evenly balanced. Čl. 15 st. 3 puts the burden of proof on the opposing party as soon as the person 'smatra' that they suffered from the omission, without the probability st. 1 asks for; st. 8 takes misdemeanour and criminal proceedings out of st. 1 only. Read as written, the court must hold the unproved doubt against the accused, while čl. 5 of the misdemeanour law and čl. 6 st. 2 of the Convention have the accused presumed innocent until responsibility is proved. Čl. 6 st. 2 reaches misdemeanours on the Court's case law ('The milder later law and misdemeanours', docs/method/conflicts.md). Priority: the discrimination law is special, and its clause in čl. 24 st. 1 may settle the pair with the misdemeanour law in its own favour; it cannot do so against the Convention, which has priority over all other law (Constitution čl. II st. 2). Doubts: (1) st. 3 can be read as a case of st. 1, or as a rule for lawsuits only ('protivna strana'), so that st. 8 covers it too: the injured person is not a party that proves anything in misdemeanour proceedings, and this may be the better reading; but st. 8 names st. 1 alone, and 66/16, which rewrote čl. 15, left it so; (2) the Convention allows some presumptions against an accused within reasonable limits; (3) čl. 5 st. 1 leaves the proof 'u skladu sa zakonom'. Text of the Convention: the Bosnian translation of the Council of Europe, not the gazette's. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
+  "explanation": "Formalized and proved in MH-2190 (BihLaw.Findings.Bih3169.conflict : GenuineConflict), on the literal reading of čl. 15 st. 8 and if guilt that only a rule on the burden of proof establishes is not proved 'po zakonu' (open term). Who: the court trying an employer for discrimination (čl. 19) because it did not adapt a workplace for an employee with a disability. The evidence is evenly balanced. Čl. 15 st. 3 puts the burden of proof on the opposing party as soon as the person 'smatra' that they suffered from the omission; st. 8 takes misdemeanour and criminal proceedings out of st. 1 only. Read as written, the court holds the doubt against the accused, while čl. 6 st. 2 of the Convention has the accused presumed innocent. Čl. 6 st. 2 reaches misdemeanours on the Court's case law (docs/method/conflicts.md, 'The milder later law and misdemeanours'). Priority: the discrimination law is later and special and has a clause (čl. 24 st. 1), but the Convention has priority over all other law (Constitution of BiH čl. II st. 2), which names the norm to apply and does not cure the lower one. The state Zakon o prekršajima čl. 5 st. 1 tač. a says the same as the Convention but is an equal, earlier and general law; on this reading it would give way (settled_over_misdemeanour_law), so it is no longer among the norms. Main doubt, whether st. 3 reaches misdemeanour proceedings at all. For: st. 8 names st. 1 alone, and 66/16, which rewrote parts of čl. 15, left it so; 'protivna strana' fits proceedings in Republika Srpska, where the injured person who filed the request is a party (RS Zakon o prekršajima čl. 120 st. 1 item 3, čl. 121 st. 2) and state misdemeanours are tried too (state Zakon o prekršajima čl. 8 st. 1). Against: st. 3 can be read as an easier case of the shift of st. 1, and if the burden may not shift in such proceedings when discrimination was made probable, it may the less when a person only believes it; the law wants to be in line with human rights standards (čl. 1 st. 2); the entity laws put the burden on whoever filed the request (FBiH čl. 69 st. 2, RS čl. 164 st. 7). On that reading nothing collides (no_collision_if_case_of_st1). The text leaves both open, and the second is at least as good: unless a cross-check finds words that decide, the finding stays a candidate. Second doubt: the Convention allows some presumptions against an accused within reasonable limits (no_collision_if_by_law); no judgment on this was read. Text of the Convention: the Bosnian translation of the Council of Europe, not the gazette's. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
   "found_in": "MH-1792",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3169",
+    "theorem": "BihLaw.Findings.Bih3169.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "po zakonu",
+      "article": "čl. 6 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text does not say which presumptions against an accused are still proof according to law"
+    }
+  ]
 }

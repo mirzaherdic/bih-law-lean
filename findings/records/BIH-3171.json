@@ -3,7 +3,7 @@
   "title": "Secretary with a special task in an institution of BiH who because of a disability can work only part of the day: shorter hours are not allowed (state Zakon o državnoj službi čl. 48) vs the employer must take the measures the person needs to stay in employment (state Zakon o zabrani diskriminacije čl. 5 tač. f)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,24 @@
   ],
   "explanation": "Who: an institution of BiH whose secretary with a special task (a post with a mandate of up to five years, čl. 34) becomes disabled and, by the doctor's finding, can go on working six hours a day; nothing else would keep the person in the post, and the institution can bear it. The civil service law forbids shorter hours for this post without an exception. The discrimination law obliges every employer to take the measure needed. Priority: the civil service law is earlier and narrower in the post, the discrimination law later and narrower in the reason; čl. 24 st. 1 speaks only of proceedings under the discrimination law. Doubts: (1) 'nesrazmjeran teret' and 'odgovarajuće mjere' are open terms decided by the employer under court review: the conflict exists only where shorter hours are the fitting measure and no undue burden; čl. 48 may itself be the lawmaker's judgment that this post cannot be done part-time; (2) the duty stands in an item of the list of exceptions, not in a provision of its own, but is worded as a duty ('dužni preduzeti'); (3) no body has been read that treats shorter hours as such a measure under this law. Text: corpus/state, unofficial consolidated texts of the Parliamentary Assembly. Found in MH-1792 (documentation/leads/mh-1792-state-discrimination-law.md).",
   "found_in": "MH-1792",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3171",
+    "theorem": "BihLaw.Findings.Bih3171.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "odgovarajuće mjere",
+      "article": "čl. 5 st. 1 tač. f",
+      "decided_by": "the employer, under review by the court",
+      "why": "the law does not say which measures fit which post"
+    },
+    {
+      "term": "nesrazmjeran teret",
+      "article": "čl. 5 st. 1 tač. f",
+      "decided_by": "the employer, under review by the court",
+      "why": "the law gives no measure of the burden"
+    }
+  ],
+  "rejected_reason": "Settled for the discrimination law, proved in Lean (MH-2190): BihLaw.Findings.Bih3171.settled and not_genuine. Even if shorter hours are the fitting measure and no undue burden (collide), the two duties are of one order and rank, the discrimination law (59/09) is later than čl. 48 of the civil service law (19/02), and the conditions cross: čl. 48 is about every secretary with a special task, disabled or not, čl. 5 tač. f about every disabled employee who needs a measure, whatever the post (not_narrower). Lex posterior decides, so the employer owes the measure. The rejection rests on neither open term. Reading not taken: tač. f as a duty towards all employees, its conditions being part of what it asks; čl. 48 would then be strictly narrower and the rules would disagree (genuine_if_duty_general). The words are against it: the duty arises 'prema potrebi u konkretnom slučaju', for an 'invalidno lice', 'ako takve mjere ne nameću nesrazmjeran teret'."
 }
