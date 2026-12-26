@@ -3283,8 +3283,11 @@ import BihLaw.Findings.Bih3116
 import BihLaw.Findings.Bih3117
 import BihLaw.Findings.Bih3118
 import BihLaw.Findings.Bih3119
+import BihLaw.Findings.Bih3119CrossCheck
 import BihLaw.Findings.Bih3120
+import BihLaw.Findings.Bih3120CrossCheck
 import BihLaw.Findings.Bih3121
+import BihLaw.Findings.Bih3121CrossCheck
 import BihLaw.Findings.Bih3122
 import BihLaw.Findings.Bih3123
 import BihLaw.Findings.Bih3124

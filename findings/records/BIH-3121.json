@@ -3,7 +3,7 @@
   "title": "Foreign spouse of a returned emigrant: right to citizenship only on all the conditions of ordinary naturalisation (Zakon o državljanstvu RS čl. 13 st. 2) vs without the three years of residence after five years of marriage (Zakon o državljanstvu BiH čl. 13 st. 2)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,30 @@
       "quote": "ima pravo na sticanje državljanstva BiH na osnovu molbe bez ispunjavanja uslova iz člana 9. stav (1) tačka b) ukoliko ispuni uslove člana 10. tač. a) i b)"
     }
   ],
-  "explanation": "The Australian wife of a returned emigrant, married to him for ten years, moves with him to Banja Luka and is ready to give up her citizenship. The state law gives her a right to citizenship without three years of permanent residence. The RS law sends her to čl. 11 with those three years. Čl. 12 of the RS law helps her only if the husband is already a citizen of Republika Srpska and she has permanent residence there; then nothing collides (proved). In the case taken he has only just returned and is not yet a citizen. The wording is that of the gazette page of 59/14, čl. 13 (read in MH-1767). Doubts: (1) as for st. 1, 'uz ispunjavanje' may be a slip for 'bez', but both paragraphs have it, and it makes a right of the mere possibility of čl. 11; read as 'bez', nothing collides (proved); (2) the state law asks for five years of marriage and the RS law does not, so for a shorter marriage the RS law is the milder one; the case taken here has the five years. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The Australian wife of a returned emigrant, married to him for ten years, moves with him to Banja Luka and is ready to give up her citizenship. The state law gives her a right to citizenship without three years of permanent residence. The RS law sends her to čl. 11 with those three years. Čl. 12 of the RS law helps her only if the husband is already a citizen of Republika Srpska and she has permanent residence there; then nothing collides (proved). In the case taken he has only just returned and is not yet a citizen. The wording is that of the gazette page of 59/14, čl. 13 (read in MH-1767). Doubts: (1) as for st. 1, 'uz ispunjavanje' may be a slip for 'bez', but both paragraphs have it, and it makes a right of the mere possibility of čl. 11; read as 'bez', nothing collides (proved); (2) the state law asks for five years of marriage and the RS law does not, so for a shorter marriage the RS law is the milder one; the case taken here has the five years. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. First proved in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-checked in MH-2388 (second formalization written without seeing the first; both prove the conflict). Same conditions: the foreign spouse of a returned emigrant, five years of a marriage that still lasts, the earlier citizenship settled, the other conditions of čl. 9 of the state law except tač. b, and a request to Republika Srpska; the RS body may grant only under čl. 11 or čl. 12. Differences, none of which changes the result: (a) the second keeps the threat to security and the grounds of refusal of the state law's čl. 9 st. 2 as open terms, so its theorem holds if the ministry finds neither; the first records the same as a finding made in the case. The result is the same, and open_terms names them. (b) The witness of the first has permanent residence and an emigrant who is not yet a citizen; that of the second has no permanent residence at all, which the state law does not ask for. Without it čl. 12 stays closed even when the emigrant is already a citizen of Republika Srpska (Bih3121CrossCheck.conflict_spouse_rs_citizen); the first proves the same in collide_of. (c) The guarantee of čl. 9 st. 1 tač. l: the first counts it among the conditions found met; the second writes it out with the exemptions of the state rulebook on the guarantee (čl. 5) and takes a Swedish citizen, who needs none, so the clash does not depend on a guarantee that the same ministry would have to issue. (d) The second includes the spouses of an emigrant's descendants; its witness is the spouse of an emigrant.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3121",
-    "theorem": "BihLaw.Findings.Bih3121.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih3121.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3121CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3121CrossCheck.conflict",
+      "issue": "MH-2388"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+      "article": "čl. 9 st. 1 tač. h",
+      "decided_by": "the body of Republika Srpska that decides on the request (Ministarstvo uprave i lokalne samouprave), under review of the Ministry of Civil Affairs of BiH and the court",
+      "why": "Whether a person is a threat to security is an assessment; the conflict needs a finding that there is none."
+    },
+    {
+      "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+      "article": "čl. 9 st. 2",
+      "decided_by": "the body of Republika Srpska that decides on the request (Ministarstvo uprave i lokalne samouprave), under review of the Ministry of Civil Affairs of BiH and the court",
+      "why": "Grounded suspicion and the interests of BiH are assessed on all the applicant's circumstances; the conflict needs a case without such a ground."
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "title": "Emigrant who returned to Republika Srpska: right to citizenship only on all the conditions of ordinary naturalisation (Zakon o državljanstvu RS čl. 13 st. 1) vs without the three years of residence and without giving up the earlier citizenship (Zakon o državljanstvu BiH čl. 13 st. 1)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -43,11 +43,30 @@
       "quote": "emigranti koji su se vratili u Bosnu i Hercegovinu"
     }
   ],
-  "explanation": "A man left Banja Luka for Australia in 1970 to settle there, became an Australian citizen, lost his Yugoslav citizenship, which was not unjustly taken from him, and has now returned to Banja Luka. The state law gives him a right to citizenship at once, without three years of permanent residence and without giving up his Australian citizenship. The RS law gives the right only to those who meet čl. 11, with both conditions in it (tač. b and đ), so the ministry must refuse him until he has lived there for three years and has ended his Australian citizenship. The same seems to hold for his children and grandchildren (tač. b of both articles); this is not formalized. Each of the two conditions is enough for the clash (proved). The FBiH law has the state rule (čl. 12 st. 1), but only for a return to the Federation. The wording is that of the gazette page of 59/14, čl. 13 (read in MH-1767); the UNHCR's English translation, which names other conditions, does not follow it. Doubts: (1) čl. 40 frees emigrants whose citizenship of the former SFRJ or Kingdom of Yugoslavia was unlawfully taken, and two generations of their descendants, from giving up the earlier citizenship, so for them only the three years collide; (2) 'uz ispunjavanje' may be a slip for 'bez', but čl. 40 would have no purpose if čl. 13 already freed emigrants from tač. đ, and as printed čl. 13 has a sense, since it makes a right of the mere possibility of čl. 11; read as 'bez', nothing collides (proved); (3) one whose citizenship of BiH ended by renunciation or release has a way of his own (state law čl. 14, RS law čl. 28), which may take him out of čl. 13: the proof leaves such persons out. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Proved once in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A man left Banja Luka for Australia in 1970 to settle there, became an Australian citizen, lost his Yugoslav citizenship, which was not unjustly taken from him, and has now returned to Banja Luka. The state law gives him a right to citizenship at once, without three years of permanent residence and without giving up his Australian citizenship. The RS law gives the right only to those who meet čl. 11, with both conditions in it (tač. b and đ), so the ministry must refuse him until he has lived there for three years and has ended his Australian citizenship. The same seems to hold for his children and grandchildren (tač. b of both articles); this is not formalized. Each of the two conditions is enough for the clash (proved). The FBiH law has the state rule (čl. 12 st. 1), but only for a return to the Federation. The wording is that of the gazette page of 59/14, čl. 13 (read in MH-1767); the UNHCR's English translation, which names other conditions, does not follow it. Doubts: (1) čl. 40 frees emigrants whose citizenship of the former SFRJ or Kingdom of Yugoslavia was unlawfully taken, and two generations of their descendants, from giving up the earlier citizenship, so for them only the three years collide; (2) 'uz ispunjavanje' may be a slip for 'bez', but čl. 40 would have no purpose if čl. 13 already freed emigrants from tač. đ, and as printed čl. 13 has a sense, since it makes a right of the mere possibility of čl. 11; read as 'bez', nothing collides (proved); (3) one whose citizenship of BiH ended by renunciation or release has a way of his own (state law čl. 14, RS law čl. 28), which may take him out of čl. 13: the proof leaves such persons out. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. First proved in MH-2163. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-checked in MH-2388 (second formalization written without seeing the first; both prove the conflict). Same conditions: an emigrant who returned to Republika Srpska, the conditions of čl. 9 of the state law other than tač. b and f, and a request to Republika Srpska. Both take 'uz ispunjavanje' as printed and rely on čl. 40 for it, and both show that the missing three years and the kept citizenship each suffice (the second for the citizenship: Bih3120CrossCheck.conflict_renunciation, if giving it up can reasonably be required). Differences, none of which changes the result: (a) the second keeps the threat to security and the grounds of refusal of the state law's čl. 9 st. 2 as open terms, so its theorem holds if the ministry finds neither; the first records the same as a finding made in the case. The result is the same, and open_terms names them. (b) The first takes persons whose citizenship of BiH ended by renunciation or release (state law čl. 14) out of čl. 13 as an exception; the second has no such condition. Its witness is no such person, so the clash stays. (c) The second includes the descendants of st. 1 tač. b in both norms; its witness is an emigrant. (d) The guarantee of čl. 9 st. 1 tač. l: the first counts it among the conditions found met, the second leaves it out, because the state rulebook on the guarantee (čl. 5 st. 1) frees returned emigrants of it. That also shows that the state law really does not ask them to give up the earlier citizenship. (e) The state law asks that an expulsion still be in force, the RS law only that one was ordered: the second keeps the two apart, and no expulsion was ordered in the witness.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3120",
-    "theorem": "BihLaw.Findings.Bih3120.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih3120.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3120CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3120CrossCheck.conflict",
+      "issue": "MH-2388"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+      "article": "čl. 9 st. 1 tač. h",
+      "decided_by": "the body of Republika Srpska that decides on the request (Ministarstvo uprave i lokalne samouprave), under review of the Ministry of Civil Affairs of BiH and the court",
+      "why": "Whether a person is a threat to security is an assessment; the conflict needs a finding that there is none."
+    },
+    {
+      "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+      "article": "čl. 9 st. 2",
+      "decided_by": "the body of Republika Srpska that decides on the request (Ministarstvo uprave i lokalne samouprave), under review of the Ministry of Civil Affairs of BiH and the court",
+      "why": "Grounded suspicion and the interests of BiH are assessed on all the applicant's circumstances; the conflict needs a case without such a ground."
+    }
+  ]
 }
