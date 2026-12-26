@@ -946,9 +946,10 @@ ABBREVIATED_AFTER = re.compile(r",[ \t]*u vezi s[^();\n]*[ \t][A-ZČĆŽŠĐ]{2,
 
 
 # "krivičnih djela: Ubistvo (član 166.), Otmica (član 180.)": a list of offences names each by its title in the criminal
-# code and that code's article, so the parenthesis is not this act's (MH-1289, FBiH Zakon o krivičnom postupku čl. 98, 131).
+# code and that code's article, so the parenthesis is not this act's (MH-1289, FBiH Zakon o krivičnom postupku čl. 98, 131;
+# with ';' between the offences: MH-92, Brčko Zakon o krivičnom postupku čl. 84, 117).
 OFFENCES = re.compile(r"(?:krivičn|kaznen)\w*[ \t]+dj?el\w*", re.I)
-OFFENCE_TITLE = re.compile(r"(?:[:)]|\n[a-z]\))[ \t]*,?[ \t\n]*[A-ZČĆŽŠĐ][^():;\n]*\([ \t]*$")
+OFFENCE_TITLE = re.compile(r"(?:[:)]|\n[a-z]\))[ \t]*[,;]?[ \t\n]*[A-ZČĆŽŠĐ][^():;\n]*\([ \t]*$")
 
 
 # "Glavi XX, Krivična djela protiv časti i ugleda (čl. od 213. do 220.) Krivičnog zakona Federacije …": the act is named right after

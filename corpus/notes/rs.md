@@ -21,6 +21,21 @@ Acts: `rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-na
   'inserted by' with its entry into force (26. 6. 2024) and what the 69/23 wording said. Leads:
   `documentation/leads/mh-484-rs-election-rulebook.md`.
 
+## Zakon o obligacionim odnosima (MH-2320)
+
+`corpus/rs/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles in `meta.json` `excerpt`; every ingested article has its norms (2479).
+
+- **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body, which stands for the RS law because RS 17/93 made the changes of SRJ 31/93; 74/04 applied. Say so in a finding, and do not
+  certify one that turns on a single word without the gazette.
+- **A missing article is a gap of the sources, not of the law**: čl. 3-9, 180, 233, 437, 438, 864, 983, 1099-1103 and 1105; `meta.json` says for each whether it is deleted or unknown. 39/03 (evidently čl. 437, 438) was not found.
+- **Norms**: where an article has the words of the FBiH ingest its norms are the FBiH ones with the RS id (MH-2010, MH-2026 to MH-2029), so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too. Written for RS are the norms of the articles the FBiH
+  ingest leaves out: čl. 1, 2, 10-15, 17-22, 40 st. 3, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107.
+- **Differs from the Federation**: the general limitation period is ten years (čl. 371), five in the Federation; a fax order is a written offer (čl. 40 st. 3); the 17/93 wording has no social property.
+- **Federal words left over**: čl. 277 st. 1 sends the rate of default interest to 'savezni zakon', čl. 690 st. 1 speaks of the 'jedinstveno jugoslovensko tržište'. Read the RS law on default interest before a finding on the rate; it is not in the corpus.
+- **Special law on defamation**: 37/01; read it with čl. 198-200.
+- **Leads for the candidate search**, not checked further: čl. 371 (ten years) equals or exceeds the special periods of čl. 376 to 379, so what čl. 379 adds; čl. 399 st. 1 caps agreed interest between natural persons at the rate on sight deposits;
+  čl. 170 st. 2 still says 'radnik' where st. 1 has 'zaposleni'; čl. 104 st. 2 hands the performance to the 'opština'. And the FBiH leads in `corpus/notes/fbih--obligations.md`.
+
 ## Zakon o poljoprivrednom zemljištu (MH-483)
 
 Acts: `rs/zakon-o-poljoprivrednom-zemljistu`
@@ -300,18 +315,3 @@ Acts: `rs/zakon-o-doprinosima`
   - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
   - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
   - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
-
-## Zakon o obligacionim odnosima (MH-2320)
-
-`corpus/rs/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles in `meta.json` `excerpt`; every ingested article has its norms (2479).
-
-- **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body, which stands for the RS law because RS 17/93 made the changes of SRJ 31/93; 74/04 applied. Say so in a finding, and do not
-  certify one that turns on a single word without the gazette.
-- **A missing article is a gap of the sources, not of the law**: čl. 3-9, 180, 233, 437, 438, 864, 983, 1099-1103 and 1105; `meta.json` says for each whether it is deleted or unknown. 39/03 (evidently čl. 437, 438) was not found.
-- **Norms**: where an article has the words of the FBiH ingest its norms are the FBiH ones with the RS id (MH-2010, MH-2026 to MH-2029), so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too. Written for RS are the norms of the articles the FBiH
-  ingest leaves out: čl. 1, 2, 10-15, 17-22, 40 st. 3, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107.
-- **Differs from the Federation**: the general limitation period is ten years (čl. 371), five in the Federation; a fax order is a written offer (čl. 40 st. 3); the 17/93 wording has no social property.
-- **Federal words left over**: čl. 277 st. 1 sends the rate of default interest to 'savezni zakon', čl. 690 st. 1 speaks of the 'jedinstveno jugoslovensko tržište'. Read the RS law on default interest before a finding on the rate; it is not in the corpus.
-- **Special law on defamation**: 37/01; read it with čl. 198-200.
-- **Leads for the candidate search**, not checked further: čl. 371 (ten years) equals or exceeds the special periods of čl. 376 to 379, so what čl. 379 adds; čl. 399 st. 1 caps agreed interest between natural persons at the rate on sight deposits;
-  čl. 170 st. 2 still says 'radnik' where st. 1 has 'zaposleni'; čl. 104 st. 2 hands the performance to the 'opština'. And the FBiH leads in `corpus/notes/fbih--obligations.md`.

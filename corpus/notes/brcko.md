@@ -20,6 +20,16 @@ Acts: `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine`, `brck
   - Income tax: čl. 21 st. 3 taxes a transfer without consideration 'u skladu s' čl. 6 tač. f, which exempts gifts and inheritance; čl. 24 st. 2 bases
     the tax on prizes 'u skladu s' čl. 6 tač. j and čl. 7 tač. j, which st. 1 excludes.
 
+## Law on obligations applied in the District (MH-2320)
+
+`corpus/brcko/zakon-o-obligacionim-odnosima`: the SFRJ law to 57/89 without the articles in `meta.json` `excerpt`; every ingested article has its norms (2367).
+
+- **Which law applies is an inference**, not the words of an act: `corpus/sources/brcko.md` (MH-2320) gives the grounds. A finding on this law must state it.
+- **It is not the text of a BiH body**: the ekavian text of a Serbian Government body, without the articles SRJ 31/93 reworded. A missing article is a gap of the sources, not of the law. Never take its wording from the RS act:
+  čl. 371 (general limitation) has ten years there, five in the SFRJ text.
+- **Norms**: those of the FBiH ingest where the words are the same, so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too; written for the District: čl. 143, 277, 437, 690, 1104, 1107.
+- **Differs from the entities**: čl. 437 and 438 have the SFRJ words (no 29/03, no 39/03); čl. 40 has no st. 3.
+
 ## Zakon o prekršajima Brčko distrikta BiH (MH-98)
 
 Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
@@ -64,12 +74,11 @@ Acts: `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine`
   - čl. 24 (may annul an act whose lawfulness cannot be assessed) and čl. 30 st. 3 (must annul a null act);
   - čl. 19 st. 1 gives the Appeals Commission 30 days; compare the time limits of the Zakon o upravnom postupku.
 
-## Law on obligations applied in the District (MH-2320)
+## Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324)
 
-`corpus/brcko/zakon-o-obligacionim-odnosima`: the SFRJ law to 57/89 without the articles in `meta.json` `excerpt`; every ingested article has its norms (2367).
+Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (5/01, 36/17); 382 norms, every paragraph and list item linked.
 
-- **Which law applies is an inference**, not the words of an act: `corpus/sources/brcko.md` (MH-2320) gives the grounds. A finding on this law must state it.
-- **It is not the text of a BiH body**: the ekavian text of a Serbian Government body, without the articles SRJ 31/93 reworded. A missing article is a gap of the sources, not of the law. Never take its wording from the RS act:
-  čl. 371 (general limitation) has ten years there, five in the SFRJ text.
-- **Norms**: those of the FBiH ingest where the words are the same, so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too; written for the District: čl. 143, 277, 437, 690, 1104, 1107.
-- **Differs from the entities**: čl. 437 and 438 have the SFRJ words (no 29/03, no 39/03); čl. 40 has no st. 3.
+- **It follows the FBiH law 2/98 article by article** with other numbers (FBiH čl. 91–145 are čl. 88–141 here, both ended by an inheritance law) and some other time limits: appeal 8 days (čl. 16) for 15, detention
+  at most six months (čl. 51) for one year, an uncollected deposit one year (čl. 203) for three. These are laws of different legal orders: a difference is not a conflict.
+- **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
+- **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.

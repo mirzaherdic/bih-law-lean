@@ -9,6 +9,19 @@ Records of the sources of particular acts of Brčko District (`brcko`): one sect
 | Brčko ZUP čl. 210a st. 5 | Poslovnik o radu Apelacione komisije (Mayor, on the Commission president's proposal) | Not found | **Not available**: the Assembly register (skupstinabd.ba) holds laws and Assembly decisions only, the Government's site (bdcentral.net, which publishes Službeni glasnik Brčko distrikta) is unreachable, and its archived pages (Wayback, 2011–2012 'Apelaciona komisija' page) link no Poslovnik |
 | Brčko ZUP čl. 278 st. 1–2 | Reporting decision (Mayor) and forms (head of the Department for professional and administrative affairs) | Not found | **Not available**, as above |
 
+## Law on obligations (MH-2320)
+
+Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only brcko`. The Assembly's register has no law on obligations (MH-2299).
+
+| Text | Source | SHA-256 | Use |
+|---|---|---|---|
+| SFRJ law to 57/89 with SRJ 31/93, ekavian | Anti-Corruption Council of the Government of Serbia: `http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf` | `6bb8b53ddf74b3c6e8cb865c7297ca8c8dc43c022276e2f5c33f45c44b1ee635` | **the base text**, without the articles 31/93 reworded |
+| Supervisory Order of 4. 8. 2006 and its two addenda | `https://www.ohr.int/supervisory-order-abolishing-entity-legislation-within-brcko-district-and-declaring-the-inter-entity-boundary-line-to-be-of-no-further-legal-significance-within-the-district/` | page | which law applies: par. 1, 2, 5(a) and the Annex |
+| Decisions of the District's courts, a lawyer's collection | `https://advokat-prnjavorac.com/Brcko-distrikt-sudska-praksa.html`, `https://advokat-prnjavorac.com/sudska-praksa-Brcko-distrikt-BiH.html` | page | they cite the law by its SFRJ gazettes alone |
+
+- **Which text applies is an inference**: entity laws ended (par. 1), this law is not in the Annex, SFRJ laws are left open (par. 5(a)), and the courts cite Službeni list SFRJ 29/78, 39/85, 45/89, 57/89. No act that says it in terms was found.
+- **Not found**: a copy of the law to 57/89 without later amendments, so the articles SRJ 31/93 reworded are missing (`meta.json`, `excerpt`).
+
 ## Labour bylaws (MH-68, MH-257)
 
 | Law, provision | Bylaw (issuing body) | Found | Status |
@@ -187,6 +200,14 @@ The search went by file names; some name no subject ('Zaključak'). Files are no
 
 The folder holds no later act and no consolidated text. The District's gazette has no free act lists to check it against.
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku Brčko distrikta BiH**, 33/13 (official consolidated text), 27/14, 3/19, 16/20. **Ingested** from the Assembly's
+  register of laws (its file name says 34/13), compared with the Prosecutor's Office of BiH's copies (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BDBiH_precisceni_tekst_33_13_bos.pdf` and others).
+- **Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu BiH**, 31/11. **Ingested** from the Assembly's register; no second copy found.
+- **Amendments**: the register lists no others (read 2026-12-25). The gazette itself (bdcentral.net) was not reachable.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Civil procedure and enforcement laws (MH-85)
 
 Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
@@ -220,15 +241,14 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 `corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.
 
-## Law on obligations (MH-2320)
+## Non-contentious procedure (MH-2324)
 
-Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only brcko`. The Assembly's register has no law on obligations (MH-2299).
+`corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/noncontentious.py`. Read on 2026-12-26.
 
-| Text | Source | SHA-256 | Use |
-|---|---|---|---|
-| SFRJ law to 57/89 with SRJ 31/93, ekavian | Anti-Corruption Council of the Government of Serbia: `http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf` | `6bb8b53ddf74b3c6e8cb865c7297ca8c8dc43c022276e2f5c33f45c44b1ee635` | **the base text**, without the articles 31/93 reworded |
-| Supervisory Order of 4. 8. 2006 and its two addenda | `https://www.ohr.int/supervisory-order-abolishing-entity-legislation-within-brcko-district-and-declaring-the-inter-entity-boundary-line-to-be-of-no-further-legal-significance-within-the-district/` | page | which law applies: par. 1, 2, 5(a) and the Annex |
-| Decisions of the District's courts, a lawyer's collection | `https://advokat-prnjavorac.com/Brcko-distrikt-sudska-praksa.html`, `https://advokat-prnjavorac.com/sudska-praksa-Brcko-distrikt-BiH.html` | page | they cite the law by its SFRJ gazettes alone |
+| Gazette | File in the Assembly's register | SHA-256 |
+|---|---|---|
+| 5/01 | folder 'Zakon o vanparnic--nom postupku Brc--ko Distrikta BiH', '01B05-01 …' | `71eb634f8cffe6797a95a91106b77ebd06fd25735e7ebda01847f5b92076585c` |
+| 36/17 | the same folder, '02B36-17 …' | `c459c2a997dcf377719fc52f27bf9f58fb03082cb94e98922575547f9414b31f` |
 
-- **Which text applies is an inference**: entity laws ended (par. 1), this law is not in the Annex, SFRJ laws are left open (par. 5(a)), and the courts cite Službeni list SFRJ 29/78, 39/85, 45/89, 57/89. No act that says it in terms was found.
-- **Not found**: a copy of the law to 57/89 without later amendments, so the articles SRJ 31/93 reworded are missing (`meta.json`, `excerpt`).
+- The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
+- **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.

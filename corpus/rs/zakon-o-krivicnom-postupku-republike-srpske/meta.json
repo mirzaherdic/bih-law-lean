@@ -1,0 +1,60 @@
+{
+  "title": "Закон о кривичном поступку Републике Српске",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20krivicnom%20postupku%20Republike%20Srpske_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20izmj%20Zak%20krivicni%20postupak_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon%20o%20izmj%20i%20dop%20Zakona%20o%20krivicnom%20postupku%20RS_la.zip",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_RS_53_12.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/ZKP_RS_izmjene_i_dopune_b.pdf"
+  ],
+  "fetched_at": "2026-12-26T10:08:40Z",
+  "consolidated": false,
+  "articles": 453,
+  "notes": [
+    "Text: the National Assembly's file of the adopted law (Cyrillic, 53/12 of 11. 6. 2012) with 91/17 (4. 10. 2017), 66/18 (17. 7. 2018) and 15/21 (23. 2. 2021) applied here from the Assembly's files of the adopted laws, which are in Latin script and are written here in Cyrillic, the script of the code. No official consolidated text was found.",
+    "The Word file of 53/12 lost its automatic paragraph and item numbers; they were put back from the Prosecutor's Office of BiH's copy of the gazette text, which has the same words. 15/21 was compared with that office's copy of the gazette page in the Bosnian language: the same provisions and numbers, only the language variety differs. Its copies of 91/17 and 66/18 are scans and were not compared.",
+    "91/17 čl. 1 changes 'тужилац' to 'јавни тужилац (у даљем тексту: тужилац)' in čl. 1 'and in the whole text': with the short form so defined, the other articles keep 'тужилац'. 91/17 čl. 2 changes 'Кривични закон' to 'Кривични законик'; the general 'кривични закон' with a small letter (čl. 224 st. 2, 299) stays.",
+    "15/21 čl. 10 changes 'казна дуготрајног затвора' to 'казна доживотног затвора' in the whole text; čl. 41 then adds 'казну доживотног затвора' after 'дуготрајног затвора' in čl. 333 st. 1 a), so that point keeps both.",
+    "15/21 čl. 45 deletes chapter XXV with čl. 377 to 381: the articles stay without text, with their titles. 15/21 deletes st. 4 of čl. 200, while the new čl. 423 st. 6 keeps the final decisions made under it in force.",
+    "Kept as printed: 'уврђеног' (čl. 310); čl. 240 and 424 without a final full stop.",
+    "Amendment check: the act lists of Službeni glasnik Republike Srpske 2012 to 2026 (gazette_toc.py, read 2026-12-25 and 26, MH-92) show the three amending laws and no other. Not conclusive (no act listed, the PDF unclear): 2012: 50, 80, 108; 2014: 39, 105; 2016: 75, 99; 2018: 55, 110; 2020: 113; 2021: 3; 2022: 116; 2024: 74, 104. Decisions of the RS Constitutional Court on the law were not searched.",
+    "Lines the source breaks inside a sentence joined: 18.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-zakon-o-krivicnom-postupku-republike-srpske.json; every inserted text was found in the amending act's page): 91/17 čl. 1: replace čl. 1; 91/17 čl. 2: replace čl. 2; 91/17 čl. 2: replace čl. 19; 91/17 čl. 2: replace čl. 20; 91/17 čl. 2: replace čl. 90; 91/17 čl. 2: replace čl. 129; 91/17 čl. 2: replace čl. 138; 91/17 čl. 2: replace čl. 183; 91/17 čl. 2: replace čl. 235; 91/17 čl. 2: replace čl. 242; 91/17 čl. 2: replace čl. 246; 91/17 čl. 2: replace čl. 299; 91/17 čl. 2: replace čl. 304; 91/17 čl. 2: replace čl. 310; 91/17 čl. 2: replace čl. 312; 91/17 čl. 2: replace čl. 312; 91/17 čl. 2: replace čl. 320; 91/17 čl. 2: replace čl. 322; 91/17 čl. 2: replace čl. 343; 91/17 čl. 2: replace čl. 350; 91/17 čl. 2: replace čl. 380; 91/17 čl. 2: replace čl. 385; 91/17 čl. 2: replace čl. 400; 91/17 čl. 3: replace čl. 20; 91/17 čl. 3: replace čl. 20; 91/17 čl. 4: replace_paragraph čl. 148; 91/17 čl. 5: replace_paragraph čl. 307; 91/17 čl. 6: replace_paragraph čl. 318; 91/17 čl. 6: replace_paragraph čl. 318; 91/17 čl. 7: replace_article čl. 383; 91/17 čl. 7: set_title čl. 383; 91/17 čl. 8: insert_article čl. 383a; 91/17 čl. 8: insert_article čl. 383b; 91/17 čl. 8: insert_article čl. 383v; 91/17 čl. 8: insert_article čl. 383g; 91/17 čl. 8: insert_article čl. 383d; 91/17 čl. 8: insert_article čl. 383đ; 91/17 čl. 8: insert_article čl. 383e; 91/17 čl. 8: insert_article čl. 383ž; 66/18 čl. 1: replace_article čl. 235; 66/18 čl. 2: replace čl. 236; 66/18 čl. 3: replace čl. 324; 66/18 čl. 3: delete_paragraph čl. 324; 15/21 čl. 1: replace čl. 16; 15/21 čl. 1: insert_paragraph čl. 16; 15/21 čl. 2: replace čl. 17; 15/21 čl. 2: insert_paragraph čl. 17; 15/21 čl. 3: replace čl. 20; 15/21 čl. 3: replace čl. 20; 15/21 čl. 4: replace_paragraph čl. 24; 15/21 čl. 5: replace čl. 39; 15/21 čl. 5: replace_paragraph čl. 39; 15/21 čl. 6: replace čl. 40; 15/21 čl. 6: insert_paragraph čl. 40; 15/21 čl. 6: replace čl. 40; 15/21 čl. 6: replace čl. 40; 15/21 čl. 6: replace čl. 40; 15/21 čl. 7: replace_paragraph čl. 42; 15/21 čl. 8: replace čl. 45; 15/21 čl. 9: insert_article čl. 46a; 15/21 čl. 9: insert_article čl. 46b; 15/21 čl. 9: insert_article čl. 46v; 15/21 čl. 9: insert_article čl. 46g; 15/21 čl. 9: insert_article čl. 46d; 15/21 čl. 9: insert_article čl. 46đ; 15/21 čl. 9: insert_article čl. 46e; 15/21 čl. 9: insert_article čl. 46ž; 15/21 čl. 9: insert_article čl. 46z; 15/21 čl. 9: insert_article čl. 46i; 15/21 čl. 9: insert_article čl. 46j; 15/21 čl. 9: insert_article čl. 46k; 15/21 čl. 9: set_title čl. 46a; 15/21 čl. 9: set_title čl. 46a; 15/21 čl. 9: set_title čl. 46ž; 15/21 čl. 10: replace čl. 53; 15/21 čl. 10: replace čl. 200; 15/21 čl. 10: replace čl. 202; 15/21 čl. 10: replace čl. 307; 15/21 čl. 10: replace_paragraph čl. 53; 15/21 čl. 10: replace_paragraph čl. 53; 15/21 čl. 10: insert_paragraph čl. 53; 15/21 čl. 11: replace_paragraph čl. 54; 15/21 čl. 11: insert_paragraph čl. 54; 15/21 čl. 11: replace čl. 54; 15/21 čl. 12: replace_article čl. 57; 15/21 čl. 13: replace čl. 99; 15/21 čl. 14: insert_article čl. 130a; 15/21 čl. 15: insert_article čl. 137a; 15/21 čl. 16: replace čl. 146; 15/21 čl. 17: replace čl. 147; 15/21 čl. 18: replace čl. 148; 15/21 čl. 19: replace_article čl. 149; 15/21 čl. 20: replace čl. 151; 15/21 čl. 21: delete_paragraph čl. 200; 15/21 čl. 21: replace čl. 200; 15/21 čl. 21: replace čl. 200; 15/21 čl. 21: replace čl. 200; 15/21 čl. 21: replace čl. 200; 15/21 čl. 22: replace_paragraph čl. 203; 15/21 čl. 23: replace_paragraph čl. 204; 15/21 čl. 24: replace_article čl. 212; 15/21 čl. 25: replace_article čl. 213; 15/21 čl. 25: set_title čl. 213; 15/21 čl. 26: insert_paragraph čl. 224; 15/21 čl. 26: replace čl. 224; 15/21 čl. 26: replace čl. 224; 15/21 čl. 26: replace čl. 224; 15/21 čl. 27: replace_article čl. 233; 15/21 čl. 28: replace_paragraph čl. 234; 15/21 čl. 28: insert_paragraph čl. 234; 15/21 čl. 29: replace_paragraph čl. 236; 15/21 čl. 30: insert_paragraph čl. 237; 15/21 čl. 30: replace čl. 237; 15/21 čl. 31: replace čl. 239; 15/21 čl. 32: replace_article čl. 241; 15/21 čl. 33: replace čl. 244; 15/21 čl. 34: replace čl. 249; 15/21 čl. 35: insert_article čl. 249a; 15/21 čl. 36: replace čl. 279; 15/21 čl. 36: replace čl. 279; 15/21 čl. 37: replace čl. 288; 15/21 čl. 37: replace čl. 288; 15/21 čl. 38: replace čl. 297; 15/21 čl. 39: replace čl. 307; 15/21 čl. 40: replace čl. 311; 15/21 čl. 41: replace čl. 333; 15/21 čl. 42: replace čl. 351; 15/21 čl. 42: replace čl. 351; 15/21 čl. 43: replace čl. 353; 15/21 čl. 44: replace čl. 360; 15/21 čl. 45: repeal čl. 377; 15/21 čl. 46: replace čl. 384; 15/21 čl. 47: replace čl. 405; 15/21 čl. 48: insert_paragraph čl. 423; 15/21 čl. 49: replace čl. 427."
+  ],
+  "published": {
+    "issue": "53/12",
+    "date": "2012-06-11",
+    "source": "act list of Službeni glasnik Republike Srpske 053/2012 on slglasnik.org (gazette_toc.py, MH-92)"
+  },
+  "repealed": {
+    "čl. 377": {
+      "by": "15/21 čl. 45",
+      "footnote": "Glava „XXV – Posebne odredbe o izricanju sudske opomene“, nazivi članova i čl. 377. do 381. brišu se.",
+      "kind": "act"
+    },
+    "čl. 378": {
+      "by": "15/21 čl. 45",
+      "footnote": "Glava „XXV – Posebne odredbe o izricanju sudske opomene“, nazivi članova i čl. 377. do 381. brišu se.",
+      "kind": "act"
+    },
+    "čl. 379": {
+      "by": "15/21 čl. 45",
+      "footnote": "Glava „XXV – Posebne odredbe o izricanju sudske opomene“, nazivi članova i čl. 377. do 381. brišu se.",
+      "kind": "act"
+    },
+    "čl. 380": {
+      "by": "15/21 čl. 45",
+      "footnote": "Glava „XXV – Posebne odredbe o izricanju sudske opomene“, nazivi članova i čl. 377. do 381. brišu se.",
+      "kind": "act"
+    },
+    "čl. 381": {
+      "by": "15/21 čl. 45",
+      "footnote": "Glava „XXV – Posebne odredbe o izricanju sudske opomene“, nazivi članova i čl. 377. do 381. brišu se.",
+      "kind": "act"
+    }
+  }
+}
