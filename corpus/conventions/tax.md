@@ -47,3 +47,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   breach (…)`, `head of the worker (rukovodilac)`, `human resources section (…)`, `damages commission (Komisija za štete)`, `second-instance damages commission (…)`. A light or serious breach
   is a `prohibition` norm per point, on `worker (zaposleni)`; the class is in `action`. Value keys: `absence_working_days_max` / `absence_working_days_above` (in a month), `damage_km_max` /
   `damage_km_above`, `members`, `count_min`, `period_months_min` / `period_months_max`, `deadline_working_days`, `deadline_days_min` / `deadline_days_max`, `deadline_from`.
+- State customs policy law (MH-2232, state 58/15; čl. 1 to 70, the other parts follow the same words) uses `customs authority (carinski organ)`, which is the Indirect Taxation Authority (čl. 4 tač. f), as in the
+  customs misdemeanours law (28/22), and `customs office (…)` with its kind (`of entry`, `of import`) where the text gives the act to one. Further addressees: `declarant (deklarant)`, `representative (zastupnik)`,
+  `authorised economic operator (…)`, `holder of the goods (imalac robe)`, `holder of binding information (…)`, `person who brought the goods in or took over responsibility for their transport (…)`, `person entitled
+  to assign a customs-approved treatment to the goods (…)`. 'Provedbenim propisom propisuje se' is a `competence` of the `Council of Ministers (…)` with `čl. 276 st. 1` in `refs`, the article that names it. A
+  definition of čl. 4 has the addressee `this Law` and the term with its Bosnian words in `action`; items 'aa)' to 'ar)' have no `tač.` form and sit on the article, '(item aa)' in `action`. What enters the
+  customs value (čl. 40) is an `obligation` to add, what does not (čl. 39 st. 2, 40 st. 5, 41 st. 1) a `prohibition`, one per item. Where a passive provision names no one and no other article does, the addressee is
+  read from the context and the condition says 'the text names no actor (passive)'. Value keys: `distance_km` (border zone), `validity_years`, `retention_years_min`, `deadline_working_days_max`.
