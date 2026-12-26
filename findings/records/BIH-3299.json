@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3299",
+  "title": "Candidate for head or acting head of a school in Unsko-sanski kanton charged with an offence punishable by three months to five years: may not perform the duty once the indictment is confirmed (Zakon o osnovnom odgoju i obrazovanju čl. 138 st. 12 tač. c, Zakon o srednjem obrazovanju čl. 145 st. 12 tač. c) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+      "article": "čl. 138 st. 12 tač. c",
+      "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+      "quote": "Dužnost direktora i vršioca dužnosti direktora ne može vršiti lice: … protiv kojeg je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 145 st. 12 tač. c",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Dužnost direktora i vršioca dužnosti direktora ne može vršiti lice: … protiv kojeg je potvrđena optužnica ili izrečena osuđujuća pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the school board, which appoints the head or acting head. Witness: the indictment of a teacher who applies for the post of head is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. Both laws close the post to the person wherever the offence may be punished by three months of prison or more, so also in this case. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. 'Može izreći … tri mjeseca i više' is read as offences whose highest punishment is at least three months, as in BIH-2190. The words 'ne može vršiti' also reach a head already in office; for that person the suspension of čl. 147 st. 1 and čl. 154 st. 1 is BIH-2674. The bar on convicted persons in the same points is BIH-2202 and BIH-2204. The two laws carry one rule in nearly the same words, so they are one finding. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+  "found_in": "MH-1947",
+  "found_at": "2026-12-26"
+}

@@ -59,6 +59,7 @@ Law: Službene novine Federacije BiH 35/03 to 74/20 (ZKP), read whole, čl. 1–
 - **Wanted notices**: only a court or the head of a prison orders a potjernica (čl. 446); the police 'potraga' is another measure, known also to čl. 234.
 - **Summons to an interview**: čl. 234 st. 2 frees the person from giving a statement, not from coming; the police laws bring in only those who do not come.
 - **Suspension by federal laws** (police officials law čl. 114, civil service law čl. 59, employees law čl. 65): same rank, special and later than čl. 19.
+  Corrected in MH-1947: the civil service law (29/03) is earlier than the ZKP (35/03), so čl. 59 is a candidate, BIH-3312; the other two are later.
 - **Suspension that is only allowed** ('može') in the other cantonal police laws: the decision is discretionary, so it can wait for čl. 19.
 - **Proof of no convictions in federal laws** (banks čl. 51, games of chance čl. 11, 68, 89, 104, 116) and in the bank agency's decision resting on the first: later and special.
 - **Cantonal higher education laws on university premises**: they repeat the state rule of BIH-2153.

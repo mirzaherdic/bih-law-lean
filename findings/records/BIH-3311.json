@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3311",
+  "title": "Person in Županija Zapadnohercegovačka charged with a listed offence punishable by up to five years who applies for approval to acquire a weapon: refused once criminal proceedings are started (Zakon o oružju i streljivu čl. 12 st. 1 tač. b) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 12 st. 1 tač. b",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "da nije pravomoćno osuđen, odnosno da nije pokrenut kazneni postupak za kaznena dijela protiv: … kaznena djela protiv života i tijela"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+      "article": "čl. 11 st. 2",
+      "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+      "quote": "Policijska uprava izdat će podnositelju zahtjeva iz stavka (1) ovog članka odobrenje za nabavu vatrenog oružja kategorije B radi bavljenja lovom, sportskim streljaštvom ili radi osobne sigurnosti i sigurnosti imovine ako ispunjava opće i posebne uvjete."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the competent police administration. Witness: the indictment of a person who applies for the approval is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. A light bodily injury is an offence against life and body (KZ chapter XVI), a listed group, so tač. b closes the approval whatever the punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the bar on weapons may be seen as a measure of public safety and not as a consequence of the proceedings; it has a separate ground for persons who may misuse a weapon, and that one weighs the circumstances. The pair is limited to the listed offences punishable by up to five years; for heavier ones the laws agree once the indictment is confirmed. The separate ground of tač. d (circumstances that point to misuse) is not given in the witness. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+  "found_in": "MH-1947",
+  "found_at": "2026-12-26"
+}

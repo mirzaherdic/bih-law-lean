@@ -172194,5 +172194,784 @@
     "explanation": "Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressees: the bodies that may sign for the employers' side, and the union. Witness: a branch agreement for the public libraries and cultural centres founded by the towns and municipalities of the canton and paid from their budgets. Čl. 137 st. 3 (public institutions and other budget users in the canton) and čl. 137a st. 1 (activities financed from the budget) name a ministry or the canton's Government; čl. 137a st. 2 names the founders, so the municipalities. Where the canton is the founder both rules lead to the same side and nothing collides. Priority: one act, and both articles have their present text from 23/25 (čl. 8 and 9), so no lex posterior. Lex specialis: the conditions cross. Čl. 137 st. 3 also covers bodies and institutions that a town did not found; čl. 137a st. 2 also covers public enterprises and institutions not paid from a budget. Doubts: if a ministry and the founders sign together, both rules may be met, though each names the whole of one side; 'proračunski korisnik' is not defined in the law and could mean users of the canton's budget only, which would remove the clash. The federal law has the same two rules (čl. 138 st. 3, 138a st. 1–2), so its text has the same question. In force since 29. 10. 2025. Cantonal text: 11/17 with 23/25 applied by hand (MH-1884); federal text: the corpus's consolidation. Neither is an official consolidated text.",
     "found_in": "MH-1896",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3299",
+    "title": "Candidate for head or acting head of a school in Unsko-sanski kanton charged with an offence punishable by three months to five years: may not perform the duty once the indictment is confirmed (Zakon o osnovnom odgoju i obrazovanju čl. 138 st. 12 tač. c, Zakon o srednjem obrazovanju čl. 145 st. 12 tač. c) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o osnovnom odgoju i obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+        "article": "čl. 138 st. 12 tač. c",
+        "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+        "quote": "Dužnost direktora i vršioca dužnosti direktora ne može vršiti lice: … protiv kojeg je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+        "article": "čl. 145 st. 12 tač. c",
+        "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+        "quote": "Dužnost direktora i vršioca dužnosti direktora ne može vršiti lice: … protiv kojeg je potvrđena optužnica ili izrečena osuđujuća pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Bosne i Hercegovine i Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board, which appoints the head or acting head. Witness: the indictment of a teacher who applies for the post of head is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. Both laws close the post to the person wherever the offence may be punished by three months of prison or more, so also in this case. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. 'Može izreći … tri mjeseca i više' is read as offences whose highest punishment is at least three months, as in BIH-2190. The words 'ne može vršiti' also reach a head already in office; for that person the suspension of čl. 147 st. 1 and čl. 154 st. 1 is BIH-2674. The bar on convicted persons in the same points is BIH-2202 and BIH-2204. The two laws carry one rule in nearly the same words, so they are one finding. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3300",
+    "title": "Candidate for head or acting head of a school in Zeničko-dobojski kanton charged with an offence punishable by up to five years: may not be appointed once proceedings are started or the indictment confirmed (Zakon o osnovnoj školi čl. 98 st. 10 tač. b, c, Zakon o srednjoj školi čl. 141 st. 12 tač. b, d) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+        "article": "čl. 98 st. 10 tač. b",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+        "quote": "Za direktora osnovne škole i vršioca dužnosti direktora osnovne škole ne može se konačno imenovati: … osoba protiv koje je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Federacije Bosne i Hercegovine i Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više;"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+        "article": "čl. 98 st. 10 tač. c",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+        "quote": "Za direktora osnovne škole i vršioca dužnosti direktora osnovne škole ne može se konačno imenovati: … osoba protiv koje je pokrenut krivični postupak;"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+        "article": "čl. 141 st. 12 tač. b",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+        "quote": "Za direktora srednje škole i vršioca dužnosti direktora srednje škole ne može se imenovati: … osoba protiv koje je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama važećeg Krivičnog zakona Federacije Bosne i Hercegovine i Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više;"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+        "article": "čl. 141 st. 12 tač. d",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+        "quote": "Za direktora srednje škole i vršioca dužnosti direktora srednje škole ne može se imenovati: … osoba protiv koje je pokrenut krivični postupak."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board, which appoints the head or acting head. Witness: the indictment of a teacher who applies for the post of head is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. Both laws forbid the appointment, tač. b wherever the offence may be punished by three months of prison or more, tač. c and d for any offence. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. Tač. c (čl. 98) and d (čl. 141) use the words of čl. 19, 'pokrenut krivični postupak'; if proceedings can be 'pokrenut' before the indictment is confirmed, they collide with its first sentence for heavier offences too. The witness needs neither that reading nor tač. c and d. 'Ne može se konačno imenovati' (čl. 98) is read as forbidding the appointment. The bar on convicted persons in tač. b is BIH-2211 and BIH-2212. The two laws carry one rule, so they are one finding. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3301",
+    "title": "Head or assistant head of a school in Kanton Sarajevo, or candidate for the post, charged with an offence punishable by three months to five years: may not be appointed, and a head is dismissed, once the indictment is confirmed (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 109 st. 10, 14) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 109 st. 10",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "Za direktora i pomoćnika direktora/voditelja dijela nastavnog procesa ne može biti imenovano lice protiv kojeg je potvrđena optužnica ili izrečena pravosnažna presuda ili mjera za jedno ili više krivičnih djela za koja se odredbama Krivičnog zakona Federacije Bosne i Hercegovine može izreći kazna zatvora u trajanju od tri mjeseca i više."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 109 st. 14",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "Školski odbor obavezan je razriješiti dužnosti direktora i prije isteka mandata zbog dokazanog kršenja zakona ili profesionalne nekompetentnosti ili u slučaju nastupanja okolnosti iz st. (8), (9) i (10) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the school board, which appoints and dismisses the head. Witness: the indictment of a teacher who applies for the post of head is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. St. 10 forbids the appointment wherever the offence may be punished by three months of prison or more. Second case: the same indictment of a head in office; st. 14 obliges the board to dismiss the head when the circumstances of st. 10 occur, a loss of a post already held, so doubt (1) does not touch it. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) education is a cantonal matter (Ustav FBiH čl. III.4 tač. b), which may be raised against the reach of the federal law. 'Može izreći … tri mjeseca i više' is read as offences whose highest punishment is at least three months, as in BIH-2190, which holds the bar on convicted persons in st. 10; BIH-2657 cites st. 14 for a conviction. The suspension of teaching staff in čl. 105 st. 3 is BIH-2676. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3302",
+    "title": "Candidate for police commissioner of Kanton 10 charged with an offence punishable by up to five years: not eligible once the indictment is confirmed (Zakon o unutarnjim poslovima čl. 37 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23, 10/26",
+        "article": "čl. 37 tač. f",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Za radno mjesto policijskog komesara, kandidat mora ispunjavati sljedeće uvjete: … da protiv njega nije pokrenut kazneni postupak i potvrđena optužnica sukladno zakonima o kaznenom postupku u Bosni i Hercegovini;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the independent board for selection and review, which interviews and proposes only candidates who meet the conditions (čl. 40, 41). Witness: the indictment of a police officer who applies for the post is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a candidate against whom no criminal proceedings are started and no indictment is confirmed, whatever the offence, so the board has to leave the person out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. 'Nije pokrenut … i potvrđena optužnica' is read as one bar that needs a confirmed indictment; the witness meets it on every reading. The offence is not one for which the service has already ended. The point names the criminal procedure laws themselves. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3303",
+    "title": "Candidate for police director of Županija Posavska charged with an offence punishable by up to five years: not eligible once the indictment is confirmed (Zakon o unutarnjim poslovima čl. 36 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 36 tač. f",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Za radno mjesto ravnatelja policijekandidat mora ispunjavati sljedeće uvjete: … da protiv njega nije pokrenut kazneni postupak i potvrđena optužnica sukladno zakonima o kaznenom postupku u Bosni i Hercegovini;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the independent board, which ranks and proposes the candidates (čl. 38, 39). Witness: the indictment of a police officer who applies for the post is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a candidate against whom no criminal proceedings are started and no indictment is confirmed, whatever the offence, so the board has to leave the person out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. 'Nije pokrenut … i potvrđena optužnica' is read as one bar that needs a confirmed indictment; the witness meets it on every reading. The offence is not one for which the service has already ended. The point names the criminal procedure laws themselves. The bar on convicted persons in tač. e is BIH-1796. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3304",
+    "title": "Candidate for police director of Unsko-sanski kanton charged with an offence punishable by up to five years: not eligible once the indictment is confirmed (Zakon o unutrašnjim poslovima čl. 38 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 38 tač. f",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Za radno mjesto direktora Uprave policije kandidat mora ispunjavati sljedeće uvjete: … da protiv njega nije pokrenut krivični postupak i potvrđena optužnica u skladu sa zakonima o krivičnom postupku u Bosni i Hercegovini;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the independent board, which lists the candidates who meet the conditions (čl. 41, 43). Witness: the indictment of a police officer who applies for the post is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a candidate against whom no criminal proceedings are started and no indictment is confirmed, whatever the offence, so the board has to leave the person out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. 'Nije pokrenut … i potvrđena optužnica' is read as one bar that needs a confirmed indictment; the witness meets it on every reading. The offence is not one for which the service has already ended. The point names the criminal procedure laws themselves. The bar on convicted persons in tač. e is BIH-1801; the suspension of a serving officer is BIH-2146. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3305",
+    "title": "Candidate for police commissioner of Kanton Sarajevo charged with an offence punishable by up to five years: not eligible once the indictment is confirmed (Zakon o unutrašnjim poslovima čl. 35 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+        "article": "čl. 35 tač. f",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/31-19_0.pdf",
+        "quote": "Za radno mjesto policijskog komesara kandidat mora ispunjavati sljedeće uslove: … da protiv njega nije pokrenut krivični postupak i potvrđena optužnica u skladu sa zakonima o krivičnom postupku u Bosni i Hercegovini;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the independent board, which lists the candidates who meet the conditions (čl. 38, 40). Witness: the indictment of a police officer who applies for the post is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a candidate against whom no criminal proceedings are started and no indictment is confirmed, whatever the offence, so the board has to leave the person out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. 'Nije pokrenut … i potvrđena optužnica' is read as one bar that needs a confirmed indictment; the witness meets it on every reading. The offence is not one for which the service has already ended. The point names the criminal procedure laws themselves. The bar on convicted persons in tač. e is BIH-1798. The removal of a commissioner in office (čl. 48 tač. f) is only proposed by the board and was dropped in MH-1592. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3306",
+    "title": "Candidate for the police in Kanton 10 charged with an offence punishable by up to five years: not eligible once criminal proceedings are started (Zakon o policijskim službenicima čl. 58 st. 1 tač. e) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23, 10/26",
+        "article": "čl. 58 st. 1 tač. e",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "mora ispunjavati sljedeće opće uvjete: … da protiv njega nije pokrenut kazneni postupak;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the selection commission. Witness: the indictment of a person who applies for the police is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a person against whom no criminal proceedings are started, whatever the offence, so the person has to be left out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. By the confirmation of the indictment the proceedings are 'pokrenut' on every reading; if they are so earlier, the bar collides with the first sentence of čl. 19 for heavier offences too. The bar on convicted persons in tač. f is BIH-2214. Čl. 59 st. 2 separately excludes a person whose conduct shows unreliability; the witness gives no such ground. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3307",
+    "title": "Candidate for the police in Bosansko-podrinjski kanton Goražde charged with an offence punishable by up to five years: not eligible once criminal proceedings are started (Zakon o policijskim službenicima čl. 54 st. 1 tač. g) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+        "article": "čl. 54 st. 1 tač. g",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf",
+        "quote": "osoba mora ispunjavati sljedeće opće uvjete: … da protiv nje nije pokrenut krivični postupak i da nije izrečena pravomoćna kazna zatvora za krivično djelo, osim za krivična djela protiv sigurnosti saobraćaja u skladu sa krivičnim zakonodavstvom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the selection commission and the police administration, which obtains the data ex officio (čl. 54 st. 4). Witness: the indictment of a person who applies for the police is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a person against whom no criminal proceedings are started, whatever the offence, so the person has to be left out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. By the confirmation of the indictment the proceedings are 'pokrenut' on every reading; if they are so earlier, the bar collides with the first sentence of čl. 19 for heavier offences too. Offences against traffic safety are excepted, perhaps only for convictions; the witness has none. The bar on convicted persons in the same point is BIH-2179. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3308",
+    "title": "Candidate for police cadet in Kanton Sarajevo charged with an offence punishable by up to five years: not eligible once criminal proceedings are started (Zakon o policijskim službenicima čl. 52 st. 1 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 52 st. 1 tač. f",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Da bi lice bilo kandidat za kadeta, mora ispunjavati sljedeće opšte uslove: … da protiv njega nije pokrenut krivični postupak i da nije izrečena pravosnažna kazna zatvora za krivično djelo, osim za krivična djela protiv bezbjednosti saobraćaja, u skladu sa krivičnim zakonodavstvom;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the police body and its selection commission, which exclude candidates who do not meet the conditions (čl. 51 st. 1). Witness: the indictment of a person who applies for the police is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a person against whom no criminal proceedings are started, whatever the offence, so the person has to be left out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. By the confirmation of the indictment the proceedings are 'pokrenut' on every reading; if they are so earlier, the bar collides with the first sentence of čl. 19 for heavier offences too. Offences against traffic safety are excepted, perhaps only for convictions; the witness has none. The bar on convicted persons in the same point is BIH-2191. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3309",
+    "title": "Candidate for the police in Županija Zapadnohercegovačka charged with an offence punishable by up to five years: not eligible once criminal proceedings are started (Zakon o policijskim službenicima čl. 46 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+        "article": "čl. 46 tač. f",
+        "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+        "quote": "osoba mora ispunjavati sljedeće opće uvjete: … da protiv nje nije pokrenut kazneni postupak i da nije izrečena pravomoćna kazna zatvora za kazneno djelo, osim za kaznena djela protiv sigurnosti prometa sukladno kaznenom zakonodavstvu;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the body that selects the candidates. Witness: the indictment of a person who applies for the police is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law admits only a person against whom no criminal proceedings are started, whatever the offence, so the person has to be left out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. By the confirmation of the indictment the proceedings are 'pokrenut' on every reading; if they are so earlier, the bar collides with the first sentence of čl. 19 for heavier offences too. Offences against traffic safety are excepted, perhaps only for convictions; the witness has none. The bar on convicted persons in the same point is BIH-2209. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3310",
+    "title": "Person in Kanton Sarajevo charged with a violent offence punishable by up to five years who applies for approval to acquire a weapon: refused once an investigation runs or the indictment is confirmed (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 11 st. 4 tač. d) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+        "gazette": "Službene novine Kantona Sarajevo 18/26",
+        "article": "čl. 11 st. 4 tač. d",
+        "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+        "quote": "Opći uslovi za izdavanje odobrenja za nabavljanje oružja fizičkom licu su: … da protiv lica nije u Bosni i Hercegovini potvrđena optužnica, niti da se vodi krivična istraga za krivična djela propisana krivičnim zakonodavstvom u Bosni i Hercegovini za koja je propisana kazna zatvora od pet godina ili više, za druga djela kod kojih je radnja izvršenja nasilje"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+        "gazette": "Službene novine Kantona Sarajevo 18/26",
+        "article": "čl. 11 st. 3",
+        "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+        "quote": "Nadležna policijska uprava izdaje fizičkom licu odobrenje za nabavljanje oružja kategorije A1 i B ukoliko ispunjava opće i posebne uslove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the competent police administration. Witness: the indictment of a person who applies for the approval and who struck another person is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The offence is one whose act is violence, so tač. d closes the approval whatever the punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the bar on weapons may be seen as a measure of public safety and not as a consequence of the proceedings; it has a separate ground for persons who may misuse a weapon, and that one weighs the circumstances. A light bodily injury done by a blow is read as a 'djelo kod kojeg je radnja izvršenja nasilje'. The list of offences is read as limiting the indictment and the investigation alike; read otherwise, any indictment bars and the witness is covered too. For the group 'pet godina ili više' the laws meet only at a maximum of exactly five years or before the indictment is confirmed (an investigation alone already bars), and this is not claimed. The separate ground of tač. f (circumstances that point to misuse) is not given in the witness. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3311",
+    "title": "Person in Županija Zapadnohercegovačka charged with a listed offence punishable by up to five years who applies for approval to acquire a weapon: refused once criminal proceedings are started (Zakon o oružju i streljivu čl. 12 st. 1 tač. b) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+        "article": "čl. 12 st. 1 tač. b",
+        "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+        "quote": "da nije pravomoćno osuđen, odnosno da nije pokrenut kazneni postupak za kaznena dijela protiv: … kaznena djela protiv života i tijela"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 5/17, 16/18, 9/19, 2/21",
+        "article": "čl. 11 st. 2",
+        "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+        "quote": "Policijska uprava izdat će podnositelju zahtjeva iz stavka (1) ovog članka odobrenje za nabavu vatrenog oružja kategorije B radi bavljenja lovom, sportskim streljaštvom ili radi osobne sigurnosti i sigurnosti imovine ako ispunjava opće i posebne uvjete."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the competent police administration. Witness: the indictment of a person who applies for the approval is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. A light bodily injury is an offence against life and body (KZ chapter XVI), a listed group, so tač. b closes the approval whatever the punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19, not a mere condition outside it. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. A bar that follows from the state of the proceedings alone is the same limitation at an earlier time. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post or permit; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition and would otherwise be chosen or approved; (3) the bar on weapons may be seen as a measure of public safety and not as a consequence of the proceedings; it has a separate ground for persons who may misuse a weapon, and that one weighs the circumstances. The pair is limited to the listed offences punishable by up to five years; for heavier ones the laws agree once the indictment is confirmed. The separate ground of tač. d (circumstances that point to misuse) is not given in the witness. Detention and a court's ban on duties are left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3312",
+    "title": "Civil servant of the Federation charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+        "article": "čl. 59 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html",
+        "quote": "Ako se pokrene postupak u skladu sa članom 58. ovo zakona, rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima: … protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u vršenju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: one legal order and rank, and the rules point opposite ways. The civil service law is the more special, but it is the earlier: published in 29/03 (30. 6. 2003), in force on 1. 7. 2003 (čl. 77, čl. 67 st. 1); the ZKP was published in 35/03 (28. 7. 2003) and is in force since 1. 8. 2003 (čl. 459). No amendment of either law touched čl. 58, 59 or čl. 19. A later general law against an earlier special one is not settled (docs/method/conflicts.md, law_vs_law), and čl. 19 is written for consequences that other acts prescribe, which speaks for the ZKP. Čl. 76 st. 2 of the civil service law orders contrary regulations to be aligned with it; it is no clause that a later law gives way. MH-1298 had dropped the pair as 'special and later', which the dates do not bear out. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3313",
+    "title": "Civil servant in Srednjobosanski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a, taken over as cantonal law by SBK 7/11) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/11",
+        "article": "čl. 1",
+        "url": "https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e",
+        "quote": "Preuzima se u Srednjobosanskom kantonu, kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/11",
+        "article": "čl. 2",
+        "url": "https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e",
+        "quote": "Zakon iz člana 1. ovoga zakona primjenjivat će se u kantonalnim i općinskim organima državne službe u Srednjobosanskom kantonu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+        "article": "čl. 59 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html",
+        "quote": "Ako se pokrene postupak u skladu sa članom 58. ovo zakona, rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima: … protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u vršenju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service, cantonal or municipal. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. The canton took the federal law over 'kao kantonalni zakon' (7/11, in force on 2. 7. 2011), so čl. 59 binds here as a law of the canton. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. (3) If the law taken over is seen as the federal law itself, the pair is the federal one (law of 29/03 against the later ZKP), which is not settled either. The takeover names the text before 4/12; 4/12 did not touch čl. 58 and 59. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3314",
+    "title": "Civil servant in Zeničko-dobojski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a, taken over as cantonal law by ZDK 3/12) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 3/12",
+        "article": "čl. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7271",
+        "quote": "Ovim zakonom se preuzima i primjenjuje u Zeničko-dobojskom kantonu kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+        "article": "čl. 59 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html",
+        "quote": "Ako se pokrene postupak u skladu sa članom 58. ovo zakona, rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima: … protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u vršenju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service, cantonal or municipal (3/12 čl. 2 st. 1, 4). Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. The canton took the federal law over 'kao kantonalni zakon' (3/12, in force on 20. 3. 2012), so čl. 59 binds here as a law of the canton. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. (3) If the law taken over is seen as the federal law itself, the pair is the federal one (law of 29/03 against the later ZKP), which is not settled either. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3315",
+    "title": "Civil servant in Hercegovačko-neretvanski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a, applied as cantonal law by the HNK decree 1/12) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "bylaw",
+        "act": "Uredba o primjeni Zakona o državnoj službi u Federaciji Bosne i Hercegovine u Hercegovačko-neretvanskom kantonu",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 1/12, 1/14",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sufbih.ba/wp-content/uploads/2024/02/Uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-Federaciji-Bosne-i-Hercegovine-u-Hercegovacko-neretvanskom-kantonu.pdf",
+        "quote": "primjenjivat će se kao kantonalni zakon u Hercegovačko-neretvanskom kantonu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+        "article": "čl. 59 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html",
+        "quote": "Ako se pokrene postupak u skladu sa članom 58. ovo zakona, rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima: … protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u vršenju službene dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. A decree of the cantonal Government applies the federal law 'kao kantonalni zakon' (1/12, 1/14); čl. 59 is not among its exceptions. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. (3) Whether a decree may do this at all is BIH-1392 (čl. 74a asks for laws of the canton); if it may not, čl. 59 does not bind in this canton and nothing collides. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: the suspension rests on a decree of the canton, a lower rank in another legal order. The higher rank of the ZKP names the norm to apply but does not settle the pair, and no clause of either act does. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+    "found_in": "MH-1947",
+    "found_at": "2026-12-26"
   }
 ]

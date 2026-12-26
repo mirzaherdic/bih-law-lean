@@ -57,7 +57,7 @@ istraga, pritvor) over all cantonal acts added the provisions marked +.
 the federal ZKP, and a schedule takes one act and one legal order. The comparison was done by hand with the three-step rule. ZKP čl. 19 alone is one
 threshold with two outcomes and no overlap or gap.
 
-## Left for later (MH-1947)
+## Left for later (done in MH-1947: `mh-1947-bars-on-indictment.md`)
 
 - **Bars on appointment** because of an indictment or started proceedings, which the word search also located: heads of schools (USK osnovni čl. 138 st. 12,
   srednji čl. 145 st. 12; ZDK osnovna čl. 98 st. 10, srednja čl. 141 st. 12; KS čl. 109 st. 10), police commissioners (K10 čl. 37, Posavina čl. 36, USK čl. 38, KS čl. 35

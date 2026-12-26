@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3315",
+  "title": "Civil servant in Hercegovačko-neretvanski kanton charged with an offence in office punishable by up to five years: must be suspended at once when criminal proceedings start (FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a, applied as cantonal law by the HNK decree 1/12) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o primjeni Zakona o državnoj službi u Federaciji Bosne i Hercegovine u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 1/12, 1/14",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.sufbih.ba/wp-content/uploads/2024/02/Uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-Federaciji-Bosne-i-Hercegovine-u-Hercegovacko-neretvanskom-kantonu.pdf",
+      "quote": "primjenjivat će se kao kantonalni zakon u Hercegovačko-neretvanskom kantonu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+      "article": "čl. 59 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/3.html",
+      "quote": "Ako se pokrene postupak u skladu sa članom 58. ovo zakona, rukovodilac organa državne službe dužan je državnog službenika odmah suspendirati u slučajevima: … protiv državnog službenika pokrene krivični postupak za krivično djelo počinjeno u vršenju službene dužnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the head of the body of the civil service. Witness: the indictment of a civil servant for negligent work in office (Krivični zakon FBiH čl. 387 st. 1, three months to five years) is confirmed, on the facts of a pending disciplinary procedure; there is no detention, no ban by a court and no judgment. A decree of the cantonal Government applies the federal law 'kao kantonalni zakon' (1/12, 1/14); čl. 59 is not among its exceptions. Čl. 59 st. 1 tač. a orders the suspension at once, whatever the prescribed punishment. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Model: BIH-2146, on the reading taken there: the suspension is a 'posljedica pokretanja postupka', because it follows from the state of the proceedings alone, without weighing the interest of the service. The full pay is kept (čl. 59 st. 3 tač. a), so the limitation is of the right to work in the post alone. 'U skladu sa članom 58.' limits the duty to criminal proceedings on the facts considered in a disciplinary procedure, so in the witness one is open; the law knows no suspension because of the disciplinary procedure alone (čl. 57 tač. c is a sanction). Doubts: (1) the measure may be seen as one of the service, outside čl. 19; then nothing collides and the finding must be rejected; (2) čl. 59 st. 2 tač. c allows a suspension where serious reasons point to the offence; a head who uses it could be said to honour both laws, though it depends on the same proceedings. (3) Whether a decree may do this at all is BIH-1392 (čl. 74a asks for laws of the canton); if it may not, čl. 59 does not bind in this canton and nothing collides. Suspension in detention (tač. b) is left to the ZKP's own rules. Priority: the suspension rests on a decree of the canton, a lower rank in another legal order. The higher rank of the ZKP names the norm to apply but does not settle the pair, and no clause of either act does. Text: both federal laws are unofficial consolidations in corpus/. See documentation/leads/mh-1947-bars-on-indictment.md.",
+  "found_in": "MH-1947",
+  "found_at": "2026-12-26"
+}
