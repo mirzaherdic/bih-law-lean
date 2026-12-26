@@ -2,7 +2,7 @@ import BihLaw.Core
 import BihLaw.Defeasible
 
 /-!
-# BIH-2246: a trader who cannot pay gives property away by a false contract, to shrink the bankruptcy estate, and harms a creditor: six months to five years (čl. 243 st. 1) vs a fine or up to one year (čl. 299 st. 2)
+# BIH-2246: a partner with unlimited liability who cannot pay gives property away by a false contract, to shrink the bankruptcy estate, and harms a creditor: six months to five years (čl. 243 st. 1) vs a fine or up to one year (čl. 299 st. 2)
 
 Krivični zakon Federacije Bosne i Hercegovine (Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25;
 36/03 with every amending act applied in corpus/, no official consolidated text). Formalized in MH-1612.
@@ -15,7 +15,9 @@ umanji mogućnost ili spriječi namirenje najmanje jednog od svojih povjeritelja
 
 Modelling choices.
 * Situation: a person diminishes their own property. The act does not itself cause the opening of bankruptcy (`notCaused`): then čl. 244 st. 1 ('Lažni stečaj') would be the
-  special offence. Čl. 243 speaks of the 'buduća stečajna masa', so no bankruptcy need follow. A legal person's responsible person (čl. 243 st. 2, 246 st. 2) is not modelled.
+  special offence. Čl. 243 speaks of the 'buduća stečajna masa', so no bankruptcy need follow. But there must be a person whose property can become one: of natural
+  persons, only a 'komplementar' or a member with unlimited joint liability (Zakon o stečaju, Službene novine Federacije BiH 53/21, 19/25, čl. 4 st. 1 and 2). Added in MH-1963
+  (`canGoBankrupt`), after the cross-check. A legal person's responsible person (čl. 243 st. 2, 246 st. 2) is not modelled.
 * 'Obustavljajući naplaćivanje svojih tražbina s ciljem …' stands before the list and is read as a condition of every act in it. Selling a warehouse for one mark is a disposal
   'u bescjenje' by any measure; čl. 299 is met by a contract that states a price never paid ('sklopi lažni ugovor').
 * Does the aim against the bankruptcy estate make čl. 243 special? Read: no. The aim narrows čl. 243 on one side, but it asks neither for a deceit nor for a creditor who
@@ -58,6 +60,8 @@ def kzSource (article : String) : Source :=
 
 /-- A person diminishes their own property. -/
 structure Case where
+  /-- Bankruptcy can be opened over their property, so that there can be a 'buduća stečajna masa' (Zakon o stečaju čl. 4 st. 1, 2). -/
+  canGoBankrupt : Bool
   /-- They know that they are over-indebted or unable to pay (čl. 243 st. 1). -/
   knowsInsolvency : Bool
   /-- They stop collecting their claims, aiming to diminish the future bankruptcy estate (čl. 243 st. 1). -/
@@ -76,7 +80,7 @@ structure Case where
 /-- Čl. 243 st. 1, quoted above. The court may impose six months to five years. -/
 def shrinkingEstate : Norm Case Punishment :=
   { source := kzSource "čl. 243 st. 1"
-    scope := fun s => s.knowsInsolvency = true ∧ s.stopsCollecting = true ∧ s.againstOrderlyBusiness = true
+    scope := fun s => s.canGoBankrupt = true ∧ s.knowsInsolvency = true ∧ s.stopsCollecting = true ∧ s.againstOrderlyBusiness = true
     deontic := .permission fun _ p => prisonFromTo 6 60 p }
 
 /-- Čl. 299 st. 2 with the punishment of st. 1, quoted above. The court must stay within a fine or one year. -/
@@ -85,26 +89,26 @@ def creditorFraud : Norm Case Punishment :=
     scope := fun s => s.deceit = true ∧ s.creditorHarmed = true
     deontic := .duty fun _ p => fineOrPrisonTo 12 p }
 
-/-- Witness: an over-indebted trader stops collecting debts and gives a warehouse to a relative for one mark, under a contract that states a full price. -/
+/-- Witness: an over-indebted partner with unlimited liability stops collecting debts and gives a warehouse to a relative for one mark, under a contract that states a full price. -/
 def witness : Case :=
-  { knowsInsolvency := true, stopsCollecting := true, againstOrderlyBusiness := true, deceit := true, creditorHarmed := true,
+  { canGoBankrupt := true, knowsInsolvency := true, stopsCollecting := true, againstOrderlyBusiness := true, deceit := true, creditorHarmed := true,
     causesBankruptcy := false, notCaused := rfl }
 
-/-- The trader openly spends the money instead: čl. 243 only. -/
+/-- The partner openly spends the money instead: čl. 243 only. -/
 def openSpending : Case := { witness with deceit := false }
 
 /-- A debtor who could pay hides property from one creditor by a false contract: čl. 299 only. -/
 def solventDebtor : Case := { witness with knowsInsolvency := false, stopsCollecting := false, againstOrderlyBusiness := false }
 
 theorem collide : Collide shrinkingEstate creditorFraud witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
     .prison 36, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩
 
 theorem not_narrower : ¬ MoreSpecific shrinkingEstate creditorFraud ∧ ¬ MoreSpecific creditorFraud shrinkingEstate :=
-  ⟨not_moreSpecific_of (t := openSpending) ⟨rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.1),
-    not_moreSpecific_of (t := solventDebtor) ⟨rfl, rfl⟩ (fun h => Bool.noConfusion h.1)⟩
+  ⟨not_moreSpecific_of (t := openSpending) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.1),
+    not_moreSpecific_of (t := solventDebtor) ⟨rfl, rfl⟩ (fun h => Bool.noConfusion h.2.1)⟩
 
-/-- The witness in words: a trader who knows that they cannot pay stops collecting what others owe them, to leave less for the bankruptcy, and transfers a warehouse to a
+/-- The witness in words: a partner with unlimited liability who knows that they cannot pay stops collecting what others owe them, to leave less for the bankruptcy, and transfers a warehouse to a
 relative for one mark under a contract that states a full price; a creditor is left unpaid. They give property away for next to nothing with that aim (čl. 243 st. 1), and by a false
 contract worsen their position so that a creditor cannot be paid (čl. 299 st. 2). Three years of prison are allowed by the first and above the ceiling of the second. -/
 theorem conflict : GenuineConflict shrinkingEstate creditorFraud :=
@@ -121,7 +125,7 @@ def shrinkingByDeceit : Norm Case Punishment :=
 /-- Then čl. 243 is the special offence and prevails. -/
 theorem settled_if_always_deceit : Settled shrinkingByDeceit creditorFraud :=
   settled_specialis_within_act rfl rfl rfl
-    ⟨fun _ h => h.2, solventDebtor, ⟨rfl, rfl⟩, fun h => Bool.noConfusion h.1.1⟩
+    ⟨fun _ h => h.2, solventDebtor, ⟨rfl, rfl⟩, fun h => Bool.noConfusion h.1.2.1⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 /-! ## Were they two offences

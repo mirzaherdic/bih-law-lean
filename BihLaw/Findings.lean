@@ -2819,10 +2819,14 @@ import BihLaw.Findings.Bih2240CrossCheck
 import BihLaw.Findings.Bih2241
 import BihLaw.Findings.Bih2241CrossCheck
 import BihLaw.Findings.Bih2242
+import BihLaw.Findings.Bih2242CrossCheck
 import BihLaw.Findings.Bih2243
+import BihLaw.Findings.Bih2243CrossCheck
 import BihLaw.Findings.Bih2244
 import BihLaw.Findings.Bih2245
+import BihLaw.Findings.Bih2245CrossCheck
 import BihLaw.Findings.Bih2246
+import BihLaw.Findings.Bih2246CrossCheck
 import BihLaw.Findings.Bih2247
 import BihLaw.Findings.Bih2247CrossCheck
 import BihLaw.Findings.Bih2248
