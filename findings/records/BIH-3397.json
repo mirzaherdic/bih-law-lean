@@ -3,7 +3,7 @@
   "title": "Half-time work after maternity leave in Zapadnohercegovački kanton: a mother has the right without a condition, a father only while the mother works full time (ŽZH Zakon o radu čl. 63) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -61,7 +61,20 @@
       "quote": "zapošljavanja, rada i radnih uslova"
     }
   ],
-  "explanation": "Who: an employer in Zapadnohercegovački kanton that decides on the requests of two workers with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 63 gives the mother half-time work (for twins, a third and every further child until the age of two years), with compensation for the other half under a special law (čl. 68 st. 3), and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu', so he is turned down although nothing but sex tells the two apart. The state law forbids that difference in working conditions and binds private employers too (čl. 2 st. 2). Twin of BIH-3183 (FBiH čl. 63), BIH-3168 (state labour law čl. 38) and of BIH-3395 (Kanton 10): decide them alike. Doubts for the certify session: (1) čl. 63 refuses the father only a contrario. An employer that grants him the same by its own act (čl. 19 st. 2 allows more favourable rights) follows both laws; what then remains is the compensation, which has no basis for him. If that way is open, nothing collides; (2) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter: if the ban of the state law does so, the pair is settled; (3) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term, and tač. a special measures for women that are temporary. The right begins after maternity leave, so recovery from birth does not explain it, and breastfeeding has its own right (čl. 65); (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the project's reading of 11/17 with 23/25; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+  "explanation": "Who: an employer in Zapadnohercegovački kanton that decides on the requests of two workers with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 63 gives the mother half-time work (for twins, a third and every further child until the age of two years), with compensation for the other half under a special law (čl. 68 st. 3), and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu', so he is turned down although nothing but sex tells the two apart. The state law forbids that difference in working conditions and binds private employers too (čl. 2 st. 2). Twin of BIH-3183 (FBiH čl. 63), BIH-3168 (state labour law čl. 38) and of BIH-3395 (Kanton 10): decide them alike. Doubts for the certify session: (1) čl. 63 refuses the father only a contrario. An employer that grants him the same by its own act (čl. 19 st. 2 allows more favourable rights) follows both laws; what then remains is the compensation, which has no basis for him. If that way is open, nothing collides; (2) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter: if the ban of the state law does so, the pair is settled; (3) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term, and tač. a special measures for women that are temporary. The right begins after maternity leave, so recovery from birth does not explain it, and breastfeeding has its own right (čl. 65); (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the project's reading of 11/17 with 23/25; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md). The state law on gender equality (32/10) adds no separate pair (MH-2397): its čl. 13 st. 1 tač. f and g forbid the same difference, and both grounds of the rejection hold against it too. Rejected in MH-2397: doubt (1), and doubt (2) on every other reading, see rejected_reason.",
   "found_in": "MH-2187",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable; the rejection does not depend on it"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3397",
+    "theorem": "BihLaw.Findings.Bih3397.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2397): BihLaw.Findings.Bih3397.not_genuine; decided like the FBiH twin BIH-3183. Čl. 63 gives rights, to the mother and to a father whose wife works full time; for other fathers it is silent and orders no refusal. Čl. 19 st. 2 lets a collective agreement, work rules or a contract give more favourable rights, so an employer that grants the father half-time work honours both laws. The pay compensation (čl. 68 st. 3) follows a special law outside this pair. If st. 2 were read as a duty to refuse him, or as leaving the employer free to refuse (the reading on which BIH-3168 is a conflict), čl. 1 of the canton's law would settle the pair for the state law, as in BIH-3165 (settled, not_genuine_strict, not_genuine_permission). The state labour law of BIH-3168 has no such clause. Only with čl. 1 set aside would there be a conflict, unless čl. 5 of the state law excepts it (genuine_if_not_yielding)."
 }

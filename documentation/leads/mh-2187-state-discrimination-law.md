@@ -71,3 +71,10 @@ BD has no twin of čl. 63: its half-time work (čl. 81) belongs to 'jedan od zap
 - `definitions.py` on the four laws: 16 definitions; two circles in BD čl. 2 (a collective agreement that names its own changes; 'opći akt' and 'pravilnik o radu', kind and example), both harmless; no term defined twice in one legal order.
 - No dead rule and no impossible duty: each provision can be met taken alone.
 - All provisions are in force together: ZZD 2009 and 2016, ŽZH 2017 with 2025, BD 2020 with changes to 2022, K10 2022. The transitional ages of the RS pension law (čl. 178) ended with 2024, so čl. 42 applies.
+
+## 6. Decided (MH-2397)
+
+- **BIH-3394 to 3397 rejected** with theorems, like BIH-3165 and 3183: the cantonal laws give way to any 'drugi zakon' (čl. 1), and čl. 63 orders no refusal.
+- **BIH-3398, 3399, 3400 proved once**, on the open terms of ZZD čl. 5: 'posebnim zakonom' in BD čl. 1 does not reach the general ban of ZZD. BIH-3399 and 3400 are permission conflicts, as BIH-3168. BD čl. 79 st. 5 tač. c does not
+  cover a mother merely because she has no job: the condition of st. 4 would exclude nobody.
+- **State law on gender equality**: forbids the same in each case (čl. 12 st. 2, čl. 13 st. 1 tač. e, f, g) with a justification clause of its own (čl. 2 st. 5). No separate pair, as MH-2361 found.

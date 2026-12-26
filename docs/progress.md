@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2397 · Labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko vs the state discrimination law: BIH-3398, 3399, 3400 (Brčko) proved once; BIH-3394 to 3397 (cantons) rejected with theorems, like BIH-3165 and 3183
 - 2026-12-26 · MH-2392 · Cross-check of BIH-3133 and BIH-3134 (RS citizenship law vs state law): BIH-3133 certified; BIH-3134 kept a candidate, as čl. 2 st. 3 of the RS law can be read to set the same day as the state law
 - 2026-12-26 · MH-2396 · Cross-check: BIH-3149 and BIH-3151 certified; BIH-3150 stays a candidate (the state law excludes the first witness, and the state rulebook asks for the same proof)
 - 2026-12-26 · MH-2395 · Cross-checks: BIH-3145, 3146, 3147 and 3148 (RS citizenship evidence rulebook 86/14 against the RS citizenship law 59/14) certified by second formalizations; the cross-check of BIH-3146 gained čl. 11 st. 2 and that of BIH-3148 the reading of tač. g that reaches expulsion rulings, both after the comparison.

@@ -3,7 +3,7 @@
   "title": "Work underground in a mine in Kanton 10: a woman may not be employed on it (K10 Zakon o radu čl. 59) vs no different treatment by sex in access to employment (state Zakon o zabrani diskriminacije čl. 2, 6)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -70,7 +70,26 @@
       "quote": "kada, u ograničenim okolnostima, zbog prirode konkretnih profesionalnih aktivnosti koje su u pitanju ili konteksta u kojem se izvršavaju, takvo obilježje predstavlja stvarni i određujući uslov u pogledu izbora zvanja"
     }
   ],
-  "explanation": "Who: the employer that runs an underground mine in Kanton 10. Witness: a woman and a man, both trained miners and fit for the work, she neither pregnant nor nursing, apply for physical work at the coal face. The canton's Zakon o radu forbids to employ her on it, whatever she wishes, and fines the employer that does (čl. 168 st. 1 item 37); none of the exceptions of čl. 59 (managing posts without physical work, health and social services, training, occasional entry without physical work) covers the job. The state law forbids to shut her out of the job because of her sex and fines a legal person for it (čl. 19 st. 1). Twin of BIH-3165 (FBiH čl. 59) and of BIH-3396 (Zapadnohercegovački kanton): decide them alike. Doubts for the certify session: (1) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter. If the general ban of the state law does so for work underground, the pair is settled: reject. Against this, the state law names neither the work nor the ban, and čl. 59 stands with its fine; čl. 24 st. 1 of the state law speaks only of proceedings under it. Settle this first. (2) Čl. 5 of the state law (objective and reasonable justification; a real and determining requirement in proportion to a legitimate aim) is an open term. That a narrower ban serves the aim shows in the FBiH Zakon o zaštiti na radu čl. 70 st. 1 and the revised European Social Charter čl. 8 st. 5 (women who are pregnant, have just given birth or are nursing), and in the Brčko labour law čl. 77 st. 2 (at her own request). (3) Čl. 11 st. 2 says that the law's own provisions on special protection are no discrimination: that is the canton's view, and it binds the canton's own ban (čl. 8) only. (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the canton's law as published in 10/22; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+  "explanation": "Who: the employer that runs an underground mine in Kanton 10. Witness: a woman and a man, both trained miners and fit for the work, she neither pregnant nor nursing, apply for physical work at the coal face. The canton's Zakon o radu forbids to employ her on it, whatever she wishes, and fines the employer that does (čl. 168 st. 1 item 37); none of the exceptions of čl. 59 (managing posts without physical work, health and social services, training, occasional entry without physical work) covers the job. The state law forbids to shut her out of the job because of her sex and fines a legal person for it (čl. 19 st. 1). Twin of BIH-3165 (FBiH čl. 59) and of BIH-3396 (Zapadnohercegovački kanton): decide them alike. Doubts for the certify session: (1) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter. If the general ban of the state law does so for work underground, the pair is settled: reject. Against this, the state law names neither the work nor the ban, and čl. 59 stands with its fine; čl. 24 st. 1 of the state law speaks only of proceedings under it. Settle this first. (2) Čl. 5 of the state law (objective and reasonable justification; a real and determining requirement in proportion to a legitimate aim) is an open term. That a narrower ban serves the aim shows in the FBiH Zakon o zaštiti na radu čl. 70 st. 1 and the revised European Social Charter čl. 8 st. 5 (women who are pregnant, have just given birth or are nursing), and in the Brčko labour law čl. 77 st. 2 (at her own request). (3) Čl. 11 st. 2 says that the law's own provisions on special protection are no discrimination: that is the canton's view, and it binds the canton's own ban (čl. 8) only. (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the canton's law as published in 10/22; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md). The state law on gender equality (32/10) adds no separate pair (MH-2397): its čl. 12 st. 2 forbids the same refusal, and čl. 1 of the canton's law gives way to it as to any other law. Rejected in MH-2397: doubt (1) settles the pair, as in BIH-3165, see rejected_reason.",
   "found_in": "MH-2187",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable; the rejection does not depend on it"
+    },
+    {
+      "term": "takvo obilježje predstavlja stvarni i određujući uslov u pogledu izbora zvanja",
+      "article": "Zakon o zabrani diskriminacije čl. 5 tač. b",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "whether the nature of the work makes sex decisive, for a legitimate aim and in proportion to it, is a judgment; the rejection does not depend on it"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3394",
+    "theorem": "BihLaw.Findings.Bih3394.not_genuine"
+  },
+  "rejected_reason": "Settled, proved in Lean (MH-2397): BihLaw.Findings.Bih3394.settled and not_genuine; decided like the FBiH twin BIH-3165. The canton's Zakon o radu gives way by its own čl. 1: it regulates employment 'ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno'. The words name any other law, not the special law ('posebni zakon') the act writes elsewhere (čl. 68), and set treaties beside it. The state law speaks of employment (čl. 6 tač. a), binds private employers (čl. 2 st. 2) and bodies of the cantons (čl. 6), and expects other laws to differ from it (čl. 24). Where it forbids the ban of čl. 59, čl. 59 gives way; where its čl. 5 excepts the ban, nothing collides. The clause does not name the state law, so this is a reading; without it the pair would be a genuine conflict unless čl. 5 excepts the ban (genuine_if_not_yielding). The rejection does not say that čl. 59 agrees with the state law: it still stands with its fine, and čl. 24 st. 2 of the state law orders laws to be aligned."
 }
