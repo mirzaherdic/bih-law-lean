@@ -1,0 +1,240 @@
+{
+ "issue": "MH-2137",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: rulebook on the assessment of secondary school pupils (4/13) within itself, against the secondary school law čl. 64 to 70, 74 to 78 and 112 and the state framework laws 18/03 and 63/08",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli",
+   "fingerprint": "77e0a5da50c8286b7c358590453d54b193e205948ec26a32db6f580e702c33a3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-srednjoj-skoli",
+   "fingerprint": "db805f5997d10ba35ec1645cd3cf8f9d0f3fa11ab9aa3a41340638840813680f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "rulebook čl. 1–36 (all)"
+    ],
+    "note": "Every article read and compared within the act; three candidates.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-3098",
+     "BIH-3099",
+     "BIH-3100"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 26–29, 39, 59, 62, 64–70, 74–78, 107–109, 112, 117"
+    ],
+    "note": "Read against the rulebook, with 63/08 čl. 10, 11 and 18/03 čl. 34, 47. The rest of the law: mh-855.json.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "findings": [
+     "BIH-3099",
+     "BIH-3100"
+    ],
+    "related": [
+     "BIH-1074"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 7 st. 10",
+     "čl. 11 st. 4",
+     "čl. 27 st. 5",
+     "čl. 31 st. 2"
+    ],
+    "note": "No two provisions map one category to different values. The leads of the triage were read by hand: one outcome per case. Čl. 15 st. 3 is under gap.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 31"
+    ],
+    "note": "Outcome by number of failing grades: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-ocj-31.json",
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 13 st. 4",
+     "čl. 14 st. 6",
+     "čl. 15 st. 3",
+     "čl. 30"
+    ],
+    "note": "Halves of a lesson, a percentage, items without a citation of their own, and averages with two decimals: not taken by run.py. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–36 (all)"
+    ],
+    "note": "Conditions read: each can be met. Both rules of the schedule on čl. 31 are reachable.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-ocj-31.json",
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–36 (all)"
+    ],
+    "note": "Duties with time limits and counts read: each can be met alone. The pair čl. 15 st. 1 and 19 st. 1 is BIH-3098, under semantic.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–36 (all)"
+    ],
+    "note": "No term defined twice; the one circle reported (čl. 28 repeats its title) is no defect.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 15 st. 3"
+    ],
+    "note": "Numbers of tests only for 35, 70, 105 and more than 105 lessons a year; found by reading.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ],
+    "findings": [
+     "BIH-3101"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 31"
+    ],
+    "note": "Every number of failing grades has an outcome.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-ocj-31.json",
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 35",
+     "čl. 36"
+    ],
+    "note": "One version, later than the power in 15/12; no amendment found to 15/26 (some issues of 2013 are not posted).",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No shares or quotas of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2137-sbk-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli"
+    ]
+   }
+  ]
+ }
+}

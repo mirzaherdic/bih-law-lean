@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3100",
+  "title": "How a gifted secondary-school pupil completes two grades in one year in Srednjobosanski kanton: the way laid down by the school's rules (Zakon o srednjoj školi čl. 70 st. 2) vs one grade by attendance and the next by examinations (rulebook on the assessment of pupils 4/13 čl. 27 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04, 15/12",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "article": "čl. 70 st. 2",
+      "quote": "Pravilima srednje škole utvrđuje se način bržeg napredovanja, odnosno završetka dvaju razreda u toku jedne školske godine."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "article": "čl. 27 st. 5",
+      "quote": "s tim da jedan razred završi redovno, pohađanjem nastave, a sljedeći (stariji) razred pripremanjem i polaganjem ispita"
+    }
+  ],
+  "explanation": "Found in MH-2137 (documentation/leads/mh-2137-sbk-pupil-assessment.md). Addressee: the secondary school that lets a pupil complete two grades in one school year. The law gives the way of faster advancement to the school's rules (čl. 70 st. 2). The Ministry's rulebook lays down the way itself: one grade regularly, by attending teaching, the next by preparing and taking examinations. Witness: a school whose rules let the pupil take examinations in both grades. A pupil who advances by the rules does not advance by the rulebook, and the reverse. The rulebook also asks for exemplary conduct (uzorno vladanje), which čl. 70 st. 1 does not; that is a second departure, not needed for the witness. Priority: the law is above the rulebook, which names the norm to apply but does not settle a subordinate illegality. Doubts: (1) čl. 1 st. (2) of the amending law 15/12, later than čl. 70, orders the Ministry to adopt the closer regulation 'o napredovanju, vrednovanju i ocjenjivanju učenika'. 'Napredovanje' can mean the pupil's ordinary progress or the faster advancement of čl. 70; on the second meaning the Ministry had the power and this finding is weak. The provision stands outside the law's articles (meta.json of the law) and does not mention čl. 70. (2) The rulebook says 'može', but the words 's tim da' make the way a condition of that permission. (3) School rules with the same way meet both. Text: the Bosnian edition of the law, 11/01 with 17/04 and 15/12 applied by the project, not an official consolidated text (15/12 did not touch čl. 70; the Croatian edition says 'Statutom', and čl. 39 calls the act 'pravila - statut'); the rulebook as published in 4/13, no amendment found.",
+  "found_in": "MH-2137",
+  "found_at": "2026-12-26"
+}

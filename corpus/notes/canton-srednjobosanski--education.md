@@ -1,0 +1,94 @@
+# Notes on single acts: Srednjobosanski kanton / Kanton Središnja Bosna: education laws and rulebooks
+
+Part of `corpus/notes/canton-srednjobosanski.md`, which names the other parts; moved here word for word.
+
+## Preschool, adult education and recognition laws (MH-767)
+
+Acts: `canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba`,
+`canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava`
+
+- The SBK preschool, adult education and recognition laws (MH-767; 10/17 with 11/21, 5/17 with 10/21, 8/26; the Bosnian
+  edition) number paragraphs '(1)' and items 'a)'. Conventions: `corpus/conventions/education.md`.
+- Dates: 5/17 was published on 14. 4. 2017 (in force 22. 4. 2017), 10/17 on 8. 8. 2017 (16. 8. 2017), 10/21 on 12. 10. 2021
+  (20. 10. 2021), 11/21 on 23. 11. 2021 (1. 12. 2021), 8/26 on 27. 7. 2026 (4. 8. 2026); each law on the eighth day.
+- Adult education law, references 10/21 left behind when it renumbered: čl. 14 st. (8) 'iz stava (3)' (the non-formal
+  programmes, now st. (5)); čl. 9 st. (7) and čl. 39 st. (2) 'iz stavova (1) i (2) člana 8.' (the former formal and
+  non-formal providers). Čl. 45 st. (2) cites čl. 25 st. (3) for the andragogical training of st. (4). In čl. 47a 'ovoga
+  zakona' is read as 10/21 for the one-year period (the norm says so). Čl. 16 st. (4) names a rulebook of čl. 14 that čl. 14
+  does not mention. The definitions of čl. 3 items 28 and 29 hold rules on educational leave and penal institutions.
+- Preschool law: references one or two articles too low in čl. 58 st. (1), 73, 75 and 77 (LINT-00134 to LINT-00137 are the
+  ones whose target does not exist; the others point to an existing, wrong article); čl. 72 cites correctly. 11/21 deleted
+  the expert commission of čl. 25; the commission of čl. 27 remains.
+- Recognition law: čl. 19 st. (2) 'Potvrda iz stava (2)' means st. (1); čl. 8 st. (2) cites čl. 2 st. (6) for academic
+  recognition (st. (10)). The form printed after the law is headed 'Obrazac-POI', while čl. 6 st. (2) calls it 'O-ZOP'; it is
+  not in `articles.jsonl`. The repealed nostrification law (10/02) is not in the corpus.
+
+## Zakon o osnovnoj školi (MH-765)
+
+Act: `canton-srednjobosanski/zakon-o-osnovnoj-skoli`
+
+- The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04 applied, the Bosnian edition transcribed from the Ministry's
+  scans) is **incomplete**: čl. 6–12 and 92–99 stand on gazette pages the scan lacks (`meta.json` `excerpt.left_out`).
+  Never read a missing rule as an omission of the law: the conditions for founding a school (čl. 7–12, with the Register
+  of čl. 9), the rest of the penal provisions and the transitional provisions are among them. čl. 10a (17/04) is kept.
+- The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. List items (dashes,
+  '1.', 'a.') have no `tač.` form: one norm per item, the item named in `action` ("(item 3) …"), except the contents of the rules
+  (čl. 32), the measures (čl. 55), supervision (čl. 69) and society's needs (čl. 86), one norm and a `covered` record.
+- Addressees and keys follow MH-144, MH-148 and MH-175. The school's governing organ is `school (governing board; upravni odbor)`: the
+  Bosnian edition says 'upravni odbor', the Croatian one 'školski odbor'. `minister` and `ministry` are kept apart as the text
+  names them. Further value keys: `lesson_minutes_special_school`, `working_weeks`, `period_working_days`, `month`.
+- Provisions 17/04 wrote carry "as replaced by 17/04 (in force 2004-12-31)" or "inserted by …"; paragraphs only renumbered (čl. 72)
+  carry none. Provisions on adults (čl. 1, 17 st. 1, 33 st. 6, 36 st. 2, 41, 42, 90 st. 1 item 9) carry the condition that they ceased
+  to apply on 2017-04-22 (Zakon o obrazovanju odraslih osoba 5/17 čl. 48, which names no article: which provisions it
+  means is this project's reading).
+- 17/04 is not worked through the whole law: čl. 19, 22, 46 and 52 still speak of grades to VIII and an eight-year school beside the
+  nine-year school of čl. 3 st. 3.
+
+## Zakon o srednjoj školi (MH-766)
+
+Act: `canton-srednjobosanski/zakon-o-srednjoj-skoli`
+
+- The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04 and, since MH-1737, 15/12 applied; the Bosnian edition, 11/01 and 17/04 transcribed from
+  the Ministry's scans) has all its articles. 15/12 (in force 15. 12. 2012) rewrites čl. 64 (assessment of pupils) and nothing else.
+- **15/12 čl. 1 st. (2) is not in čl. 64**: the Ministry adopts the closer rules on the assessment of pupils within 60 days. It stands after the closing quotation mark,
+  as a provision of the amending law; the Ministry cites it as 'stavak 2. članka 64.'. Reasons and words: `meta.json`. Never say that nobody has that power.
+- The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. List items (dashes,
+  '1.', 'a.') have no `tač.` form: one norm per item, the item named in `action` ("(item 3) …"), except the contents of the rules (čl. 39),
+  the measures (čl. 76) and supervision (čl. 97), one norm and a `covered` record. In čl. 111 the item 17/04 added stands fourth, with
+  a dash, so "(item 5)" to "(item 7)" are printed '4.' to '6.'.
+- Addressees and keys follow the primary school law (MH-765): `school (secondary; srednja škola)` or the kind the text names, `school
+  (governing board; upravni odbor)` ('školski odbor' in the Croatian edition). Further value keys: `lesson_minutes_practical`,
+  `fraction_above`, `half_years_max`, `period_working_days_min`, `period_weeks`.
+- Provisions 17/04 wrote carry "as replaced by" / "inserted by" / "as amended by 17/04 (in force 2004-12-31)"; paragraphs only
+  renumbered (čl. 26 st. 4, čl. 55 st. 4 and 5) carry none. Čl. 18 st. 2–4 were written for the st. 1 that 17/04 replaced; the norms say so.
+- Adult education: 5/17 čl. 48 ended the provisions 'koje se odnose na obrazovanje odraslih osoba' on 2017-04-22 without naming them; only
+  čl. 22 item 2 carries that condition, as a reading. The rules on part-time pupils (vanredni učenici) carry none.
+
+## Rulebook on assessing and advancing teachers (MH-1222)
+
+Act: `canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu`
+
+- Bosnian edition, 7/21 with 4/22, 6/23 and 2/25 applied. Each rulebook entered into force on the day of its adoption (10. 6. 2021, 23. 3. 2022,
+  17. 4. 2023, 7. 1. 2025), before it was published; norms of amended provisions carry that day.
+- **Two things are acquired**: a title (*zvanje*: mentor, savjetnik, viši savjetnik; čl. 5, 29–34, by grades and points, for four years) and a status
+  (*status*: mentor, savjetnik; čl. 6, by years of work and a grade). Do not compare a rule on one with a rule on the other.
+- **Read the Croatian edition before resting a finding on čl. 15 st. 2, 31, 36 st. 2 or 40**: the editions differ there (`meta.json` notes).
+- Sub-items '1)' of čl. 11, 12 and 17 have no `tač.` form of their own: one norm per lettered item, its `action` naming them all.
+- The first paragraph of čl. 26 is unnumbered: its items are cited `čl. 26 tač. a`, the paragraphs of 6/23 `čl. 26 st. 2` and `st. 3`.
+- The forms are not in `articles.jsonl`; `meta.json` says where they depart from the articles (Obrazac 1 – SS still offers 0 to 6 points).
+- The repealed rulebook 9/13 covered preschool staff too and was adopted by the minister (`corpus/sources/canton-srednjobosanski.md`); 7/21 does not cover them.
+  No newer act on assessing them is in the gazette to 14/26 (searched in MH-1227; `documentation/leads/mh-1225-sbk-teacher-assessment.md`, section 5).
+
+## Rulebook on the assessment of pupils (MH-2137)
+
+Act: `canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli`
+
+- Bosnian edition of 4/13 as published, 36 articles. The number in '(1)' is the paragraph; dashes and items under a paragraph have no citation
+  form: one norm per item, named in `action`.
+- **Its basis**: the preamble cites 'stava 2. člana 64.' of the Zakon o srednjoj školi. Čl. 64 st. 2 as 15/12 wrote it says only 'Ocjene su
+  brojčane.'. The power is in 15/12 čl. 1 st. (2), which the corpus reads as a provision of the amending law (MH-1737, above). So the Ministry
+  itself reads that sentence as st. 2 of čl. 64. The rulebook was adopted after 15/12 was in force (15. 12. 2012) and has a basis on either reading.
+- **'uzorno' is 'primjerno'**: the highest conduct grade has the first name here and in the law's Croatian edition, the second in the law's Bosnian edition.
+- **Class council**: 'odjeljensko vijeće', but 'razredno vijeće' in čl. 11 st. (6), (7) and čl. 28 st. (5); the law uses both words in its čl. 108.
+- Čl. 27 prints '1)' for '(1)': its first paragraph is cited `čl. 27`. Other slips: `meta.json`.
+- Candidates BIH-3098 to BIH-3101 and the pairs dropped: `documentation/leads/mh-2137-sbk-pupil-assessment.md`.

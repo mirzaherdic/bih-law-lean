@@ -1,0 +1,103 @@
+{
+  "act_dir": "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli",
+  "act": "Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+  "version": "as published in 4/13 (item 145), no amending act found to 15/26",
+  "id": "sbk-ocj-31",
+  "module": "SbkOcj31",
+  "title": "SBK Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi čl. 31: the make-up examination or repeating the grade, by the number of insufficient grades",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A secondary-school pupil at the end of the second half-year, by the number of insufficient final grades."
+  },
+  "measures": [
+    {
+      "field": "neg",
+      "name": "broj nedovoljnih ocjena na kraju drugog polugodišta",
+      "unit": "nedovoljna ocjena",
+      "evidence": {
+        "article": "čl. 31 st. 1",
+        "quote": "ima jednu ili dvije nedovoljne ocjene"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "YearEnd",
+    "doc": "where the pupil is sent",
+    "values": [
+      {
+        "ctor": "popravni",
+        "label": "upućuje se na popravni ispit"
+      },
+      {
+        "ctor": "ponavlja",
+        "label": "upućuje se na ponavljanje razreda"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "neg",
+        1
+      ]
+    ],
+    "evidence": {
+      "article": "čl. 31 st. 1",
+      "quote": "Učenika koji na kraju drugog polugodišta ima jednu ili dvije nedovoljne ocjene, upućuje se na popravni ispit"
+    },
+    "doc": "a pupil with at least one insufficient grade: the title names the make-up examination and repeating; a pupil with none has passed (law čl. 67)"
+  },
+  "rules": [
+    {
+      "cite": "čl. 31 st. 1",
+      "norm": "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli#cl-31-1",
+      "when": [
+        [
+          "ge",
+          "neg",
+          1
+        ],
+        [
+          "le",
+          "neg",
+          2
+        ]
+      ],
+      "out": "popravni",
+      "evidence": "Učenika koji na kraju drugog polugodišta ima jednu ili dvije nedovoljne ocjene, upućuje se na popravni ispit u augustovskom ispitnom roku."
+    },
+    {
+      "cite": "čl. 31 st. 2",
+      "norm": "canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli#cl-31-2",
+      "when": [
+        [
+          "gt",
+          "neg",
+          2
+        ]
+      ],
+      "out": "ponavlja",
+      "evidence": "Učenika koji ima više od dvije nedovoljne zaključne ocjene i učenika koji ne položi popravni ispit upućuje se na ponavljanje razreda."
+    }
+  ],
+  "readings": [
+    "'jednu ili dvije nedovoljne ocjene' is one to two; 'više od dvije' is three or more. Both count the final grades at the end of the second half-year.",
+    "The second group of st. 2 (the make-up examination failed) is a later moment and leaves the count alone."
+  ],
+  "outside": [
+    {
+      "article": "čl. 30 st. 2",
+      "quote": "dovoljnim uspjehom ako je imao sve prolazne ocjene i prosječnu ocjenu od 2,00 do 2,49",
+      "status": "unsupported",
+      "why": "an average with two decimals, no whole count. Read by hand against the law čl. 67 st. 2 in the leads file"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

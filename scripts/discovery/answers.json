@@ -302899,5 +302899,63 @@
         }
       ]
     }
+  },
+  "sbk-ocj-31": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c31_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c31_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c31_1 c31_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c31_2 c31_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

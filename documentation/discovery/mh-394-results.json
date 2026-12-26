@@ -26739,6 +26739,35 @@
       "known": []
     },
     {
+      "id": "sbk-ocj-31",
+      "title": "SBK Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi čl. 31: the make-up examination or repeating the grade, by the number of insufficient grades",
+      "module": "BihLaw.Discovery.SbkOcj31",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 30 st. 2",
+          "status": "unsupported",
+          "why": "an average with two decimals, no whole count. Read by hand against the law čl. 67 st. 2 in the leads file"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-org-5",
       "title": "SBK law on the organisation of the cantonal administration čl. 5, 6, 12, 16, 17: which body carries out an inspection that stays outside the inspection administration",
       "module": "BihLaw.Discovery.SbkOrg5",

@@ -207,3 +207,19 @@ Recipe: `scripts/corpus/sbk_teacher_assessment.py` (notes in `sbk_teacher_assess
   Pravilnik o ocjenjivanju i napredovanju odgojitelja i stručnih suradnika u predškolskim ustanovama te učitelja, nastavnika/profesora i
   stručnih suradnika u osnovnim i srednjim školama, adopted by the **minister** on 12. 4. 2013 (Broj: 03-38-485/13). Not ingested: repealed.
 - The Ministry posts Croatian copies of 7/21 and 6/23 (DOCX) and of 4/22 (`mozks-ksb.ba/wp-content/uploads/2025/12/`); not used.
+
+### SBK: rulebook on assessing secondary school pupils (MH-2137)
+
+Recipe: `scripts/corpus/sbk_pupil_assessment.py`. Read on 2026-12-26.
+
+| Source | Address | What it is |
+|---|---|---|
+| 4/13, item 145 | `https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf` | The gazette issue (SHA-256 `cd51f8c3…efa10e2d`); Bosnian text, PDF pages 77–90. **The text in `corpus/`** |
+| The Ministry's copy | `mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-vrednovanju-i-ocjenjivanju-u%C4%8Denika-u-srednjoj-%C5%A1koli.pdf` | Croatian text (SHA-256 `3cfa307d…4e823b`). Compared with the Bosnian one by paragraphs and numbers of each article: the same rules |
+
+- Adopted by the Ministry on 31. 12. 2012 (Broj: 02-02-1909/12), in force on the eighth day after publication (čl. 36). The posted file has no
+  masthead, so **the day of publication is unknown**; the issue holds acts of 8. 2. 2013.
+- **Amendments**: none found in the texts of the posted issues of 2013 to 15/26. Not posted, so not read: 3/13 and 6/13 to the end of 2013.
+  The Ministry's page and the collective agreement in 8/26 cite the rulebook as '4/13' alone.
+- **The primary school counterpart** (the rulebook on assessing primary school pupils, 5/10 with 7/16 and 7/20) is not in `corpus/`. One Bosnian
+  text cites '17/16' for 7/16.

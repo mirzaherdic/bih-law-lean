@@ -297,4 +297,9 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   / `_6_to_9`, `measure_months_max`, `members_min` / `_max`, `year_starts_on`, `year_ends_on`, `traineeship_years`,
   `term_months_max`, `doctors_min`, `masters_min`, `employees_max`, `elections_max_associate_assistant`,
   `elections_max_senior_assistant_researcher`. Leads: `documentation/leads/mh-827-kanton-10-education.md`.
-
+- The Srednjobosanski kanton rulebook on the assessment of secondary school pupils (MH-2137; `canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-srednjoj-skoli`)
+  uses the addressees of the canton's secondary school law, and: `teacher (class teacher; razrednik)`, `school (class council; odjeljensko vijeće)`,
+  `school (examination committee; ispitna komisija)`, `school (subject-teachers' group; stručni aktiv)`, `parent (roditelj, also staratelj)`. Further
+  value keys: `count_per_half_year` / `_min`, `count_per_day_max`, `count_per_week` / `_max`, `count_consecutive`, `lessons_per_year` / `_above`,
+  `lessons_per_week_min` / `_max`, `minutes_max` / `_above`, `written_tests_per_half_year_min`, `oral_tests_per_half_year_min`, `deadline_weeks`,
+  `deadline_days_before`, `deadline_teaching_days_before`, `deadline_months_before`, `grades_completed`, `grade_min` / `_max`.

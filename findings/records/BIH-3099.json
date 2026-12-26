@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3099",
+  "title": "What a disciplinary measure does to a pupil's conduct grade in Srednjobosanski kanton: laid down by the school's rules (Zakon o srednjoj školi čl. 78) vs one fixed grade for each reprimand (rulebook on the assessment of pupils 4/13 čl. 21 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04, 15/12",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "article": "čl. 78",
+      "quote": "Bliže odredbe o povredama discipline, postupku za utvrđivanje disciplinske odgovornosti učenika, dužini trajanja izrečene odgojno-disciplinske mjere, njenom ublažavanju i ukidanju i posljedičnom odnosu na ocjenu vladanja učenika, kao i o naknadi počinjene materijalne štete, utvrđuje se pravilima škole."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "article": "čl. 21 st. 3",
+      "quote": "za ukor direktora škole, vladanje se ocjenjuje ocjenom zadovoljavajuće (2)"
+    }
+  ],
+  "explanation": "Found in MH-2137 (documentation/leads/mh-2137-sbk-pupil-assessment.md). Addressee: the class council that determines the conduct grade (law čl. 69 st. 3, rulebook čl. 20 st. 2). The law says that a measure lowers the conduct grade (čl. 77 st. 1) and leaves the closer provisions on that effect to the school's rules (čl. 78). The Ministry's rulebook fixes the effect itself for all schools: reprimand of the class teacher, very good (4); of the class council, good (3); of the director, satisfactory (2); of the teachers' council, bad (1). Witness: a school whose rules say that a director's reprimand brings the grade good, and a pupil with that reprimand. By the rules, which čl. 78 makes decisive, the grade is good; by the rulebook it is satisfactory. One pupil has one conduct grade. Priority: the law is above the rulebook, which names the norm to apply but does not settle a subordinate illegality. Doubts: (1) čl. 1 st. (2) of the amending law 15/12, later than čl. 78, orders the Ministry to adopt the closer regulation on the advancement, evaluation and assessment of pupils. It stands outside the law's articles (meta.json of the law) and does not mention conduct or čl. 78; if it is read to cover conduct grades (čl. 69 stands among the articles on assessment), the Ministry had the power, and the question is whether it replaced čl. 78. (2) School rules that repeat the rulebook's scale meet both, so the collision needs a school with another scale. (3) Rulebook čl. 21 st. 1 asks for the pupil's personality as a whole; it does not say that the scale of st. 3 may be left. Text: the Bosnian edition of the law, 11/01 with 17/04 and 15/12 applied by the project, not an official consolidated text; the rulebook as published in 4/13, no amendment found.",
+  "found_in": "MH-2137",
+  "found_at": "2026-12-26"
+}

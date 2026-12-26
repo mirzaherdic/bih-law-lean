@@ -1,0 +1,52 @@
+{
+  "id": "BIH-3101",
+  "title": "How often a secondary-school subject without prescribed written tests may be tested in a half-year in Srednjobosanski kanton: numbers only for subjects with 35, 70, 105 or more than 105 lessons a year (rulebook on the assessment of pupils 4/13 čl. 15 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "article": "čl. 15 st. 3",
+      "quote": "Ako nastavnim planom i programom nisu propisani pisani oblici provjeravanja, usvojenost nastavnih sadržaja i razvijenost vještina i sposobnosti može se u jednom polugodištu provjeravati ovisno o godišnjem broju časova nastavnoga predmeta, i to:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "article": "čl. 13 st. 4",
+      "quote": "najmanje jednom ocjenom iz nastavnoga predmeta koji je u satnici jedan ili jedan i pol čas sedmično"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04, 15/12",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "article": "čl. 27 st. 3",
+      "quote": "Nastava u završnom razredu srednje škole traje 32 radne sedmice, s tim da se programski sadržaji realiziraju u okviru 30 nastavnih sedmica."
+    }
+  ],
+  "defect": {
+    "domain": "how often in one half-year a subject for which the curriculum prescribes no written forms of testing may be tested, by its number of lessons a year",
+    "domain_norm": 1,
+    "situation": "a subject with two lessons a week in the final grade: 30 teaching weeks (law čl. 27 st. 3), 60 lessons a year; also a subject with one and a half lessons a week, which čl. 13 st. 4 knows, 52 or 53 lessons in 35 weeks",
+    "searched": [
+      "rulebook čl. 1 to 36 (all), especially čl. 12, 13 st. 4, 14 st. 5, 15, 17, 19, 23",
+      "Zakon o srednjoj školi čl. 26, 27, 29, 64 to 69, 74 (15/12 applied)",
+      "Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 10, 11",
+      "Okvirni zakon o osnovnom i srednjem obrazovanju čl. 34, 47"
+    ],
+    "not_discretion": "The provision ties the number of tests to the lessons a year and lists the cases with 'i to'; it gives the teacher or the school no choice of the number and no rule for the numbers between. Čl. 13 st. 4 and čl. 19 set minimum numbers of grades and tests, not how often testing is allowed; čl. 23 st. 2 leaves the forms, elements and criteria to the teacher, not the number."
+  },
+  "explanation": "Found in MH-2137 (documentation/leads/mh-2137-sbk-pupil-assessment.md). Čl. 15 st. 3 lists: once for 35 lessons a year, twice for 70, three times for 105, four times for more than 105. The numbers are those of one, two and three lessons a week in 35 teaching weeks. In the final grade the content is taught in 30 weeks, so one, two and three lessons a week are 30, 60 and 90 lessons, and no item covers them. Doubts: (1) the numbers may be meant as one, two and three lessons a week; then the final grade is covered by analogy, and only the one and a half lessons of čl. 13 st. 4 are left. (2) The norm is a permission: one may read that outside the list the number is free, or that no such testing is allowed. The text does not choose, and the two readings give opposite answers. (3) The curricula the Ministry adopts (čl. 23 st. 1) are not in corpus and may set the number. Text: the rulebook as published in 4/13, no amendment found.",
+  "found_in": "MH-2137",
+  "found_at": "2026-12-26"
+}

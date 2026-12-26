@@ -93,4 +93,4 @@ Recognition law ﾄ考. 26 st. 2 (continue education on the confirmation) against ﾄ
 | ﾄ畦. 112 st. 1 item 5 (fine for assessing contrary to ﾄ考. 64 to 69) | The reference still fits: ﾄ考. 64 to 69 are on assessment. No range elsewhere for the same act |
 | ﾄ畦. 64 / primary school law ﾄ考. 43 | Same rules, other schools |
 
-The Ministry's rulebook on the assessment of pupils is not in `corpus/`; it was not compared.
+The Ministry's rulebook on the assessment of pupils (4/13) was not in `corpus/` then; MH-2137 ingested and compared it (`documentation/leads/mh-2137-sbk-pupil-assessment.md`).

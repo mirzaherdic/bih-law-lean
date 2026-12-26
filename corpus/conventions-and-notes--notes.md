@@ -238,10 +238,6 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Law on the ministries and other administrative bodies (MH-2042) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
-| Preschool, adult education and recognition laws (MH-767) | `notes/canton-srednjobosanski.md` |
-| Zakon o osnovnoj školi (MH-765) | `notes/canton-srednjobosanski.md` |
-| Zakon o srednjoj školi (MH-766) | `notes/canton-srednjobosanski.md` |
-| Rulebook on assessing and advancing teachers (MH-1222) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |
 | Civil service: the law taking over the FBiH law (MH-935, MH-985) | `notes/canton-srednjobosanski.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-977) | `notes/canton-srednjobosanski.md` |
@@ -251,6 +247,11 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o nabavci, držanju i nošenju oružja i municije (MH-1676) | `notes/canton-srednjobosanski.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1726) | `notes/canton-srednjobosanski.md` |
 | Ustav Srednjobosanskog kantona (MH-2074) | `notes/canton-srednjobosanski.md` |
+| Preschool, adult education and recognition laws (MH-767) | `notes/canton-srednjobosanski--education.md` |
+| Zakon o osnovnoj školi (MH-765) | `notes/canton-srednjobosanski--education.md` |
+| Zakon o srednjoj školi (MH-766) | `notes/canton-srednjobosanski--education.md` |
+| Rulebook on assessing and advancing teachers (MH-1222) | `notes/canton-srednjobosanski--education.md` |
+| Rulebook on the assessment of pupils (MH-2137) | `notes/canton-srednjobosanski--education.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058) | `notes/canton-srednjobosanski--government-and-pay.md` |
 | Uredba on working bodies and the fees for work in them (MH-2073) | `notes/canton-srednjobosanski--government-and-pay.md` |
