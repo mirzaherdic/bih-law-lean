@@ -1,7 +1,7 @@
 {
   "id": "BIH-2997",
-  "title": "Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a)",
-  "kind": "competence",
+  "title": "Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH and the election commissions (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a, 2.1 st. 1)",
+  "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "medium",
@@ -32,9 +32,22 @@
       "article": "čl. 2.9",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
       "quote": "donosi odluku o održavanju neposrednih izbora u Bosni i Hercegovini, propisanih ovim zakonom;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 2.1 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Organi nadležni za provedbu izbora su izborne komisije i birački odbori."
     }
   ],
-  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly and the Commission before each election of the Assembly. Witness: the term of the Assembly ends and an election is due. The canton's Constitution has the Assembly call and conduct it; the state law has the Commission call the elections at every level (čl. 1.14 st. 1, 'na svim nivoima vlasti') and carry them out through the election commissions. The same holds for early elections (čl. 14.3 st. 1 and 5). One election has one act that calls it. Recorded as competence because the question is which body may act. Doubts: (1) the sentence opens with 'sukladno izbornim propisima', which can be read as leaving everything to the election law; but 's tim što' adds a rule of its own to it, and Amendment XLIV (6/13) changed the first half ('sukladno federalnim izbornim' to 'sukladno izbornim') and left the second; (2) both bodies could call the same date, but then one of the two acts has no effect. Priority: different legal orders; the state law prevails in application, the text of the Constitution stands. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
+  "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the Assembly and the Commission before each election of the Assembly. Witness: the term of the Assembly ends and an election is due. The canton's Constitution has the Assembly call and conduct it; the state law has the Commission call the elections at every level (čl. 1.14 st. 1, 'na svim nivoima vlasti') and carry them out through the election commissions. The same holds for early elections (čl. 14.3 st. 1 and 5). One election has one act that calls it. Recorded in MH-2064 as competence; changed to duty_conflict in MH-2086, because both texts lay down who does one and the same act, and the question can be proved without asking whose constitutional competence the matter is. Proved once in MH-2086: who calls the regular election (conflict) and who conducts it (conflict_conduct; Izborni zakon čl. 2.1 st. 1, the election commissions and polling station committees; čl. 2.3 st. 1 tač. 3 even keeps holders of an elected mandate out of them). Points decided: (1) the sentence opens with 'sukladno izbornim propisima', which can be read as leaving everything to the election law; but 's tim što' adds a rule of its own to it, and Amendment XLIV (6/13) changed the first half ('sukladno federalnim izbornim' to 'sukladno izbornim') and left the second, which would say nothing if it gave way too. Read as giving way, the state law settles the pair (settled_if_deferring). (2) 'Raspisuje' names the one body whose act calls the election; if each text only asked that its body also call it, two acts would meet both (no_collision_if_both_may_call), but then one of them has no effect. The reservation of čl. 1.14 st. 2 for chapter 14 is an exception in the proof; there too the Commission calls. Priority: different legal orders; the state law prevails in application, the text of the Constitution stands. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
   "found_in": "MH-2064",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2997",
+    "theorem": "BihLaw.Findings.Bih2997.conflict"
+  }
 }

@@ -15,7 +15,7 @@ retyped words says so.
 
 | Id | Provisions | Kind |
 |---|---|---|
-| BIH-2997 | Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a) | competence |
+| BIH-2997 | Who calls and conducts the elections for the Assembly of Kanton Sarajevo: the Assembly itself (Ustav Kantona Sarajevo čl. 17 st. 3) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 2.9 tač. 2.a) | competence; duty_conflict since MH-2086 |
 | BIH-2998 | Leadership of the Assembly of Kanton Sarajevo: a chair and three deputies, one of them proposed by the club of the Others (Ustav Kantona Sarajevo čl. 18a st. 1, 2, 5) vs three candidates, one from each constituent people's club (Ustav Federacije BiH čl. V.7 st. 3, 5) | duty_conflict |
 | BIH-2999 | Vote on an act of the Assembly of Kanton Sarajevo that concerns a vital interest: a majority also in the club of the Others (Ustav Kantona Sarajevo čl. 21a st. 2, 21b st. 1, 2) vs a majority in each constituent people's club only (Ustav Federacije BiH čl. V.7a tač. 2, V.7b st. 1, 2) | duty_conflict |
 | BIH-3000 | Who can declare an act of the Assembly of Kanton Sarajevo a matter of vital interest: two thirds of a constituent people's club 'i kluba Ostalih' (Ustav Kantona Sarajevo čl. 21a st. 4, 21b st. 1) vs two thirds of one constituent people's club (Ustav Federacije BiH čl. V.7a tač. 4, V.7b st. 1) | duty_conflict |
@@ -29,7 +29,7 @@ retyped words says so.
 | BIH-3008 | Script of the records of primary and secondary schools in Kanton Sarajevo: kept in the Latin script (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 56 st. 1) vs Latin and Cyrillic are the official scripts (Ustav Kantona Sarajevo čl. 5a st. 1; Ustav Federacije BiH čl. I.6) | permission_conflict |
 | BIH-3009 | Agreements that give Kanton Sarajevo grants or free aid: the premier concludes them and only informs the Assembly (Ustav Kantona Sarajevo čl. 41 st. 3) vs the Assembly approves agreements in international cooperation (čl. 18 st. 1 tač. k, 29 st. 1 tač. e) | permission_conflict |
 
-`competence` findings (BIH-2997, BIH-3003, BIH-3004) cannot be proved in the framework: the certify session reviews them and may change the kind.
+`competence` findings (BIH-3003, BIH-3004; BIH-2997 until MH-2086) cannot be proved in the framework: the certify session reviews them and may change the kind.
 
 ## The leads of MH-2054
 
