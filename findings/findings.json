@@ -133066,7 +133066,7 @@
         "quote": "Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena."
       }
     ],
-    "explanation": "Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: the Authority, which imposes and executes the measure. Witness: an employee is finally found to have committed a serious breach and is fined 20% of the monthly pay for six months. Čl. 60 allows that measure; the deductions of the third to the sixth month fall more than two months after the decision became final, when čl. 62 st. 5 says that execution is time-barred. A fine of up to two months can be executed in full, so the clash is only about longer ones. Doubts: (1) čl. 62 st. 5 may be read as a limit for starting the execution, so that a fine begun in time runs to its end; the text says 'zastarjelost za izvršenje' and does not speak of a start; (2) čl. 60 may be the special rule for a measure with a duration, as otherwise the words 'do šest mjeseci' have little use; (3) one norm is about imposing, the other about executing, so the Authority breaks neither by imposing six months and stopping after two; (4) čl. 62 st. 6 interrupts the time only for objective circumstances, and the length of the fine itself is hardly one. The Authority's rulebook on disciplinary and material liability (6/20, ingested in MH-1848) does not settle it: its čl. 80 has the fine withheld for as long as it was imposed, and its čl. 77 repeats the two months (BIH-2465).",
+    "explanation": "Found in MH-1517 (documentation/leads/mh-1517-indirect-taxation-authority.md). Addressee: the Authority, which imposes and executes the measure. Witness: an employee is finally found to have committed a serious breach and is fined 20% of the monthly pay for six months. Čl. 60 allows that measure; the deductions of the third to the sixth month fall more than two months after the decision became final, when čl. 62 st. 5 says that execution is time-barred. A fine of up to two months can be executed in full, so the clash is only about longer ones. Doubts: (1) čl. 62 st. 5 may be read as a limit for starting the execution, so that a fine begun in time runs to its end; the text says 'zastarjelost za izvršenje' and does not speak of a start; (2) čl. 60 may be the special rule for a measure with a duration, as otherwise the words 'do šest mjeseci' have little use; (3) one norm is about imposing, the other about executing, so the Authority breaks neither by imposing six months and stopping after two; (4) čl. 62 st. 6 interrupts the time only for objective circumstances, and the length of the fine itself is hardly one. The Authority's rulebook on disciplinary and material liability (6/20, ingested in MH-1848) does not settle it: its čl. 80 has the fine withheld for as long as it was imposed, but its čl. 77 repeats the two months for every measure, without saying whether they limit the start or the whole of the execution. So the rulebook follows the law on either reading (BIH-2465, rejected) and leaves the question where it is, inside the law (answered in the rejection of this finding).",
     "lean": {
       "module": "BihLaw.Findings.Bih2455",
       "theorem": "BihLaw.Findings.Bih2455.not_genuine"
@@ -133145,9 +133145,21 @@
         "quote": "Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje"
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a civil servant of the Authority, whom čl. 2 tač. 3 of the law lets sue against a final administrative act that violates a right from employment. Witness: the second-instance commission's decision is served; the civil servant sues on the 45th day. The law allows it, the rulebook gives only 30 days. A bylaw of the director cannot shorten a time limit of a law. Doubts: (1) Zakon o državnoj službi čl. 63 st. 5 gives 15 days for a lawsuit, but 'po odredbama ovog zakona', on acts reviewed by the civil service Appeals Board, which does not decide these cases; (2) Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4 lets the rulebook regulate 'rokovi', in a sentence on the disciplinary procedure, not on the court; (3) whether the decision is an administrative act for this law must be settled for the group of staff concerned: for employees see the pair with the labour law. The case of silence (the rulebook's other time limit) is left out: čl. 21 of the law asks first for a written reminder.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a civil servant of the Authority, whom čl. 2 tač. 3 of the law lets sue against a final administrative act that violates a right from employment. Witness: the second-instance commission's decision is served; the civil servant sues on the 45th day. The law allows it, the rulebook gives only 30 days. A bylaw of the director cannot shorten a time limit of a law. Doubts: (1) Zakon o državnoj službi čl. 63 st. 5 gives 15 days for a lawsuit, but 'po odredbama ovog zakona', on acts reviewed by the civil service Appeals Board, which does not decide these cases; (2) Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4 lets the rulebook regulate 'rokovi', in a sentence on the disciplinary procedure, not on the court; (3) whether the decision is an administrative act for this law must be settled for the group of staff concerned: for employees see the pair with the labour law. The case of silence (the rulebook's other time limit) is left out: čl. 21 of the law asks first for a written reminder. Proved in Lean (MH-1850, BihLaw.Findings.Bih2457.conflict) as a conditional conflict: if the decision settles an administrative matter (open term, čl. 8 st. 2), every lawsuit from the 31st to the 60th day collides, for the disciplinary and the damages commission alike (collide_of_day); law_prevails names the law. Delegation: čl. 57 st. 4 and 64 st. 2 reach the procedure up to the final decision, not the time to go to court, and čl. 19 st. 2 leaves no room to another act. The 15 days of the civil service law are written as an exception for decisions made under that law; the Authority's commissions decide under the law on the Authority, and the civil service law's chapter on discipline does not apply to its staff (Zakon o sistemu indirektnog oporezivanja čl. 12 st. 1). If the 15 days did govern, this pair would not collide (no_collision_under_civil_service_law), and the rulebook's 30 days would differ from those 15 instead.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2457",
+      "theorem": "BihLaw.Findings.Bih2457.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "u nekoj upravnoj stvari",
+        "article": "Zakon o upravnim sporovima Bosne i Hercegovine čl. 8 st. 2",
+        "decided_by": "the Administrative Division of the Court of BiH",
+        "why": "no law says whether a disciplinary or damages decision against a civil servant of the Authority settles an administrative matter; čl. 2 tač. 3 of the law and čl. 5 of the rulebook point to it"
+      }
+    ]
   },
   {
     "id": "BIH-2458",
@@ -133194,9 +133206,13 @@
         "quote": "Zastarjelost nastupa u roku od jedne godine od dana dostave odluke kojom je povrijeđeno njegovo pravo"
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: an employee (zaposlenik) of the Authority, to whom the labour law applies unless the law on the Authority or on the indirect taxation system says otherwise (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4); neither has a rule on the lawsuit. Witness: an employee dismissed by a final disciplinary decision sues six months after it was served: allowed by the law, late under the rulebook. Same shape as BIH-0045. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'rokovi', but in the disciplinary procedure; (2) st. 5 speaks of 'zastarjelost', a limitation of the claim, and the rulebook of a time limit for the lawsuit: both decide until when the employee can still sue; (3) for civil servants the labour law applies only as far as the civil service law has no other rule.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: an employee (zaposlenik) of the Authority, to whom the labour law applies unless the law on the Authority or on the indirect taxation system says otherwise (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4); neither has a rule on the lawsuit. Witness: an employee dismissed by a final disciplinary decision sues six months after it was served: allowed by the law, late under the rulebook. Same shape as BIH-0045. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'rokovi', but in the disciplinary procedure; (2) st. 5 speaks of 'zastarjelost', a limitation of the claim, and the rulebook of a time limit for the lawsuit: both decide until when the employee can still sue; (3) for civil servants the labour law applies only as far as the civil service law has no other rule. Proved in Lean (MH-1850, BihLaw.Findings.Bih2458.conflict): every lawsuit later than 30 days after the final decision and within a year of the first one collides (collide_of_day; the year is counted from the first decision, the count least favourable to the conflict); law_prevails names the law. Delegation: čl. 34 st. 4 lets the labour law give way only to a rule of the law on the Authority or of the system law, and neither has one on the lawsuit; čl. 57 st. 4 and 64 st. 2 reach the procedure, which ends with the final decision. In the model the labour law yields to those two laws and not to the rulebook.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2458",
+      "theorem": "BihLaw.Findings.Bih2458.conflict"
+    }
   },
   {
     "id": "BIH-2459",
@@ -133225,7 +133241,7 @@
         "quote": "Žalba protiv rješenja podnosi se u roku od 15 dana, ako zakonom nije drugačije određeno."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff punished for a light breach. The rulebook itself applies the administrative procedure law subsidiarily (čl. 5) and has the decision made as a 'rješenje' (čl. 39 st. 1). Witness: an appeal on the tenth day after service: in time under the law, late under the rulebook. The law lets only another law set a different time limit; Zakon o Upravi za indirektno oporezivanje čl. 61 st. 3 gives the appeal and sets none. Three days is also shorter than the eight days of Zakon o radu u institucijama BiH čl. 64 st. 1 and Zakon o državnoj službi čl. 63 st. 5, and than the eight days for serious breaches in the rulebook's own čl. 71 st. 1. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'disciplinski postupak, rokovi', which can be read as a law providing otherwise; (2) if the eight days of the labour law or the civil service law apply instead of the 15, the clash stays, with eight days in place of 15; (3) whether a disciplinary decision is an administrative matter.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff punished for a light breach. The rulebook itself applies the administrative procedure law subsidiarily (čl. 5) and has the decision made as a 'rješenje' (čl. 39 st. 1). Witness: an appeal on the tenth day after service: in time under the law, late under the rulebook. The law lets only another law set a different time limit; Zakon o Upravi za indirektno oporezivanje čl. 61 st. 3 gives the appeal and sets none. Three days is also shorter than the eight days of Zakon o radu u institucijama BiH čl. 64 st. 1 and Zakon o državnoj službi čl. 63 st. 5, and than the eight days for serious breaches in the rulebook's own čl. 71 st. 1. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'disciplinski postupak, rokovi', which can be read as a law providing otherwise; (2) if the eight days of the labour law or the civil service law apply instead of the 15, the clash stays, with eight days in place of 15; (3) whether a disciplinary decision is an administrative matter. Examined in MH-1850 and left a candidate. The time to appeal lies inside the disciplinary procedure, so čl. 57 st. 4 of the law on the Authority ('disciplinski postupak, rokovi') reaches it, unlike the time to sue (BIH-2457, BIH-2458). What stays open is whether a time limit set by a rulebook under such a clause is one set 'zakonom' in the sense of čl. 218 st. 1. For the conflict: the words ask for a law, čl. 2 and 3 of the administrative procedure law let only a special law depart from it, and the law on the Authority names no number of days. Against it: the law itself handed over the time limits, and the rulebook takes in the administrative procedure law only subsidiarily (čl. 5), so where it has its own rule nothing may be left to collide. No text read decides between the two; a judgment of the Court of BiH on such an appeal would.",
     "found_in": "MH-1848",
     "found_at": "2026-12-25"
   },
@@ -133320,7 +133336,7 @@
   {
     "id": "BIH-2462",
     "kind": "permission_conflict",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "title": "Staff of the Indirect Taxation Authority: no step in a disciplinary case after five years from the breach (rulebook čl. 76 st. 6) vs two years from learning of a serious breach and its author, with no outer limit (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 2, 6)",
     "scope": "law_vs_bylaw",
@@ -133355,7 +133371,12 @@
     ],
     "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority that starts a disciplinary procedure. Witness: a serious breach is discovered in the sixth year after it was done: the two years of the law have only begun, the rulebook bars every step. Doubts: (1) the permission is only implied: the law says when starting becomes time-barred, not that it is allowed until then; (2) the five years stand in a sentence on interruption, so they may bind only when the time was interrupted, a narrower case in which the clash remains, as st. 6 of the law sets no outer limit; (3) čl. 57 st. 4 lets the rulebook regulate 'rokovi'; (4) the outer limit favours the staff and serves legal certainty.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2462",
+      "theorem": "BihLaw.Findings.Bih2462.not_genuine"
+    },
+    "rejected_reason": "Two limits that can both be kept, proved in Lean (MH-1850): BihLaw.Findings.Bih2462.not_genuine, even with the five years read as binding without an interruption. Čl. 62 st. 2 of the law says when starting the procedure becomes time-barred; it neither orders nor grants a start until then, so not starting after five years breaks nothing in it. The law is silent on an outer limit, and its čl. 57 st. 4 expressly leaves the rulebook the disciplinary procedure and 'rokovi': the five years fill in, they do not contradict. The time limit stands inside the procedure, unlike the time to sue (BIH-2457, BIH-2458). The rejection rests on reading čl. 62 st. 2 as a bar only; read as a permission to start at any time within the two years, it would collide with the five years."
   },
   {
     "id": "BIH-2463",
@@ -133469,7 +133490,7 @@
   {
     "id": "BIH-2465",
     "kind": "duty_conflict",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "title": "Staff of the Indirect Taxation Authority: a disciplinary fine is withheld for the whole time imposed, up to six months (rulebook čl. 80, čl. 36 st. 2 tač. a) vs execution time-barred two months after the decision is final (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 5)",
     "scope": "law_vs_bylaw",
@@ -133500,11 +133521,25 @@
         "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
         "article": "čl. 62 st. 5",
         "quote": "Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+        "gazette": "Službeni glasnik BiH 6/20",
+        "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+        "article": "čl. 77",
+        "quote": "Zastara za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je izrečena."
       }
     ],
     "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority, which withholds the fine. Witness: a fine of 20% of the monthly pay for six months becomes final. The rulebook has it withheld for the six months; under the law its execution is time-barred after two, so the deductions of the third to the sixth month have no ground. The rulebook repeats the two months in čl. 77, so the same clash is inside it. BIH-2455 is the pair within the law (what fine may be imposed); this one is about the duty to execute it. Doubts: (1) the time limit may be meant for starting the execution, so that a fine begun in time runs to its end; neither text says so; (2) the law itself allows a fine of up to six months (čl. 60 st. 2 tač. a), which speaks for that reading; (3) a fine of up to two months can be executed in full. MH-1847 rejected BIH-2455 on the reading of doubt (1): čl. 62 has 'zastarijeva' for beginning in time and 'mora se okončati' for finishing in time, and st. 5 has the first; MH-1850 decides this pair.",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2465",
+      "theorem": "BihLaw.Findings.Bih2465.not_genuine"
+    },
+    "rejected_reason": "The rulebook orders no deduction the law bars, proved in Lean (MH-1850): BihLaw.Findings.Bih2465.not_genuine. Its čl. 77 repeats čl. 62 st. 5 of the law for every measure and so limits čl. 80 (written as an exception). The two months mean the same in both acts, on either reading: if execution must only begin within them, a fine begun in time runs to its end under both; if no deduction may follow them, both stop it. Without čl. 77 the pair would collide on the second reading (collide_without_77). What remains, a fine of up to six months whose execution may be barred after two, lies inside the law: BIH-2455 (rejected in MH-1847: čl. 62 st. 5 limits the start of the execution). That čl. 77 limits čl. 80 follows from its general words and place; no clause says so."
   },
   {
     "id": "BIH-2466",
@@ -133542,9 +133577,13 @@
         "quote": "Poslodavac ne može, bez saglasnosti zaposlenika ili konačne odluke nadležnog suda, svoje potraživanje prema njemu naplatiti uskraćivanjem isplate plate ili nekog njenog dijela"
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the business services of the Authority, which must withhold the sum. Witness: an employee admits having damaged a vehicle and does not dispute the amount, but does not agree to deductions from the salary, wanting to pay otherwise. The rulebook orders the withholding; the labour law forbids it without consent or a court decision. The labour law applies to employees (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4) and to civil servants where their law has no other rule (Zakon o državnoj službi čl. 45); the law on the Authority has no rule on withholding. The rulebook's own čl. 101 st. 1 tač. b asks for a signed consent where liability was disputed, and sends the rest to the court. Doubt: admitting the liability and the amount may be read as consent; but consent to the debt is not consent to the way it is collected.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the business services of the Authority, which must withhold the sum. Witness: an employee admits having damaged a vehicle and does not dispute the amount, but does not agree to deductions from the salary, wanting to pay otherwise. The rulebook orders the withholding; the labour law forbids it without consent or a court decision. The labour law applies to employees (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4) and to civil servants where their law has no other rule (Zakon o državnoj službi čl. 45); the law on the Authority has no rule on withholding. The rulebook's own čl. 101 st. 1 tač. b asks for a signed consent where liability was disputed, and sends the rest to the court. Doubt: admitting the liability and the amount may be read as consent; but consent to the debt is not consent to the way it is collected. Proved in Lean (MH-1850, BihLaw.Findings.Bih2466.conflict; collide for employees and civil servants alike; law_prevails). Delegation: čl. 64 st. 2 of the law on the Authority leaves the rulebook the procedure for establishing liability, čl. 57 st. 4 the other questions of liability, and čl. 70 st. 5 of the labour law the execution of the commissions' decisions; none says that the salary may be withheld without consent, and čl. 91 is a case without a commission. The doubt on consent is answered by the rulebook itself: its čl. 101 st. 1 tač. b asks for a separate signed consent to withholding after liability is established, so admitting liability is not that consent. If it were, nothing would collide (compatible_with_consent).",
     "found_in": "MH-1848",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2466",
+      "theorem": "BihLaw.Findings.Bih2466.conflict"
+    }
   },
   {
     "id": "BIH-2467",
@@ -133648,7 +133687,7 @@
         "quote": "Protiv zaključka može se izjaviti posebna žalba samo kad je to zakonom predviđeno."
       }
     ],
-    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff or the initiator of the procedure who receives the conclusion. Witness: the commission interrupts the procedure because the employee is ill for months, and the employee files a special appeal: allowed by the rulebook, inadmissible under the law, as no law provides it for such an interruption. The rulebook applies the administrative procedure law subsidiarily (čl. 5). Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate the disciplinary procedure, so the law may be seen as providing it through the rulebook; (2) the rulebook's own rule goes before a law it applies only subsidiarily, if the procedure is not an administrative matter; (3) an interruption because of a preliminary question is outside the pair: čl. 135 st. 1 of the law itself allows the special appeal there.",
+    "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a member of staff or the initiator of the procedure who receives the conclusion. Witness: the commission interrupts the procedure because the employee is ill for months, and the employee files a special appeal: allowed by the rulebook, inadmissible under the law, as no law provides it for such an interruption. The rulebook applies the administrative procedure law subsidiarily (čl. 5). Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate the disciplinary procedure, so the law may be seen as providing it through the rulebook; (2) the rulebook's own rule goes before a law it applies only subsidiarily, if the procedure is not an administrative matter; (3) an interruption because of a preliminary question is outside the pair: čl. 135 st. 1 of the law itself allows the special appeal there. Examined in MH-1850 and left a candidate, for the reason of BIH-2459. An appeal inside the disciplinary procedure is within čl. 57 st. 4 of the law on the Authority ('disciplinski postupak'). Open is whether a special appeal allowed by a rulebook made under that clause is 'zakonom predviđeno' (čl. 212 st. 1), and whether the administrative procedure law, applied by the rulebook only subsidiarily (čl. 5), governs a point the rulebook regulates itself. No text read decides it. The rulebook's rule also gives the staff more, not less, and extends to every interruption what čl. 135 st. 1 allows for a preliminary question.",
     "found_in": "MH-1848",
     "found_at": "2026-12-25"
   },

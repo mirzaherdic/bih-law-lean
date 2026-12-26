@@ -34,7 +34,19 @@
       "quote": "Tužba se podnosi u roku od 60 dana od dana kada je podnosilac tužbe obaviješten, odnosno kada je primio pobijani konačni upravni akt ili rješenje"
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a civil servant of the Authority, whom čl. 2 tač. 3 of the law lets sue against a final administrative act that violates a right from employment. Witness: the second-instance commission's decision is served; the civil servant sues on the 45th day. The law allows it, the rulebook gives only 30 days. A bylaw of the director cannot shorten a time limit of a law. Doubts: (1) Zakon o državnoj službi čl. 63 st. 5 gives 15 days for a lawsuit, but 'po odredbama ovog zakona', on acts reviewed by the civil service Appeals Board, which does not decide these cases; (2) Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4 lets the rulebook regulate 'rokovi', in a sentence on the disciplinary procedure, not on the court; (3) whether the decision is an administrative act for this law must be settled for the group of staff concerned: for employees see the pair with the labour law. The case of silence (the rulebook's other time limit) is left out: čl. 21 of the law asks first for a written reminder.",
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: a civil servant of the Authority, whom čl. 2 tač. 3 of the law lets sue against a final administrative act that violates a right from employment. Witness: the second-instance commission's decision is served; the civil servant sues on the 45th day. The law allows it, the rulebook gives only 30 days. A bylaw of the director cannot shorten a time limit of a law. Doubts: (1) Zakon o državnoj službi čl. 63 st. 5 gives 15 days for a lawsuit, but 'po odredbama ovog zakona', on acts reviewed by the civil service Appeals Board, which does not decide these cases; (2) Zakon o Upravi za indirektno oporezivanje čl. 57 st. 4 lets the rulebook regulate 'rokovi', in a sentence on the disciplinary procedure, not on the court; (3) whether the decision is an administrative act for this law must be settled for the group of staff concerned: for employees see the pair with the labour law. The case of silence (the rulebook's other time limit) is left out: čl. 21 of the law asks first for a written reminder. Proved in Lean (MH-1850, BihLaw.Findings.Bih2457.conflict) as a conditional conflict: if the decision settles an administrative matter (open term, čl. 8 st. 2), every lawsuit from the 31st to the 60th day collides, for the disciplinary and the damages commission alike (collide_of_day); law_prevails names the law. Delegation: čl. 57 st. 4 and 64 st. 2 reach the procedure up to the final decision, not the time to go to court, and čl. 19 st. 2 leaves no room to another act. The 15 days of the civil service law are written as an exception for decisions made under that law; the Authority's commissions decide under the law on the Authority, and the civil service law's chapter on discipline does not apply to its staff (Zakon o sistemu indirektnog oporezivanja čl. 12 st. 1). If the 15 days did govern, this pair would not collide (no_collision_under_civil_service_law), and the rulebook's 30 days would differ from those 15 instead.",
   "found_in": "MH-1848",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2457",
+    "theorem": "BihLaw.Findings.Bih2457.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "u nekoj upravnoj stvari",
+      "article": "Zakon o upravnim sporovima Bosne i Hercegovine čl. 8 st. 2",
+      "decided_by": "the Administrative Division of the Court of BiH",
+      "why": "no law says whether a disciplinary or damages decision against a civil servant of the Authority settles an administrative matter; čl. 2 tač. 3 of the law and čl. 5 of the rulebook point to it"
+    }
+  ]
 }

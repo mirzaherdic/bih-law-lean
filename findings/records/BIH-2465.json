@@ -1,7 +1,7 @@
 {
   "id": "BIH-2465",
   "kind": "duty_conflict",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "title": "Staff of the Indirect Taxation Authority: a disciplinary fine is withheld for the whole time imposed, up to six months (rulebook čl. 80, čl. 36 st. 2 tač. a) vs execution time-barred two months after the decision is final (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 5)",
   "scope": "law_vs_bylaw",
@@ -32,9 +32,23 @@
       "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/2_Zakon_o_Upravi_za_indirektno_oporezivanje/1_Zakon_o_UINO/B/B-1-Zakon-o-Upravi-za-indirektno-oporezivanje-Sluzbeni-glasnik-BiH-broj-8905.pdf",
       "article": "čl. 62 st. 5",
       "quote": "Zastarjelost za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je mjera izrečena."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u Upravi za indirektno oporezivanje",
+      "gazette": "Službeni glasnik BiH 6/20",
+      "url": "https://www.sluzbenilist.ba/page/akt/TRymaNEtbjs=",
+      "article": "čl. 77",
+      "quote": "Zastara za izvršenje disciplinske mjere nastupa po isteku roka od dva mjeseca od dana konačnosti odluke kojom je izrečena."
     }
   ],
   "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority, which withholds the fine. Witness: a fine of 20% of the monthly pay for six months becomes final. The rulebook has it withheld for the six months; under the law its execution is time-barred after two, so the deductions of the third to the sixth month have no ground. The rulebook repeats the two months in čl. 77, so the same clash is inside it. BIH-2455 is the pair within the law (what fine may be imposed); this one is about the duty to execute it. Doubts: (1) the time limit may be meant for starting the execution, so that a fine begun in time runs to its end; neither text says so; (2) the law itself allows a fine of up to six months (čl. 60 st. 2 tač. a), which speaks for that reading; (3) a fine of up to two months can be executed in full. MH-1847 rejected BIH-2455 on the reading of doubt (1): čl. 62 has 'zastarijeva' for beginning in time and 'mora se okončati' for finishing in time, and st. 5 has the first; MH-1850 decides this pair.",
   "found_in": "MH-1848",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2465",
+    "theorem": "BihLaw.Findings.Bih2465.not_genuine"
+  },
+  "rejected_reason": "The rulebook orders no deduction the law bars, proved in Lean (MH-1850): BihLaw.Findings.Bih2465.not_genuine. Its čl. 77 repeats čl. 62 st. 5 of the law for every measure and so limits čl. 80 (written as an exception). The two months mean the same in both acts, on either reading: if execution must only begin within them, a fine begun in time runs to its end under both; if no deduction may follow them, both stop it. Without čl. 77 the pair would collide on the second reading (collide_without_77). What remains, a fine of up to six months whose execution may be barred after two, lies inside the law: BIH-2455 (rejected in MH-1847: čl. 62 st. 5 limits the start of the execution). That čl. 77 limits čl. 80 follows from its general words and place; no clause says so."
 }

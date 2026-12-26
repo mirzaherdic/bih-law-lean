@@ -1,7 +1,7 @@
 {
   "id": "BIH-2462",
   "kind": "permission_conflict",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "title": "Staff of the Indirect Taxation Authority: no step in a disciplinary case after five years from the breach (rulebook čl. 76 st. 6) vs two years from learning of a serious breach and its author, with no outer limit (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 2, 6)",
   "scope": "law_vs_bylaw",
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the Authority that starts a disciplinary procedure. Witness: a serious breach is discovered in the sixth year after it was done: the two years of the law have only begun, the rulebook bars every step. Doubts: (1) the permission is only implied: the law says when starting becomes time-barred, not that it is allowed until then; (2) the five years stand in a sentence on interruption, so they may bind only when the time was interrupted, a narrower case in which the clash remains, as st. 6 of the law sets no outer limit; (3) čl. 57 st. 4 lets the rulebook regulate 'rokovi'; (4) the outer limit favours the staff and serves legal certainty.",
   "found_in": "MH-1848",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2462",
+    "theorem": "BihLaw.Findings.Bih2462.not_genuine"
+  },
+  "rejected_reason": "Two limits that can both be kept, proved in Lean (MH-1850): BihLaw.Findings.Bih2462.not_genuine, even with the five years read as binding without an interruption. Čl. 62 st. 2 of the law says when starting the procedure becomes time-barred; it neither orders nor grants a start until then, so not starting after five years breaks nothing in it. The law is silent on an outer limit, and its čl. 57 st. 4 expressly leaves the rulebook the disciplinary procedure and 'rokovi': the five years fill in, they do not contradict. The time limit stands inside the procedure, unlike the time to sue (BIH-2457, BIH-2458). The rejection rests on reading čl. 62 st. 2 as a bar only; read as a permission to start at any time within the two years, it would collide with the five years."
 }
