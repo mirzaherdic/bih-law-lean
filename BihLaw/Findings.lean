@@ -2459,9 +2459,13 @@ import BihLaw.Findings.Bih1976
 import BihLaw.Findings.Bih1976CrossCheck
 import BihLaw.Findings.Bih1977
 import BihLaw.Findings.Bih1978
+import BihLaw.Findings.Bih1978CrossCheck
 import BihLaw.Findings.Bih1979
+import BihLaw.Findings.Bih1979CrossCheck
 import BihLaw.Findings.Bih1980
+import BihLaw.Findings.Bih1980CrossCheck
 import BihLaw.Findings.Bih1981
+import BihLaw.Findings.Bih1981CrossCheck
 import BihLaw.Findings.Bih1982
 import BihLaw.Findings.Bih1984
 import BihLaw.Findings.Bih1985
