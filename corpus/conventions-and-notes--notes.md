@@ -192,6 +192,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih--trade-and-tourism.md` |
 | Zakon o slobodnim zonama u FBiH (MH-2256) | `notes/fbih--trade-and-tourism.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
+| Zakon o obligacionim odnosima (MH-2320) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
 | Zakon o legalizaciji bespravno izgrađenih objekata (MH-503) | `notes/rs.md` |
@@ -212,6 +213,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
+| Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/brcko.md` |
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |

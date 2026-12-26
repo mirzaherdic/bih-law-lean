@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2320 · Law on obligations as applied in RS (1090 articles, 2479 norms; 17/93, 3/96, 74/04; 39/03 not found) and in Brčko (the SFRJ law, 1032 articles, 2367 norms), `scripts/corpus/rs_brcko_obligations.py`; candidate search MH-2350
 - 2026-12-26 · MH-2321 · Bankruptcy and liquidation laws of FBiH (53/21 with 19/25; 29/03) and Brčko (18/25 consolidated; 16/19) ingested with all norms (1435, 41, 1425, 194); LINT-00339 to 00342; candidate search filed (MH-2351).
 - 2026-12-26 · MH-2318 · RS laws on courts (37/12 to 100/17) and on the Constitutional Court (104/11, 92/12), Brčko laws on courts (18/20) and on review of legal acts (20/10) ingested; all 878 norms extracted, every paragraph and item read
 - 2026-12-26 · MH-92 · Criminal procedure codes of the state, RS and Brčko and their laws on the execution of criminal sanctions ingested (six acts, 1,964 articles; FBiH's were in the corpus): amendments applied to Brčko 33/13, RS 53/12 and RS 63/18; norms are MH-93
