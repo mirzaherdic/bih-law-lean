@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1820 · BIH-2051, BIH-2054, BIH-2055 cross-checked and certified (Kanton Posavski and Kanton 10 against the FBiH health care law: the plan specialisations are approved on; training at faculties). The second modules were built blind, but committed just after the first were opened (a failed commit); recorded in each explanation.
 - 2026-12-26 · MH-2217 · Srednjobosanski kanton: decree on police allowances (13/26) and police collective agreement (7/25, extended 8/26) ingested, articles only; no rate for weekend work and no minister's bylaw found in the gazettes read or on the Ministry's site, so BIH-2050 stays a candidate; norms and leads: MH-2225
 - 2026-12-26 · MH-2205 · Norms of the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20): 161 norms on 27 articles, no unread or ambiguous unit; convention for state aid laws, more leads in the act's note; candidate search filed
 - 2026-12-26 · MH-2207 · Five RS decrees on state aid ingested from gazette pages (111/20 purpose and criteria, services of general economic interest, de minimis; 105/13 notification; 54/14 yearly report, Bosnian edition): 196 articles, 4 forms; lint 0. 45/12 not found (repealed by 54/14). No Brčko act under the state aid law in the Assembly's registers (file names 2006–2026); the Government's site is unreachable. Follow-ups filed: extraction, candidate search, state decision 70/26.
