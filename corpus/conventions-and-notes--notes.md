@@ -194,6 +194,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Dates that stay unknown (MH-358): Одлука о израчунавању капитала банака, Одлука о великим изложеностима | `notes/rs.md` |
 | Zakon o državljanstvu Republike Srpske (MH-1761) | `notes/rs.md` |
 | RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
+| Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs.md` |
 | Decrees on state aid (MH-2207) | `notes/rs.md` |
 | Decree on the purpose and criteria of state aid: norms (MH-2222) | `notes/rs.md` |
 | Закон о слободним зонама Републике Српске (MH-2256) | `notes/rs.md` |

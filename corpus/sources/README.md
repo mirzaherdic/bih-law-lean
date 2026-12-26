@@ -47,6 +47,7 @@ Every section of the source records in this directory and the files that hold it
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1580) | `canton-sarajevo--police-and-pay` |
 | Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10`, `canton-10--police-and-weapons` |
 | Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih--property-and-planning` |
+| Company law (MH-303) | `rs--finance` |
 | Concession bylaws (MH-307) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Concession bylaws (MH-308) | `fbih--business`, `rs--finance`, `brcko` |
 | Concession fee rulebooks of the other ministries (MH-309) | `rs--finance` |

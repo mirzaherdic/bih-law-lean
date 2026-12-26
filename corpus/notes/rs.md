@@ -148,6 +148,18 @@ Acts: `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavlja
   - RE čl. 6 (any certificate of employment) vs SE čl. 6 (for an indefinite time); RE čl. 4 (proof of no pending proceedings also in BiH) vs SE čl. 4 (country of origin);
   - RR čl. 2 (no record of persons who regained citizenship under RL čl. 28 or got it under čl. 17), RR čl. 3 b (withdrawal of citizenship of BiH, not of Republika Srpska) vs RL čl. 19, 26, 34 st. 2.
 
+## Закон о привредним друштвима Републике Српске (MH-303)
+
+Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25)
+
+- **Text**: consolidated here (`scripts/corpus/company.py`, entry `rs-companies`; 291 edits in `scripts/corpus/amendments/rs-zakon-o-privrednim-drustvima.json`), in Cyrillic as the gazette prints it; article ids are Latin (`čl. 416đ`). Sources and their gaps: `corpus/sources/rs--finance.md`, "Company law (MH-303)".
+- **Structure**: general čl. 1–47; ortačko društvo čl. 48–84; komanditno čl. 85–98; d.o.o. čl. 99–178; a.d. čl. 179–337; liquidation čl. 338–356; connected companies čl. 357–367; reorganisation čl. 368–432; large property čl. 433, 434; dissenting shareholders čl. 435–437; squeeze-out čl. 438–440; fines čl. 441; final čl. 442–446.
+- **As printed**: no item г) in čl. 165 st. 2 and čl. 323 st. 2; no title on čl. 231, 329, 421.
+- **Leads, not searched** (seen at ingestion):
+  - squeeze-out: default interest runs from the delivery of the court's decision to the company (čl. 438a st. 3) or from the entry in the register (čl. 438v st. 7);
+  - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
+  - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
+
 ## Decrees on state aid (MH-2207)
 
 Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (P), `rs/uredba-o-dodjeli-drzavne-pomoci-privrednim-subjektima-za-obavljanje-javnih-usluga-od-opsteg-ekonomskog-interesa` (S), `rs/uredba-o-uslovima-i-postupku-za-dodjelu-drzavne-pomoci-male-vrijednosti-de-minimis-pomoc` (M), `rs/uredba-o-nacinu-i-postupku-prijavljivanja-drzavne-pomoci-u-republici-srpskoj` (N), `rs/uredba-o-metodologiji-izrade-godisnjeg-izvjestaja-i-popisa-dodijeljene-drzavne-pomoci-u-republici-srpskoj` (R)

@@ -49,7 +49,9 @@ in rs_sport.py): an act extracted only in part, its "norms_partial" note written
 poljoprivrednom zemljištu, entry in rs_agricultural_land.py): superscript digits on a YU-font gazette page read as '²'
 ("superscripts"), and the words of a division title written in Cyrillic whatever "latin_words" holds (cyrillic_part).
 MH-584 (RS Krivični zakonik, entry in rs_criminal_code.py): an excerpt, only the chapters named in "chapters" kept after the
-whole text was compared, recorded in meta.json 'excerpt' (corpus/README.md "Excerpts").
+whole text was compared, recorded in meta.json 'excerpt' (corpus/README.md "Excerpts"). MH-303 (RS Zakon o privrednim društvima, entry in
+company.py): an "outline" function that takes the division and section titles off the lines and gives each article its part
+and section (titles numbered "9.2.1."); edits marked "relabel".
 """
 import argparse
 import datetime as dt
@@ -792,7 +794,7 @@ def latin_edits(edits: list[dict]) -> list[dict]:
     # (cyrillic_part): an edit that names one ('delete_title', RS 84/19, MH-490) names it in each form
     for e in out:
         if e.get("field") == "part":
-            for key in ("expect", "text"):
+            for key in ("expect", "text", "old", "new"):
                 if isinstance(e.get(key), str):
                     e[key] = " / ".join(ROMAN.sub(lambda m: m.group(1) + " ", level, count=1) for level in e[key].split(" / "))
     return out
@@ -1058,7 +1060,7 @@ def added_text(edit: dict) -> list[str]:
         while j < min(len(old), len(new)) - i and old[-1 - j] == new[-1 - j]:
             j += 1
         # a punctuation mark the amending law states in words ("dodaje se zapeta i riječi: …") is not looked up
-        return [new[i:len(new) - j].strip(" .,;")]
+        return [new[i:len(new) - j].strip(" .,;\n")]   # a point inserted between two others ends with a comma and a line break
     return []
 
 
@@ -1078,7 +1080,9 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
         act = edit["by"].split()[0]
         # "inflected": a case form of words the amending law names in one form ("riječi: 'strano pravno lice'
         # zamjenjuju se riječju: 'nerezident' u odgovarajućem padežu", RS profit tax 1/17 čl. 12), not printed in it
-        if act in transcribed or edit.get("inflected"):
+        # "relabel": points the amending law relabels or reorders ("tačka g) postaje tačka v), a tačka v) postaje tačka
+        # g)", RS company law 100/11 čl. 18), whose text is the act's own (MH-303)
+        if act in transcribed or edit.get("inflected") or edit.get("relabel"):
             continue
         for text in added_text(edit):
             bare = re.sub(r"^\(\d+\)\s*", "", text)
@@ -1170,9 +1174,22 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette, act.get("label_skip_titles", False), act.get("label_dashes", False),
                                          act.get("label_loose", False), act.get("title_below", False))
+    outline = None
+    if act.get("outline"):   # the act's own reading of its division and section titles (RS company law, MH-303)
+        lines, outline = act["outline"](lines)
     # title_below: each article's title is the line under "Član N." (RS Zakon o nasljeđivanju, MH-390)
     articles = split_articles(lines, title_above=act.get("title_above", False), title_below=act.get("title_below", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))
+    if outline is not None:
+        if len(outline) != len(articles):
+            raise SystemExit(f"{act['slug']}: outline names {len(outline)} articles, the split found {len(articles)}")
+        for article, (part, section) in zip(articles, outline):
+            article.pop("part", None)
+            article.pop("section", None)
+            rest = {k: article.pop(k) for k in list(article) if k != "article"}
+            article.update({"part": part} if part else {})
+            article.update({"section": section} if section else {})
+            article.update(rest)
     # repairs of the split text (RS Zakon o stvarnim pravima, MH-389), each returning notes for meta.json: "fix" before
     # the comparison with the gazette page (division titles the splitter nests wrongly), "fix_after" after it and before
     # the amendments (a wording the copy compared with does not have)
@@ -1253,10 +1270,15 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             a["paragraphs"] = [p.replace(old, new) for p in a["paragraphs"]]
         left = letter_mismatches(articles, latin_base)
         left += cyrillic_differences(printed(articles), act["title"], gazette, title_below=below)
-        flat = " ".join(gazette.split())
+        flat = re.sub(r"(\w)- (?=\w)", r"\1", " ".join(gazette.split()))   # words the page divides at a line end
         left += [f"{a['article']}: {key} {a[key]!r} not printed on the gazette page" for a in printed(articles)
                  for key in ("part", "section", "heading") if a.get(key)
-                 and not all(" ".join(level.split()) in flat for level in a[key].split(" / "))]
+                 and not all(" ".join(level.split()) in flat
+                         # "division_dash" False: the page prints some division titles without the dash ('Дио други' and its
+                         # title on two lines, 'VI КАЗНЕНЕ ОДРЕДБЕ'), so dashes are left out of both (MH-303)
+                         or key == "part" and not act.get("division_dash", True)
+                         and level.replace(" - ", " ") in flat.replace(" - ", " ")
+                         for level in a[key].split(" / "))]
         if left:
             raise SystemExit(f"{act['slug']}: the Cyrillic text differs from the Latin text or the gazette page:\n  "
                              + "\n  ".join(left))
@@ -1330,7 +1352,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             key = edit["by"].split()[0]
             page = act["gazette_pages"].get(key) or key in cyrillic_adopted
             source = cyrillic_squeeze(lookalikes(sources[key][-1])[0]) if page and key in sources else ""
-            for text in added_text(edit) if page and not edit.get("inflected") else []:
+            for text in added_text(edit) if page and not (edit.get("inflected") or edit.get("relabel")) else []:
                 bare = re.sub(r"^\(\d+\)\s*", "", text)
                 if len(re.sub(r"\W", "", bare)) >= 4 and latin(bare) != "(brisano)" and cyrillic_squeeze(bare) not in source:
                     problems.append(f"{edit['by']}: not on the Cyrillic gazette page as written: {text[:70]!r}")
