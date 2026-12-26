@@ -122,12 +122,12 @@ prijevarom, zloupotrebom ovlašćenja ili teškog položaja ili odnosa zavisnost
 koristi seksualne usluge tog djeteta uz naplatu, a znao je ili je morao i mogao znati za navedene okolnosti, kaznit će se kaznom
 zatvora od tri do 15 godina."
 
-Conditions encoded: a child; knew or should have known the age; earnings; one of the means; compelling or inducing to sexual
-services, or using the services of such a child. Allowed: any sentence from three to 15 years. -/
+Conditions encoded: a child; knew or should have known the age; one of the means; compelling or inducing to sexual services
+for earnings, or using the services of such a child for payment (that limb asks for no earnings of the user: corrected in MH-1958). Allowed: any sentence from three to 15 years. -/
 def range210g : Norm Case Months :=
   { source := kzSource "čl. 210g st. 4"
-    scope := fun s => s.child = true ∧ s.age ≠ .couldNotKnow ∧ s.purpose = .prostitution ∧ s.earnings = true ∧
-      s.byForceOrDeceit = true ∧ s.act ≠ .recruitMoveHide
+    scope := fun s => s.child = true ∧ s.age ≠ .couldNotKnow ∧ s.purpose = .prostitution ∧
+      (s.earnings = true ∨ s.act = .useServices) ∧ s.byForceOrDeceit = true ∧ s.act ≠ .recruitMoveHide
     deontic := .permission fun _ c => 36 ≤ c ∧ c ≤ 180 }
 
 /-- Witness: a private person, alone, by a false promise of a job brings one 16-year-old, whose age they know, to give sexual services,
@@ -149,7 +149,7 @@ theorem applies210a : range210a.applies witness := by
   rcases he with rfl | rfl | rfl <;> simp [witness]
 
 theorem collide : Collide range210g range210a witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, rfl, rfl, rfl, by decide⟩, applies210a,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, rfl, .inl rfl, rfl, by decide⟩, applies210a,
     60, ⟨by decide, by decide⟩, fun h => absurd h.1 (by decide)⟩
 
 /-- The witness in words: someone promises a 16-year-old, whose age they know, a job as a waitress, brings them by that deceit to give
@@ -160,8 +160,8 @@ article names the other and the conditions cross. -/
 theorem conflict : GenuineConflict range210g range210a :=
   ⟨witness, collide,
     unsettled_within_act_of_incomparable rfl
-      (not_moreSpecific_of (t := carelessOfAge) ⟨rfl, by decide, rfl, rfl, rfl, by decide⟩ (fun h => Age.noConfusion h.2.2.2))
-      (not_moreSpecific_of (t := persuaded) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.1))
+      (not_moreSpecific_of (t := carelessOfAge) ⟨rfl, by decide, rfl, .inl rfl, rfl, by decide⟩ (fun h => Age.noConfusion h.2.2.2))
+      (not_moreSpecific_of (t := persuaded) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.2.1))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 /-- Čl. 210a st. 2 as the permission to impose any sentence within its range. -/
@@ -175,11 +175,11 @@ def range210gDuty : Norm Case Months :=
 /-- The reverse: 18 years is allowed by čl. 210a st. 2 and forbidden by čl. 210g st. 4. -/
 theorem conflict_reverse : GenuineConflict range210aPermission range210gDuty :=
   ⟨witness,
-    ⟨applies210a, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, rfl, rfl, rfl, by decide⟩,
+    ⟨applies210a, Norm.applies_of_no_exceptions rfl ⟨rfl, by decide, rfl, .inl rfl, rfl, by decide⟩,
       216, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
     unsettled_within_act_of_incomparable rfl
-      (not_moreSpecific_of (t := persuaded) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.1))
-      (not_moreSpecific_of (t := carelessOfAge) ⟨rfl, by decide, rfl, rfl, rfl, by decide⟩ (fun h => Age.noConfusion h.2.2.2))
+      (not_moreSpecific_of (t := persuaded) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.2.1))
+      (not_moreSpecific_of (t := carelessOfAge) ⟨rfl, by decide, rfl, .inl rfl, rfl, by decide⟩ (fun h => Age.noConfusion h.2.2.2))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 /-- Read as two duties only, the ranges have common sentences (12 years is one), and nothing collides. -/
@@ -212,9 +212,9 @@ theorem conflict_same_alternative :
     GenuineConflict (onPart Inducing.case range210g) (onPart Inducing.case range210a) := by
   refine ⟨⟨true, true, .knew⟩, ⟨⟨collide.1.1, ?_⟩, ⟨collide.2.1.1, ?_⟩, collide.2.2⟩,
     unsettled_within_act_of_incomparable rfl
-      (not_moreSpecific_of (t := ⟨true, true, .shouldHaveKnown⟩) ⟨rfl, by decide, rfl, rfl, rfl, by decide⟩
+      (not_moreSpecific_of (t := ⟨true, true, .shouldHaveKnown⟩) ⟨rfl, by decide, rfl, .inl rfl, rfl, by decide⟩
         (fun h => Age.noConfusion h.2.2.2))
-      (not_moreSpecific_of (t := ⟨false, false, .knew⟩) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.1))
+      (not_moreSpecific_of (t := ⟨false, false, .knew⟩) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.2.2.2.2.1))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
   · intro x hx
     obtain ⟨y, hy, rfl⟩ := List.mem_map.1 hx
@@ -235,7 +235,7 @@ def KnownAge.case (s : KnownAge) : Case := Inducing.case ⟨s.earnings, s.byForc
 theorem settled_if_age_split :
     Settled (onPart KnownAge.case range210g) (onPart KnownAge.case range210a) :=
   settled_specialis_within_act rfl rfl rfl
-    ⟨fun _ _ => ⟨rfl, rfl, rfl, rfl⟩, ⟨false, false⟩, ⟨rfl, rfl, rfl, rfl⟩, fun h => Bool.noConfusion h.2.2.2.1⟩
+    ⟨fun _ _ => ⟨rfl, rfl, rfl, rfl⟩, ⟨false, false⟩, ⟨rfl, rfl, rfl, rfl⟩, fun h => Bool.noConfusion h.2.2.2.2.1⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 /-! ## Concurrence (čl. 54)
