@@ -6,7 +6,7 @@ import BihLaw.Findings.Bih2396
 /-!
 # BIH-3196: fine for a legal person that obstructs the Indirect Taxation Authority: 2 % of turnover, up to 500.000 KM (state Zakon o postupku indirektnog oporezivanja čl. 121 st. 4) vs at most 200.000 KM (state Zakon o prekršajima čl. 19 st. 3)
 
-Formalized in MH-2201. This module also holds what BIH-3197, 3198, 3199 and 3201 share: the situation type, the limits of čl. 19 as they meet tax
+Formalized in MH-2201. This module also holds what BIH-3197 to BIH-3201 share: the situation type, the limits of čl. 19 as they meet tax
 fines, and the general theorems.
 
 **The law on misdemeanours** ("ZP"): Zakon o prekršajima, Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20.
@@ -60,6 +60,10 @@ inductive Provision where
   | vatInvoice
   /-- Zakon o PDV čl. 67 st. 1 tač. 13: books not kept. -/
   | vatBooks
+  /-- The excise return of Zakon o akcizama čl. 27 not filed in time (ZA čl. 41 st. 2; ZPIO čl. 120). -/
+  | exciseReturn
+  /-- The return or document of another indirect tax not filed in time (ZPIO čl. 120). -/
+  | otherReturn
   /-- Another tax or customs provision whose fine is measured by the duty due or by the value of the goods. -/
   | otherTaxMeasured
   /-- Another law of BiH, outside taxes and customs. -/
@@ -100,6 +104,8 @@ structure Case where
   aggravated : Bool := false
   /-- The greatest fine ZPIO lays down for the same act, in KM; 0 where it lays down none. -/
   zpioFine : Nat := 0
+  /-- 'ekonomska šteta za UIO ili ekonomski rizik javnim prihodima' (ZPIO čl. 120 st. 3). -/
+  damage : Bool := false
   deriving Repr
 
 /-! ## The limits of ZP čl. 19 -/

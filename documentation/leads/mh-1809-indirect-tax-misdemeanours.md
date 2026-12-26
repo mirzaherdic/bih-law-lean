@@ -44,6 +44,9 @@ These laws within themselves, against each other and their bylaws are MH-1813.
 
 In MH-2201, BIH-3199 was moved to ZPDV čl. 67 st. 1 tač. 1 and BIH-3201 to tač. 13: ZPIO čl. 103 st. 3 displaces the points named above (their titles in the table are the ones first recorded). BIH-3200 was left to a follow-up.
 
+Outcome of MH-2402: BIH-3200 proved once on the reading that the later, special excise law displaces ZPIO čl. 120; on the reading that ZPIO čl. 103 st. 3 reaches it, nothing collides (also proved). The texts do not decide,
+so it stays a candidate.
+
 Certify batches: MH-2200 (3194, 3195, 3206, 3207), MH-2201 (3196 to 3201), MH-2202 (3202 to 3205).
 
 Outcome of MH-2200: BIH-3194 and 3195 proved once. BIH-3206 rejected (ZPIO čl. 109 st. 2 takes several misdemeanours by one act out of čl. 103 st. 3; read literally, the later ZP prevails). BIH-3207 rejected (the register entry is deleted,
