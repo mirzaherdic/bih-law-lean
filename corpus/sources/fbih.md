@@ -205,3 +205,28 @@ Recipe: `scripts/corpus/fbih_constitutional_court_rules.py` (`--compare` lists t
 - **What the judgments show.** The Court's judgments of 2023 to 2026 in the Archive (`/bs/open_page_nw.php?l=bs&pid=<n>`, those with a copy, pid 831 to 1041) were compared by program with the text here: two paragraphs are quoted with words left out: čl. 61 st. 2 (always since 2023) and čl. 39 st. 3 in U-29/25 (pid 1011),
   without the removal of the President (BIH-2306). Thirteen copies of 2023 (pid 843 to 873) were refused and not read. The Archive refuses connections after a burst of requests: one request every six seconds works.
 - **Judgments that quote the rules in force** (the Court's site in the Archive) are listed by article in `meta.json`: the way to see what the three did not change.
+
+## Municipal attorneys under the pay law 45/10 (MH-1768)
+
+Evidence for BIH-1549 (are the municipal attorney's offices 'općinski organi vlasti', čl. 60 st. 1). None of it is in the corpus; read on 2026-12-26 in the passages on attorneys, bodies and pay.
+
+| Text | Where | sha256 | Says |
+|---|---|---|---|
+| Statut Općine Odžak (Službeni glasnik 2/09) | `https://odzak.ba/index.php/opcinsko-vijece-odzak/dokumenti?download=1183%3Astatut-opcine` | `d7081b11…` | čl. 17: bodies are the council and the mayor; čl. 25 tač. 35: the council sets the attorney's coefficient |
+| Odžak, pay decision of 28. 2. 2025 (2/25, pp. 79–83) | `https://www.odzak.ba/index.php/opcinsko-vijece/sluzbeni-glasnik/306-sluzbeni-glasnici-u-2025-godini?download=1787:sluzbeni-glasnik-broj-2` | `7211a7a1…` | Under čl. 60 st. 1; no attorney (čl. 1, 7, 11, 12) |
+| Statut Grada Orašja (11/22) | `https://mail.orasje.ba/dokumenti/Op%C4%87inski%20akti/Statut%20Grada%20Ora%C5%A1ja.pdf` | `695d1beb…` | No attorney's office |
+| Orašje, pay decision of 5. 5. 2022 (5/22), changed by 8/22 | `https://www.orasje.ba/dokumenti/Sluzbeni%20glasnici/05-22.pdf`, `08-22.pdf` | `c9640ed8…`, `8b9f7236…` | Under čl. 60 st. 1; no attorney |
+| Draft of the canton's attorney's office law, with explanation (2021) | `https://www.zupanijaposavska.ba/wp-content/uploads/2021/01/Nacrt-Zakona-o-pravobraniteljstvu.pdf` | `dbc4bd8f…` | 'samostalno županijsko odnosno općinsko tijelo' |
+| Preliminary draft of the canton's pay law, with explanation (2023) | `https://www.zupanijaposavska.ba/wp-content/uploads/2023/03/Zakon-o-placama-prednacrt-KONACNA-VERZIJA1.pdf` | `69d9efaa…` | Rests on čl. 60 st. 1; does not say why it takes in the municipal attorneys |
+| Bill of 111/12, with explanation | `http://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/El_materijali/Zakon%20o%20placama%20i%20naknadama%20u%20organima%20vlasti.pdf` | `c3ef4fc9…` | Nothing on attorneys |
+| Vrhovni sud FBiH, 01 0 U 010594 17 Uvp (25. 2. 2021) | `https://sudskapraksa.pravosudje.ba/api/case-law-documents/attachments/6209/download` (entry 3057) | `5d6a2a6a…` | Appointment of a municipal attorney by the council: no administrative act; the FBiH appointments law 12/03 applies |
+| Lukavac, pay decision (4/15) | `https://lukavac.ba/wp-content/uploads/2012/01/Glasnik-2015-04-1.pdf` | `1e4d2105…` | Under čl. 60 and 63; attorney 7,60, deputy 7,00 |
+| Kalesija, pay decision (4/16) | `https://kalesija.ba/wp-content/uploads/Sl.-glasnik-4-2016.pdf` | `f158e04f…` | Attorney 5,7 |
+| City of Sarajevo, proposed pay decision (2022; adoption not checked) | `https://gradskovijece.sarajevo.ba/wp-content/uploads/2022/12/Tacka-13.-Prijedlog-Odluke-o-platama-i-naknadama-u-organima-Grada-Sarajeva-1.pdf` | `e87a36a2…` | Attorney 7,60, deputy 7,00 |
+| Statutes of Tešanj (2007) and Srebrenik | `https://opcina-tesanj.ba/wp-content/uploads/2021/03/Statut-Opcine-Tesanj-2007.pdf`, `https://www.srebrenik.ba/wp-content/uploads/2008/02/Statutopcine_statut-opcine-srebrenik.pdf` | `2f0082f5…`, `a185cf48…` | The rule of Odžak čl. 25 tač. 35 |
+| Ljubuški, decision on the attorney's office (1/07) | `https://ljubuski.ba/wp-content/uploads/Sluzbeni-glasnik-2007-1.pdf` | `7f68dfac…` | The council sets the attorney's coefficient |
+
+- **Not found** (web searches; the summaries of all 7,276 entries of the courts' database, `https://sudskapraksa.pravosudje.ba/api/case-law-documents`, searched for 'pravobran'; not the full texts): a judgment on a municipal attorney's pay
+  or on the term 'organi vlasti općine'; an opinion of the Federal Ministry of Justice or of Finance; the explanation of the bill of 45/10. The judgment 43 0 P 232307 23 P of the Općinski sud u Zenici (29. 11. 2024) concerns the federal attorney only.
+- **Not checked**: whether Odžak or Orašje has a separate decision on the attorney's pay (Odžak's gazettes 1 to 3/25 have none; the other issues of 2012 to 2026 were not read).
+- The sites of Orašje and the canton answer 406 to the bare user agent 'Mozilla/5.0'; curl's own works.

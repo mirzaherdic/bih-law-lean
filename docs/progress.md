@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1768 · BIH-1549 stays a candidate: municipal statutes and pay decisions point both ways and no judgment or ministry opinion was found that decides whether a municipal attorney's office is a municipal body of authority (45/10 čl. 60 st. 1); BIH-1541 stays certified, its canton's law answers the question itself
 - 2026-12-26 · MH-1773 · Cross-check of BIH-1568: not certified, stays a candidate; both modules prove the conflict, but only the first leaves open whether the protective measures of Ustav ŽZH čl. 79a may depart from the State's act, and the text does not settle it
 - 2026-12-26 · MH-1772 · State records of citizenship: BIH-2357 (two deputy ministers), 2358 (day citizenship ended), 2360 (personal number in the central record) proved once; BIH-2356 and 2359 rejected with theorems. The Uputstvo 27/00 is read as in force where the records rulebook 7/14 is silent.
 - 2026-12-26 · MH-1770 · Cross-check: BIH-1986, 1988 certified; BIH-1987 rejected (settled for the budget law by the later priority clause); first modules of 1987, 1988 corrected to that rule
