@@ -3,7 +3,7 @@
   "title": "Change of the data of an insured person who is not an employee: application on the day the change arises (FBiH rulebook on applications for entry in the unified system of contributions čl. 17 st. 2) vs within seven days of it (FBiH law on the unified system čl. 14 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Situation: the surname of a pensioner changes on 1 June, and the pension institute files the change on 4 June. The law sets the same day only for changes in the insurance of an employee (čl. 14 st. 1); every other application of čl. 12 and 13, a change included, has seven days (st. 2). The rulebook's čl. 17 speaks of every insured person and asks for the application on the day of the change. 48/16 čl. 4 replaced 'u roku od sedam dana od dana' by 'sa danom' for all, while 86/15 had shortened the limit in the law for employees only. Whom it burdens: pension and employment institutes, social work centres, persons insured on their own account (fined for a late application, law čl. 31 st. 1 item 3). The law is the higher act and prevails. Doubts: (1) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it; (2) 'podatke u radno-pravnom statusu' may suggest that čl. 17 has only employees in mind, but it also names personal data and the definition of an insured person is general. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2557",
+    "theorem": "BihLaw.Findings.Bih2557.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1898): BihLaw.Findings.Bih2557.not_genuine (no_collision). Both articles oblige the payer to file the change by a last day; filing on the day of the change honours both in every situation. A period for performing a duty is no permission to use all of it against a shorter one (BIH-0133, BIH-0845, BIH-1700). The law does not say that the payer may wait until the seventh day, and its čl. 16 leaves the Minister the 'rokove dostavljanja ličnih podataka', which are among the data of čl. 17 st. 1 of the rulebook. Were the seven days a time the law grants, the two would collide (conflict_if_permission). Whether the Minister may shorten the limit is a question of the reach of the delegation, which this proof does not decide."
 }

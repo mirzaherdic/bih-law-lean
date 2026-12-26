@@ -138398,7 +138398,7 @@
     "title": "Change of the data of an insured person who is not an employee: application on the day the change arises (FBiH rulebook on applications for entry in the unified system of contributions čl. 17 st. 2) vs within seven days of it (FBiH law on the unified system čl. 14 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -138449,14 +138449,19 @@
     ],
     "explanation": "Situation: the surname of a pensioner changes on 1 June, and the pension institute files the change on 4 June. The law sets the same day only for changes in the insurance of an employee (čl. 14 st. 1); every other application of čl. 12 and 13, a change included, has seven days (st. 2). The rulebook's čl. 17 speaks of every insured person and asks for the application on the day of the change. 48/16 čl. 4 replaced 'u roku od sedam dana od dana' by 'sa danom' for all, while 86/15 had shortened the limit in the law for employees only. Whom it burdens: pension and employment institutes, social work centres, persons insured on their own account (fined for a late application, law čl. 31 st. 1 item 3). The law is the higher act and prevails. Doubts: (1) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it; (2) 'podatke u radno-pravnom statusu' may suggest that čl. 17 has only employees in mind, but it also names personal data and the definition of an insured person is general. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
     "found_in": "MH-1555",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2557",
+      "theorem": "BihLaw.Findings.Bih2557.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1898): BihLaw.Findings.Bih2557.not_genuine (no_collision). Both articles oblige the payer to file the change by a last day; filing on the day of the change honours both in every situation. A period for performing a duty is no permission to use all of it against a shorter one (BIH-0133, BIH-0845, BIH-1700). The law does not say that the payer may wait until the seventh day, and its čl. 16 leaves the Minister the 'rokove dostavljanja ličnih podataka', which are among the data of čl. 17 st. 1 of the rulebook. Were the seven days a time the law grants, the two would collide (conflict_if_permission). Whether the Minister may shorten the limit is a question of the reach of the delegation, which this proof does not decide."
   },
   {
     "id": "BIH-2558",
     "title": "Monthly report of contributions paid by the institutes, voluntary payers and payers for persons insured on other grounds: on the day of payment or the next (FBiH rulebook on applications for entry in the unified system of contributions čl. 26 st. 2 to 4) vs within seven days (FBiH law on the unified system čl. 14 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -138516,7 +138521,12 @@
     ],
     "explanation": "Situation: the pension institute pays the health insurance contributions of pensioners on 1 June and delivers form JS3300 on 4 June. The law counts the monthly report, and by name JS3300, JS3310 and JS3320 (čl. 3 item 15), among the applications of čl. 12 and 13, for which čl. 14 st. 2 gives seven days; the rulebook ends the time on 2 June. The law is the higher act and prevails. Doubts: (1) the seven days run 'od dana nastanka promjene', and a payment is hardly a 'change'; if čl. 14 st. 2 does not fit the monthly report, nothing collides and the candidate is to be rejected; (2) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it. The reports on wages (čl. 26 st. 1) are left to the tax and contribution rules and are not in the finding. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
     "found_in": "MH-1555",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2558",
+      "theorem": "BihLaw.Findings.Bih2558.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-1898): BihLaw.Findings.Bih2558.not_genuine (no_collision). Even with the payment taken as the 'promjena' that starts the seven days of čl. 14 st. 2 (the reading best for the candidate), both articles oblige the payer to report by a last day, and a report on the day of payment or the next honours both. A period for performing a duty is no permission to use all of it against a shorter one (BIH-0133, BIH-0845, BIH-1700), and nothing in the law says the payer may wait. If a payment is no 'promjena', čl. 14 st. 2 sets no time for the monthly report and there is nothing to compare. Were the seven days a time the law grants, the two would collide (conflict_if_permission)."
   },
   {
     "id": "BIH-2559",
@@ -138554,9 +138564,13 @@
         "quote": "Lični identifikacioni broj je jedinstveni broj koji Porezna uprava dodjeljuje svakom osiguranom licu upisanom u Jedinstveni sistem;"
       }
     ],
-    "explanation": "Situation: a worker registered in the unified system of Republika Srpska takes a job in Sarajevo and is entered in the Federation's system for the first time. The law has the Federation's Tax Administration assign a number (LIB) to every insured person in the course of registration, without exception (čl. 10 st. 4, čl. 3 item 13); the rulebook forbids it for this worker and keeps the number of the other system. The law is the higher act and prevails. Doubts: (1) the second sentence of čl. 10 st. 4 ('samo jedan lični identifikacioni broj') may be read as one number in the whole country, so that a number from the other system already meets the law; but the law defines the number as one the Tax Administration of the Federation assigns; (2) the first digits mark the entity (rulebook čl. 7 st. 3), so the numbers do not overlap, and the effect is administrative. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+    "explanation": "Situation: a worker registered in the unified system of Republika Srpska takes a job in Sarajevo and is entered in the Federation's system for the first time. The law has the Federation's Tax Administration assign a number (LIB) to every insured person in the course of registration, without exception (čl. 10 st. 4, čl. 3 item 13); the rulebook forbids it for this worker and keeps the number of the other system. The law is the higher act and prevails. Doubts: (1) the second sentence of čl. 10 st. 4 ('samo jedan lični identifikacioni broj') may be read as one number in the whole country, so that a number from the other system already meets the law; but the law defines the number as one the Tax Administration of the Federation assigns; (2) the first digits mark the entity (rulebook čl. 7 st. 3), so the numbers do not overlap, and the effect is administrative. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Proved in Lean (MH-1898, BihLaw.Findings.Bih2559.conflict; law_prevails names the law). Doubt (1) decided: the law defines the number as the one the 'Porezna uprava', by čl. 2 the Tax Administration of the Federation, assigns to a person entered in the 'Jedinstveni sistem' kept there (čl. 3 item 13), so a number of the other system is not the law's number, and one number from the Federation is still 'samo jedan'. The law's duty is limited in the model to persons who have no number of the Federation yet; for others nothing collides (no_collision_with_number). 'Republike Srpske i Brčko Distrikta' is read as either system.",
     "found_in": "MH-1555",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2559",
+      "theorem": "BihLaw.Findings.Bih2559.conflict"
+    }
   },
   {
     "id": "BIH-2560",
@@ -138626,7 +138640,7 @@
     "title": "Voluntary insurance that ends for three unpaid months: the insured person must deregister within seven days of the end of insurance (FBiH rulebook on applications for entry in the unified system of contributions čl. 19 st. 1), which the law sets on the last day of the last month paid (pension insurance law čl. 21 st. 3), before anyone has established it",
     "kind": "impossible_duty",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -138673,7 +138687,12 @@
       "duty_norm": 1,
       "situation": "A voluntary payer pays for January and then nothing. In May the Tax Administration sends the warning, and in June it tells the pension institute, which decides that the insurance ended on 31 January.",
       "why_impossible": "The seven days run from 31 January and ended on 7 February, when no contribution for three months was yet missing, no notice had been given and the decision that must be enclosed did not exist. From the day the insurance has ended in law, every deregistration is late."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2561",
+      "theorem": "BihLaw.Findings.Bih2561.not_impossible"
+    },
+    "rejected_reason": "The duty does not govern the situation, proved in Lean on the reading adopted (MH-1898): BihLaw.Findings.Bih2561.not_impossible (not_applies). Čl. 21 of the rulebook regulates two ways out of voluntary insurance. When the insured person deregisters, that person delivers the form and the institute's decision (st. 1). When the person has stopped paying, the Tax Administration sends the notice, the institute 'je dužan donijeti i dostaviti Poreznoj upravi rješenje' (st. 2 to 4), and the Tax Administration carries out the deregistration (st. 5): the very decision st. 1 asks of the insured person reaches it without them, so nothing is left for that person to deliver. St. 2 to 4 are the special rule for the case of the finding and are written as an exception to the general duty of čl. 19 st. 1. The law on the unified system points the same way: a voluntary payer is not fined for a missing or late deregistration (čl. 31 st. 2). If čl. 19 st. 1 bound the person here too, together with čl. 21 st. 1 item 2, the duty would be impossible (impossible_without_route). Insurance ended at the person's own request is not decided here: the pension insurance law (čl. 21 st. 2) does not say on which day it then ends."
   },
   {
     "id": "BIH-2562",
@@ -138718,11 +138737,24 @@
         "article": "čl. 19 tač. 10",
         "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
         "quote": "korisnici penzija i korisnici prava na profesionalnu rehabilitaciju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 2 st. 1 tač. h",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Korisnik penzije je osiguranik, odnosno lice kojem je priznato pravo na penziju"
       }
     ],
-    "explanation": "Situation: a worker whose employment has ended applies for a pension, meets its conditions and waits for the decision. The rulebook has the pension institute fill in the registration form so that the Tax Administration enters the person as insured and the health booklet is validated. The law lists what the institute files: applications for pensioners (item 1) and 'druge prijave kada je za to zakonom ovlašten' (item 3), so not on the authority of a rulebook. No law read here authorises it: the health insurance law insures pension beneficiaries (čl. 19 item 10) and has no item for claimants, and the pension insurance law has no such rule. The law is the higher act and prevails. The rule helps the claimant, who otherwise has cover only on another ground (for example as an unemployed person, čl. 19 item 12). Doubts: (1) a pension is recognised from a past day, so the claimant who meets the conditions may count as a beneficiary already, and then the application falls under item 1; (2) item 3 forbids only a contrario; (3) the health insurance bylaws were searched by keyword, not read whole, for an authority. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+    "explanation": "Situation: a worker whose employment has ended applies for a pension, meets its conditions and waits for the decision. The rulebook has the pension institute fill in the registration form so that the Tax Administration enters the person as insured and the health booklet is validated. The law lists what the institute files: applications for pensioners (item 1) and 'druge prijave kada je za to zakonom ovlašten' (item 3), so not on the authority of a rulebook. No law read here authorises it: the health insurance law insures pension beneficiaries (čl. 19 item 10) and has no item for claimants, and the pension insurance law has no such rule. The law is the higher act and prevails. The rule helps the claimant, who otherwise has cover only on another ground (for example as an unemployed person, čl. 19 item 12). Doubts: (1) a pension is recognised from a past day, so the claimant who meets the conditions may count as a beneficiary already, and then the application falls under item 1; (2) item 3 forbids only a contrario; (3) the health insurance bylaws were searched by keyword, not read whole, for an authority. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Proved in Lean (MH-1898, BihLaw.Findings.Bih2562.conflict; law_prevails names the law). Doubt (1) decided: the pension insurance law calls 'korisnik penzije' a person 'kojem je priznato pravo na penziju' (čl. 2 item h), so before the decision a claimant is none, even if the decision later recognises the right from an earlier day; the rulebook itself says 'budućih korisnika'. Doubt (2) stays as the reading the proof rests on: item 3 is read as a limit, since its condition has no other use. Doubt (3) does not matter for the proof: item 3 asks for a law, and a bylaw would not do. The health insurance law makes the institute the payer only 'za korisnike penzija' (čl. 86 item 2), and čl. 16 of the law on the unified system leaves the Minister the procedure of filing, not who files. Once the right is recognised, or if a law gave the authority, nothing collides (no_collision_otherwise).",
     "found_in": "MH-1555",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2562",
+      "theorem": "BihLaw.Findings.Bih2562.conflict"
+    }
   },
   {
     "id": "BIH-2563",
@@ -138796,9 +138828,13 @@
         "quote": "3) odjava osiguranja;"
       }
     ],
-    "explanation": "Situation: the conditions of a survivor's pension cease on 1 June and the right ends that day (pension insurance law čl. 119 st. 2); the decision is dispatched on 20 June. The rulebook lets the institute deregister the person until 27 June; the law's seven days from the change ended on 8 June. For a parent-carer the rulebook waits even for finality (čl. 24 st. 3). The law is the higher act and prevails. The registration limits of čl. 11 st. 2, 12 st. 2 and 13a st. 2 stand to the law in the same way. Doubts: (1) 'nastanak promjene' may be read as the day the change is established by the decision; then the pair of čl. 24 st. 1 and 2 agrees with the law and only dispatch and finality remain later; (2) the law's limit, read strictly, can end before the decision exists, which speaks for that reading; (3) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+    "explanation": "Situation: the conditions of a survivor's pension cease on 1 June and the right ends that day (pension insurance law čl. 119 st. 2); the decision is dispatched on 20 June. The rulebook lets the institute deregister the person until 27 June; the law's seven days from the change ended on 8 June. For a parent-carer the rulebook waits even for finality (čl. 24 st. 3). The law is the higher act and prevails. The registration limits of čl. 11 st. 2, 12 st. 2 and 13a st. 2 stand to the law in the same way. Doubts: (1) 'nastanak promjene' may be read as the day the change is established by the decision; then the pair of čl. 24 st. 1 and 2 agrees with the law and only dispatch and finality remain later; (2) the law's limit, read strictly, can end before the decision exists, which speaks for that reading; (3) the law lets the Minister regulate the procedure and the 'rokove dostavljanja ličnih podataka' (čl. 16), which may be argued to cover this; but čl. 14 fixes the limit itself, and a rulebook that carries out a law cannot change it. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Proved in Lean (MH-1898, BihLaw.Findings.Bih2563.conflict) on both readings of 'nastanak promjene', the end of the right and the making of the decision: with the end on 1 June, the decision on 10 June and its dispatch on 20 June, the rulebook allows filing until 27 June and the law until 8 or 17 June. The same holds for a parent-carer, where finality starts the time (conflict_parent_carer). For čl. 24 st. 1 and 2 the pair collides only on the first reading (conflict_benefit, no_collision_benefit_on_decision). The first reading is the likelier: the law tells a change from its being established (čl. 21 item 1 'utvrdi promjenu podataka'), and the right ends by law on the day its conditions cease. The rulebook's later last day is read as allowing the payer to file until then (as in BIH-0571): whoever follows it breaks the law, unlike where the bylaw's limit is the shorter one (BIH-2557, rejected). On a third reading, that the change arises only when the decision is served or becomes final, čl. 22 st. 3 or čl. 24 st. 3 would not collide; the words of the law and čl. 119 st. 2 of the pension insurance law do not support it.",
     "found_in": "MH-1555",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2563",
+      "theorem": "BihLaw.Findings.Bih2563.conflict"
+    }
   },
   {
     "id": "BIH-2564",

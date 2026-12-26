@@ -41,9 +41,22 @@
       "article": "čl. 19 tač. 10",
       "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
       "quote": "korisnici penzija i korisnici prava na profesionalnu rehabilitaciju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 2 st. 1 tač. h",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Korisnik penzije je osiguranik, odnosno lice kojem je priznato pravo na penziju"
     }
   ],
-  "explanation": "Situation: a worker whose employment has ended applies for a pension, meets its conditions and waits for the decision. The rulebook has the pension institute fill in the registration form so that the Tax Administration enters the person as insured and the health booklet is validated. The law lists what the institute files: applications for pensioners (item 1) and 'druge prijave kada je za to zakonom ovlašten' (item 3), so not on the authority of a rulebook. No law read here authorises it: the health insurance law insures pension beneficiaries (čl. 19 item 10) and has no item for claimants, and the pension insurance law has no such rule. The law is the higher act and prevails. The rule helps the claimant, who otherwise has cover only on another ground (for example as an unemployed person, čl. 19 item 12). Doubts: (1) a pension is recognised from a past day, so the claimant who meets the conditions may count as a beneficiary already, and then the application falls under item 1; (2) item 3 forbids only a contrario; (3) the health insurance bylaws were searched by keyword, not read whole, for an authority. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "explanation": "Situation: a worker whose employment has ended applies for a pension, meets its conditions and waits for the decision. The rulebook has the pension institute fill in the registration form so that the Tax Administration enters the person as insured and the health booklet is validated. The law lists what the institute files: applications for pensioners (item 1) and 'druge prijave kada je za to zakonom ovlašten' (item 3), so not on the authority of a rulebook. No law read here authorises it: the health insurance law insures pension beneficiaries (čl. 19 item 10) and has no item for claimants, and the pension insurance law has no such rule. The law is the higher act and prevails. The rule helps the claimant, who otherwise has cover only on another ground (for example as an unemployed person, čl. 19 item 12). Doubts: (1) a pension is recognised from a past day, so the claimant who meets the conditions may count as a beneficiary already, and then the application falls under item 1; (2) item 3 forbids only a contrario; (3) the health insurance bylaws were searched by keyword, not read whole, for an authority. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Proved in Lean (MH-1898, BihLaw.Findings.Bih2562.conflict; law_prevails names the law). Doubt (1) decided: the pension insurance law calls 'korisnik penzije' a person 'kojem je priznato pravo na penziju' (čl. 2 item h), so before the decision a claimant is none, even if the decision later recognises the right from an earlier day; the rulebook itself says 'budućih korisnika'. Doubt (2) stays as the reading the proof rests on: item 3 is read as a limit, since its condition has no other use. Doubt (3) does not matter for the proof: item 3 asks for a law, and a bylaw would not do. The health insurance law makes the institute the payer only 'za korisnike penzija' (čl. 86 item 2), and čl. 16 of the law on the unified system leaves the Minister the procedure of filing, not who files. Once the right is recognised, or if a law gave the authority, nothing collides (no_collision_otherwise).",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2562",
+    "theorem": "BihLaw.Findings.Bih2562.conflict"
+  }
 }

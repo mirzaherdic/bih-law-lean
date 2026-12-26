@@ -3,7 +3,7 @@
   "title": "Voluntary insurance that ends for three unpaid months: the insured person must deregister within seven days of the end of insurance (FBiH rulebook on applications for entry in the unified system of contributions čl. 19 st. 1), which the law sets on the last day of the last month paid (pension insurance law čl. 21 st. 3), before anyone has established it",
   "kind": "impossible_duty",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -50,5 +50,10 @@
     "duty_norm": 1,
     "situation": "A voluntary payer pays for January and then nothing. In May the Tax Administration sends the warning, and in June it tells the pension institute, which decides that the insurance ended on 31 January.",
     "why_impossible": "The seven days run from 31 January and ended on 7 February, when no contribution for three months was yet missing, no notice had been given and the decision that must be enclosed did not exist. From the day the insurance has ended in law, every deregistration is late."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2561",
+    "theorem": "BihLaw.Findings.Bih2561.not_impossible"
+  },
+  "rejected_reason": "The duty does not govern the situation, proved in Lean on the reading adopted (MH-1898): BihLaw.Findings.Bih2561.not_impossible (not_applies). Čl. 21 of the rulebook regulates two ways out of voluntary insurance. When the insured person deregisters, that person delivers the form and the institute's decision (st. 1). When the person has stopped paying, the Tax Administration sends the notice, the institute 'je dužan donijeti i dostaviti Poreznoj upravi rješenje' (st. 2 to 4), and the Tax Administration carries out the deregistration (st. 5): the very decision st. 1 asks of the insured person reaches it without them, so nothing is left for that person to deliver. St. 2 to 4 are the special rule for the case of the finding and are written as an exception to the general duty of čl. 19 st. 1. The law on the unified system points the same way: a voluntary payer is not fined for a missing or late deregistration (čl. 31 st. 2). If čl. 19 st. 1 bound the person here too, together with čl. 21 st. 1 item 2, the duty would be impossible (impossible_without_route). Insurance ended at the person's own request is not decided here: the pension insurance law (čl. 21 st. 2) does not say on which day it then ends."
 }
