@@ -51,7 +51,9 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Offences of the special part (MH-1302, čl. 149–224) | `conventions/criminal-law.md` |
 | Property and economic offences (MH-1303, čl. 225–302) | `conventions/criminal-law.md` |
 | Offences against safety, justice, public order, office and data (MH-1304, čl. 303–398) | `conventions/criminal-law.md` |
+| RS Krivični zakonik (MH-2314) | `conventions/criminal-law.md` |
 | Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) | `conventions/criminal-law.md` |
+| The state criminal code (MH-2313, state/krivicni-zakon-bosne-i-hercegovine, čl. 1–252) | `conventions/criminal-law.md` |
 | Criminal procedure (MH-1293, the FBiH Zakon o krivičnom postupku) | `conventions/criminal-procedure.md` |
 | Evidence and detention (MH-1294, čl. 65–161) | `conventions/criminal-procedure.md` |
 | Investigation to reopening (MH-1295, čl. 228–349) | `conventions/criminal-procedure.md` |

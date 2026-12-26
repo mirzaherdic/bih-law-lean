@@ -15,6 +15,7 @@ Every section of the source records in this directory and the files that hold it
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Misdemeanour bylaws: the dependency check (MH-99) | `fbih--criminal-law-and-registers` |
 | Data protection laws (MH-104) | `state` |
+| Data protection bylaws: the dependency check (MH-105) | `state` |
 | Public procurement laws (MH-110) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Public procurement bylaws (MH-111) | `state--finance` |
 | Banking and AML laws (MH-117) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
@@ -46,6 +47,7 @@ Every section of the source records in this directory and the files that hold it
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1580) | `canton-sarajevo--police-and-pay` |
 | Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10`, `canton-10--police-and-weapons` |
 | Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih--property-and-planning` |
+| Company law (MH-303) | `rs--finance` |
 | Concession bylaws (MH-307) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Concession bylaws (MH-308) | `fbih--business`, `rs--finance`, `brcko` |
 | Concession fee rulebooks of the other ministries (MH-309) | `rs--finance` |
@@ -343,4 +345,11 @@ Every section of the source records in this directory and the files that hold it
 | Law on free zones (MH-2256) | `fbih--business`, `rs--finance` |
 | Rulebooks on free zones (MH-2257) | `rs--finance` |
 | FBiH law on dentistry (MH-2281) | `fbih--health-and-pensions` |
+| Tuzlanski kanton: Constitution (MH-2311) | `canton-tuzlanski--constitution` |
+| Unsko-sanski kanton: Constitution (MH-2311) | `canton-unsko-sanski` |
+| Bosansko-podrinjski kanton: Constitution (MH-2312) | `canton-bosansko-podrinjski` |
+| Zeničko-dobojski kanton: Constitution (MH-2312) | `canton-zenicko-dobojski` |
+| Criminal code of BiH (MH-2313) | `state--criminal-law` |
+| RS Criminal Code, the whole act (MH-2314) | `rs` |
+| Administrative disputes (MH-2316) | `rs`, `brcko` |
 | Family law (MH-2319) | `rs`, `brcko` |

@@ -1,0 +1,920 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "3/99 Amandman I",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "expect": "Naziv Kantona je",
+  "text": "Naziv kantona je: Tuzlanski kanton."
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman III",
+  "article": "preambula",
+  "paragraph": 1,
+  "old": "U uvjerenju",
+  "new": "Uvjereni"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/99 Amandman III",
+  "article": "preambula",
+  "paragraph": 3,
+  "expect": "Unapređujući mir",
+  "text": "U želji da pridonesu unapređenju mira;"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/99 Amandman III",
+  "article": "preambula",
+  "after": 3,
+  "text": "U želji da unaprijede slobodu pojedinca, zaštitu privatne svojine i razvijaju slobodno tržište;"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman III",
+  "article": "preambula",
+  "paragraph": 6,
+  "old": "Tuzlansko-podrinjskog kantona",
+  "new": "Tuzlanskog kantona",
+  "count": 2
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman III",
+  "article": "preambula",
+  "paragraph": 6,
+  "old": "na osnovu člana V.1.4. Ustava Federacije Bosne i Hercegovine, na sjednici od 19. 6. 1997. godine, usvaja",
+  "new": "ovim donose"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman IV",
+  "article": "čl. 1",
+  "old": "Tuzlansko-podrinjskom kantonu",
+  "new": "Tuzlanskom kantonu"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman IV",
+  "article": "čl. 5",
+  "old": "Tuzlansko-podrinjskog kantona",
+  "new": "Tuzlanskog kantona"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman IV",
+  "article": "čl. 47",
+  "old": "Tuzlansko-podrinjskog kantona",
+  "new": "Tuzlanskog kantona"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman IV",
+  "article": "čl. 63",
+  "old": "Tuzlansko-podrinjskog kantona",
+  "new": "Tuzlanskog kantona"
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman V",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "old": "15",
+  "new": "11",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman V",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "old": "30",
+  "new": "31",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman V",
+  "article": "čl. 74",
+  "paragraph": 3,
+  "old": "15",
+  "new": "11",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "13/99 Amandman V",
+  "article": "čl. 74",
+  "paragraph": 3,
+  "old": "30",
+  "new": "31",
+  "word": true
+ },
+ {
+  "op": "replace_article",
+  "by": "10/00 Amandman VII",
+  "article": "čl. 16",
+  "expect": "Skupština Kantona sastoji",
+  "paragraphs": [
+   "Skupština Kantona sastoji se od 35 poslanika."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/00 Amandman VIII",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "expect": "Vladu Kantona čine predsjednik",
+  "text": "Vladu Kantona čine predsjednik Vlade i ministri, čiji se broj utvrđuje Zakonom o Vladi Kantona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/00 Amandman IX",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "expect": "Potpredsjednike Vlade",
+  "text": "Ministre imenuje predsjednik Kantona nakon konsultacije sa predsjednikom Vlade ili kandidatom za funkciju predsjednika Vlade, a imenovanje potvrđuje Skupština Kantona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/00 Amandman IX",
+  "article": "čl. 36",
+  "paragraph": 3,
+  "expect": "Predsjednik Vlade, potpredsjednici",
+  "text": "Predsjednik Vlade, ministri, njihovi zamjenici i pomoćnici, sekretar Vlade i sekretari ministarstava ne mogu biti poslanici u Skupštini Kantona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/00 Amandman X",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "expect": "Predsjednik Kantona, na prijedlog",
+  "text": "Predsjednik Kantona, na prijedlog predsjednika Vlade, može razriješiti pojedinog ministra."
+ },
+ {
+  "op": "repeal",
+  "by": "10/00 Amandman XI",
+  "article": "čl. 43"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/00 Amandman XII",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "expect": "Predsjednik Kantona, predsjednik",
+  "text": "Predsjednik Kantona, predsjednik Vlade Kantona i ministri ne mogu biti krivično gonjeni, niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XIII",
+  "article": "čl. 1",
+  "expect": "Bošnjaci i Hrvati",
+  "paragraphs": [
+   "Bošnjaci, Hrvati i Srbi, kao konstutivni narodi zajedno sa Ostalima i građani Kantona, ostvaruju svoja suverena prava u državi Bosni i Hercegovini, Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija) i Tuzlanskom kantonu (u daljem tekstu: Kanton), u skladu sa Ustavom BiH i njegovim aneksima, Ustavom FBiH i njegovim Aneksom i ovim Ustavom."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XIV",
+  "article": "čl. 6",
+  "expect": "Službeni jezici",
+  "paragraphs": [
+   "Službeni jezici Kantona su bosanski jezik, hrvatski jezik i srpski jezik.",
+   "Službena pisma su latinica i ćirilica.",
+   "Ostali jezici mogu se koristiti kao sredstva komunikacije i nastave."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/02 Amandman XV",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "expect": "Poslanicima Skupštine",
+  "text": "Poslanicima Skupštine Kantona mandat traje četiri godine."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/02 Amandman XVI",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "expect": "Mandat predsjednika",
+  "text": "Mandat predsjednika i zamjenika predsjednika traje četiri godine."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/02 Amandman XVII",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "expect": "Skupština Kantona ima sekretara",
+  "text": "Skupština Kantona ima sekretara, kojeg imenuje na period od četiri godine."
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XVIII",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "\nm) bira i razrješava sudije i sudije - porotnike Kantonalnog suda;\nn) imenuje i razrješava kantonalnog tužioca i zamjenike kantonalnog tužioca;",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XIX",
+  "article": "čl. 30",
+  "expect": "Predsjednik Kantona ima dvogodišnji",
+  "paragraphs": [
+   "Mandat predsjednika Kantona traje četiri godine i ne može biti biran više od dva puta uzastopno."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XX",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "\nc) predlaganje sudija Kantonalnog suda;\nd) predlaganje kantonalnog tužioca i zamjenika kantonalnog tužioca;",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/02 Amandman XXI",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "expect": "Vlada Kantona ima dvogodišnji",
+  "text": "Mandat Vlade Kantona traje četiri godine."
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XXII",
+  "article": "čl. 40",
+  "paragraph": 2,
+  "old": "oba konstitutivna naroda",
+  "new": "konstitutivnih naroda i grupe Ostalih"
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXIII",
+  "article": "čl. 48",
+  "expect": "Sudska vlast",
+  "paragraphs": [
+   "Sudska vlast u Kantonu je samostalna i nezavisna od izvršne i zakonodavne vlasti Kantona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXIV",
+  "article": "čl. 51",
+  "expect": "Nadležnost sudova",
+  "paragraphs": [
+   "Kantonalni sud ima žalbenu nadležnost u odnosu na općinske sudove u Kantonu i prvostepenu nadležnost u stvarima koje ne spadaju u nadležnost tih sudova, te druge nadležnosti utvrđene zakonom."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXV",
+  "article": "čl. 52"
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXVI",
+  "article": "čl. 53"
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXVII",
+  "article": "čl. 54"
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXVIII",
+  "article": "čl. 55",
+  "expect": "Sudije Kantonalnog suda predlaže",
+  "paragraphs": [
+   "Sudije Kantonalnog i općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom.",
+   "U Kantonalnom i općinskim sudovima konstitutivni narodi i grupa Ostalih bit će proporcionalno zastupljeni strukturi stanovništva Kantona, odnosno općine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXIX",
+  "article": "čl. 56",
+  "expect": "Sudije Kantonalnog i općinskih sudova bit će",
+  "paragraphs": [
+   "Sudije Kantonalnog i općinskih sudova osim rezervnih sudija, imenuju se doživotno, osim ako ne podnesu ostavku, ako se ne penzionišu ili ne budu s razlogom smijenjeni od strane Visokog sudskog i tužilačkog vijeća u skladu sa zakonom Federacije.",
+   "Navršenje starosne dobi propisane za obavezan odlazak u penziju za sudije Kantonalnog i općinskih sudova, utvrđuje se zakonom Federacije.",
+   "Uslovi obavljanja funkcije, uključujući i imunitet za sudije Kantonalnog i općinskih sudova, utvrđuju se zakonom Federacije.",
+   "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXX",
+  "article": "čl. 57"
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXXI",
+  "article": "čl. 58",
+  "expect": "Općinske sudove osniva",
+  "paragraphs": [
+   "Općinski sudovi osnivaju se zakonom Kantona i finansira ih Kanton.",
+   "Općinski sudovi mogu se osnovati za područje jedne ili više općina."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXXII",
+  "article": "čl. 59",
+  "expect": "Općinski sudovi imaju",
+  "paragraphs": [
+   "Općinski sudovi imaju nadležnost u svim građanskim i krivičnim stvarima, osim ako Ustavom Federacije, ovim Ustavom ili zakonom Federacije ili zakonom Kantona izvorna nadležnost nije dodijeljena nekom drugom sudu."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXXIII",
+  "article": "čl. 60"
+ },
+ {
+  "op": "repeal",
+  "by": "14/02 Amandman XXXIV",
+  "article": "čl. 61"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/02 Amandman XXXV",
+  "article": "čl. 63",
+  "paragraph": 4,
+  "expect": "Prilikom stupanja na dužnost, sudije",
+  "text": "Prilikom stupanja na dužnost Kantonalni pravobranilac i zamjenici Kantonalnog pravobranioca daju svečanu izjavu."
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XXXVI",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "old": "dvije godine",
+  "new": "četiri godine"
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XXXVII",
+  "article": "čl. 80",
+  "paragraph": 4,
+  "old": "dvije godine",
+  "new": "četiri godine"
+ },
+ {
+  "op": "replace",
+  "by": "14/02 Amandman XXXVIII",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "old": "\ng) konsultacije za izbor sudija općinskog suda;",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XXXIX",
+  "article": "čl. 84",
+  "expect": "Amandmane na Ustav",
+  "paragraphs": [
+   "Amandmane na Ustav Kantona može predlagati predsjednik Kantona, Vlada Kantona i većina poslanika u Skupštini Kantona.",
+   "Ukoliko Skupština Kantona odbije predloženi amandman, novi amandman o istom pitanju ne može se predložiti prije isteka šest mjeseci od dana kada je amandman odbijen."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "14/02 Amandman XL",
+  "article": "čl. 85",
+  "paragraph": 1,
+  "expect": "Ukoliko Skupština"
+ },
+ {
+  "op": "replace_article",
+  "by": "14/02 Amandman XLI",
+  "article": "čl. 92",
+  "expect": "Objavljeni rezultati",
+  "paragraphs": [
+   "Objavljeni rezultati popisa stanovništva iz 1991. godine na odgovarajući način će se koristiti za sva izračunavanja koja zahtijevaju demografske podatke, dok se Aneks 7. u potpunosti ne provede."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLII",
+  "article": "čl. 1",
+  "old": "i građani Kantona",
+  "new": "i građani Tuzlanskog kantona"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman XLIII",
+  "article": "čl. 3",
+  "expect": "Sastav svih organa",
+  "paragraphs": [
+   "Konstitutivni narodi i pripadnici ostalih bit će proporcionalno zastupljeni u Vladi, ministarstvima Kantona, Kantonalnom i općinskim sudovima, u kantonalnim i općinskim organima vlasti i upravi.",
+   "Takva zastupljenost će odražavati popis stanovništva iz 1991. godine do potpune provedbe Aneksa 7. Općeg okvirnog sporazuma za mir u Bosni i Hercegovini."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/04 Amandman XLIV",
+  "article": "čl. 14",
+  "paragraph": 3,
+  "expect": "Kanton može zaključivati",
+  "text": "Kanton može zaključivati međunarodne sporazume uz prethodnu saglasnost Parlamentarne skupštine Bosne i Hercegovine i Parlamenta Federacije Bosne i Hercegovine, osim sporazuma one vrste za koje, po zakonu, nije potrebna saglasnost Parlamentarne skupštine Bosne i Hercegovine."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman XLV",
+  "article": "čl. 19",
+  "expect": "Skupština Kantona ima predsjednika",
+  "paragraphs": [
+   "Skupština Kantona ima predsjednika i zamjenike predsjednika.",
+   "Mandat predsjednika i zamjenika predsjednika traje četiri godine.",
+   "Predsjednik predstavlja Skupštinu Kantona, saziva sjednice Skupštine Kantona, predsjedava im i potpisuje akte koji se donose na sjednicama Skupštine Kantona.",
+   "Predsjednik Skupštine, u slučaju kada premijer Kantona bude privremeno u nemogućnosti da obavlja svoju dužnost, predstavlja Kanton.",
+   "Zamjenici predsjednika zamjenjuju predsjednika Skupštine Kantona u slučaju njegove spriječenosti da obavlja svoju dužnost, pomažu predsjedniku Skupštine prilikom predsjedavanja sjednicama Skupštine Kantona, učestvuju u konsultacijama za donošenje odluke u slučajevima utvrđenim ovim ustavom i Poslovnikom Skupštine."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/04 Amandman XLVI",
+  "after": "čl. 19",
+  "article": {
+   "article": "čl. 19a",
+   "paragraphs": [
+    "U Skupštini Kantona se formiraju klubovi poslanika konstitutivnih naroda pod uslovom da postoji najmanje jedan poslanik tog konstitutivnog naroda u Skupštini Kantona.",
+    "Svaki klub poslanika predlaže jednog kandidata iz reda svojih članova za izbor na mjesto predsjednika ili zamjenika predsjednika, koje potvrđuje Skupština Kantona.",
+    "Skupština Kantona potvrđuje kandidate u skladu sa svojim poslovnikom. Ako jedan konstitutivni narod nije zastupljen u Skupštini Kantona, mjesto zamjenika predsjednika iz tog konstitutivnog naroda ostaje upražnjeno.",
+    "Tri kandidata koja potvrdi Skupština Kantona odlučuju između sebe ko će biti predsjednik Skupštine."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLVII",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "četiri godine.",
+  "new": "četiri godine, u skladu sa zakonom."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/04 Amandman XLVII",
+  "article": "čl. 20",
+  "paragraph": 3,
+  "expect": "Sekretar Skupštine Kantona ne može"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman XLVIII",
+  "article": "čl. 23",
+  "expect": "Poslanici u Skupštini",
+  "paragraphs": [
+   "Poslanici u Skupštini Kantona ne podliježu krivično-pravnoj ni građansko-pravnoj odgovornosti za radnje koje čine u okviru svojih dužnosti u Skupštini Kantona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "uz prethodnu saglasnost Parlamentarne skupštine Bosne i Hercegovine;",
+  "new": "uz prethodnu saglasnost Parlamentarne skupštine Bosne i Hercegovine i Parlamenta Federacije Bosne i Hercegovine;"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "sporazuma sa drugim državama i međunarodnim",
+  "new": "međunarodnih sporazuma i sporazuma sa međunarodnim"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "g) bira i razrješava predsjednika i zamjenika predsjednika Skupštine Kantona;",
+  "new": "g) Potvrđuje kandidate za mjesto predsjednika i zamjenike predsjednika Skupštine Kantona i razrješava predsjednika i zamjenike predsjednika Skupštine Kantona."
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "\nj) bira i razrješava predsjednika Kantona;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "\nl) utvrđuje nadležnost Kantonalnog i općinskih sudova;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "\no) potvrđuje imenovanje i razrješenje kantonalnog pravobranioca i zamjenike kantonalnog pravobranioca;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "Ustavom Federacije;",
+  "new": "Ustavom Federacije i zakonom;"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "k) potvrđuje imenovanje i razrješenje Vlade Kantona;",
+  "new": "j) potvrđuje imenovanje i razrješenje Vlade Kantona;\nk) donosi Prostorni plan Kantona,\nl) utvrđuje ciljeve i politiku Kantona i razmatra izvještaje o ostvarivanju ciljeva i politike Kantona,\nm) stara se o ostvarivanju saradnje sa organima zakonodavne vlasti Bosne i Hercegovine, Federacije Bosne i Hercegovine, drugih kantona i općinama."
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman XLIX",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "p) vrši",
+  "new": "n) vrši"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman L",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "old": "\nc) smjenjuje i razrješava predsjednika Kantona.",
+  "new": ""
+ },
+ {
+  "op": "insert_article",
+  "by": "6/04 Amandman LI",
+  "after": "čl. 26",
+  "article": {
+   "article": "čl. 26a",
+   "section": "4. Vitalni nacionalni interes",
+   "paragraphs": [
+    "Vitalni nacionalni interesi konstitutivnih naroda se odnosi na:\n- ostvarivanje prava konstitutivnih naroda da budu adekvatno zastupljeni u zakonodavnim, izvršnim i pravosudnim organima vlasti,\n- identitet jednog konstitutivnog naroda,\n- ustavne amandmane,\n- organizaciju organa javne vlasti,\n- jednaka prava konstitutivnih naroda u procesu donošenja odluka,\n- obrazovanje, vjeroispovijest, jezik, njegovanje kulture, tradicije i kulturnog naslijeđa,\n- teritorijalnu organizaciju,\n- sistem javnog informisanja i\n- druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa, ukoliko tako smatra 2/3 jednog od klubova poslanika konstitutivnih naroda u Skupštini.",
+    "Klubovi konstitutivnih naroda su klubovi poslanika formirani u skladu sa članom 19a. ovog ustava."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "6/04 Amandman LI",
+  "after": "čl. 26a",
+  "article": {
+   "article": "čl. 26b",
+   "section": "4. Vitalni nacionalni interes",
+   "paragraphs": [
+    "Ako najmanje dvoje, od predsjednika i zamjenika predsjednika Skupštine Kantona, tvrde da neki zakon spada u listu vitalnih interesa utvrđenih u prethodnom članu, za usvajanje takvog zakona potrebna je većina glasova unutar svakog od klubova konstitutivnih naroda zastupljenih u Skupštini Kantona.",
+    "Predsjednik i zamjenici predsjednika Skupštine Kantona dužni su da u roku od sedam dana odluče da li neki od zakona, propisa ili akata potpada pod listu iz člana 26a. ovog ustava.",
+    "Ako samo predsjednik ili samo jedan od zamjenika predsjednika tvrdi da zakon, propis ili akt potpada pod listu vitalnih interesa, dvotrećinska većina odgovarajućeg kluba jednog od konstitutivnih naroda Skupštine Kantona može proglasiti da je riječ o pitanju sa liste vitalnih nacionalnih interesa."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "6/04 Amandman LI",
+  "after": "čl. 26b",
+  "article": {
+   "article": "čl. 26c",
+   "section": "4. Vitalni nacionalni interes",
+   "paragraphs": [
+    "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda u Skupštini Kantona odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes, za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u Skupštini Kantona.",
+    "Ako se većina iz stava 1. ovog člana ne može postići, pitanje se proslijeđuje Ustavnom sudu Federacije Bosne i Hercegovine, koji donosi konačnu odluku o tome da li se dati zakon, propis ili akt odnosi na vitalni interes konstitutivnog naroda.",
+    "Ako sud odluči da se radi o vitalnom interesu, zakon, propis ili akt se smatra neusvojenim, te se dokument vraća predlagaču koji treba pokrenuti novu proceduru. U tom slučaju, predlagač ne može podnijeti isti tekst zakona, propisa ili akta.",
+    "U slučaju da Ustavni sud odluči da se ne radi o vitalnom interesu, zakon, propis ili akt se smatra usvojenim, odnosno usvaja se prostom većinom glasova."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "6/04 Amandman LII",
+  "article": "čl. 27",
+  "through": "čl. 33",
+  "field": "section",
+  "text": "1. Premijer Kantona"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LIII",
+  "article": "čl. 27",
+  "expect": "Predsjednik Kantona predstavlja",
+  "paragraphs": [
+   "Premijer Kantona predstavlja i zastupa Kanton i šef je kantonalne izvršne vlasti."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/04 Amandman LIV",
+  "article": "čl. 28",
+  "through": "čl. 32"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LV",
+  "article": "čl. 33",
+  "expect": "Predsjednik Kantona nadležan",
+  "paragraphs": [
+   "Premijer Kantona nadležan je za:\na) potpisivanje i ratifikovanje međunarodnih sporazuma u ime Kantona, koje odobrava Skupština Kantona, uz prethodnu saglasnost Parlamentarne skupštine Bosne i Hercegovine i Parlamenta Federacije Bosne i Hercegovine, osim sporazuma one vrste za koje, po zakonu, nije potrebna saglasnost Parlamentarne skupštine Bosne i Hercegovine,\nb) provođenje politike i izvršavanje kantonalnih propisa uključujući osiguranje izvršavanja odluka sudova,\nc) podnošenje zahtjeva Ustavnom sudu Federacije Bosne i Hercegovine radi utvrđivanja da li je Ustav Kantona i amandman na Ustav Kantona, predloženi zakon ili zakon koga je usvojila Skupština Kantona u skladu sa Ustavom Federacije Bosne i Hercegovine,\nd) podnošenje zahtjeva Ustavnom sudu Federacije Bosne i Hercegovine radi utvrđivanja da li je predloženi ili usvojeni propis, koji donosi organ kantonalne ili općinske odnosno gradske vlasti u skladu sa Ustavom Federacije Bosne i Hercegovine,\ne) staranje o ostvarivanju saradnje sa organima izvršne vlasti Bosne i Hercegovine, Federacije Bosne i Hercegovine, drugih kantona i općinama,\nf) druga pitanja utvrđena ovim ustavom i drugim propisima Kantona,\ng) izvršavanje i drugih poslova koje mu povjeri Skupština Kantona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LVI",
+  "article": "čl. 34",
+  "expect": "Vladu Kantona",
+  "paragraphs": [
+   "Kanton ima Vladu Kantona kao izvršni organ vlasti.",
+   "Vladu Kantona čine premijer Kantona i ministri čiji se broj utvrđuje zakonom o Vladi Kantona.",
+   "Vladu Kantona potvrđuje Skupština Kantona većinom glasova.",
+   "Mandat Vlade Kantona traje četiri godine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LVII",
+  "article": "čl. 35",
+  "expect": "Predsjednika Vlade",
+  "paragraphs": [
+   "Kandidata za mjesto premijera Kantona imenuje predsjednik Skupštine Kantona u konsultaciji sa zamjenicima predsjednika."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LVIII",
+  "article": "čl. 36",
+  "expect": "Ministre imenuje",
+  "paragraphs": [
+   "Kandidat za mjesto premijera predlaže ministre.",
+   "Ministri nemaju zamjenike.",
+   "Vlada Kantona preuzima dužnost nakon potvrđivanja od strane Skupštine Kantona.",
+   "Sve odluke Vlade donose se prostom većinom glasova prisutnih koji glasaju."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LIX",
+  "article": "čl. 37",
+  "expect": "Vlada Kantona odgovorna",
+  "paragraphs": [
+   "Premijer je odgovoran Skupštini Kantona.",
+   "Ministri odgovaraju premijeru i Skupštini Kantona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LX",
+  "article": "čl. 38",
+  "expect": "Vlada Kantona može",
+  "paragraphs": [
+   "Ministri snose potpunu odgovornost za rad svojih ministarstava.",
+   "Vlada podnosi ostavku ako joj u bilo koje vrijeme Skupština Kantona izglasa nepovjerenje."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LXI",
+  "article": "čl. 39",
+  "expect": "Predsjednik Kantona može",
+  "paragraphs": [
+   "Skupština Kantona može smijeniti Vladu Kantona ili pojedinog ministra.",
+   "Premijer ili svaki član Vlade pojedinačno mogu dati ostavku Skupštini Kantona.",
+   "Prihvatanjem ostavke premijera od strane Skupštine, prestaje mandat Vladi."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/04 Amandman LXII",
+  "article": "čl. 40",
+  "paragraph": 2,
+  "expect": "Zakonom Kantona",
+  "text": "Zakonom Kantona utvrdit će se položaj, prava i dužnosti kantonalne uprave, njihova organizacija i odgovornost u skladu sa Ustavom Federacije i drugim propisima Federacije i ovim ustavom."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LXIII",
+  "article": "čl. 41",
+  "expect": "Vlada Kantona nadležna",
+  "paragraphs": [
+   "Vlada Kantona nadležna je za:\na) imenovanje Kantonalnog pravobranioca i zamjenika Kantonalnog pravobranioca,\nb) provođenje kantonalne politike, predlaganje i izvršavanje kantonalnih zakona i drugih propisa,\nc) izvršavanje odluka sudova,\nd) vršenje svake druge nadležnosti povjerene Kantonu od federalne vlasti,\ne) pripremu prijedloga budžeta,\nf) osiguranje saradnje između Vlade Kantona i ombudsmena,\ng) nadzor nad kantonalnom policijom,\nh) osiguranje da nacionalna struktura policije odražava nacionalnu strukturu stanovništva Kantona, s tim da nacionalna struktura policije svake općine mora odražavati nacionalnu strukturu stanovništva te općine,\ni) staranje o ostvarivanju saradnje sa izvršnim organima Bosne i Hercegovine, Federacije Bosne i Hercegovine, drugih kantona i općinama,\nj) druga pitanja utvrđena ovim ustavom i drugim propisima."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/04 Amandman LXIV",
+  "article": "čl. 42"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXV",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "predsjedniku Vlade Kantona",
+  "new": "premijeru Kantona"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXV",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "predsjednik Vlade Kantona",
+  "new": "premijer Kantona"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/04 Amandman LXVI",
+  "article": "čl. 46",
+  "expect": "Predsjednik Kantona",
+  "paragraphs": [
+   "Premijer Kantona i ministri neće biti građanski odgovorni za bilo koji postupak izvršen u okviru njihovih dužnosti u izvršnim organima Kantona."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/04 Amandman LXVII",
+  "article": "čl. 55",
+  "paragraph": 2,
+  "expect": "U Kantonalnom i općinskim"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXVIII",
+  "article": "čl. 63",
+  "paragraph": 1,
+  "old": "predsjednik Kantona, predsjednik i članovi Vlade Kantona",
+  "new": "premijer i članovi Vlade Kantona"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/04 Amandman LXVIII",
+  "article": "čl. 63",
+  "paragraph": 5,
+  "expect": "Tekst svečane izjave iz"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/04 Amandman LXVIII",
+  "article": "čl. 63",
+  "paragraph": 4,
+  "expect": "Prilikom stupanja na dužnost Kantonalni"
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXIX",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "old": "a) imenovanje i smjenjivanje općinskih službenika;",
+  "new": "a) Postavljanje i razrješavanje općinskih službenika."
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXX",
+  "article": "čl. 83",
+  "paragraph": 1,
+  "old": "a) imenovanje i smjenjivanje gradskih službenika;",
+  "new": "a) Postavljanje i razrješavanje gradskih službenika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/04 Amandman LXXI",
+  "article": "čl. 84",
+  "paragraph": 1,
+  "expect": "Amandmane",
+  "text": "Amandmane na Ustav Kantona može predlagati Vlada Kantona, većina poslanika u Skupštini Kantona i klubovima bošnjačkih, hrvatskih ili srpskih poslanika u Skupštini Kantona."
+ },
+ {
+  "op": "replace",
+  "by": "6/04 Amandman LXXII",
+  "article": "čl. 86",
+  "paragraph": 2,
+  "old": "predsjednik Kantona, ",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "10/04 Amandman LXXIV",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "h) osiguranje da nacionalna struktura policije odražava nacionalnu strukturu stanovništva Kantona, s tim da nacionalna struktura policije svake općine mora odražavati nacionalnu strukturu stanovništva te općine,",
+  "new": "h) osigurava da nacionalna struktura policije odražava nacionalnu strukturu stanovništva Kantona, s tim da nacionalna struktura policije svake općine, odnosno grada mora odražavati nacionalnu strukturu stanovništva te općine, odnosno grada"
+ },
+ {
+  "op": "replace",
+  "by": "10/04 Amandman LXXIV",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "a) imenovanje Kantonalnog pravobranioca i zamjenika Kantonalnog pravobranioca,\nb) provođenje kantonalne politike, predlaganje i izvršavanje kantonalnih zakona i drugih propisa,\nc) izvršavanje odluka sudova,\nd) vršenje svake druge nadležnosti povjerene Kantonu od federalne vlasti,\ne) pripremu prijedloga budžeta,\nf) osiguranje saradnje između Vlade Kantona i ombudsmena,\ng) nadzor nad kantonalnom policijom,",
+  "new": "a) provođenje kantonalne politike, predlaganje i izvršavanje kantonalnih zakona i drugih propisa,\nb) izvršavanje odluka sudova,\nc) vršenje svake druge nadležnosti povjerene Kantonu od federalne vlasti,\nd) pripremu prijedloga budžeta,\ne) osiguranje saradnje između Vlade Kantona i ombudsmena,\nf) nadzor nad kantonalnom policijom,\ng) imenovanje Kantonalnog pravobranioca i zamjenika Kantonalnog pravobranioca,"
+ },
+ {
+  "op": "replace",
+  "by": "10/04 Amandman LXXV",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "zakonom Kantona i",
+  "new": "zakonom i"
+ },
+ {
+  "op": "insert_article",
+  "by": "10/04 Amandman LXXVI",
+  "after": "čl. 65",
+  "article": {
+   "article": "čl. 65a",
+   "paragraphs": [
+    "Zaštitu prava na lokalnu samoupravu osigurava Ustavni sud.",
+    "Postupak pred Ustavnim sudom mogu pokrenuti općine i gradovi, kao i udruženja općina i gradova Federacije Bosne i Hercegovine.",
+    "Ustavni sud odlučuje o sporovima između jedinica lokalne samouprave i kantona ili Federacije na zahtjev općinskog ili gradskog vijeća, načelnika općine ili gradonačelnika grada, ili udruženja općina i gradova Federacije Bosne i Hercegovine."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/04 Amandman LXXVII",
+  "article": "čl. 74",
+  "paragraph": 1,
+  "expect": "Broj članova",
+  "text": "Broj članova općinskog, odnosno gradskog vijeća utvrđuje se statutom općine, odnosno grada."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/04 Amandman LXXVII",
+  "article": "čl. 74",
+  "paragraph": 3,
+  "expect": "Gradsko vijeće",
+  "text": "Gradsko vijeće ne može imati manje od 15 niti više od 31 vijećnika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/04 Amandman LXXVIII",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "expect": "Mandat članova",
+  "text": "Mandat članova općinskog vijeća traje četiri godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/04 Amandman LXXVIII",
+  "article": "čl. 75",
+  "after": 1,
+  "text": "Mandat članova gradskog vijeća utvrđuje se statutom općine i grada na identičan način.",
+  "renumber": "Postojeći stav 2. postaje stav 3."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/04 Amandman LXXIX",
+  "article": "čl. 76",
+  "expect": "Članove općinskog",
+  "paragraphs": [
+   "Općinske vijećnike biraju demokratskim putem birači na neposrednim i tajnim izborima na cijelom području općine na način utvrđen zakonom.",
+   "Osim ako nije drugačije propisano Ustavom FBiH, gradsko vijeće se sastoji od jednakog broja vijećnika iz svake općine, a izborna procedura se utvrđuje statutom općine i grada na identičan način.",
+   "Svaki birač, u skladu sa zakonom, može biti biran za općinskog vijećnika ili za općinskog načelnika."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/04 Amandman LXXX",
+  "article": "čl. 77",
+  "paragraph": 1,
+  "old": "b) bira i smjenjuje općinskog načelnika;",
+  "new": "b) odlučuje o pokretanju postupka opoziva općinskog načelnika;"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/04 Amandman LXXXI",
+  "article": "čl. 80",
+  "paragraph": 3,
+  "expect": "Odredbe o izboru",
+  "text": "Općinskog načelnika biraju demokratskim putem birači na neposrednim i tajnim izborima na cijelom području općine na način utvrđen zakonom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/04 Amandman LXXXI",
+  "article": "čl. 80",
+  "paragraph": 4,
+  "expect": "Mandat općinskog",
+  "text": "Mandat općinskog načelnika traje četiri godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/04 Amandman LXXXI",
+  "article": "čl. 80",
+  "after": 4,
+  "text": "Izborna procedura i dužina trajanja mandata gradonačelnika utvrđuje se zakonom i statutom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/04 Amandman LXXXII",
+  "article": "čl. 81",
+  "after": 1,
+  "text": "Općinski načelnik i predsjedavajući općinskog vijeća u općinama ili općinskim vijećima višenacionalnog sastava ne mogu biti iz istog konstitutivnog naroda, odnosno iz reda ostalih, izuzev u onim općinama u kojima jedan konstitutivni narod čini više od 80% stanovnika prema posljednjem popisu stanovništva Bosne i Hercegovine."
+ }
+]

@@ -318,3 +318,18 @@ parts of 4/16 and 7/16. The archivist's exam decree 3/04 (`https://fmks.gov.ba/k
 
 The law does not say what kind of body the Arhiv Kantona is. The canton's law on ministries and other administrative bodies (5/03 and later) could, and
 is not in the corpus.
+
+## Bosansko-podrinjski kanton: Constitution (MH-2312)
+
+Recipe: `scripts/corpus/zdk_bpk_constitutions.py bpk` (URLs, readings and notes in `zdk_bpk_constitutions_notes.py`). Edits: `scripts/corpus/amendments/`; transcriptions with the
+diacritics restored: `scripts/corpus/transcribed/canton-bosansko-podrinjski-ustav-8-98.txt` and `…-amandmani-na-ustav-5-03.txt`.
+
+| Text | Gazette | Read where |
+|---|---|---|
+| Consolidated text of 30. 6. 1998 (with Amendments I–XVII) | 8/98 (1. 7. 1998) | the canton's site, copy of the Internet Archive |
+| Amendment XVIII | 10/00 | not applied: Amendment XXIII replaced its article |
+| Amendments XIX–XLV | 5/03 (14. 6. 2003, item 158) | the canton's site, copy of the Internet Archive |
+| Amendments XLVI–XLVIII | 8/04 (14. 7. 2004) | **only in English** (Office of the High Representative) |
+
+`www.bpkg.gov.ba` answers programs with a security check, which was not worked around. **Missing:** the Bosnian text of 8/04; the site's yearly volume of 2004 has only its front page and contents (MH-2342).
+Amendment check (2026-12-26): later acts cite '8/98, 10/00, 5/03 i 8/04'; 9/26 has no amendment. **Not checked:** the registers after 2004.

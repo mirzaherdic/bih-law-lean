@@ -215,3 +215,17 @@ This section replaces the 'Not ingested' row of the internal affairs record abov
 Amendments: the texts of the gazette's issues to 28/26 name no other amendment and no new law; 60 of the 697 files are scans without text and were not read.
 Acts of November 2026 still cite '6/99 i 10/03' (12/16 and 17/17 cite '6/01' by mistake). The Government's programmes in 7/21, 2/25 and 7/26 plan a new law
 on archival activity: **check again**.
+
+## Unsko-sanski kanton: Constitution (MH-2311)
+
+Source: the gazette's site, `https://www.sluzbeniglasnikusk.com/files/sl_glasnik_<year>/sl_gl_<n>.pdf`. Recipe: `scripts/corpus/usk_tk_constitutions.py usk`.
+
+| Issue | Content | Result |
+|---|---|---|
+| 1/04 (15. 1. 2004, item 1) | Official consolidated text of 1/95, 2/97, 9/99, 5/00, 3/03, 11/03 (the Assembly's Komisija za Ustavna pitanja, 10. 12. 2003) | **Ingested**, base |
+| 11/04 (20. 8. 2004, items 1307, 1308) | Amendments I to VIII, adopted 29. 7. 2004 | applied |
+| 3/03, 11/03 | Amendments XIV to LI, LII and LIII | read to compare with 1/04 |
+| 1/95 | The Constitution as adopted | **not on the site**: its date was not read |
+
+The PDFs of 2004 have fonts without an encoding: the text comes out with the wrong letters until cp1250 is written into the fonts (the recipe does it).
+Amendment check: acts of 2026 (to 29/26) cite '1/04 - prečišćeni tekst i 11/04'. Some cite '5/04 i 11/04' by mistake: 5/04 is the Assembly's rules of procedure.

@@ -179,3 +179,23 @@ Decrees of the Government of Republika Srpska under the state Zakon o sistemu dr
   54/21 p. 23 in `Documents/Правилник о критеријумима за оцјену економске оправданости оснивања слободне зоне.pdf`; 87/21 pp. 30 and 31, with the form, in another folder, `PublishingImages/Pages/default/Правилник о садржају извјештаја о пословању слободне зоне.pdf`.
   The archive answers 503 or 'Temporarily Offline' at times: repeat the request. No second copy was looked for.
 - **Amendment check**: the act lists of Službeni glasnik Republike Srpske 2021–2026 (gazette_toc.py --gazette rs, 'slobodn… zon' and 'ekonomske opravdanosti' in the title) confirm both numbers and show no act amending or replacing them. Not conclusive: 2021: 3; 2022: 116; 2024: 74, 104.
+
+## Company law (MH-303)
+
+`corpus/rs/zakon-o-privrednim-drustvima`, 127/08 (31. 12. 2008) with seven amending laws, built by `scripts/corpus/company.py --only rs-companies` (`rs_education.build`). Read on 2026-12-15 and 2026-12-26. It replaces the row "Not ingested" of "Company laws (MH-79)" above, which stays as that sweep recorded it.
+
+| Law | Adopted text (narodnaskupstinars.net) | Gazette page |
+|---|---|---|
+| 127/08 | `Zakon_o_privrednim_drustvima_0.zip` (Latin, legacy .doc; its numbers are typed, none lost) | `ZakonPrivrednaDruštva12708.pdf`, YU Cyrillic font |
+| 58/09 | on the law's page, no file | `IzmeneZakonPrivrednaDruštva5809.pdf`, YU Cyrillic font |
+| 100/11 | `zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip` (Cyrillic) | `…10011.pdf`, text layer spaced into syllables |
+| 67/13 | `Zakon_o_izmj_i_dop_Zakona_o_privrednim_drustvima_1.zip` (the number '(2)' of čl. 243a is Word list numbering) | `…6713.pdf` |
+| 100/17 | `Zakon o izmjenama i dopuni Zakona o privrednim drustvima_ci.zip` (Cyrillic) | not found |
+| 82/19 | `Zak o izmj Zak o privrednim drustvima_la.zip` | `Izmjene zakona o privrednim društvima 82 19.pdf` |
+| 17/23 | `Zakon o izmj i dop Zakona o privrednim drustvima_la.zip` | `Zakon o izmjenama zakona o privrednim društvima 17 23 .pdf`; a few Latin letters typed in Cyrillic words |
+| 45/25 | `zakon_o_izmj_i_dop_zakona_o_privrednim_drustvima_ci.zip` (Cyrillic) | not found |
+
+- **100/11**: the list's filter does not find it. The Latin page of the law links the file of 67/13; its Cyrillic page (`/ci/`) links the right one.
+- **Gazette pages**: `vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/` (times out; Wayback Machine, snapshots of January 2026).
+- **Differences**: the adopted texts differ from the gazette in single words, commas and quotation marks (lists `CORRECTIONS_127_08`, `MARKS_127_08`, `GAZETTE_WORDING_…` of the recipe); the text follows the gazette.
+- **Amendment check**: 45/25 čl. 1 lists every earlier amending law applied here (and no Constitutional Court decision). The act lists of all 116 issues of 2025 and 124 issues of 2026 (to 26 December 2026) name no other law amending it (`gazette_toc.py`). They print Constitutional Court decisions without the act's name, so a decision after 45/25 would not show.

@@ -1,0 +1,92 @@
+{
+  "title": "Ustav Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "constitution",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/05/Amandmani-na-Ustav-BPK-Gora%C5%BEde.pdf",
+    "https://web.archive.org/web/20160310012344id_/http://www.ohr.int/ohr-dept/legal/laws-of-bih/pdf/001%20-%20Constitutions/Cantonal%20Constitutions/C-5%20-%20Amendments%20XLVI-XLVIII%20to%20the%20Constitution%20of%20the%20BPK-G%208-04.pdf"
+  ],
+  "fetched_at": "2026-12-26T11:30:25Z",
+  "consolidated": false,
+  "paragraphs_by_position": true,
+  "articles": 74,
+  "notes": [
+    "**Not an official consolidated text as it stands.** The base is the consolidated text of 8/98 (1. 7. 1998), which the Assembly's Komisija za ustavna pitanja established on 30. 6. 1998 (Broj 01-5862-87/98) from the Constitution (3/97 by the gazette's page; the site's copy writes 5/97) and Amendments I-IV (6/97) and V-XVII (6/98). Applied here (scripts/corpus/amend.py): Amendments XIX-XLV, 5/03 (14. 6. 2003, item 158; adopted 10. 6. 2003), and XLVI-XLVIII, 8/04 (14. 7. 2004; adopted 12. 7. 2004). Amendment XVIII, 10/00 (July 2000), set 25 deputies in čl. 21 st. 1; XXIII replaced the whole article, so it is not applied.",
+    "Source of the words: the two files of the canton's site, not the gazette. The site now answers with a security check that a program cannot pass, which was not worked around; the copies are those of the Internet Archive (28. 1. 2023). They write c and d for č, ć and đ, and the text of 8/98 has slips of character recognition ('nacelmk', 'Ijudska'). The letters were restored and the slips corrected in scripts/corpus/transcribed/; every correction is listed in READINGS (scripts/corpus/zdk_bpk_constitutions_notes.py), and the recipe checks that nothing else differs. The gazette's own page was seen only for čl. 1-5 of 8/98 and Amendments XIX-XXI. A finding that turns on a single word here should be checked against the gazette.",
+    "**Amendments XLVI-XLVIII (8/04, adopted 12. 7. 2004) were read only in English**, in the translation of the Office of the High Representative; the yearly volume of 2004 on the canton's site has only the front page and the contents of 8/04. What they delete is deleted: čl. 54 b) (XLVII) and, in čl. 56 st. 1, the words after 'općinskog načelnika' (XLVIII). For each paragraph they add, a mark in brackets keeps the numbering; no norm rests on it. The translation reads. Čl. 53 st. 4: 'Pursuant to the Law referred to in paragraph 3 of this Article, the term of office of the members of the municipal council shall be four years. Municipal councilors shall be democratically elected by voters at direct and secret elections in the whole area of the municipality in manner specified by law. Every voter can be elected a municipal councilor in accordance with the law.' Čl. 56 st. 2: 'Term of office and procedure of election of the Head of Municipality shall be specified by the Law on Direct Election of Heads of Municipality in the Federation of Bosnia and Herzegovina.' St. 3: 'Pursuant to the Law referred to in paragraph 2 of this Article, the term of office of the members of the Head of Municipality shall be four years. Heads of Municipality shall be democratically elected by voters at direct and secret elections in the whole area of the municipality in manner specified by law. Every voter can be elected a Head of Municipality in accordance with the law and Constitution of the Federation of Bosnia and Herzegovina.' St. 5: 'Head of Municipality and the president of a municipal council in municipalities or municipal councils with multiethnic composition shall not be from the same constituent people i.e. from amongst the Others, except in those municipalities where one constituent people comprise more than 80% of the population according to the last population census in Bosnia and Herzegovina.'",
+    "Paragraphs and layout: the paragraphs are the lines of the site's file; čl. 28b st. 3 and 4 run together there without a full stop and are divided as in the translation of the Office of the High Representative. 'Bosansko - podrinjski' is written without spaces. List items printed 'a/' are written 'a)' as in the amendments. The quotation marks of čl. 8 st. 1 are left out. Čl. 35 d) and f), and čl. 23 n), begin with a capital as the amendments write them. The heading 'D. SAVJETI KANTONA', printed under 'Član 49.', is the title of its part.",
+    "**Headings the amendments left behind:** an amendment that replaced an article did not repeat its heading, so čl. 5 to 61 carry those of 8/98. Čl. 1 now holds the words of a preamble (Amendment XIX), so the short names 'Kanton' and 'Federacija' are no longer defined there; čl. 2 defines the second.",
+    "Kept as printed: 'koja su izvršena razgraničenjem' (čl. 2), 'Naziv sjedište' (čl. 6), 'konstitutivni narod' (čl. 4), 'gde', 'delatnosti' (čl. 16 l)), 'sadržajnoj' (čl. 28a), 'će održavati popis' (čl. 33 st. 2, 51 st. 2; čl. 39 has 'odražavati'), 'ne usvojenim' and 'usvojenim / usvaja se prostom većinom glasova' (čl. 28b), 'ako se ne penzionišu' (čl. 45, 57), 'obezbjediti' (čl. 10), 'Zakonodavnu vlasti' (čl. 53), 'kantonalne ili federalna vlast' (čl. 54). Čl. 23 a) and čl. 28 both give the two-thirds majority for the Constitution. Amendment XXVII deleted čl. 28 st. 3 (the right of 15 % of the deputies to ask for a two-thirds majority), so the old st. 4 is st. 3.",
+    "**Provisions beside later amendments:** čl. 41-44 and 48 (cantonal courts, immunity of judges) were not changed, though čl. 45 leaves immunity to the federal law; čl. 52 st. 2 still leaves the election of the mayor's and the chair's procedure to the municipal statute.",
+    "Amendment check (2026-12-26, MH-2312): acts of the canton published since 2010 cite the Constitution as '8/98, 10/00, 5/03 i 8/04'. The issue 9/26, the latest read, has no amendment. Not checked: the registers after 2004, since the site does not answer programs."
+  ],
+  "repealed": {
+    "čl. 30": {
+      "by": "Amandman XXIX, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 30.,31. i 32. se brišu:",
+      "kind": "act"
+    },
+    "čl. 31": {
+      "by": "Amandman XXIX, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 30.,31. i 32. se brišu:",
+      "kind": "act"
+    },
+    "čl. 32": {
+      "by": "Amandman XXIX, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 30.,31. i 32. se brišu:",
+      "kind": "act"
+    },
+    "čl. 46": {
+      "by": "Amandman XXXVII, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 46. i 47. se brišu.",
+      "kind": "act"
+    },
+    "čl. 47": {
+      "by": "Amandman XXXVII, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 46. i 47. se brišu.",
+      "kind": "act"
+    },
+    "čl. 64": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 65": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 66": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 67": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 68": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 69": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 70": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    },
+    "čl. 71": {
+      "by": "Amandman XLV, 5/03 (adopted 10. 6. 2003)",
+      "footnote": "Članovi 64.,65.,66.,67.,68.,69.,70. i 71. se brišu.",
+      "kind": "act"
+    }
+  }
+}

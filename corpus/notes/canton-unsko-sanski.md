@@ -149,3 +149,16 @@ Act: `canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti` (6/99 with 10/03 applie
   the board to the Government: BIH-3096.
 - **Read through a misprint**, said in the norm: čl. 2 st. 3 ('popisi'), 27 ('predsjednika'), 31 st. 4 (the words on other conditions), 36 ('propisuje').
 - **Not in the act**: 10/03 čl. 3 (the programme of the examination is set by the minister) is a provision of the amending law (`meta.json`) and has no norm here.
+
+## Ustav Unsko-sanskog kantona (MH-2311)
+
+Act: `canton-unsko-sanski/ustav-unsko-sanskog-kantona` (official consolidated text 1/04 with Amendments I to VIII of 11/04; 265 norms)
+
+- **Citation**: articles start again in each chapter and, in chapter V, in each power: `čl. V.A.11`, `čl. VI.5`. The gazette also puts the number of the subtitle between them ('V A 2. 11.'); the ids leave it out.
+  Paragraphs print '(1)'; an article without a number is cited whole, with a condition that says which paragraph is meant.
+- **Norms** use the words of the constitutions of the Srednjobosanski and Posavski cantons and of Kanton 10 wherever the texts agree.
+- **Čl. V.A.16 st. (4) and (5)** give the same case two results: the Court finds a vital interest, and the act fails (4) or is adopted (5). Printed so in 3/03 and in 1/04; the norms keep both.
+- **Gaps in the text**: čl. VI.6 has no lead-in to its list; chapter X still names the president of the canton (abolished in 2003) and refers to a čl. V.B.9 that no longer exists. Misprints kept: `meta.json`.
+- **Leads for the candidate search, not findings**: čl. V.A.16 st. (5) against st. (4) and FBiH Constitution čl. IV.A.6.18a (the Tuzlanski text, čl. 26c st. 4, has 'ne radi'); čl. V.C.8 st. (1) and (2) (immunity of judges, no arrest without the court president's
+  approval) beside čl. V.C.14 st. (3) and the Zakon o VSTV čl. 87, as BIH-3265 and 3275; čl. V.A.4 st. (2) (closed lists) beside the Izborni zakon, as BIH-3021 and 3273; čl. V.A.14 (says it is identical to the federal list, but
+  lacks 'organizacija organa javne vlasti' and keeps the last item) beside Amendment CXVI, as BIH-3019; čl. VI.5 st. (1), (4); čl. VIII.1 (who proposes amendments).

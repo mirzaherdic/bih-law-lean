@@ -646,6 +646,10 @@ class UnanchoredTest(unittest.TestCase):
         hits, linter = lint({**arts, "čl. 85": ["prema članu 89. Ustava Bosne i Hercegovine"]}, title="Ustav Republike Srpske",
                             rank="constitution")
         self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
+        # USK Constitution čl. V.A.14 (MH-2311) misprints the qualifier
+        hits, linter = lint({**arts, "čl. 85": ["sadržanoj u članu 89. Ustava Fedracije"]}, title="Ustav Republike Srpske",
+                            rank="constitution")
+        self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
         hits, linter = lint(arts, title="Zakon o radu")  # in a law, "Ustava" is not this act
         self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
 

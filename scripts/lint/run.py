@@ -719,13 +719,14 @@ class Linter:
           (1)") followed by no capitalised word (an act's name) is its own article: no other act in the corpus
           numbers so;
         - ustava: in a constitution's own text, "Ustava" with no qualifier after the chain ("čl. 85. do 89. Ustava
-          o predsjedniku Republike", RS Constitution) is that constitution."""
+          o predsjedniku Republike", RS Constitution) is that constitution; a misprinted "Ustava Fedracije" (Constitution
+          of Unsko-sanski kanton čl. V.A.14, MH-2311) keeps its qualifier."""
         if not all("art" in g for g in ch.subs):
             return None
         rest = lat[ch.end:]
         labels = [x for g in ch.subs for x in g["art"].items]
         if act.meta.get("rank") == "constitution" and norm_title(act.meta["title"]).startswith("ustav"):
-            u = re.match(r"[ \t]*,?[ \t]*Ustava\b(?![ \t\n]+(?:Bosne|BiH|Federacije|FBiH|Republike|RS|Brčko|SFRJ|SRBiH|"
+            u = re.match(r"[ \t]*,?[ \t]*Ustava\b(?![ \t\n]+(?:Bosne|BiH|Fed\w+|FBiH|Republike|RS|Brčko|SFRJ|SRBiH|"
                          r"Socijalističke|entiteta|kantona|Srbije|Hrvatske))", rest)
             if u:
                 return "ustava", ch.end + u.end()

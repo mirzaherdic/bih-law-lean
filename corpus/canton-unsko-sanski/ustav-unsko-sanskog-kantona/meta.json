@@ -1,0 +1,54 @@
+{
+  "title": "Ustav Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "constitution",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_11.pdf"
+  ],
+  "fetched_at": "2026-12-26T11:13:36Z",
+  "consolidated": false,
+  "articles": 101,
+  "notes": [
+    "**Text used**: the official consolidated text ('prečišćeni tekst') in Službeni glasnik 1/04 of 15. 1. 2004, item 1, established on 10. 12. 2003 by the Assembly's Komisija za Ustavna pitanja (Broj: 01-1-164/04) on the ground of a conclusion of the Assembly of 14. and 28. 10. 2003. It covers the Constitution and its decision of proclamation (1/95), Amendments I-X (2/97), XI (9/99), XII and XIII (5/00), XIV-LI (3/03) and LII-LIII (11/03).",
+    "**Amendments applied by this project** (scripts/corpus/amendments/): I-VIII of 11/04 (20. 8. 2004), numbered anew after the consolidated text, adopted 29. 7. 2004 and in force at midnight of that day. They change čl. V.A.11, V.C.10, VI.5, VI.6, VI.11, VI.12 and VI.14 and delete čl. V.C.7; the letters of čl. V.A.11 and VI.6 are moved as they say. 11/04 cites articles with their subtitle ('V A 2. 11.', 'VI 1.5.'); the text numbers them within the chapter and power, so the ids are `čl. V.A.11`, `čl. VI.5`.",
+    "Numbering: articles start again at 1 in each chapter (I to X) and, in chapter V, in each power (A, B, C). Paragraphs print '(1)'; an article or a paragraph that prints no number is cited on the article, with a condition. The list of čl. IV.3 prints '(a)' to '(h)'.",
+    "Layout: the lead-ins 'Premijer Kantona odgovoran je za:' and 'Svaki ministar odgovoran je za:', printed above the headings 'Član 7.' and 'Član 8.' of V.B, are placed under them; 'Član l.' of chapter IV is read as 1. Čl. VI.6 has no lead-in: its list follows the subtitle '2. Općinsko vijeće'. The preamble stands before the title.",
+    "Compared with the amendments of 3/03 and 11/03 (read, not applied): the consolidated text says what they say, except small words: Amendment XLII has 'većinom glasova prisutnih koji glasaju' where čl. V.B.5 prints 'većinom prisutnih koji glasaju'. The texts of 1/95, 2/97, 9/99 and 5/00 were not compared.",
+    "**Čl. V.A.16 st. (5)**, as in Amendment XXXVII of 3/03, says that the act 'se smatra usvojenim' if the Court decides 'da se radi o vitalnom interesu', the same case in which st. (4) has it fail; the parallel rule of the Constitution of Tuzlanski kanton (čl. 26c) says 'da se ne radi'. Kept as printed.",
+    "Kept as printed: 'Bosne Hercegovine' (I.2), 'održava' for 'odražava' (V.A.2), 'presjedavajućeg' (V.A.6), 'potvdi' (V.A.7), 'Fedracije' (V.A.14), 'zakodavne' (V.C.1), 'utvđivanje' (IV.2), 'Na vršenje' for 'Navršenje' (V.C.14, VI.17), 'j)' where f) belongs (VI.13), 'stapanja' (X.12), 'saradnju o ovlaštenim organima' (X.6). The items of čl. V.A.7 speak of 'delegati', čl. V.A.15 of 'zastupljeni'. Chapter X still speaks of the president of the canton, whose office the amendments of 2003 abolished.",
+    "No judgment of the Constitutional Court of FBiH on this Constitution was found in the project's lists of its judgments (MH-1152, MH-1480).",
+    "Amendment check (2026-12-26, MH-2311): the canton's acts of 2026 (to 29/26, the last issue on the site) cite the Constitution as '1/04 - prečišćeni tekst i 11/04'; no later amendment. Some acts cite '5/04 i 11/04': 5/04 is the Assembly's rules of procedure."
+  ],
+  "published": {
+    "issue": "1/95",
+    "date": "1995-05-27",
+    "source": "the day the Constitution came into force (čl. X.14 of the consolidated text); Službeni list 1/95 is not on the gazette's site and its date was not read"
+  },
+  "repealed": {
+    "čl. V.C.7": {
+      "by": "11/04 Amandman II",
+      "footnote": "Član V C 1.7. briše se."
+    }
+  },
+  "validity": {
+    "in_force": {
+      "date": "1995-05-27",
+      "evidence": "text",
+      "article": "čl. X.14",
+      "words": "Ustav Unsko-sanskog kantona stupio je na snagu u ponoć 27. maja 1995. godine"
+    },
+    "applies_from": {
+      "date": "1995-05-27",
+      "evidence": "text",
+      "article": "čl. X.14",
+      "words": "Ustav Unsko-sanskog kantona stupio je na snagu u ponoć 27. maja 1995. godine"
+    },
+    "ends": {
+      "unrepealed": "no repealing act: the canton's acts of 2026, to 29/26, cite the Constitution as '1/04 - prečišćeni tekst i 11/04' (2026-12-26, MH-2311)"
+    },
+    "note": "The dates of the paragraphs the amendments wrote are not listed as groups: the provisions Amendments I-VIII of 11/04 changed (čl. V.A.11, V.C.7, V.C.10, VI.5 st. (2) and (5), VI.6, VI.11 st. (3), VI.12, VI.14 st. (1)) are in force from midnight on 29. 7. 2004 (published 20. 8. 2004). The consolidated text of 1/04 (15. 1. 2004) does not say which provision each of the amendments of 1997 to 2003 wrote.",
+    "issue": "MH-2311"
+  }
+}

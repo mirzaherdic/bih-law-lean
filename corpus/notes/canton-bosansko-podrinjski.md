@@ -270,3 +270,14 @@ Act: `canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji` (11/03, as published;
   Different here: municipal administration services among the creators (čl. 2), the examination (čl. 36), the Ministry that regulates archival tasks (čl. 40, 41).
 - Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
 - **Čl. 42 and 43 st. 2**: in a legal person čl. 43 st. 2 sets the fine of the responsible person, čl. 42 elsewhere (BIH-3097, rejected).
+
+## Ustav Bosansko-podrinjskog kantona Goražde (MH-2312)
+
+Act: `canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde` (252 norms, read whole)
+
+- **No norm on the paragraphs Amendments XLVI–XLVIII added** (čl. 53 st. 4, čl. 56 st. 2, 3, 5): read only in English, translation in `meta.json` notes. Do not base a finding on them before the Bosnian text of 8/04 is read (MH-2342).
+- **The words come from a copy of the canton's site with restored diacritics**, not from the gazette: a finding that turns on one word needs the gazette's page.
+- Paragraphs by position; lists with skipped letters (čl. 23, 54, 56) are norms on the paragraph with '(item x))'.
+- 'Će održavati popis' (čl. 33 st. 2, 51 st. 2) is read as 'odražavati', which čl. 39 st. 3 prints.
+- **Leads for the candidate search** (MH-2343): čl. 48 (immunity of judges) beside čl. 45 st. 2 and 57 st. 7; čl. 38, 41–44 (cantonal courts, number of judges, by a law of the canton); čl. 23 g); čl. 52 st. 2 (election of the mayor by
+  municipal statute); čl. 58 st. 2 (municipal taxes); čl. 2 st. 2 beside čl. 5 st. 1 (five municipalities or three).

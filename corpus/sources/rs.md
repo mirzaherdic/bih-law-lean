@@ -214,6 +214,29 @@ Notes for later sessions:
 - **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
   records of the Register).
 
+## Administrative disputes (MH-2316)
+
+`corpus/rs/zakon-o-upravnim-sporovima`, built by `scripts/corpus/rs_administrative_disputes.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Zakon o upravnim sporovima | 109/05 (8. 12. 2005) | Assembly's adopted text (`zakon_o_upravnim_sporovima_0.zip`); Government's Cyrillic copy `www.vladars.net/pdf/zakon_o_upravnim_sporovima.pdf` (Wayback Machine, 15. 11. 2007) |
+| izmjene i dopune | 63/11 (21. 6. 2011) | printed on the Assembly's law page itself, no file; most letters 'e' are the Cyrillic 'е' |
+
+- The Government's copy is the text as promulgated, not a gazette page. A Latin one is beside it (`…_lat.pdf`), not used.
+- **Amendment check**: act lists 2005 to 124/26 (`gazette_toc.py --match 'UPRAVNIM SPOROVIMA' --match 'UPRAVNOM SPORU'`): no other amending law; 32 issues list no act and were not conclusive (`meta.json`).
+
+## RS Criminal Code, the whole act (MH-2314)
+
+Replaces the excerpt of MH-584 (above: sources of the text, the amending laws and the RS Constitutional Court's decisions). Act lists of
+Službeni glasnik Republike Srpske for 2025 and 2026 read again on 2026-12-26, to issue 124/2026: nothing after 78/26. They do not show
+every act on the code: the Constitutional Court of BiH's overview of its rulings on RS acts
+(`ustavnisud.ba/uploads/documents/opci-akti-institucija-rs-bs_….pdf`) and `ohr.int` are to be read for any RS law.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Krivični zakonik Republike Srpske: the amendments MH-584 did not have | The High Representative's decision 12/23 of 27 April 2023 (čl. 321a): `ohr.int/odluka-kojom-se-donosi-zakon-o-dopuni-krivicnog-zakonika-republike-srpske/` (the fetcher's user agent works, a browser's gets 406; no parallel requests). Constitutional Court of BiH: U-21/23 (`ustavnisud.ba/uploads/odluke/_bs/U-21-23-1401076.pdf`, Službeni glasnik BiH 9/24: čl. 280a repealed), U-7/25 (36/25: the law 19/25 on čl. 278a set aside), U-20/26 (communiqué of the 176th plenary session: čl. 359b not in conformity) | **Ingested whole**, `scripts/corpus/rs_criminal_code.py`: 435 articles, 173 edits; 1,605 norms, written by hand in `scripts/corpus/rs_criminal_code_norms/`. Open: the decision U-20/26 and a publication of čl. 321a in the RS gazette |
+
 ## Family law (MH-2319)
 
 `corpus/rs/porodicni-zakon`, built by `scripts/corpus/rs_family.py`. Read on 2026-12-26.
