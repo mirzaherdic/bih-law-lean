@@ -92,3 +92,15 @@ Act: `canton-srednjobosanski/pravilnik-o-vrednovanju-i-ocjenjivanju-ucenika-u-sr
 - **Class council**: 'odjeljensko vijeće', but 'razredno vijeće' in čl. 11 st. (6), (7) and čl. 28 st. (5); the law uses both words in its čl. 108.
 - Čl. 27 prints '1)' for '(1)': its first paragraph is cited `čl. 27`. Other slips: `meta.json`.
 - Candidates BIH-3098 to BIH-3101 and the pairs dropped: `documentation/leads/mh-2137-sbk-pupil-assessment.md`.
+
+## Rulebook on the assessment of primary school pupils (MH-2144)
+
+Act: `canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli`
+
+- Croatian edition (the law is in the Bosnian one): 'ravnatelj' is 'direktor', 'učiteljsko/nastavničko vijeće' is 'nastavničko vijeće', 'razredno vijeće' is
+  'odjeljensko vijeće', 'razrednik' is the same word. Conventions as for the secondary school rulebook (MH-2137, above); most articles have a twin there.
+- **Citation**: the first paragraph of čl. 7 is printed without a number: `čl. 7`; the added ones are `st. 2`, `st. 3`. The examples for the grades in čl. 12 are
+  `tač. a` to `tač. e`, those of čl. 17 `st. 1 tač. a` to `tač. e`. Dashes have no citation form: the item is named in `action`.
+- **Descriptive grades** (čl. 14 st. 3, from 7/16): only for pupils who started school from 2016/2017; the norms carry this as a condition, the clause itself is in `meta.json`.
+- **'uzorno' is 'primjerno'** also in the primary school law: its Croatian edition prints 'uzorno' in čl. 49 and 52 (11/01, page 473).
+- Candidates BIH-3102 to BIH-3108 and the pairs dropped: `documentation/leads/mh-2144-sbk-primary-pupil-assessment.md`.

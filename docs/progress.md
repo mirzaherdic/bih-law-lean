@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2144 · Srednjobosanski kanton rulebook on the assessment of primary school pupils (5/10 with 7/16 and 7/20) ingested, 38 articles, 158 norms; compared with the primary school law: 7 candidates (BIH-3102 to 3108); filed MH-2147, MH-2148.
 - 2026-12-26 · MH-2133 · Archive laws of Bosansko-podrinjski, Unsko-sanski and Zeničko-dobojski kanton: 476 norms; BIH-3096 candidate, BIH-3097 rejected (settled); follow-ups MH-2138, MH-2139
 - 2026-12-26 · MH-1749 · Rules of procedure of the Constitutional Court of FBiH: BIH-2307 to 2310 proved once, cross-check filed; BIH-2306 proved for the period to 1. 11. 2023 only, no cross-check before 37/24 and 98/25 are read; BIH-2311 rejected (not_genuine)
 - 2026-12-26 · MH-2113 · Archive laws of Zapadnohercegovački kanton (14/26, 54 articles), Posavski kanton (9/22, 48) and Kanton 10 (10/26, 52) ingested; the last two were not known before. 14/26 makes the archive an independent administrative organisation (lead, as BIH-1889).

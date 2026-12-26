@@ -1,0 +1,267 @@
+{
+ "issue": "MH-2144",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: rulebook on the assessment of primary school pupils (5/10, 7/16, 7/20) within itself, against the primary school law čl. 43 to 49, 73, 82 to 84 and the state framework law 18/03",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli",
+   "fingerprint": "f33308203e1d3904888e372f85c38307ecad87e3b8ff8f4d7faca2386b306e8d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-osnovnoj-skoli",
+   "fingerprint": "a325667bf93f0476ffecdfcf19a10bb8124dabb15ba8b7ea6794bd151b46eb36",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "rulebook čl. 1–38 (all)"
+    ],
+    "note": "Every article read and compared within the act.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-3102",
+     "BIH-3103",
+     "BIH-3104",
+     "BIH-3105",
+     "BIH-3106",
+     "BIH-3107"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–3, 13–67, 73, 82–85, 90, 91"
+    ],
+    "note": "Read against the rulebook, with 18/03 čl. 34, 47. The rest of the law: mh-852.json.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "findings": [
+     "BIH-3102",
+     "BIH-3103",
+     "BIH-3104",
+     "BIH-3105",
+     "BIH-3106"
+    ],
+    "related": [
+     "BIH-1658"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 14 st. 3",
+     "čl. 19 st. 1",
+     "čl. 25 st. 1"
+    ],
+    "note": "No two provisions of the rulebook map one category to different values. The leads of the triage were read by hand; čl. 23 st. 3 is under gap.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 21 st. 2",
+     "čl. 23 st. 3",
+     "čl. 26 st. 1",
+     "čl. 33 st. 2"
+    ],
+    "note": "Halves of a lesson, items without a citation of their own, a percentage, a mean: not taken by run.py. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 5 st. 5",
+     "čl. 24",
+     "čl. 26 st. 5",
+     "čl. 29 st. 3"
+    ],
+    "note": "Single limits: no second provision sorts cases by the same measure.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–38 (all)"
+    ],
+    "note": "Conditions read: each can be met.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–38 (all)"
+    ],
+    "note": "Duties with time limits and counts read: each can be met alone. The pair čl. 10 st. 1 and 23 st. 1 is BIH-3107, under semantic.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–38 (all)"
+    ],
+    "note": "No term defined twice, no circle.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 23 st. 3"
+    ],
+    "note": "Numbers of checks only for 35, 70, 105 and more than 105 lessons a year; found by reading.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "findings": [
+     "BIH-3108"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 13",
+     "čl. 14",
+     "čl. 28",
+     "čl. 33"
+    ],
+    "note": "Read: čl. 13 st. 2 covers what the curricula leave out; grades I and II, the later grades and an absent teacher have an outcome.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 14 st. 3",
+     "čl. 37",
+     "čl. 38"
+    ],
+    "note": "One version in force; 7/16 applies to pupils who started from 2016/2017. No later amendment found to 15/26.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "7/16 čl. 2",
+     "7/20 čl. 2"
+    ],
+    "note": "In force on adoption, before publication, against the canton's Constitution čl. 34: the closing articles are not in corpus.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ],
+    "issue": "MH-2148"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No shares or quotas of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2144-sbk-primary-pupil-assessment.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli"
+    ]
+   }
+  ]
+ }
+}

@@ -223,3 +223,17 @@ Recipe: `scripts/corpus/sbk_pupil_assessment.py`. Read on 2026-12-26.
   The Ministry's page and the collective agreement in 8/26 cite the rulebook as '4/13' alone.
 - **The primary school counterpart** (the rulebook on assessing primary school pupils, 5/10 with 7/16 and 7/20) is not in `corpus/`. One Bosnian
   text cites '17/16' for 7/16.
+
+### SBK: rulebook on assessing primary school pupils (MH-2144)
+
+Recipe: `scripts/corpus/sbk_primary_pupil_assessment.py` (addresses and full checksums there). Read on 2026-12-26.
+
+| Source | Where | What it is |
+|---|---|---|
+| 5/10 | the Ministry's page 'Osnovno obrazovanje', `mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-pra%C4%87enju-napredovanja-…-u-osnovnoj-%C5%A1koli.pdf` | Word-made PDF, Croatian text (SHA-256 `f99b1dd8…7ab72a3d`). **The base text in `corpus/`; not a gazette page** |
+| 7/16, item 399 (27. 6. 2016) | the issue on the Government's site, PDF page 77 (Croatian text) | New čl. 14 st. (3). The Ministry's copy ('Pravilnik-o-dopunama-…', `0fe44c8c…4b6d7975`) has the same text |
+| 7/20, item 569 (3. 7. 2020) | the issue on the Government's site, PDF page 133 (Croatian text) | New čl. 7 st. (2) and (3) |
+
+- **Not found**: a gazette page of 5/10 (the site starts in 2013), so the day of publication and a Bosnian text of the base are unknown.
+- **Amendments**: only these two in the posted issues of 2013 to 15/26. The Croatian text of the collective agreement for secondary education in 8/26 cites '5/10, 7/16 i 7/20'.
+- '17/16' in the Bosnian text of 7/20 is a slip for 7/16: 2016 had 14 issues.

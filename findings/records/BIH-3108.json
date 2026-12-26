@@ -1,0 +1,51 @@
+{
+  "id": "BIH-3108",
+  "title": "How often a primary school subject without prescribed written checks may be checked in a half-year in Srednjobosanski kanton: numbers only for subjects with 35, 70, 105 or more than 105 lessons a year (rulebook on the assessment of primary school pupils 5/10, 7/16, 7/20, čl. 23 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju napredovanja, provjeravanju i ocjenjivanju učenika u osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/10, 7/16, 7/20",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-pra%C4%87enju-napredovanja-provjeravanju-i-ocjenjivanju-u%C4%8Denika-u-osnovnoj-%C5%A1koli.pdf",
+      "article": "čl. 23 st. 3",
+      "quote": "Ako nastavnim planom i programom nisu propisani pisani oblici provjeravanja, usvojenost nastavnih sadržaja i razvijenost vještina i sposobnosti može se u jednom polugodištu provjeravati ovisno o godišnjem broju sati nastavnoga predmeta, i to:"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju napredovanja, provjeravanju i ocjenjivanju učenika u osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/10, 7/16, 7/20",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-pra%C4%87enju-napredovanja-provjeravanju-i-ocjenjivanju-u%C4%8Denika-u-osnovnoj-%C5%A1koli.pdf",
+      "article": "čl. 21 st. 2",
+      "quote": "najmanje jednom ocjenom iz nastavnog predmeta koji je u satnici jedan ili jedan i pol sat tjedno"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "article": "čl. 20 st. 3",
+      "quote": "Nastava u završnom razredu škole iz prethodnoga stava ovoga člana traje 35 radnih sedmica, s tim da se nastavni programski sadržaji planiraju i realiziraju u okviru 33 nastavne sedmice."
+    }
+  ],
+  "defect": {
+    "domain": "how often in one half-year a subject for which the curriculum prescribes no written forms of checking may be checked, by its number of lessons a year",
+    "domain_norm": 1,
+    "situation": "a subject with two lessons a week in the final grade: 33 teaching weeks (law čl. 20 st. 3), 66 lessons a year; also a subject with one and a half lessons a week, which čl. 21 st. 2 knows, 52 or 53 lessons in 35 weeks",
+    "searched": [
+      "rulebook čl. 1 to 38 (all), especially čl. 10, 13, 21, 22, 23, 24, 26, 27",
+      "Zakon o osnovnoj školi čl. 15, 16, 20 to 25, 43 to 49 (čl. 6 to 12 and 92 to 99 are missing from the source)",
+      "Okvirni zakon o osnovnom i srednjem obrazovanju čl. 34, 47"
+    ],
+    "not_discretion": "The provision ties the number to the lessons a year and lists the cases with 'i to'; it leaves the teacher or the school no choice of the number and has no rule for the numbers between. Čl. 10 and 21 set minimum numbers, not how often checking is allowed; čl. 13 st. 2 leaves the forms, elements and criteria to the teacher, not the number."
+  },
+  "explanation": "Found in MH-2144 (documentation/leads/mh-2144-sbk-primary-pupil-assessment.md). The same rule as BIH-3101 (MH-2137) in the canton's rulebook for secondary schools. The numbers are those of one, two and three lessons a week in 35 teaching weeks (law čl. 20 st. 2). In the final grade the content is taught in 33 weeks, so one, two and three lessons a week are 33, 66 and 99 lessons, and no item covers them. Doubts: (1) the numbers may be meant as one, two and three lessons a week; then the final grade is covered by analogy, and only the one and a half lessons of čl. 21 st. 2 are left. (2) The norm is a permission: outside the list the number may be free, or no such checking allowed. The text does not choose. (3) For younger pupils st. 4 allows more often, with no number. (4) The curricula (čl. 13 st. 1) are not in corpus and may set the number. Text: the rulebook in the Croatian edition of the Ministry's copy of 5/10 (no gazette page of 5/10 could be read), with 7/16 and 7/20 applied from the gazette by the project; the law in the Bosnian edition of 11/01 with 17/04 applied by the project, not an official consolidated text. Čl. 6–12 and 92–99 of the law are missing from the source, so a rule there is not excluded.",
+  "found_in": "MH-2144",
+  "found_at": "2026-12-26"
+}

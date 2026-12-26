@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3106",
+  "title": "Who decides whether parents' objections to a primary school teacher's work are justified in Srednjobosanski kanton: the school's governing board (Zakon o osnovnoj školi čl. 73) vs the teachers' or class council by a majority of votes (rulebook on the assessment of primary school pupils 5/10, 7/16, 7/20, čl. 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "article": "čl. 73",
+      "quote": "odlučuje o prigovoru roditelja, odnosno staratelja učenika na rad nastavnika, stručnih saradnika i saradnika"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju napredovanja, provjeravanju i ocjenjivanju učenika u osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/10, 7/16, 7/20",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-pra%C4%87enju-napredovanja-provjeravanju-i-ocjenjivanju-u%C4%8Denika-u-osnovnoj-%C5%A1koli.pdf",
+      "article": "čl. 6 st. 3",
+      "quote": "Ako učiteljsko/nastavničko odnosno razredno vijeće nakon rasprave većinom glasova zaključi da su roditeljski prigovori na rad i ponašanje određenog učitelja odnosno nastavnika opravdani, ravnatelj škole obvezan je prema tome učitelju odnosno nastavniku poduzeti mjere i postupke u okviru svoje ovlasti, sukladno zakonskim propisima."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju napredovanja, provjeravanju i ocjenjivanju učenika u osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/10, 7/16, 7/20",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Pravilnik-o-pra%C4%87enju-napredovanja-provjeravanju-i-ocjenjivanju-u%C4%8Denika-u-osnovnoj-%C5%A1koli.pdf",
+      "article": "čl. 6 st. 2",
+      "quote": "razrednik mora zatražiti da se takvi prigovori uvrste u dnevni red učiteljskoga/nastavničkoga odnosno razrednoga vijeća"
+    }
+  ],
+  "explanation": "Found in MH-2144 (documentation/leads/mh-2144-sbk-primary-pupil-assessment.md). Addressees: the bodies of the school that deal with parents' objections to a teacher's work. The law lists deciding on them among the tasks of the governing board. The rulebook sends them to the teachers' or class council, which concludes by vote whether they are justified, and binds the director to act on that conclusion; it does not mention the board. Witness: most parents of a class object that a teacher grades unfairly; the council finds the objection justified. If the council's conclusion settles the objection, the board does not decide; if the board decides, the director is not bound by the council's vote. Same shape as BIH-1658 (certified: a teacher's objection to the grade for his or her own work, same čl. 73). Priority: the law is above the rulebook; that does not settle a subordinate illegality. Doubts: (1) both may act: the council gives a professional view and the director uses the director's own powers, while the board still decides on the objection. The rulebook says 'zaključi', not 'odluči', and names no finality. This is the main doubt; on that reading nothing collides. (2) The board may decide only on an objection addressed to it, and the rulebook speaks of objections raised at a parents' meeting. (3) The power of čl. 43 st. 4 is about pupils' assessment and does not reach the bodies of the school. Text: the rulebook in the Croatian edition of the Ministry's copy of 5/10 (no gazette page of 5/10 could be read), with 7/16 and 7/20 applied from the gazette by the project; the law in the Bosnian edition of 11/01 with 17/04 applied by the project, not an official consolidated text. Čl. 6–12 and 92–99 of the law are missing from the source, so a rule there is not excluded.",
+  "found_in": "MH-2144",
+  "found_at": "2026-12-26"
+}
