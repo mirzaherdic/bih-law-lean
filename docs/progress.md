@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2389 · Cross-check: BIH-3122, BIH-3123 and BIH-3124 (citizenship law of Republika Srpska against the state law) certified; the second formalizations prove the conflicts on the same conditions.
 - 2026-12-26 · MH-2388 · Cross-check: BIH-3119, 3120 and 3121 certified (RS citizenship law čl. 12 and 13 against the state citizenship law čl. 10 and 13: spouses of citizens of the Federation, returned emigrants and their spouses)
 - 2026-12-26 · MH-2390 · Cross-check: BIH-3125 and BIH-3127 certified; BIH-3126 stays a candidate (RS citizenship law čl. 29 st. 3 may end the clash)
 - 2026-12-26 · MH-2360 · Public assembly and defamation laws of RS and Brčko and Brčko's law on entity citizenship searched; 15 candidates (BIH-3796 to BIH-3810), none in the defamation laws.
