@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2113 · Archive laws of Zapadnohercegovački kanton (14/26, 54 articles), Posavski kanton (9/22, 48) and Kanton 10 (10/26, 52) ingested; the last two were not known before. 14/26 makes the archive an independent administrative organisation (lead, as BIH-1889).
 - 2026-12-26 · MH-1748 · Cross-check of BIH-1946 (Obrazac 2 or 2B for persons born in RS, FBiH registers of citizens): second formalization proves the conflict; certified
 - 2026-12-26 · MH-1747 · Cross-check: BIH-1936, BIH-1937 and BIH-1939 (FBiH citizenship rulebook 85/16 against the citizenship and registers laws) certified; the second modules prove the same conflicts with the same conditions.
 - 2026-12-26 · MH-1746 · Cross-check of BIH-1941 (citizenship rulebook čl. 15 vs registers law čl. 6 st. 2), BIH-1943 (end of citizenship entered on finality vs on service) and BIH-1945 (certificate of residence in Brčko from a resident of the Federation): all three certified

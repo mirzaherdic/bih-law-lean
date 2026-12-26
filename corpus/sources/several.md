@@ -347,8 +347,17 @@ Federation's site, the cantons' pages on the Federal Ministry of Culture and Spo
 | Zeničko-dobojski | Zakon o arhivskoj građi 4/06 | `zdk/1.pdf`, scan | **Ingested** (MH-2111), transcribed; amendment checks in each canton's own file |
 | Tuzlanski | Zakon o arhivskoj djelatnosti 15/00, 2/02, 13/11, 11/21 | The Assembly's issues (skupstinatk.gov.ba) | **Ingested** in MH-2112 (`canton-tuzlanski.md`) |
 | Hercegovačko-neretvanski | Zakon o arhivskoj građi 7/04 (not 6/04) | `hnk/2.pdf`, scan | **Ingested** in MH-2112, transcribed (`canton-hercegovacko-neretvanski.md`) |
-| Zapadnohercegovački | Zakon o arhivskoj djelatnosti 14/26 | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1031_zakon-o-arhivskoj-djelatnosti-14-26.pdf`: HTTP 503 at every try | Named, not read; MH-2113. `zhk/1` to `10.pdf` hold no archive law |
-| Posavski | None found | `pk/1` to `10.pdf`: none. `pk/5.pdf`, Zakon o organizaciji i djelokrugu tijela uprave 4/08, čl. 20: a Županijski arhiv as an independent administrative organisation, its work done by a service of the Government until it is formed | Not found; the gazette's own archive was not searched (MH-2113) |
-| Kanton 10 | None found | `k10/1` to `10.pdf`: none (`9.pdf` is a scan, not read). `10.pdf` (2/96): a Županijski arhiv among the administrative bodies, čl. 21. vladahbz.com has only a draft law of 2026 | Not found; the gazette's own archive was not searched (MH-2113) |
+| Zapadnohercegovački | Zakon o arhivskoj djelatnosti 14/26 (10. 6. 2026) | `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-arh-dj.-14-26.pdf` (list: `/Zakoni.aspx`), gazette pp. 852–861 as vector outlines, `56d90a30…`. The copy on uip-zzh.com: HTTP 503, 'Radovi na serveru', also on 2026-12-26 | **Ingested**, transcribed (MH-2113). Ended Zakon o arhivskoj građi 18/99, 9/06 |
+| Posavski | Zakon o arhivskoj građi 9/22 (21. 6. 2022) | '2022/Narodne novine ŽP br. 9_ .pdf' in the Government's Proton Drive share, `6f9bbf4d…`. The Ministry's old folder has none (`pk/1` to `10.pdf`); `pk/5.pdf`, Zakon o organizaciji i djelokrugu tijela uprave 4/08, čl. 20: a Županijski arhiv as an independent administrative organisation, its work done by a service of the Government until it is formed | **Ingested** (MH-2113) |
+| Kanton 10 | Zakon o arhivskoj građi 10/26 (18. 8. 2026) | `https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/166706` (Cantonal Court in Livno), page images, `e408fce8…`; read beside the Government's draft of May 2026, `https://www.vladahbz.com/sadrzaj/slike/objave/2026/05/N-A-C-R-T-Zakona-o-arhivskoj-gradi-Hercegbosanske-zupanije.docx`, `207b6640…`. The Ministry's old folder has none; `k10/10.pdf` (2/96): a Županijski arhiv among the administrative bodies, čl. 21 | **Ingested**, transcribed (MH-2113) |
 
 Where a canton has no archive of its own, decree 22/03 čl. 2 st. 3 makes the Archive of the Federation competent for its administration until one is founded.
+
+**The last three cantons (MH-2113, 2026-12-26).** Recipe: `scripts/corpus/archival_acts_cantons.py`. What pointed to the two unknown laws was the free lists of issues at paragraf.ba, used for the
+number only; the texts come from the official files above.
+
+- **The date in the search snippet of 14/26** ('a primjenjivati će se od 1. lipnja 2026') is not the archive law's: it is čl. 37 of the police pay law, which ends on the same page 852. The archive law names no day of application.
+- **The law of 1999** is Zakon o arhivskoj građi, Narodne novine ŽZH 18/99, amended 9/06. Not ingested: ended, but čl. 52 of 14/26 keeps it for proceedings begun before. Both issues are open to guests in the gazette's archive (`corpus/SOURCES.md`). Acts under it
+  that čl. 48 keeps for now: 15/00, 8/01 (three decrees), 2/07, 2/09, 17/25.
+- **Not found**: an earlier archive law of Posavski kanton or Kanton 10. Neither law names one; the older issues of the two gazettes were not searched for it.
+- **Not checked**: the gazettes of ŽZH and Kanton 10 after these issues (for subscribers), and ŽP after 15/26.

@@ -31,6 +31,20 @@ does choose a form: its archive is a 'javna ustanova koju osniva Kanton' (50/16 
 Leads for the norm extraction and candidate search: SBK čl. 42 fines the responsible person of a holder 800 to 2.000 KM and čl. 43 st. 2 the
 responsible person in a legal person 100 to 1.000 KM for the same offences; čl. 42 t. 3 cites a point čl. 12 does not have; čl. 9 lacks a 'nije'.
 
+## Zapadnohercegovački, Posavski kanton and Kanton 10 (MH-2113)
+
+Read whole. FBiH 35/05 čl. 47: cantonal organs of administration are ministries and administrations ('kantonalne uprave', st. 1); cantonal administrative organisations are institutes, directorates and agencies (st. 2), which may be independent (st. 3).
+
+| Law | Form of the archive | Against čl. 47 |
+|---|---|---|
+| ŽZH 14/26 | čl. 34 st. 2: 'Arhiv kao samostalna upravna organizacija, koju osniva Županija' | An independent administrative organisation that is no institute, directorate or agency by name: the same question as BIH-1889. A lead, not searched |
+| Posavski 9/22 | None. čl. 32 lists its tasks, čl. 47 names a 'ravnatelj' | Nothing in this law. The canton's Zakon o organizaciji i djelokrugu tijela uprave 4/08 čl. 20 (not in `corpus/`) makes it an independent administrative organisation |
+| Kanton 10 10/26 | čl. 35 st. 1: the Arhiv begins work 'kao županijska uprava' | A 'kantonalna uprava' is a form st. 1 names: no conflict on this reading |
+
+Other leads for the norm extraction and candidate search. ŽZH: čl. 2 b) defines an archive as a legal person, though čl. 34 makes the Arhiv an administrative organisation; čl. 24 st. 6 and čl. 33 let the Arhiv allow material abroad;
+čl. 22 st. 6 opens the material 'iz stavka (1)', though the periods are in st. 2, 4 and 5; čl. 45 st. 1 d) fines export without approval under čl. 33 st. 2 only. Posavski and Kanton 10: the responsible person is fined 800 to 2.000 KM
+(čl. 44; čl. 48) and the responsible person in a legal person 100 to 1.000 KM (čl. 45 st. 2; čl. 49 st. 2) for the same acts, as in Srednja Bosna (čl. 42, 43).
+
 ## Three more cantons (MH-2111)
 
 Read whole, compared with FBiH 35/05 čl. 47 st. 2 ('Kantonalne upravne organizacije su: kantonalni zavodi, kantonalne direkcije i kantonalne agencije'):
