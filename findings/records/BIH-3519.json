@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3519",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2344",
+  "found_at": "2026-12-26",
+  "title": "RS: party wrongly told that it may appeal a ruling that cannot be appealed: the time for the claim runs from the ruling rejecting the appeal (Закон о општем управном поступку čl. 198 st. 7) vs from delivery of the administrative act (Zakon o upravnim sporovima čl. 15 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 198 st. 7",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "овај рок јој тече од дана достављања решења којим јој је жалба одбачена, ако странка није већ пре тога покренула управни спор"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+      "quote": "Nadležni sud će u svakom stadijumu postupka rješenjem odbaciti tužbu ako utvrdi: … da je tužba neblagovremena, prijevremena ili podnesena od neovlašćenog lica;"
+    }
+  ],
+  "explanation": "Who: a party that relied on a wrong instruction on remedies, and the district court that receives its claim. Witness: a ruling against which no appeal lies is delivered on 1 March with the instruction that an appeal lies; the party appeals and so misses the 30 days; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May, and no dispute was started before. Under čl. 198 st. 7 the time runs from 20 April and the claim is in time; under čl. 15 st. 2 it ran from 1 March, and čl. 22 st. 1 orders the court to reject a late claim. The disputes law has no exception for a wrong instruction (čl. 16 st. 2 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 198 st. 7 is the special rule (one kind of party) and earlier (13/02; none of 87/07, 50/10 and 66/18 changes čl. 198), čl. 15 the general and later one (109/05, in force on the eighth day after 8. 12. 2005; 63/11 left it alone): the principles point opposite ways. Doubts: (1) čl. 198 st. 7 can be read as only completing čl. 15 for a misled party, and čl. 198 st. 4 says that a wrong instruction may not harm it; čl. 15 and 22 make no reservation for another law, though čl. 5 and 17 do; (2) čl. 48 calls in the RS civil procedure law only for questions the disputes law does not regulate; that law is not in the corpus, so restoration of the period was not read. The same pair in the FBiH: BIH-1853, certified. Record: documentation/leads/mh-2344-administrative-disputes.md."
+}

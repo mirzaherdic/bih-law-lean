@@ -9,7 +9,7 @@ Acts: `rs/zakon-o-upravnim-sporovima`
 - **Norms**: all 70 articles, in `scripts/corpus/entity_administrative_disputes_norms.txt` (with the Brčko law). Paragraphs have no numbers and are cited by position. Addressees as in the
   FBiH law (`corpus/notes/fbih.md`), with `district court (okružni sud)` and `Supreme Court of Republika Srpska (…)`. A second time limit after a repeated request is `further_deadline_days`. The items '1.' of čl. 65 st. 1 are further norms on the paragraph.
 - **References that do not fit**, kept as printed: čl. 56, 60, 61, 62 and 65 st. 1 (list in `meta.json`); from čl. 55 on most point one or more articles too low.
-- **Leads for the candidate search, read but not searched or decided**:
+- **Leads for the candidate search** (decided in MH-2344, `documentation/leads/mh-2344-administrative-disputes.md`):
   - fines: čl. 65 st. 1 item 1 fines a missing decision under čl. 14 st. 2; item 4 speaks of files the *court* does not send;
   - postponement: before 63/11 a claimant who had asked the authority could not ask the court (čl. 14 st. 4); now both roads are open, and the court's postponement lasts at most 60 days while the
     authority's lasts until the final decision (st. 2);

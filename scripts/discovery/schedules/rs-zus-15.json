@@ -1,0 +1,142 @@
+{
+  "act_dir": "rs/zakon-o-upravnim-sporovima",
+  "act": "Zakon o upravnim sporovima",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+  "version": "109/05 with 63/11 applied",
+  "id": "rs-zus-15",
+  "module": "RsZus15",
+  "title": "RS Zakon o upravnim sporovima čl. 15 st. 2–3: the time limit for the claim that starts an administrative dispute",
+  "situation": {
+    "name": "Claim",
+    "doc": "A claim against an administrative act, by who lodges it (a party; the competent attorney) and by whether the act was delivered to the one who lodges it."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "claimant",
+      "kind": "enum",
+      "type": "Claimant",
+      "name": "podnosilac tužbe",
+      "values": [
+        {
+          "ctor": "party",
+          "label": "stranci koja podnosi tužbu",
+          "evidence": {
+            "article": "čl. 15 st. 2",
+            "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+          }
+        },
+        {
+          "ctor": "publicDefender",
+          "label": "nadležnog pravobranioca",
+          "evidence": {
+            "article": "čl. 15 st. 3",
+            "quote": "Rok iz stava 2. ovog člana odnosi se i na nadležnog pravobranioca, kada je ovlašćen za podnošenje tužbe, ako mu je upravni akt dostavljen"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 15 st. 3",
+        "quote": "Rok iz stava 2. ovog člana odnosi se i na nadležnog pravobranioca, kada je ovlašćen za podnošenje tužbe, ako mu je upravni akt dostavljen"
+      }
+    },
+    {
+      "field": "delivered",
+      "kind": "bool",
+      "name": "upravni akt je dostavljen podnosiocu tužbe",
+      "evidence": {
+        "article": "čl. 15 st. 3",
+        "quote": "Rok iz stava 2. ovog člana odnosi se i na nadležnog pravobranioca, kada je ovlašćen za podnošenje tužbe, ako mu je upravni akt dostavljen"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Limit",
+    "doc": "the time limit for the claim",
+    "values": [
+      {
+        "ctor": "thirtyDays",
+        "label": "30 dana",
+        "spellings": [
+          "30 dana",
+          "Rok iz stava 2. ovog člana"
+        ]
+      },
+      {
+        "ctor": "sixtyDays",
+        "label": "60 dana"
+      }
+    ]
+  },
+  "no_domain_why": "the act does not say what limit runs for a party to whom the act was not delivered (it can ask for delivery under the Zakon o upravnom postupku), so a domain of both claimants and both states of delivery would assume what is in question; read by hand (documentation/leads/mh-2344-administrative-disputes.md)",
+  "rules": [
+    {
+      "cite": "čl. 15 st. 2",
+      "norm": "rs/zakon-o-upravnim-sporovima#cl-15-2",
+      "given": [
+        [
+          "claimant",
+          "party",
+          "stranci koja podnosi tužbu"
+        ],
+        [
+          "delivered",
+          true,
+          "od dana dostavljanja upravnog akta stranci"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "cite": "čl. 15 st. 3 clause 1",
+      "norm": "rs/zakon-o-upravnim-sporovima#cl-15-3",
+      "given": [
+        [
+          "claimant",
+          "publicDefender",
+          "nadležnog pravobranioca"
+        ],
+        [
+          "delivered",
+          true,
+          "ako mu je upravni akt dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Rok iz stava 2. ovog člana odnosi se i na nadležnog pravobranioca, kada je ovlašćen za podnošenje tužbe, ako mu je upravni akt dostavljen"
+    },
+    {
+      "cite": "čl. 15 st. 3 clause 2",
+      "norm": "rs/zakon-o-upravnim-sporovima#cl-15-3.2",
+      "given": [
+        [
+          "claimant",
+          "publicDefender",
+          "tužbu može podnijeti"
+        ],
+        [
+          "delivered",
+          false,
+          "ako mu akt nije dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "sixtyDays",
+      "evidence": "ako mu akt nije dostavljen, tužbu može podnijeti u roku od 60 dana od dana dostave upravnog akta stranci o čijem je pravu ili obavezi odlučeno."
+    }
+  ],
+  "readings": [
+    "The 60 days of the attorney run from delivery to the party the act concerns; the two limits are compared as limits, whatever day starts them.",
+    "One claim has one time limit, so the two values exclude each other (Outcomes.exact).",
+    "Claims for silence (čl. 17) have no delivered act and are outside the situation."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

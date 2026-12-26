@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3523",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2344",
+  "found_at": "2026-12-26",
+  "title": "Brčko: refusal of conditional release by the Commission: neither appeal nor administrative dispute (Zakon o izvršenju krivičnih sankcija čl. 46 st. 1) vs an appeal is allowed against every first-instance decision for which the law excludes the dispute (Zakon o upravnom postupku čl. 209 st. 2, čl. 11 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 31/11",
+      "article": "čl. 46 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20BiH/000%2031-11%20Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Protiv odluke Komisije iz člana 43 ovog zakona ne može se izjaviti žalba, niti pokrenuti upravni spor."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 209 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Žalba je dozvoljena protiv svake prvostepene odluke kada je zakonom isključena mogućnost upravnog spora."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 11 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način obezbijedi zaštita prava i zakonitosti."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 2 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim zakonom, urediti drugačije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+    }
+  ],
+  "explanation": "Who: a prisoner whose conditional release the Commission refuses. The sanctions law excludes both the appeal and the administrative dispute (čl. 46 st. 1, 31/11). The procedure law allows an appeal against every first-instance decision where a law excludes the dispute (čl. 209 st. 2), and čl. 11 st. 1, one of its principles, lets a law exclude the appeal only if rights are protected in another way; the sanctions law names none (čl. 46 st. 2 only lets the prisoner ask again after a year). Unlike the FBiH law on which BIH-1859 was rejected (čl. 11 st. 2: no appeal without a second-instance body unless a law provides one), the Brčko law has one general appeal body, the Appeals Commission (čl. 11 st. 1, 210 st. 1). Doubts: (1) the main one: the sanctions law is the special and later law, so it prevails unless čl. 2 (a special law may not be contrary to the principles of this law) protects the principles against later laws of the same rank; if it does not, the pair is settled; (2) whether conditional release is an administrative matter (čl. 1a) and the Commission, appointed by the Mayor (čl. 40), a body whose decisions the Appeals Commission hears (čl. 210 st. 1); (3) 'Komisije iz člana 43' is read as the Commission of čl. 40. Related: BIH-0010, BIH-1859. Record: documentation/leads/mh-2344-administrative-disputes.md."
+}

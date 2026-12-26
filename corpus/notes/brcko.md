@@ -99,7 +99,7 @@ Acts: `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine`
 - **Norms**: all 52 articles, in `scripts/corpus/entity_administrative_disputes_norms.txt` (with the RS law). Addressees as in the FBiH law (`corpus/notes/fbih.md`), with `Basic Court of the Brčko District (Osnovni sud)`,
   `Appellate Court of the Brčko District (Apelacioni sud)`, `mayor (gradonačelnik)`. Items printed '1.' (čl. 9, 10, 23, 49) are further norms on the paragraph.
 - **References that do not fit**, kept as printed: čl. 27 st. 2 ('stavu 2 ovog člana'; the reasons are in st. 1), čl. 45 st. 3 ('člana 40 stav 1'; one paragraph), čl. 46 st. 3 ('zahtjevu iz člana 42').
-- **Leads for the candidate search, read but not searched or decided**:
+- **Leads for the candidate search** (decided in MH-2344, `documentation/leads/mh-2344-administrative-disputes.md`):
   - čl. 3 speaks of final decisions of the Appellate Court and čl. 32 sends legal remedies to the Zakon o parničnom postupku, while an appeal is expressly given only in čl. 46;
   - čl. 48 st. 3 fines the responsible person 500 to 2,000 KM for not executing a decision, čl. 49 st. 2 the same range for a misdemeanour with the same act; fines against the Zakon o prekršajima čl. 12;
   - čl. 24 (may annul an act whose lawfulness cannot be assessed) and čl. 30 st. 3 (must annul a null act);

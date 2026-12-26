@@ -4427,6 +4427,48 @@
       "known": []
     },
     {
+      "id": "brcko-zus-17",
+      "title": "Brčko Zakon o upravnim sporovima čl. 17 st. 2–3: the time limit for the claim that starts an administrative dispute",
+      "module": "BihLaw.Discovery.BrckoZus17",
+      "rules": 3,
+      "features": [
+        {
+          "field": "claimant",
+          "kind": "enum",
+          "values": [
+            "party",
+            "ombudsman"
+          ],
+          "article": "čl. 17 st. 3"
+        },
+        {
+          "field": "delivered",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 17 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-igre-odobrenje",
       "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
       "module": "BihLaw.Discovery.FbihIgreOdobrenje",
@@ -29319,6 +29361,48 @@
           "kind": "text",
           "overlaps": "none",
           "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zus-15",
+      "title": "RS Zakon o upravnim sporovima čl. 15 st. 2–3: the time limit for the claim that starts an administrative dispute",
+      "module": "BihLaw.Discovery.RsZus15",
+      "rules": 3,
+      "features": [
+        {
+          "field": "claimant",
+          "kind": "enum",
+          "values": [
+            "party",
+            "publicDefender"
+          ],
+          "article": "čl. 15 st. 3"
+        },
+        {
+          "field": "delivered",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 15 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
           "gap_points": [],
           "unreachable": [],
           "collisions": []

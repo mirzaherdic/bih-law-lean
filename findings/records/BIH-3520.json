@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3520",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2344",
+  "found_at": "2026-12-26",
+  "title": "Brčko: party wrongly told that it may appeal a ruling that cannot be appealed: the time for the claim runs from the ruling rejecting the appeal (Zakon o upravnom postupku čl. 195 st. 7) vs from delivery of the administrative act (Zakon o upravnim sporovima čl. 17 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 195 st. 7",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "ovaj rok joj teče od dana dostavljanja rješenja kojim joj je žalba odbačena, ako stranka nije već prije toga pokrenula upravni spor"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 17 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 23 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Sud će rješenjem odbaciti tužbu ako utvrdi: … da je tužba podnesena neblagovremeno ili prijevremeno, odnosno da je podnesena od neovlaštenog lica;"
+    }
+  ],
+  "explanation": "Who: a party that relied on a wrong instruction on remedies, and the Basic Court that receives its claim. Witness: a ruling against which no appeal lies is delivered on 1 March with the instruction that an appeal lies; the party appeals and so misses the 30 days; the ruling rejecting the appeal is delivered on 20 April; the claim against the first ruling is lodged on 5 May, and no dispute was started before. Under čl. 195 st. 7 the time runs from 20 April and the claim is in time; under čl. 17 st. 2 it ran from 1 March, and čl. 23 st. 1 orders the court to reject a late claim. The disputes law has no exception for a wrong instruction (čl. 18 st. 3 covers only a claim handed to the wrong body). Priority: same order and rank; čl. 195 st. 7 is the special rule and, if its text is that of 3/00 (in force 5. 9. 2000, čl. 287), the earlier one; čl. 17 is general and later (4/00, applied from 1. 4. 2001, čl. 52): the principles point opposite ways. Doubts: (1) dates: the corpus text of the procedure law is a consolidation; it carries no amendment marks on čl. 195 st. 7, but the original 3/00 and each amending law were not read for it. If a later law rewrote st. 7, that rule is special and later and the pair is settled; (2) st. 7 can be read as only completing čl. 17, and čl. 195 st. 4 says that a wrong instruction may not harm the party; (3) čl. 32 of the disputes law calls in the civil procedure law only for questions it does not regulate. The same pair in the FBiH: BIH-1853, certified. Record: documentation/leads/mh-2344-administrative-disputes.md."
+}

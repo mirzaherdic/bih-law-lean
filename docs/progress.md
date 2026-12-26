@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2344 · RS (109/05, 63/11) and Brčko (4/00, 1/01) laws on administrative disputes searched: 5 candidates (BIH-3519 to 3523), 2 schedules (rs-zus-15, brcko-zus-17), record mh-2344.json
 - 2026-12-26 · MH-2343 · Constitutions of Zeničko-dobojski and Bosansko-podrinjski kanton searched: 17 candidates (BIH-3502 to 3518), 7 and 10, most twins of findings on parallel constitutions; certify batches MH-2426 to MH-2428. Four BPK paragraphs read only in English stay unsearched (MH-2342)
 - 2026-12-26 · MH-2334 · BIH-3302 to 3309 proved once against čl. 19 of the FBiH ZKP: candidates for head of the police (Kanton 10, Posavina, USK, KS) and for entry into the police (Kanton 10, BPK, KS, ŽZH) barred because of an indictment or started proceedings; reading of MH-2333, other readings proved as controls; two cross-checks filed
 - 2026-12-26 · MH-2338 · Constitutions of Unsko-sanski and Tuzlanski kanton searched: 14 candidates (BIH-3461 to 3474), 9 in USK and 5 in TK, most twins of findings on parallel constitutions; certify batch MH-2422

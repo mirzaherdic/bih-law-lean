@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3521",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2344",
+  "found_at": "2026-12-26",
+  "title": "RS: district court for a dispute over a ruling made by an organizational unit of a republic body: the court at the seat of the unit (Zakon o upravnim sporovima čl. 5) vs the court at the seat of the first-instance administrative body (Zakon o sudovima čl. 31 st. 1 tač. g)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+      "quote": "Upravne sporove rješava okružni sud i to prema sjedištu prvostepenog organa, odnosno njegove organizacione jedinice, ukoliko posebnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sudovima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 44/15, 100/17",
+      "article": "čl. 31 st. 1 tač. g",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_sudovima_0.zip",
+      "quote": "da odlučuje u svim upravnim sporovima i to prema sjedištu prvostepenog upravnog organa"
+    }
+  ],
+  "explanation": "Who: a party that sues over a matter decided in the first instance by a regional unit of a republic body, and the two district courts. Witness: the body has its seat in Banja Luka and its unit in Trebinje made the first-instance ruling. Čl. 5 of the disputes law gives the dispute to the district court at the seat of the unit (Trebinje); čl. 31 st. 1 tač. g of the courts law gives 'all' administrative disputes to the district court at the seat of the first-instance administrative body (Banja Luka) and does not name units. One court is competent for one dispute. Priority: same order and rank; the courts law is later (37/12; 44/15 and 100/17 left tač. g alone) and general, the rule of čl. 5 on units earlier (109/05) and the narrower one: the principles point opposite ways. Doubts: (1) 'prvostepeni upravni organ' can be read to mean the unit where a law makes the unit itself the first-instance body (as the land survey law čl. 11 st. 3 does with 'područna jedinica Uprave'); then the two agree, so the witness needs a unit that decides in the name of the body; (2) čl. 5 gives way where a 'posebni zakon' provides otherwise: if the courts law is such a law, the pair is settled for the courts law; it regulates the courts in general and is hardly special to čl. 5; (3) whether the earlier courts law 111/04 had the same words was not read. Record: documentation/leads/mh-2344-administrative-disputes.md."
+}

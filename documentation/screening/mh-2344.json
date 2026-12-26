@@ -1,0 +1,273 @@
+{
+ "issue": "MH-2344",
+ "kind": "sweep",
+ "title": "RS and Brčko laws on administrative disputes, each within itself and against the procedure, misdemeanour and courts laws of its legal order",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-upravnim-sporovima",
+   "fingerprint": "0023c87457a0604d47272f138e95d7611e0184a51e3d0e8a8987b4493df165a1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "b7b4173e16aec6b043a910d8bceb93eea80726a9ca06503e6d68a31aa0ccb7b9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Each law read whole within itself (ZUS = Zakon o upravnim sporovima); pairs and the leads of MH-2316 dropped with reasons in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZUS čl. 5, 15 st. 2, 22 st. 1",
+     "RS Zakon o opštem upravnom postupku čl. 198 st. 7",
+     "RS Zakon o sudovima čl. 31 st. 1 tač. g"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima"
+    ],
+    "note": "Against the RS procedure and courts laws.",
+    "findings": [
+     "BIH-3519",
+     "BIH-3521"
+    ],
+    "related": [
+     "BIH-3155"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "BD ZUS čl. 4, 6, 17 st. 2, 23 st. 1",
+     "BD Zakon o upravnom postupku čl. 2, 11 st. 1, 195 st. 7, 209",
+     "BD Zakon o izvršenju krivičnih sankcija čl. 46 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Against the Brčko procedure law and a law that excludes the dispute.",
+    "findings": [
+     "BIH-3520",
+     "BIH-3522",
+     "BIH-3523"
+    ],
+    "related": [
+     "BIH-0010"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "both laws against the procedure, misdemeanour and courts laws and the laws that open or exclude a dispute, beyond the pairs above"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The articles that meet the two laws were read, not those acts whole; the RS civil procedure law is not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 15 st. 2–3",
+     "BD ZUS čl. 17 st. 2–3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zus-15.json",
+     "scripts/discovery/schedules/brcko-zus-17.json",
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Time limit by claimant and delivery: no collision, every rule reachable; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zus-15 brcko-zus-17"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS ZUS čl. 1–14, 16–69",
+     "BD ZUS čl. 1–16, 18–52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No further list of cases with one outcome each."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "triage.py: three single conditions in the RS law (čl. 24, 29, 31), none in the Brčko law; none with another to compare on a grid.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; RS čl. 65 st. 1 item 4 and the wrong references have one evident reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Two definitions in each law, none twice; the one circle is BD čl. 6 st. 2 naming its own short form, which is harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-upravnim-sporovima corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Express domain of čl. 1 of each law; civil procedure is called in for the rest (RS čl. 47, 48; BD čl. 32). Whether a ruling of the Mayor or the Government is left without a dispute is BIH-3522.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "One version of each law; RS čl. 67–69 and BD čl. 51–52 are transitional and leave no pending case without a rule. The order of enactment is named in each finding.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS ZUS čl. 1–69 (all)",
+     "BD ZUS čl. 1–52 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2344-administrative-disputes.md"
+    ],
+    "acts": [
+     "rs/zakon-o-upravnim-sporovima",
+     "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

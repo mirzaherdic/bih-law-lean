@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3522",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-2344",
+  "found_at": "2026-12-26",
+  "title": "Brčko: administrative dispute against a first-instance ruling of the Mayor or the Government: open at once (Zakon o upravnom postupku čl. 209 st. 1 and 3) vs only against acts of the bodies of čl. 4, which names neither (Zakon o upravnim sporovima čl. 4, 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 209 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Ako protiv prvostepenog rješenja iz člana 208 ovog zakona nije dozvoljena žalba, neposredno se može pokrenuti upravni spor."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 209 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "i gradonačelnika donesenih u prvom stepenu ne može se izjaviti žalba."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 6 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Upravni spor može se voditi samo protiv upravnog akta."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 6 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Upravni akt, u smislu ovog zakona, jeste akt kojim organ iz člana 4 ovog Zakona, rješava"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 4 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Pod organom, u smislu ovog zakona, podrazumijevaju se Odjeli, pravna i druga lica koja imaju javna ovlaštenja iz člana 1 ovog Zakona."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 23 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Sud će rješenjem odbaciti tužbu ako utvrdi: … da akt koji se tužbom osporava nije upravni akt;"
+    }
+  ],
+  "explanation": "Who: a party about whose right the Mayor rules in the first instance, and the Basic Court. Witness: the Mayor rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 209 st. 3) and opens an administrative dispute at once (st. 1). The disputes law allows a dispute only against an 'upravni akt' (čl. 6 st. 1), an act of a body of čl. 4 (čl. 6 st. 2); čl. 4 names the departments and the persons with public powers of čl. 1 (enterprises, institutions and other legal persons), not the Mayor or the Government, and the court must reject a claim against an act that is no 'upravni akt' (čl. 23 st. 1). Priority: same order and rank; čl. 209 st. 1 is the special rule for rulings without an appeal, and earlier (3/00), čl. 4 and 6 the general and later ones (4/00, applied from 1. 4. 2001). Doubts: (1) the main one: whether čl. 4 is a closed list. The pilot decision on BIH-0010 read it so and called the result a gap in protection; the later decision on the FBiH law (BIH-1854, rejected) read the same kind of list by function. For the open reading here: 'druga lica koja imaju javna ovlaštenja'; čl. 9 st. 1 (third item) excludes only what the Assembly decides directly on statutory powers, which would be needless if only departments counted; čl. 19 has the Appeals Commission as a body whose acts are disputed, though čl. 4 does not name it. Unlike the FBiH čl. 11 st. 2, čl. 9 st. 2 here does not extend to the third item. If čl. 4 is open, nothing collides. (2) The Government stands in čl. 209 st. 3 by a later amendment (marked in the consolidation), so for it the dates are open: a later st. 3 may make the procedure law the later rule and settle the pair. (3) The Assembly is left out: čl. 9 st. 1 of the disputes law is later and narrower for it. Related: BIH-0010, BIH-1854. Record: documentation/leads/mh-2344-administrative-disputes.md."
+}

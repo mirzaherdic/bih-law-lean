@@ -1,0 +1,142 @@
+{
+  "act_dir": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine",
+  "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+  "version": "4/00 with 1/01 applied",
+  "id": "brcko-zus-17",
+  "module": "BrckoZus17",
+  "title": "Brčko Zakon o upravnim sporovima čl. 17 st. 2–3: the time limit for the claim that starts an administrative dispute",
+  "situation": {
+    "name": "Claim",
+    "doc": "A claim against an administrative act, by who lodges it (a party; the ombudsman) and by whether the act was delivered to the one who lodges it."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "claimant",
+      "kind": "enum",
+      "type": "Claimant",
+      "name": "podnosilac tužbe",
+      "values": [
+        {
+          "ctor": "party",
+          "label": "stranci koja podnosi tužbu",
+          "evidence": {
+            "article": "čl. 17 st. 2",
+            "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+          }
+        },
+        {
+          "ctor": "ombudsman",
+          "label": "Ombudsmena Bosne i Hercegovine",
+          "evidence": {
+            "article": "čl. 17 st. 3",
+            "quote": "Rok iz stava 2 ovog člana važi i za Ombudsmena Bosne i Hercegovine kada je ovlašten za podnošenje tužbe, ako mu je upravni akt dostavljen"
+          }
+        }
+      ],
+      "evidence": {
+        "article": "čl. 17 st. 3",
+        "quote": "Rok iz stava 2 ovog člana važi i za Ombudsmena Bosne i Hercegovine kada je ovlašten za podnošenje tužbe, ako mu je upravni akt dostavljen"
+      }
+    },
+    {
+      "field": "delivered",
+      "kind": "bool",
+      "name": "upravni akt je dostavljen podnosiocu tužbe",
+      "evidence": {
+        "article": "čl. 17 st. 3",
+        "quote": "Rok iz stava 2 ovog člana važi i za Ombudsmena Bosne i Hercegovine kada je ovlašten za podnošenje tužbe, ako mu je upravni akt dostavljen"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Limit",
+    "doc": "the time limit for the claim",
+    "values": [
+      {
+        "ctor": "thirtyDays",
+        "label": "30 dana",
+        "spellings": [
+          "30 dana",
+          "Rok iz stava 2 ovog člana"
+        ]
+      },
+      {
+        "ctor": "sixtyDays",
+        "label": "60 dana"
+      }
+    ]
+  },
+  "no_domain_why": "the act does not say what limit runs for a party to whom the act was not delivered (it can ask for delivery under the Zakon o upravnom postupku), so a domain of both claimants and both states of delivery would assume what is in question; read by hand (documentation/leads/mh-2344-administrative-disputes.md)",
+  "rules": [
+    {
+      "cite": "čl. 17 st. 2",
+      "norm": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine#cl-17-2",
+      "given": [
+        [
+          "claimant",
+          "party",
+          "stranci koja podnosi tužbu"
+        ],
+        [
+          "delivered",
+          true,
+          "od dana dostavljanja upravnog akta stranci"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "cite": "čl. 17 st. 3 clause 1",
+      "norm": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine#cl-17-3",
+      "given": [
+        [
+          "claimant",
+          "ombudsman",
+          "Ombudsmena Bosne i Hercegovine"
+        ],
+        [
+          "delivered",
+          true,
+          "ako mu je upravni akt dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "thirtyDays",
+      "evidence": "Rok iz stava 2 ovog člana važi i za Ombudsmena Bosne i Hercegovine kada je ovlašten za podnošenje tužbe, ako mu je upravni akt dostavljen"
+    },
+    {
+      "cite": "čl. 17 st. 3 clause 2",
+      "norm": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine#cl-17-3.2",
+      "given": [
+        [
+          "claimant",
+          "ombudsman",
+          "tužbu može podnijeti"
+        ],
+        [
+          "delivered",
+          false,
+          "ako mu akt nije dostavljen"
+        ]
+      ],
+      "when": [],
+      "out": "sixtyDays",
+      "evidence": "ako mu akt nije dostavljen, tužbu može podnijeti u roku od 60 dana od dana dostave upravnog akta stranci kojoj je tim upravnim aktom povrijeđeno ljudsko dostojanstvo, prava i slobode zajamčene Ustavom BiH."
+    }
+  ],
+  "readings": [
+    "The 60 days of the ombudsman run from delivery to the party the act concerns; the two limits are compared as limits, whatever day starts them.",
+    "One claim has one time limit, so the two values exclude each other (Outcomes.exact).",
+    "Claims for silence (čl. 19) have no delivered act and are outside the situation."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}
