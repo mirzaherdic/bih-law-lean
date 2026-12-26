@@ -3,7 +3,7 @@
   "title": "Criminal investigation of a judge or prosecutor of the Brčko District for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no criminal liability for acts in office (Statut Brčko distrikta čl. 74)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act done in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office (čl. 87 st. 1), and says that immunity does not prevent or delay an investigation in criminal or civil proceedings (st. 2). The Statute excludes criminal and civil liability for acts done in office, not only for opinions. Čl. 1 st. 4 of the Statute makes the laws of BiH directly applicable in the District: it names the norm to apply and does not remove the collision. Possible override: čl. 93 of the state law ends provisions of laws in force in the Federation, Republika Srpska and Brčko that do not agree with it. It names laws, not constitutions, so on its words it does not reach this provision. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom', which may be read as leaving a wider immunity elsewhere untouched; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act 'in the performance' of the office, which empties the wider immunity. Here (2) weighs more: the Statute speaks of liability, not of prosecution, so an investigation that ends without charges would honour both. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts (its meta.json).",
   "found_in": "MH-1437",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2375",
+    "theorem": "BihLaw.Findings.Bih2375.not_genuine"
+  },
+  "rejected_reason": "Nothing collides, proved in Lean (MH-1784): BihLaw.Findings.Bih2375.not_genuine. Čl. 87 st. 2 of the state law allows an investigation; čl. 74 of the Statute excludes criminal and civil liability ('ne mogu biti krivično ni građanskopravno odgovorni') and, unlike the Constitutions of the Federation (čl. IV.C.5 st. 2, BIH-2373) and of Zapadnohercegovački kanton (čl. 55 st. 2, BIH-2374), does not speak of prosecution. An investigation holds nobody liable, so one that ends without a judgment against the judge honours both; the state provision allows no judgment. Only if 'odgovorni' shielded from every proceeding would the two collide (collision_if_no_proceedings), which the words do not say. That the Statute's immunity from liability is wider than čl. 87 st. 1 is no collision by itself: čl. 87 orders no conviction."
 }

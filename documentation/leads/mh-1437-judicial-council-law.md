@@ -35,7 +35,7 @@ Act, read whole: Zakon o Visokom sudskom i tužilačkom vijeću BiH (`corpus/sta
 | BIH-2376 | competence | Evaluation of judges in the Federation: at least once a year, by the court president (Zakon o sudovima u FBiH čl. 41 st. 1, 2) vs by the procedure the High Judicial and Prosecutorial Council lays down (Zakon o VSTV čl. 17 tač. 22) |
 
 Certify issues: MH-1783 (BIH-2361 to 2368) and MH-1784 (BIH-2369, 2372 to 2375). BIH-2370, 2371 and 2376 are of kind `competence`, which has no proof
-predicate; they stay candidates.
+predicate; they stay candidates. MH-1784 proved BIH-2369, 2372, 2373 and 2374 once and rejected BIH-2375 (an investigation is no liability).
 
 ## Inside the law
 
