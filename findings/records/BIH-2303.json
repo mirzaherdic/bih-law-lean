@@ -33,8 +33,12 @@
       "quote": "Djelovodnik predmeta i akata popunjava se na način objašnjen u uputi datoj u sastavu njegovog obrasca."
     }
   ],
-  "explanation": "Who: the authorised registry employee who enters a further act on a case already in the journal. Witness: a second letter of another body on the same case, with its own number and date in the heading. Čl. 36 st. 7 has only columns 3 (sub-number), 4 (date of receipt) and 5 (sender) filled in; st. 8 sends to the instructions of form 5, whose item 6 has the number and date of the received act entered in column 6. The form gives every sub-number its own row in columns 3 to 6, which shows that column 6 is meant for later acts too. Doubt: st. 7 can be read as the special rule for later acts, which would leave column 6 to the first act. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
+  "explanation": "Who: the authorised registry employee who enters a further act on a case already in the journal. Witness: a second letter of another body on the same case, with its own number and date in the heading. Čl. 36 st. 7 has only columns 3 (sub-number), 4 (date of receipt) and 5 (sender) filled in; st. 8 sends to the instructions of form 5, whose item 6 has the number and date of the received act entered in column 6. The form gives every sub-number its own row in columns 3 to 6, which shows that column 6 is meant for later acts too. Doubt: st. 7 can be read as the special rule for later acts, which would leave column 6 to the first act. Proved in MH-1745, with this doubt left open. The page was read again on a rendering (source PDF page 43): columns 3 to 6 are divided into a row for each sub-number, columns 1, 2 and 7 to 11 are not, and sub-numbers belong only to later acts. As written neither provision is narrower: the paragraph also covers later acts without a number, instruction 6 also first acts. If the number condition is left out, the paragraph is the special rule and prevails (settled_if_number_is_left_out); if what the form's rows say of later acts is taken by itself, the form is (settled_if_rows_are_a_rule). St. 8 sends to the instructions without an exception for st. 7 and does not say which prevails. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1739",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2303",
+    "theorem": "BihLaw.Findings.Bih2303.conflict"
+  }
 }

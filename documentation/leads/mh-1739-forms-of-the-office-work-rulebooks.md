@@ -56,3 +56,11 @@ and the A-5 of Z form 16 supports the reading that Z čl. 98 st. 1 e) meant form
 - **Z forms 3 and 4 "na prvoj stranici urudžbenog zapisnika"**: another name for the journal (djelovodnik), no other book.
 - **F form 5 has the unresolved case of the previous year in "prijenos", Z form 3 has not** (its instruction 1 is silent, but the field is
   printed): silence, no opposite rule.
+
+## Certification (MH-1745)
+
+- **A format mark is a rule of its own**: the annex is part of each rulebook, and the mark alone gives a size to the forms no item names (F 2, Z 16). BIH-2300, 2301
+  and 2302 are proved once.
+- **"Samo kolone 3, 4, 5" is not clearly the special rule for later acts**: the forms divide columns 3 to 6, and no others, into rows for the sub-numbers.
+  BIH-2303 and 2304 are proved once; the readings that would settle them are proved beside the conflict, and the doubt stays in the findings.
+- **BIH-2305 is left a candidate** (at most five formalizations per issue) and has its own certify issue.

@@ -42,8 +42,12 @@
       "quote": "nalaze se u prilogu ovog pravilnika i čine njegov sastavni dio"
     }
   ],
-  "explanation": "Who: whoever prints the form on which a body of čl. 1 keeps the Book of the use of the facsimile. The article gives form 13 the size A-4, the form itself is marked A-3, and čl. 92 st. 3 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Of the 18 forms this is the only one whose mark names another size than čl. 92 st. 1. Doubt: the mark may be a slip, copied from form 14, the register of made facsimiles, which is A-3 in both places (čl. 61 st. 4, čl. 92 st. 1 tač. b). Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
+  "explanation": "Who: whoever prints the form on which a body of čl. 1 keeps the Book of the use of the facsimile. The article gives form 13 the size A-4, the form itself is marked A-3, and čl. 92 st. 3 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Of the 18 forms this is the only one whose mark names another size than čl. 92 st. 1. Doubt: the mark may be a slip, copied from form 14, the register of made facsimiles, which is A-3 in both places (čl. 61 st. 4, čl. 92 st. 1 tač. b). Proved in MH-1745. The mark is a rule and no caption: the annex is part of the rulebook, and for form 2, which the article does not name, only the mark gives a size. It means the size of the form and not a sheet folded into two A-4 pages, since the other vertical A-4 forms (7, 8, 9, 10, 16) are marked A-4. The item is read form by form: it names form 13 by its number, as the mark does. Read as one rule for its whole list it would be the general rule and the mark the special one (settled_if_item_is_one_rule); that reading is not taken. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1739",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2300",
+    "theorem": "BihLaw.Findings.Bih2300.conflict"
+  }
 }

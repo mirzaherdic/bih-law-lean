@@ -1,0 +1,91 @@
+import BihLaw.Defeasible
+
+/-!
+# BIH-2304: act received later on a case already in the journal in Zapadnohercegovački kanton: only columns 3, 4 and 5 (Pravilnik o uredskom poslovanju čl. 13 st. 7) vs its number and date in column 6 (Obrazac broj 3, instruction 6)
+
+Proved in MH-1745. Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj (Narodne novine Županije Zapadnohercegovačke 1/21).
+
+* čl. 13 st. 7: 'Sva naknadno primljena pismena koji se odnose na iste predmete zavode se na taj način što se popunjavaju samo kolone 3, 4, 5, u okviru
+  istog osnovnog broja, i to redom kojim su pismena primljena.'
+* Obrazac broj 3, instruction 6: 'U kolonu broj 6 upisuje se broj i nadnevak iz zaglavlja primljenog akta, ako taj broj postoji.'
+* Čl. 13 st. 11: 'Djelovodnik predmeta i akata vodi se na obrascu broj 3.' The form is a part of the rulebook (čl. 100).
+
+**The form gives column 6 to later acts too** (gazette page 36, read on a rendering): under one case the columns 3, 4, 5 and 6 are
+divided into rows, one for each sub-number, while the columns 1, 2 and 7 to 11 have one undivided cell. A sub-number belongs only to an act received later
+(čl. 13 st. 5, instruction 3). So instruction 6 cannot be read as speaking of the first act alone, and columns 5 and 6 stand under one heading, the sender of the submission.
+
+**The doubt: is the paragraph the special rule for later acts?** It names them and says 'samo'. But neither provision is narrower as written: the paragraph
+also covers later acts without a number, the instruction also first acts (`conflict`). The order turns on how the instruction is divided, and the
+two divisions point opposite ways: leave the number condition out and the paragraph is narrower and prevails (`settled_if_number_is_left_out`); take what the
+form's rows say of later acts by itself and the instruction is narrower and prevails (`settled_if_rows_are_a_rule`). No clause
+orders the two; the act has no paragraph like čl. 36 st. 8 of the federal rulebook.
+-/
+
+namespace BihLaw.Findings.Bih2304
+
+open BihLaw
+
+/-- A received act being entered in the journal of cases and acts. -/
+structure Entry where
+  /-- it was received later and belongs to a case already in the journal -/
+  later : Bool
+  /-- its heading has a number (with its date) -/
+  hasNumber : Bool
+  deriving DecidableEq, Repr
+
+/-- The columns of the journal filled in for this act, by number. -/
+abbrev Filled := Nat → Prop
+
+def src (article : String) : Source :=
+  { jurisdiction := .canton "Zapadnohercegovački", rank := .bylaw,
+    act := "Pravilnik o sadržaju i načinu obavljanja uredskog poslovanja u Županiji Zapadnohercegovačkoj",
+    gazette := "Narodne novine Županije Zapadnohercegovačke 1/21", article }
+
+/-- čl. 13 st. 7: only columns 3, 4 and 5 are filled in for an act received later on the same case. -/
+def onlyThree : Norm Entry Filled :=
+  { source := src "čl. 13 st. 7"
+    scope := fun s => s.later = true
+    deontic := .duty fun _ c => ∀ k, c k ↔ k = 3 ∨ k = 4 ∨ k = 5 }
+
+/-- Obrazac broj 3, instruction 6: the number and date from the heading of the received act are entered in column 6, 'ako taj broj postoji'. -/
+def columnSix : Norm Entry Filled :=
+  { source := src "Obrazac broj 3"
+    scope := fun s => s.hasNumber = true
+    deontic := .duty fun _ c => c 6 }
+
+/-- Witness: a second letter of another body on a case already in the journal, with its own number and date. The paragraph leaves column 6 empty, the
+instruction fills it. The conditions cross: a later act without a number falls only under the paragraph, a first act with one only under the instruction. -/
+theorem conflict : GenuineConflict onlyThree columnSix :=
+  ⟨⟨true, true⟩, ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl,
+      fun _ h => absurd ((h.1 6).1 h.2) (by decide)⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := ⟨true, false⟩) rfl (fun h => Bool.noConfusion h))
+      (not_moreSpecific_of (t := ⟨false, true⟩) rfl (fun h => Bool.noConfusion h))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
+
+/-! ## Controls: the readings that would settle it, and the cases without a collision -/
+
+/-- Instruction 6 taken as a rule for every received act, its number condition left out. -/
+def columnSixForAll : Norm Entry Filled :=
+  { columnSix with scope := fun _ => True }
+
+theorem settled_if_number_is_left_out : Settled onlyThree columnSixForAll :=
+  settled_specialis_within_act rfl rfl rfl
+    ⟨fun _ _ => trivial, ⟨false, true⟩, trivial, fun h => Bool.noConfusion h⟩
+    (fun _ h => h) (fun _ h => h) (fun _ h => h)
+
+/-- What the form says of the rows for sub-numbers alone: a later act with a number has it in column 6. -/
+def columnSixInRows : Norm Entry Filled :=
+  { columnSix with scope := fun s => s.later = true ∧ s.hasNumber = true }
+
+theorem settled_if_rows_are_a_rule : Settled columnSixInRows onlyThree :=
+  settled_specialis_within_act rfl rfl rfl
+    ⟨fun _ h => h.1, ⟨true, false⟩, rfl, fun h => Bool.noConfusion h.2⟩
+    (fun _ h => h) (fun _ h => h) (fun _ h => h)
+
+/-- Only a later act with a number in its heading is caught between the two. -/
+theorem collision_only_for_later_acts_with_number (s : Entry) (h : Collide onlyThree columnSix s) :
+    s.later = true ∧ s.hasNumber = true :=
+  ⟨h.1.1, h.2.1.1⟩
+
+end BihLaw.Findings.Bih2304

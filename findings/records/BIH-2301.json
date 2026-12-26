@@ -42,8 +42,12 @@
       "quote": "nalaze se u prilogu ovog pravilnika i čine njegov sastavni dio"
     }
   ],
-  "explanation": "Who: the cantonal ministry that keeps the register of made facsimiles on form 14 (čl. 68 st. 4), or whoever prints it for the ministry. The article gives the form the size A-4, the form itself is marked A-3, and čl. 99 st. 1 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Related: BIH-1923, where the FBiH rulebook prescribes a horizontal A-3 book for this register; the mark on the cantonal form agrees with it, the cantonal article does not. Doubt: the mark or the article may be a slip. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
+  "explanation": "Who: the cantonal ministry that keeps the register of made facsimiles on form 14 (čl. 68 st. 4), or whoever prints it for the ministry. The article gives the form the size A-4, the form itself is marked A-3, and čl. 99 st. 1 allows no departure from the prescribed size. Both texts are one act: the annex with the forms is part of the rulebook, of the same rank and date, and neither is special to the other (each speaks of this one form). Related: BIH-1923, where the FBiH rulebook prescribes a horizontal A-3 book for this register; the mark on the cantonal form agrees with it, the cantonal article does not. Doubt: the mark or the article may be a slip. Proved in MH-1745. The mark is a rule and no caption: the annex is part of the rulebook, and for form 16, which the article does not name, only the mark gives a size. It means the size of the form and not a sheet folded into two A-4 pages, since the other vertical A-4 forms (5, 6, 9, 13) are marked A-4. The item is read form by form: it names form 14 by its number, as the mark does. Read as one rule for its whole list it would be the general rule and the mark the special one (settled_if_item_is_one_rule); that reading is not taken. Record: documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md.",
   "status": "candidate",
   "found_in": "MH-1739",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2301",
+    "theorem": "BihLaw.Findings.Bih2301.conflict"
+  }
 }
