@@ -3315,7 +3315,9 @@ import BihLaw.Findings.Bih3131CrossCheck
 import BihLaw.Findings.Bih3132
 import BihLaw.Findings.Bih3132CrossCheck
 import BihLaw.Findings.Bih3133
+import BihLaw.Findings.Bih3133CrossCheck
 import BihLaw.Findings.Bih3134
+import BihLaw.Findings.Bih3134CrossCheck
 import BihLaw.Findings.Bih3135
 import BihLaw.Findings.Bih3135CrossCheck
 import BihLaw.Findings.Bih3136
