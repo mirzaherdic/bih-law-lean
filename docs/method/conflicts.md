@@ -175,6 +175,7 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **A special offence and the graver paragraphs of the general article** (MH-1612, MH-1621, MH-1623): where every case of the special offence is a case of st. 1 of the general article, and the graver
   paragraph grades 'krivično djelo iz stava 1', the special offence displaces the whole article: reject with `Settled` (BIH-2244, 2256, 2261), and prove the graver paragraph alone as the reading not
   taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.
+  The same where the graver paragraph grades that offence by a kind of object it names ('mjenice, čeka', čl. 373 st. 2 against čl. 256; MH-1997, BIH-2250).
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
 - **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,

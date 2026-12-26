@@ -50,7 +50,8 @@ for that amount displaces the lower ones of its article, and what is left are th
 - **BIH-2247** proved. Čl. 252 is not special for legal persons: čl. 297 needs an aim of unlawful gain, čl. 252 does not.
 - **BIH-2248** proved, with a label false as to maker and place, so that the sense of 'porijeklo' does not matter. Main doubt: čl. 264 may protect the owner of the sign and čl. 265 the buyers (two offences).
 - **BIH-2249** rejected: 'krivično djelo iz stava 1' in čl. 290 st. 2 leaves out the small case of st. 4 (čl. 290 st. 6, 286 st. 3, 287 st. 1 and 3).
-- **BIH-2250** stays a candidate: whether bills and cheques are 'vrijednosni papiri' needs the laws on obligations, bills, cheques and the securities market, none of them in `corpus/`. Lead: the state law on the Central Bank
+- **BIH-2250** rejected (MH-1997). Čl. 256 is special to čl. 373 st. 1, and st. 2 only grades that offence, so čl. 256 displaces the article (as BIH-2261). Bills and cheques are securities in the general sense (Zakon o
+  obligacionim odnosima čl. 234, 236; Zakon o notarima čl. 112); if they were not, or if st. 2 took them out of čl. 256, nothing would collide either. Lead: the state law on the Central Bank
   čl. 47 also punishes forging a cheque or security; not compared here.
 
 ## Leads of MH-1303 that were dropped
