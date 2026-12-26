@@ -3,7 +3,7 @@
   "title": "Temporary connection of a building without a building permit, other than a household or a consumer up to 50 kW: may be made (FBiH Zakon o električnoj energiji čl. 78 st. 2) vs needs a use permit, by the same procedure as a permanent connection (čl. 78 st. 3, čl. 77 st. 2 tač. b)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Situation: a workshop of 80 kW built without a building permit, in an ongoing legalisation procedure (čl. 78 st. 2 tač. b); the owner has the municipality's certificate. Čl. 78 st. 2 allows the distribution system operator to connect it temporarily. St. 3 sends that connection through the same procedure as a permanent one, and in that procedure čl. 77 st. 2 tač. b asks for the use permit of every building that is not a household or other consumption up to 50 kW (repeated in the Opšti uslovi čl. 42 st. 1 tač. c and čl. 44 st. 3). A building without a building permit cannot have a use permit: the planning laws refuse it (FBiH planning law čl. 71 st. 1 tač. 1 for buildings within federal competence; the cantonal laws likewise, e.g. ZDK čl. 139 st. 1 tač. a). So the permission of st. 2, which is not limited to households, is withheld by st. 3 for these buildings. Priority: one act and one enactment; čl. 78 st. 2 is special as to buildings without a permit, but st. 3 of the same article expressly brings the general procedure in. Doubts: (1) 'procedura' may mean only the steps (application, consent, contract), not the proof of čl. 77 st. 2; then nothing collides; (2) st. 2 may be read as putting the certificate in the place of the use permit. A certifier should decide on these two readings first. Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
   "found_in": "MH-1457",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2388",
+    "theorem": "BihLaw.Findings.Bih2388.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1801): BihLaw.Findings.Bih2388.not_genuine. 'Procedura' in čl. 78 st. 3 means the steps of a permanent connection (application, consent, contract), not all its conditions. The act says so itself: under st. 4 the temporary connection lasts 'do ispunjenja uslova za trajno priključenje', so it is made while those conditions are not met, and the use permit is one of them (Opšti uslovi čl. 42 st. 1: 'kada se ispune sljedeći uslovi', tač. c). A building without a building permit cannot have a use permit, so the other reading would empty st. 2 for all but households and consumers up to 50 kW, a limit st. 2 does not state. This is an inference from the act's words, not a clause. Control: if 'procedura' brought in the proof of čl. 77 st. 2, the paragraphs would collide (collides_if_proof_included)."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1801 · FBiH electricity law, its general conditions and SBK communal services law: BIH-2384, 2385, 2386, 2387, 2395 proved; BIH-2388, 2389 rejected
 - 2026-12-26 · MH-2184 · FBiH law on the federal ministries (58/02, 19/03 with 38/05, 2/06, 8/06, 61/06, 48/11) ingested, 41 articles, 66 norms; judgment 80/10 (U-29/09) read; its čl. 11 gives the Ministry of Labour no supervision, so BIH-2017 (certified in MH-1785) stands, its explanation updated
 - 2026-12-26 · MH-1798 · Cross-check of BIH-0566 (Županija Posavska) and BIH-0868 (Kanton 10), legal personality of a university's scientific institute against the state framework law: both certified on the reading both modules state; the 'dependent personality' reading stays written as a doubt
 - 2026-12-26 · MH-1797 · BIH-2383 proved once (Tuzlanski kanton čl. 74 st. 4, conditions fulfilled earlier counted at re-election, vs framework law čl. 32); cross-check filed

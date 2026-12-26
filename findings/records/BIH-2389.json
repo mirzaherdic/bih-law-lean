@@ -3,7 +3,7 @@
   "title": "Start of the charging period when the beginning of unauthorised electricity consumption is unknown: any of five documents, e.g. on moving in or replacing a device (FBiH Opšti uslovi, Prilog čl. 6 st. 1) vs the day of the last inspection that found the connection or meter in order (Zakon o električnoj energiji čl. 91 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Situation: unauthorised consumption is found today; when it began cannot be established; the last inspection that found the meter in order was ten months ago, and the present occupant moved in four months ago. E čl. 91 st. 2 (repeated in OU čl. 64 st. 2) fixes the start at the day of the last inspection: ten months. The methodology in the Annex of the Opšti uslovi, čl. 6 st. 1, lets the operator determine the charging period from any one of five documents ('na osnovu jednog od sljedećih dokumenata'), among them, beside the last inspection (tač. a), the replacement of a device, the notice for the metering point, a cut-off and the moving in or out (tač. b to e): four months. Priority: the Annex is part of a bylaw made under E čl. 112, so lex superior names the law, which does not make the rules compatible; čl. 64 and the Annex are of one enactment. Doubts: (1) the documents of tač. b to e may serve to establish the actual start (čl. 91 st. 1), and st. 2 applies only where it cannot be established; then the Annex adds means of proof and nothing collides, but a date of moving in does not show when an unauthorised act was done; (2) the documents of tač. b and d may record an inspection too, so the clear cases are tač. c and e. The cap of one year is the same in both (čl. 91 st. 4, Annex čl. 6 st. 2). Texts: corpus/fbih/zakon-o-elektricnoj-energiji-federacije-bosne-i-hercegovine (E, 60/23) and corpus/fbih/opsti-uslovi-za-isporuku-i-snabdijevanje-elektricnom-energijom (OU, 59/24 with 43/25).",
   "found_in": "MH-1457",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2389",
+    "theorem": "BihLaw.Findings.Bih2389.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1801): BihLaw.Findings.Bih2389.not_genuine. The Annex, čl. 6 st. 1, lists documents from which the charging period is determined; it does not say that the operator may pick any of them, nor that the start is unknown when tač. b to e are used. Which one counts follows from čl. 64 of the same bylaw, whose words are those of E čl. 91 and which the methodology carries out (čl. 65 st. 1): tač. b to e where such a document shows when the act was done (documents_prove_start), for example a cut-off followed by an unauthorised reconnection; tač. a, the last inspection, where the start cannot be established (compatible). A document that shows only that the occupant changed leaves the start unknown, and tač. a applies. This is an inference from the bylaw read as a whole. Control: a free choice among the five would collide (collides_if_free_choice), and would contradict čl. 64 of the bylaw itself."
 }
