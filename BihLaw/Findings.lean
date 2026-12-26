@@ -2940,9 +2940,12 @@ import BihLaw.Findings.Bih2329
 import BihLaw.Findings.Bih2330
 import BihLaw.Findings.Bih2331
 import BihLaw.Findings.Bih2332
+import BihLaw.Findings.Bih2332CrossCheck
 import BihLaw.Findings.Bih2333
 import BihLaw.Findings.Bih2334
+import BihLaw.Findings.Bih2334CrossCheck
 import BihLaw.Findings.Bih2335
+import BihLaw.Findings.Bih2335CrossCheck
 import BihLaw.Findings.Bih2336
 import BihLaw.Findings.Bih2337
 import BihLaw.Findings.Bih2339
