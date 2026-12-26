@@ -32,18 +32,21 @@
       "article": "čl. 6 st. 2",
       "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
       "quote": "Svako ko je optužen za krivično djelo smatra se nevinim dok se njegova krivica po zakonu ne dokaže."
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Međunarodni pakt o građanskim i političkim pravima",
-      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
-      "article": "čl. 14 st. 2",
-      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
-      "quote": "Za svako lice koje je optuženo za krivično djelo pretpostavlja se da je nevino dok njegova krivica ne bude zakonski ustanovljena."
     }
   ],
-  "explanation": "Who: a person accused of a misdemeanour by a request to the court (zahtjev), who was properly summoned and does not come. Witness: the authority's evidence does not show that they committed the misdemeanour. Čl. 78 orders the court to declare them liable because of the absence; the evidence serves only to set the sanction. The Convention lets nobody be treated as guilty until guilt is proved, so the court may not declare them liable. The court cannot do both. The Covenant (čl. 14 st. 2) says the same. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2); that decides which rule a court applies, but the law still commands the opposite (docs/method/conflicts.md). The treaty text in the corpus is an unofficial translation; the cited words were compared with the Court's English text. Do these rules reach misdemeanours? For the Convention yes, for offences criminal by nature: Muslija v. Bosnia and Herzegovina (32042/11, 14 January 2014, §§ 25-31), Maresti v. Croatia (55759/07, 25 June 2009, §§ 55-61). For the Covenant no decision was read. Doubts to decide before a proof. (1) 'Dok se po zakonu ne dokaže': one may say that the law lets the absence count as an acceptance of liability (čl. 66), so that guilt is proved 'according to law'; the summons warns of it (čl. 65 st. 3 tač. 1). But then a law could replace proof by anything. (2) A person can waive a hearing; whether silence can waive the proof itself is the question. No judgment on such a default rule was found, so none is relied on. (3) Čl. 79 allows a decision of liability only when no ground of čl. 76 exists, and čl. 76 tač. 11 is 'nije dokazano'; čl. 5 tač. 1 and 69 st. 2 repeat the presumption. A court could read čl. 78 with them and discontinue. Against it: čl. 78 is the special rule, and then its words 'zbog propuštanja' would do nothing. (4) An appeal is open (čl. 80), but wrong facts are not a ground of it (čl. 84-86); reinstatement needs proof that the papers were not served (čl. 93 st. 2). The misdemeanour order that becomes final when nobody asks for a court (čl. 58) is another case: the accused may have a court by asking. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
+  "explanation": "Formalized and proved in MH-2371 (BihLaw.Findings.Bih3367.conflict : GenuineConflict), if guilt taken from the absence is not guilt proved 'po zakonu' (open term) and on the reading that čl. 78 stands by itself. Who: a person accused of a misdemeanour by a request to the court (zahtjev), properly summoned and warned, who does not come. Witness: the authority's papers do not show that they committed the misdemeanour. Čl. 78 orders the court to declare them liable because of the absence; the evidence serves only to set the sanction. The Convention has them held innocent until guilt is proved, so the case must end. That čl. 6 st. 2 reaches misdemeanours is the Court's case law: Muslija v. Bosnia and Herzegovina (32042/11, §§ 25-31), Maresti v. Croatia (55759/07, §§ 55-61). Doubts and how they were decided. (1) Čl. 76 tač. 11 ends a case where the misdemeanour is not proved, and čl. 5 tač. 1 and 69 st. 2 repeat the presumption. Not taken: čl. 72 st. 2 keeps liability 'zbog propuštanja' apart from liability for the misdemeanour, čl. 79 makes the grounds of čl. 76 a condition of the second only, and čl. 78 would otherwise do nothing. On the other reading nothing collides (no_collision_with_article76). The other grounds of čl. 76 are an exception. (2) 'Po zakonu': an accused may give up fair-trial guarantees by conduct if that is unequivocal and the consequences were foreseeable (the Court's Guide on Article 6, criminal limb, §§ 10, 11, 311), and presumptions against an accused are allowed within reasonable limits (§§ 416, 417). No judgment was found on whether absence can stand in for the proof of guilt; it stays an open term (no_collision_if_by_law). (3) An appeal is open (čl. 80), but wrong facts are not a ground of it (čl. 84-86), and reinstatement needs proof that the papers were not served (čl. 93 st. 2). Čl. 66 tač. 1 and 67 st. 3 (a misdemeanour order becomes final when the accused, who asked for a court, does not come) were looked at and left out: no court declares anybody liable there, and the absence can be read as giving up the request, after which the order stands as if nobody had asked (čl. 58). The Covenant on Civil and Political Rights (čl. 14 st. 2) has the same words, but no decision was read on whether it reaches misdemeanours, so it is not among the norms. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2; convention_prevails); that names the rule to apply, but the law still commands the opposite. Text of the Convention: an unofficial Bosnian translation; the cited words were compared with the Court's English text. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
   "found_in": "MH-2084",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3367",
+    "theorem": "BihLaw.Findings.Bih3367.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "po zakonu",
+      "article": "čl. 6 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text does not say whether a law may let the absence of the accused stand in for the proof of guilt"
+    }
+  ]
 }

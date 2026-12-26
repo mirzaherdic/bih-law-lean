@@ -67,4 +67,4 @@ Slips of the translations, not findings: Protocol 6 čl. 3 names čl. 5 of the C
 - **ZP FBiH čl. 17 st. 4, 5, ZP BiH čl. 6 st. 4, 5** (passport, deposit) / Protocol 4 čl. 2: 'neophodne u demokratskom društvu', open term.
 - **ZP FBiH čl. 67 st. 2** (no appeal): concerns discontinuation, not a conviction.
 
-Certification: MH-2371.
+Certification: MH-2371 (all four proved once; ZP FBiH čl. 66 tač. 1 and 67 st. 3 looked at and left out: no court declares liability there, and the absence can be read as giving up the request for a court). The cross-check of BIH-3370 waits for the law on persons with mental disorders (MH-2456).
