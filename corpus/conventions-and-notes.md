@@ -249,6 +249,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Decision implementing the state customs policy law (MH-2246, state 13/19; čl. 23 to 42, 103 to 129, 558 to 566; the other parts follow the same words) | `conventions/tax.md` |
 | Disciplinary rulebook of the Indirect Taxation Authority (MH-1848, state 6/20) | `conventions/tax.md` |
 | State customs policy law (MH-2232, state 58/15; čl. 1 to 70, the other parts follow the same words) | `conventions/tax.md` |
+| The same decision, čl. 184 to 226, 447 to 468 and 491 to 496 (MH-2247) | `conventions/tax.md` |
 | State customs policy law, čl. 182 to 279 (MH-2234) | `conventions/tax.md` |
 | State customs policy law, customs procedures (MH-2233, čl. 71 to 181) | `conventions/tax.md` |
 | State decision on exemption from import and export duties (MH-2243, 24/18, 79/26; čl. 1–48) | `conventions/tax.md` |

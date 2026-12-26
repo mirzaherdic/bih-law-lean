@@ -111,8 +111,8 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
 
 Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt
 
-- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl. 184–226, 447–468 and 491–496 are left to MH-2247,
-  244–287 to MH-2248, 288–341 to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
+- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl.
+  244–287 are left to MH-2248, 288–341 to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
   until no article is missing. Conventions: `corpus/conventions/tax.md`.
 - **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
   čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
@@ -133,3 +133,13 @@ Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovi
   - (MH-2246) čl. 40 st. 6 and čl. 27 tač. b bar a new application for three years after any withdrawal, one at the operator's own request (čl. 40 st. 1 tač. d) included.
 - **Printed so, kept in the norms of MH-2246**: čl. 38 st. 2 'opozvano odobrenje' for the suspended authorisation; čl. 127 st. 1 tač. c and st. 2 tač. c make a control of hold baggage depend on an earlier control of hold baggage;
   čl. 128 st. 1 tač. b 'predatog prtljaga u kabini', though čl. 124 calls baggage in the cabin 'ručni prtljag'; čl. 111 st. 1 'lice iz člana 106. st. (1) i (3)', read as the person lodging the declaration.
+- **Leads of MH-2247, not searched** (seen while extracting):
+  - čl. 494 st. 5 lets the goods be released as soon as the risk analysis 'je obavljena', whatever its result; čl. 451 st. 2 asks that the results allow it, and čl. 494 st. 8 provides for goods that will not be released;
+  - čl. 491 st. 4 tač. d (goods loaded in an earlier port or airport) and čl. 447 st. 2 tač. c (an earlier airport only), exemptions otherwise worded alike;
+  - čl. 464 st. 2 and 3 and čl. 491 st. 2 define the customs office of exit differently, the second for čl. 491–496 only;
+  - čl. 191 st. 1 tač. c and st. 2 with čl. 188 st. 1 tač. b, st. 2 and 5: suspension until the end of the 'sudski postupak', though a misdemeanour can be decided without a court (as čl. 36);
+  - čl. 187 st. 5 bars a new authorisation for one year after any withdrawal, one at the holder's own request (čl. 191 st. 1 tač. d) included; čl. 40 st. 6 has three years for the AEO status;
+  - čl. 192–197 and 198–200, 220 allow a commercial or official document as the simplified declaration (čl. 198 st. 2, 220 st. 2); čl. 206, 213, 214 and 216 do not for procedures with economic effect, except čl. 216 st. 3 tač. c;
+  - čl. 452 is put off by čl. 566 st. 2, while the time limits of čl. 448 whose breach its st. 2 leaves open to penalties have applied since 1. 8. 2022.
+- **Printed so, kept in the norms of MH-2247**: čl. 207 st. 4 'uvjeti i kriterijumi iz stava (1) ovog člana', though st. 1 states only the form and content of the application; čl. 455 st. 5 'stava (2) tačka a) ove odluke', read as of that
+  article; čl. 465 st. 5 tač. b 'preko više različitih izvoznih carinskih ureda' (of export), where the item speaks of another customs office of exit; čl. 447 st. 2 tač. b names no subject, read as the goods.

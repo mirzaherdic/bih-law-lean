@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2247 · Norms of the state decision implementing the customs policy law (13/19), čl. 184 to 226, 447 to 468 and 491 to 496: 339 norms, every paragraph and list item; leads for MH-2251 in the notes
 - 2026-12-26 · MH-1828 · BIH-2085, BIH-2086, BIH-2087 cross-checked and certified: building-land fees that three cantons let municipalities spend on environmental protection, against the closed list of the FBiH law on building land (čl. 63 st. 3)
 - 2026-12-26 · MH-1823 · Certify batch of MH-1489: BIH-2417 (a period first vs a temporary ban at once) and BIH-2418 (institution's small economic activity without court entry) both rejected with theorems (not_genuine): one decision can honour both; the inspection law's ban needs a breach of a regulation, which the decree's čl. 11 removes. No cross-check to file.
 - 2026-12-26 · MH-2254 · Constitutions of Kanton 10 and of the Posavina canton searched: 29 candidates (BIH-3252 to 3280), 21 in Kanton 10 and 8 in Posavina, most twins of findings on parallel constitutions; certify batches MH-2260 to MH-2266

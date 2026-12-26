@@ -37,15 +37,30 @@ WHO = form.WHO | {
     "AIR": "airline or shipping company not established in BiH (avio-prijevoznik ili brodarska kompanija)",
     "ESD": "entry summary declaration (ulazna sažeta deklaracija)",
     "LODG": "person lodging the entry summary declaration (lice koje podnosi ulaznu sažetu deklaraciju)",
+    "HA": "holder of the authorisation (imalac odobrenja)", "AE": "authorised exporter (odobreni izvoznik)", "XP": "exporter (izvoznik)",
+    "OUT": "person who takes the goods out or takes over responsibility for their transport (lice koje iznosi robu ili preuzima odgovornost za prijevoz)",
+    "SL": "person who lodges the exit summary declaration (lice koje podnosi izlaznu sažetu deklaraciju)",
+    "PN": "customs office where the declaration is lodged (prijavni carinski ured)", "DP": "customs office of departure (polazni carinski ured)",
+    "EX": "customs office of export (izvozni carinski ured)", "XO": "customs office of exit (izlazni carinski ured)",
+    "X452": "čl. 448 to 452 of this Decision",
     "TS": "declaration for temporary storage (deklaracija za privremeni smještaj)",
     "BAG": "controls and customs formalities on baggage (kontrole i carinske formalnosti)",
 }
 PARTS = "MH-2246 (čl. 23 to 42, 103 to 129, 558 to 566), MH-2247 (čl. 184 to 226, 447 to 468, 491 to 496), MH-2248 (čl. 244 to 287), MH-2249 (čl. 288 to 341) and MH-2250 (čl. 354 to 446)"
 own_refs = form.refs_of
+CHAIN = re.compile(rf"(\b(?:čl\.|[čČ]lan\w*) \d+\.) (stav\w* \(\d+\)(?: tačk\w* [a-z]\))?)((?: alineja \d\))? (?:i|ili|odnosno) )(?=stav\w* \(\d+\)(?! ovog))")
+
+
+def spell_out(text: str) -> str:
+    """'člana 23. stav (1) tačka a) ili stav (3)' names article 23 twice: the second paragraph gets its article (MH-2247)."""
+    while (new := CHAIN.sub(r"\1 \2\3\1 ", text)) != text:
+        text = new
+    return text
 
 
 def refs_of(text: str, number: str, st: str | None) -> list[str]:
     """The provisions of the decision the quoted words cite, those of the law, then the annexes."""
+    text = spell_out(text)
     marks = list(form.CITED.finditer(text))
     law = [text[m.end():].startswith(" Zakona") for m in marks]
     for i in range(len(marks) - 2, -1, -1):   # 'članom 45. stav (3) i članom 47. stav (2) Zakona': both
