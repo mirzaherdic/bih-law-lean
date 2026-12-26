@@ -356,8 +356,9 @@ Acts: `fbih/zakon-o-materijalnoj-podrsci-porodicama-s-djecom`
 - **Searched in MH-1539** (`documentation/leads/mh-1539-family-support.md`): BIH-2506 to BIH-2509; the other leads of `mh-1537-family-support.md` were dismissed there.
 ## Zakon o slobodi pristupa informacijama u FBiH (MH-2331)
 
-Acts: `fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine` (32/01, 48/11); 89 norms, every paragraph and list item linked. Conventions: `corpus/conventions/access-to-information.md`.
+Acts: `fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine` (32/01, 48/11); 89 norms, every paragraph and list item linked.
 
+- Conventions: `corpus/conventions/access-to-information.md`.
 - **48/11 left a seam**: against a refusal there is an objection (prigovor) to the head of the body within 8 days, then the administrative dispute (čl. 14 st. 4 and 5), but the decisions of čl. 9 st. 3 and čl. 12 st. 1 must still instruct on an appeal (žalba).
   The law on administrative procedure applies to what it does not settle (čl. 25 st. 1).
 - Čl. 20 tač. 2 makes the index register available by the duties of delivery of tač. 1, which 48/11 čl. 3 deleted. Čl. 25 st. 3 claims precedence over later laws.

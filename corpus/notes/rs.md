@@ -319,8 +319,9 @@ Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republik
 
 ## Zakon o slobodi pristupa informacijama RS (MH-2331)
 
-Acts: `rs/zakon-o-slobodi-pristupa-informacijama` (20/01, never amended; Cyrillic text and quotes); 90 norms, every paragraph read. Conventions: `corpus/conventions/access-to-information.md`.
+Acts: `rs/zakon-o-slobodi-pristupa-informacijama` (20/01, never amended; Cyrillic text and quotes); 90 norms, every paragraph read.
 
+- Conventions: `corpus/conventions/access-to-information.md`.
 - **Twin of the FBiH law 32/01 before its amendment**: the body answers with a letter (dopis), an appeal is open (čl. 14 st. 3), and a request is forwarded within 15 days (čl. 13 st. 1; FBiH: 8 days).
 - **Čl. 17 st. 2 cites 'čl. 13 (3) (б)'**, which does not exist; čl. 14 st. 3 (б) fits. The norms keep čl. 13 in `refs`.
 - Čl. 25 st. 1 and 4 give the law precedence over the laws on administration, administrative procedure and administrative disputes, and over later laws. Čl. 26 (guide and register within three months of entry into force) falls before the day the law

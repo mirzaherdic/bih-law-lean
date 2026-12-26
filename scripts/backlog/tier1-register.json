@@ -193,6 +193,16 @@
     "state/izborni-zakon-bosne-i-hercegovine"
    ],
    "issue": "MH-2330"
+  },
+  "search-equality-and-information": {
+   "title": "Find candidates: state gender equality law; access to information laws of FBiH, RS and Brčko",
+   "acts": [
+    "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+    "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+    "rs/zakon-o-slobodi-pristupa-informacijama",
+    "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+   ],
+   "issue": null
   }
  },
  "entries": [
@@ -1286,7 +1296,10 @@
    "title": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
    "gap": "discrimination",
    "gazette": "32/10 (consolidated: 16/03, 102/09)",
-   "batch": "equality-and-information"
+   "batch": "search-equality-and-information",
+   "issues": [
+    "MH-2331"
+   ]
   },
   {
    "jurisdictions": [
@@ -1355,7 +1368,10 @@
    "title": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
    "gap": "public-information",
    "gazette": "32/01, 48/11",
-   "batch": "equality-and-information"
+   "batch": "search-equality-and-information",
+   "issues": [
+    "MH-2331"
+   ]
   },
   {
    "jurisdictions": [
@@ -1611,8 +1627,11 @@
    "title": "Zakon o slobodi pristupa informacijama",
    "gap": "public-information",
    "gazette": "20/01",
-   "batch": "equality-and-information",
-   "dir": "rs/zakon-o-slobodi-pristupa-informacijama"
+   "batch": "search-equality-and-information",
+   "dir": "rs/zakon-o-slobodi-pristupa-informacijama",
+   "issues": [
+    "MH-2331"
+   ]
   },
   {
    "jurisdictions": [
@@ -1845,8 +1864,11 @@
    "title": "Zakon o slobodi pristupa informacijama Brčko distrikta Bosne i Hercegovine",
    "gap": "public-information",
    "gazette": "38/25",
-   "batch": "equality-and-information",
-   "dir": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+   "batch": "search-equality-and-information",
+   "dir": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine",
+   "issues": [
+    "MH-2331"
+   ]
   },
   {
    "jurisdictions": [
