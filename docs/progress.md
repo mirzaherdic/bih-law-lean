@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2379 · Gatherings laws of USK, ZDK and TK: BIH-3321, 3322, 3324, 3325 proved once (cross-check MH-2498); BIH-3323 rejected ('drugi oblici okupljanja' exclude peaceful assemblies); BIH-3326 stays a candidate with the question of BIH-0381
 - 2026-12-26 · MH-2380 · Cross-check: BIH-3007 (election of the municipal mayor in Kanton Sarajevo) and BIH-3008 (Latin script of school records) certified; both second formalizations prove the conflict on the same conditions.
 - 2026-12-26 · MH-2376 · BIH-3374, 3375, 3376 (FBiH law on associations vs freedom of association) proved once, each on the open term of necessity; the reference of čl. 44 to čl. 50 read as čl. 51
 - 2026-12-26 · MH-2372 · FBiH obligations law, čl. 456-685 batch 2: BIH-3366 proved once; BIH-3359, 3360, 3365 rejected with theorems
