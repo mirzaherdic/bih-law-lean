@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3277",
+  "title": "Founding of the municipal courts in the Posavina canton: by a law of the canton (Constitution of the canton čl. 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 2)",
+  "kind": "competence",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "constitution",
+      "act": "Ustav Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 70 st. 1",
+      "quote": "Općinski sudovi osnivaju se zakonom Županije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 4",
+      "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+      "article": "čl. 22 st. 2",
+      "quote": "Općinski sud u Posavskom kantonu je Općinski sud u Orašju za područje općina Orašje, Domaljevac-Šamac i Odžak."
+    }
+  ],
+  "explanation": "As BIH-3024 (Srednjobosanski kanton). Which legislature founds a municipal court, say one in Odžak. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and gives this canton one municipal court. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

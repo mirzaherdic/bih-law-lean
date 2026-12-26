@@ -1,0 +1,210 @@
+{
+ "issue": "MH-2254",
+ "kind": "sweep",
+ "title": "Kanton 10 and Posavina canton: find candidates in their constitutions, within themselves, against the FBiH Constitution and laws, state laws and the cantons' own laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-10/ustav-hercegbosanske-zupanije",
+   "fingerprint": "c8cb46f5a970b4435524c2ec053314115a222424831c5193515f04ef9e6b9426",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/ustav-zupanije-posavske",
+   "fingerprint": "4a02b69190d2bae836feabde30a4d880fc4068f18dbe8fa7ec6f3012861cd744",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "Every article of both constitutions read and compared within the act, with each other, with the parallel constitutions' findings and with the federal and state provisions the leads file names. Of the cantons' laws those on local self-government were read whole, those on internal affairs and civil servants in the articles the leads file lists, the others only by keyword. Neither canton has a law on the Government in the corpus.",
+    "findings": [
+     "BIH-3252",
+     "BIH-3253",
+     "BIH-3254",
+     "BIH-3255",
+     "BIH-3256",
+     "BIH-3257",
+     "BIH-3258",
+     "BIH-3259",
+     "BIH-3260",
+     "BIH-3261",
+     "BIH-3262",
+     "BIH-3263",
+     "BIH-3264",
+     "BIH-3265",
+     "BIH-3266",
+     "BIH-3267",
+     "BIH-3268",
+     "BIH-3269",
+     "BIH-3270",
+     "BIH-3271",
+     "BIH-3272",
+     "BIH-3273",
+     "BIH-3274",
+     "BIH-3275",
+     "BIH-3276",
+     "BIH-3277",
+     "BIH-3278",
+     "BIH-3279",
+     "BIH-3280"
+    ],
+    "related": [
+     "BIH-1449",
+     "BIH-1559",
+     "BIH-1560",
+     "BIH-1561",
+     "BIH-1562",
+     "BIH-1563",
+     "BIH-1564",
+     "BIH-1565",
+     "BIH-1810",
+     "BIH-1814",
+     "BIH-1870",
+     "BIH-1871",
+     "BIH-1862",
+     "BIH-2272",
+     "BIH-2275",
+     "BIH-2277",
+     "BIH-2286",
+     "BIH-2374",
+     "BIH-2510",
+     "BIH-3006",
+     "BIH-3007",
+     "BIH-3019",
+     "BIH-3022",
+     "BIH-3024"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "The categories (office, body, level of government) each name one competent body or outcome; no two provisions of an act sort the same cases by several features.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "The numbers (25 and 21 deputies, 15 to 50 councillors, two thirds, days, years) are single conditions or outcomes; no two provisions of an act sort the same cases by an amount. The pairs across acts were compared by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "Conditions and in-text references read. Kanton 10 čl. 39 st. 2 names deputy ministers that čl. 37 does not provide, beside the ministers it does cover; the transitional articles (Kanton 10 čl. 77, 79 to 82, Posavina čl. 77) are spent, not dead.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "Every time limit read with what starts it (first session, new župan, amendments, vital interests). Kanton 10 čl. 75 st. 2 is printed without its negation, a misprint that leaves a permission and no duty.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "definitions.py: no definition, 5 aliases, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/ustav-hercegbosanske-zupanije corpus/canton-posavski/ustav-zupanije-posavske"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "Offices and procedures read against their outcomes: a vacant or prevented župan (Kanton 10 čl. 34), a Government not confirmed or dismissed, a deadlock over a vital interest (Posavina čl. 54b, 54c). Kanton 10 has no procedure on vital interests; the federal one applies, and the clash with its majority rule is BIH-3255. No other situation the acts expressly take up was found without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "The norms of every candidate are in force together today, except BIH-3270, whose clash is about 14 to 26 February 2024. The amendments that matter (Kanton 10 9/04, Posavina 18/21, FBiH 79/22) are named in the explanations.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 12",
+     "čl. 37",
+     "čl. 38",
+     "čl. 41",
+     "čl. 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2254-k10-posavina-constitutions.md"
+    ],
+    "note": "The shares of the peoples follow the structure of the population or the census of 1991, whose numbers are not in the corpus. No tool searched them; read by hand, they ask for reflection of one structure and do not contradict each other."
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3274",
+  "title": "Decisions of the cantonal court of the Posavina canton on appeals against municipal courts: final and binding (Constitution of the canton čl. 50) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (FBiH Zakon o krivičnom postupku čl. 333 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "constitution",
+      "act": "Ustav Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 50",
+      "quote": "Odluke Županijskog suda, donesene po žalbama na odluke općinskih sudova, su konačne i obavezujuće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 333 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Protiv presude vijeća žalbenog odjeljenja dozvoljena je žalba u slučaju ako je: … a) vijeće žalbenog odjeljenja preinačilo prvostepenu presudu kojom je optuženi oslobođen od optužbe i izreklo presudu kojom se optuženi proglašava krivim"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 333 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "O žalbi protiv drugostepene presude odlučuje Vrhovni sud Federacije u vijeću sastavljenom od trojice sudija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. IV.C.15 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
+    }
+  ],
+  "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

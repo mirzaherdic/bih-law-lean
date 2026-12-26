@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3255",
+  "title": "An act of the Assembly of Kanton 10 declared a matter of vital national interest: adopted by a majority of the deputies (Constitution of the canton čl. 28) vs only with a majority in every club of the constituent peoples (FBiH Constitution čl. V.7b st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 28",
+      "quote": "Ostale odluke iz svog djelokruga Skupština donosi natpolovičnom većinom glasova zastupnika u Skupštini."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7b st. 1",
+      "quote": "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda u skupštini kantona odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes, za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u zakonodavnom organu kantona."
+    }
+  ],
+  "explanation": "Addressee: the Assembly deciding whether an act is adopted. Witness: two thirds of one people's club declare a vital interest; 15 of the 25 deputies vote for the act, but most of that club against it. Under čl. 28 the act is adopted: only the cases of čl. 27 need another majority. Under čl. V.7b it is not, and the question goes to the Constitutional Court. The canton's Constitution has no club of a people and no protection of vital interests. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 28 may be read as a general rule beside which the federal one applies directly, as a further condition for a special case; then the defect is only a missing procedure; (2) the rules of procedure of the Assembly, which may apply the federal procedure, are not in the corpus; (3) U-48/17 dealt with čl. 2 and 10 of this Constitution, not with čl. 28. Related: BIH-1820, rejected because that judgment had already set aside the article of another canton. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

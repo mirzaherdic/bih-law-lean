@@ -12,15 +12,15 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 157 | 282 | 0 | 0 | 0 | 379 | 482 |
-| finite_case | 13 | 25 | 208 | 205 | 10 | 59 | 319 | 22 | 451 |
-| threshold_grid | 24 | 25 | 223 | 198 | 42 | 129 | 214 | 6 | 470 |
-| dead_rule | 19 | 25 | 92 | 301 | 0 | 0 | 11 | 413 | 437 |
-| impossible_duty | 19 | 25 | 92 | 310 | 0 | 0 | 12 | 403 | 446 |
-| definition_defect | 17 | 0 | 114 | 91 | 0 | 0 | 85 | 554 | 222 |
-| gap | 19 | 25 | 95 | 388 | 0 | 0 | 12 | 322 | 527 |
-| temporal_scope | 18 | 25 | 88 | 441 | 0 | 0 | 36 | 253 | 572 |
-| joint_compliance | 11 | 25 | 218 | 130 | 0 | 37 | 439 | 1 | 384 |
+| semantic | 18 | 25 | 155 | 282 | 0 | 0 | 0 | 381 | 480 |
+| finite_case | 13 | 25 | 206 | 205 | 10 | 59 | 321 | 22 | 449 |
+| threshold_grid | 24 | 25 | 221 | 198 | 42 | 129 | 216 | 6 | 468 |
+| dead_rule | 19 | 25 | 90 | 301 | 0 | 0 | 11 | 415 | 435 |
+| impossible_duty | 19 | 25 | 90 | 310 | 0 | 0 | 12 | 405 | 444 |
+| definition_defect | 17 | 0 | 112 | 91 | 0 | 0 | 85 | 556 | 220 |
+| gap | 19 | 25 | 93 | 388 | 0 | 0 | 12 | 324 | 525 |
+| temporal_scope | 18 | 25 | 86 | 441 | 0 | 0 | 36 | 255 | 570 |
+| joint_compliance | 11 | 25 | 216 | 132 | 0 | 37 | 439 | 1 | 384 |
 | amendment_regression | 3 | 0 | 289 | 3 | 0 | 118 | 416 | 32 | 295 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,7 +30,7 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 | administrative-procedure | 9 | 8 | 10 | 27 | 0 | 4 | 12 | 10 | 54 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
-| constitutions | 10 | 24 | 85 | 39 | 0 | 8 | 21 | 33 | 158 |
+| constitutions | 10 | 24 | 67 | 41 | 0 | 8 | 25 | 45 | 142 |
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
@@ -48,10 +48,10 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 48 | 42 | 93 | 0 | 8 | 9 | 27 | 196 |
-| canton-10 | 8 | 0 | 53 | 55 | 7 | 12 | 58 | 97 | 116 |
+| canton-10 | 8 | 0 | 44 | 56 | 7 | 12 | 60 | 103 | 108 |
 | canton-bosansko-podrinjski | 3 | 0 | 30 | 54 | 6 | 7 | 51 | 69 | 87 |
 | canton-hercegovacko-neretvanski | 9 | 0 | 29 | 35 | 0 | 15 | 54 | 58 | 73 |
-| canton-posavski | 0 | 0 | 52 | 45 | 3 | 9 | 58 | 123 | 97 |
+| canton-posavski | 0 | 0 | 43 | 46 | 3 | 9 | 60 | 129 | 89 |
 | canton-sarajevo | 0 | 32 | 37 | 65 | 2 | 20 | 63 | 91 | 134 |
 | canton-srednjobosanski | 3 | 0 | 47 | 103 | 3 | 11 | 90 | 123 | 153 |
 | canton-tuzlanski | 0 | 0 | 39 | 32 | 10 | 15 | 47 | 117 | 71 |
@@ -86,6 +86,7 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji` | searched | partial | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-10/ustav-hercegbosanske-zupanije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji` | partial | unsupported | unsupported | stale | stale | stale | stale | stale | not_applicable | pending |
 | `canton-10/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable |
 | `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -156,6 +157,7 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 | `canton-posavski/pravilnik-o-uvjetima-i-nacinu-priznavanja-vjezbenickog-staza-i-strucnog-ispita-zdravstvenih-djelatnika-sa-zavrsenom-visom-i-srednjom-strucnom-spremom-koji-je-obavljen-i-polozen-u-inozemstvu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/uredba-o-placama-dodacima-i-naknadama-policijskih-sluzbenika-zupanije-posavske` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-posavski/ustav-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-posavski/zakljucak-o-visini-osnovice-za-obracun-placa-uposlenika-korisnika-proracuna-zupanije-posavske` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj` | partial | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
@@ -1052,6 +1054,7 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 - `documentation/screening/mh-221.json (MH-221)`
 - `documentation/screening/mh-2225.json (MH-2225)`
 - `documentation/screening/mh-225.json (MH-225)`
+- `documentation/screening/mh-2254.json (MH-2254)`
 - `documentation/screening/mh-227.json (MH-227)`
 - `documentation/screening/mh-230.json (MH-230)`
 - `documentation/screening/mh-232.json (MH-232)`
@@ -1163,4 +1166,4 @@ Acts: 861 (836 with extracted norms). Techniques: 10. Pairs: 8610.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2586.
+Findings named by `searched` entries (new or related): 2616.

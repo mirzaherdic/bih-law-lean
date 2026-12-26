@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3280",
+  "title": "Appointment of the secretary of a municipal council in Kanton 10: by the council (Zakon o lokalnoj samoupravi čl. 17 st. 2) vs by the mayor, who appoints and dismisses the municipal officials (Constitution of the canton čl. 69 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 17 st. 2",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Općinsko vijeće bira, na prijedlog izabranih općinskih vijećnika, tajnika općinskog vijeća koji tu dužnost obavija profesionalno."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 69 tač. a",
+      "quote": "imenovanje i smjenjivanje općinskih dužnosnika"
+    }
+  ],
+  "explanation": "BIH-2277 compares the same čl. 17 st. 2 with the federal Constitution (čl. VI.6 tač. a); this pair stays inside the canton's own order and stands or falls with it. Addressee: the municipal council and the mayor. Witness: the post of secretary of a municipal council is to be filled: the law has the council elect the secretary, the Constitution makes the mayor responsible for appointing the municipal 'dužnosnici'. Priority: the Constitution is of higher rank, which names the norm to apply. Doubts: (1) whether the secretary is one of the 'općinski dužnosnici' at all; the word can mean the holders of offices, and the secretary may be an official of the council itself; (2) the Constitution gives a responsibility and does not say 'only'; (3) čl. 62 tač. e lets the council adopt its own rules of procedure. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

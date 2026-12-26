@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3256",
+  "title": "Selection of the judges of the cantonal and municipal courts in Kanton 10: proposed by the župan and elected by the Assembly, or appointed by the president of the cantonal court (Constitution of the canton čl. 51, 26 tač. c, 73) vs selected and appointed by the High Judicial and Prosecutorial Council (FBiH Constitution čl. V.11 tač. 2, VI.7 tač. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 51",
+      "quote": "Suce Županijskog suda predlaže župan iz reda uglednih pravnika, a bira ih Skupština"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.11 tač. 2",
+      "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 73",
+      "quote": "Suce općinskih sudova imenuje predsjednik Županijskog suda, nakon konzultacija sa općinskim načelnikom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. VI.7 tač. 3",
+      "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 26 tač. c",
+      "quote": "bira suce Županijskog suda"
+    }
+  ],
+  "explanation": "The twin of BIH-1814 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever fills a vacant post of judge in the canton. Witness: a post at the cantonal court falls vacant: the canton's Constitution has the Assembly elect the judge on the župan's proposal, the federal one has the Council select and appoint; for a municipal court the president of the cantonal court stands on the one side. No provision of this Constitution names the Council. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Which body the 'Vijeće Federacije' is today: see BIH-0029; no reading makes it the Assembly. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

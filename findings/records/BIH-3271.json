@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3271",
+  "title": "Detention of a deputy of the Assembly of the Posavina canton: the police may arrest and the court may order detention on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs no body of the federal or cantonal authority may detain or arrest a deputy without the Assembly's approval (Constitution of the canton čl. 25 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako postoji bilo koji razlog predviđen u članu 146. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 146 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako postoji osnovana sumnja da je određena osoba učinila krivično djelo pritvor joj se može odrediti:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 148 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Pritvor se određuje rješenjem suda, a na prijedlog tužitelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "article": "čl. 5",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "constitution",
+      "act": "Ustav Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 25 st. 2",
+      "quote": "Nijedan zastupnik neće biti pritvoren ili uhićen od strane bilo kojeg tijela federalne ili županijske vlasti bez odobrenja Skupštine."
+    }
+  ],
+  "explanation": "The twin of BIH-2286 (Zapadnohercegovački kanton) and BIH-1861 (both certified); čl. 25 st. 2 has the words of the former, whose model fits. Addressee: the police, the prosecutor and the court. Witness: a deputy suspected of a bribe outside the work of the Assembly is in hiding, the canton's police find the deputy, the Assembly has decided nothing. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest; the law on immunity sends criminal proceedings against members of cantonal legislatures to the ordinary law (čl. 5) and provides nothing on arrest. Priority: two legal orders and no clause of either yields. Doubts: as in BIH-2286, above all whether a cantonal constitution can bind federal bodies in criminal procedure. The amendments of 2021 (18/21) left čl. 25 as it was. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

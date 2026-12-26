@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3254",
+  "title": "President of the Assembly of Kanton 10: elected by the Assembly by a majority of the deputies (Constitution of the canton čl. 26 tač. i, 28) vs chosen among themselves by the three candidates of the constituent peoples' clubs whom the assembly confirmed (FBiH Constitution čl. V.7 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 26 tač. i",
+      "quote": "bira predsjednika i zamjenika predsjednika Skupštine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.7 st. 5",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Tri kandidata koja potvrdi skupština kantona odlučuju između sebe ko će biti predsjedavajući."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.7 st. 3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Svaki klub delegata predlaže jednog kandidata iz reda svojih članova za izbor na mjesto predsjedavajućeg ili zamjenika predsjedavajućeg, koje potvrđuje zakonodavni organ kantona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 28",
+      "quote": "Ostale odluke iz svog djelokruga Skupština donosi natpolovičnom većinom glasova zastupnika u Skupštini."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 22",
+      "quote": "Skupština ima predsjednika i dva dopredsjednika koji se biraju između zastupnika Skupštine."
+    }
+  ],
+  "explanation": "The twin of BIH-1564 (Zapadnohercegovački kanton, certified). Addressee: the Assembly at its constitution. Witness: the deputies confirm the three candidates of the clubs; most of them vote for one of the three as president, while the three choose another among themselves. Čl. 26 i) has the Assembly elect the president, by the majority of čl. 28; čl. V.7 st. 5 leaves that choice to the three. Where the two choices coincide nothing collides. The number of offices is no conflict: čl. 22 has two vice-presidents, as the federal text; čl. 26 i) speaks of one 'zamjenik', a drafting difference. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) 'bira' could be read as the confirmation of čl. V.7 st. 4, and then both can be met; (2) where a people has no deputies there are fewer than three candidates; (3) the rules of procedure of the Assembly are not in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

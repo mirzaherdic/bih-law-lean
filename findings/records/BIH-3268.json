@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3268",
+  "title": "Election of the municipal mayor in Kanton 10: by the municipal council (Zakon o lokalnoj samoupravi čl. 21 st. 2) vs by the voters in direct and secret elections (Constitution of the canton čl. 67)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 21 st. 2",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+      "article": "čl. 67",
+      "quote": "Općinskog načelnika biraju demokratskim putem, birači na neposrednim i tajnim izborima na način utvrđen zakonom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 62 tač. c",
+      "quote": "izbor i smjenjivanje općinskog načelnika"
+    }
+  ],
+  "explanation": "BIH-2272 compares the same čl. 21 st. 2 with the federal Constitution; this pair stays inside the canton's own order, as BIH-3007 does beside BIH-1973. Addressee: the municipal council and the voters. Witness: the mayor's term ends: the law has the council elect the next one by two thirds, the Constitution the voters. The council's power stands also in čl. 21 st. 4, 22 item 2 and 45 st. 1 of the law. Priority: the Constitution is of higher rank and čl. 67 (Amendment IV, 9/04) is later than the law's rule (4/98); that names the norm to apply. Doubts: (1) čl. 62 tač. c of the same Constitution still makes the council responsible for the election, so the law has a footing there until that pair is settled; (2) whether a later constitution ended the earlier contrary law; (3) mayors are in fact elected by the voters, so the defect is a text left standing. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

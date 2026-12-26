@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3264",
+  "title": "Prosecution of a minister of Kanton 10 for an act in office: no criminal prosecution at all (Constitution of the canton čl. 43) vs the prosecutor must prosecute, and members of cantonal governments have immunity from civil liability only (FBiH Zakon o krivičnom postupku čl. 18; Zakon o imunitetu čl. 3 st. 2, 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 43",
+      "quote": "Župan, predsjednik i zamjenici predsjednika i ministri ne mogu biti krivično gonjeni, niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svojih ovlasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "article": "čl. 18",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "article": "čl. 3 st. 2",
+      "quote": "Predsjednik i potpredsjednici Federacije, članovi Vlade Federacije, kao i članovi kantonalnih vlada, neće biti građanski odgovorni za bilo koji postupak izvršen u okviru njihovih dužnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "article": "čl. 5",
+      "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+    }
+  ],
+  "explanation": "The twin of BIH-3022 (Srednjobosanski kanton). Addressee: the prosecutor who has evidence that a minister committed an offence by an act in office. Witness: a minister knowingly signs an unlawful decision that gives public money to a relative's firm. ZKP čl. 18 obliges the prosecutor to prosecute; čl. 43 forbids it, and no approval lifts the bar, so ZKP čl. 223 does not fit. Civil liability is left out: the law on immunity grants it too. The Constitution of the Posavina canton (čl. 43) keeps only the civil immunity. Priority: two legal orders; no provision read says which goes first. Doubts: (1) ZKP čl. 18 gives way where 'zakonom … drugačije propisano'; a cantonal constitution is not a 'zakon' in the ordinary sense; (2) whether čl. 8 of the law on immunity, which ends earlier 'proceduralne zabrane krivičnog gonjenja', reaches a cantonal constitution (see BIH-1861, BIH-2287); (3) whether such an act is one 'u vršenju svojih ovlasti'. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

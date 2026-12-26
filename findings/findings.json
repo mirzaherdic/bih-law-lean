@@ -135542,7 +135542,7 @@
         "quote": "Kantonalni zakoni stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni."
       }
     ],
-    "explanation": "Witness: on 20 February 2024 a budget user of the canton asks whether it is bound by the law. The Assembly adopted it on 14 February 2024 (item 88 of 2/24) and čl. 45 puts it into force that day; the issue that publishes it, 2/24, is of 27 February 2024. Under the Constitution a cantonal law is not in force before it is published. The clash is about the days from 14 to 26 February 2024. The two amending laws have the same clause and longer waits: 8/24 (session of 7. 8. 2024, published on 13. 9. 2024) and 1/25 (session of 20. 12. 2024, published on 17. 1. 2025, after the fiscal year it amends had ended). Related: BIH-1824 (the constitution of another canton lets regulations in force before publication) and BIH-2070 (a federal law). Priority: the Constitution of the Federation is above the cantonal law, so it names the norm to apply; that makes čl. 45 unlawful for those days without removing the clash. Doubts: (1) 'objavljeni' does not name the gazette, so an earlier publication of another kind, for example on the website of the Government, would meet it; none was looked for; (2) 'stupa na snagu danom donošenja a objavit će se' could be read as in force from adoption on condition of publication, which would still be earlier than the publication. The constitution of the canton is not in corpus/ and was not read. The year has ended, but acts done in those days rest on the law, and it is the only budget execution law of the canton in corpus/; whether later ones repeat the clause was not checked."
+    "explanation": "Witness: on 20 February 2024 a budget user of the canton asks whether it is bound by the law. The Assembly adopted it on 14 February 2024 (item 88 of 2/24) and čl. 45 puts it into force that day; the issue that publishes it, 2/24, is of 27 February 2024. Under the Constitution a cantonal law is not in force before it is published. The clash is about the days from 14 to 26 February 2024. The two amending laws have the same clause and longer waits: 8/24 (session of 7. 8. 2024, published on 13. 9. 2024) and 1/25 (session of 20. 12. 2024, published on 17. 1. 2025, after the fiscal year it amends had ended). Related: BIH-1824 (the constitution of another canton lets regulations in force before publication) and BIH-2070 (a federal law). Priority: the Constitution of the Federation is above the cantonal law, so it names the norm to apply; that makes čl. 45 unlawful for those days without removing the clash. Doubts: (1) 'objavljeni' does not name the gazette, so an earlier publication of another kind, for example on the website of the Government, would meet it; none was looked for; (2) 'stupa na snagu danom donošenja a objavit će se' could be read as in force from adoption on condition of publication, which would still be earlier than the publication. The constitution of the canton came into corpus/ later (MH-2241); the pair with its čl. 29, which names the canton's gazette, is BIH-3270. The year has ended, but acts done in those days rest on the law, and it is the only budget execution law of the canton in corpus/; whether later ones repeat the clause was not checked."
   },
   {
     "id": "BIH-2511",
@@ -168890,5 +168890,1255 @@
       ],
       "not_discretion": "the annex gives a fixed number of points for each grade and leaves nobody the choice for another grade; the officer's assessment comes in one of the five grades of the law"
     }
+  },
+  {
+    "id": "BIH-3252",
+    "title": "Election of the municipal mayor in Kanton 10: the municipal council is responsible for it (Constitution of the canton čl. 62 tač. c) vs by the voters in direct and secret elections (Constitution of the canton čl. 67)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 62 tač. c",
+        "quote": "izbor i smjenjivanje općinskog načelnika"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+        "article": "čl. 67",
+        "quote": "Općinskog načelnika biraju demokratskim putem, birači na neposrednim i tajnim izborima na način utvrđen zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "article": "čl. VI.3 st. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Općinske vijećnike i općinskog načelnika biraju, demokratskim putem, birači na neposrednim i tajnim izborima na cijelom području općine na način utvrđen zakonom."
+      }
+    ],
+    "explanation": "Addressee: the municipal council and the voters when the office of mayor is to be filled. Witness: the mayor's term ends. Čl. 62 c) makes the council responsible for the mayor's 'izbor'; čl. 67 has the voters elect the mayor. One office has one election. Amendment IV (9/04) rewrote čl. 67 and left čl. 62 c) standing. The federal Constitution (čl. VI.3 st. 3) agrees with čl. 67. The dismissal ('smjenjivanje') in čl. 62 c) is not part of the claim: čl. 67 says nothing about it. BIH-2272 compares the canton's law on local self-government with the federal Constitution. Priority: čl. 67 has its present words from 2004, čl. 62 is of 1996, so lex posterior can settle the pair inside the act. Doubts: (1) lex posterior; (2) čl. 62 b) speaks of 'organiziranje izbora' for the chair of the council and c) of 'izbor', so c) is hard to read as organising the voters' election, but on that reading nothing would collide. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3253",
+    "title": "Who forms the Government of Kanton 10: appointed by the župan (Constitution of the canton čl. 38, 35 tač. a) vs a candidate for prime minister named by the chair of the Assembly, who proposes the ministers (FBiH Constitution čl. V.8 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 38",
+        "quote": "Predsjednika, zamjenika predsjednika i ministre imenuje župan, a imenovanje odobrava Skupština većinom glasova zastupnika Skupštine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.8 st. 2",
+        "quote": "Kandidata za mjesto premijera kantona imenuje predsjedavajući kantonalnog zakonodavnog organa u konsultaciji sa zamjenicima predsjedavajućeg. Kandidat za mjesto premijera kantona predlaže ministre."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 35 tač. a",
+        "quote": "imenovanje Vlade"
+      }
+    ],
+    "explanation": "The twin of BIH-1810 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever chooses the members of a new Government. Witness: the župan appoints one Government; the chair of the Assembly, after consulting the deputy chairs, names another person as candidate, who proposes other ministers. Only one Government can be put to the Assembly. Where both choices lead to the same persons nothing collides. Reading: the župan's appointment is a choice and not the signing of the candidate's list; čl. 38 names no proposal by anyone. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Not verified: whether the office of župan is still filled. The Constitutional Court of FBiH found in U-25/98 that the names 'županija' and 'župan' in the Constitution of the Posavina canton are contrary to the federal one; it did not decide on the powers in this Constitution. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3254",
+    "title": "President of the Assembly of Kanton 10: elected by the Assembly by a majority of the deputies (Constitution of the canton čl. 26 tač. i, 28) vs chosen among themselves by the three candidates of the constituent peoples' clubs whom the assembly confirmed (FBiH Constitution čl. V.7 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 26 tač. i",
+        "quote": "bira predsjednika i zamjenika predsjednika Skupštine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7 st. 5",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Tri kandidata koja potvrdi skupština kantona odlučuju između sebe ko će biti predsjedavajući."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.7 st. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Svaki klub delegata predlaže jednog kandidata iz reda svojih članova za izbor na mjesto predsjedavajućeg ili zamjenika predsjedavajućeg, koje potvrđuje zakonodavni organ kantona."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 28",
+        "quote": "Ostale odluke iz svog djelokruga Skupština donosi natpolovičnom većinom glasova zastupnika u Skupštini."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 22",
+        "quote": "Skupština ima predsjednika i dva dopredsjednika koji se biraju između zastupnika Skupštine."
+      }
+    ],
+    "explanation": "The twin of BIH-1564 (Zapadnohercegovački kanton, certified). Addressee: the Assembly at its constitution. Witness: the deputies confirm the three candidates of the clubs; most of them vote for one of the three as president, while the three choose another among themselves. Čl. 26 i) has the Assembly elect the president, by the majority of čl. 28; čl. V.7 st. 5 leaves that choice to the three. Where the two choices coincide nothing collides. The number of offices is no conflict: čl. 22 has two vice-presidents, as the federal text; čl. 26 i) speaks of one 'zamjenik', a drafting difference. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) 'bira' could be read as the confirmation of čl. V.7 st. 4, and then both can be met; (2) where a people has no deputies there are fewer than three candidates; (3) the rules of procedure of the Assembly are not in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3255",
+    "title": "An act of the Assembly of Kanton 10 declared a matter of vital national interest: adopted by a majority of the deputies (Constitution of the canton čl. 28) vs only with a majority in every club of the constituent peoples (FBiH Constitution čl. V.7b st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 28",
+        "quote": "Ostale odluke iz svog djelokruga Skupština donosi natpolovičnom većinom glasova zastupnika u Skupštini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7b st. 1",
+        "quote": "U slučaju da dvotrećinska većina jednog od klubova konstitutivnih naroda u skupštini kantona odluči da se neki zakon, propis ili akt odnosi na vitalni nacionalni interes, za usvajanje takvog zakona, propisa ili akta, potrebna je većina glasova unutar svakog kluba konstitutivnih naroda zastupljenih u zakonodavnom organu kantona."
+      }
+    ],
+    "explanation": "Addressee: the Assembly deciding whether an act is adopted. Witness: two thirds of one people's club declare a vital interest; 15 of the 25 deputies vote for the act, but most of that club against it. Under čl. 28 the act is adopted: only the cases of čl. 27 need another majority. Under čl. V.7b it is not, and the question goes to the Constitutional Court. The canton's Constitution has no club of a people and no protection of vital interests. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 28 may be read as a general rule beside which the federal one applies directly, as a further condition for a special case; then the defect is only a missing procedure; (2) the rules of procedure of the Assembly, which may apply the federal procedure, are not in the corpus; (3) U-48/17 dealt with čl. 2 and 10 of this Constitution, not with čl. 28. Related: BIH-1820, rejected because that judgment had already set aside the article of another canton. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3256",
+    "title": "Selection of the judges of the cantonal and municipal courts in Kanton 10: proposed by the župan and elected by the Assembly, or appointed by the president of the cantonal court (Constitution of the canton čl. 51, 26 tač. c, 73) vs selected and appointed by the High Judicial and Prosecutorial Council (FBiH Constitution čl. V.11 tač. 2, VI.7 tač. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 51",
+        "quote": "Suce Županijskog suda predlaže župan iz reda uglednih pravnika, a bira ih Skupština"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 2",
+        "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 73",
+        "quote": "Suce općinskih sudova imenuje predsjednik Županijskog suda, nakon konzultacija sa općinskim načelnikom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 3",
+        "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 26 tač. c",
+        "quote": "bira suce Županijskog suda"
+      }
+    ],
+    "explanation": "The twin of BIH-1814 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever fills a vacant post of judge in the canton. Witness: a post at the cantonal court falls vacant: the canton's Constitution has the Assembly elect the judge on the župan's proposal, the federal one has the Council select and appoint; for a municipal court the president of the cantonal court stands on the one side. No provision of this Constitution names the Council. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Which body the 'Vijeće Federacije' is today: see BIH-0029; no reading makes it the Assembly. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3257",
+    "title": "Dismissal of the judges of the cantonal and municipal courts in Kanton 10: by consensus of the judges of the higher court (Constitution of the canton čl. 52 st. 1) vs by the High Judicial and Prosecutorial Council (FBiH Constitution čl. V.11 tač. 2, VI.7 tač. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 52 st. 1",
+        "quote": "Suci Županijskog i općinskih sudova bit će u službi do dobi od 70 godina, ukoliko ne daju ostavku ili budu smijenjeni, i to: a) suci Županijskog suda konsenzusom sudaca Vrhovnog suda Federacije, b) suci općinskih sudova konsenzusom sudaca Županijskog suda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.11 tač. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. VI.7 tač. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      }
+    ],
+    "explanation": "The twin of BIH-1559 and BIH-1815 (both certified). Addressee: whoever is to remove a judge of a court in the canton. Witness: grounds for dismissing a municipal judge are established: one Constitution asks for the consensus of the cantonal court's judges, the other for the Council's decision. As in Hercegovačko-neretvanski kanton, no provision of this Constitution names the Council, so no later rule of the same act can settle the pair. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the canton's words could be read as a condition beside the Council's decision; they name who dismisses, not who is heard. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3258",
+    "title": "Presidents of the cantonal and municipal courts in Kanton 10: elected by the court itself (Constitution of the canton čl. 53, 74) vs selected and appointed by the High Judicial and Prosecutorial Council (FBiH Constitution čl. V.11 tač. 2, VI.7 tač. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 53",
+        "quote": "Županijski sud bira predsjednika suda sukladno zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.11 tač. 2",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 74",
+        "quote": "Svaki općinski sud bira predsjednika tog suda sukladno zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 3",
+        "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      }
+    ],
+    "explanation": "The twin of BIH-1560 and BIH-1816 (both certified), here for the municipal courts too. Addressee: the court and the Council when the office of president falls vacant. Witness: the president's term ends and each text gives the choice to another body. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: both articles say 'sukladno zakonu', and the law may give the choice to the Council (state law on the Council čl. 17 tač. 1, 18; BIH-1816 states what it says); then nothing is left of the election by the court. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3259",
+    "title": "Pay of a judge in Kanton 10 after a disciplinary measure: never reduced during service (Constitution of the canton čl. 52 st. 3) vs may be reduced as a consequence of disciplinary proceedings (FBiH Constitution čl. V.11 tač. 3, VI.7 tač. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 52 st. 3",
+        "quote": "Njihova primanja i ostale naknade neće biti umanjivane tijekom njihovih službi na Županijskom i općinskom sudu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 3",
+        "quote": "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 4",
+        "quote": "Plaća i druge naknade sudiji ne mogu biti umanjeni za vrijeme vršenja sudijske funkcije, osim kao posljedica disciplinskog postupka u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "article": "čl. 58 st. 1 tač. c",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "quote": "smanjenje plaće ili naknade za iznos do 50 posto, na period do jedne godine"
+      }
+    ],
+    "explanation": "The twin of BIH-1561 and BIH-1817 (both certified). Addressee: the body that sets and pays a judge's salary. The canton's Constitution forbids any reduction; the federal one excepts disciplinary proceedings, and the state law on the Council provides the measure. Witness: a judge of the municipal court is found to have committed a disciplinary offence and the measure is a cut in pay. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the federal words only except the case from their own ban, so the permission rests on the law they refer to, which gives it; (2) the canton's ban may be read as aimed at general cuts, not at sanctions. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3260",
+    "title": "Who regulates the retirement age and conditions of service of judges in Kanton 10: the Constitution of the canton and a law of the canton (čl. 52 st. 1, 2) vs a law of the Federation (FBiH Constitution čl. V.11 tač. 3, VI.7 tač. 4)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 52 st. 2",
+        "quote": "Uvjeti službe utvrdit će se posebnim zakonom Županije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.11 tač. 3",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Navršenje starosne dobi propisane za obavezan odlazak u penziju za sudije kantonalnih sudova utvrđuje se zakonom Federacije. Uslovi obavljanja funkcije, uključujući i imunitet, za sudije kantonalnih sudova utvrđuju se zakonom Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. VI.7 tač. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se zakonom Federacije."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 52 st. 1",
+        "quote": "Suci Županijskog i općinskih sudova bit će u službi do dobi od 70 godina"
+      }
+    ],
+    "explanation": "As BIH-1562 and BIH-1818. The Assembly is told to lay down the conditions of judicial service in a law of the canton, while the federal Constitution has them laid down by a law of the Federation. Witness: the Assembly adopts such a law. Recorded as competence: each legislature can adopt its law, so the texts exclude each other only if the subject is reserved to one. The age of 70 is the same as in the state law on the Council (čl. 90), so the numbers do not collide; for the retirement age of municipal judges čl. VI.7 says only 'zakonom'. No law of the canton on judges is in the corpus. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3261",
+    "title": "Decisions of the cantonal court of Kanton 10 on appeals: final and binding (Constitution of the canton čl. 50) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (FBiH Zakon o krivičnom postupku čl. 333 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 50",
+        "quote": "Odluke županijskih sudova donesene po žalbama i odluke općinskih sudova su konačne i obvezujuće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Protiv presude vijeća žalbenog odjeljenja dozvoljena je žalba u slučaju ako je: … a) vijeće žalbenog odjeljenja preinačilo prvostepenu presudu kojom je optuženi oslobođen od optužbe i izreklo presudu kojom se optuženi proglašava krivim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "O žalbi protiv drugostepene presude odlučuje Vrhovni sud Federacije u vijeću sastavljenom od trojice sudija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. IV.C.15 st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
+      }
+    ],
+    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified). Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. The printed text has 'i odluke općinskih sudova' where the parallel constitutions have 'na odluke'. The finding uses only the decisions of the cantonal court on appeals, which are final in either reading; that the first-instance decisions of municipal courts would be final too is taken for a misprint and not claimed. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3262",
+    "title": "Which candidates of a list get its seats in the Assembly of Kanton 10: those at the top of the party (Constitution of the canton čl. 21 st. 4) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 21 st. 4",
+        "quote": "Izabrani zastupnici Skupštine iz svake stranke su osobe s vrha te stranke, prema broju dobijenih glasova. Zamjene za zastupnike vrši se od osoba koje slijede na vrhu ostatka liste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.6 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.5 st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      }
+    ],
+    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements follow the same two rules. The printed text has 's vrha te stranke', without the word 'liste' of the parallel constitutions. That it means the list follows from the second sentence ('na vrhu ostatka liste') and from čl. 21 st. 2, by which the voter votes for a party; the certify session should look at the gazette page. Readings of 'prema broju dobijenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3263",
+    "title": "Seats in the Assembly of Kanton 10: every municipality is to be represented (Constitution of the canton čl. 18 st. 3) vs all seats allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 18 st. 3",
+        "quote": "Izbornim propisima osigurat će se zastupljenost svake općine u Skupštini."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalne skupštine, općinska vijeća, odnosno skupštine općina i gradska vijeća, odnosno skupštine grada, dodjeljuju se po sistemu proporcionalne zastupljenosti, u skladu s odredbom člana 13.5 ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Raspodjela mandata za kantonalnu skupštinu i općinsko vijeće, odnosno skupštinu općine vrše se u skladu sa članom 9.5 ovog zakona."
+      }
+    ],
+    "explanation": "Compare BIH-3006 (Kanton Sarajevo, the seat of the national minorities). Addressee: the authority that allots the 25 seats. Witness: an election in which no candidate living in one of the six municipalities (čl. 6) wins a seat by the quotients and the votes for candidates. The canton's Constitution asks for that municipality to be represented; the state law allots all seats to the lists for the whole canton and knows no seat for a municipality. Doubts: (1) čl. 18 st. 3 speaks to 'izborni propisi', and those are the State's: the guarantee can be read as empty until they provide for it, a defect of another kind; (2) what it takes for a municipality to be represented is not said; (3) both rules are met whenever a deputy comes from each municipality. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3264",
+    "title": "Prosecution of a minister of Kanton 10 for an act in office: no criminal prosecution at all (Constitution of the canton čl. 43) vs the prosecutor must prosecute, and members of cantonal governments have immunity from civil liability only (FBiH Zakon o krivičnom postupku čl. 18; Zakon o imunitetu čl. 3 st. 2, 5)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 43",
+        "quote": "Župan, predsjednik i zamjenici predsjednika i ministri ne mogu biti krivično gonjeni, niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svojih ovlasti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "article": "čl. 18",
+        "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 19/03",
+        "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+        "article": "čl. 3 st. 2",
+        "quote": "Predsjednik i potpredsjednici Federacije, članovi Vlade Federacije, kao i članovi kantonalnih vlada, neće biti građanski odgovorni za bilo koji postupak izvršen u okviru njihovih dužnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 19/03",
+        "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+        "article": "čl. 5",
+        "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+      }
+    ],
+    "explanation": "The twin of BIH-3022 (Srednjobosanski kanton). Addressee: the prosecutor who has evidence that a minister committed an offence by an act in office. Witness: a minister knowingly signs an unlawful decision that gives public money to a relative's firm. ZKP čl. 18 obliges the prosecutor to prosecute; čl. 43 forbids it, and no approval lifts the bar, so ZKP čl. 223 does not fit. Civil liability is left out: the law on immunity grants it too. The Constitution of the Posavina canton (čl. 43) keeps only the civil immunity. Priority: two legal orders; no provision read says which goes first. Doubts: (1) ZKP čl. 18 gives way where 'zakonom … drugačije propisano'; a cantonal constitution is not a 'zakon' in the ordinary sense; (2) whether čl. 8 of the law on immunity, which ends earlier 'proceduralne zabrane krivičnog gonjenja', reaches a cantonal constitution (see BIH-1861, BIH-2287); (3) whether such an act is one 'u vršenju svojih ovlasti'. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3265",
+    "title": "Criminal investigation of a judge in Kanton 10 for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Constitution of the canton čl. 54 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 54 st. 2",
+        "quote": "Suci Županijskog i općinskih sudova neće biti krivično gonjeni niti odgovorni građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      }
+    ],
+    "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act in the performance of the office. Priority: different legal orders. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3266",
+    "title": "Supervision of the investigation and prosecution of offences against the laws of Kanton 10: the cantonal Government (Constitution of the canton čl. 41 tač. d) vs the prosecutor (FBiH Zakon o krivičnom postupku čl. 45 st. 2 tač. a, st. 3)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 41 tač. d",
+        "quote": "nadzor nad istragom i krivičnim gonjenjem u svezi s kršenjem županijskih zakona, kao i nadzor nad županijskom policijom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 45 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "rukovođenja i nadzora nad istragom, kao i radi upravljanja aktivnostima ovlaštenih službenih osoba"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 45 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu."
+      }
+    ],
+    "explanation": "As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3267",
+    "title": "Founding of the cantonal and municipal courts in Kanton 10: by a law of the canton (Constitution of the canton čl. 48, 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 10)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 70 st. 1",
+        "quote": "Općinski sudovi osnivaju se zakonom Županije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 4",
+        "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 22 st. 10",
+        "quote": "Općinski sudovi u Kantonu 10 su:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 48",
+        "quote": "Županijski sudovi osnivaju se zakonom Županije."
+      }
+    ],
+    "explanation": "As BIH-3024 (Srednjobosanski kanton), here for the cantonal court too. Which legislature founds a court, say a municipal one in Tomislavgrad. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and lists those of this canton with their areas (the cantonal court in Livno in čl. 25). The FBiH Constitution does not choose for municipal courts: čl. VI.7 tač. 2 has them founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3268",
+    "title": "Election of the municipal mayor in Kanton 10: by the municipal council (Zakon o lokalnoj samoupravi čl. 21 st. 2) vs by the voters in direct and secret elections (Constitution of the canton čl. 67)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+        "article": "čl. 21 st. 2",
+        "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+        "quote": "Općinskog načelnika bira općinsko vijeće dvotrećinskom većinom glasova izabranih općinskih vijećnika, na način i po postupku utvrđenom poslovnikom vijeća u skladu sa statutom općine."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+        "article": "čl. 67",
+        "quote": "Općinskog načelnika biraju demokratskim putem, birači na neposrednim i tajnim izborima na način utvrđen zakonom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 62 tač. c",
+        "quote": "izbor i smjenjivanje općinskog načelnika"
+      }
+    ],
+    "explanation": "BIH-2272 compares the same čl. 21 st. 2 with the federal Constitution; this pair stays inside the canton's own order, as BIH-3007 does beside BIH-1973. Addressee: the municipal council and the voters. Witness: the mayor's term ends: the law has the council elect the next one by two thirds, the Constitution the voters. The council's power stands also in čl. 21 st. 4, 22 item 2 and 45 st. 1 of the law. Priority: the Constitution is of higher rank and čl. 67 (Amendment IV, 9/04) is later than the law's rule (4/98); that names the norm to apply. Doubts: (1) čl. 62 tač. c of the same Constitution still makes the council responsible for the election, so the law has a footing there until that pair is settled; (2) whether a later constitution ended the earlier contrary law; (3) mayors are in fact elected by the voters, so the defect is a text left standing. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3269",
+    "title": "Term of municipal councillors in Kanton 10: two years (Zakon o lokalnoj samoupravi čl. 14 st. 2) vs four years (Constitution of the canton čl. 60)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+        "article": "čl. 14 st. 2",
+        "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+        "quote": "Mandat općinskih vijećnika je dvije godine"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+        "article": "čl. 60",
+        "quote": "Mandat članova Općinskog vijeća je četiri godine."
+      }
+    ],
+    "explanation": "BIH-2275 compares the same čl. 14 st. 2 with the federal Constitution; this pair stays inside the canton's own order. Addressee: a councillor and the council in the third year after regular elections. Under the law the term has ended; under the Constitution it runs until the end of the fourth year. Priority: the Constitution is of higher rank and čl. 60 (Amendment II, 9/04) is later than the law's rule (4/98), which names the norm to apply. Doubts: (1) whether a later constitution ended the earlier contrary law; (2) čl. 14 st. 1 has the election held 'u skladu sa Ustavom', but st. 2 sets its own number; (3) councils in fact sit for four years. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3270",
+    "title": "Entry into force of the 2024 budget execution law of Kanton 10: on the day it is adopted, 14 February 2024, thirteen days before its publication (čl. 45) vs regulations of the canton enter into force not before they are published in its gazette (Constitution of the canton čl. 29)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Hercegbosanske županije za 2024. godinu",
+        "gazette": "Narodne novine Hercegbosanske županije 2/24, 8/24, 1/25",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/03/Narodne-novine-2-2.pdf",
+        "article": "čl. 45",
+        "quote": "Ovaj Zakon stupa na snagu danom donošenja a objavit će se u „Narodnim novinama Hercegbosanske županije, i primjenjivat će se za fiskalnu 2024. godinu."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 29",
+        "quote": "Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije."
+      }
+    ],
+    "explanation": "BIH-2510 compares the same čl. 45 with the federal Constitution, recorded when the canton's Constitution was not in the corpus. Čl. 29 names the canton's gazette, so an earlier publication elsewhere, the first doubt there, does not help here. Witness: on 20 February 2024 a budget user asks whether it is bound by the law. The Assembly adopted it on 14 February and čl. 45 puts it into force that day; the issue that publishes it, 2/24, is of 27 February 2024. The clash is about 14 to 26 February 2024. The two amending laws (8/24, 1/25) have the same clause. Priority: the Constitution of the canton is above its law, which names the norm to apply. Doubts: (1) 'propisi' is read as covering laws, as čl. 26 e) says 'zakone i ostale propise'; (2) the days are over, so the finding matters only for acts done then. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3271",
+    "title": "Detention of a deputy of the Assembly of the Posavina canton: the police may arrest and the court may order detention on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs no body of the federal or cantonal authority may detain or arrest a deputy without the Assembly's approval (Constitution of the canton čl. 25 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 153 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako postoji bilo koji razlog predviđen u članu 146. ovog Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 146 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako postoji osnovana sumnja da je određena osoba učinila krivično djelo pritvor joj se može odrediti:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 148 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Pritvor se određuje rješenjem suda, a na prijedlog tužitelja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 19/03",
+        "article": "čl. 5",
+        "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+        "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 25 st. 2",
+        "quote": "Nijedan zastupnik neće biti pritvoren ili uhićen od strane bilo kojeg tijela federalne ili županijske vlasti bez odobrenja Skupštine."
+      }
+    ],
+    "explanation": "The twin of BIH-2286 (Zapadnohercegovački kanton) and BIH-1861 (both certified); čl. 25 st. 2 has the words of the former, whose model fits. Addressee: the police, the prosecutor and the court. Witness: a deputy suspected of a bribe outside the work of the Assembly is in hiding, the canton's police find the deputy, the Assembly has decided nothing. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest; the law on immunity sends criminal proceedings against members of cantonal legislatures to the ordinary law (čl. 5) and provides nothing on arrest. Priority: two legal orders and no clause of either yields. Doubts: as in BIH-2286, above all whether a cantonal constitution can bind federal bodies in criminal procedure. The amendments of 2021 (18/21) left čl. 25 as it was. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3272",
+    "title": "Vital national interests in the Assembly of the Posavina canton: also any other question that two thirds of a people's club considers such (Constitution of the canton čl. 54a) vs a list identical to that of the FBiH Constitution (čl. V.7a tač. 1), from which that clause was deleted in 2022 (Amendment CXVI)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 54a",
+        "quote": "druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa ukoliko tako smatra 2/3 jednog od klubova zastupnika konstitutivnih naroda u Skupštini."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7a tač. 1",
+        "quote": "Lista vitalnih nacionalnih interesa koji se štite u kantonima identična je listi sadržanoj u članu IV.5.17.a. ovog ustava."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 79/22, ispravka 80/22",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "article": "Amandman CXVI",
+        "quote": "U članu IV.A.17a tekst iza riječi: “sistem javnog informisanja”, a koji glasi: “i druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa, ukoliko tako smatra 2/3 jednog od klubova delegata konstitutivnih naroda u Domu naroda”, briše se."
+      }
+    ],
+    "explanation": "The twin of BIH-3019 (Srednjobosanski kanton). Addressee: the Assembly deciding with which majority a proposal passes. Witness: a law of the canton on communal services that touches none of the named interests; two thirds of one people's club declare it a vital interest. Under čl. 54a the question is thereby on the list; under the federal list as it reads since 79/22 it cannot be. The canton's list was written by the amendments of 2021 (18/21), when the federal list still had the clause, and the consolidated text of 15/23 keeps it. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the reference 'član IV.5.17.a' is read as one to čl. IV.A.17a as it stands today; (2) čl. V.7a tač. 4 and V.7b let a club declare that a question is one of the list, which presupposes the list; (3) stricter protection could be seen as an addition, but čl. V.7a tač. 1 says 'identična'. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3273",
+    "title": "Which candidates of a list get its seats in the Assembly of the Posavina canton: those at the top of the party's list (Constitution of the canton čl. 21 st. 3, 4) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 21 st. 3",
+        "quote": "Izabrani zastupnici Skupštine iz svake strane su osobe sa vrha liste te stranke, prema broju dobivenih glasova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.5 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandati za kantonalnu skupštinu koje je osvojila lista raspodjeljuju se najprije među kandidatima sa te liste, od kojih je svaki dobio najmanje dvadeset procenata (20%) od ukupnog broja važećih glasova koje je ta lista dobila, i to dodjelom mandata prema redoslijedu od najvećeg do najmanjeg broja glasova."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 21 st. 4",
+        "quote": "Zamjene za zastupnike vrši se od osoba koje slijede na vrhu ostatka liste."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 13.6 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. V.5 st. 4",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
+      }
+    ],
+    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (st. 4, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Čl. 21 st. 1 ('sukladno Ustavu Federacije i zakonu') speaks of the election by the voters and is not read as making st. 3 give way. 'Iz svake strane' is a misprint for 'stranke'. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3274",
+    "title": "Decisions of the cantonal court of the Posavina canton on appeals against municipal courts: final and binding (Constitution of the canton čl. 50) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (FBiH Zakon o krivičnom postupku čl. 333 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 50",
+        "quote": "Odluke Županijskog suda, donesene po žalbama na odluke općinskih sudova, su konačne i obavezujuće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Protiv presude vijeća žalbenog odjeljenja dozvoljena je žalba u slučaju ako je: … a) vijeće žalbenog odjeljenja preinačilo prvostepenu presudu kojom je optuženi oslobođen od optužbe i izreklo presudu kojom se optuženi proglašava krivim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 333 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "O žalbi protiv drugostepene presude odlučuje Vrhovni sud Federacije u vijeću sastavljenom od trojice sudija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. IV.C.15 st. 1",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
+      }
+    ],
+    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3275",
+    "title": "Criminal investigation of a judge in the Posavina canton for an act in office: not prevented by immunity (Zakon o VSTV čl. 87 st. 2, with st. 1) vs no prosecution for any act in office (Constitution of the canton čl. 54 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 2",
+        "quote": "Posjedovanje imuniteta neće spriječiti ili odgoditi istragu u krivičnom ili građanskom postupku koja se o nekoj stvari u skladu sa zakonom vodi protiv sudije ili tužioca."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 54 st. 2",
+        "quote": "Suci Županijskog i općinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u vršenju svoje funkcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+        "article": "čl. 87 st. 1",
+        "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+      }
+    ],
+    "explanation": "The twin of BIH-2374 (Zapadnohercegovački kanton). Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Čl. 52 st. 3 and 74 st. 3 of the same Constitution (2021) leave the immunity of judges to the law, while čl. 54 st. 2 still states it itself. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only the indictment; (3) an offence may be thought never to be an act in the performance of the office. Priority: different legal orders. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3276",
+    "title": "Supervision of the investigation and prosecution of offences against the laws of the Posavina canton: the cantonal Government (Constitution of the canton čl. 41 tač. d) vs the prosecutor (FBiH Zakon o krivičnom postupku čl. 45 st. 2 tač. a, st. 3)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 41 tač. d",
+        "quote": "nadzor nad istragom i krivičnim gonjenjem u svezi s kršenjem županijskih zakona, kao i nadzor nad županijskom policijom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 45 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "rukovođenja i nadzora nad istragom, kao i radi upravljanja aktivnostima ovlaštenih službenih osoba"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 45 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "svi organi koji učestvuju u istrazi dužni su da o svakoj poduzetoj radnji obavijeste tužitelja i da postupe po svakom njegovom zahtjevu."
+      }
+    ],
+    "explanation": "As BIH-1862 (Hercegovačko-neretvanski kanton). The Constitution gives the Government the supervision of the investigation and of the prosecution itself where a law of the canton is broken; the federal law gives the direction and supervision of the investigation to the prosecutor and binds every body taking part in it to the prosecutor's requests. Witness: the prosecutor investigates such an offence and the Government, supervising, asks for a different course. The federal Constitution gives a cantonal government only the supervision of the cantonal police (čl. V.9 tač. d). Recorded as competence: the texts assign one function to two bodies and set no conduct both would have to follow. Doubts: (1) the supervision may be general and political, without a power to direct a case; (2) čl. V.9 tač. e lets a cantonal constitution give its government further powers. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3277",
+    "title": "Founding of the municipal courts in the Posavina canton: by a law of the canton (Constitution of the canton čl. 70 st. 1) vs by the Federation's courts law itself (FBiH Zakon o sudovima čl. 4, 22 st. 2)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 70 st. 1",
+        "quote": "Općinski sudovi osnivaju se zakonom Županije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 4",
+        "quote": "Sudovi se osnivaju i ukidaju ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/28bos.htm",
+        "article": "čl. 22 st. 2",
+        "quote": "Općinski sud u Posavskom kantonu je Općinski sud u Orašju za područje općina Orašje, Domaljevac-Šamac i Odžak."
+      }
+    ],
+    "explanation": "As BIH-3024 (Srednjobosanski kanton). Which legislature founds a municipal court, say one in Odžak. The canton's Constitution leaves it to a law of the canton; the federal law founds and abolishes the courts itself and gives this canton one municipal court. The FBiH Constitution does not choose: čl. VI.7 tač. 2 has municipal courts founded 'zakonom'. The federal law prevails over other laws in the Federation (čl. 80 st. 2) and does not name constitutions. A question of competence, which has no proof predicate; the certify session may restate it as a duty_conflict on the founding of one court. No law of the canton that founds a court is in the corpus. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3278",
+    "title": "Name of an institution in Kanton 10 in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Constitution of the canton čl. 10 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Hercegbosanske županije 10/98",
+        "article": "čl. 22 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+        "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_10_2005.pdf",
+        "article": "čl. 10 st. 2",
+        "quote": "Službena pisma su latinica i ćirilica."
+      }
+    ],
+    "explanation": "BIH-1871 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from the amendments of 2005 (10/05). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3279",
+    "title": "Name of an institution in the Posavina canton in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Constitution of the canton čl. 10 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o ustanovama",
+        "gazette": "Narodne novine Županije Posavske 5/98",
+        "article": "čl. 22 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "constitution",
+        "act": "Ustav Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "article": "čl. 10 st. 2",
+        "quote": "Službena pisma su latinica i ćirilica."
+      }
+    ],
+    "explanation": "BIH-1870 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from Amendment XXXIII (18/21). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3280",
+    "title": "Appointment of the secretary of a municipal council in Kanton 10: by the council (Zakon o lokalnoj samoupravi čl. 17 st. 2) vs by the mayor, who appoints and dismisses the municipal officials (Constitution of the canton čl. 69 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o lokalnoj samoupravi",
+        "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+        "article": "čl. 17 st. 2",
+        "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+        "quote": "Općinsko vijeće bira, na prijedlog izabranih općinskih vijećnika, tajnika općinskog vijeća koji tu dužnost obavija profesionalno."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "article": "čl. 69 tač. a",
+        "quote": "imenovanje i smjenjivanje općinskih dužnosnika"
+      }
+    ],
+    "explanation": "BIH-2277 compares the same čl. 17 st. 2 with the federal Constitution (čl. VI.6 tač. a); this pair stays inside the canton's own order and stands or falls with it. Addressee: the municipal council and the mayor. Witness: the post of secretary of a municipal council is to be filled: the law has the council elect the secretary, the Constitution makes the mayor responsible for appointing the municipal 'dužnosnici'. Priority: the Constitution is of higher rank, which names the norm to apply. Doubts: (1) whether the secretary is one of the 'općinski dužnosnici' at all; the word can mean the holders of offices, and the secretary may be an official of the council itself; (2) the Constitution gives a responsibility and does not say 'only'; (3) čl. 62 tač. e lets the council adopt its own rules of procedure. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "found_in": "MH-2254",
+    "found_at": "2026-12-26"
   }
 ]

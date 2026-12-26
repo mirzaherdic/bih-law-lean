@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3253",
+  "title": "Who forms the Government of Kanton 10: appointed by the župan (Constitution of the canton čl. 38, 35 tač. a) vs a candidate for prime minister named by the chair of the Assembly, who proposes the ministers (FBiH Constitution čl. V.8 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 38",
+      "quote": "Predsjednika, zamjenika predsjednika i ministre imenuje župan, a imenovanje odobrava Skupština većinom glasova zastupnika Skupštine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.8 st. 2",
+      "quote": "Kandidata za mjesto premijera kantona imenuje predsjedavajući kantonalnog zakonodavnog organa u konsultaciji sa zamjenicima predsjedavajućeg. Kandidat za mjesto premijera kantona predlaže ministre."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 35 tač. a",
+      "quote": "imenovanje Vlade"
+    }
+  ],
+  "explanation": "The twin of BIH-1810 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever chooses the members of a new Government. Witness: the župan appoints one Government; the chair of the Assembly, after consulting the deputy chairs, names another person as candidate, who proposes other ministers. Only one Government can be put to the Assembly. Where both choices lead to the same persons nothing collides. Reading: the župan's appointment is a choice and not the signing of the candidate's list; čl. 38 names no proposal by anyone. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Not verified: whether the office of župan is still filled. The Constitutional Court of FBiH found in U-25/98 that the names 'županija' and 'župan' in the Constitution of the Posavina canton are contrary to the federal one; it did not decide on the powers in this Constitution. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3278",
+  "title": "Name of an institution in Kanton 10 in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Constitution of the canton čl. 10 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Hercegbosanske županije 10/98",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1998/broj%2010-98.pdf",
+      "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_10_2005.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "BIH-1871 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from the amendments of 2005 (10/05). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

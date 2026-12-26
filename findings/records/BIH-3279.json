@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3279",
+  "title": "Name of an institution in the Posavina canton in Cyrillic: must be in the Latin script (Zakon o ustanovama čl. 22 st. 1) vs Cyrillic is an official script (Constitution of the canton čl. 10 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o ustanovama",
+      "gazette": "Narodne novine Županije Posavske 5/98",
+      "article": "čl. 22 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Naziv ustanove mora biti na službenom jeziku i latiničnom pismu."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "constitution",
+      "act": "Ustav Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 15/23 (pročišćeni tekst; 1/96, 3/96, 7/99, 3/00, 5/00, 7/04, 18/21)",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 10 st. 2",
+      "quote": "Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "BIH-1870 compares the same čl. 22 st. 1 with the federal Constitution and is certified; this pair stays inside the canton's own order, as BIH-1863 does beside BIH-1140. Addressee: the founder and the institution. Witness: a municipality of the canton founds a library and names it in Serbian, in Cyrillic: allowed by čl. 10, which makes both scripts official in the canton, forbidden by the law. Čl. 10 has its present words from Amendment XXXIII (18/21). Priority: the Constitution is of higher rank and later than the law, which names the norm to apply. Doubts: (1) the reading that naming a script official lets a public body use it, as in the certified pair; (2) a private founder is not claimed; institutions of national communities or minorities have their own rule in čl. 22; (3) whether a later constitution ended the earlier contrary law. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

@@ -198,6 +198,6 @@ Act: `canton-posavski/ustav-zupanije-posavske` (official consolidated text 15/23
 - **Čl. 29**: a law is not in force before publication (st. 1), another regulation at the earliest on the day of adoption (st. 2, since 2021). A bylaw in force 'danom donošenja' therefore fits here, unlike in Kanton 10 and ŽZH (čl. 29 there).
 - **Gaps in the text**: čl. 14 does not say with whom the bodies cooperate (Kanton 10 and ŽZH: the ombudsmen); čl. 47 st. 1 not by what publicity is limited; čl. 54b st. 2 not from when the seven days run; čl. 54b st. 1 names only a law; čl. 68 makes
   the mayor incompatible with 'općinsko vijeće', not with a councillor.
-- **Leads, not findings** (for MH-2254): čl. 25 st. 2 (no arrest of a member without the Assembly's approval) beside the ZKP, the pair of BIH-1861 and BIH-2286; čl. 54a, last item (other questions by two thirds of a club) beside Amendment CXVI, as BIH-3019;
+- **Leads**, settled in MH-2254 (`documentation/leads/mh-2254-k10-posavina-constitutions.md`): čl. 25 st. 2 (no arrest of a member without the Assembly's approval) beside the ZKP, the pair of BIH-1861 and BIH-2286; čl. 54a, last item (other questions by two thirds of a club) beside Amendment CXVI, as BIH-3019;
   čl. 54 st. 2 (immunity of judges in the Constitution) against čl. 52 st. 3 and 74 st. 3 (set by law); čl. 70 st. 1 (municipal courts founded by a law of the canton) against čl. 48 ('zakonom') and the FBiH courts law, as BIH-3024;
   čl. 21 (closed lists) beside the Izborni zakon, as BIH-3021; čl. 75 st. 1 (who proposes amendments).

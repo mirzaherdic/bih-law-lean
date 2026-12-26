@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3263",
+  "title": "Seats in the Assembly of Kanton 10: every municipality is to be represented (Constitution of the canton čl. 18 st. 3) vs all seats allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 18 st. 3",
+      "quote": "Izbornim propisima osigurat će se zastupljenost svake općine u Skupštini."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati za kantonalne skupštine, općinska vijeća, odnosno skupštine općina i gradska vijeća, odnosno skupštine grada, dodjeljuju se po sistemu proporcionalne zastupljenosti, u skladu s odredbom člana 13.5 ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.5 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Raspodjela mandata za kantonalnu skupštinu i općinsko vijeće, odnosno skupštinu općine vrše se u skladu sa članom 9.5 ovog zakona."
+    }
+  ],
+  "explanation": "Compare BIH-3006 (Kanton Sarajevo, the seat of the national minorities). Addressee: the authority that allots the 25 seats. Witness: an election in which no candidate living in one of the six municipalities (čl. 6) wins a seat by the quotients and the votes for candidates. The canton's Constitution asks for that municipality to be represented; the state law allots all seats to the lists for the whole canton and knows no seat for a municipality. Doubts: (1) čl. 18 st. 3 speaks to 'izborni propisi', and those are the State's: the guarantee can be read as empty until they provide for it, a defect of another kind; (2) what it takes for a municipality to be represented is not said; (3) both rules are met whenever a deputy comes from each municipality. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

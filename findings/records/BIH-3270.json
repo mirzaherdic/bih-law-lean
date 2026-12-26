@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3270",
+  "title": "Entry into force of the 2024 budget execution law of Kanton 10: on the day it is adopted, 14 February 2024, thirteen days before its publication (čl. 45) vs regulations of the canton enter into force not before they are published in its gazette (Constitution of the canton čl. 29)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Hercegbosanske županije za 2024. godinu",
+      "gazette": "Narodne novine Hercegbosanske županije 2/24, 8/24, 1/25",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/03/Narodne-novine-2-2.pdf",
+      "article": "čl. 45",
+      "quote": "Ovaj Zakon stupa na snagu danom donošenja a objavit će se u „Narodnim novinama Hercegbosanske županije, i primjenjivat će se za fiskalnu 2024. godinu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "article": "čl. 29",
+      "quote": "Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije."
+    }
+  ],
+  "explanation": "BIH-2510 compares the same čl. 45 with the federal Constitution, recorded when the canton's Constitution was not in the corpus. Čl. 29 names the canton's gazette, so an earlier publication elsewhere, the first doubt there, does not help here. Witness: on 20 February 2024 a budget user asks whether it is bound by the law. The Assembly adopted it on 14 February and čl. 45 puts it into force that day; the issue that publishes it, 2/24, is of 27 February 2024. The clash is about 14 to 26 February 2024. The two amending laws (8/24, 1/25) have the same clause. Priority: the Constitution of the canton is above its law, which names the norm to apply. Doubts: (1) 'propisi' is read as covering laws, as čl. 26 e) says 'zakone i ostale propise'; (2) the days are over, so the finding matters only for acts done then. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}

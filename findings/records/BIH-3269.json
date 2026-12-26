@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3269",
+  "title": "Term of municipal councillors in Kanton 10: two years (Zakon o lokalnoj samoupravi čl. 14 st. 2) vs four years (Constitution of the canton čl. 60)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o lokalnoj samoupravi",
+      "gazette": "Narodne novine Hercegbosanske županije 4/98, 13/00, 10/05",
+      "article": "čl. 14 st. 2",
+      "url": "https://vstv.pravosudje.ba/vstvfo/H/10/article/162224",
+      "quote": "Mandat općinskih vijećnika je dvije godine"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+      "article": "čl. 60",
+      "quote": "Mandat članova Općinskog vijeća je četiri godine."
+    }
+  ],
+  "explanation": "BIH-2275 compares the same čl. 14 st. 2 with the federal Constitution; this pair stays inside the canton's own order. Addressee: a councillor and the council in the third year after regular elections. Under the law the term has ended; under the Constitution it runs until the end of the fourth year. Priority: the Constitution is of higher rank and čl. 60 (Amendment II, 9/04) is later than the law's rule (4/98), which names the norm to apply. Doubts: (1) whether a later constitution ended the earlier contrary law; (2) čl. 14 st. 1 has the election held 'u skladu sa Ustavom', but st. 2 sets its own number; (3) councils in fact sit for four years. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+  "found_in": "MH-2254",
+  "found_at": "2026-12-26"
+}
