@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2362 · Cross-check of BIH-2674, 2676, 2678, 2679 (suspension or dismissal of school staff on an indictment against FBiH ZKP čl. 19): all four certified.
 - 2026-12-26 · MH-2363 · Cross-check: BIH-2689 certified; BIH-2682 and BIH-2684 stay candidates (čl. 19 ZKP may itself give the day of the suspension; 'donosi odluku' may be a power)
 - 2026-12-26 · MH-2345 · Candidate search of the state Krivični zakon (37/03 to 47/23), whole act, with the state laws that refer to it and the FBiH and RS codes: 32 candidates (BIH-3559 to BIH-3590), four schedules, all leads of the notes file judged; the parts that need the criminal procedure and sanctions laws wait for MH-96
 - 2026-12-26 · MH-2359 · State election law (Izborni zakon BiH, 307 articles) searched whole and against the constitutions, Brčko Statute, assembly, VSTV and local self-government laws: 9 candidates (BIH-3778 to 3783, 3789 to 3791); ten leads decided; pairs with the constitutions left to MH-2357 and MH-2358
