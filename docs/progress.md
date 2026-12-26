@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2215 · BIH-3222 and BIH-3224 proved (each on a stated reading, the other reading as a control); BIH-3214 rejected: a registered taxpayer is outside Zakon o PDV čl. 44 st. 1 by its st. 2
 - 2026-12-26 · MH-2214 · VAT law against its rulebook (MH-1813 batch 4): BIH-3215, 3216, 3230, 3231, 3233 proved once; BIH-3234 stays a candidate (open: whether the tool charge belongs to the base of the exported parts, Zakon o PDV čl. 20 st. 2 tač. 4)
 - 2026-12-26 · MH-2216 · Recheck of BIH-0501 (interest on a late VAT refund): certified to rejected; the later state law on indirect tax procedure (89/05) čl. 14 st. 4 with its priority clause čl. 2 st. 2 displaces Zakon o PDV čl. 52 st. 7, and the rulebook follows it (Bih0501.not_genuine); rule added to conflicts.md
 - 2026-12-26 · MH-2201 · Certify batch 2 of MH-1809: BIH-3196 to 3199 and 3201 proved once (indirect tax fines against čl. 19 of the state Zakon o prekršajima). BIH-3199 and 3201 moved to points of the VAT law that čl. 103 st. 3 of the indirect tax procedure law does not displace; BIH-3200 left to a follow-up (cap of five)

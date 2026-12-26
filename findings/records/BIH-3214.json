@@ -3,7 +3,7 @@
   "title": "Taxpayer whose VAT number was withdrawn, with a yearly turnover between 50.000 and 100.000 KM: must apply for its return (Pravilnik o registraciji i upisu u Jedinstveni registar čl. 43 st. 4) vs is not a taxable person below 100.000 KM (Zakon o PDV čl. 44 st. 1, čl. 57 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -37,5 +37,6 @@
   "explanation": "Who: a small trader whose number was withdrawn under st. 3 because its turnover was not above 50.000 KM. Witness: next year it reaches 70.000 KM and expects no more. The rulebook obliges it to apply for the number, 'with proof that the threshold is passed'; under the law it is not a taxable person and may stay out. The law's threshold was raised to 100.000 KM (80/23) and the rulebook (51/12, 68/16) kept the old figure. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 44 st. 2 of the law excludes from st. 1 a person 'previously registered, that is, whose turnover was above' the amount; a person whose number was withdrawn was registered before, and on a wide reading stays a taxable person whatever its turnover. Čl. 62 st. 1 lets registration end below the threshold, which speaks against that; (2) in formal terms the registration may still exist while only the number is withdrawn. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
   "explanation_bs": "Pravilnik i dalje traži povrat oduzetog broja kada promet pređe 50.000 KM, iako je zakonski prag od 2023. godine 100.000 KM.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No situation falls under both norms (BihLaw.Findings.Bih3214.no_conflict). Rulebook čl. 43 st. 4 speaks to the 'obveznik', by its čl. 2 a person registered and entered in the Register; the number is withdrawn under st. 3 'u postupku prestanka registracije', which ends later by its own decision (st. 9), so its former holder is still registered. Zakon o PDV čl. 44 st. 2 takes exactly that person out of st. 1: 'Odredba stava 1. ovog člana ne odnosi se na obveznika koji je prethodno registriran, odnosno čiji je ukupan promet bio veći od iznosa …'. So the law does not say that a registered person below 100.000 KM is no taxable person. Once the registration has been ended (čl. 62), the rulebook's duty no longer reaches the person (no_collision_after_deregistration). This rests on reading 'odnosno' as joining two cases, an inference from čl. 62 st. 1, which still calls the registered person below the amount 'obveznik' and has the registration end by a decision the UIO may make. If both limbs were needed, a registered trader who was never above 100.000 KM would fall under st. 1 and the rules would collide (conflict_if_both_limbs); that reading is not taken. What remains is an outdated figure: the rulebook kept 50.000 KM when the law went to 100.000 KM (80/23)."
 }

@@ -1,6 +1,6 @@
 {
   "id": "BIH-3222",
-  "title": "Buyer at an auction of seized goods who pays the rest of the price after five days but within five working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs loses the deposit only after five working days (čl. 73 st. 8 tač. b)",
+  "title": "Buyer at an auction of seized property who pays the rest of the price after 5 days (real estate: 15) but within 5 (15) working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs in time under the demand for payment (čl. 73 st. 8 tač. b)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -20,9 +20,9 @@
       "rank": "bylaw",
       "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
       "gazette": "Službeni glasnik BiH 35/20",
-      "article": "čl. 70 st. 2 tač. e",
+      "article": "čl. 70 st. 2 tač. h",
       "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-      "quote": "depozit zadržava UIO, ako učesnik na aukciji ne ispuni obavezu plaćanja cijene koju ponudi u toku aukcije"
+      "quote": "razliku između depozita i prodajne cijene treba platiti najkasnije u roku 5 dana od dana održavanja aukcije, odnosno u roku od 15 dana od dana održavanja aukcije ukoliko se radi o nepokretnoj imovini"
     },
     {
       "jurisdiction": "state",
@@ -34,8 +34,12 @@
       "quote": "ako to ne učini najmanje u toku sljedećih 5, odnosno 15 radnih dana, gubi pravo na povrat depozita"
     }
   ],
-  "explanation": "Who: buyers at auctions of the Authority. Witness: auction on Thursday 5 November 2026; the buyer pays on Wednesday 11 November, the sixth calendar day and the fourth working day. By čl. 71 st. 5 and čl. 70 st. 2 tač. h (which names the day of the auction as the start) the time ended on Tuesday, and the deposit is kept; by čl. 73 st. 8 tač. b the deposit is lost only if payment is not made within five working days. For real estate the same with 15 days. Priority: one rulebook, no order. Doubts: (1) 'radnih' can be read with 15 only; (2) čl. 73 st. 8 tač. b is a warning given by the chair, not the time limit itself. The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Proved in MH-2215 on one stated reading of čl. 73 st. 8 tač. b, the other giving no conflict (below); cross-check pending. Who: buyers at auctions held by the Authority's Board. Witness: the Board auctions an unencumbered flat (čl. 78 st. 2) on Thursday 5 November 2026 and the buyer pays the difference on Tuesday 24 November, the 19th day and the 13th working day. Čl. 71 st. 5 with čl. 70 st. 2 tač. h (which counts from the day of the auction) ended the time on Friday 20 November. After the auction the chair of the Board demands payment, warning that the deposit is lost if it is not made within the next '5, odnosno 15 radnih dana' (čl. 73 st. 8 tač. b): on that count the buyer is in time. For a car sold the same day and paid on Wednesday 11 November (6th day, 4th working day) the same (conflict_movable). One rulebook, the same buyers, no clause on priority: no rule decides (unsettled_within_act). Readings: (1) 'dana' are calendar days, since the rulebook writes 'radnih dana' where it means them; (2) 'radnih' could go with 15 only: then movable property does not collide (no_collision_movable_calendar), real estate still does, so the theorem is proved for both; (3) open: the demand fixes the time to pay (taken: it is the only demand the buyer receives and names one period, and čl. 70 st. 2 tač. e and h tie the loss of the deposit to the duty to pay with its time), or it only delays the loss of the deposit, so that a buyer who pays on day 19 is late but keeps the deposit; then nothing collides (no_collision_if_sanction_only). The text does not exclude the second. The Zakon o postupku prinudne naplate indirektnih poreza sets no time to pay (čl. 16 st. 1). The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
   "explanation_bs": "Rok za doplatu cijene je 5 (15) dana u čl. 70 i 71, a 5 (15) radnih dana u čl. 73, pa kupac istog dana i kasni i ne kasni.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3222",
+    "theorem": "BihLaw.Findings.Bih3222.conflict"
+  }
 }

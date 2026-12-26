@@ -169339,7 +169339,7 @@
     "title": "Taxpayer whose VAT number was withdrawn, with a yearly turnover between 50.000 and 100.000 KM: must apply for its return (Pravilnik o registraciji i upisu u Jedinstveni registar čl. 43 st. 4) vs is not a taxable person below 100.000 KM (Zakon o PDV čl. 44 st. 1, čl. 57 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -169373,7 +169373,8 @@
     "explanation": "Who: a small trader whose number was withdrawn under st. 3 because its turnover was not above 50.000 KM. Witness: next year it reaches 70.000 KM and expects no more. The rulebook obliges it to apply for the number, 'with proof that the threshold is passed'; under the law it is not a taxable person and may stay out. The law's threshold was raised to 100.000 KM (80/23) and the rulebook (51/12, 68/16) kept the old figure. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 44 st. 2 of the law excludes from st. 1 a person 'previously registered, that is, whose turnover was above' the amount; a person whose number was withdrawn was registered before, and on a wide reading stays a taxable person whatever its turnover. Čl. 62 st. 1 lets registration end below the threshold, which speaks against that; (2) in formal terms the registration may still exist while only the number is withdrawn. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
     "explanation_bs": "Pravilnik i dalje traži povrat oduzetog broja kada promet pređe 50.000 KM, iako je zakonski prag od 2023. godine 100.000 KM.",
     "found_in": "MH-1813",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No situation falls under both norms (BihLaw.Findings.Bih3214.no_conflict). Rulebook čl. 43 st. 4 speaks to the 'obveznik', by its čl. 2 a person registered and entered in the Register; the number is withdrawn under st. 3 'u postupku prestanka registracije', which ends later by its own decision (st. 9), so its former holder is still registered. Zakon o PDV čl. 44 st. 2 takes exactly that person out of st. 1: 'Odredba stava 1. ovog člana ne odnosi se na obveznika koji je prethodno registriran, odnosno čiji je ukupan promet bio veći od iznosa …'. So the law does not say that a registered person below 100.000 KM is no taxable person. Once the registration has been ended (čl. 62), the rulebook's duty no longer reaches the person (no_collision_after_deregistration). This rests on reading 'odnosno' as joining two cases, an inference from čl. 62 st. 1, which still calls the registered person below the amount 'obveznik' and has the registration end by a decision the UIO may make. If both limbs were needed, a registered trader who was never above 100.000 KM would fall under st. 1 and the rules would collide (conflict_if_both_limbs); that reading is not taken. What remains is an outdated figure: the rulebook kept 50.000 KM when the law went to 100.000 KM (80/23)."
   },
   {
     "id": "BIH-3215",
@@ -169726,7 +169727,7 @@
   },
   {
     "id": "BIH-3222",
-    "title": "Buyer at an auction of seized goods who pays the rest of the price after five days but within five working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs loses the deposit only after five working days (čl. 73 st. 8 tač. b)",
+    "title": "Buyer at an auction of seized property who pays the rest of the price after 5 days (real estate: 15) but within 5 (15) working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs in time under the demand for payment (čl. 73 st. 8 tač. b)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -169746,9 +169747,9 @@
         "rank": "bylaw",
         "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
         "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 70 st. 2 tač. e",
+        "article": "čl. 70 st. 2 tač. h",
         "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "depozit zadržava UIO, ako učesnik na aukciji ne ispuni obavezu plaćanja cijene koju ponudi u toku aukcije"
+        "quote": "razliku između depozita i prodajne cijene treba platiti najkasnije u roku 5 dana od dana održavanja aukcije, odnosno u roku od 15 dana od dana održavanja aukcije ukoliko se radi o nepokretnoj imovini"
       },
       {
         "jurisdiction": "state",
@@ -169760,10 +169761,14 @@
         "quote": "ako to ne učini najmanje u toku sljedećih 5, odnosno 15 radnih dana, gubi pravo na povrat depozita"
       }
     ],
-    "explanation": "Who: buyers at auctions of the Authority. Witness: auction on Thursday 5 November 2026; the buyer pays on Wednesday 11 November, the sixth calendar day and the fourth working day. By čl. 71 st. 5 and čl. 70 st. 2 tač. h (which names the day of the auction as the start) the time ended on Tuesday, and the deposit is kept; by čl. 73 st. 8 tač. b the deposit is lost only if payment is not made within five working days. For real estate the same with 15 days. Priority: one rulebook, no order. Doubts: (1) 'radnih' can be read with 15 only; (2) čl. 73 st. 8 tač. b is a warning given by the chair, not the time limit itself. The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+    "explanation": "Proved in MH-2215 on one stated reading of čl. 73 st. 8 tač. b, the other giving no conflict (below); cross-check pending. Who: buyers at auctions held by the Authority's Board. Witness: the Board auctions an unencumbered flat (čl. 78 st. 2) on Thursday 5 November 2026 and the buyer pays the difference on Tuesday 24 November, the 19th day and the 13th working day. Čl. 71 st. 5 with čl. 70 st. 2 tač. h (which counts from the day of the auction) ended the time on Friday 20 November. After the auction the chair of the Board demands payment, warning that the deposit is lost if it is not made within the next '5, odnosno 15 radnih dana' (čl. 73 st. 8 tač. b): on that count the buyer is in time. For a car sold the same day and paid on Wednesday 11 November (6th day, 4th working day) the same (conflict_movable). One rulebook, the same buyers, no clause on priority: no rule decides (unsettled_within_act). Readings: (1) 'dana' are calendar days, since the rulebook writes 'radnih dana' where it means them; (2) 'radnih' could go with 15 only: then movable property does not collide (no_collision_movable_calendar), real estate still does, so the theorem is proved for both; (3) open: the demand fixes the time to pay (taken: it is the only demand the buyer receives and names one period, and čl. 70 st. 2 tač. e and h tie the loss of the deposit to the duty to pay with its time), or it only delays the loss of the deposit, so that a buyer who pays on day 19 is late but keeps the deposit; then nothing collides (no_collision_if_sanction_only). The text does not exclude the second. The Zakon o postupku prinudne naplate indirektnih poreza sets no time to pay (čl. 16 st. 1). The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
     "explanation_bs": "Rok za doplatu cijene je 5 (15) dana u čl. 70 i 71, a 5 (15) radnih dana u čl. 73, pa kupac istog dana i kasni i ne kasni.",
     "found_in": "MH-1813",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3222",
+      "theorem": "BihLaw.Findings.Bih3222.conflict"
+    }
   },
   {
     "id": "BIH-3223",
@@ -169843,10 +169848,14 @@
         "quote": "Zahtjev se može podnijeti nakon pljenidbe imovine, a najkasnije do izdavanja naloga za prodaju iste."
       }
     ],
-    "explanation": "Who: owners of things seized at a debtor's. Witness: a leasing company learns of the seizure of its machine from the notice of the auction, after the sale order, and claims it five days before the sale. The law gives the claim without a time limit, and has the enforcement of that thing suspended (st. 2); the rulebook no longer admits it. The sale order is served on the debtor and known holders of rights (rulebook čl. 69 st. 4), so an owner unknown to the Authority may learn of it only from the notice. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the Authority may issue regulations for carrying out enforced collection (law čl. 23 st. 3), and a time limit may be such a rule; (2) the owner keeps the civil action before the court (rulebook čl. 39, 40). Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+    "explanation": "Proved in MH-2215 on one stated reading of the law, the other giving no conflict (below); cross-check pending. Who: owners of things seized at a debtor's. Witness: a leasing company learns of the seizure of its machine from the notice of the auction, after the sale order, and claims it five days before the sale (the sale begins at least 10 days after the order is served, rulebook čl. 69 st. 6). Law čl. 8 st. 1 lets it lodge the claim and names no last day; st. 2 then has the enforcement of that thing suspended. Rulebook čl. 41 st. 2 admits the claim 'najkasnije do izdavanja naloga za prodaju'. The sale order is served on the debtor, the spouse, the depositary and other holders of real rights (čl. 69 st. 4), so an owner unknown to the Authority may learn of it only from the notice. Priority: a rulebook against its law; rank does not settle it (unsettled_of_rank_ne). Open reading: the law is silent on a time limit. Taken: the claim is open while the thing is seized and not yet sold, and a last day after which it is lost takes away a right and the suspension of st. 2, which is no working out ('razrada', čl. 2 st. 2 tač. b) of the law; where the law wants a time limit it sets one (čl. 22 st. 3, 10 days for objections), and where it leaves conditions to bylaws it says so (čl. 16 st. 1, the sale). Not taken but not excluded: the general power to issue regulations for carrying out enforced collection (čl. 23 st. 3) covers such a limit; then nothing collides (no_collision_if_limit_left_to_bylaw). The owner keeps the civil action before the court (rulebook čl. 39, 40), but that is another remedy, without the suspension of čl. 8 st. 2. Control: before the sale order nothing collides (no_collision_before_sale_order). Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
     "explanation_bs": "Zakon trećoj strani daje zahtjev bez roka, a pravilnik ga prima samo do izdavanja naloga za prodaju.",
     "found_in": "MH-1813",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3224",
+      "theorem": "BihLaw.Findings.Bih3224.conflict"
+    }
   },
   {
     "id": "BIH-3225",
