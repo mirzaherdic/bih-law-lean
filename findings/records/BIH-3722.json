@@ -1,0 +1,53 @@
+{
+  "id": "BIH-3722",
+  "title": "Death of a spouse's parent when the worker in Kanton Sarajevo has used the seven days of paid absence: a right to 'more than seven' days, with no rule on how many (KS Zakon o radu čl. 8)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o radu u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 19/00",
+      "article": "čl. 1 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/19_00.pdf",
+      "quote": "Ovim zakonom u Kantonu Sarajevo (u daljem tekstu: Kanton), uređuje se: … trajanje plaćenog odsustva u slučajevima koji nisu regulisani Federalnim zakonom;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o radu u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 19/00",
+      "article": "čl. 8 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/19_00.pdf",
+      "quote": "u slučaju smrti člana uže porodice ili člana domaćinstva, odnosno roditelja supruge odnosno supruga, zaposlenik ima pravo na više od sedam radnih dana plaćenog odsustva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 53 st. 6",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Radnik ima pravo na plaćeno odsustvo i u drugim slučajevima i za vrijeme utvrđeno propisom kantona, kolektivnim ugovorom ili pravilnikom o radu."
+    }
+  ],
+  "explanation": "Addressees: worker and employer, and the inspector who fines an employer that does not enable the absence of čl. 8 (čl. 15 tač. 4). The act says it regulates how long paid absence lasts in the cases the federal law does not cover. For the death of a spouse's parent after the seven days are used it gives a right beyond seven days and no length, and names nobody who sets it. A collective agreement or a rulebook may fill this (federal čl. 53 st. 6); an employer of up to 30 workers need not have a rulebook (federal čl. 118 st. 1). Doubts: 'više od sedam' may be read as at least one more day, or as leaving the number to the employer. The Zeničko-dobojski law has no such gap: its čl. 7 has the employer set the length. A gap has no proof predicate and stays a candidate. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
+  "found_in": "MH-2355",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "how long paid absence lasts in the cases the federal law does not regulate (čl. 1: 'trajanje plaćenog odsustva u slučajevima koji nisu regulisani Federalnim zakonom')",
+    "domain_norm": 1,
+    "situation": "A worker of an employer with ten workers, no rulebook and no collective agreement on absence, has used seven days this year; the father of the worker's spouse dies.",
+    "searched": [
+      "KS Zakon o radu čl. 1 to 16 whole: čl. 7 limits the absence to seven days, čl. 8 goes above and names no number, čl. 15 tač. 4 only fines",
+      "FBiH Zakon o radu čl. 53 st. 1 and 2: a spouse's parent is not in the list of the immediate family",
+      "FBiH Zakon o radu čl. 53 st. 6: refers back to the cantonal regulation, a collective agreement or a rulebook",
+      "FBiH Zakon o radu čl. 54: unpaid absence only",
+      "FBiH Zakon o radu čl. 118 st. 1: a rulebook is required only above 30 workers"
+    ],
+    "not_discretion": "Čl. 8 gives the worker a right ('ima pravo') and leaves the number to nobody, unlike čl. 7 of the Zeničko-dobojski law ('utvrđuje poslodavac'); the federal rule for other cases sends back to the cantonal regulation."
+  }
+}

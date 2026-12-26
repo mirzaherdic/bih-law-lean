@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3718",
+  "title": "Trainee with secondary education in Kanton Sarajevo taken on for less complex work: contract for three months (KS Zakon o radu čl. 2, 15) vs for a fixed term of at most one year (FBiH Zakon o radu čl. 32 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o radu u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 19/00",
+      "article": "čl. 2 st. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/19_00.pdf",
+      "quote": "Ugovor o radu sa pripravnikom poslodavac zaključuje, ako Zakonom nije drugačije određeno, na vrijeme od: … tri mjeseca za pripravnike sa SSS, odnosno III i IV stepenom stručne spreme, a radi se o manje složenim poslovima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 32 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Ugovor o radu sa pripravnikom zaključuje se na određeno vrijeme, a najduže godinu dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o radu u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 19/00",
+      "article": "čl. 15 st. 1 tač. 1",
+      "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/19_00.pdf",
+      "quote": "zaključi ugovor o radu kojim je ugovoreno trajanje pripravničkog staža duže od zakonom predviđenog (član 2.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 181",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
+    }
+  ],
+  "explanation": "Addressee: the employer. Witness: an employer in Sarajevo and a trainee with a secondary school diploma agree on a six-month trainee contract for work of low complexity. The cantonal law lays down three months for that case and fines a longer one; the federal law allows any fixed term up to one year. Doubts: (1) both laws yield to another law: 'ako zakonom nije drugačije određeno' (federal) and 'ako Zakonom nije drugačije određeno' (cantonal, by the capital letter perhaps the federal law). If the federal clause takes in a cantonal law, the three months stand and nothing collides; čl. 33 of the same law names 'propis kantona' beside 'zakon', which speaks against it. If the cantonal clause takes in the federal maximum, the canton yields. (2) čl. 2 may bind only the choice between simple and complex work, which the employer assesses. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
+  "found_in": "MH-2355",
+  "found_at": "2026-12-26"
+}

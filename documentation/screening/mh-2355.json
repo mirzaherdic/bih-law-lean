@@ -1,0 +1,173 @@
+{
+ "issue": "MH-2355",
+ "kind": "sweep",
+ "title": "Labour laws of Zeničko-dobojski kanton and Kanton Sarajevo: within themselves, against the FBiH laws on labour, peaceful settlement of labour disputes and misdemeanours, and the cantons' own rules on paid absence and trainees",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-radu-zenicko-dobojskog-kantona",
+   "fingerprint": "79762afdb78f627f707b4f169085e80d03b6a756ccde95a0f6b345b83944d517",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo",
+   "fingerprint": "39533378c7a4f25fa97dff0a7cd642ea92c65c6a680cbc863a33e7a38c8e32b4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "Both laws read whole and compared with the federal articles the leads file lists. The cantons' other laws were searched by keyword (paid absence, trainees) and the provisions found were read, not those laws whole. Dropped pairs with reasons in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3717",
+     "BIH-3718",
+     "BIH-3719",
+     "BIH-3720",
+     "BIH-3721",
+     "BIH-3723",
+     "BIH-3724",
+     "BIH-3725",
+     "BIH-3726"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "Trainees by education and work (KS čl. 2) and offenders (ZDK čl. 13) each get one outcome in one provision; no two provisions of an act sort the same cases by several features. Pairs with the federal laws were compared by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "The numbers (30 % of working time, 15 workers, 7 days, 30 to 45 days, time limits, fines) are single conditions or outcomes; no two provisions of an act sort the same cases by an amount. The doubling of ZDK čl. 14 is computed and was read by hand. Pairs across acts were compared by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "Every condition read; none excludes itself. ZDK čl. 1 c) names the conciliation council after part four ended: a leftover in the scope article, not a rule.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "Every duty read with what starts it: exam within 30 days and again within three months (KS čl. 4), again within one month (ZDK čl. 4), absence for sessions (ZDK čl. 6a). Each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "definitions.py finds no definition in either act; ZDK čl. 2 takes the federal ones.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-radu-zenicko-dobojskog-kantona corpus/canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "Each matter of the two scope articles (čl. 1) read against its rules. KS čl. 8 gives no length. ZDK čl. 6 st. 2 and 6a, and trainees with a higher degree on less complex work (KS čl. 2), have an outcome: leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3722"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "ZDK: part four ended with 7/24; čl. 6a and 13 are of 24/25; all norms cited govern together. KS: 19/00 carries out the federal law 43/99, ended by 26/16 čl. 183; čl. 181 does not end cantonal laws left as they were, and no act list read shows a repeal. Open, and stated in every candidate on that law.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK čl. 1–16, 6a (all)",
+     "KS čl. 1–16 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2355-zdk-ks-labour-laws.md"
+    ],
+    "note": "No shares or quotas; the rules on the exam commission (ZDK čl. 4 st. 2, KS čl. 3) and the council (KS čl. 11) can be met together.",
+    "whole_act": true
+   }
+  ]
+ }
+}

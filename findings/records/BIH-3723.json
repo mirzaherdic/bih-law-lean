@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3723",
+  "title": "Employer in Zeničko-dobojski kanton who tries, without success, to keep the labour inspector from an inspection: fined (Zakon o radu Zeničko-dobojskog kantona čl. 13 st. 1 tač. b) vs an attempted misdemeanour is not punishable (FBiH Zakon o prekršajima čl. 2 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o radu Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/17, 7/24, 24/25",
+      "article": "čl. 13 st. 1 tač. b",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7412",
+      "quote": "onemogući ili pokuša onemogućiti kantonalnog inspektora rada u provođenju nadzora (član 11.)."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o radu Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/17, 7/24, 24/25",
+      "article": "čl. 13 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7412",
+      "quote": "kaznit će se poslodavac-pravno lice ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 2 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Pokušaj izvršenja prekršaja nije kažnjiv."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Addressees: the inspector who issues a misdemeanour order and the court. Witness: a company tries to turn the cantonal labour inspector away at the gate; the inspector gets in and completes the inspection. The cantonal law fines an employer that 'pokuša onemogućiti' the supervision; the federal misdemeanour law says that an attempt to commit a misdemeanour is not punishable, without an exception for other laws. Main doubt: the cantonal law may be read as making the attempt a complete misdemeanour of its own; then nothing is merely attempted and nothing collides. For the clash: the item names the completed obstruction first and its attempt second, so what it punishes in the second limb is the attempt of the first, and if a law could avoid čl. 2 st. 7 by naming the attempt, that paragraph would bind no one. Priority: čl. 113 st. 2 names the federal law as the one to apply, but across legal orders that is a finding of subordinate illegality, not a settled pair (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). The responsible person and an employer who is a natural person are fined for the same act (čl. 13 st. 2, 3). The cantonal rule is later than the federal law (1/17; čl. 13 replaced by 24/25). Cantonal text: 1/17 with 7/24 and 24/25 applied by hand, not an official consolidated text. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
+  "found_in": "MH-2355",
+  "found_at": "2026-12-26"
+}
