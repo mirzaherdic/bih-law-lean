@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1774 · RS rulebooks 86/14 on evidence for naturalisation and on citizenship records searched within themselves and against the RS law, the state law and the three state rulebooks 7/14: 11 candidates (BIH-3145 to BIH-3155), all from the evidence rulebook; the records rulebook gave none
 - 2026-12-26 · MH-1776 · Certify (MH-1090 batch 2): BIH-2002 (commission returned when no guarantee is issued), BIH-2003 (a canton's fee for guarantee requests), BIH-2004 (cantonal and city enterprises as debtors of the Federation), BIH-2008 (loans of the Zenica Institute, if in the general government sector) proved; BIH-2001 rejected (čl. 39 st. 6 of the debt law makes the minister's criteria a condition); cross-check MH-2173
 - 2026-12-26 · MH-1775 · Cross-check of BIH-1993, 1995, 1996 (FBiH safety at work): all three proved by an independent second formalization with the same conditions; certified
 - 2026-12-26 · MH-1768 · BIH-1549 stays a candidate: municipal statutes and pay decisions point both ways and no judgment or ministry opinion was found that decides whether a municipal attorney's office is a municipal body of authority (45/10 čl. 60 st. 1); BIH-1541 stays certified, its canton's law answers the question itself

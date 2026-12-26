@@ -136,7 +136,7 @@ Acts: `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavlja
 - Twins of the state rulebooks on evidence, on the guarantee (7/14) and on records: RE čl. 2–7 follow the first, RE čl. 8–12 the second. Refs to the RS law use its Latin letters (т. д is tač. d, ђ is tač. đ).
 - RE čl. 9 st. 3, 10 and 11 st. 1, 2 name no authority or only 'надлежни орган': the addressee is `competent authority (nadležni organ)`. The form's clauses are norms on `Prilog 1`.
 - RR čl. 3 lists its items in Cyrillic letters, which have no `tač.` form: two norms on čl. 3.
-- **Leads** (read at extraction, not searched), RL the RS law 59/14, SL the state law 22/16, SG the state guarantee rulebook 7/14, SE the state evidence rulebook:
+- **Leads** (read at extraction; searched in MH-1774, results in `documentation/leads/mh-1774-rs-citizenship-rulebooks.md`), RL the RS law 59/14, SL the state law 22/16, SG the state guarantee rulebook 7/14, SE the state evidence rulebook:
   - RE čl. 4 (proof of no conviction from the country of origin only) vs RL čl. 11 st. 1 d (no conviction in Republika Srpska);
   - RE čl. 3 st. 2 (citizens of Srbija, Hrvatska and Crna Gora bring no proof of language) vs RL čl. 11 st. 1 v, SL čl. 9 (condition for everyone);
   - RE čl. 2 (permanent or temporary residence) vs RL čl. 11 st. 1 b, 12 st. 1 v (permanent);

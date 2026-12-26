@@ -12,22 +12,22 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 143 | 269 | 0 | 0 | 0 | 376 | 455 |
-| finite_case | 13 | 25 | 192 | 195 | 10 | 58 | 316 | 22 | 425 |
-| threshold_grid | 24 | 25 | 208 | 189 | 43 | 127 | 209 | 6 | 446 |
-| dead_rule | 19 | 25 | 78 | 290 | 0 | 0 | 11 | 408 | 412 |
-| impossible_duty | 19 | 25 | 78 | 299 | 0 | 0 | 12 | 398 | 421 |
-| definition_defect | 17 | 0 | 95 | 87 | 0 | 0 | 81 | 551 | 199 |
-| gap | 19 | 25 | 79 | 378 | 0 | 0 | 12 | 318 | 501 |
-| temporal_scope | 18 | 25 | 74 | 429 | 0 | 0 | 35 | 250 | 546 |
-| joint_compliance | 11 | 25 | 206 | 134 | 0 | 38 | 416 | 1 | 376 |
+| semantic | 18 | 25 | 140 | 272 | 0 | 0 | 0 | 376 | 455 |
+| finite_case | 13 | 25 | 190 | 195 | 10 | 58 | 318 | 22 | 423 |
+| threshold_grid | 24 | 25 | 206 | 189 | 43 | 127 | 211 | 6 | 444 |
+| dead_rule | 19 | 25 | 76 | 290 | 0 | 0 | 11 | 410 | 410 |
+| impossible_duty | 19 | 25 | 76 | 299 | 0 | 0 | 12 | 400 | 419 |
+| definition_defect | 17 | 0 | 93 | 87 | 0 | 0 | 81 | 553 | 197 |
+| gap | 19 | 25 | 77 | 378 | 0 | 0 | 12 | 320 | 499 |
+| temporal_scope | 18 | 25 | 72 | 429 | 0 | 0 | 35 | 252 | 544 |
+| joint_compliance | 11 | 25 | 204 | 134 | 0 | 38 | 418 | 1 | 374 |
 | amendment_regression | 3 | 0 | 282 | 3 | 0 | 117 | 394 | 32 | 288 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| administrative-procedure | 9 | 8 | 19 | 19 | 0 | 4 | 11 | 10 | 55 |
+| administrative-procedure | 9 | 8 | 18 | 20 | 0 | 4 | 11 | 10 | 55 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 10 | 24 | 67 | 38 | 0 | 7 | 21 | 33 | 139 |
@@ -36,7 +36,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 21 | 37 | 175 |
-| other | 76 | 40 | 749 | 823 | 14 | 154 | 849 | 1385 | 1688 |
+| other | 76 | 40 | 731 | 825 | 14 | 154 | 855 | 1395 | 1672 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -59,7 +59,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | canton-zapadnohercegovacki | 20 | 0 | 57 | 93 | 2 | 28 | 103 | 147 | 170 |
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 351 | 553 | 11 | 82 | 365 | 642 | 1050 |
-| rs | 0 | 32 | 296 | 481 | 0 | 46 | 105 | 130 | 809 |
+| rs | 0 | 32 | 277 | 484 | 0 | 46 | 111 | 140 | 793 |
 | state | 44 | 0 | 345 | 481 | 2 | 65 | 400 | 603 | 870 |
 
 ## Acts with recorded analysis
@@ -549,6 +549,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | searched |
 | `rs/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -594,6 +595,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | `rs/pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-prostorija-i-garaza` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-visini-i-nacinu-placanja-participacije` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-autorskim-pravima-i-prava-industrijske-svojine` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -612,7 +614,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 | `rs/zakon-o-obaveznom-zdravstvenom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-obrazovanju-odraslih` | pending | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `rs/zakon-o-opstem-upravnom-postupku` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-opstem-upravnom-postupku` | partial | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `rs/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
@@ -972,6 +974,7 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 - `documentation/screening/mh-176.json (MH-176)`
 - `documentation/screening/mh-1761.json (MH-1761)`
 - `documentation/screening/mh-1765.json (MH-1765)`
+- `documentation/screening/mh-1774.json (MH-1774)`
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-1816.json (MH-1816)`
@@ -1141,4 +1144,4 @@ Acts: 831 (806 with extracted norms). Techniques: 10. Pairs: 8310.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2478.
+Findings named by `searched` entries (new or related): 2489.

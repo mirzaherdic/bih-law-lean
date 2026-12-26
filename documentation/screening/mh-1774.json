@@ -1,0 +1,333 @@
+{
+ "issue": "MH-1774",
+ "kind": "sweep",
+ "title": "RS rulebooks on evidence for naturalisation and on citizenship records (86/14): within themselves and against the RS and state citizenship laws and the three state rulebooks 7/14",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+   "fingerprint": "d11376efff0972f1d6abf5b995b757557c84296d25fef80ee8d5ae5954d3992b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske",
+   "fingerprint": "fee764380426691d6cfaf3b6b306061efd791cd6b51975cc244776418fba4521",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-drzavljanstvu-republike-srpske",
+   "fingerprint": "46475a4c26fe3da09f07acdbd3a9e13837f783da3376eb989389f1e6de12882a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+   "fingerprint": "0b3c399b8877c095136d1de62e47986ef0f44fca4c10688336b5cd5dbefff703",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "dd0c74714e1285a91a5f2a265d85530e57960e2a2b0805f36af0fd738164a9dd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "b5631fed7bea4ee41a9de01bb7414e0296e04434a571f28019ad8d4d7daa605a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine",
+   "fingerprint": "7266a692a58fea2f3af962d21c6e6e60500910651f237d558fcc6eafabd763b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-opstem-upravnom-postupku",
+   "fingerprint": "ac6be4f56a3be3aea2f0fb348437c286ccb44df46872cd08ee34faa5855d826a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)",
+     "RS citizenship law čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske",
+     "rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "note": "Both rulebooks read whole, within themselves and against the RS law; no candidate within either act or in the records rulebook. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-3145",
+     "BIH-3146",
+     "BIH-3147",
+     "BIH-3148",
+     "BIH-3149",
+     "BIH-3150",
+     "BIH-3151"
+    ],
+    "related": [
+     "BIH-2317",
+     "BIH-2318",
+     "BIH-2349",
+     "BIH-2351",
+     "BIH-3113",
+     "BIH-3117",
+     "BIH-3118",
+     "BIH-3120"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)",
+     "State citizenship law čl. 1–50",
+     "State guarantee rulebook čl. 1–7",
+     "State evidence rulebook čl. 1–8",
+     "State records rulebook čl. 1–11"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske",
+     "state/zakon-o-drzavljanstvu-bosne-i-hercegovine",
+     "state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine",
+     "state/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-bosne-i-hercegovine"
+    ],
+    "note": "Both rulebooks against the state law and the three state rulebooks, all read whole.",
+    "findings": [
+     "BIH-3152",
+     "BIH-3153",
+     "BIH-3155"
+    ],
+    "related": [
+     "BIH-2317",
+     "BIH-2349",
+     "BIH-2351",
+     "BIH-2359",
+     "BIH-3120",
+     "BIH-3140"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS evidence rulebook čl. 2, 4–7",
+     "RS law on administrative procedure čl. 2–4, 124, 125, 156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/zakon-o-opstem-upravnom-postupku"
+    ],
+    "note": "Who obtains the evidence, against the RS law on administrative procedure (only the provisions named). The RS law on administrative disputes is not in the corpus, so the remedy clause of the form (Prilog 1) was not compared with it.",
+    "findings": [
+     "BIH-3154"
+    ],
+    "related": [
+     "BIH-1845",
+     "BIH-2354"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "No two rules of one act give a case different outcomes by a category; triage.py names no finite-case group.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "triage.py names one group, evidence rulebook čl. 7 (eight and three years), not eligible: one provision, nothing in the act to compare. The records rulebook has no amounts or terms.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "Every condition read. Records rulebook čl. 3 (withdrawal of citizenship of BiH by a ruling of the RS ministry) is met whenever a withdrawal under RS law čl. 26 ends both citizenships.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "Every duty and time limit read. Proof from the country of origin that cannot be had is excused for the end of the citizenship (čl. 11 st. 2) and for refugees (čl. 7 st. 1); the case left, pending proceedings, is recorded once as a conflict with the law (BIH-3151).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "definitions.py: none in the two rulebooks, no circle, no term defined twice. The two short names of čl. 8 st. 1, used before it, read by hand: drafting.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske corpus/rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske corpus/rs/zakon-o-drzavljanstvu-republike-srpske"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "Domains: čl. 1 of each act. Persons of special interest (RS law čl. 17) are in neither list of the guarantee, but the Council of Ministers decides on them; persons who regained citizenship fall under records rulebook čl. 2 tač. 1.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "One version of each act, both in force since October 2014, after the RS law (59/14) and the state rulebooks (7/14); no amending act in the act lists. The state rulebooks cite the state law by the numbers before 22/16, mapped with corpus/notes.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS evidence rulebook čl. 1–13 and Prilog 1 (all)",
+     "RS records rulebook čl. 1–10 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1774-rs-citizenship-rulebooks.md"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavljanstva-republike-srpske",
+     "rs/pravilnik-o-vodjenju-evidencija-o-sticanju-i-prestanku-drzavljanstva-republike-srpske"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
