@@ -100,3 +100,16 @@ Acts: `brcko/zakon-o-sudovima-brcko-distrikta-bih`, `brcko/zakon-o-postupku-ocje
   the review to the Appellate Court. Courts law čl. 23 st. 2, 3 has every court start proceedings before the Constitutional Court of BiH; review law čl. 52 st. 2, 3 names the
   Appellate Court. Review law čl. 27 tač. e does not accept an initiative, čl. 33 st. 3 rejects it. Courts law čl. 50 st. 2 lets associates decide cases: the
   Constitutional Court of RS struck a like rule there (U-6/13).
+
+## Strike and safety at work in Brčko District (MH-2325)
+
+Acts: `brcko/zakon-o-strajku`, `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu`
+
+- **Norms**: change `scripts/corpus/labour_rs_brcko_norms.txt` and `labour_rs_brcko_safety_norms.txt` and run `labour_rs_brcko_norms.py`. Where a reference misses,
+  `conditions` says so and `refs` also names the provision meant.
+- **Leads, not findings, strike law**: a warning strike is announced 'u roku od 24 sata', without saying from when (čl. 5 st. 1); čl. 14 fines no breach of
+  čl. 7 st. 1, 3, 4; the law speaks of the 'uposlenik' and has no rule on a minimum work process.
+- **Leads, safety law**: rulebooks are the Government's (čl. 11, 13, 21, 22, 43, 51, 52, 54, 73), but čl. 77 st. 2 gives the 'propisi' of the field to the mayor; a worker
+  for safety may have higher education below university level (čl. 38 st. 1), a licence needs university education since 7/21 (čl. 52); the inspector's ban on an
+  authorised organisation has no appeal (čl. 66 st. 2), his other decisions have (čl. 64 st. 3). References that miss: čl. 36, čl. 64 st. 2 (čl. 6 for čl. 5), čl. 71 st. 1 tač. a,
+  čl. 72 st. 2, čl. 73 st. 1 tač. b, d, f, čl. 75 st. 2.

@@ -5,7 +5,7 @@ Every section of the source records in this directory and the files that hold it
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
 | Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs`, `brcko`, `several` |
-| Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
+| Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs--labour`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Company laws (MH-79) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
@@ -361,5 +361,7 @@ Every section of the source records in this directory and the files that hold it
 | Bankruptcy and liquidation laws (MH-2321) | `fbih--insolvency`, `brcko` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
+| Strike and safety at work (MH-2325) | `brcko` |
+| Strike, safety at work and labour disputes (MH-2325) | `rs--labour` |
 | Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
 | Zeničko-dobojski kanton: labour law (MH-2326) | `canton-zenicko-dobojski` |

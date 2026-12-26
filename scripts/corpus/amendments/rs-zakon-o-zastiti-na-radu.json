@@ -1,0 +1,359 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "13/10 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "expect": "(1) Ekonomsko",
+  "text": "(1) Ekonomsko-socijalni savjet osniva Odbor za zaštitu i zdravlje na radu Republike Srpske, od predstavnika socijalnih partnera i predstavnika Republičke uprave za inspekcijske poslove iz oblasti rada, Fonda za penzijsko i invalidsko osiguranje Republike Srpske, Ministarstva zdravlja i socijalne zaštite Republike Srpske, Zavoda za medicinu rada i sporta Republike Srpske i Instituta za zaštitu zdravlja Republike Srpske."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/10 čl. 1",
+  "article": "čl. 5",
+  "after": 1,
+  "text": "(2) Odbor za zaštitu i zdravlje na radu Republike Srpske broji devet članova."
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "old": "(2) ",
+  "new": "(3) "
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 4,
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "expect": "(2) Poslodavac"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/10 čl. 3",
+  "article": "čl. 18",
+  "paragraph": 5,
+  "expect": "(5) Ispunjenost",
+  "text": "(4) Ispunjenost propisanih uslova iz oblasti zaštite i zdravlja na radu za privredna društva i preduzetnike utvrđuje Ministarstvo rada i boračko-invalidske zaštite (u daljem tekstu: Ministarstvo) na zahtjev poslodavca, nakon otpočinjanja djelatnosti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/10 čl. 3",
+  "article": "čl. 18",
+  "paragraph": 6,
+  "expect": "(6) Ministar",
+  "text": "(5) Ministar će pravilnikom propisati uslove i postupak utvrđivanja ispunjenosti uslova iz oblasti zaštite i zdravlja na radu."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 3",
+  "article": "čl. 18",
+  "paragraph": 8,
+  "expect": "(8) Sredstva"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 3",
+  "article": "čl. 18",
+  "paragraph": 7,
+  "expect": "(7) Visinu"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 3",
+  "article": "čl. 18",
+  "paragraph": 4,
+  "expect": "(4) Sadržaj"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 4",
+  "article": "čl. 37",
+  "paragraph": 5,
+  "expect": "(5) Poslodavac će izuzetno"
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 4",
+  "article": "čl. 37",
+  "paragraph": 5,
+  "old": "(6) ",
+  "new": "(5) "
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/10 čl. 5",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "expect": "(2) Podaci",
+  "text": "(2) Podatke o povredama na radu, profesionalnim oboljenjima i bolesti u vezi sa radom poslodavac dostavlja:\na) Ministarstvu rada i boračko-invalidske zaštite,\nb) Fondu zdravstvenog osiguranja Republike Srpske,\nv) Institutu za zaštitu zdravlja Republike Srpske,\ng) Fondu za penzijsko-invalidsko osiguranje Republike Srpske,\nd) doktoru kod kojeg se oboljeli liječi i\nđ) povrijeđenom, oboljelom od profesionalnog oboljenja i oboljenja u vezi sa radom."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 5",
+  "article": "čl. 42",
+  "paragraph": 3,
+  "expect": "(3) Podaci"
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 5",
+  "article": "čl. 42",
+  "paragraph": 3,
+  "old": "(4) ",
+  "new": "(3) "
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 5",
+  "article": "čl. 42",
+  "paragraph": 4,
+  "old": "(5) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace_article",
+  "by": "13/10 čl. 6",
+  "article": "čl. 49",
+  "expect": "Ministar izdaje",
+  "paragraphs": [
+   "(1) Ministar izdaje licencu:\na) fizičkom licu za obavljanje poslova zaštite i zdravlja na radu sa završenom višom i visokom stručnom spremom tehničke struke,\nb) odgovornom licu u pravnom licu za obavljanje pregleda i ispitivanja opreme za rad i potpisivanje stručnih nalaza,\nv) odgovornom licu u pravnom licu za obavljanje poslova za ispitivanje uslova radne sredine i potpisivanje stručnih nalaza,\ng) pravnom licu za obavljanje poslova zaštite i zdravlja na radu, pregleda i ispitivanje sredstava za rad i sredstava i opreme za ličnu zaštitu na radu,\nd) pravnom licu za obavljanje poslova ispitivanja uslova radne sredine, odnosno hemijskih, bioloških i fizičkih štetnosti (osim jonizujućih zračenja) i mikroklime i\nđ) ovlašćenoj organizaciji za obavljanje poslova iz člana 40. ovog zakona koja ima radnika sa visokom stručnom spremom odgovarajuće struke, položenim stručnim ispitom iz člana 48. zakona i najmanje tri godine radnog iskustva na tim poslovima.",
+   "(2) Ministar pravilnikom propisuje uslove za izdavanje licenci."
+  ],
+  "inserts": [
+   "(1) Ministar izdaje licencu:\na) fizičkom licu za obavljanje poslova zaštite i zdravlja na radu sa završenom višom i visokom stručnom spremom tehničke struke,\nb) odgovornom licu u pravnom licu za obavljanje pregleda i ispitivanja opreme za rad i potpisivanje stručnih nalaza,\nv) odgovornom licu u pravnom licu za obavljanje poslova za ispitivanje uslova radne sredine i potpisivanje stručnih nalaza,\ng) pravnom licu za obavljanje poslova zaštite i zdravlja na radu, pregleda i ispitivanje sredstava za rad i sredstava i opreme za ličnu zaštitu na radu,\nd) pravnom licu za obavljanje poslova ispitivanja uslova radne sredine, odnosno hemijskih, bioloških i fizičkih štetnosti (osim jonizujućih zračenja) i mikroklime i\nđ) ovlašćenoj organizaciji za obavljanje poslova iz člana 40. ovog zakona koja ima radnika sa visokom stručnom spremom odgovarajuće struke, položenim stručnim ispitom iz člana 48. zakona i najmanje tri godine radnog iskustva na tim poslovima.",
+   "(2) Ministar pravilnikom propisuje uslove za izdavanje licenci."
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 50",
+  "expect": "(1) Licencu"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/10 čl. 8",
+  "article": "čl. 51",
+  "expect": "Ministar može",
+  "paragraphs": [
+   "(1) Ministar može oduzeti licencu iz člana 49. ovog zakona rješenjem ukoliko u postupku nadzora inspektor utvrdi da se poslovi obavljaju suprotno ovom zakonu.",
+   "(2) U slučaju oduzimanja licence, zahtjev za ponovno dobijanje licence može se podnijeti po isteku dvije godine od dana njenog oduzimanja."
+  ],
+  "inserts": [
+   "(1) Ministar može oduzeti licencu iz člana 49. ovog zakona rješenjem ukoliko u postupku nadzora inspektor utvrdi da se poslovi obavljaju suprotno ovom zakonu.",
+   "(2) U slučaju oduzimanja licence, zahtjev za ponovno dobijanje licence može se podnijeti po isteku dvije godine od dana njenog oduzimanja."
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 56",
+  "expect": "(1) Poslodavci"
+ },
+ {
+  "op": "delete_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 57",
+  "expect": "Svi statistički"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 10",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "expect": "(2) Ministar za"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/10 čl. 10",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "expect": "(3) Ministar i"
+ },
+ {
+  "op": "replace",
+  "by": "13/10 čl. 10",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "old": "(4) ",
+  "new": "(2) "
+ },
+ {
+  "op": "delete_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 75",
+  "expect": "Postojeće"
+ },
+ {
+  "op": "delete_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 77",
+  "expect": "Postupci"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 51",
+  "to": "čl. 50"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 52",
+  "to": "čl. 51"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 53",
+  "to": "čl. 52"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 54",
+  "to": "čl. 53"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 7",
+  "article": "čl. 55",
+  "to": "čl. 54"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 58",
+  "to": "čl. 55"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 59",
+  "to": "čl. 56"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 60",
+  "to": "čl. 57"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 61",
+  "to": "čl. 58"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 62",
+  "to": "čl. 59"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 63",
+  "to": "čl. 60"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 64",
+  "to": "čl. 61"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 65",
+  "to": "čl. 62"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 66",
+  "to": "čl. 63"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 67",
+  "to": "čl. 64"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 68",
+  "to": "čl. 65"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 69",
+  "to": "čl. 66"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 70",
+  "to": "čl. 67"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 71",
+  "to": "čl. 68"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 72",
+  "to": "čl. 69"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 73",
+  "to": "čl. 70"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 9",
+  "article": "čl. 74",
+  "to": "čl. 71"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 76",
+  "to": "čl. 72"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 78",
+  "to": "čl. 73"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 79",
+  "to": "čl. 74"
+ },
+ {
+  "op": "renumber_article",
+  "by": "13/10 čl. 11",
+  "article": "čl. 80",
+  "to": "čl. 75"
+ }
+]

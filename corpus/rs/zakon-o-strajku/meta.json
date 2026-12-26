@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o štrajku",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 111/08, 23/20",
+  "source_urls": [
+    "https://web.archive.org/web/20220308195844id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-o-strajku.pdf",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zakona%20o%20strajku_1_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_strajku_0.zip",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-strajku",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-strajku"
+  ],
+  "fetched_at": "2026-12-26T12:33:47Z",
+  "consolidated": false,
+  "articles": 27,
+  "notes": [
+    "Law of the National Assembly of RS, broj 01-1744/08 of 5. 11. 2008, Službeni glasnik Republike Srpske 111/08 (28. 11. 2008), in force on the eighth day after publication (čl. 27). It repealed the Zakon o štrajku 10/98 (čl. 26).",
+    "Not an official consolidated text: none was found. The text is 111/08 with the Zakon o izmjenama i dopunama 23/20 (13. 3. 2020; broj 02/1-021-239/20 of 3. 3. 2020; in force on the eighth day after publication) applied by hand. 111/08 is read on the gazette's pages (Cyrillic, old YU font, here in Latin letters as the Assembly adopted it), posted by the Ministry of Labour (vladars.net, Wayback Machine). No gazette page of 23/20 was found: its text is the Assembly's adopted one.",
+    "The act lists of the gazette 2007–2026 (gazette_toc.py --gazette rs --match STRAJK, 2026-12-26, MH-2325) show no other act amending or repealing 111/08. Issues whose act list was not conclusive: 2008: 119; 2010: 45, 48, 51, 130; 2012: 50, 80, 108; 2014: 39, 105; 2016: 75, 99; 2018: 55, 110; 2020: 113; 2021: 3; 2022: 116; 2024: 74, 104. The decisions of the Constitutional Court of Republika Srpska are in the same lists, but not by the law they concern; its site did not answer (2026-12-26), so whether it reviewed this law was not checked.",
+    "How 23/20 was read: čl. 2 deletes 'većinskog' after 'reprezentativnog' 'u cijelom tekstu Zakona u odgovarajućem padežu'; every case form was deleted. čl. 5 and 6 delete čl. 8 and 14 without renumbering ('(brisano)'). čl. 8 deletes 'i član 14. st. 1. i 2.' in čl. 23 st. 1 tač. a and čl. 24 st. 1 tač. b. It changes 'grana ili djelatnost' to 'područje, oblast ili grana' only where it says so: čl. 3 and 11 keep the old words.",
+    "Kept as published: čl. 23 st. 1 tač. đ cites čl. 2 st. 3, which does not exist (the rule is in st. 2); čl. 24 st. 1 tač. d fines the announcement in activities of general interest 'na način propisan članom 12', which stands in čl. 13; čl. 19 st. 2 sends the decision to 'subjektima utvrđenim u čl. 5. i 12.', which name none.",
+    "Compared word by word with the National Assembly's adopted text on every build: 15 differences in words (čl. 2: okončanja | gazette: završetka; čl. 4: donosi | gazette: donose; čl. 8: ovlaštenja | gazette: ovlašćenja; čl. 8: uređuje | gazette: uređuju; čl. 9: okončanju | gazette: završetku; čl. 9: obezbijede korištenje | gazette: obezbijedi korišćenje; čl. 14: ∅ | gazette: iznesu; čl. 14: iznesu | gazette: ∅; čl. 16: dogovere | gazette: dogovore; čl. 18: ugrožava | gazette: ugrožavaju; čl. 18: okončanju | gazette: završetku; čl. 19: sadržati | gazette: sadržavati; čl. 23: okončanja | gazette: završetka; čl. 23: za prekršaj | gazette: ∅; čl. 24: okončanju | gazette: završetku) and 27 more in case or punctuation. The gazette's wording is kept in each.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-zakon-o-strajku.json; every inserted text was found in the amending act's page): 23/20 čl. 1: replace čl. 1; 23/20 čl. 1: replace_paragraph čl. 1; 23/20 čl. 1: replace čl. 1; 23/20 čl. 2: replace_paragraph čl. 4; 23/20 čl. 2: replace čl. 4; 23/20 čl. 3: replace_paragraph čl. 6; 23/20 čl. 3: replace čl. 6; 23/20 čl. 4: replace_paragraph čl. 7; 23/20 čl. 4: replace čl. 7; 23/20 čl. 5: replace_article čl. 8; 23/20 čl. 6: replace_article čl. 14; 23/20 čl. 7: replace_article čl. 20; 23/20 čl. 8: replace čl. 23; 23/20 čl. 8: replace čl. 24; 23/20 čl. 2: replace *; 23/20 čl. 2: replace *; 23/20 čl. 2: replace *; 23/20 čl. 2: absent."
+  ],
+  "published": {
+    "issue": "111/08",
+    "date": "2008-11-28",
+    "source": "act list of Službeni glasnik Republike Srpske 111/08 on online.slglasnik.org (gazette_toc.py, MH-2325)"
+  }
+}

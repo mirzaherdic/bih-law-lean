@@ -340,3 +340,21 @@ Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republik
   člana 99', but čl. 99 st. 1 does not list it (čl. 26 st. 1 tač. u); čl. 100 st. 1, 5 and 8 cite čl. 27 by labels that no longer fit since 100/17 (tač. b, ž, e for a, e, đ; LINT-00338); what the binding view of čl. 54a leaves of
   čl. 3. Constitutional Court law: the Council's time for admissibility is 'jedna sedmica' in čl. 20 st. 2 and seven days in čl. 61 st. 2 (the same length); čl. 15 st. 3 (70 years) and čl. 5, 68
   and 69 against the Constitution; čl. 20 st. 5 ('usvojen – biće usvojen').
+
+## Strike, safety at work and labour disputes (MH-2325)
+
+Acts: `rs/zakon-o-strajku`, `rs/zakon-o-zastiti-na-radu`, `rs/zakon-o-mirnom-rjesavanju-radnih-sporova`
+
+- **Script**: Latin, as the National Assembly adopted them; the wording is the gazette's. Norms: change `scripts/corpus/labour_rs_brcko_norms.txt` and
+  `labour_rs_brcko_safety_norms.txt` and run `labour_rs_brcko_norms.py`.
+- **Safety law: cite the numbers in force.** 13/10 renumbered the articles from čl. 50 and left the references in the text, so its fines still print
+  the numbers of 1/08 ('član 54. stav 1.' is now čl. 53 st. 1). In the norms `quote` has the printed number and `refs` the present one.
+- **Leads, not findings, strike law**: 23/20 deleted čl. 14 (compulsory settlement in activities of general interest), while the disputes law čl. 32, 33 makes
+  the proposal to the Agency a duty there; strike law čl. 7 st. 2, 3 says 'mogu'. Workers for the minimum process are named five days before the
+  strike (čl. 12 st. 4), the strike is announced ten days before (čl. 13). Čl. 24 st. 1 tač. d fines the term of čl. 13 by citing čl. 12. Čl. 16 st. 6
+  withholds the protection of st. 1, 3 and 5, not of st. 4.
+- **Leads, safety law**: the fines cite articles that no longer carry the duty (above); čl. 64 st. 1 tač. t cites čl. 37 st. 4 for the licence (it is st. 2); čl. 69
+  cites čl. 49 tač. b and v, replaced by 13/10; čl. 71 orders a rulebook under čl. 50 st. 4, deleted. Appeals against the inspector go to the minister
+  (čl. 62 st. 2): compare the law on inspections, not in the corpus. Čl. 45 and 47 rest on the Zakon o savjetu radnika 26/01.
+- **Leads, disputes law**: the report is due within 30 days of taking over the case (čl. 12 st. 3), beside the steps of čl. 16, 18, 22, 24; refusal ends
+  the procedure on a dispute of interests (čl. 28), beside the duty of čl. 32; the general administrative procedure applies to what is not regulated (čl. 13).
