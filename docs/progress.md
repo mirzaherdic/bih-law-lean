@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2242 · State law on free zones (99/09) ingested from two FIPA copies compared word by word (gazette page not free): 21 articles, 66 norms, every paragraph and item linked; leads noted, not searched; filed MH-2255 (candidate search) and MH-2256 (FBiH and RS laws)
 - 2026-12-26 · MH-1824 · Cross-check: BIH-2070 certified; BIH-2064 and BIH-2066 proved a second time but left candidates, each resting on a reading the building land law leaves open
 - 2026-12-26 · MH-2257 · RS rulebooks on free zones ingested with norms: criteria of economic justification 54/21 (10 articles, 15 norms) and the yearly report 87/21 (5 articles and the form, 12 norms), full coverage; no amendment in the act lists; leads in `corpus/notes/rs.md`
 - 2026-12-26 · MH-2252 · Norms of the FBiH decree on the purpose, criteria and conditions of state aid (27/18): 1110, all 140 articles, every paragraph and item linked; names and value keys shared with the RS decree (MH-2222); leads for MH-2220 in the notes

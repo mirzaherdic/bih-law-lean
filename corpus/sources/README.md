@@ -333,4 +333,5 @@ Every section of the source records in this directory and the files that hold it
 | Decision implementing the customs policy law (MH-2236) | `state--finance` |
 | Kanton 10: Constitution (MH-2241) | `canton-10` |
 | Županija Posavska: Constitution (MH-2241) | `canton-posavski` |
+| Law on free zones (MH-2242) | `state--finance` |
 | Rulebooks on free zones (MH-2257) | `rs--finance` |

@@ -1,0 +1,68 @@
+# Norms of the state law on free zones (99/09), written by hand after reading each article (MH-2242).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes: state_free_zones_norms.py.
+1 | d | LAW | regulates the conditions for founding free zones, the procedure for designating them, the end of their work and other questions important for their work that the Zakon o carinskoj politici BiH does not regulate | | | | Zakon o carinskoj politici Bosne i Hercegovine (57/04, 51/06, 93/08)
+2.1 | d | Z | is the part of the customs territory of BiH that is separately fenced and marked and in which economic activities are carried on under special conditions, in line with the Zakon o carinskoj politici BiH and this Law | | | | Zakon o carinskoj politici Bosne i Hercegovine
+2.2 | d | F | can be one or more domestic or foreign legal and natural persons
+2.3 | d | U | can be the founder of the free zone and other legal and natural persons
+3.1 | d | Z | is founded in the area of places that have a sea or river port or an airport open to international public traffic, or along a main road or main railway line, and in other places where the conditions for the work of a free zone exist
+3.2 | p | Z | consist of several separate parts | the conditions set by this Law are met
+4 | p | F; U | carry on all industrial, trade and service activities in the free zone | the activities do not endanger the environment, human health, material goods and the security of the country; the text names no actor (passive)
+5.1 | d | F; U | can be persons who offer all the assurances needed for the proper conduct of the procedure | the customs authorities can supervise and follow the procedure without introducing administrative measures out of proportion to the economic needs in question
+5.2 | o | U | carry on activity in the zone under the special conditions of the Zakon o carinskoj politici BiH and this Law, on the basis of a contract concluded with the founder and with the prior consent of the customs authorities | | | | Zakon o carinskoj politici Bosne i Hercegovine
+5.3 | o | F; U | keep books for the business in the free zone, or separate books for the part of their business carried on in the free zone
+6.1 | d | Z | is deemed founded when the Council of Ministers has decided to designate parts of the customs territory of BiH as a free zone and, on the basis of that decision, the Ministry has issued the decision (rješenje) that the conditions for starting work are met and the zone can start to work | the Ministry's decision is made on the proposal of the Commission
+6.1 | c | CM | decides to designate parts of the customs territory of BiH as a free zone | | | Vijeće ministara Bosne i Hercegovine donese odluku...kao slobodne zone
+6.1 | c | M | issues the decision (rješenje) that the conditions for starting the work of the free zone are met and that it can start to work | on the basis of the decision of the Council of Ministers; on the proposal of the Commission | | Ministarstvo vanjske trgovine i ekonomskih odnosa...može početi raditi
+6.2 | o | M | publish its decision (rješenje) of st. 1 in the Službeni glasnik BiH | the text names no actor (passive)
+7.1 | o | F | submit to the Ministry a request to designate parts of the customs territory of BiH as a free zone | to obtain the decision of the Council of Ministers of čl. 6 st. 1
+7.2 | o | F | submit with the request the documents listed in items a) to e) | | | Uz zahtjev iz stava (1) ovog člana, osnivač slobodne zone podnosi
+7.2.a | o | F | submit with the request the founding act (akt o osnivanju)
+7.2.b | o | F | submit with the request a study of the economic justification of founding the free zone, with special emphasis on the estimate of the expected profit from business in the zone, of foreign investment in it and on export activities
+7.2.c | o | F | submit with the request evidence that the spatial, infrastructural and communal conditions for work exist and that all property relations on the real estate are settled
+7.2.d | o | F | submit with the request a statement undertaking to respect all regulations applicable to the founding and work of free zones
+7.2.e | o | F | submit with the request the consent of the government of the entity or of Brčko District that designating the part of the customs territory as a free zone is justified
+7.3 | c | M | conducts the procedure for making the decision of čl. 6 st. 1
+8.1 | o | M | start the procedure for the decision of the Council of Ministers designating parts of the customs territory of BiH as a free zone | it is economically justified; the conditions for founding a free zone of this Law and of the Zakon o carinskoj politici BiH are met | | | Zakon o carinskoj politici Bosne i Hercegovine
+8.2 | o | M | obtain in the procedure of st. 1 the approval and consent of the Governing Board of the Indirect Taxation Authority (Upravni odbor), and of other bodies | other bodies: where the regulations of BiH so provide | | | Zakon o sistemu indirektnog oporezivanja u Bosni i Hercegovini (44/03, 52/04, 32/07, 34/07, 4/08, 49/09)
+8.3 | d | founding of a free zone (osnivanje slobodne zone) | is economically justified if the study and the other evidence attached allow the assessment that the value of the goods exported from the zone will exceed at least 50% of the total value of the produced goods leaving the zone in a period of 12 months | | percent_min=50; period_months=12
+8.4 | o | M | start the procedure for the decision of the Council of Ministers, or inform the applicant that the conditions for starting it are not met, naming the conditions that are not met | | deadline_days=30; deadline_from=submission of the request or its last supplement
+9.1 | o | M | set up the Commission, of one representative each of the Ministry, the Indirect Taxation Authority of BiH, the entity ministry competent for spatial planning, and the local authority of the canton, municipality or Brčko District | the local authority depends on where the real estate lies on which the founding of the free zone is requested
+9.2 | c | K | establishes whether the conditions for starting work exist | in line with this Law, the request to found the free zone and the actual state on the ground
+9.3 | o | M | issue the decision (rješenje) that all conditions needed for starting the work of the free zone are met and that it can start to work | after the check whether all needed conditions are met; on the basis of the Commission's record (zapisnik)
+9.3 | o | F | be present at the check whether all conditions needed are met | | | provjere da li...prisutan osnivač slobodne zone
+9.4 | o | M | issue the decision (rješenje) of st. 3 | | deadline_days=30; deadline_from=the day it is established that the conditions for starting work are met
+10.1 | o | Z | be fenced and marked | the text names no actor
+10.2 | o | Z | be fenced, marked and arranged so that goods, vehicles and persons can move in the zone or out of it only through the set entrances and exits | the text names no actor
+10.3 | o | Z | be visibly marked as a free zone at its entrances and exits, also from the sea or river side | the zone is located in a sea or river port; the text names no actor
+10.4 | o | fence, entrances and exits of the free zone (ograda, ulazi i izlazi) | be suitably arranged, secured and lit at night | the text names no actor
+10.5 | o | F | provide premises for the work of the customs service at the entrance to and exit from the zone
+10.6 | x | K | establish that all conditions for starting the work of the free zone are met | the conditions of čl. 10 st. 1, 2, 3 and 4 are not met (st. 5 is not named)
+11 | d | LAW | its provisions on founding a free zone apply accordingly to a change of the zone's boundaries
+12 | p | Z | start to work | the decision (rješenje) that all conditions for starting work are met has been issued; within 24 months | deadline_months=24; deadline_from=the day the decision (rješenje) is issued
+13.1 | c | F | manages the free zone
+13.2 | o | F | adopt a rulebook on the conditions for carrying on activities in the free zone | | deadline_days=30; deadline_from=founding of the free zone
+13.3 | o | F | regulate in the rulebook of st. 2 working hours, the movement of persons and goods in the zone, the founder's duties to provide the spatial, technical and organisational conditions of using the zone, measures of protection at work and of the environment, the rights and duties of users towards the founder and similar matters | the text names no actor (passive)
+13.4 | o | F | deliver the rulebook of st. 2 to the Ministry and to the customs authorities that carry out customs supervision | | deadline_days=30; deadline_from=founding of the free zone
+14.1 | o | F | deliver to the Ministry every year a report on the results of business in the free zone for the previous year | by the end of March of the current year | deadline_month_day=03-31
+14.2 | o | M | deliver to the Council of Ministers a report on the results of business of all free zones in BiH | by the end of April of the current year | deadline_month_day=04-30
+15.1 | d | Z | ceases to work in the cases of items a) to f) | | | Slobodna zona prestaje raditi
+15.1.a | d | Z | ceases to work if it does not start to work in time | | deadline_months=24; deadline_from=the day the Ministry issued the decision (rješenje) on the start of work
+15.1.b | d | Z | ceases to work if it is established that the value of the goods leaving the zone from the customs territory of BiH for export fell below 50% of the total value of the produced goods, as provided in čl. 8 st. 3 | in two consecutive periods of 12 months | percent_min=50; period_months=12; count=2
+15.1.c | d | Z | ceases to work if the founder or the users do not respect the regulations applicable to the work of the free zone and to the treatment of goods placed in it
+15.1.d | d | Z | ceases to work if the founder and the users no longer offer all the assurances needed for the proper conduct of the procedure
+15.1.e | d | Z | ceases to work at the founder's request
+15.1.f | d | Z | ceases to work when the founder's legal person ceases to exist
+15.2 | c | CM | decides that the decision designating parts of the customs territory of BiH as a free zone ceases to be in force | on the proposal of the Ministry
+15.3 | o | M | issue a decision (rješenje) on the end of the free zone's work, published in the Službeni glasnik BiH | on the basis of the decision of the Council of Ministers of st. 2
+15.4 | o | M | set in its decision of st. 3 the time limit for ending the business of the free zone
+16 | d | remaining goods in the free zone (preostala roba) | are deemed goods that are not of BiH and are treated under customs regulations | the free zone has ceased to work; their customs status of BiH goods is not proved by a certificate or in another prescribed way | | | carinski propisi
+17 | o | CM; M | apply the rules of the Zakon o upravnom postupku in making the decision and in deciding on appeals in connection with the application of this Law | the text names no actor (passive) | | | Zakon o upravnom postupku (29/02, 12/04, 88/07)
+18.1 | d | F | commits a misdemeanour, fined 50.000 KM, by an act of items a) to c) | | fine_km=50000 | Novčanom kaznom u iznosu od 50 000 KM kaznit će se osnivač slobodne zone za prekršaj
+18.1.a | x | F | fail to adopt the rulebook on the conditions for carrying on activities in the free zone within 30 days of the founding of the zone (misdemeanour) | | fine_km=50000; deadline_days=30; deadline_from=founding of the free zone
+18.1.b | x | F | fail to deliver in time the report on the results of the free zone's business (misdemeanour) | | fine_km=50000
+18.1.c | x | F | start to work before the decision (rješenje) is issued that all conditions needed are met and that the free zone can start to work (misdemeanour) | | fine_km=50000 | | čl. 6 st. 1; čl. 9 st. 3
+18.2 | x | R | commit a misdemeanour of st. 1 | | fine_km=10000
+19.1 | d | LAW | on its entry into force the Zakon o slobodnim zonama u Bosni i Hercegovini, 3/02 and 13/03, ceases to be in force | | | | Zakon o slobodnim zonama u Bosni i Hercegovini (3/02, 13/03)
+19.2 | o | entities and Brčko District (entiteti i Brčko Distrikt BiH) | bring their regulations into line with this Law | | deadline_months=3; deadline_from=entry into force of this Law
+20 | o | M | adopt the implementing regulation that sets out in detail the form, content and other conditions of the report of čl. 14 | | deadline_months=3; deadline_from=entry into force of this Law
+21 | d | LAW | enters into force on the eighth day after publication in the Službeni glasnik BiH | | days_after_publication=8

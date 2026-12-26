@@ -259,3 +259,26 @@ The act lists show the titles only: which decree replaced which has to be read i
 
 - **Left out**: the chapters with no article fined by 28/22 čl. 30–32 (`meta.json` `excerpt`), and annexes 1 to 72. To add a chapter, name one of its articles in `FINED`; 47/21 (142/21) čl. 1 then has to be applied to čl. 133.
 - **Amendments**: act lists 2019–2026; issues not conclusive are in `meta.json`. No decision of the Authority starting the new version of the transit system (28/26 čl. 20 st. 2) was found in them.
+
+## Law on free zones (MH-2242)
+
+`corpus/state/zakon-o-slobodnim-zonama-u-bosni-i-hercegovini`, built by `scripts/corpus/state_free_zones.py`. Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| Zakon o slobodnim zonama u BiH, 99/09 (22. 12. 2009), Latin script | FIPA (Foreign Investment Promotion Agency), `fipa.gov.ba/publikacije_materijali/zakoni/04.08.2016.Zakon o slobodnim zonama BiH.pdf`, Wayback Machine 2022-05-22 | The text; its text layer gives 'd' for 'ć' |
+| The same, Cyrillic, with number (PSBiH 453/09), date and signatures | same folder, `03.08.2016.Zakon o slobodnima zonama BiH.pdf`, Wayback Machine 2022-03-03 | Compared word by word on every build |
+| Bill of the Council of Ministers, 2009, a scan | `parlament.ba/download/zdocs/Prijedlog+zakona+o+slobodnim+zona+u+BiH-B.pdf/…`, Wayback Machine 2009-10-04 (`g4.py --place`) | Read beside it; differs in substance in čl. 10, 12, 15, 18, 19, 20 (`meta.json`) |
+
+- **Not free or not answering**: the gazette's page (act list only; issue PDF needs a subscription), `parlament.ba/law/LawDetails?lawId=842` (data, no file), `fipa.gov.ba` and `fipa.vijeceministara.gov.ba` (time out from
+  the runner). FIPA's folder has other state and entity laws: list it with the Wayback Machine's CDX API.
+- **Amendments**: act lists 2002–2026, none after 99/09. The earlier law, 3/02 and 13/03 with an authentic interpretation (7/05), was repealed by čl. 19.
+
+**Acts on free zones**, none ingested:
+
+| Act | Gazette | Where | Needed? |
+|---|---|---|---|
+| Uputstvo o obliku, sadržaju i drugim uslovima izvještaja o radu slobodnih zona (čl. 20) | 44/10 | Federal Ministry of Trade, fmt.gov.ba, 'upustva-1' | Small: details of the report of čl. 14 |
+| Uputstvo o carinskom postupku u slobodnim zonama | 91/09 | UIO, `3_Carina/3_Uputstva/4_Carinski_postupci/B/B-10-…-9109.pdf` | Made under the earlier laws (3/02, 13/03); whether it still applies beside the decision 13/19 was not checked |
+| Decisions designating zones (Trebinje 38/22, Gradiška 37/25, Brod 57/26 with 81/26, Visoko 96/09) | as named | act lists | No: single zones |
+| FBiH and RS laws on free zones (čl. 7 st. 2 tač. e, čl. 19 st. 2) | numbers to be taken from the act lists | FBiH: parlamentfbih.gov.ba, 'Usvojeni materijali_2022/Zakon-slobodne-zone-bos.pdf' | Yes: they set when the entity government gives its consent |

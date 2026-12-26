@@ -243,6 +243,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |
 | Law on one institution (MH-1954, the FBiH law on the Institute for medical assessment 70/07) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
+| State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |
 | State indirect tax laws (MH-1808: VAT, excise, indirect tax procedure, enforced collection, the indirect taxation system) | `conventions/tax.md` |
 | Decision implementing the state customs policy law (MH-2246, state 13/19; čl. 23 to 42, 103 to 129, 558 to 566; the other parts follow the same words) | `conventions/tax.md` |

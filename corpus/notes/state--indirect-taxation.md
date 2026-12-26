@@ -1,4 +1,4 @@
-# Notes on single acts: Bosnia and Herzegovina (state): the Indirect Taxation Authority's bylaws on its staff, and customs policy
+# Notes on single acts: Bosnia and Herzegovina (state): the Indirect Taxation Authority's bylaws on its staff, customs policy and free zones
 
 Part of `corpus/notes/state.md`, which names the other parts and holds the notes on the law on the Authority itself.
 
@@ -17,6 +17,29 @@ Act: `state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-u
 - **Approval**: the preamble names no approval by the Governing Board (Zakon o sistemu indirektnog oporezivanja čl. 12 st. 5); whether there was one was not found.
 - **Searched** in MH-1848, within itself and against the law on the Authority, the labour, civil service, administrative procedure and administrative disputes laws:
   `documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md`.
+
+## Zakon o slobodnim zonama u BiH (MH-2242)
+
+Act: `state/zakon-o-slobodnim-zonama-u-bosni-i-hercegovini` (99/09)
+
+- **Norms**: all 21 articles, every paragraph and list item (66 norms), written by hand in `scripts/corpus/state_free_zones_norms.txt`. Conventions: `corpus/conventions/tax.md`.
+- **Structure**: scope, who, where, what čl. 1–4; founding čl. 5–11; work, management, report čl. 12–14; end and remaining goods čl. 15, 16; appeals čl. 17; fines čl. 18; final provisions čl. 19–21.
+- **Two acts found a zone** (čl. 6 st. 1): the decision (odluka) of the Council of Ministers and, on it, the Ministry's rješenje that work can start. The 30 days of čl. 13 run from founding, the 24 months of čl. 12 and 15 from the rješenje.
+- **Not adapted to 58/15**: it cites the earlier customs law (57/04) and speaks of 'carinska teritorija' and 'bosanskohercegovačka roba' where 58/15 has 'carinsko područje' and 'domaća roba'. 58/15 čl. 278 gives 58/15
+  priority on customs-approved treatment and exemptions.
+- **Text**: the gazette page was not read (`corpus/sources/state--finance.md`); quote it for a certified finding saying which text was read.
+- **Leads, not searched** (seen at extraction; Zakon o carinskoj politici = 58/15):
+  - fencing: čl. 2 st. 1 and čl. 10 st. 1, 2 require it of every zone; 58/15 čl. 184 st. 1 exempts the zones of čl. 186;
+  - who designates: the Council of Ministers (čl. 6 st. 1, 8); 58/15 čl. 186 st. 1 lets the customs authority 'odrediti slobodnu zonu' under the customs warehousing rules, which may only mean the kind of zone;
+  - starting an activity: prior consent of the customs authorities (čl. 5 st. 2); 58/15 čl. 190 st. 1 asks only that they be informed in advance, with a power to ban or limit in st. 2 and 3;
+  - activities: all industrial, trade and service ones (čl. 4); 58/15 čl. 191 to 193 limit what may be done with goods in the zone;
+  - goods whose status is not proved: not of BiH (čl. 16, when the zone ends); 58/15 čl. 198 st. 2 tač. a deems them domestic for export duties, licences and export measures;
+  - premises for the customs service (čl. 10 st. 5) are missing from the conditions of čl. 10 st. 6, though čl. 9 st. 3 asks for all conditions;
+  - end of work: čl. 15 st. 1 reads as automatic ('prestaje raditi'), st. 2 to 4 need a decision and a rješenje; tač. f names only a founder that is a legal person, čl. 2 st. 2 allows natural persons;
+  - fines: 50.000 KM for the founder (čl. 18 st. 1), who may be a natural person (čl. 2 st. 2); Zakon o prekršajima čl. 19 st. 3 and 5 allow at most 10.000 KM for a natural person and 20.000 KM for one carrying on a business;
+  - VAT: the rulebook čl. 60 st. 4 tač. a and čl. 61 want a document of the 'preduzeće koje upravlja slobodnim zonama', while the founder manages the zone (čl. 13 st. 1) and may be a natural person; rulebook čl. 60 st. 1 exempts only
+    goods meant for export, while čl. 8 st. 3 and 15 st. 1 tač. b let up to half of the produced goods go to the domestic market. Candidates on the VAT rules for free zones exist already (MH-1813; MH-2214 certifies them): read them first;
+  - čl. 17 applies the administrative procedure law to appeals without saying who decides on one against the Ministry's rješenje or whether one lies against the decision of the Council of Ministers.
 
 ## Zakon o carinskoj politici u BiH (MH-2227)
 

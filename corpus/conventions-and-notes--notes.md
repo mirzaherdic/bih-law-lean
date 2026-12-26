@@ -30,6 +30,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
+| Zakon o slobodnim zonama u BiH (MH-2242) | `notes/state--indirect-taxation.md` |
 | Zakon o carinskoj politici u BiH (MH-2227) | `notes/state--indirect-taxation.md` |
 | Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235) | `notes/state--indirect-taxation.md` |
 | Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236) | `notes/state--indirect-taxation.md` |

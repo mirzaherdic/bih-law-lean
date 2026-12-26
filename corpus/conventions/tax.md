@@ -26,6 +26,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   provisions name the body that acts, the content of a form or register is one norm on the paragraph, alternative
   cases one norm each; a provision that restates the law it implements is extracted like any other, the law cited in
   `refs` ("Zakon o porezu na dobit čl. 12") where the bylaw names it.
+- State law on free zones (MH-2242, 99/09): addressees `founder of the free zone (osnivač slobodne zone)`, `user of the free zone (korisnik slobodne zone)`, `free zone (slobodna zona)` where the text says what the
+  zone must be or when it starts or ends and names no actor, `ministry (Ministarstvo vanjske trgovine i ekonomskih odnosa BiH)`, `Commission for establishing the conditions for starting work (…)`, `Council of Ministers
+  (…)`. The export share is `percent_min` with `period_months`; a yearly date `deadline_month_day`. The lead-in of a list has its own norm.
 - Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) uses the tax addressees `tax authority (Uprava za indirektno oporezivanje)`
   (with `head office (Glavni ured)` or `regional centre (regionalni centar)` where the text gives the work to one), `Governing Board (Upravni odbor
   UIO)`, `director (direktor UIO)`, `official (ovlašteno službeno lice)`, `tax inspector (inspektor)`, and for the staff the labour ones: `worker

@@ -129,7 +129,7 @@ def build(slug: str, lines: list[str]) -> None:
                       "conditions": [c.strip() for c in conds.split(";") if c.strip()], "values": val, "refs": refs, "quote": quote})
         if covered:
             records.append({"provision": key, "status": "covered", "norms": [nid],
-                            "note": "Read in MH-1906: the norm's action names every item of the list", "issue": ISSUE})
+                            "note": f"Read in {ISSUE}: the norm's action names every item of the list", "issue": ISSUE})
     for name, rows in (("norms.jsonl", norms), ("coverage.jsonl", records)):
         with open(folder / name, "w", encoding="utf8") as out:
             for row in rows:
