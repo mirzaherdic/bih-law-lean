@@ -320,3 +320,19 @@ All ten cantons: `several.md`, "FBiH cantons: laws on local self-government (MH-
 - **Cantonal Court in Livno** (`https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/<id>`): `157600` (Narodne novine 1/26, collective agreement of civil servants and employees) and `181172` (11/26 of 8. 9. 2026, pp. 1542–1543, its first annex)
   were read: neither has the police agreement or an amount for the police.
 - **To obtain**: Narodne novine Hercegbosanske županije 3/25 (item 89, amendment of the agreement for 2025), the issue with the agreement for 2025, and the one with the agreement of summer 2026 (11/26 or near it). Follow-up: MH-1862.
+
+## Kanton 10: Constitution (MH-2241)
+
+Recipe: `scripts/corpus/k10_zp_constitutions.py k10`. **Ingested**, amendments and U-11/97 applied. Read 2026-12-26.
+
+| Issue | Content | Source | Status |
+|---|---|---|---|
+| 1/96 (10. 4. 1996) | Constitution of 26. 3. 1996 and its first amendments | `https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_01_1996.pdf` | read, superseded by 3/96 |
+| 3/96 (23. 12. 1996), item 19 | Consolidated text, 85 articles | same folder, `NN_03_1996.pdf`: scan with a poor OCR layer | **base**, transcribed by eye |
+| 9/00, p. 155 | Amendment I (čl. 19: 25 representatives) | not online; English translation of the OHR in the Internet Archive | applied (the number only) |
+| 9/04 (25. 9. 2004) | Amendments II–IV | `…/2004/NN_09_2004.pdf`, text layer | applied |
+| 10/05 (20. 11. 2005) | Amendments V–X | `…/2005/NN_10_2005.pdf`, text layer | applied |
+
+- The Government's site answered plain requests on this day (earlier sessions met a bot check).
+- **Judgments:** U-11/97 (Službene novine FBiH 24/98) applied: čl. 4, 8, 9, 78. U-24/98 and U-29/98 (3/99) **not found**: they are known from U-48/17, U-4/25 and U-21/24.
+- **To obtain:** Narodne novine Hercegbosanske županije 9/00 (the Croatian words of Amendment I) and Službene novine FBiH 3/99.

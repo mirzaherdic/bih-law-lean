@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2241 · Constitutions of Kanton 10 (3/96 with 9/00, 9/04, 10/05 and U-11/97 applied; 85 articles) and of Županija Posavska (official consolidated text 15/23, checked against 1/96 and its 33 amendments; 90 articles) ingested, the judgments of the Constitutional Court of FBiH applied or noted; norms MH-2253, candidate search MH-2254.
 - 2026-12-26 · MH-2223 · State decision on de minimis aid 70/26 ingested (22 articles, 3 annexes): binds only the state level, repeals nothing, 300.000 EUR in three years as FBiH 22/25 (RS 111/20: 200.000). The reported decision on services of general economic interest is not in the act lists to 90/26. Filed MH-2228 (norms), MH-2229 (candidates).
 - 2026-12-26 · MH-2236 · Ingested an excerpt of the decision implementing the state customs policy law (13/19 with nine amending acts to 28/26): 320 articles, 75 edits, the chapters whose articles the law 28/22 fines; 2 lint entries; extraction (5 parts) and candidate search filed
 - 2026-12-26 · MH-1822 · 13 more judgments and rulings of the Constitutional Court of FBiH read (Kanton 10 and Zapadnohercegovački gazettes, bulletin of the Court of BiH); U-12/99 on the names 'županija' and 'guverner' noted in the HNK Constitution; 31 of the 112 unread numbers were not judgments of the Court, 75 remain

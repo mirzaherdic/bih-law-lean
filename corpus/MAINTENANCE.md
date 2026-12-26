@@ -131,7 +131,8 @@ collective agreements, or laws that are replaced or not ingested.
 **Still not read** then (now: MH-1822, above): 112 numbers, `documentation/maintenance/mh-1152-not-read.tsv`. The Court's list of judgments not carried out (2011 to 2019; address in
 `corpus/sources/fbih.md`) names the subject of 20 of them: last column. First to look for: **U-24/98, U-29/98** (3/99), **U-12/99** (48/00) and **U-13/99**
 (15/00), on the name 'županija' and other features of cantons; the state court refused the appeal against U-12/99 (42/01, p. 885). U-25/98 is read: it found
-the names 'županija' and 'župan' in the Constitution of the Posavina canton (not ingested) not in conformity.
+the names 'županija' and 'župan' in the Constitution of the Posavina canton not in conformity. Both constitutions are ingested (MH-2241): U-11/97 is applied to that of Kanton 10,
+and the judgments on that of the Posavina canton are in its notes.
 
 **Not searched:** scans without text (Zenica-Doboj 1998 and 1999; Una-Sana 1998 to 2000, 1/13, 9/14, 14/15), Travnik (bot check), and the gazettes of Sarajevo, Hercegovina-Neretva,
 Zapadnohercegovački and Kanton 10 (no free archive found).

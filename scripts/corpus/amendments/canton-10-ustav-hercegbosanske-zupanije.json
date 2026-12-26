@@ -1,0 +1,16 @@
+[
+ {"op": "replace", "by": "Amandman I, 9/00", "article": "čl. 19", "old": "od 30 zastupnika", "new": "od 25 zastupnika", "count": 1},
+ {"op": "replace_article", "by": "Amandman II, 9/04", "article": "čl. 60", "expect": "Mandat članova", "paragraphs": ["Mandat članova Općinskog vijeća je četiri godine."]},
+ {"op": "replace_article", "by": "Amandman III, 9/04", "article": "čl. 65", "expect": "Statutom općine", "paragraphs": ["Općinski načelnik i predsjedavajući Općinskog vijeća u općinama ili općinskom vijeću višenacionalnog sastava ne mogu biti iz reda istog konstitutivnog naroda odnosno iz reda ostalih izuzev u općinama u kojima jedan kunstitutivni narod čini više od 80% stanovnika prema posljednjem popisu stanovnika u Bosni i Hercegovini."]},
+ {"op": "replace_article", "by": "Amandman IV, 9/04", "article": "čl. 67", "expect": "Općinskog načelnika", "paragraphs": ["Općinskog načelnika biraju demokratskim putem, birači na neposrednim i tajnim izborima na način utvrđen zakonom."]},
+ {"op": "replace_article", "by": "Amandman V, 10/05", "article": "čl. 2", "expect": "Hrvati i Bošnjaci", "paragraphs": ["Hrvati, Srbi i Bošnjaci kao konstitutivni narodi u Federaciji, zajedno s ostalima i građani Županije ostvaruju svoja suverena prava u Federaciji sukladno Ustavu Federacije i ovom Ustavom."]},
+ {"op": "replace_article", "by": "Amandman VI, 10/05", "article": "čl. 10", "expect": "Službeni jezici", "paragraphs": ["Službeni jezici Županije su jezici kojima govore: Hrvati, Srbi i Bošnjaci.", "Službena pisma su latinica i ćirilica.", "Ostali jezici mogu se koristiti kao sredstvo komunikacije i nastave sukladno zakonu."]},
+ {"op": "replace", "by": "Amandman VII, 10/05", "article": "čl. 12", "old": "u svakoj općini.", "new": "u svakoj općini.\nc) osigurava da konstitutivni narodi i pripadnici skupina ostalih budu proporcionalno zastupljeni u ministarstvima. Takva proporcionalna zastupljenost sukladna je popisu pučanstva iz 1991. godine do potpune provedbe Aneksa 7.", "count": 1},
+ {"op": "replace_article", "by": "Amandman VIII, 10/05", "article": "čl. 20", "expect": "Zastupnici u", "paragraphs": ["Zastupnici u Skupštini biraju se rok od četiri godine."]},
+ {"op": "replace", "by": "Amandman IX, 10/05", "article": "čl. 23", "old": "Poslovnik o svom radu.", "new": "Poslovnik o svom radu, većinom glasova.", "count": 1},
+ {"op": "replace_article", "by": "Amandman X, 10/05", "article": "čl. 25", "expect": "Zastupnici u", "paragraphs": ["Zastupnici u Skupštini ne podliježu kazneno-pravnoj ni građansko-pravnoj odgovornosti za radnje koje čine u okviru svojih dužnosti u Skupštini Županije."]},
+ {"op": "repeal", "by": "Presuda Ustavnog suda FBiH U-11/97, 24/98", "article": "čl. 4", "expect": ["Službeno ime"]},
+ {"op": "repeal", "by": "Presuda Ustavnog suda FBiH U-11/97, 24/98", "article": "čl. 8", "expect": ["Grb Županije"]},
+ {"op": "repeal", "by": "Presuda Ustavnog suda FBiH U-11/97, 24/98", "article": "čl. 9", "expect": ["Zastava Županije"]},
+ {"op": "repeal", "by": "Presuda Ustavnog suda FBiH U-11/97, 24/98", "article": "čl. 78", "expect": ["Do donošenja"]}
+]

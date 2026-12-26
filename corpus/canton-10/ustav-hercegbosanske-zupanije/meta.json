@@ -1,0 +1,74 @@
+{
+  "title": "Ustav Hercegbosanske županije",
+  "jurisdiction": "canton-10",
+  "rank": "constitution",
+  "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+  "source_urls": [
+    "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+    "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_09_2004.pdf",
+    "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_10_2005.pdf",
+    "https://web.archive.org/web/20160310015128id_/http://www.ohr.int/ohr-dept/legal/laws-of-bih/pdf/001%20-%20Constitutions/Cantonal%20Constitutions/C-10%20-%20Amendment%20I%20to%20Canton%2010%20Const%209-00.pdf",
+    "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=158"
+  ],
+  "fetched_at": "2026-12-26T05:41:52Z",
+  "consolidated": false,
+  "paragraphs_by_position": true,
+  "articles": 85,
+  "notes": [
+    "**Not an official consolidated text as it stands.** The base is the consolidated text of 3/96 (23. 12. 1996, item 19, pp. 29-36), which the Assembly's working group for regulations established on 19. 12. 1996 (Broj: 01-K-1/96) from the Constitution and its first amendments, both in 1/96 (10. 4. 1996; adopted 26. 3. 1996). Applied here (scripts/corpus/amend.py): Amendment I, 9/00 (Assembly, 14. 7. 2000); II-IV, 9/04 (25. 9. 2004; Assembly, 16. 9. 2004, Broj: 01-02-30.2/04); V-X, 10/05 (20. 11. 2005; Assembly, 11. 10. 2005, Broj: 01-02-26.3/05); and the judgment U-11/97.",
+    "Source of the words: 3/96 is a scan on the Government's site; it was transcribed by eye from the page images (scripts/corpus/transcribed/canton-10-ustav-hercegbosanske-zupanije-3-96.txt) and compared word by word with the file's OCR layer. 9/04 and 10/05 have a text layer. The English text of the Office of the High Representative was used to compare the result.",
+    "**Amendment I was read only in English.** The issue 9/00 is not online (the gazette's yearly register has it: item 'Amandman na Ustav Hercegbosanske županije', no. 9, p. 155). The translation of the Office of the High Representative says that Article 19 'shall be amended to read: The Parliament shall consist of 25 representatives' and that it is in force 8 days after publication. Only the number in čl. 19 was changed (30 to 25); the gazette's own Croatian words may differ.",
+    "**Constitutional Court of FBiH, U-11/97 of 19. 2. 1998** (Službene novine Federacije BiH 24/98, 17. 6. 1998): čl. 4, 8, 9 and 78 are not in conformity with the FBiH Constitution, čl. 11 is. No amendment changed the four since. By čl. IV.C.12 b) of the FBiH Constitution such a provision is not applied, so they are empty here and recorded under `repealed`; the gazette never deleted them. The words left out are in scripts/corpus/transcribed/: čl. 4 gave the official name 'HERCEGBOSANSKA ŽUPANIJA', čl. 8 the coat of arms, čl. 9 the flag, čl. 78 the continued application of the laws in force and of the regulations of 'HR H-B'. The Assembly resolved on 12. 10. 1999 (11/99) to appeal against U-11/97 and U-24/98 to the Constitutional Court of BiH; no outcome was found.",
+    "**Judgments known only from later ones, not read:** U-24/98 of 10. 11. 1998 and U-29/98 of 11. 11. 1998 (both Službene novine Federacije BiH 3/99). U-48/17 cites U-24/98 for čl. 10 (the language named 'bošnjački'), which Amendment VI has replaced; the Court's opinion on Kanton 10 in 5/25 (U-4/25) and its judgment U-21/24 cite U-29/98 for the name 'županija'. The name stands in the text and is kept as published. The proceedings on čl. 2 and čl. 10 st. 1 and 2 were discontinued in U-48/17 (point 4 of the operative part, 56/18), Amendments V and VI having changed them.",
+    "Readings of the amendments, kept to the letter: čl. 2 'ovom Ustavom'; čl. 20 'biraju se rok od četiri godine'; čl. 65 'kunstitutivni'; čl. 25 'kazneno-pravnoj' (divided at a line end, as 'građansko-pravnoj' is written in the same sentence). The gazette prints the closing full stop after the quotation mark. Amendment III replaced čl. 65 on the election procedure by the rule on the national background of mayor and chair. Amendment IV replaced both paragraphs of čl. 67.",
+    "Provisions no amendment touched, though later amendments or laws bear on them: čl. 62 c) (the council elects and dismisses the mayor, beside čl. 67), čl. 69 e), čl. 30-36 (the governor) and čl. 51-53, 73 (appointment of judges). Whether they still bind is not said here.",
+    "Kept as printed: no item f) in čl. 15; 'mogu biti ostvarivanje' (čl. 16), no full stop at the end of čl. 34 st. 1, 'nacionaini' (čl. 37 st. 2), 'zaodređene' (čl. 47), 'održava' (čl. 51), 'odgovorni građanskom postupku' (čl. 54), the full stop after a) in čl. 56, 'donošenja' (čl. 62 a), 'može se konačno razmatrati … prije isteka roka' (čl. 75 st. 2, where the English text and the constitution of the Posavina canton have a negation), the heading '2) Vlada Županije' without a '1)', and 'V - 1.' to '4.'.",
+    "Amendment check (2026-12-26, MH-2241): laws and decisions to 2025 cite the Constitution as '3/96, 9/00, 9/04 i 10/05'; the text of the gazette's issues of 1996 to 2025 on the Government's site shows no other amendment (6/08 only appoints a drafting commission). Not checked: most of 2000, 17 issues that are scans with almost no text (among them 13-15/99, 1-3/01, 10-13/01, 7/02, 15/03, 5/05, 2/06, 3/10, 8/10), and 2026."
+  ],
+  "published": {
+    "issue": "1/96",
+    "date": "1996-03-26",
+    "source": "the Constitution's own date (adopted 26. 3. 1996, in force on adoption, čl. 77 st. 2); the issue 1/96 of the gazette is dated 10. 4. 1996"
+  },
+  "repealed": {
+    "čl. 4": {
+      "by": "Presuda Ustavnog suda FBiH U-11/97, Službene novine Federacije BiH 24/98 (17. 6. 1998)",
+      "footnote": "Utvrđuje se da odredbe čl. 4, 8, 9. i 78. Ustava Hercegbosanske županije (\"Narodne novine Hercegbosanske županije\", broj 3/96), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.",
+      "kind": "act"
+    },
+    "čl. 8": {
+      "by": "Presuda Ustavnog suda FBiH U-11/97, Službene novine Federacije BiH 24/98 (17. 6. 1998)",
+      "footnote": "Utvrđuje se da odredbe čl. 4, 8, 9. i 78. Ustava Hercegbosanske županije (\"Narodne novine Hercegbosanske županije\", broj 3/96), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.",
+      "kind": "act"
+    },
+    "čl. 9": {
+      "by": "Presuda Ustavnog suda FBiH U-11/97, Službene novine Federacije BiH 24/98 (17. 6. 1998)",
+      "footnote": "Utvrđuje se da odredbe čl. 4, 8, 9. i 78. Ustava Hercegbosanske županije (\"Narodne novine Hercegbosanske županije\", broj 3/96), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.",
+      "kind": "act"
+    },
+    "čl. 78": {
+      "by": "Presuda Ustavnog suda FBiH U-11/97, Službene novine Federacije BiH 24/98 (17. 6. 1998)",
+      "footnote": "Utvrđuje se da odredbe čl. 4, 8, 9. i 78. Ustava Hercegbosanske županije (\"Narodne novine Hercegbosanske županije\", broj 3/96), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.",
+      "kind": "act"
+    }
+  },
+  "validity": {
+    "in_force": {
+      "date": "1996-03-26",
+      "evidence": "text",
+      "article": "čl. 77",
+      "words": "a stupa na snagu danom usvajanja"
+    },
+    "applies_from": {
+      "date": "1996-03-26",
+      "evidence": "text",
+      "article": "čl. 77",
+      "words": "a stupa na snagu danom usvajanja"
+    },
+    "ends": {
+      "unrepealed": "no repealing act in the issues of the gazette to 2025 (2026-12-26, MH-2241); the issues that could not be read are in the notes"
+    },
+    "note": "The date is the Constitution's own date of adoption (see `published`). The dates of the paragraphs the amendments wrote are not listed as groups: Amendment I (čl. 19) was adopted 14. 7. 2000, in force 8 days after publication in 9/00, whose date is not known; II-IV (čl. 60, 65, 67) were published 25. 9. 2004 and V-X (čl. 2, 10, 12 c), 20, 23, 25) 20. 11. 2005, neither with a rule on entry into force. Čl. 4, 8, 9 and 78 have not been applicable since the judgment U-11/97 (published 17. 6. 1998).",
+    "issue": "MH-2241"
+  }
+}

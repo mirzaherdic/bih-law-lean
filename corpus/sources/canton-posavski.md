@@ -260,3 +260,18 @@ Recipe: `scripts/corpus/cantonal_gatherings_2.py`. File: whole issue 13/24 in th
 | Rulebook on the costs of additional security measures (Zakon o javnim priredbama čl. 17 st. 3) | 17/24 | Not ingested |
 
 Amendment check (2026-12-25): the registers of 2024 and 2025 and the text of 14/24 to 15/26; nothing amends them. The other cantons and the Federation: `several.md`, "FBiH cantons: laws on public gatherings (MH-1977)". Norms: 145 (assembly) and 97 (events), MH-2032; conventions: `corpus/conventions/misdemeanours.md`.
+
+## Županija Posavska: Constitution (MH-2241)
+
+Recipe: `scripts/corpus/k10_zp_constitutions.py zp`. **Ingested**: the official consolidated text of 15/23 (27. 10. 2023; Assembly's committee, 9. 10. 2023). Read 2026-12-26.
+All files are in the Government's Proton Drive share of the gazette (paths and SHA-256 in `k10_zp_constitutions_notes.py`).
+
+| Issue | Content | Use |
+|---|---|---|
+| 15/23 | Pročišćeni tekst, with footnotes naming each amendment | **the corpus text** |
+| 1/96 | Constitution of 10. 4. 1996, 86 articles | base of the check |
+| 3/96, 7/99, 3/00, 5/00 | Amendments I–IV (čl. 59, 59, 8 and 9, 19) | applied for the check |
+| 7/04, 18/21 | Amendments V–XII, XIII–XXXIII | applied for the check |
+
+- **Judgments** (operative parts in `amending_acts.jsonl`): U-12/97, U-25/98 (Narodne novine ŽP 1/99), U-48/17. The provisions they name were replaced or deleted by 2021, so nothing is emptied; the name 'županija' stands.
+- U-30/04 (14. 12. 2004) found that the proposed Amendments XIII–XLIV of that time concerned a vital interest of the Bosniak people; those were not adopted (XIII–XXXIII are of 2021).
