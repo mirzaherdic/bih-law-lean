@@ -3,7 +3,7 @@
   "title": "Deceased person: citizenship established only for one born in the Federation who died there after 5. 5. 2016 with a last residence there (FBiH citizenship rulebook 85/16 čl. 54 st. 2) vs any deceased person whose citizenship was not entered (FBiH Zakon o državljanstvu čl. 31 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Zahtjev za utvrđivanje državljanstva Federacije može se podnijeti za umrlo lice čije državljanstvo nije upisano u matičnu knjigu rođenih ili knjigu državljana ako ta činjenica predstavlja osnov za ostvarivanje nekog nasljednog ili drugog prava"
     }
   ],
-  "explanation": "A son needs his mother's citizenship established for an inheritance. She was born in Sarajevo, was never entered as a citizen, lived in Sarajevo and died in Vienna in 2020. The law lets the request be made for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook says that čl. 31 of the law relates to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there; čl. 54 st. 4 tač. c asks for proof of it, and by st. 5 and 7 the request is otherwise refused. Proved in MH-1401 on that case. The doubts recorded with the candidate do not remove it: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, but a bylaw stays within its authorisation and elaborates the law (Zakon o organizaciji organa uprave u FBiH čl. 67 st. 1, 68 st. 1), and čl. 48 authorises rules on procedure, evidence and entry, not on who is covered; (2) the date may only express that the law does not act on earlier deaths, so the proof does not use it: the person died after it, and only the place of death is missing. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A son needs his mother's citizenship established for an inheritance. She was born in Sarajevo, was never entered as a citizen, lived in Sarajevo and died in Vienna in 2020. The law lets the request be made for any deceased person whose citizenship was not entered, if a right depends on it. The rulebook says that čl. 31 of the law relates to persons born in the Federation who died there after 5. 5. 2016 and had their last residence there; čl. 54 st. 4 tač. c asks for proof of it, and by st. 5 and 7 the request is otherwise refused. Proved in MH-1401 on that case. The doubts recorded with the candidate do not remove it: (1) čl. 31 st. 1 leaves the closer regulation to the rulebook, but a bylaw stays within its authorisation and elaborates the law (Zakon o organizaciji organa uprave u FBiH čl. 67 st. 1, 68 st. 1), and čl. 48 authorises rules on procedure, evidence and entry, not on who is covered; (2) the date may only express that the law does not act on earlier deaths, so the proof does not use it: the person died after it, and only the place of death is missing. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md). Cross-check (MH-1747): a second module, written without the first, proves the same conflict of the law's permission with the rulebook's duty to refuse, with the same conditions: citizenship not entered, a right or direct legal interest founded on law, the register of births kept by the service applied to (čl. 31 st. 2), the deceased in fact a citizen; and the same four limits of čl. 54 st. 2. Its witness is of the same kind (born and resident in the Federation, died abroad in 2020), so it does not rest on the date either. It reads 'što se bliže uređuje propisom iz člana 48.' the same way, as leave to regulate the detail and not as giving way. The only difference is that it gives the day of death as a date, where the first has a yes or no.",
   "found_in": "MH-1056",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1937",
-    "theorem": "BihLaw.Findings.Bih1937.conflict"
+    "theorem": "BihLaw.Findings.Bih1937.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1937CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1937CrossCheck.conflict",
+      "issue": "MH-1747"
+    }
   }
 }

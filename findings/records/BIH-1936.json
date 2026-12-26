@@ -3,7 +3,7 @@
   "title": "Child born in the Federation of one FBiH and one RS parent: consent of both parents or entry by the FBiH parent required (FBiH citizenship rulebook 85/16 čl. 15 st. 1 tač. f) vs citizenship acquired by birth in the Federation alone (FBiH Zakon o državljanstvu čl. 5 st. 1 tač. f)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "Državljanstvo Federacije upisuje se u matičnu knjigu rođenih bez donošenja posebnog rješenja kada se utvrdi da lice ispunjava uvjete za sticanje državljanstva Federacije prema čl. 5., 6. i 7. ovog zakona"
     }
   ],
-  "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother has the child entered and does not agree to the Federation's citizenship. The law gives the child that citizenship because it was born in the Federation, and has it entered once the conditions are established (čl. 39 st. 1); consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 has the application refused when the conditions are not shown by the evidence of čl. 15. Proved in MH-1401 as a conflict of duties of the registrar (to enter, to refuse). The state citizenship law, now in the corpus, agrees with the FBiH law: under čl. 28 st. 2 a child of parents from different entities acquires the citizenship of the entity where it was born, and an agreement of the parents counts only for a birth abroad. Remaining doubt: čl. 15 regulates evidence, and a registrar could disregard the missing consent; but the consent proves none of the facts of tač. f, and the rulebook calls it needed ('potrebno'). Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A child is born in Zenica; the mother is a citizen of Republika Srpska, the father of the Federation. The mother has the child entered and does not agree to the Federation's citizenship. The law gives the child that citizenship because it was born in the Federation, and has it entered once the conditions are established (čl. 39 st. 1); consent is a condition only in tač. e, for a child born abroad. The rulebook asks also for a child of tač. f for the certified consent of both parents or proof that the parent who had the child entered was a citizen of the Federation, and čl. 44 st. 1 has the application refused when the conditions are not shown by the evidence of čl. 15. Proved in MH-1401 as a conflict of duties of the registrar (to enter, to refuse). The state citizenship law, now in the corpus, agrees with the FBiH law: under čl. 28 st. 2 a child of parents from different entities acquires the citizenship of the entity where it was born, and an agreement of the parents counts only for a birth abroad. Remaining doubt: čl. 15 regulates evidence, and a registrar could disregard the missing consent; but the consent proves none of the facts of tač. f, and the rulebook calls it needed ('potrebno'). Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md). Cross-check (MH-1747): a second module, written without the first, proves the same conflict of the registrar's two duties with the same conditions: born after the Constitution of BiH entered into force, in the Federation, one parent a citizen of the Federation and the other of Republika Srpska at the birth, both proved by the papers of the first sentence of tač. f, and neither the consent of both nor entry by the Federation's citizen. It reads consent the same way, as a condition of tač. e only. Differences, none of which removes the conflict: it writes out that the entry is made within the basic entry of the birth (law čl. 39 st. 1; a later entry needs a decision under st. 2) and that the rulebook applies to the application (čl. 84, 86), both true of the witness; and it takes the papers of the first sentence as part of what the rulebook asks for, not as a condition of its norm, with the same result where they are enclosed.",
   "found_in": "MH-1056",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1936",
-    "theorem": "BihLaw.Findings.Bih1936.conflict"
+    "theorem": "BihLaw.Findings.Bih1936.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1936CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1936CrossCheck.conflict",
+      "issue": "MH-1747"
+    }
   }
 }

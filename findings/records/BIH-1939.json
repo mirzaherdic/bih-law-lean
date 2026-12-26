@@ -3,7 +3,7 @@
   "title": "Birth in the Federation of a child of parents without citizenship: citizenship reported to the service of the place of birth (FBiH citizenship rulebook 85/16 čl. 9 st. 4) vs birth entered at the parents' residence or stay (FBiH Zakon o matičnim knjigama čl. 13 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Lica koja žive na teritoriji Federacije zahtjev podnose matičnoj službi općine i grada koja vodi matičnu knjigu rođenih tih lica u skladu s propisima o matičnim knjigama."
     }
   ],
-  "explanation": "A stateless couple with a registered residence in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception, but from the rulebook's own st. 2; the laws have none for stateless parents. Proved in MH-1401 whichever paragraph of čl. 13 of the registers law covers the children of stateless persons, as both put the registered residence first. For parents with only a registered stay ('boravište') the conflict rests on čl. 13 st. 3 ('drugih stranaca'); the state aliens law 88/15 (čl. 6 tač. b) and asylum law (čl. 2 tač. b) define a stateless person as a 'stranac', while the aliens law of 2008 that the registers law names is not in the corpus. A service without competence passes a request on or directs the party (ZUP čl. 65), which mends a wrong filing but does not say which filing is right. Not read: the state rulebook 54/10 on entering births of persons under international protection, which is not in the corpus. The registers law is 37/12 with 80/14. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "A stateless couple with a registered residence in Zenica has a child in a hospital in Sarajevo. Under the registers law the child is entered in the birth register in Zenica, and the citizenship law sends the request for citizenship to the service that keeps that register. The rulebook sends it to the service of the place of birth, Sarajevo, which does not keep the child's entry. čl. 9 st. 4 calls itself an exception, but from the rulebook's own st. 2; the laws have none for stateless parents. Proved in MH-1401 whichever paragraph of čl. 13 of the registers law covers the children of stateless persons, as both put the registered residence first. For parents with only a registered stay ('boravište') the conflict rests on čl. 13 st. 3 ('drugih stranaca'); the state aliens law 88/15 (čl. 6 tač. b) and asylum law (čl. 2 tač. b) define a stateless person as a 'stranac', while the aliens law of 2008 that the registers law names is not in the corpus. A service without competence passes a request on or directs the party (ZUP čl. 65), which mends a wrong filing but does not say which filing is right. Not read: the state rulebook 54/10 on entering births of persons under international protection, which is not in the corpus. The registers law is 37/12 with 80/14. Text: the rulebook is 85/16 with 38/22 and 26/25; the citizenship law is 34/16 (no amending act found). Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md). Cross-check (MH-1747): a second module, written without the first, proves the same conflict of duties, čl. 9 st. 4 of the rulebook against čl. 30 st. 1 of the citizenship law read with čl. 13 of the registers law, on the same kind of witness (registered residence in another municipality than the birth). Differences, none of which removes the conflict: it reads only čl. 13 st. 3 (a stateless person is a 'stranac'), with its condition that the parents stay in BiH written out, where the first proves both paragraphs, which agree when there is a registered residence; and it also proves the collision with čl. 13 st. 3 itself (theorem conflict), on the further step that citizenship is entered in the register that holds the birth, so in the service that keeps it. Both leave out parents of unknown citizenship and parents with different residences. Seen in the cross-check: tačka 18 st. 2 c of the instruction on keeping the registers (51/13) has the service for citizenship acquired by birth in the Federation determined by čl. 18 of the registers law, which speaks only of a child of unknown parents and the place where it was found; this may be where the rulebook's rule comes from, but the instruction is a bylaw too and does not change čl. 30 of the law.",
   "found_in": "MH-1056",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1939",
-    "theorem": "BihLaw.Findings.Bih1939.conflict"
+    "theorem": "BihLaw.Findings.Bih1939.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1939CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1939CrossCheck.conflict_citizenship_law",
+      "issue": "MH-1747"
+    }
   }
 }
