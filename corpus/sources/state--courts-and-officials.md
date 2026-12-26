@@ -290,4 +290,33 @@ Built by `scripts/corpus/civil_procedure.py` (notes `civil_procedure_notes.py`).
   conclusive: 2007: 017, 025; 2013: 016; 2014: 091; 2015: 015, 047, 049, 064, 066; 2016: 027, 050, 073; 2017: 031, 061, 063, 065; 2018: 073; 2019: 018, 031, 047, 049, 051, 057, 058, 067, 071;
   2020: 003, 005, 009, 011, 019, 037, 042, 050; 2021: 037, 055, 072; 2022: 002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088; 2023: 033, 067, 069, 073, 089; 2024: 001, 030, 045, 076;
   2025: 019, 027, 055, 061, 080; 2026: 001, 005.
-- **Not read**: the gazette pages; the rulebook of čl. 369a of the civil procedure law; decisions of the Constitutional Court of BiH on these two laws.
+- **Not read**: the gazette pages; the rulebook of čl. 369a of the civil procedure law (searched by MH-86, not found: section below); decisions of the Constitutional Court of BiH on these two laws.
+
+## Civil procedure bylaws: the dependency check (MH-86)
+
+Tier 1 check, 2026-12-26, of what the ingested laws on civil procedure, enforcement and (RS) non-contentious procedure leave to a bylaw, all four legal orders. **Nothing ingested**: one core provision depends on a bylaw, and
+that bylaw was not found to exist. The delegations were found by word search over `articles.jsonl` (pravilnik, uputstvo, tarifa, obrazac, propisat će, poslovnik, ministar, Pravosudna komisija …), not by a full reading.
+
+| Core provision | Bylaw | Decision |
+|---|---|---|
+| State Zakon o parničnom postupku čl. 369a (čl. 20a, 20b, 20c, 34 st. 1 tač. 9) | Pravilnik o kriterijima i postupku … za mirno rješavanje sporova i zaključivanje nagodbe | **Indispensable, not found** (below): it decides whether these four provisions apply at all |
+| the same, čl. 312b st. 2; FBiH čl. 375b | rules of procedure of the courts (Court of BiH: 38/20, 67/22) | Not needed: how a sound recording is made and kept. Texts not read |
+| State čl. 324 st. 2, FBiH čl. 387 st. 2, Brčko čl. 121 st. 2; RS Zakon o vanparničnom postupku čl. 156 st. 1 | tariffs of advocates and notaries | Not needed: the laws say that a tariff applies where there is one; it gives the amounts |
+| FBiH Zakon o izvršnom postupku čl. 37 st. 3 | form for the debtor's statement of property, Federal Minister of Justice | Not needed: a form; the law lists its content and the duty to return it. Whether it was adopted was not checked |
+| Brčko Zakon o izvršnom postupku čl. 45 st. 7, 186 st. 1 | forms of statements, Judicial Commission | Not needed: forms; čl. 186 itself gives the certified statement the force of an enforcement decision. Not checked whether adopted |
+| the same, čl. 35 st. 4, 36 st. 1, 53, 54 | rulebooks on contract enforcement officers, their status, training and pay, Judicial Commission | Not needed: narrow institutional rules; čl. 53 itself requires education and the professional exam. Not checked whether adopted |
+| RS Zakon o vanparničnom postupku čl. 207 st. 3 | Pravilnik o vođenju Upisnika … testamentima | Already in the corpus |
+| State Zakon o izvršnom postupku | none delegated | |
+
+No live finding rests on a bylaw of this domain. **Not checked**: the RS laws on civil procedure and enforcement, which are not in the corpus yet (`documentation/leads/mh-85-rs-civil-procedure.md`), and the FBiH and Brčko laws on
+non-contentious procedure (MH-2324): their sessions look at their own delegations by the same test.
+
+The rulebook of čl. 369a:
+
+- **Audit Office of the Institutions of BiH**, performance audit "Izdaci za sudske sporove u institucijama Bosne i Hercegovine", October 2024 (`https://static.parlament.ba/doc/175125_b%20Izvjestaj%20za%20DN.pdf`, a scan with a rough text layer,
+  SHA-256 `14fcda64763d32571975f48fc904dadecb7bedab1c003d15815cfd98db153f5a`): the rulebook was not adopted. The amendment of the law on the Attorney's Office sent to Parliament with 94/16, which was to let the Office propose it, was not adopted;
+  the bill of 2022 was withdrawn; the Ministry of Justice took no step, holding that that law must be changed first. An official statement on the facts, not a legal text.
+- **Act lists** of Službeni glasnik BiH 2016–2026 (`gazette_toc.py --gazette bih`; titles with 'kriterij', 'mirno', 'nagodb', 'parničn', 'pravobranila', and every rulebook, instruction or rules of procedure of the Attorney's Office, the Ministry of Justice and the Court of BiH):
+  no such rulebook and no law amending the law on the Attorney's Office. The issues not conclusive are those of "Civil procedure and enforcement laws (MH-85)" above for 2016–2026.
+- **Rules of procedure of the Attorney's Office** (15/24, `https://www.sluzbenilist.ba/page/akt/Q0R5Et8rO7I=`; word search): keep a register of out-of-court settlements ('Pn') and require a special power of attorney for a settlement; no word of the rulebook or of the request of čl. 20a.
+- **If it is adopted later**: ingest it and change the note on čl. 369a in `corpus/notes/state--judiciary.md` and `scripts/corpus/civil_procedure_notes.py`.

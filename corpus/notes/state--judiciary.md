@@ -112,7 +112,9 @@ The two Brčko laws are noted here too: `corpus/brcko/zakon-o-parnicnom-postupku
 Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/state--courts-and-officials.md`, `corpus/sources/brcko.md`.
 
 - **State, old cases**: 58/13 čl. 90 keeps the text before 58/13 for cases with a first-instance judgment given before 31. 7. 2013. It is in no article of the corpus.
-- **State, not yet applied unless the rulebook exists**: čl. 369a ties čl. 20a to 20c and čl. 34 st. 1 tač. 9 to a rulebook; check it before citing them as applicable.
+- **State, not yet applied**: čl. 369a ties čl. 20a to 20c and čl. 34 st. 1 tač. 9 (peaceful settlement before a claim against BiH) to the entry into force of a rulebook. None was found (MH-86, 2026-12-26): the audit office
+  reported in October 2024 that it had not been adopted, and no later act list names it. So a claim is not to be dismissed under čl. 34 st. 1 tač. 9, and a request under čl. 20a does not stop the limitation period under st. 3.
+  A candidate that rests on these provisions needs a condition that the rulebook is in force (an open term), or waits. The search: `corpus/sources/state--courts-and-officials.md`, "Civil procedure bylaws: the dependency check".
 - **State, paragraph 1 without a number**: čl. 40, 81, 91, 131, 176, 191, 192, 208, 211 and 270 have an unnumbered first paragraph beside a printed "(2)"; it is st. 1.
 - **State enforcement law**: no paragraph has a number; the law cites them by position.
 - **References that lead nowhere** (as printed): state civil procedure čl. 169 st. 2 (čl. 198 st. 2) and čl. 362 st. 3 (čl. 262 st. 2), LINT-00323 and LINT-00324; čl. 366c (čl. 20 st. 5);

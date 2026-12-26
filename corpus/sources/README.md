@@ -11,6 +11,7 @@ Every section of the source records in this directory and the files that hold it
 | Company laws (MH-79) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Company bylaws: the dependency check (MH-80) | `fbih--business` |
 | Civil procedure and enforcement laws (MH-85) | `state--courts-and-officials`, `fbih--environment`, `brcko` |
+| Civil procedure bylaws: the dependency check (MH-86) | `state--courts-and-officials` |
 | Misdemeanour law (MH-98) | `rs`, `brcko` |
 | Data protection laws (MH-104) | `state` |
 | Public procurement laws (MH-110) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
