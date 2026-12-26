@@ -22006,6 +22006,67 @@
       }
     },
     {
+      "schedule": "tk-zjo-35",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 35 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "expresses": true,
+          "interests": true,
+          "security": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZjo35",
+        "theorem": "BihLaw.Discovery.TkZjo35.genuine_c10_1_c35_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3323",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o javnom okupljanju čl. 10 st. 1, čl. 35 st. 2 and čl. 36 st. 1: čl. 10 st. 1 and čl. 35 st. 2 both apply at  (expresses = true, interests = true, security = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 10 st. 1",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+            "article": "čl. 35 st. 2",
+            "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+            "quote": "Drugi oblici okupljanja iz stavka (1) ovog članka ne prijavljuju se."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zjo-35: at  (expresses = true, interests = true, security = false) both čl. 10 st. 1 and čl. 35 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A gathering can be both: the first kind is defined by what the participants do (express convictions or interests in public), the second by its purpose (pursuing religious, economic or other interests). Neither definition excludes the other, and the act has no clause like čl. 1 st. 2 of the Unsko-sanski law on public events. The cases of čl. 12 (closed meetings, election rallies, protests of individuals) and spontaneous gatherings (čl. 8 st. 2, 3) are left out of the situation type for every rule alike; gatherings for income (čl. 29) too. Exceptions read: čl. 35 st. 2 unless čl. 36 st. 1 (Čl. 36 st. 1 names čl. 35 st. 2 as the rule it is an exception to.). Not modelled: čl. 10 st. 4 (the time limit is a value of the duty to report, not a condition; read by hand); čl. 36 st. 2 (the time limit is a value of the duty to report, not a condition; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "tk-zpnps-11",
       "pair": [
         "čl. 11 st. 1",

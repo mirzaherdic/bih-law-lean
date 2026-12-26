@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3324",
+  "title": "Participant who carries a weapon at a peaceful assembly in Tuzlanski kanton: fined 150 to 450 KM (Zakon o javnom okupljanju čl. 41 tač. a) vs 1,000 to 1,500 KM (Zakon o oružju i municiji čl. 74 st. 1 tač. j)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 41 tač. a",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "kao učesnik mirnog okupljanja, kao i osoba koje se kreće prema mjestu održavanja mirnog okupljanja, nosi oružje ili predmete pogodne za nanošenje tjelesnih povreda ili alkoholna pića (članak 22. stavak (1))"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 41",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "Novčanom kaznom od 150 KM do 450 KM kaznit će se za prekršaj fizička osoba"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 74 st. 1 tač. j",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "nosi oružje na javnim, vjerskim i sportskim okupljanjima"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 74 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Novčanom kaznom od 1.000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 36 st. 5",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i sportskim okupljanjima, osim u svrhu sportskog streljačkog natjecanja"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 22 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "Učesnicima mirnog okupljanja, kao i osobama koje se kreću prema mjestu održavanja mirnog okupljanja, zabranjeno je nositi oružje"
+    }
+  ],
+  "explanation": "Who: the police and the misdemeanour court fining a participant. Witness: a man with a valid licence carries his pistol at a protest on the square and hurts or threatens nobody. The assembly law allows no fine above 450 KM, the weapons law none under 1,000 KM. Both ranges are for one act: two laws of one Assembly forbid the same person to carry the same weapon at the same gathering, so it is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). A peaceful assembly is one kind of public gathering (assembly law čl. 2), and weapons are compared apart from the other objects and alcohol, so the assembly law is the narrower and points to its own range; the weapons law is later (3/25 against 1/12) and general, and points to its own. Its closing articles end only the earlier weapons law (čl. 90). So specialis and posterior point opposite ways. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. The same question arises for a steward with a weapon (assembly law čl. 40 tač. c, 200 to 600 KM). Mitigation (FBiH Zakon o prekršajima čl. 19) lowers a floor: use a witness without such circumstances. Doubts: the penal item of the weapons law is printed without a comma ('okupljanjima u školama i školskim dvorištima'), which could tie the gatherings to schools, but it cites čl. 36 st. 5, where the comma stands; and a later law meant to cover weapons as a whole may be read as displacing the older fine. In Unsko-sanski and Zeničko-dobojski kanton the assembly laws are both later and narrower, so the like pairs there are settled. Text: both laws with their amendments applied in corpus/; no official consolidated text. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

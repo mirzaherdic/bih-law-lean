@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3325",
+  "title": "Court action against the final ban of a peaceful assembly in Unsko-sanski kanton: within three days of receiving the decision (Zakon o slobodi mirnog okupljanja čl. 18 st. 5) vs within 30 days of its delivery (FBiH Zakon o upravnim sporovima čl. 18 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o slobodi mirnog okupljanja",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+      "article": "čl. 18 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+      "quote": "Protiv rješenja iz stava (4) ovog člana organizator može u roku od 3 dana od zaprimanja rješenja pokrenuti upravni spor kod nadležnog suda koji o tužbi odlučuje po hitnom postupku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 18",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    }
+  ],
+  "explanation": "Who: the cantonal court deciding whether the organiser's action is in time. Witness: the Ministry rejects the appeal against a ban, the organiser receives the decision on day 0 and sues on day 10. Under the cantonal law the action is late and the court must reject it; under the federal law it is in time and must be decided. The gathering has passed by then, but the organiser may still want the ban declared unlawful, and may plan another. The federal article has no reservation for another law, unlike the period for an appeal in the law on administrative procedure (čl. 227 st. 1), so the open question of BIH-0381 does not arise. Priority: a cantonal and a federal law belong to different legal orders, so neither the later nor the special rule decides. The second paragraph of čl. 18 is printed without a number. Doubts: the short period serves a quick decision, and a court may read it as a rule for the urgent procedure only, with the ordinary period beside it; whether the canton may regulate administrative disputes at all is a question of competence not raised here. The other laws of the three cantons name the court and set no period. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

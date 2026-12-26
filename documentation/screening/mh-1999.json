@@ -1,0 +1,349 @@
+{
+ "issue": "MH-1999",
+ "kind": "sweep",
+ "title": "Find candidates: laws on public gatherings of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton, within themselves, against each other and against canton, federal and state law; ZDK public order law čl. 1",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+   "fingerprint": "cab758d04e51ba4627cdad3d803a61dcbf4ef9440d85e0488a8eeeb046cc92af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+   "fingerprint": "1c70d82357d5b4ade280b1ae7cf2e61d8ad4249bacce543d629b835dbea1fde4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+   "fingerprint": "3c429621043d5fd8ca3fb020194315a2af0fedfa9c03558d72b1b6414e2daa31",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+   "fingerprint": "f7ce77616278b7b079d284e3fd8853b37a9af769a433c75ba422cf9c0f20e630",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+   "fingerprint": "ff6d219804850c9f865b8a33d835721907a5a41345256bd75b87e1cd22d4ef58",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru",
+   "fingerprint": "dd91cdf140911a872d534f6ebc6a5f8e71962c57ec4534694627ef97525baf2f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "The five acts read whole, each within itself, the two laws of a canton against each other, and against the canton's public order, police and weapons laws, the FBiH laws on misdemeanours, administrative procedure and disputes, the Krivični zakon, the state traffic law, the Izborni zakon, the constitutions and the European Convention. Dropped pairs with reasons in the leads file. BIH-3330 and BIH-3331 rest on an open term.",
+    "findings": [
+     "BIH-3321",
+     "BIH-3322",
+     "BIH-3323",
+     "BIH-3324",
+     "BIH-3325",
+     "BIH-3326",
+     "BIH-3327",
+     "BIH-3328",
+     "BIH-3329",
+     "BIH-3330",
+     "BIH-3331"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK čl. 8 st. 1",
+     "TK čl. 10 st. 1",
+     "TK čl. 35 st. 1, 2",
+     "TK čl. 36 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zjo-35.json",
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "Schedule tk-zjo-35: whether a gathering is reported, by three yes/no features; one collision, čl. 10 st. 1 with čl. 35 st. 2.",
+    "related": [
+     "BIH-3323"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "The other duties turn on open facts (danger, special reasons, number of participants) or their parts stand in two acts, where a schedule takes one. Not searched by the tool; read by hand under semantic.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK assembly čl. 13, 17, 18, 31–33",
+     "USK events čl. 7, 9, 10, 19, 21–24",
+     "ZDK assembly čl. 11, 15, 16, 29–31",
+     "ZDK events čl. 6, 8, 9, 17–20",
+     "TK čl. 10, 18, 19, 31, 36, 38–41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "Time limits for notice, ban and appeal and ranges of fines: triage.py names no eligible threshold group in the five acts. The limits are values of duties and of sanctions, not bands of one measure. Not searched by the tool; read by hand.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "Every condition and in-text reference read. Wrong references in penal items do not empty them, because the items describe the conduct. The ban on speaking in public (TK čl. 5, 17, 26) names no law; not provably dead.",
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "The hours for notice, ban, appeal and decision added up for each law. A late notice limits the power to ban and makes no duty impossible. ZDK assembly čl. 16 st. 1 can leave no time to appeal; that is a period and not a duty, recorded against the federal law (BIH-3326).",
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK assembly čl. 2",
+     "USK events čl. 2",
+     "ZDK assembly čl. 2",
+     "ZDK events čl. 2",
+     "TK čl. 2, 8, 29, 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "definitions.py: 49 definitions, three circles marked needs_interpretation (javna priredba and dodatne mjere osiguranja in USK and ZDK events; rukovodilac, redar, učesnik in USK events). Read: each has a feature of its own. TK čl. 8 and 35 overlap: recorded as a conflict of duties (BIH-3323), not as a defect of definition.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja corpus/canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona corpus/canton-zenicko-dobojski/zakon-o-mirnom-okupljanju corpus/canton-zenicko-dobojski/zakon-o-javnim-priredbama corpus/canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ],
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "The subjects named in čl. 1 of each law read against the articles. Appeals and service left out are supplied by the federal law on administrative procedure, which each law names or which applies anyway.",
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK public order čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "Decides what MH-1651 left open: conditions and procedure for public gatherings stand in the canton's laws on peaceful assembly and public events (18/23). Čl. 1 is an announcement not carried out; no case is without a rule because of it. The other articles were searched in MH-1651.",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK assembly čl. 34, 35",
+     "USK events čl. 25–27",
+     "ZDK assembly čl. 32–34",
+     "ZDK events čl. 21, 22",
+     "TK čl. 44, 45"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "One set of dates each; the earlier laws ended. The TK weapons law (3/25) is later than the TK gatherings law (BIH-3324).",
+    "whole_act": true,
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK assembly čl. 32",
+     "ZDK events čl. 21",
+     "USK events čl. 25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "Proceedings begun before stay under the earlier laws (10/16, 8/10), which are not in corpus/. Not searched.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK assembly čl. 1–35 (all)",
+     "USK events čl. 1–27 (all)",
+     "ZDK assembly čl. 1–34 (all)",
+     "ZDK events čl. 1–22 (all)",
+     "TK čl. 1–45 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1999-public-gatherings.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition).",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+     "canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+     "canton-zenicko-dobojski/zakon-o-javnim-priredbama",
+     "canton-tuzlanski/zakon-o-javnom-okupljanju"
+    ]
+   }
+  ]
+ }
+}

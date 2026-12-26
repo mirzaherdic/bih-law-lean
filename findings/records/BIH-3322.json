@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3322",
+  "title": "Election campaign rally in Zeničko-dobojski kanton: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at the latest five days before, or 48 hours for reasons that could not be foreseen, with a fine for holding it without (Zakon o mirnom okupljanju čl. 11 st. 1, st. 3, čl. 29 st. 1 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 7.1b st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 7.1b st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 11 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 11 st. 3",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 29 st. 1 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "ne dostavi policijskoj stanici obavještenje o održavanju mirnog okupljanja u skladu s članom 11. ovog zakona"
+    }
+  ],
+  "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign. State law gives them the right to hold it without approval; the only condition is notice to the body responsible for public order 24 hours before. Cantonal law wants the notice five days before (48 hours where the organiser could not foresee the reason) and fines an organiser who does not give it. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no unforeseen reason, and notifies the police 30 hours before. The state law allows the rally; under the cantonal law the notice is late and the organiser is fined. Both can be met by notifying five days before, so this is a permission against a duty, not two duties. The rally is a 'mirno okupljanje' by the definition of the cantonal law: a deliberate, temporary gathering in a public place to express common opinions. The law has no exception for the campaign, unlike the Tuzlanski law čl. 12 st. 2, which sends parties to the Izborni zakon. Čl. 12 st. 1 tač. b exempts only party gatherings in a closed space. Priority: two legal orders, so neither the later nor the special rule decides. Doubts: '24 sata prije' may be read as a minimum that leaves room for a longer cantonal notice, though st. 2 is written as the whole condition ('s tim što'); and whether a late notice is fined like no notice, since the penal item speaks of an organiser who does not deliver 'obavještenje'. It does not concern bans on grounds of safety. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

@@ -12,15 +12,15 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 22 | 32 | 207 | 283 | 0 | 0 | 0 | 380 | 544 |
-| finite_case | 17 | 32 | 253 | 207 | 10 | 89 | 294 | 22 | 509 |
-| threshold_grid | 28 | 32 | 268 | 201 | 42 | 150 | 197 | 6 | 529 |
-| dead_rule | 23 | 32 | 142 | 298 | 0 | 0 | 11 | 418 | 495 |
-| impossible_duty | 23 | 32 | 142 | 307 | 0 | 0 | 12 | 408 | 504 |
-| definition_defect | 19 | 0 | 173 | 75 | 0 | 0 | 124 | 533 | 267 |
-| gap | 23 | 32 | 145 | 385 | 0 | 0 | 12 | 327 | 585 |
-| temporal_scope | 22 | 32 | 140 | 436 | 0 | 0 | 35 | 259 | 630 |
-| joint_compliance | 15 | 32 | 269 | 126 | 0 | 27 | 454 | 1 | 442 |
+| semantic | 22 | 32 | 202 | 283 | 0 | 0 | 0 | 385 | 539 |
+| finite_case | 17 | 32 | 248 | 212 | 10 | 89 | 294 | 22 | 509 |
+| threshold_grid | 28 | 32 | 263 | 206 | 42 | 150 | 197 | 6 | 529 |
+| dead_rule | 23 | 32 | 137 | 298 | 0 | 0 | 11 | 423 | 490 |
+| impossible_duty | 23 | 32 | 137 | 307 | 0 | 0 | 12 | 413 | 499 |
+| definition_defect | 19 | 0 | 168 | 75 | 0 | 0 | 124 | 538 | 262 |
+| gap | 23 | 32 | 140 | 385 | 0 | 0 | 12 | 332 | 580 |
+| temporal_scope | 22 | 32 | 135 | 436 | 3 | 0 | 35 | 261 | 625 |
+| joint_compliance | 15 | 32 | 264 | 126 | 0 | 27 | 459 | 1 | 437 |
 | amendment_regression | 4 | 0 | 320 | 3 | 0 | 124 | 441 | 32 | 327 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 75 | 79 | 0 | 8 | 26 | 40 | 186 |
-| other | 75 | 160 | 1237 | 845 | 14 | 177 | 913 | 1409 | 2317 |
+| other | 75 | 160 | 1192 | 855 | 17 | 177 | 918 | 1436 | 2282 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
@@ -54,10 +54,10 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | canton-posavski | 0 | 0 | 43 | 46 | 3 | 12 | 60 | 126 | 89 |
 | canton-sarajevo | 0 | 32 | 46 | 64 | 2 | 25 | 62 | 89 | 142 |
 | canton-srednjobosanski | 3 | 0 | 47 | 101 | 3 | 15 | 89 | 122 | 151 |
-| canton-tuzlanski | 0 | 0 | 49 | 30 | 10 | 15 | 50 | 116 | 79 |
-| canton-unsko-sanski | 0 | 0 | 48 | 157 | 1 | 14 | 53 | 37 | 205 |
+| canton-tuzlanski | 0 | 0 | 40 | 32 | 10 | 15 | 51 | 122 | 72 |
+| canton-unsko-sanski | 0 | 0 | 30 | 161 | 2 | 14 | 55 | 48 | 191 |
 | canton-zapadnohercegovacki | 19 | 0 | 52 | 91 | 2 | 33 | 104 | 149 | 162 |
-| canton-zenicko-dobojski | 3 | 0 | 63 | 37 | 5 | 16 | 40 | 96 | 103 |
+| canton-zenicko-dobojski | 3 | 0 | 45 | 41 | 7 | 16 | 42 | 106 | 89 |
 | fbih | 67 | 72 | 507 | 543 | 11 | 86 | 385 | 649 | 1189 |
 | rs | 9 | 40 | 512 | 479 | 0 | 46 | 125 | 139 | 1040 |
 | state | 63 | 56 | 368 | 537 | 2 | 74 | 430 | 610 | 1024 |
@@ -240,6 +240,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-u-registar-naucnoistrazivackih-organizacija` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu` | partial | unsupported | limited | searched | searched | not_applicable | partial | partial | not_applicable | not_applicable |
+| `canton-tuzlanski/zakon-o-javnom-okupljanju` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -272,6 +273,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-unsko-sanski/sporazum-o-visini-osnovice-za-obracun-place-policijskih-sluzbenika-2026-avgust` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti` | partial | pending | pending | pending | pending | pending | pending | pending | pending | pending |
 | `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu` | partial | unsupported | limited | searched | searched | not_applicable | partial | partial | not_applicable | pending |
+| `canton-unsko-sanski/zakon-o-javnim-priredbama-unsko-sanskog-kantona` | searched | partial | partial | searched | searched | searched | searched | limited | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-lokalnoj-samoupravi-unsko-sanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
@@ -282,6 +284,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
+| `canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | unsupported | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
@@ -333,9 +336,11 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-javnim-priredbama` | searched | partial | partial | searched | searched | searched | searched | limited | not_applicable | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-lokalnoj-samoupravi` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-zenicko-dobojski/zakon-o-mirnom-okupljanju` | searched | partial | partial | searched | searched | searched | searched | limited | not_applicable | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
@@ -1034,6 +1039,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 - `documentation/screening/mh-1970.json (MH-1970)`
 - `documentation/screening/mh-198.json (MH-198)`
 - `documentation/screening/mh-1995.json (MH-1995)`
+- `documentation/screening/mh-1999.json (MH-1999)`
 - `documentation/screening/mh-200.json (MH-200)`
 - `documentation/screening/mh-203.json (MH-203)`
 - `documentation/screening/mh-2040.json (MH-2040)`
@@ -1174,4 +1180,4 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2659.
+Findings named by `searched` entries (new or related): 2670.

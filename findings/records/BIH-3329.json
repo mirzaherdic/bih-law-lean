@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3329",
+  "title": "Appeal against the ban of a public gathering in Tuzlanski kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs 24 hours from receipt of the decision, or 12 hours where the gathering was reported late for good reason (Zakon o javnom okupljanju čl. 19 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 19 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "može izjaviti žalbu, najkasnije u roku od 24 sata po prijemu rješenja, a izuzetno u slučajevima iz članka 10. stavak (5), u roku od 12 sati po prijemu rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Who: the Ministry of Interior deciding whether an appeal is in time. Witness: a protest is banned five days before it, and the organiser appeals on the third day. Late under the cantonal law; in time under the federal one. Čl. 34 and 37 apply the same period to public events and other gatherings. The question is that of BIH-0381 and BIH-0396 (read their explanations): the federal period yields to another one set 'zakonom', and whether a cantonal law is such a law is open. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2 (cantonal rules must accord with the federal law). For: čl. 222 st. 2, which leaves the right of appeal against decisions of cantonal bodies under cantonal laws to the cantonal law. Whoever decides that group decides this one. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

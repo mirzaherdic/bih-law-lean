@@ -173572,5 +173572,661 @@
     "explanation": "Found in MH-1995. Who: a civil servant or employee of the Indirect Taxation Authority who has told it that she is pregnant, or is on maternity leave, and who after a negative rating and extra training again does not reach satisfactory results (čl. 51 st. 1, 3), or whose probation of six months was rated unsatisfactory (čl. 52 st. 2, 4, 8). Her employment ends, or her superior proposes that it end. Čl. 34 sends to the civil service law and to the labour law of the institutions for what this law does not settle. Čl. 34 of that labour law forbids only a dismissal because of the pregnancy, and neither the civil service law nor this one speaks of the dismissal of a pregnant woman. The revised Social Charter, whose čl. 8 BiH accepted whole (ratification decision čl. 3; Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave, or one that expires in that time, to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; a poor result at work is none of them. Doubts to decide before a proof. (1) The three exceptions are examples ('na primjer'): a ground of the same weight might be allowed too. (2) Čl. 51 st. 3 says that the employment ends ('prestaje radni odnos'), which may be an ending by law and no notice; čl. 52 st. 8 speaks only of the superior's proposal, and the decision itself follows from the civil service law čl. 29 st. 3 or the labour law čl. 71 st. 1 f. Čl. 52 st. 5 lets the probation be prolonged for a long justified absence ('može'), which helps her only if the Authority chooses it. (3) The Charter tells the state what to treat as unlawful, and the Dodatak, Dio III, puts its obligations under international supervision only, so it may be read as giving the employer no direct command; then the defect is that the law was not brought into line. (4) Priority: the scopes cross (the law covers all its staff and one ground, the Charter all employers and one group), so neither is lex specialis. No provision read in this issue ranks such a treaty above a state law. The Charter (2008) is later than this law, which no later act in the corpus changes (89/05), so lex posterior may decide the pair for the Charter. ILO Convention 183 čl. 8 st. 1 is not broken, as the ground is unrelated to pregnancy (the employer must prove it). Same question as BIH-2791 and BIH-2792 (MH-1996); decide it the same way. The surplus staff of the Authority fall under the civil service law or the labour law (see the other findings).",
     "found_in": "MH-1995",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3321",
+    "title": "Election campaign rally in Unsko-sanski kanton: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at the latest five days before, or 48 hours for reasons that could not be foreseen, with a fine for holding it without (Zakon o slobodi mirnog okupljanja čl. 13 st. 1, st. 3, čl. 31 st. 1 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o slobodi mirnog okupljanja",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "Organizator mirnog okupljanja dostavlja nadležnom organu obavještenje o održavanju mirnog okupljanja (u daljem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o slobodi mirnog okupljanja",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 13 st. 3",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o slobodi mirnog okupljanja",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 31 st. 1 tač. a",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "ne dostavi nadležnom organu obavještenje o održavanju mirnog okupljanja (član 13. stav (1) ovog Zakona)"
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign. State law gives them the right to hold it without approval; the only condition is notice to the body responsible for public order 24 hours before. Cantonal law wants the notice five days before (48 hours where the organiser could not foresee the reason) and fines an organiser who does not give it. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no unforeseen reason, and notifies the police 30 hours before. The state law allows the rally; under the cantonal law the notice is late and the organiser is fined. Both can be met by notifying five days before, so this is a permission against a duty, not two duties. The rally is a 'mirno okupljanje' by the definition of the cantonal law: a deliberate, temporary gathering in a public place to express common opinions. The law has no exception for the campaign, unlike the Tuzlanski law čl. 12 st. 2, which sends parties to the Izborni zakon. Čl. 14 st. 1 tač. b exempts only party gatherings in a closed space, and čl. 13 st. 4 counts the police as notified only by a complete and timely notice. Priority: two legal orders, so neither the later nor the special rule decides. Doubts: '24 sata prije' may be read as a minimum that leaves room for a longer cantonal notice, though st. 2 is written as the whole condition ('s tim što'); and whether a late notice is fined like no notice, since the penal item speaks of an organiser who does not deliver 'obavještenje'. It does not concern bans on grounds of safety. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3322",
+    "title": "Election campaign rally in Zeničko-dobojski kanton: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at the latest five days before, or 48 hours for reasons that could not be foreseen, with a fine for holding it without (Zakon o mirnom okupljanju čl. 11 st. 1, st. 3, čl. 29 st. 1 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 11 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 11 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 29 st. 1 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "ne dostavi policijskoj stanici obavještenje o održavanju mirnog okupljanja u skladu s članom 11. ovog zakona"
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign. State law gives them the right to hold it without approval; the only condition is notice to the body responsible for public order 24 hours before. Cantonal law wants the notice five days before (48 hours where the organiser could not foresee the reason) and fines an organiser who does not give it. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no unforeseen reason, and notifies the police 30 hours before. The state law allows the rally; under the cantonal law the notice is late and the organiser is fined. Both can be met by notifying five days before, so this is a permission against a duty, not two duties. The rally is a 'mirno okupljanje' by the definition of the cantonal law: a deliberate, temporary gathering in a public place to express common opinions. The law has no exception for the campaign, unlike the Tuzlanski law čl. 12 st. 2, which sends parties to the Izborni zakon. Čl. 12 st. 1 tač. b exempts only party gatherings in a closed space. Priority: two legal orders, so neither the later nor the special rule decides. Doubts: '24 sata prije' may be read as a minimum that leaves room for a longer cantonal notice, though st. 2 is written as the whole condition ('s tim što'); and whether a late notice is fined like no notice, since the penal item speaks of an organiser who does not deliver 'obavještenje'. It does not concern bans on grounds of safety. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3323",
+    "title": "Organised gathering in Tuzlanski kanton that expresses convictions in public and pursues religious, economic or similar interests without income: must be reported as a peaceful assembly (Zakon o javnom okupljanju čl. 10 st. 1) vs is not reported as another form of gathering (čl. 35 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 10 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 35 st. 2",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Drugi oblici okupljanja iz stavka (1) ovog članka ne prijavljuju se."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 8 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "svako organizirano okupljanje građana, koje se održava radi javnog nenasilnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 35 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "okupljanja kojima je svrha ostvarivanje privrednih, vjerskih, kulturnih, humanitarnih, športskih, zabavnih i drugih interesa, koji nemaju za cilj ostvarivanje prihoda"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 38 st. 1 tač. a",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "održi javno okupljanje bez prijave, a prijavljivanje je obvezno"
+      }
+    ],
+    "explanation": "Who: the organiser of a gathering in the open. Witness: a small association of believers holds a prayer walk through the town to profess its faith in public; no income, and nothing that calls for additional security. It is a peaceful assembly (public, non-violent expression of 'drugih uvjerenja', čl. 8 st. 1) and must be reported seven days before (čl. 10 st. 4); it is also a gathering whose purpose is a religious interest (čl. 35 st. 1), which is not reported. The fine is 3,000 to 9,000 KM for an association (čl. 38 st. 1 tač. a). A gathering of farmers for their economic interests is a like case. Neither definition is the narrower: one looks at what the participants do, the other at the purpose, and each covers gatherings the other does not; both stand in one act, so lex posterior does not help. Outside the finding: gatherings that call for security measures (čl. 36 st. 1: reported under both) and the cases of čl. 12. The finite search of the schedule tk-zjo-35 lists the collision. Doubt: čl. 2 names the kinds side by side, which may mean that a gathering belongs to one only, and 'drugi oblici' may mean whatever is no peaceful assembly; the act does not say so, while the Unsko-sanski law on public events does (čl. 1 st. 2). Text: 1/12 with 11/15 applied in corpus/; no official consolidated text. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3324",
+    "title": "Participant who carries a weapon at a peaceful assembly in Tuzlanski kanton: fined 150 to 450 KM (Zakon o javnom okupljanju čl. 41 tač. a) vs 1,000 to 1,500 KM (Zakon o oružju i municiji čl. 74 st. 1 tač. j)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 41 tač. a",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "kao učesnik mirnog okupljanja, kao i osoba koje se kreće prema mjestu održavanja mirnog okupljanja, nosi oružje ili predmete pogodne za nanošenje tjelesnih povreda ili alkoholna pića (članak 22. stavak (1))"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 41",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Novčanom kaznom od 150 KM do 450 KM kaznit će se za prekršaj fizička osoba"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji",
+        "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+        "article": "čl. 74 st. 1 tač. j",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+        "quote": "nosi oružje na javnim, vjerskim i sportskim okupljanjima"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji",
+        "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+        "article": "čl. 74 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+        "quote": "Novčanom kaznom od 1.000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji",
+        "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+        "article": "čl. 36 st. 5",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+        "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i sportskim okupljanjima, osim u svrhu sportskog streljačkog natjecanja"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 22 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Učesnicima mirnog okupljanja, kao i osobama koje se kreću prema mjestu održavanja mirnog okupljanja, zabranjeno je nositi oružje"
+      }
+    ],
+    "explanation": "Who: the police and the misdemeanour court fining a participant. Witness: a man with a valid licence carries his pistol at a protest on the square and hurts or threatens nobody. The assembly law allows no fine above 450 KM, the weapons law none under 1,000 KM. Both ranges are for one act: two laws of one Assembly forbid the same person to carry the same weapon at the same gathering, so it is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'). A peaceful assembly is one kind of public gathering (assembly law čl. 2), and weapons are compared apart from the other objects and alcohol, so the assembly law is the narrower and points to its own range; the weapons law is later (3/25 against 1/12) and general, and points to its own. Its closing articles end only the earlier weapons law (čl. 90). So specialis and posterior point opposite ways. The ranges are read as in BIH-0096: a permission to fine within one and a duty to stay within the other. The same question arises for a steward with a weapon (assembly law čl. 40 tač. c, 200 to 600 KM). Mitigation (FBiH Zakon o prekršajima čl. 19) lowers a floor: use a witness without such circumstances. Doubts: the penal item of the weapons law is printed without a comma ('okupljanjima u školama i školskim dvorištima'), which could tie the gatherings to schools, but it cites čl. 36 st. 5, where the comma stands; and a later law meant to cover weapons as a whole may be read as displacing the older fine. In Unsko-sanski and Zeničko-dobojski kanton the assembly laws are both later and narrower, so the like pairs there are settled. Text: both laws with their amendments applied in corpus/; no official consolidated text. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3325",
+    "title": "Court action against the final ban of a peaceful assembly in Unsko-sanski kanton: within three days of receiving the decision (Zakon o slobodi mirnog okupljanja čl. 18 st. 5) vs within 30 days of its delivery (FBiH Zakon o upravnim sporovima čl. 18 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o slobodi mirnog okupljanja",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 18 st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "Protiv rješenja iz stava (4) ovog člana organizator može u roku od 3 dana od zaprimanja rješenja pokrenuti upravni spor kod nadležnog suda koji o tužbi odlučuje po hitnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 18",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+      }
+    ],
+    "explanation": "Who: the cantonal court deciding whether the organiser's action is in time. Witness: the Ministry rejects the appeal against a ban, the organiser receives the decision on day 0 and sues on day 10. Under the cantonal law the action is late and the court must reject it; under the federal law it is in time and must be decided. The gathering has passed by then, but the organiser may still want the ban declared unlawful, and may plan another. The federal article has no reservation for another law, unlike the period for an appeal in the law on administrative procedure (čl. 227 st. 1), so the open question of BIH-0381 does not arise. Priority: a cantonal and a federal law belong to different legal orders, so neither the later nor the special rule decides. The second paragraph of čl. 18 is printed without a number. Doubts: the short period serves a quick decision, and a court may read it as a rule for the urgent procedure only, with the ordinary period beside it; whether the canton may regulate administrative disputes at all is a question of competence not raised here. The other laws of the three cantons name the court and set no period. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3326",
+    "title": "Appeal against the ban of a peaceful assembly in Zeničko-dobojski kanton: at the latest 24 hours before the gathering, although the ban may be served only then (Zakon o mirnom okupljanju čl. 16 st. 1, čl. 15 st. 4) vs a period that runs from delivery of the decision (FBiH Zakon o upravnom postupku čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 16 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "organizator mirnog okupljanja može izjaviti žalbu najkasnije 24 sata prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 15 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "a ukoliko je obavještenje dostavljeno u roku iz člana 11. stav (3) ovog zakona, rješenje iz stava (1) ovog člana dostavlja se najkasnije 24 sata prije prijavljenog termina održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Who: the minister deciding whether an appeal is in time. Witness: for a good reason the organiser notifies 48 hours before a gathering set for 18.00 on Saturday; the ban is served at 18.00 on Friday, as čl. 15 st. 4 allows; the organiser appeals an hour later. Under the cantonal law the appeal is late, because the period ended when the ban arrived. The federal law counts the period from delivery, so an appeal lodged an hour after it is in time whatever its length. The cantonal law fixes the end by the gathering and not by the delivery. As in BIH-0934, the point is where the period starts, and čl. 227 st. 2 has no reservation while st. 1 has one for the length; so the open question of BIH-0381 (is a cantonal law a 'zakon' that may set another length) need not be answered. Čl. 3 of the cantonal law applies the federal law only to what it does not regulate. Priority: different legal orders; the federal law gives way only to a special federal law (čl. 2). Doubts: st. 2 may be read as naming only the start for periods that run from an act, leaving a law free to fix the end by an event; and čl. 222 st. 2 leaves the right of appeal to the cantonal law. The Unsko-sanski law has the same appeal period (čl. 18 st. 1) but serves every ban at least 48 hours before, so a day is left: only the length is in question there. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3327",
+    "title": "Appeal against the ban of a peaceful assembly in Unsko-sanski kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs at the latest 24 hours before the gathering (Zakon o slobodi mirnog okupljanja čl. 18 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o slobodi mirnog okupljanja",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 4/24",
+        "article": "čl. 18 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=642",
+        "quote": "Protiv rješenja iz člana 17. ovog Zakona organizator mirnog okupljanja može izjaviti žalbu najkasnije 24 sata prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Who: the Ministry of Interior deciding whether an appeal is in time. Witness: a ban is served three days before the gathering and the organiser appeals 12 hours before it. Late under the cantonal law; in time under the federal one. The question is that of BIH-0381 and BIH-0396 (read their explanations): the federal period yields to another one set 'zakonom', and whether a cantonal law is such a law is open. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2 (cantonal rules must accord with the federal law). For: čl. 222 st. 2, which leaves the right of appeal against decisions of cantonal bodies under cantonal laws to the cantonal law. Whoever decides that group decides this one. The end of the cantonal period is fixed by the gathering, not by delivery; since a ban must be served 48 hours before (čl. 17 st. 3), a day always remains, unlike in the Zeničko-dobojski law. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3328",
+    "title": "Appeal against the ban of a public event in Zeničko-dobojski kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs one day from receipt of the decision (Zakon o javnim priredbama čl. 9 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+        "article": "čl. 9 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+        "quote": "Protiv rješenja iz člana 8. ovog zakona organizator može izjaviti žalbu u roku od jednog dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Who: the minister deciding whether an appeal is in time. Witness: a concert is banned five days before it, and the organiser appeals on the third day. Late under the cantonal law; in time under the federal one. The question is that of BIH-0381 and BIH-0396 (read their explanations): the federal period yields to another one set 'zakonom', and whether a cantonal law is such a law is open. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2 (cantonal rules must accord with the federal law). For: čl. 222 st. 2, which leaves the right of appeal against decisions of cantonal bodies under cantonal laws to the cantonal law. Whoever decides that group decides this one. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3329",
+    "title": "Appeal against the ban of a public gathering in Tuzlanski kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs 24 hours from receipt of the decision, or 12 hours where the gathering was reported late for good reason (Zakon o javnom okupljanju čl. 19 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 19 st. 1",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "može izjaviti žalbu, najkasnije u roku od 24 sata po prijemu rješenja, a izuzetno u slučajevima iz članka 10. stavak (5), u roku od 12 sati po prijemu rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Who: the Ministry of Interior deciding whether an appeal is in time. Witness: a protest is banned five days before it, and the organiser appeals on the third day. Late under the cantonal law; in time under the federal one. Čl. 34 and 37 apply the same period to public events and other gatherings. The question is that of BIH-0381 and BIH-0396 (read their explanations): the federal period yields to another one set 'zakonom', and whether a cantonal law is such a law is open. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2 (cantonal rules must accord with the federal law). For: čl. 222 st. 2, which leaves the right of appeal against decisions of cantonal bodies under cantonal laws to the cantonal law. Whoever decides that group decides this one. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3330",
+    "title": "Peaceful assembly in Tuzlanski kanton between 22.00 and 8.00: not allowed at all (Zakon o javnom okupljanju čl. 13a) vs the freedom of peaceful assembly, limited only where that is necessary in a democratic society (European Convention čl. 11)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 13a",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/11%2015%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Mirno okupljanje se može održati u vremenu od 08,00 do 22,00 sata."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 38 st. 1 tač. b",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/11%2015%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "održi javno okupljanje suprotno prijavi u pogledu povoda, svrhe, mjesta i vremena održavanja (čl. 11. stavak (1), 13. stav (2), 13a., 31. stavak (4) i 36. stavak (4))"
+      }
+    ],
+    "explanation": "Who: people who want to assemble at night. Witness: 30 people stand silently with candles in an empty square at 22.30, on the evening of the event they mark; they disturb nobody. The cantonal law has no exception by place, number, noise or cause, and its definition of a peaceful assembly takes in spontaneous ones too (čl. 8 st. 2). The Convention allows a limit only where it is necessary, which calls for a look at the case. 'Može se održati … od … do' is read as a ban outside those hours; the reference to čl. 13a in the penal article supports that. The same law says that it may lay down only limits necessary in a democratic society (čl. 5 st. 1). The laws of Unsko-sanski and Zeničko-dobojski kanton have no such hours. Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3331",
+    "title": "Peaceful assembly in Tuzlanski kanton reported less than seven days before, without a special reason: must be banned (Zakon o javnom okupljanju čl. 17 tač. d) vs the freedom of peaceful assembly, limited only where that is necessary in a democratic society (European Convention čl. 11)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 17 tač. d",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "nije blagovremeno i uredno prijavljeno kada je prijavljivanje obvezno"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 17",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "Zabranit će se održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "article": "čl. 10 st. 4",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+        "quote": "podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja"
+      }
+    ],
+    "explanation": "Who: the police station deciding on a reported assembly. Witness: 50 people report a protest in a park six days before it, for no special reason; the police have time to prepare, and there is no danger to anyone. The cantonal law orders the ban ('zabranit će se') for the late report alone. The Convention allows a ban only where it is necessary. The law has no rule on proportion, unlike the laws of Unsko-sanski (čl. 6, 17) and Zeničko-dobojski kanton (čl. 5, 15), where a late or incomplete notice is no ground for a ban. Not part of the finding: the fine for a late report (čl. 38 st. 1 tač. k), and the power, not duty, to stop an unreported assembly (čl. 26 tač. d). Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+    "found_in": "MH-1999",
+    "found_at": "2026-12-26"
   }
 ]

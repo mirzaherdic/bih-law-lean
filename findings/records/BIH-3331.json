@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3331",
+  "title": "Peaceful assembly in Tuzlanski kanton reported less than seven days before, without a special reason: must be banned (Zakon o javnom okupljanju čl. 17 tač. d) vs the freedom of peaceful assembly, limited only where that is necessary in a democratic society (European Convention čl. 11)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 17 tač. d",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "nije blagovremeno i uredno prijavljeno kada je prijavljivanje obvezno"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 17",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "Zabranit će se održavanje mirnog okupljanja, ako:"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 10 st. 4",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja"
+    }
+  ],
+  "explanation": "Who: the police station deciding on a reported assembly. Witness: 50 people report a protest in a park six days before it, for no special reason; the police have time to prepare, and there is no danger to anyone. The cantonal law orders the ban ('zabranit će se') for the late report alone. The Convention allows a ban only where it is necessary. The law has no rule on proportion, unlike the laws of Unsko-sanski (čl. 6, 17) and Zeničko-dobojski kanton (čl. 5, 15), where a late or incomplete notice is no ground for a ban. Not part of the finding: the fine for a late report (čl. 38 st. 1 tač. k), and the power, not duty, to stop an unreported assembly (čl. 26 tač. d). Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

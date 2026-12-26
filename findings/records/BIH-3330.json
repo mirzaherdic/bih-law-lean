@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3330",
+  "title": "Peaceful assembly in Tuzlanski kanton between 22.00 and 8.00: not allowed at all (Zakon o javnom okupljanju čl. 13a) vs the freedom of peaceful assembly, limited only where that is necessary in a democratic society (European Convention čl. 11)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 13a",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/11%2015%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "Mirno okupljanje se može održati u vremenu od 08,00 do 22,00 sata."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+      "article": "čl. 38 st. 1 tač. b",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/11%2015%20Zakon%20o%20javnom%20okupljanju%20TK.pdf",
+      "quote": "održi javno okupljanje suprotno prijavi u pogledu povoda, svrhe, mjesta i vremena održavanja (čl. 11. stavak (1), 13. stav (2), 13a., 31. stavak (4) i 36. stavak (4))"
+    }
+  ],
+  "explanation": "Who: people who want to assemble at night. Witness: 30 people stand silently with candles in an empty square at 22.30, on the evening of the event they mark; they disturb nobody. The cantonal law has no exception by place, number, noise or cause, and its definition of a peaceful assembly takes in spontaneous ones too (čl. 8 st. 2). The Convention allows a limit only where it is necessary, which calls for a look at the case. 'Može se održati … od … do' is read as a ban outside those hours; the reference to čl. 13a in the penal article supports that. The same law says that it may lay down only limits necessary in a democratic society (čl. 5 st. 1). The laws of Unsko-sanski and Zeničko-dobojski kanton have no such hours. Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

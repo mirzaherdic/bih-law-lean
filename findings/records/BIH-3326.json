@@ -1,0 +1,76 @@
+{
+  "id": "BIH-3326",
+  "title": "Appeal against the ban of a peaceful assembly in Zeničko-dobojski kanton: at the latest 24 hours before the gathering, although the ban may be served only then (Zakon o mirnom okupljanju čl. 16 st. 1, čl. 15 st. 4) vs a period that runs from delivery of the decision (FBiH Zakon o upravnom postupku čl. 227 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 16 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "organizator mirnog okupljanja može izjaviti žalbu najkasnije 24 sata prije održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 18/23",
+      "article": "čl. 15 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7717",
+      "quote": "a ukoliko je obavještenje dostavljeno u roku iz člana 11. stav (3) ovog zakona, rješenje iz stava (1) ovog člana dostavlja se najkasnije 24 sata prije prijavljenog termina održavanja mirnog okupljanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Who: the minister deciding whether an appeal is in time. Witness: for a good reason the organiser notifies 48 hours before a gathering set for 18.00 on Saturday; the ban is served at 18.00 on Friday, as čl. 15 st. 4 allows; the organiser appeals an hour later. Under the cantonal law the appeal is late, because the period ended when the ban arrived. The federal law counts the period from delivery, so an appeal lodged an hour after it is in time whatever its length. The cantonal law fixes the end by the gathering and not by the delivery. As in BIH-0934, the point is where the period starts, and čl. 227 st. 2 has no reservation while st. 1 has one for the length; so the open question of BIH-0381 (is a cantonal law a 'zakon' that may set another length) need not be answered. Čl. 3 of the cantonal law applies the federal law only to what it does not regulate. Priority: different legal orders; the federal law gives way only to a special federal law (čl. 2). Doubts: st. 2 may be read as naming only the start for periods that run from an act, leaving a law free to fix the end by an event; and čl. 222 st. 2 leaves the right of appeal to the cantonal law. The Unsko-sanski law has the same appeal period (čl. 18 st. 1) but serves every ban at least 48 hours before, so a day is left: only the length is in question there. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
+  "found_in": "MH-1999",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,153 @@
+{
+ "act_dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "canton-tuzlanski",
+ "canton_name": "Tuzlanski",
+ "rank": "law",
+ "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+ "version": "1/12 with 11/15 applied (corpus/; no official consolidated text)",
+ "id": "tk-zjo-35",
+ "module": "TkZjo35",
+ "title": "TK Zakon o javnom okupljanju čl. 10 st. 1, čl. 35 st. 2 and čl. 36 st. 1: whether an organised gathering is reported to the police",
+ "situation": {
+  "name": "Gathering",
+  "doc": "An organised gathering outside čl. 12 (not a closed meeting, a party's rally in an election or one person's protest) that is not held for income: by whether it expresses convictions or interests in public, whether it serves economic, religious, cultural or similar interests, and whether it calls for additional security measures."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "expresses",
+   "kind": "bool",
+   "name": "the gathering is held for the public, non-violent expression of convictions and interests (mirno okupljanje)",
+   "evidence": {
+    "article": "čl. 8 st. 1",
+    "quote": "koje se održava radi javnog nenasilnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa"
+   }
+  },
+  {
+   "field": "interests",
+   "kind": "bool",
+   "name": "the purpose of the gathering is to pursue economic, religious, cultural, humanitarian, sports, entertainment or other interests without income (drugi oblik okupljanja)",
+   "evidence": {
+    "article": "čl. 35 st. 1",
+    "quote": "okupljanja kojima je svrha ostvarivanje privrednih, vjerskih, kulturnih, humanitarnih, športskih, zabavnih i drugih interesa, koji nemaju za cilj ostvarivanje prihoda"
+   }
+  },
+  {
+   "field": "security",
+   "kind": "bool",
+   "name": "its character or expected number of participants calls for additional security measures",
+   "evidence": {
+    "article": "čl. 36 st. 1",
+    "quote": "ako karakter ili očekivani broj učesnika drugog oblika okupljanja nalaže poduzimanje dodatnih mjera osiguranja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Reporting",
+  "doc": "whether the gathering is reported to the police",
+  "values": [
+   {
+    "ctor": "reported",
+    "label": "dužan je prijaviti",
+    "spellings": [
+     "dužan je prijaviti",
+     "dužan da prijavi"
+    ]
+   },
+   {
+    "ctor": "notReported",
+    "label": "ne prijavljuju se"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 10 st. 1",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-10-1",
+   "given": [
+    [
+     "expresses",
+     true,
+     "održavanje mirnog okupljanja"
+    ]
+   ],
+   "when": [],
+   "out": "reported",
+   "evidence": "Organizator ili njegov zastupnik dužan je prijaviti održavanje mirnog okupljanja, sukladno ovom zakonu."
+  },
+  {
+   "cite": "čl. 35 st. 2",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-35-2",
+   "given": [
+    [
+     "interests",
+     true,
+     "Drugi oblici okupljanja iz stavka (1) ovog članka"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "security",
+     "is": true,
+     "cite": "čl. 36 st. 1",
+     "words": "Izuzetno od odredbi članka 35. stavak (2) ovog zakona",
+     "reading": "Čl. 36 st. 1 names čl. 35 st. 2 as the rule it is an exception to."
+    }
+   ],
+   "out": "notReported",
+   "evidence": "Drugi oblici okupljanja iz stavka (1) ovog članka ne prijavljuju se."
+  },
+  {
+   "cite": "čl. 36 st. 1",
+   "norm": "canton-tuzlanski/zakon-o-javnom-okupljanju#cl-36-1",
+   "given": [
+    [
+     "interests",
+     true,
+     "druge oblike okupljanja"
+    ],
+    [
+     "security",
+     true,
+     "karakter ili očekivani broj učesnika drugog oblika okupljanja nalaže poduzimanje dodatnih mjera osiguranja"
+    ]
+   ],
+   "when": [],
+   "out": "reported",
+   "evidence": "organizator je dužan da prijavi i druge oblike okupljanja, ako karakter ili očekivani broj učesnika drugog oblika okupljanja nalaže poduzimanje dodatnih mjera osiguranja"
+  }
+ ],
+ "readings": [
+  "A gathering can be both: the first kind is defined by what the participants do (express convictions or interests in public), the second by its purpose (pursuing religious, economic or other interests). Neither definition excludes the other, and the act has no clause like čl. 1 st. 2 of the Unsko-sanski law on public events.",
+  "The cases of čl. 12 (closed meetings, election rallies, protests of individuals) and spontaneous gatherings (čl. 8 st. 2, 3) are left out of the situation type for every rule alike; gatherings for income (čl. 29) too."
+ ],
+ "outside": [
+  {
+   "article": "čl. 10 st. 4",
+   "quote": "podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+  },
+  {
+   "article": "čl. 36 st. 2",
+   "quote": "podnosi se najkasnije pet dana prije početka njegovog održavanja",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": [
+  {
+   "finding": "BIH-3323",
+   "pair": [
+    "čl. 10 st. 1",
+    "čl. 35 st. 2"
+   ],
+   "role": "found by reading and by this search (MH-1999)"
+  }
+ ],
+ "no_domain_why": "a gathering of neither kind is none that these articles speak of; events for income have their own chapter (čl. 29 to 34)"
+}

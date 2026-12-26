@@ -67,4 +67,4 @@ Before this search, a fine for a parent beside a fine for the minor was dropped 
 | USK čl. 8 st. 5: items lettered a), b), a), b) | A drafting slip; nothing cites them. |
 | Begging: the beggar and whoever induces a child | The family and social protection laws of the cantons were not searched for this. KZ čl. 219: see above. |
 
-**Not decided.** ZDK čl. 1 says the law lays down 'uvjeti i postupak za priređivanje javnih skupova', but no article does. Whether that is a gap depends on the law on public gatherings that applies in the canton, which is not in `corpus/` (to be ingested: MH-1977).
+**Decided in MH-1999: no gap.** ZDK čl. 1 says the law lays down 'uvjeti i postupak za priređivanje javnih skupova', but no article does. The canton's special laws lay them down: Zakon o mirnom okupljanju čl. 11–20 and Zakon o javnim priredbama čl. 4–12 (both 18/23; before them the Zakon o javnom okupljanju 10/16). So the words in čl. 1 announce something the law itself leaves out, but no case is left without a rule. Reasons and the doubt that remains: `mh-1999-public-gatherings.md`, "ZDK public order law čl. 1".

@@ -29256,6 +29256,232 @@
       "known": []
     },
     {
+      "id": "tk-zjo-35",
+      "title": "TK Zakon o javnom okupljanju čl. 10 st. 1, čl. 35 st. 2 and čl. 36 st. 1: whether an organised gathering is reported to the police",
+      "module": "BihLaw.Discovery.TkZjo35",
+      "rules": 3,
+      "features": [
+        {
+          "field": "expresses",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 1"
+        },
+        {
+          "field": "interests",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 35 st. 1"
+        },
+        {
+          "field": "security",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [
+        {
+          "rule": "čl. 35 st. 2",
+          "exception": "čl. 36 st. 1",
+          "when": {
+            "security": true
+          },
+          "reading": "Čl. 36 st. 1 names čl. 35 st. 2 as the rule it is an exception to."
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 10 st. 4",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+        },
+        {
+          "article": "čl. 36 st. 2",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 35 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "expresses": true,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "expresses": true,
+                  "interests": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3323",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 35 st. 2",
+                "čl. 36 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 36 st. 1",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 35 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "expresses": true,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "expresses": true,
+                  "interests": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3323",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 35 st. 2",
+            "čl. 36 st. 1"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "expresses": false,
+              "interests": true,
+              "security": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-3323",
+          "role": "found by reading and by this search (MH-1999)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "tk-zoo-141",
       "title": "TK Zakon o osnovnom odgoju i obrazovanju čl. 141 st. 3–4: whether a music-school teacher with secondary schooling found in the post may go on teaching, by years of teaching",
       "module": "BihLaw.Discovery.TkZoo141",
