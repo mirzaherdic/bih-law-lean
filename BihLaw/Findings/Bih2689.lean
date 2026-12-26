@@ -20,6 +20,9 @@ school. On the reading **not** taken, a measure of the employer outside čl. 19,
 **'Поступак'** is read as the criminal proceedings, since it is started 'за кривична дјела'. The offences 'из члана 117. став (1)' are read as the kinds of offence listed there, not as the final prison
 sentence: with a final sentence there would be no proceedings to start.
 
+**When the suspension begins** (cross-check, MH-2363). Čl. 19 gives the first day for rules that only tie a consequence to the start of the proceedings; read so, nothing would collide. That reading is not
+open here: the board must suspend 'одмах' when the proceedings start, so čl. 144 sets the day itself.
+
 **The three alternatives.** Only the first is claimed. Detention is left to the ZKP. A head caught in an offence punishable by at least five years is suspended for that fact and not for the proceedings; this
 counts as another ground (`Ground`), in favour of no conflict. The witness was not caught in the act.
 
@@ -42,7 +45,7 @@ def bpk (article : String) : Source :=
 /-- Caught in committing an offence for which prison of at least five years can be imposed. -/
 def Caught (s : Person) : Prop := s.caughtInAct = true ∧ 60 ≤ s.maxPrisonMonths
 
-/-- Čl. 144 st. 1 (quoted above). Conditions: the head; proceedings are started for an offence of the list, or detention, or `Caught`. -/
+/-- Čl. 144 st. 1 (quoted above). Conditions: the head; proceedings are started, and not yet ended, for an offence of the list, or detention, or `Caught`. -/
 def HeadCase (s : Person) : Prop :=
   s.post = .head ∧ ((s.started = true ∧ s.listedOffence = true) ∨ s.detained = true ∨ Caught s)
 

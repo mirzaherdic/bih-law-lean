@@ -80,3 +80,8 @@ threshold with two outcomes and no overlap or gap.
 BIH-2680, 2683 and 2690 certified; BIH-2687 stays a candidate. The difference is the day the cantonal rule names. A rule that starts at the confirmed indictment sets a day
 čl. 19 excludes for the lesser offences. A rule that says only 'ako je pokrenut kazneni postupak', with no day and no 'odmah', can be read with čl. 19, which then gives the day, and
 nothing collides. That reading has to be weighed for every provision of this group that names only the start of the proceedings. 'Odmah' speaks against it.
+
+## Cross-check of part of batch 1 (MH-2363)
+
+BIH-2689 certified ('одмах' sets the day). BIH-2682 stays a candidate for the reason of BIH-2687: 'privremeno se suspenduje … ako je … pokrenut krivični postupak' names no day.
+BIH-2684 stays a candidate: 'donosi odluku' may be a power, no time is set, and that čl. 19 reaches a rule on the filed indictment is an inference.

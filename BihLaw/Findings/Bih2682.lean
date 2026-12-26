@@ -23,6 +23,9 @@ krivičnog postupka' would have no case. The witness's offence is one against li
 **The suspension on suspicion (st. 2)** lasts 'do okončanja istražnog … postupka'. The investigation ends before the indictment is filed (ZKP čl. 240 st. 1, čl. 241 st. 1), so once the indictment is confirmed
 this ground is spent and cannot carry the suspension that st. 1 orders. Until then it counts here as another ground, in favour of no conflict (`no_collision_during_investigation`).
 
+**When the suspension begins** (cross-check, MH-2363). St. 1 names no day and does not say 'odmah'. Čl. 19 is written for rules of just this kind and gives the day, so st. 1 can also be read with it:
+suspended, but from the convicting judgment. Then nothing collides (`Bih2682CrossCheck.no_collision_if_zkp_sets_the_day`). `conflict` rests on the other reading, that st. 1 applies from the start of the proceedings.
+
 **Other grounds.** Disciplinary proceedings for a grave breach of duty (st. 2). A suspension on them honours both laws (`Bih2674.no_collision_with_other_ground`), so the witness has none.
 
 **Shared parts.** The person, the measure, the norm of ZKP čl. 19 (quoted there), its exception for detention and court bans, the lemmas and the controls on heavier offences and on detention
@@ -43,7 +46,8 @@ def secondary (article : String) : Source :=
   { jurisdiction := .canton "Zeničko-dobojski", rank := .law, act := "Zakon o srednjoj školi",
     gazette := "Službene novine Zeničko-dobojskog kantona 9/17", article }
 
-/-- Čl. 77 st. 1, čl. 121 st. 1 (quoted above). Conditions: a worker of the school (every `Person`); criminal proceedings are started; for an offence of the list. -/
+/-- Čl. 77 st. 1, čl. 121 st. 1 (quoted above). Conditions: a worker of the school (every `Person`); criminal proceedings are started and still run
+('do okončanja krivičnog postupka'); for an offence of the list. -/
 def Prosecuted (s : Person) : Prop := s.started = true ∧ s.listedOffence = true
 
 /-- St. 2 of both articles: disciplinary proceedings (`otherGround`), or suspicion of an offence of the list while the investigation is not completed. -/
