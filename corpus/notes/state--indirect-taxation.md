@@ -43,7 +43,7 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
 
 ## Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235)
 
-Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina` (24/18, 79/26); no norms yet
+Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina` (24/18, 79/26); norms of čl. 1–48 (MH-2243), čl. 49–104 still to do
 
 - **Dates.** In force 25. 4. 2018, the day čl. 207 of the customs policy law began to apply; 79/26 in force 12. 11. 2026 (car for a disabled person: 45.000 KM for 30.000 KM, čl. 60 st. 4).
 - **Structure**: definitions čl. 1–3; one section (odjeljak A to AT) for each of the 41 exemptions of čl. 207 tač. a of the law, in its order, čl. 4–92: as a rule one article on the condition and the ban on disposal, one
@@ -54,6 +54,13 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
   - limits the law's čl. 207 does not state: value of a gift (čl. 18, 26), of small consignments (čl. 24), of a car for a disabled person (čl. 60 st. 4), excluded goods; the law's čl. 208 leaves 'uslove i postupak' to the decision;
   - čl. 93 st. 2 (30 days) and the time limits of the administrative and indirect tax procedure laws;
   - VAT law čl. 26 tač. 2 (customs exemptions carry over to VAT, except čl. 207 tač. a, 1 to 6).
+- **Leads, not searched** (seen while extracting čl. 1–48, MH-2243):
+  - a gift between natural persons is exempt up to 90 KM (čl. 26 st. 3), goods of negligible value in any consignment sent directly up to 300 KM (čl. 24 st. 2); the text does not say whether čl. 24 also takes a gift worth 90 to 300 KM;
+  - čl. 34 st. 8 says the article does not apply to persons from the border area and border workers, st. 10 that 'ograničenje' for them applies when they cross with a border pass; no limit for them is stated;
+  - the ban on disposal of čl. 37 st. 1 has no period and does not name payment of the duties, while čl. 3 st. 1 tač. i defines the ban by both; čl. 94 st. 2 ends supervision of these goods without a period;
+  - čl. 38 st. 1 opens with the goods of čl. 36 st. 2, 3 and 4 and ends with the office for those of st. 8;
+  - čl. 40 st. 1 joins tač. c (breeder's certificate, animals) and tač. d (certificate for substances) with 'i', though a request may concern only one of them;
+  - čl. 93 st. 1 makes the request part of the customs declaration; in čl. 23, 31, 33 and 48 it is filed with the office of entry and no declaration is named.
 
 ## Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236)
 

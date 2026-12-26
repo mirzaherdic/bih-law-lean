@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2243 · Norms of čl. 1 to 48 of the state decision on exemption from import and export duties (24/18, 79/26): 412 norms, every paragraph and list item linked; conventions for its repeated pattern; 6 leads noted; čl. 49 to 104 remain (part 2)
 - 2026-12-26 · MH-2228 · Norms of the state decision on de minimis aid 70/26 extracted (112, every paragraph and item linked). The decision on services of general economic interest is still not in the act lists (checked again 26. 12. 2026, up to 90/26).
 - 2026-12-26 · MH-2235 · State decision on exemption from import and export duties (24/18 with 79/26 applied) ingested: 104 articles and five annexes, transcribed from the act page's images; one lint entry (LINT-00319); extraction filed as MH-2243, MH-2244, candidate search as MH-2245
 - 2026-12-26 · MH-2233 · State Zakon o carinskoj politici (58/15), part 2: 346 norms of čl. 71 to 181 (customs procedures), every paragraph and list item linked

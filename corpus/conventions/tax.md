@@ -58,3 +58,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (prijevoznik)`, `customs office of destination (…)`, `customs warehouse keeper (držalac carinskog skladišta)` and `user of the customs warehouse (korisnik carinskog skladišta)`. 'Odobrenje se može izdati samo' with a list of
   conditions is a `prohibition` per item (to issue it where the condition is missing); its conditions say 'cumulative with' the other items. What the authority may approve ('može odobriti') is a `permission` of the `customs authority`. A
   rule on goods or a procedure ('roba se smatra', 'postupak se primjenjuje na') is a `definition` with them as addressee. Value keys: `tariff_code_digits`, `period_months_max` (temporary import), `percent` (of the import duties, per month).
+- State decision on exemption from import and export duties (MH-2243, 24/18, 79/26; čl. 1–48). Most sections repeat one pattern, with the same words in each. Addressees: `beneficiary of the exemption
+  (korisnik oslobađanja)`, `customs authority (carinski organ)` for who decides, collects or extends, `customs office of entry (ulazni carinski ured)`, `customs office to which the goods are presented (…)`,
+  `institution or organisation (ustanova ili organizacija)`, `civil protection or fire-fighting body (…)`, `traveller (putnik)`; `this Decision` for definitions and limits of scope.
+  - 'Od plaćanja … oslobađa se' is a `permission` ('be exempt from import duties on …'), with the point of čl. 207 tač. a of the customs policy law in `refs`; 'ne odobrava se za' a `prohibition` on the customs
+    authority, one per item; a condition the beneficiary must meet an `obligation`; what a term or a limit covers a `definition`.
+  - The ban on disposal is a `prohibition` with `disposal_ban_months` and `disposal_ban_from`; where the text sets no period (čl. 37 st. 1), neither key. The duty owed on breach is an `obligation` with `duty_rate_date`
+    (the day whose rate and value count; also for duty collected for another reason).
+  - The request is one `obligation` (to which office, by what place), then one per document. Who decides is a `competence` with `decision_form`: `administrative procedure`, `note in the customs declaration`,
+    `note on the request`, `note on the list of goods`, `note on the statement` or `oral`. Points '1)' inside an item have no form of their own: further norms on the item, or all in its `action`, with '(point N)'.
+  - Other value keys: `consignment_value_km_max`, `traveller_value_km_max`, `gift_value_km_max`; `cigarettes_max`, `cigarillos_max`, `cigars_max`, `smoking_tobacco_grams_max`, `spirits_above_22_litres_max`,
+    `drinks_up_to_22_litres_max`, `wine_litres_max`, `beer_litres_max`, `perfume_ml_max`, `toilet_water_ml_max`; `residence_abroad_months_min`, `residence_days_min`, `stay_years_min`, `prior_use_months_min`,
+    `no_prior_exemption_years`, `document_age_months_max` (how old a certificate may be), `equipment_age_years_max`, `tariff_heading`.
