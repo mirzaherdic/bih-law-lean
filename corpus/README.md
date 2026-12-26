@@ -174,6 +174,7 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and the notes name the amending acts whose edits all fall outside them. `scripts/lint` does not report a reference to an
   article left out (`run.left_out`), but still one to a number the act does not have. Built by `rs_education.build`
   with `"chapters"`.
+- The RS Krivični zakonik is no longer an excerpt: MH-2314 ingested the whole code.
 - Draft text (a citation read only in the bill; `meta.json` `draft_refs`, MH-867): `notes/canton-zapadnohercegovacki.md`, MH-797.
 
 The conventions for kinds of act (the addressees and value keys of a domain's laws and bylaws: labour, taxes, public

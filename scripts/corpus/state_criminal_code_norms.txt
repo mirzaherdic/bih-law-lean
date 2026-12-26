@@ -1,0 +1,1390 @@
+# Norms of the state criminal code (3/03 to 47/23), written by hand after reading each article (MH-2313); many of the general part and
+# of the offences follow the norms of the FBiH code (MH-1292 to MH-1304) where the text is the same. Format and addressee codes:
+# scripts/corpus/state_criminal_code_norms.py.
+# čl. 1
+1.1|d|LAW|criminal legislation of BiH: the criminal provisions of this Law and of other laws of BiH
+1.2|d|LAW|territory of BiH: its land, coastal sea and waters within its borders and the air space above them
+1.3|d|LAW|official person (službeno lice): an elected or appointed functionary in legislative, executive and judicial bodies of BiH and in other state and administrative institutions or services; a person who permanently or occasionally performs official duty in them; an authorised person in a company or other legal person entrusted with public powers; another person who performs official duty, paid or unpaid, on a power from law or a regulation based on law
+1.4|d|LAW|where an official person is named as perpetrator, the persons of st. 3 may be perpetrators|unless the features of the offence or a regulation show that only some of them can be
+1.5|d|LAW|responsible person (odgovorna osoba): a person in a company or other legal person entrusted with a certain field of tasks
+1.6|d|LAW|where an official or responsible person is named as perpetrator, all persons of paragraphs 3 and 5 may be perpetrators|unless the features of the offence show that only some of them can be
+1.7|d|LAW|definition: foreign official person
+1.8|d|LAW|international official (međunarodni službenik): a civil employee working for an international organisation or agency
+1.9|d|LAW|definition: lay judge (sudija porotnik)
+1.10|d|LAW|definition: arbitrator
+1.11|d|LAW|military person: a professional member and a reservist while serving in the Armed Forces of BiH
+1.12|d|LAW|where an official person is named as the person against whom the offence is committed, that is also the military person of st. 9 (the text cites st. 9; the military person is defined in st. 11)
+1.13|d|LAW|child (dijete): a person under 14 years of age||age_under=14
+1.14|d|LAW|minor (maloljetnik): a person under 18 years of age||age_under=18
+1.15|d|LAW|definition: legal person
+1.16|d|LAW|definition: company (privredno društvo)
+1.17|d|LAW|definition: association (udruženje): any form of association of three or more persons||count_min=3
+1.18|d|LAW|definition: several persons: at least two||count_min=2
+1.19|d|LAW|definition: a crowd (skupina ljudi): at least five persons||count_min=5
+1.20|d|LAW|group of people (grupa ljudi): an association of at least three persons connected to commit offences, each contributing a share||persons_min=3
+1.21|d|LAW|organised group (organizirana grupa): a group of people formed to commit an offence directly; formal roles, continuity of membership or a developed structure are not needed
+1.22|d|LAW|group for organised crime (grupa za organizirani kriminal): a group of three or more persons that exists for some time and acts by agreement to commit one or more offences punishable by prison of more than three years or a heavier punishment, to obtain material gain||persons_min=3; offence_prison_over_years=3
+1.23|d|LAW|terrorist group (teroristička grupa): an organised group of at least three persons, formed and acting for some time with the aim of committing an offence of terrorism||persons_min=3
+1.24|d|LAW|secret datum (tajni podatak): information on the listed fields of public security, defence, foreign affairs, intelligence and the interests of BiH that is designated as secret by law, other regulation or general act based on law, or under the rules on the protection of secret data; also a secret datum of another state or of an international or regional organisation
+1.25|d|LAW|definition: document (isprava)
+1.26|d|LAW|property gain (imovinska korist): any economic good that results directly or indirectly from an offence and consists of any property
+1.27|d|LAW|property (imovina): property of every kind, things or rights, material or immaterial, movable or immovable, and legal documents or instruments proving a right to or interest in it
+1.28|d|LAW|definition: money
+1.29|d|LAW|definition: value tokens include foreign ones
+1.30|d|LAW|movable thing (pokretna stvar) includes energy produced or collected for light, heat or movement, and telephone and other impulses
+1.31|d|LAW|definition: means of transport
+1.32|d|LAW|definition: force includes hypnosis and stupefying means
+1.33|d|LAW|definition: narcotic drug
+1.34|d|LAW|weapons and military equipment (oružje i vojna oprema): the objects and means listed in the Law on Production, Import and Export of Weapons and Military Equipment
+1.35|d|LAW|radioactive material: nuclear material and other radioactive substances with nuclides that decay spontaneously and that by their radiological or fissile properties may cause death, serious bodily injury or damage of large extent to property or the environment
+1.36|d|LAW|nuclear material: plutonium (except with more than 80% plutonium-238), uranium-233, uranium enriched in isotope 235 or 233, natural uranium other than ore or ore residue, or any material containing one of them||share_percent=80
+1.37|d|LAW|nuclear device: any nuclear explosive device, or a device that disperses radioactive material or emits radiation and may cause death, serious bodily injury or damage of large extent to property or the environment
+1.38|d|LAW|nuclear facility: any nuclear reactor, also one mounted on a vessel, vehicle, aircraft or space object, and any plant or means used to produce, store, process or transport radioactive material
+1.39|d|LAW|fixed platform: an artificial island, device or installation permanently attached to the seabed to explore or exploit natural resources or for other economic purposes
+1.40.a|d|LAW|explosive device: an explosive or incendiary weapon or device designed to cause, or able to cause, death, grievous bodily injury or considerable material damage
+1.40.b|d|LAW|explosive device: a weapon or device designed to cause, or able to cause, death, grievous bodily injury or damage of large extent by releasing toxic chemicals, biological agents, poisons or similar substances, radiation or radioactive material
+1.41|d|LAW|Holocaust: the genocide and crimes against humanity committed by the German Nazi regime in the Second World War and recognised in final and binding decisions of the International Military Tribunal set up by the London Agreement of 8 August 1945
+1.42|d|LAW|mass grave (masovna grobnica): an unmarked place with two or more bodies or remains, or one to which they were later moved, that resulted from the offences of čl. 171 to 180||persons_min=2
+1.43|d|LAW|definition: one grammatical gender covers both
+# čl. 2 Osnova i granice krivičnopravne prinude
+2.1|o|LEG|lay down offences and sanctions only for conduct that endangers or violates personal freedoms, human rights and other constitutionally protected values so that they could not be protected without criminal coercion
+2.2|o|LEG|base offences and the kind and measure of sanctions on the necessity of coercion and its proportion to the danger
+# čl. 3 Načelo zakonitosti
+3.1|x|ANY|lay down criminal offences and criminal sanctions otherwise than by law
+3.2|x|C|impose a punishment or other criminal sanction for an act that before it was done was not an offence under law or international law with a punishment laid down by law
+# čl. 3a Načelo krivice
+3a|x|C|punish anyone, or impose another criminal sanction, without guilt for the offence committed
+# čl. 4 Vremensko važenje krivičnog zakona
+4.1|o|C|apply to the perpetrator the law in force when the offence was committed
+4.2|o|C|apply the law more lenient to the perpetrator|the law changed once or more after the offence
+# čl. 4a Suđenje ili kažnjavanje za krivična djela prema općim načelima međunarodnog prava
+4a|d|LAW|čl. 3 and 4 do not prevent the trial or punishment of any person for an act or omission that was an offence under general principles of international law when committed
+# čl. 5 Vrste krivičnopravnih sankcija
+5|d|LAW|criminal sanctions (krivičnopravne sankcije): punishments, suspended sentence, security measures and educational measures
+# čl. 6 Svrha krivičnopravnih sankcija
+6|d|LAW|purpose of criminal sanctions: protection of society by preventive influence on others and on the perpetrator, and protection and satisfaction of the victim
+# čl. 7 Ograničenja u izvršenju krivičnopravnih sankcija
+7|x|EXE|take away or limit rights of the perpetrator in the execution of a sanction beyond what its nature and content require, or without respect for the person and human dignity, in accordance with law and international law
+# čl. 8 Primjena krivičnog zakonodavstva Bosne i Hercegovine prema svakome ko na teritoriji Bosne i Hercegovine počini krivično djelo
+8.1|o|C|apply criminal legislation of BiH to anyone who commits an offence on its territory
+8.2|o|C|apply it to anyone who commits an offence on a domestic vessel, wherever it was
+8.3|o|C|apply it to anyone who commits an offence in a domestic civil aircraft in flight or in a domestic military aircraft, wherever it was
+# čl. 9 Primjena krivičnog zakonodavstva Bosne i Hercegovine za krivična djela počinjena izvan Bosne i Hercegovine
+9.1.a|o|C|apply criminal legislation of BiH to anyone who outside its territory commits an offence against the integrity of BiH (chapter XVI)
+9.1.b|o|C|apply criminal legislation of BiH to anyone who outside its territory forges money, securities, value tokens or signs for marking goods, measures and weights issued under regulations of the institutions of BiH (čl. 205 to 208)
+9.1.c|o|C|apply criminal legislation of BiH to anyone who outside its territory commits an offence that BiH is bound to punish under international law, international or interstate treaties
+9.1.d|o|C|apply criminal legislation of BiH to anyone who outside its territory commits an offence against an official or responsible person in the institutions of BiH in connection with the service
+9.2|o|C|apply criminal legislation of BiH to a citizen of BiH who commits any offence outside its territory|the perpetrator is found on the territory of BiH or extradited to it (st. 5)
+9.3|o|C|apply criminal legislation of BiH to a foreigner who outside its territory commits an offence against BiH or its citizen not covered by st. 1|the perpetrator is found on the territory of BiH or extradited to it (st. 5)
+9.4|o|C|apply criminal legislation of BiH to a foreigner who outside its territory commits against a foreign state or a foreigner an offence punishable by five years of prison or more|the perpetrator is found on the territory of BiH and is not extradited to another state (st. 5)|prison_min_years=5
+9.5|d|LAW|criminal legislation is applied under st. 2 and 3 only if the perpetrator is found on the territory of BiH or extradited, under st. 4 only if found there and not extradited to another state
+# čl. 10 Primjena krivičnog zakonodavstva Bosne i Hercegovine prema maloljetnicima
+10|o|C|apply criminal legislation of BiH to minors in accordance with chapter X and other laws of BiH
+# čl. 11 Primjena krivičnog zakonodavstva Bosne i Hercegovine na pravna lica
+11|o|C|apply criminal legislation to legal persons in accordance with chapter XIV and other laws of BiH
+# čl. 12 Isključenje primjene krivičnog zakonodavstva Bosne i Hercegovine prema djeci
+12|x|C|apply criminal legislation of BiH to a child (a person under 14: čl. 1 st. 13)||||čl. 1 st. 13
+# čl. 13 Primjena općeg dijela ovog zakona
+13.1|o|C|apply the general part of this Law to the perpetrators of all offences laid down by laws of BiH
+13.2|o|C|apply the general part of this Law to minors|unless a law provides otherwise
+13.3|o|C|apply the general part to legal persons|unless this Law provides otherwise
+# čl. 14 Zastarjelost krivičnog gonjenja
+14.1.a|x|P|undertake criminal prosecution after 35 years from the offence|the offence is punishable by long-term imprisonment; unless this Law provides otherwise|limitation_years=35; deadline_from=commission of the offence
+14.1.b|x|P|undertake criminal prosecution after 20 years from the offence|the offence is punishable by prison of more than ten years; unless this Law provides otherwise|limitation_years=20; deadline_from=commission of the offence
+14.1.c|x|P|undertake criminal prosecution after 15 years from the offence|the offence is punishable by prison of more than five years; unless this Law provides otherwise|limitation_years=15; deadline_from=commission of the offence
+14.1.d|x|P|undertake criminal prosecution after 10 years from the offence|the offence is punishable by prison of more than three years; unless this Law provides otherwise|limitation_years=10; deadline_from=commission of the offence
+14.1.e|x|P|undertake criminal prosecution after 5 years from the offence|the offence is punishable by prison of more than one year; unless this Law provides otherwise|limitation_years=5; deadline_from=commission of the offence
+14.1.f|x|P|undertake criminal prosecution after 3 years from the offence|the offence is punishable by prison of up to one year or a fine; unless this Law provides otherwise|limitation_years=3; deadline_from=commission of the offence
+14.2|o|C|determine the limitation period by the heaviest punishment laid down|several punishments are laid down for the offence
+# čl. 15 Tok i prekid zastarjelosti krivičnog gonjenja
+15.1|d|LAW|limitation of prosecution runs from the day of the offence, for continuing offences from the end of the unlawful state
+15.2|d|LAW|limitation does not run while prosecution may not by law be undertaken or continued
+15.3|d|LAW|limitation is interrupted by any procedural act undertaken to prosecute the perpetrator for the offence
+15.4|d|LAW|limitation is interrupted when the perpetrator commits an equally serious or more serious offence while it runs
+15.5|d|LAW|after each interruption limitation starts again
+15.6|d|LAW|prosecution is time-barred in any case after twice the limitation period
+# čl. 16 Zastarjelost izvršenja kazne
+16.a|x|C|execute a punishment after 35 years from the final judgment|the punishment imposed is long-term imprisonment; unless this Law provides otherwise|limitation_years=35; deadline_from=finality of the judgment
+16.b|x|C|execute a punishment after 20 years from the final judgment|the punishment imposed is prison of more than ten years; unless this Law provides otherwise|limitation_years=20; deadline_from=finality of the judgment
+16.c|x|C|execute a punishment after 15 years from the final judgment|the punishment imposed is prison of more than five years; unless this Law provides otherwise|limitation_years=15; deadline_from=finality of the judgment
+16.d|x|C|execute a punishment after 10 years from the final judgment|the punishment imposed is prison of more than three years; unless this Law provides otherwise|limitation_years=10; deadline_from=finality of the judgment
+16.e|x|C|execute a punishment after 5 years from the final judgment|the punishment imposed is prison of more than one year; unless this Law provides otherwise|limitation_years=5; deadline_from=finality of the judgment
+16.f|x|C|execute a punishment after 3 years from the final judgment|the punishment imposed is prison of up to one year or a fine; unless this Law provides otherwise|limitation_years=3; deadline_from=finality of the judgment
+# čl. 17 Zastarjelost izvršenja sporednih kazni i mjera sigurnosti
+17.1|d|LAW|execution of a fine as an accessory punishment is time-barred after two years from the final judgment||limitation_years=2
+17.2|d|LAW|execution of compulsory psychiatric treatment and of forfeiture of objects is time-barred after five years from the finality of the decision||limitation_years=5
+17.3|d|LAW|execution of the ban on an occupation, activity or duty is time-barred after the time the court set for the measure
+# čl. 18 Tok i prekid zastarijevanja izvršenja kazne i mjera sigurnosti
+18.1|d|LAW|limitation of execution runs from the finality of the judgment, or, where a suspended sentence is revoked, of the revocation
+18.2|d|LAW|limitation does not run while the punishment may not by law be executed
+18.3|d|LAW|limitation is interrupted by any act of the competent body to execute the punishment
+18.4|d|LAW|after each interruption limitation starts again
+18.5|d|LAW|execution is time-barred in any case after twice the limitation period
+18.6|o|C|apply st. 2 to 5 to the limitation of execution of security measures
+# čl. 19 Nezastarivost krivičnog gonjenja i izvršenja kazne
+19|d|LAW|prosecution and execution are not time-barred for genocide, crimes against humanity and war crimes, nor for offences for which international law excludes limitation
+# čl. 20 Krivično djelo
+20|d|LAW|criminal offence: an unlawful act laid down as an offence by law, whose features and sanction are laid down by law
+# čl. 21 Način učinjenja krivičnog djela
+21.1|d|LAW|an offence may be committed by act or omission
+21.2|d|LAW|an offence is committed by omission when a person legally bound to prevent the consequence fails to do so and the omission equals an act in effect and meaning
+# čl. 22 Vrijeme učinjenja krivičnog djela
+22|d|LAW|time of the offence: when the perpetrator acted or was bound to act, whenever the consequence occurred
+# čl. 23 Mjesto učinjenja krivičnog djela
+23.1|d|LAW|place of the offence: where the perpetrator acted or was bound to act, and where the consequence wholly or partly occurred
+23.2|d|LAW|place of a punishable attempt: also where the consequence was to occur according to the perpetrator’s intent
+23.3|d|LAW|place of the offence for complicity: also where the accomplice acted or was bound to act or where, by their intent, the consequence was to occur
+# čl. 23a Beznačajno djelo
+23a|d|LAW|an act of minor significance (beznačajno djelo) is not a criminal offence
+# čl. 24 Nužna odbrana
+24.1|d|LAW|an act committed in necessary defence is not a criminal offence
+24.2|d|LAW|necessary defence: defence strictly needed to repel a simultaneous or directly imminent unlawful attack from oneself or another, and proportionate to it
+24.3|p|C|punish more leniently a perpetrator who exceeds the limits of necessary defence, or remit the punishment if the excess was due to strong agitation or fear caused by the attack
+# čl. 25 Krajnja nužda
+25.1|d|LAW|an act committed in extreme necessity is not a criminal offence
+25.2|d|LAW|extreme necessity: averting a simultaneous or directly imminent danger caused without fault that could not be averted otherwise, where the harm done is not greater than the harm threatened
+25.3|p|C|punish more leniently a perpetrator who negligently caused the danger or exceeded the limits of extreme necessity, or remit the punishment if the excess occurred in especially mitigating circumstances
+25.4|d|LAW|there is no extreme necessity where the perpetrator was bound to expose themselves to the danger
+# čl. 25a Sila i prijetnja
+25a.1|d|LAW|an act committed under irresistible force is not a criminal offence
+25a.2|p|C|punish more leniently a perpetrator who acted under resistible force or threat
+25a.3|d|LAW|the person who used irresistible force is considered the perpetrator
+# čl. 26 Pokušaj
+26.1|o|C|punish an intentional attempt|the offence is punishable by three years of prison or more, or the law expressly provides for punishing the attempt|prison_min_years=3
+26.2|o|C|punish an attempt within the limits laid down for the offence, or more leniently
+# čl. 27 Nepodobni pokušaj
+27|p|C|remit the punishment or punish more leniently an attempt with unsuitable means or on an unsuitable object
+# čl. 28 Dobrovoljni odustanak
+28.1|p|C|remit the punishment of a perpetrator who voluntarily desisted from a punishable attempt
+28.2|o|C|punish the perpetrator who desisted for the acts that are another independent offence
+# čl. 29 Saučiniteljstvo
+29|o|C|punish each co-perpetrator with the punishment laid down for the offence|several persons commit the offence together, taking part in it or contributing to it decisively in another way
+# čl. 30 Podstrekavanje
+30.1|o|C|punish an intentional instigator as if they had committed the offence
+30.2|o|C|punish as for an attempt an instigator to an offence punishable by three years of prison or more that was not even attempted||prison_min_years=3
+30.3|d|LAW|instigation includes in particular a request, persuasion, showing or promising a benefit or gift, abuse of subordination or dependence, and causing or keeping a person in error
+# čl. 31 Pomaganje
+31.1|o|C|punish an intentional helper as if they had committed the offence, or more leniently
+31.2|d|LAW|helping includes in particular advice, providing means, removing obstacles and a promise given in advance to conceal the offence, the perpetrator, means, traces or proceeds
+# čl. 32 Granice krivice i kažnjivosti saučesnika
+32.1|d|LAW|an accomplice is guilty within the limits of their intent or negligence, an instigator and helper within their intent
+32.2|o|C|remit the punishment of an accomplice, instigator or helper who voluntarily prevents the offence
+32.3|p|C|take personal relations, qualities and circumstances that exclude guilt or allow remission or mitigation into account only for the participant they concern
+# čl. 33 Sadržaj krivice
+33.1|d|LAW|guilt exists if the perpetrator was accountable at the time of the offence and acted with intent
+33.2|d|LAW|guilt also exists for negligence|the law expressly provides so
+# čl. 34 Uračunljivost
+34.1|d|LAW|a person who could not understand the meaning of the act or control their conduct because of the listed mental states is not accountable
+34.2|p|C|punish more leniently a perpetrator with substantially diminished accountability
+34.3|d|LAW|a perpetrator who brought themselves into that state by alcohol, drugs or otherwise is guilty|the offence was covered by their intent or negligence when they did so
+34.4|x|C|mitigate the punishment on account of substantially diminished accountability that the perpetrator brought about themselves
+# čl. 35 Umišljaj
+35.1|d|LAW|an offence may be committed with direct or eventual intent
+35.2|d|LAW|direct intent: the perpetrator was aware of the act and wanted it
+35.3|d|LAW|eventual intent: the perpetrator was aware that the prohibited consequence may occur and consented to it
+# čl. 36 Nehat
+36.1|d|LAW|an offence may be committed by conscious or unconscious negligence
+36.2|d|LAW|conscious negligence
+36.3|d|LAW|unconscious negligence
+# čl. 37 Stvarna zabluda
+37.1|d|LAW|a perpetrator who acts in unavoidable error of fact is not guilty
+37.2|d|LAW|unavoidable error of fact
+37.3|d|LAW|an error of fact due to negligence leaves a negligent offence|the law punishes that offence also for negligence
+# čl. 38 Pravna zabluda
+38|p|C|punish more leniently, or remit the punishment of, a perpetrator who for justified reasons did not know that the act was forbidden
+# čl. 39 Svrha kažnjavanja
+39|d|LAW|purpose of punishment: to express society's condemnation of the offence, to influence the perpetrator to commit no more offences and encourage re-education, to deter others, and to influence citizens' awareness of the danger of offences and the justice of punishment
+# čl. 40 Vrste kazni
+40|p|C|impose on a guilty perpetrator prison, long-term imprisonment or a fine
+# čl. 41 Glavna i sporedna kazna
+41.1|x|C|impose prison otherwise than as the principal punishment
+41.2|p|C|impose a fine as the principal or as an accessory punishment
+41.3|x|C|impose more than one punishment as the principal one|both punishments are laid down for the same offence
+41.4|p|C|impose a fine as an accessory punishment for an offence committed for gain also where it is not laid down, or where the law lays down prison or a fine and the court imposes prison as the principal punishment
+# čl. 42 Kazna zatvora
+42.1|x|C|impose prison shorter than 30 days or longer than 20 years||prison_min_days=30; prison_max_years=20
+42.2|o|C|impose prison in full years and months, and up to six months also in full days
+42.3|x|C|impose prison on minors|||Kazna zatvora iz ovog člana...maloljetnicima.
+42.3|p|C|impose juvenile imprisonment on minors under the conditions of chapter X|||Maloljetnicima se može izreći...ovog zakona.
+42.3|d|LAW|juvenile imprisonment (maloljetnički zatvor) is by its purpose, nature, length and execution a special punishment of deprivation of liberty|||Kazna maloljetničkog zatvora po svojoj...lišenja slobode.
+# čl. 42a Zamjena kazne zatvora
+42a.1|o|C|replace prison of up to one year by a fine paid at once within 30 days|at the request of the convicted person|prison_max_years=1; deadline_days=30
+42a.2|o|C|count one day of prison as one daily amount or, where the fine is set in a fixed amount, as 100 KM when replacing prison by a fine||amount_km=100
+42a.3|o|C|decide on the execution of prison, in proportion to the unpaid amount where the fine was paid in part|the fine is not paid within the time of st. 1
+42a.4|x|C|replace prison by a fine under st. 1 to 3 for offences of chapter XVI (against the integrity of BiH) and čl. 201 to 202d (terrorism, financing, public incitement, recruitment, training, terrorist group)
+# čl. 42b Kazna dugotrajnog zatvora
+42b.1|p|LEG|lay down long-term imprisonment of 21 to 45 years|for the gravest forms of serious offences committed with intent|prison_min_years=21; prison_max_years=45
+42b.2|x|LEG|lay down long-term imprisonment as the only principal punishment for an offence
+42b.3|x|C|impose long-term imprisonment on a perpetrator who was under 21 at the time of the offence||age_under=21
+42b.4|o|C|impose long-term imprisonment only in full years
+42b.5|x|authority deciding on pardon (the text names none)|pardon before three fifths of the punishment is served|long-term imprisonment was imposed
+# čl. 43 Rad za opće dobro na slobodi
+43.1|p|C|replace prison of up to one year by community service (rad za opće dobro na slobodi)|with the consent of the accused|prison_max_years=1
+43.2|d|LAW|the replacement is based on the assessment that executing prison is not strictly needed but a suspended sentence would not suffice
+43.3|o|C|set community service in proportion to the prison sentence, from 10 to 90 working days, to be done within one month to one year||working_days_min=10; working_days_max=90; deadline_months_min=1; deadline_years_max=1
+43.4|o|C|take into account the prison sentence replaced and the perpetrator’s abilities, personal situation and employment when setting community service
+43.5|o|C|decide on the execution of prison in proportion to the community service not done|the convicted person has not done, or has done only partly, the community service in time
+43.6|p|C|apply community service also where a fine is replaced by prison
+43.7|c|M|assigns the convicted person to community service: decides its kind and place of work by the person's abilities and knowledge
+# čl. 44 Uvjetni otpust
+44.1|p|CP|be released on parole after half of the prison sentence, exceptionally after one third|on condition that no new offence is committed before the sentence expires
+44.2|p|CP|be released from serving prison after half of the sentence|conduct during the sentence has improved so that proper conduct and no new offences can be expected
+44.2|o|C|take into account the conduct during the sentence and other circumstances showing that the purpose of punishment is achieved when deciding on parole|||Prilikom odlučivanja o uvjetnom...postignuta.
+44.3|p|CP|be released on parole after one third of the sentence|the conditions of st. 1 are met; special circumstances of the person clearly show that the purpose of punishment is achieved
+44.4|p|CP|be released on parole from long-term imprisonment after three fifths of it
+44.5|x|CP|be released on parole|prison was imposed for an offence of chapter XVI (against the integrity of BiH) or čl. 201 to 202d (terrorism, financing, public incitement, recruitment, training, terrorist group)
+# čl. 45 Opoziv uvjetnog otpusta
+45.1|o|C|revoke parole|the convicted person on parole commits an offence for which prison of more than one year or a heavier punishment is imposed|prison_over_years=1
+45.2|p|C|revoke parole|the convicted person on parole commits an offence for which prison of up to one year is imposed|prison_max_years=1|Sud može opozvati...jedne godine.
+45.2|o|C|consider in particular the similarity, significance and motives of the offences when deciding on revocation
+45.3|o|C|take the earlier punishment as already determined when revoking parole; count the part served, not the time on parole
+45.4|o|C|apply st. 1 to 3 also where a person on parole is tried for an offence committed before parole
+45.5|d|LAW|parole is extended by the time spent serving a new prison sentence of up to one year|the court does not revoke parole|prison_max_years=1
+# čl. 46 Novčana kazna
+46.1|o|C|impose a fine in daily amounts, or in a fixed amount if that is not possible
+46.2|o|C|set the fine from 5 to 360 daily amounts, up to 1,500 for offences committed for gain|except in the cases laid down by this Law|daily_amounts_min=5; daily_amounts_max=360; daily_amounts_max_gain=1500
+46.3|o|C|set a fixed fine from 500 to 100,000 KM, up to 1,000,000 KM for offences committed for gain|except in the cases laid down by this Law|fine_min_km=500; fine_max_km=100000; fine_max_gain_km=1000000
+46.4|p|C|exceed the highest fines of st. 2 and 3, up to twice the unlawful gain|offence committed for gain; the unlawful gain exceeds 1,000,000 KM|gain_over_km=1000000
+46.5|o|C|determine the number of daily amounts by the general rules for fixing punishment and the daily amount by the daily income, from net pay of three months, other income and family obligations, on data not older than six months||data_max_age_months=6
+46.6|o|ACC|provide the court with the unknown data of st. 1 to 5 within the time set, at latest by the end of the main hearing|||Podatke iz prethodnih...krivičnom postupku.
+46.6|o|C|impose the fine in a fixed amount|the circumstances needed for the daily amount are not known by the end of the main hearing||Ako do završetka...odmjeravanje kazne.
+46.7|o|C|set the daily amount from one sixtieth to one third of the last official average monthly net pay in BiH
+46.8|o|C|set in the judgment a time for paying the fine from 15 days to six months; in justified cases allow instalments over at most one year||deadline_days_min=15; deadline_months_max=6; instalments_max_years=1
+46.9|d|LAW|fines imposed and collected under this Law are revenue of the budget of BiH
+# čl. 47 Zamjena novčane kazne
+47.1|x|C|collect a fine by force
+47.2|o|C|replace the fine by prison without delay|the fine is not paid within the time set in the judgment
+47.3|o|C|set one day of prison for each started daily amount or each started 100 KM of a fixed fine, within the punishment laid down for the offence||amount_km=100
+47.4|o|C|replace only the rest of a partly paid fine by prison, and stop the execution of prison when the rest is paid
+# čl. 48 Opća pravila za odmjeravanje kazne
+48.1|o|C|fix the punishment within the limits laid down for the offence, having regard to its purpose and to all mitigating and aggravating circumstances
+48.2|o|C|consider in particular, for a repeated offence, whether the earlier offence is of the same kind and motives and how much time passed since the earlier conviction or since the punishment was served or remitted
+48.3|o|C|take the perpetrator’s financial situation into account when fixing a fine
+# čl. 49 Ublažavanje kazne
+49|p|C|fix a punishment below the limit laid down or a more lenient kind|the law provides that the perpetrator may be punished more leniently, or especially mitigating circumstances show that the purpose is achieved by a mitigated punishment
+# čl. 50 Granice ublažavanja kazne
+50.1.a|p|C|mitigate the punishment where the lowest measure is ten or more years of prison: down to five years|the conditions for mitigation of čl. 49 are met|prison_min_years=10; mitigated_min_years=5
+50.1.b|p|C|mitigate the punishment where the lowest measure is three or more years: down to one year|the conditions for mitigation of čl. 49 are met|prison_min_years=3; mitigated_min_years=1
+50.1.c|p|C|mitigate the punishment where the lowest measure is two years: down to six months|the conditions for mitigation of čl. 49 are met|prison_min_years=2; mitigated_min_months=6
+50.1.d|p|C|mitigate the punishment where the lowest measure is one year: down to three months|the conditions for mitigation of čl. 49 are met|prison_min_years=1; mitigated_min_months=3
+50.1.e|p|C|mitigate the punishment where the lowest measure is one year: down to 30 days (item d names the same lowest measure with a limit of three months)|the conditions for mitigation of čl. 49 are met|prison_min_years=1; mitigated_min_days=30
+50.1.f|p|C|mitigate the punishment where the lowest measure is prison without a lowest measure: a fine may be imposed instead|the conditions for mitigation of čl. 49 are met
+50.1.g|p|C|mitigate the punishment where the lowest measure is a fine with a lowest measure: down to five daily amounts or 500 KM|the conditions for mitigation of čl. 49 are met|daily_amounts_min=5; fine_min_km=500
+50.2|o|C|consider in particular the lowest and highest measure laid down when deciding how far to mitigate
+# čl. 51 Oslobođenje od kazne
+51.1|p|C|remit the punishment|the law expressly provides so
+51.2|p|C|mitigate without the limits laid down for mitigation|the court is authorised to remit the punishment
+# čl. 52 Poseban slučaj oslobođenja od kazne za krivična djela počinjena iz nehata
+52|p|C|remit the punishment for a negligent offence|its consequences hit the perpetrator so hard that a punishment would clearly not serve its purpose
+# čl. 53 Sticaj krivičnih djela
+53.1|o|C|determine the punishment for each offence and impose a single punishment for all|the perpetrator committed several offences for which they are tried at the same time
+53.2.a|o|C|impose single long-term imprisonment heavier than each determined punishment but not over 45 years|long-term imprisonment, or it and prison, are determined for the offences|prison_max_years=45
+53.2.b|o|C|impose a single prison sentence heavier than each determined punishment, below their sum and not over 20 years|prison is determined for the offences|prison_max_years=20
+53.2.c|p|C|impose single long-term imprisonment below the sum of the prison sentences|prison of more than ten years is determined for two or more offences|prison_over_years=10
+53.2.d|x|C|impose a single prison sentence of more than eight years|all the offences are punishable by prison of up to three years|prison_max_years=8
+53.2.e|o|C|impose a single fine higher than each determined fine and below their sum|only fines are determined for the offences
+53.3|o|C|impose a single prison sentence and a single fine|prison is determined for some offences and fines for others
+53.4|o|C|impose an accessory punishment if it is determined for at least one of the offences, and a single fine if several fines are determined
+53.5|o|C|impose a single prison sentence|prison and juvenile imprisonment are determined for the offences
+# čl. 54 Produženo krivično djelo
+54.1|x|C|apply the rules on joinder of offences to a continued offence
+54.2|d|LAW|continued offence (produženo krivično djelo): several same or similar offences committed with intent which by manner, connection in time and other circumstances form a whole
+54.3|o|C|choose the punishment laid down for the offence, or for the gravest of the offences if they are of similar kind
+# čl. 55 Odmjeravanje kazne osuđenoj osobi
+55.1|o|C|impose a single punishment for all offences, taking the earlier punishment as already determined, and count the part served|the convicted person is tried for an offence committed before starting to serve the earlier punishment or while serving prison
+55.2|o|C|impose a punishment independent of the earlier one|the offence was committed while serving the punishment; a single punishment could not achieve its purpose given the unserved rest
+# čl. 56 Uračunavanje pritvora i ranije kazne
+56.1|o|C|count detention and any deprivation of liberty in connection with the offence towards the punishment
+56.2|o|C|equate a day of detention, deprivation of liberty, juvenile imprisonment, prison and long-term imprisonment and 100 KM when counting||amount_km=100
+# čl. 57 Uračunavanje pritvora i kazne izdržane u inostranstvu
+57|o|C|count detention, deprivation of liberty during extradition and punishment served under a foreign judgment towards the punishment for the same offence
+# čl. 58 Svrha uvjetne osude
+58|d|LAW|purpose of the suspended sentence
+# čl. 59 Uvjetna osuda
+59.1|d|LAW|suspended sentence: the court determines the punishment and orders that it will not be executed if the convicted person commits no new offence during a probation time of one to five years||probation_min_years=1; probation_max_years=5
+59.2|o|C|consider in particular the perpetrator’s personality, earlier life, conduct after the offence, degree of guilt and other circumstances when deciding on a suspended sentence
+59.3|p|C|suspend a determined prison sentence of up to two years or a fine||prison_max_years=2
+59.4|x|C|suspend the sentence for an offence for which even with mitigation no prison lighter than one year can be imposed||prison_min_years=1
+59.5|p|C|suspend both prison and a fine, or only prison|both are determined
+59.6|o|C|execute security measures imposed with a suspended sentence
+# čl. 60 Obaveze učinioca kojem je izrečena uvjetna osuda
+60.1|p|C|order in a suspended sentence the return of the gain, compensation of the damage or other obligations of criminal legislation
+60.2|c|C|sets the time for these obligations within the probation time
+# čl. 61 Opoziv uvjetne osude zbog novog krivičnog djela
+61.1|o|C|revoke the suspended sentence|during probation the convicted person commits an offence for which prison of two years or a heavier punishment is imposed|prison_min_years=2
+61.2|o|C|decide, after weighing all circumstances, whether to revoke the suspended sentence|the new offence is punished by prison of less than two years or a fine|prison_under_years=2|Ako osuđeni u...uvjetnu osudu.
+61.2|x|C|impose a suspended sentence where prison of more than two years is due for the earlier and the new offences together||prison_over_years=2|Pri tome sud...ovog zakona).
+61.3|o|C|impose a single punishment for the earlier and the new offence, taking the punishment of the revoked suspended sentence as determined|the suspended sentence is revoked
+61.4|p|C|impose a suspended sentence or a punishment for the new offence|the earlier suspended sentence is not revoked||Ako ne opozove...ili kaznu.
+61.4|o|C|determine a single punishment for both offences and a new probation time of one to five years from the finality of the new judgment|the new offence is also given a suspended sentence|probation_min_years=1; probation_max_years=5|Ako sud ocijeni...nove presude.
+61.4|x|C|count the time spent serving prison for the new offence into the probation time|||Osuđenom kojem za...krivično djelo.
+# čl. 62 Opoziv uvjetne osude zbog ranije učinjenog krivičnog djela
+62.1|o|C|revoke the suspended sentence|the convicted person committed an offence before the suspended sentence; there would have been no ground for suspension had it been known
+62.2|o|C|apply čl. 61 st. 4 if the suspended sentence is not revoked
+# čl. 63 Opoziv uvjetne osude zbog neispunjenja izrečenih obaveza
+63.1|o|C|revoke the suspended sentence and order the punishment executed|the convicted person did not meet the obligation during probation although able to
+63.2|p|C|extend the time for an obligation, replace it by another or release the convicted person from it|the obligation cannot be met
+# čl. 64 Rokovi za opoziv uvjetne osude
+64.1|p|C|revoke the suspended sentence during the probation time
+64.2|p|C|revoke it up to one year after the probation time|an offence committed during probation that leads to revocation is established by a judgment only later|deadline_years=1; deadline_from=end of the probation time
+64.3|p|C|revoke it up to one year after the probation time and order the punishment executed|an obligation of čl. 60 st. 1 was not met in time|deadline_years=1; deadline_from=end of the probation time
+# čl. 65 Uvjetna osuda sa zaštitnim nadzorom
+65.1|p|C|place a perpetrator with a suspended sentence under protective supervision|the purpose of the suspended sentence and social adjustment will be better achieved
+65.2|d|LAW|protective supervision: measures of help, care, supervision and protection lasting from six months to two years||duration_min_months=6; duration_max_years=2
+# čl. 66 Sadržaj zaštitnog nadzora
+66|d|LAW|protective supervision may include treatment, abstinence from alcohol or drugs, counselling, training for a job, accepting suitable employment, and disposing of income in line with marital and family obligations
+# čl. 67 Određivanje zaštitnog nadzora
+67.1|o|C|determine in the judgment one or more obligations of protective supervision and their content
+67.2|o|C|consider the perpetrator’s age, health, inclinations, habits, motives, conduct after the offence, earlier life and personal and family circumstances when choosing the obligations
+67.3|p|C|end protective supervision early|its purpose is achieved
+67.4|p|C|warn the convicted person, replace the obligations, extend supervision within probation, or revoke the suspended sentence|the obligations are not met
+# čl. 68 Svrha mjera sigurnosti
+68|d|LAW|purpose of security measures: to remove states or conditions that may lead the perpetrator to commit offences in future
+# čl. 69 Vrste mjera sigurnosti
+69|p|C|impose the security measures: compulsory psychiatric treatment, compulsory treatment of addiction, ban on an occupation, activity or duty, forfeiture of objects
+# čl. 70 Izricanje mjera sigurnosti
+70|p|C|impose one or more security measures|the conditions laid down by this Law are met
+# čl. 71 Obavezno psihijatrijsko liječenje
+71.1|o|C|impose compulsory psychiatric treatment on a perpetrator who acted in a state of substantially diminished or diminished accountability|danger that the causes of that state will lead to a new offence
+71.2|p|C|have the measure executed along with prison, community service or a suspended sentence
+71.3|d|LAW|the measure lasts until its reasons cease, at longest until the end of prison, community service or probation
+71.5|p|C|continue treatment outside the medical institution after release on parole|||Pod uvjetima iz...uvjetno otpušten.
+71.5|o|C|revoke parole|the convicted person does not continue the treatment||Ako osuđeni ne...se opozvati.
+71.6|p|C|proceed under čl. 63 against a perpetrator who does not undergo treatment during probation
+# čl. 72 Obavezno liječenje od ovisnosti
+72.1|p|C|impose compulsory treatment of addiction on a perpetrator who acted under the decisive influence of addiction to alcohol or drugs|danger of further offences because of the addiction
+72.2|p|C|impose it along with the same sanction, for the same time and in the same way as compulsory psychiatric treatment
+72.4|p|C|continue treatment outside the medical institution after release on parole|||Pod uvjetima iz...uvjetno otpušten.
+72.4|o|C|revoke parole|the convicted person does not continue the treatment||Ako osuđeni ne...se opozvati.
+72.5|p|C|proceed under čl. 63 against a perpetrator who does not undergo treatment of addiction during probation
+# čl. 73 Zabrana vršenja poziva, djelatnosti ili dužnosti
+73.1|p|C|ban an occupation, activity or duty|the offence was committed in connection with it; danger that performing it could lead to a new such offence
+73.2|o|C|set the ban at one to ten years from the finality of the decision, not counting time in prison||ban_min_years=1; ban_max_years=10; deadline_from=finality of the decision
+73.3|p|C|order the execution of prison|the perpetrator breaks the ban while doing community service
+73.4|p|C|proceed under čl. 63 against a perpetrator who breaks the ban during probation
+# čl. 74 Oduzimanje predmeta
+74.1|o|C|forfeit objects used or intended for the offence or created by it|they are owned by the perpetrator
+74.2|o|C|forfeit them also where they are not owned by the perpetrator, without prejudice to third persons’ right to compensation from the perpetrator
+# čl. 75 Primjena posebnih krivičnih odredbi prema maloljetnicima
+75.1|o|C|apply chapter X to minor perpetrators, and other criminal provisions of other laws only within the special provisions on minors
+75.2|o|C|apply the special provisions on minors also to adults tried for offences committed as minors and, exceptionally, to those who committed an offence as younger adults|under the conditions of chapter X
+# čl. 76 Uvjeti primjene odgojnih preporuka
+76.1|p|JJ|apply educational recommendations to a minor|the offence is punishable by a fine or prison of up to three years|offence_prison_max_years=3
+76.2|c|JJ|the competent prosecutor or the juvenile judge applies educational recommendations to a minor
+76.3|d|LAW|conditions for educational recommendations: the minor admits the offence and shows readiness to be reconciled with the injured party
+# čl. 77 Svrha odgojnih preporuka
+77|d|LAW|purpose of educational recommendations: not to start criminal proceedings against the minor and to influence the minor to commit no offences in future
+# čl. 78 Vrste odgojnih preporuka
+78.1|d|LAW|educational recommendations: apology to the injured party, compensation of damage, regular school attendance, work for a humanitarian organisation or local community, accepting suitable employment, placement in another family, home or institution, treatment in a health institution, visiting counselling centres
+78.2|c|P|applies the educational recommendations of st. 1 tač. a to c and h|||...ovlašteni tužitelj
+78.2|c|JU|applies the educational recommendations of st. 1 tač. d to g|||a odgojne preporuke iz tač....sudija za maloljetnike
+# čl. 79 Izbor odgojnih preporuka
+79.1|o|JJ|take into account the overall interests of the minor and the injured party, and take care that the recommendation does not put the minor's schooling or work in question
+79.2|x|JJ|let an educational recommendation last more than one year||duration_max_years=1
+79.3|p|JJ|replace or end an educational recommendation while it is carried out
+79.4|o|JJ|choose and apply educational recommendations in cooperation with the minor's parents or guardians and social welfare bodies
+# čl. 80 Krivične sankcije prema maloljetnicima
+80.1|p|C|impose on a minor educational measures and certain security measures, and exceptionally juvenile imprisonment on an older minor
+80.2|x|C|impose anything but educational measures on a younger minor (14 to under 16 at the time of the offence)||age_min=14; age_under=16
+80.3|p|C|impose educational measures, and exceptionally juvenile imprisonment, on an older minor (16 to under 18 at the time of the offence)||age_min=16; age_under=18
+80.4|p|C|impose security measures on a minor|under the conditions laid down by this Law
+80.5|x|C|impose a suspended sentence on a minor
+# čl. 81 Svrha odgojnih mjera i kazne maloljetničkog zatvora
+81|d|LAW|purpose of educational measures and juvenile imprisonment: the upbringing, re-education and proper development of minors by protection, help, supervision, training and personal responsibility; of juvenile imprisonment also special influence on the minor and on other minors not to commit offences
+# čl. 82 Vrste odgojnih mjera
+82.1|d|LAW|educational measures (odgojne mjere): disciplinary measures, measures of intensified supervision, institutional measures
+82.2|o|C|impose disciplinary measures on a minor who needs no longer-lasting measures of upbringing and re-education, in particular where the offence was committed out of thoughtlessness or recklessness
+82.3|o|C|impose measures of intensified supervision on a minor who needs longer-lasting measures of upbringing, re-education or treatment with supervision but not full separation from the previous environment
+82.4|o|C|impose institutional measures on a minor who needs longer-lasting measures with full separation from the previous environment|||Zavodske mjere izriču...sredine.
+82.4|x|C|let institutional measures last more than five years||duration_max_years=5|Zavodske mjere ne mogu...godina.
+# čl. 83 Odgojne mjere
+83|p|C|impose on a minor: referral to a disciplinary centre; intensified supervision by parents, adopter or guardian, in another family or by the social welfare body; referral to an educational institution, a correctional home or another institution for training
+# čl. 84 Izbor odgojne mjere
+84|o|C|take into account the minor's age, mental development, inclinations, motives, upbringing, environment, the gravity of the offence, earlier measures or punishment and all other relevant circumstances when choosing the educational measure
+# čl. 85 Upućivanje u disciplinski centar za maloljetnike
+85.1|o|C|impose referral to a disciplinary centre|suitable short measures are needed to influence the minor's personality and conduct
+85.2.a|p|C|refer the minor to the disciplinary centre for certain hours on holidays, at most four holidays in a row||count_max=4
+85.2.b|p|C|refer the minor to the disciplinary centre for certain hours a day, for at most one month||duration_max_months=1
+85.2.c|p|C|refer the minor to the disciplinary centre for a continuous stay of at most 20 days||duration_days_max=20
+85.3|o|C|take care that the minor does not miss regular school or work because of the measure
+85.4|p|DC|employ the minor on useful work suited to their age|the minor or the guardian consents
+85.5|p|C|impose, with referral to a disciplinary centre, also intensified supervision by the social welfare body, carried out after it
+# čl. 86 Pojačan nadzor roditelja, usvojitelja ili staratelja
+86.1|o|C|impose intensified supervision by parents, adopter or guardian|they failed to supervise the minor and are able to do so
+86.2|p|C|give the parent, adopter or guardian instructions and order certain duties for the minor's upbringing, treatment and removal of harmful influences
+86.3|p|C|order that the social welfare body checks the execution of the measure and helps the parent, adopter or guardian|||Pri izricanju odgojne...staratelju.
+86.3|o|C|decide later on the end of the checking, which lasts from one to three years||duration_min_years=1; duration_max_years=3|Sud će naknadno...godine.
+# čl. 87 Pojačan nadzor u drugoj obitelji
+87.1|o|C|impose intensified supervision in another family willing and able to take the minor|the parents, adopter or guardian cannot supervise the minor, or this cannot justifiably be expected of them
+87.2|o|C|stop the measure when the parents, adopter or guardian become able to supervise the minor or the need for it ends by the result of the upbringing
+87.3|o|C|order that the social welfare body checks the execution of the measure and helps the family
+# čl. 88 Pojačan nadzor nadležnog organa socijalne zaštite
+88.1|o|C|impose intensified supervision by the social welfare body|the parents, adopter or guardian cannot supervise the minor; the conditions for supervision in another family are not met
+88.2|o|C|decide later on the end of the measure, which lasts from one to three years||duration_min_years=1; duration_max_years=3|Sud će naknadno...godine.
+88.2|o|SW|supervise, by its authorised person, the minor who goes on living with the parents, adopter or guardian|||Za vrijeme trajanja...zaštite.
+88.3|o|SW|care, by its authorised person, for the minor's schooling, employment, separation from a harmful environment, treatment and living conditions
+# čl. 89 Posebne obaveze uz mjere pojačanog nadzora
+89.1|p|C|order one or more special obligations with a measure of intensified supervision, not longer than the measure|needed for its more successful execution
+89.2|p|C|order the minor to apologise to the injured party, compensate damage within own means, attend school, train for an occupation, abstain from alcohol and drugs, visit a health institution or counselling centre, avoid persons with a harmful influence
+89.3|p|C|end or change the obligations later
+89.4|p|C|replace intensified supervision by another educational measure|the obligations of st. 2 are not met
+89.5|o|C|warn the minor of the consequences of st. 4 when ordering the obligations
+# čl. 90 Upućivanje u odgojnu ustanovu
+90.1|o|C|impose referral to an educational institution on a minor who needs constant supervision by professional educators
+90.2|d|LAW|a minor stays in the educational institution from six months to three years||duration_min_months=6; duration_max_years=3|U odgojnoj ustanovi...godine.
+90.2|x|C|set the length of the measure when imposing it; the court decides on it later under čl. 93 st. 2|||Pri izricanju ove mjere
+# čl. 91 Upućivanje u odgojno-popravni dom
+91.1|o|C|impose referral to a correctional home on a minor who needs stronger measures of re-education
+91.2|o|C|take into account in particular the gravity and nature of the offence and earlier educational measures or juvenile imprisonment
+91.3|d|LAW|a minor stays in the correctional home from one to five years||duration_min_years=1; duration_max_years=5|U odgojno-popravnom domu...godina.
+91.3|x|C|set the length of the measure when imposing it; the court decides on it later under čl. 93 st. 2|||Pri izricanju odgojne mjere
+# čl. 92 Upućivanje u drugu ustanovu za osposobljavanje
+92.1|p|C|refer a minor with impaired mental or physical development to another institution for training instead of an educational institution or correctional home
+92.2|d|LAW|the minor stays in the institution as long as needed for treatment or training|||Maloljetnik ostaje u...osposobljavanja
+92.2|o|C|examine again whether the stay is needed when the minor comes of age|||a kad maloljetnik...ustanovi.
+# čl. 93 Obustava izvršenja i izmjena odluke o odgojnim mjerama
+93.1|p|C|stop the execution of a measure of intensified supervision or an institutional measure, or replace it by another such measure|circumstances appear that did not exist or were not known at the time of the decision and would have influenced it
+93.2|p|C|stop the execution of the measure, or replace it by one that better serves the purpose, in view of the success of the upbringing|nothing else is laid down for the measure
+93.3.a|x|C|stop referral to an educational institution before six months; until then it may only be replaced by referral to a correctional home or another institution for training||duration_min_months=6
+93.3.b|x|C|stop referral to a correctional home before one year; until then it may only be replaced by referral to an educational institution or another institution for training||duration_min_years=1
+93.4|p|C|stop or replace those measures before the times of st. 3|exceptionally; special circumstances of the minor clearly show that their purpose is achieved
+# čl. 94 Ponovno odlučivanje o odgojnim mjerama
+94.1|o|C|decide again whether the measure needs to be executed: execute it, not execute it or replace it by another|more than one year has passed since the decision became final; execution has not started|deadline_years=1; deadline_from=finality of the decision
+94.2|x|C|execute referral to a disciplinary centre|more than six months have passed since the decision became final; execution has not started|deadline_months=6; deadline_from=finality of the decision
+# čl. 95 Kažnjavanje starijih maloljetnika
+95|p|C|punish only an older minor|the offence is punishable by prison of more than five years; an educational measure would not be justified because of the grave consequences and the degree of guilt|offence_prison_over_years=5
+# čl. 96 Kazna maloljetničkog zatvora
+96.1|o|C|set juvenile imprisonment from one to ten years, in full years or half years||prison_min_years=1; prison_max_years=10
+96.2|x|C|impose juvenile imprisonment longer than the prison laid down for the offence; the court is not bound by its lowest measure
+# čl. 97 Odmjeravanje kazne maloljetničkog zatvora
+97|o|C|take into account all mitigating and aggravating circumstances of čl. 48, in particular the minor's mental development and the time needed for re-education and training
+# čl. 98 Izricanje odgojnih mjera i kazne maloljetničkog zatvora za krivična djela u sticaju
+98.1|o|C|impose on a minor for joined offences only one educational measure or only juvenile imprisonment|for juvenile imprisonment: its legal conditions are met and the court finds it should be imposed
+98.2|o|C|proceed under st. 1 also where it finds after imposing a measure or punishment that the minor committed an offence before or after it
+# čl. 99 Zastarjelost izvršenja kazne maloljetničkog zatvora
+99.a|x|C|execute juvenile imprisonment after ten years from the finality of the judgment|juvenile imprisonment of more than five years was imposed|limitation_years=10; deadline_from=finality of the judgment
+99.b|x|C|execute juvenile imprisonment after five years from the finality of the judgment|juvenile imprisonment of more than three years was imposed|limitation_years=5; deadline_from=finality of the judgment
+99.c|x|C|execute juvenile imprisonment after three years from the finality of the judgment|juvenile imprisonment of up to three years was imposed|limitation_years=3; deadline_from=finality of the judgment
+# čl. 100 Izricanje krivičnopravnih sankcija punoljetnim osobama za krivična djela koja su učinile kao maloljetnici
+100.1|x|C|try an adult who has turned 21 for an offence committed as a younger minor||age_min=21
+100.2|x|C|try an adult under 21 for offences committed as a minor other than those punishable by prison of more than five years||age_under=21; offence_prison_over_years=5|Ako punoljetna osoba...godina.
+100.2|x|C|impose on such a person anything but a suitable institutional educational measure; the court takes into account all circumstances|||Takvoj osobi sud
+100.3|p|C|impose a suitable institutional educational measure or, under the conditions of čl. 96, juvenile imprisonment on an adult for an offence committed as an older minor|||Punoljetnoj osobi može...maloljetničkog zatvora.
+100.3|o|C|take into account all circumstances, in particular the gravity of the offence, the time passed, the perpetrator's conduct and the purpose of the sanctions|||Pri ocjeni hoće li
+100.4|p|C|impose prison or a suspended sentence instead of juvenile imprisonment on an adult who has turned 21 at the time of trial|exceptionally from st. 3|age_min=21
+100.4|d|LAW|prison imposed in this case has, for rehabilitation, deletion and legal consequences of the conviction, the same effect as juvenile imprisonment|||Kazna zatvora izrečena...zatvora.
+# čl. 101 Izricanje odgojnih mjera mlađim punoljetnim osobama
+101.1|p|C|impose a suitable institutional educational measure on a person who committed the offence as an adult and is under 21 at the time of trial|it can be expected to achieve the purpose of punishment in view of the person's personality and the circumstances|age_under=21
+101.2|p|C|impose on a younger adult with an educational measure all security measures of this Law except the ban on an occupation, activity or duty
+101.3|x|C|let the educational measure last after the perpetrator turns 23||age_min=23
+# čl. 102 Izricanje mjera sigurnosti maloljetniku
+102.1|p|C|impose on a minor with an educational measure or juvenile imprisonment the security measures of čl. 69 tač. a, b and d|under the conditions laid down by law
+102.2|x|C|impose compulsory treatment of addiction with a disciplinary measure
+102.3|p|C|impose referral to another institution for training instead of compulsory psychiatric treatment, and also forfeiture of objects|treatment can be secured in the institution and the purpose of the security measure achieved
+# čl. 103 Učinak kazne na odgojne mjere
+103.1|d|LAW|an educational measure ends when an older minor starts to serve juvenile imprisonment imposed during it
+103.2|d|LAW|an educational measure ends when an adult starts to serve juvenile imprisonment or prison of at least one year imposed during it||prison_min_years=1
+103.3|o|C|decide in the judgment whether the educational measure continues after the punishment or ends|prison of less than one year is imposed on an adult during the measure|prison_under_years=1
+# čl. 104 Učinak odgojnih mjera i kazne maloljetničkog zatvora
+104.1|d|LAW|educational measures and juvenile imprisonment have no legal consequences that ban acquiring rights (čl. 114 st. 2)
+104.2|o|PA|apply čl. 108 (work of convicted persons) to persons in a correctional home or in juvenile imprisonment
+# čl. 105 Evidencija o izrečenim odgojnim mjerama
+105.1|o|SW|keep the record of educational measures under the regulations of the social welfare authority in the Federation, Republika Srpska or Brčko District
+105.2|x|SW|give data on educational measures to anyone but the court, prosecutor's office, internal affairs bodies and social welfare bodies in connection with criminal proceedings against the persons on whom they were imposed
+# čl. 106 Izvršenje kazne zatvora i kazne dugotrajnog zatvora
+106.1|o|PA|execute prison in closed, semi-open or open institutions
+106.2|o|PA|execute long-term imprisonment in closed institutions
+# čl. 107 Granice izvršenja kazni
+107|o|PA|deprive the punished person of rights, or limit them, only in accordance with law and as far as strictly needed for the purpose of the punishment
+# čl. 108 Rad osuđenih osoba
+108.1|p|CP|work while serving prison|able to work; the person consents
+108.2|o|PA|enable a convicted person who asks for or accepts work to work
+108.3|o|PA|make the work useful, in line with modern ways of doing it at liberty and with the abilities of the convicted person
+# čl. 109 Izvršavanje kazne maloljetničkog zatvora
+109.1|o|PA|execute juvenile imprisonment of an older minor under 18 in special institutions for minors, of a younger adult (18 to under 23) in special institutions or departments without contact with older prisoners, and its rest after 23 in an institution for adults||age_min=18; age_under=23
+109.2|p|PA|execute the punishment of a younger adult in an institution for minors while needed to finish schooling or training|||Prema mlađoj punoljetnoj...stručnog osposobljavanja.
+109.2|x|PA|execute the punishment of a younger adult in an institution for minors|it would harm the minors there in any way||Međutim, prema mlađoj
+109.3|o|PA|choose the work of a convicted minor by abilities and inclinations and enable the education and training of a younger adult
+109.4|o|PA|arrange the working time of a convicted minor so as to allow schooling, training, physical education and leisure
+109.5|p|CM|be released on parole after one third of the punishment, not before one year in the institution||deadline_years_min=1|Osuđeni maloljetnik može...kazneno-popravnoj ustanovi.
+109.5|p|C|order intensified supervision by the social welfare body during parole|||Za vrijeme uvjetnog...socijalne zaštite.
+109.5|o|C|apply čl. 45 to the revocation of parole|||Za opoziv uvjetnog...ovog zakona.
+109.6|p|CM|keep contact with their family by letters and visits|except in extraordinary circumstances
+# čl. 110 Osnova oduzimanja imovinske koristi pribavljene krivičnim djelom
+110.1|x|ANY|keep a property gain, income, profit or other benefit obtained by a criminal offence
+110.2|o|C|confiscate the gain by the decision establishing the offence
+# čl. 110a Prošireno oduzimanje imovinske koristi pribavljene krivičnim djelom
+110a.1|p|C|confiscate also a gain for which the prosecutor gives enough evidence for a justified belief that it comes from such offences|proceedings for offences of chapters XVII, XVIII, XIX, XXI, XXI A and XXII; the perpetrator has not proved a lawful origin
+110a.2|p|ANY|ask in civil proceedings for the confiscation of a gain obtained by an offence (the text does not say who)|the legal conditions for confiscating it in criminal proceedings are not met
+# čl. 111 Način oduzimanja imovinske koristi pribavljene krivičnim djelom
+111.1|o|C|confiscate money, valuables and any other gain, or order payment of the corresponding amount if confiscation is not possible|||Od učinioca će...imovinskoj koristi.
+111.1|p|C|confiscate the gain from a person to whom it was transferred without payment or below its real value|the person knew or could have known that it was obtained by an offence||Imovinska korist pribavljena...krivičnim djelom.
+111.2|o|C|confiscate property with which the gain was merged, up to the assessed value of the gain
+111.3|o|C|apply the measures of this article to income or other benefits of the gain, of property into which it was converted or with which it was merged
+# čl. 112 Zaštita oštećenog
+112.1|o|C|order confiscation where the gain exceeds the awarded property claim of the injured party
+112.2|p|IP|ask to be satisfied from the confiscated value after being referred to civil proceedings|civil proceedings are started within six months from the finality of the referral; satisfaction is asked within three months from the finality of the decision on the claim|deadline_months=6; deadline_from=finality of the decision referring to civil proceedings
+112.3|p|IP|ask to be satisfied from the confiscated value without having filed a property claim in criminal proceedings|civil proceedings are started within three months from learning of the judgment and at latest two years from the finality of the confiscation; satisfaction is asked within three months from the finality of the decision on the claim|deadline_months=3; deadline_years=2
+# čl. 113 Nastupanje pravnih posljedica osude
+113.1|d|LAW|legal consequences of a conviction (pravne posljedice osude): convictions for certain offences may lead to the end or loss of certain rights or a ban on acquiring certain rights
+113.2|x|AUTH|let legal consequences of a conviction arise|a fine or a suspended sentence was imposed, or the punishment was remitted
+113.3|o|LEG|lay down legal consequences of a conviction only by law; they arise by force of the law that lays them down
+# čl. 114 Vrste pravnih posljedica osude
+114.1|d|LAW|legal consequences that end or take away rights: end of certain tasks or functions in bodies of authority, companies or other legal persons; end of employment, occupation or profession; withdrawal of licences, approvals or statuses; loss of decorations
+114.2|d|LAW|legal consequences that ban acquiring rights: ban on certain tasks or functions in bodies of authority, companies or other legal persons; on certain occupations, professions or promotion in service; on licences, approvals or statuses
+# čl. 115 Početak i trajanje pravnih posljedica osude
+115.1|d|LAW|legal consequences of a conviction arise on the day the judgment becomes final
+115.2|x|AUTH|apply a ban on acquiring rights for more than ten years from the day the punishment was served, remitted or time-barred|unless a law lays down a shorter time for a certain consequence|ban_max_years=10; deadline_from=punishment served, remitted or time-barred
+115.3|d|LAW|legal consequences of a conviction end when the conviction is deleted
+# čl. 116 Prestanak mjera sigurnosti i pravnih posljedica osude na osnovu sudske odluke
+116.1|p|C|end the ban on a profession, activity or duty after three years from its imposition||deadline_years_min=3; deadline_from=imposition of the measure
+116.2|p|C|end a legal consequence consisting in a ban on acquiring a right after three years||deadline_years_min=3; deadline_from=punishment served, time-barred or remitted
+116.3|o|C|take into account the conduct after the conviction, the readiness to compensate the damage and return the gain, and other circumstances
+116.4|d|LAW|the end of a legal consequence does not affect rights of third persons based on the conviction
+# čl. 117 Rehabilitacija
+117.1|p|CP|enjoy all rights laid down by constitution, law and other regulations and acquire all rights|after prison, long-term or juvenile imprisonment is served, remitted or time-barred; except rights limited by a security measure or a legal consequence of the conviction
+117.2|p|CP|enjoy and acquire rights under st. 1 also on parole|their rights are not limited by special rules on parole
+# čl. 118 Amnestija
+118.1|d|LAW|amnesty: release from prosecution or full or partial release from execution, a more lenient punishment, deletion of the conviction or the end of a legal consequence
+118.2|c|PSBIH|gives amnesty for the offences of this Law by law
+# čl. 119 Pomilovanje
+119.1|d|LAW|pardon: for persons named, full or partial release from execution, a more lenient punishment, deletion of the conviction, or the end or shortening of the ban on a profession, activity or function or of a legal consequence
+119.2|c|PBIH|pardons for offences under the criminal legislation of BiH by its decision on the basis of a special law
+# čl. 120 Učinak amnestije i pomilovanja na prava trećih osoba
+120|d|LAW|amnesty and pardon do not affect rights of third persons based on the conviction
+# čl. 121 Brisanje osude
+121.1.a|d|LAW|deletion by force of law of a conviction remitting the punishment: one year from the final judgment|no new offence in that time|deletion_years=1; deadline_from=finality of the judgment
+121.1.b|d|LAW|deletion by force of law of a suspended sentence: one year from the end of probation|no new offence in that time|deletion_years=1; deadline_from=end of the probation time
+121.1.c|d|LAW|deletion by force of law of a conviction to a fine or prison of up to one year: three years|no new offence in that time|deletion_years=3; deadline_from=execution, limitation or remission of the punishment
+121.1.d|d|LAW|deletion by force of law of a conviction to prison of more than one and up to three years: five years|no new offence in that time|deletion_years=5; deadline_from=execution, limitation or remission of the punishment
+121.1.e|d|LAW|deletion by force of law of a conviction to prison of more than three and up to five years: ten years|no new offence in that time|deletion_years=10; deadline_from=execution, limitation or remission of the punishment
+121.1.f|d|LAW|deletion by force of law of a conviction to prison of more than five and up to ten years: 15 years|no new offence in that time|deletion_years=15; deadline_from=execution, limitation or remission of the punishment
+121.2|p|C|order the deletion of a conviction to prison of more than ten years at the convicted person’s request|20 years passed since the punishment was served, time-barred or remitted; no new offence in that time|prison_over_years=10; deletion_years=20
+121.3|o|C|take into account the conduct after prison, the nature of the offence and other circumstances
+121.4|x|REC|delete a conviction to long-term imprisonment
+121.5|x|REC|delete a conviction while proceedings for a new offence last
+121.6|x|REC|delete a conviction while security measures are applied or the confiscation of the gain is not fully executed
+121.7|d|LAW|after deletion of the conviction the perpetrator is considered not convicted (neosuđivan)
+# čl. 121a Podaci iz kaznene evidencije
+121a.1|d|LAW|data of the criminal record are not public
+121a.2|p|citizen|ask for and receive data of the criminal record about themselves|needed to exercise rights or interests
+121a.3|o|REC|enter the replacement of a fine by community service or prison and of prison by community service or a fine
+# čl. 122 Odgovornost pravne osobe
+122.1|d|LAW|the chapter governs the liability of legal persons for offences committed in their name, for their account or benefit, except BiH, the Federation, Republika Srpska, Brčko District, cantons, cities, municipalities and local communities
+122.2|d|LAW|the chapter lays down the punishments and other sanctions for legal persons and the legal consequences of their conviction
+122.3|d|LAW|the application of certain sanctions to certain legal persons may be excluded or limited|under the conditions laid down by law
+122.4|o|C|conduct criminal proceedings against legal persons under the Law on Criminal Procedure of BiH
+# čl. 123 Primjena ovog zakona prema mjestu učinjenja krivičnog djela u vezi s odgovornošću pravnih osoba
+123.1|d|LAW|a domestic or foreign legal person is liable for offences committed on the territory of BiH
+123.2|d|LAW|a domestic or foreign legal person with its seat or activity in BiH is liable for an offence committed outside BiH|the offence is against BiH, its citizens or domestic legal persons
+123.3|d|LAW|a domestic legal person is liable for an offence committed outside BiH against a foreign state, foreign citizens or foreign legal persons|under the conditions of čl. 9
+# čl. 124 Osnovi odgovornosti pravne osobe
+124|d|LAW|grounds of liability of a legal person: the offence follows from a conclusion, order or approval of its managing or supervisory bodies; they influenced or enabled the perpetrator; it holds the unlawful gain or objects created by the offence; or they failed in the due supervision of employees
+# čl. 125 Granice odgovornosti pravne osobe za krivično djelo
+125.1|d|LAW|the legal person is liable also where the perpetrator is not guilty
+125.2|d|LAW|liability of the legal person does not exclude the guilt of natural or responsible persons
+125.3|p|C|hold a legal person liable for a negligent offence under čl. 124 tač. d, and punish it more leniently
+125.4|d|LAW|a legal person in which nobody but the perpetrator could direct or supervise the perpetrator is liable within the limits of the perpetrator’s liability
+# čl. 126 Odgovornost pri promjeni statusa pravne osobe
+126.1|x|C|impose a punishment on a legal person in bankruptcy; forfeiture of objects or confiscation of the gain is imposed instead
+126.2|o|C|impose the sanctions on the legal successor|the legal person ended before the final end of the proceedings and its liability was established; its managing or supervisory bodies knew of the offence before it ended
+126.3|o|C|impose on the legal successor forfeiture of objects or confiscation of the gain|its managing or supervisory bodies knew of the offence
+126.4|o|C|execute the sanction under st. 2 and 3|the legal person ended after the final end of the proceedings
+# čl. 127 Odgovornost pravne osobe za pokušaj
+127.1|d|LAW|a legal person is liable for an attempt|the law punishes the attempt of that offence
+127.2|o|C|punish the legal person for an attempt with the punishment for the completed offence, or more leniently
+127.3|p|C|remit the punishment of a legal person whose managing or supervisory bodies prevented the perpetrator from completing the offence
+# čl. 128 Produženo djelo i krivična odgovornost pravnih osoba
+128|d|LAW|a legal person with the same ground of liability for several similar offences connected in time is liable as for one offence
+# čl. 129 Saučesništvo pravnih osoba
+129.1|d|LAW|each of several legal persons taking part in an offence is liable under čl. 124
+129.2|d|LAW|each is liable as if it were the only liable legal person
+# čl. 130 Opći razlozi za ublažavanje kazne pravnoj osobi ili oslobađanje od kazne
+130.1|p|C|punish more leniently a legal person whose managing or supervisory body voluntarily reports the perpetrator after the offence
+130.2|p|C|remit the punishment of a legal person whose managing or supervisory body decides after the offence to return the unlawful gain, remove the harmful consequences or give data on the liability of other legal persons
+# čl. 131 Kazne za pravne osobe
+131|p|C|impose on legal persons a fine, confiscation of property or the end of the legal person
+# čl. 132 Novčana kazna za pravne osobe
+132.1|o|C|set the fine for a legal person from 5,000 to 5,000,000 KM||fine_min_km=5000; fine_max_km=5000000
+132.2|p|C|set the fine up to twice the damage or gain|the offence of the legal person caused damage or brought an unlawful gain
+132.3|o|C|carry out enforced collection without delay|the fine is not paid in time
+# čl. 133 Kazna oduzimanja imovine
+133.1|p|C|impose confiscation of property for offences punishable by five years of prison or more||prison_min_years=5
+133.2|p|C|confiscate at least half, a larger part or all of the property of the legal person
+133.3|p|CRED|be satisfied from the confiscated bankruptcy estate|bankruptcy follows from the confiscation of property
+# čl. 134 Kazna prestanka pravne osobe
+134.1|p|C|impose the end of the legal person|its activity was wholly or mainly used to commit offences
+134.2|p|C|impose confiscation of property along with the end of the legal person
+134.3|o|C|propose opening liquidation|the end of the legal person is imposed
+134.4|p|CRED|be paid from the property of a legal person sentenced to end
+# čl. 135 Odmjeravanje kazne pravnoj osobi
+135.1|o|C|take the economic power of the legal person into account, besides the general rules
+135.2|x|C|impose a fine above half of the property of the legal person|confiscation of property is imposed along with the fine
+# čl. 136 Izricanje uvjetne osude pravnoj osobi
+136.1|p|C|impose a suspended sentence on a legal person instead of a fine
+136.2|p|C|determine a suspended fine of up to 1,500,000 KM with a probation time of one to five years||fine_max_km=1500000; probation_min_years=1; probation_max_years=5
+# čl. 137 Mjere sigurnosti za pravne osobe
+137|p|C|impose on a legal person forfeiture of objects, publication of the judgment and a ban on a certain activity
+# čl. 138 Objava presude
+138.1|o|C|impose publication of the judgment where it would be useful for the public to know of the conviction, especially to remove a danger to life or health, secure traffic safety or protect social values
+138.2|c|C|decides in which media the judgment is published and whether with its reasons, so that all concerned are informed
+# čl. 139 Zabrana obavljanja određene djelatnosti
+139.1|p|C|ban a legal person from producing certain products or carrying on certain business
+139.2|o|C|impose the ban of st. 1|continuing the activity would be dangerous to life and health or harmful to the business of others or the economy, or the legal person was punished for the same or a similar offence in the two years before the offence|repeat_window_years=2
+139.3|p|C|impose the ban of st. 1 for six months to five years from the finality of the conviction||ban_min_months=6; ban_max_years=5; deadline_from=finality of the conviction
+# čl. 140 Oduzimanje imovinske koristi od pravne osobe
+140|o|C|confiscate the gain a legal person obtained by the offence
+# čl. 141 Pravne posljedice osude pravne osobe
+141.1|d|LAW|legal consequences of the conviction of a legal person: ban on work under a licence, authorisation or concession issued by bodies of a foreign state or by institutions of BiH
+141.2|d|LAW|legal consequences of the conviction of a legal person may arise also where a fine was imposed
+# čl. 142 Zastarjelost gonjenja i izvršenja krivičnopravnih sankcija izrečenih pravnim osobama
+142.1|o|C|apply čl. 14 to the limitation of prosecution of a legal person
+142.2|d|LAW|execution against a legal person is time-barred after three years for a fine and five years for confiscation of property and the end of the legal person||limitation_years_fine=3; limitation_years_property=5
+142.3|d|LAW|execution of publication of the judgment is time-barred after six months, of the ban on an activity after the time set for it||limitation_months=6
+# čl. 143 Zakoni koji propisuju krivična djela pravnih osoba
+143|d|LAW|legal persons may be liable for the offences of this Law and others laid down by a law of BiH
+# čl. 144 Kazne za krivična djela
+144.1|o|C|fine the legal person up to 850,000 KM or up to ten times the damage or gain|the offence is punishable by a fine or prison of up to three years|fine_max_km=850000; prison_max_years=3
+144.2|o|C|fine the legal person at least 2,500,000 KM or up to twenty times the damage or gain|the offence is punishable by prison of more than three years|fine_min_km=2500000; prison_over_years=3
+144.3|p|C|impose confiscation of property instead of a fine|the offence is punishable by five years of prison or more|prison_min_years=5
+144.4|p|C|impose the end of the legal person instead of a fine|offences of st. 1; under the conditions of čl. 134
+# čl. 145 Povreda ravnopravnosti čovjeka i građanina
+145.1|x|OFF|deny or restrict civil rights laid down by treaty, Constitution, law, other regulation or general act in BiH, or grant individuals unjustified privileges or advantages|on the ground of a difference in race, colour, national or ethnic origin, religion, political or other belief, sex, sexual orientation, language, education, social position or social origin (for privileges also another status)
+145.2|x|OFF|deny or restrict a citizen's use of their own language or script when exercising rights or addressing authorities, institutions, companies and other legal persons in BiH|contrary to the regulations on the equal use of the languages and scripts of the constituent peoples and others
+145.3|x|OFF|deny or restrict a citizen's right to free employment in the whole of Bosnia and Herzegovina under equal prescribed conditions
+# čl. 145a Izazivanje nacionalne, rasne i vjerske mržnje, razdora i netrpeljivosti
+145a.1|x|ANY|publicly provoke or inflame national, racial or religious hatred, discord or intolerance among the constituent peoples and others, and others living or staying in BiH
+145a.2|x|ANY|publicly incite to violence or hatred against a group or its member defined by race, colour, religion, origin or national or ethnic affiliation|the conduct is not the offence of st. 1
+145a.3|x|ANY|publicly approve, deny, grossly diminish or try to justify genocide, a crime against humanity or a war crime|it was established by a final judgment of the Nuremberg tribunal, the ICTY, the International Criminal Court or a court in BiH; directed against a group or its member defined by race, colour, religion, origin or national or ethnic affiliation; in a way that could incite to violence or hatred against them
+145a.4|x|ANY|commit the offence of st. 1 to 3 (incitement to hatred, denial of crimes) by making leaflets, pictures or other material available or distributing them to the public
+145a.5|x|ANY|commit the offence of st. 1 to 3 (incitement to hatred, denial of crimes) in an aggravated form|in a way that can disturb public order and peace, or that is threatening, abusive or insulting
+145a.6|x|ANY|give recognition, an award, a memorial, a memento or a privilege to, name a public object after or register a name after, or in any way glorify, a person convicted by a final judgment of genocide, a crime against humanity or a war crime
+145a.7|x|official, responsible person or employee in an institution of authority or a body financed from the public budget|commit the offence of st. 1 to 4 (incitement to hatred, denial of crimes)
+# čl. 145b Oštećenje ili rušenje vjerskih objekata
+145b|x|ANY|damage, make unusable or demolish a religious object
+# čl. 146 Sprečavanje povratka izbjeglica i raseljenih lica
+146.1|x|ANY|prevent refugees or displaced persons from returning home or using property they were deprived of in the hostilities since 1991|by force, serious threat or in another unlawful way; to a larger extent or with wider consequences
+146.2|x|ANY|take part in a group of people that commits the offence of st. 1 (preventing the return of refugees)
+146.3|x|ANY|organise or in any way lead a group of people that commits the offence of st. 1 (preventing the return of refugees)
+# čl. 147 Protupravno lišenje slobode
+147.1|x|OFF|unlawfully confine another, keep them confined or otherwise take away their freedom of movement
+147.2|x|OFF|commit unlawful deprivation of liberty in aggravated form|it lasted longer than thirty days, was done cruelly, gravely impaired the person's health or had other grave consequences|duration_over_days=30
+147.3|x|OFF|commit the offence of st. 1 (unlawful deprivation of liberty) with fatal outcome|the person deprived of liberty died because of it
+# čl. 147a Neovlašteno prisluškivanje i zvučno ili optičko snimanje
+147a.1|x|OFF|eavesdrop on or record by special devices a conversation or statement not meant for them, enable an uninvited person to learn of it, or eavesdrop on or record another's messages in a computer system|without permission
+147a.2|x|OFF|photograph, film or otherwise record another person in their premises, or pass on, show or otherwise make directly known such a recording to third persons|without the person's consent
+# čl. 148 Povreda prava na podnošenje žalbi i molbi
+148|x|OFF|prevent another from using the right to lodge an appeal, objection, petition, submission or complaint|by abuse of position or authority
+# čl. 149 Nedozvoljeno korištenje ličnih podataka
+149|x|OFF|collect, process or use a person's personal data contrary to the conditions of the law, or use them against the lawful purpose of their collection|without the person's consent
+# čl. 149a Nezakonito uskraćivanje identifikacionih dokumenata
+149a|x|ANY|unlawfully withhold another's identity or travel document|with the aim of restricting freedom of movement or exercising power over the person
+# čl. 150 Uskraćivanje biračkog prava
+150|x|person entrusted with a duty in elections|unlawfully not enter another in the electoral roll, delete them from it or otherwise deny them the right to vote|in elections for institutions of BiH; with the aim of preventing the exercise of the right to vote
+# čl. 151 Povreda slobode opredjeljenja birača
+151.1|x|ANY|influence a voter in BiH to vote for or against a list, a candidate, a recall or a referendum proposal, or not to vote at all|by force, serious threat, coercion, bribery, use of the voter's grave economic state or in another unlawful way; in elections for the institutions of BiH, a recall vote or a referendum
+151.2|x|member of an electoral board or other person entrusted with a duty in elections, voting or a referendum|commit the offence of st. 1 (breach of the voter's freedom of decision)|in the exercise of that duty
+# čl. 152 Prevara pri glasanju
+152|x|ANY|vote again, or vote instead of another under their name|in elections for the institutions of BiH, a recall vote for representatives in them or a referendum in BiH
+# čl. 153 Povreda tajnosti glasanja
+153.1|x|ANY|breach the secrecy of voting|in elections for institutions of BiH, a recall vote or a referendum in BiH
+153.2|x|ANY|demand that a citizen say for whom or how they voted, or whether for or against a recall|by force, serious threat or in another unlawful way
+153.3|x|member of an electoral board or other person entrusted with a duty in elections or voting|commit the offence of st. 1 (breach of the secrecy of voting)|in the exercise of that duty
+# čl. 154 Izborna prevara
+154|x|ANY|falsify the results of elections or voting for institutions of BiH by adding, removing or deleting votes or signatures, miscounting, untrue entries or otherwise, or publish as final results that do not match the vote
+# čl. 155 Uništenje izbornih isprava
+155|x|ANY|destroy, conceal, damage or take away a document of elections or a recall vote, or an object serving them|in elections for institutions of BiH, a recall vote or a referendum in BiH
+# čl. 155a Davanje lažnih izjava tokom postupka imenovanja
+155a.1|x|ANY|give a false written or oral statement in the appointment or confirmation procedure for Chair, minister or deputy minister of the Council of Ministers of BiH on information needed to establish whether the conditions are met|with the aim of deceiving the appointing body, the House of Representatives of the Parliamentary Assembly of BiH or its competent body; the information must be given under a law or other regulation; it conceals or changes facts material to the decision
+155a.2|x|ANY|commit the offence of st. 1 (false statement in an appointment procedure) and revoke the statement|revoked voluntarily before the final decision on confirmation
+155a.2|p|C|release from punishment|the offender voluntarily revokes the false statement before the final decision on confirmation
+# čl. 156 Napad na ustavni poredak
+156.1|x|ANY|try to change the constitutional order of BiH or overthrow its highest institutions|by force, threat of force or in another unlawful way
+156.2|o|C|impose the security measure banning performance of duty|for the offence of st. 1 (attack on the constitutional order)
+156.3|d|LAW|a conviction for the offence of st. 1 (attack on the constitutional order) has the legal consequences of items a to d|||...ima za pravnu posljedicu osude
+156.3.a|d|LAW|legal consequence of a conviction: the end of official duty and of employment|a conviction for the offence of st. 1
+156.3.b|d|LAW|legal consequence of a conviction: loss of decorations|a conviction for the offence of st. 1
+156.3.c|d|LAW|legal consequence of a conviction: a ban on performing official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+156.3.d|d|LAW|legal consequence of a conviction: a ban on acquiring official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+# čl. 157 Ugrožavanje teritorijalne cjeline
+157|x|ANY|try to secede a part of the territory of BiH or join it to another state|by force or threat of force
+# čl. 158 Sprečavanje borbe protiv neprijatelja
+158|x|CIT|prevent citizens of BiH or of its allies from fighting the enemy|in time of war or armed conflict
+# čl. 159 Služba u neprijateljskoj vojsci
+159.1|x|CIT|serve in an enemy army or other enemy armed formation, or fight in a war or armed conflict against BiH or its allies|in time of war or armed conflict
+159.2|x|ANY|recruit citizens of BiH for service in an enemy army or formation or for fighting against BiH or its allies
+# čl. 160 Pomaganje neprijatelju
+160.1|x|CIT|help the enemy carry out coercive measures against the population of BiH|in time of war
+160.2|x|CIT|cooperate politically or economically with the enemy in order to help it|in time of war
+# čl. 161 Podrivanje vojne i odbrambene moći
+161.1|x|ANY|destroy, make unusable or let pass into enemy hands defence installations, objects, positions, armament or other military means, surrender troops to the enemy, or hinder or endanger military or defence measures|with the aim of reducing the defence power of BiH
+161.2|x|ANY|procure means for the offence of st. 1 (undermining military and defence power)
+# čl. 162 Oružana pobuna
+162.1|x|ANY|take part in an armed rebellion against the constitutional order of BiH or its highest institutions
+162.2|x|ANY|organise or in any way lead the offence of st. 1 (armed rebellion)
+162.3|x|ANY|procure means for the offence of st. 1 (armed rebellion)
+# čl. 162a Protuzakonito formiranje vojnih snaga
+162a.1|x|ANY|organise, train, equip or mobilise a military force on the territory of BiH|contrary to the Law on Defence of BiH or the Law on Service in the Armed Forces of BiH
+162a.2|x|ANY|lead in any way the offence of st. 1 (unlawful forming of military forces)
+162a.3|x|ANY|join in any way a military force organised, trained, equipped or mobilised contrary to the Law on Defence of BiH or the Law on Service in the Armed Forces of BiH
+162a.4|x|ANY|procure means for the offence of st. 1 (unlawful forming of military forces)
+# čl. 162b (Protuzakonito formiranje i pridruživanje stranim paravojnim ili parapolicijskim formacijama)
+162b.1|x|ANY|organise, lead, train, equip or mobilise individuals or groups to join a foreign military, paramilitary or parapolice formation acting outside BiH|contrary to the Law on Defence of BiH or the Law on Service in the Armed Forces of BiH
+162b.2|x|ANY|join in any way a foreign military, paramilitary or parapolice formation trained, equipped or mobilised in the sense of st. 1
+162b.3|x|ANY|procure or prepare means, remove obstacles, make a plan, agree with or recruit others, or otherwise create the conditions for directly committing the offence of this article (joining foreign formations)
+162b.4|x|ANY|publicly, by media, distribute or otherwise address a message to the public that aims to incite another to the offence of this article (joining foreign formations)
+162b.5|o|C|impose prison of six months to three years on the perpetrator of the offence of st. 1|the perpetrator prevented the offence by revealing the group or revealed it before the offence|@
+162b.5|p|C|release from punishment the perpetrator of the offence of st. 1|the perpetrator prevented the offence by revealing the group or revealed it before the offence
+162b.6|x|C|apply this article to persons who lawfully acquired the citizenship of a foreign country recognised by BiH in whose army or military formation they serve, or who serve formations formed by law under the control of governments recognised internationally by the United Nations
+# čl. 163 Špijunaža
+163.1|x|ANY|communicate, hand over or make accessible secret data to a foreign state, a foreign organisation or a person serving them
+163.2|x|ANY|create or lead an intelligence service in BiH for a foreign state or organisation|to the detriment of BiH
+163.3|x|ANY|join a foreign intelligence service, collect data for it or otherwise help its work
+163.4|x|ANY|obtain secret data|with the aim of communicating or handing them over to a foreign state, a foreign organisation or a person serving them
+163.5|x|ANY|procure means for the offence of st. 1 and 2 (espionage)
+# čl. 164 Odavanje tajnih podataka
+164.1|x|OFFM|communicate, hand over or otherwise make a secret datum accessible to another, or obtain one with the aim of communicating or handing it over to an unauthorised person|authorised to classify data or to access secret data; without authorisation
+164.2|x|ANY|unlawfully obtain a secret datum to use it without authorisation; make one accessible to another without permission; or make accessible to another, or mediate in it, facts or means containing information known to be secret and possessed unlawfully
+164.3|x|ANY|commit the offence of st. 1 or 2 (disclosure of secret data) in the aggravated forms of items a to c||@|Kaznom zatvora od...ovog člana:
+164.3.a|x|ANY|commit the offence of st. 1 or 2 (disclosure of secret data) for gain
+164.3.b|x|ANY|commit the offence of st. 1 or 2 (disclosure of secret data) as to data marked under the law "strogo povjerljivo", "tajno", "državna tajna" or "vrlo tajno"
+164.3.c|x|ANY|commit the offence of st. 1 or 2 (disclosure of secret data) to communicate, hand over, make accessible or use the secret datum outside BiH
+164.4.a|x|AUS|commit the offence of st. 1 (disclosure of secret data)
+164.4.b|x|AUS|commit the offence of st. 3 (aggravated disclosure of secret data)
+164.5|x|ANY|commit the offence of st. 1, 2 or 3 (disclosure of secret data) in an aggravated form|during a state of war, direct danger of war or state of emergency, or when an order to engage and use the Armed Forces of BiH was given
+164.6.a|x|ANY|commit the offence of st. 1 (disclosure of secret data) by negligence
+164.6.b|x|ANY|commit the offence of st. 4 (disclosure of secret data by an authorised person) by negligence
+164.7|x|ANY|commit the offence of st. 6 (negligent disclosure of secret data) as to data marked under the law "strogo povjerljivo", "tajno", "državna tajna" or "vrlo tajno"
+164.8|o|C|apply st. 1, 3, 4, 5, 6 and 7 also to a person who discloses secret data without authorisation after the end of the duty as official, responsible or military person or as person authorised to classify or access secret data
+164.9|d|LAW|there is no offence of disclosure of secret data where data with content contrary to the constitutional order of BiH are published|with the aim of revealing to the public irregularities in the organisation, work or running of the service, or facts that breach the constitutional order or a treaty; the publication has no serious harmful consequences for BiH
+# čl. 165 Upućivanje i prebacivanje oružanih grupa ljudi, oružja i municije na teritoriju Bosne i Hercegovine
+165|x|ANY|send or transfer armed groups, terrorists, spies, saboteurs, weapons, explosives, poisons, equipment, ammunition or other material on the territory of BiH|in order to commit offences of chapter XVI
+# čl. 166 Unošenje opasnih materija u Bosnu i Hercegovinu
+166.1|x|ANY|bring radioactive or other dangerous substances or waste harmful to human life or health into BiH|contrary to regulations
+166.2|x|ANY|enable, contrary to regulations, radioactive or other dangerous substances or waste harmful to human life or health to be brought into BiH|by abuse of one's position or authority
+# čl. 167 Ubistvo predstavnika najviših institucija Bosne i Hercegovine
+167|x|ANY|kill an official of the institutions of BiH in the exercise of the service, or a member of the Presidency, the Chair of the Council of Ministers, a president of a house of the Parliamentary Assembly, the President of the Constitutional Court or of the Court of BiH or the Chief Prosecutor of BiH when not on duty|with intent to endanger the constitutional order or security of BiH
+# čl. 168 Otmica predstavnika najviših institucija Bosne i Hercegovine
+168.1|x|ANY|unlawfully confine an official of the institutions of BiH in the exercise of the service, or otherwise take away or restrict their freedom of movement|with intent to endanger the constitutional order or security of BiH; with the aim of forcing them or another to do, not do or suffer something
+168.2|x|ANY|unlawfully confine, or otherwise take away or restrict the freedom of movement of, a member of the Presidency, the Chair of the Council of Ministers, a president of a house of the Parliamentary Assembly, the President of the Constitutional Court or of the Court of BiH or the Chief Prosecutor of BiH|with intent to endanger the constitutional order or security of BiH
+# čl. 169 Kažnjavanje za najteže oblike krivičnih djela
+169.1|x|ANY|commit an offence of čl. 156, 157, 161, 162 or 163 in its gravest form|it caused the death of one or more persons, endangered human life, or was accompanied by grave violence and great destruction
+169.2|x|ANY|kill one or more persons with intent when committing an offence of st. 1 (čl. 156, 157, 161, 162 or 163)
+# čl. 170 Osnivanje udruženja ili nabavljanje sredstava za učinjenje krivičnih djela iz ove glave ovog zakona
+170|x|ANY|found an association in order to commit offences of chapter XVI, or procure means for committing them
+# čl. 171 Genocid
+171|x|ANY|order or commit genocide: an act of items a to e|with the aim of exterminating wholly or partly a national, ethnic, racial or religious group||Ko u cilju da...djela:
+171.a|x|ANY|commit genocide by killing members of the group
+171.b|x|ANY|commit genocide by causing grievous bodily or mental injury to members of the group
+171.c|x|ANY|commit genocide by deliberately imposing on the group conditions of life that could lead to its complete or partial extermination
+171.d|x|ANY|commit genocide by measures aimed at preventing births within the group
+171.e|x|ANY|commit genocide by forcibly moving children of the group to another group
+# čl. 172 Zločini protiv čovječnosti
+172.1|x|ANY|commit a crime against humanity: an act of items a to k|as part of a widespread or systematic attack directed against any civilian population; knowing of the attack||Ko, kao dio...djela:
+172.1.a|x|ANY|commit a crime against humanity by depriving another of life (murder)
+172.1.b|x|ANY|commit a crime against humanity by extermination
+172.1.c|x|ANY|commit a crime against humanity by enslavement
+172.1.d|x|ANY|commit a crime against humanity by deportation or forcible transfer of population
+172.1.e|x|ANY|commit a crime against humanity by imprisonment or other severe deprivation of physical liberty contrary to fundamental rules of international law
+172.1.f|x|ANY|commit a crime against humanity by torture
+172.1.g|x|ANY|commit a crime against humanity by coercing another to sexual intercourse or an equal sexual act (rape), sexual slavery, enforced prostitution, pregnancy or sterilisation or another form of grave sexual violence
+172.1.h|x|ANY|commit a crime against humanity by persecution of a group or collective on political, racial, national, ethnic, cultural, religious, sex or other grounds impermissible under international law|in connection with an offence of this paragraph, of this Law or within the jurisdiction of the Court of BiH
+172.1.i|x|ANY|commit a crime against humanity by enforced disappearance of persons
+172.1.j|x|ANY|commit a crime against humanity by apartheid
+172.1.k|x|ANY|commit a crime against humanity by other inhumane acts of a similar nature|with intent to cause great suffering, serious physical or mental injury or impairment of health
+172.2.a|d|LAW|attack directed against any civilian population: conduct with multiple commission of acts of st. 1 against any civilian population on the basis or in furtherance of a policy of a state or organisation to commit such an attack
+172.2.b|d|LAW|extermination includes intentionally imposing conditions of life, especially denying access to food and medicine, that may lead to the destruction of a part of the population
+172.2.c|d|LAW|enslavement: exercising over a person any or all powers attached to the right of ownership, also in trafficking in persons, especially women and children
+172.2.d|d|LAW|deportation or forcible transfer: forced removal of persons from the territory where they are lawfully present by expulsion or other coercion without grounds permitted by international law
+172.2.e|d|LAW|torture: intentionally causing severe bodily or mental pain or suffering to a person held or controlled by the perpetrator, except pain resulting only from lawful sanctions
+172.2.f|d|LAW|enforced pregnancy: unlawful confinement of a woman forcibly made pregnant, with intent to affect the ethnic composition of a population or commit other grave breaches of international law
+172.2.g|d|LAW|persecution: intentional and severe deprivation of fundamental rights contrary to international law because of membership of a group or community
+172.2.h|d|LAW|enforced disappearance: arrest, detention or abduction by, or with the permission, support or consent of, a state or political organisation, with refusal to admit it or give information on the fate or whereabouts, with intent to remove the persons from the protection of the law for a longer time
+172.2.i|d|LAW|apartheid: inhumane acts similar to those of st. 1 in an institutionalised regime of systematic oppression and domination by one racial group over another, with intent to maintain that regime
+# čl. 173 Ratni zločin protiv civilnog stanovništva
+173.1|x|ANY|order or commit a war crime against civilians: an act of items a to f|in breach of international law; in time of war, armed conflict or occupation||Ko kršeći pravila...djela:
+173.1.a|x|ANY|commit a war crime against civilians by an attack on the civilian population, a settlement, individual civilians or persons unable to fight|it resulted in death, grievous bodily injury or grave impairment of health
+173.1.b|x|ANY|commit a war crime against civilians by an indiscriminate attack that injures the civilian population
+173.1.c|x|ANY|commit a war crime against civilians by killings, torture, inhuman treatment, biological, medical or other scientific experiments, taking tissue or organs for transplantation, or causing great suffering or injury to bodily integrity or health
+173.1.d|x|ANY|commit a war crime against civilians by displacement, transfer, forced denationalisation or conversion to another religion
+173.1.e|x|ANY|commit a war crime against civilians by rape, enforced prostitution, intimidation and terror, hostage-taking, collective punishment, unlawful taking to concentration camps and other unlawful confinement, denial of a fair and impartial trial, or forcing service in enemy armed forces, intelligence or administration
+173.1.f|x|ANY|commit a war crime against civilians by forced labour, starvation, confiscation, plunder, unlawful large-scale destruction or appropriation of property not justified by military needs, unlawful and disproportionate contributions and requisitions, or devaluing the domestic currency or unlawfully issuing money
+173.2|x|ANY|order or commit a war crime against protected objects: an act of items a to c|in breach of international law; in time of war, armed conflict or occupation||Kaznom iz stava...djela:
+173.2.a|x|ANY|commit a war crime by an attack on objects specially protected by international law or on dangerous objects such as dams, dykes and nuclear power plants
+173.2.b|x|ANY|commit a war crime by an indiscriminate attack on civilian objects specially protected by international law, undefended places and demilitarised zones
+173.2.c|x|ANY|commit a war crime by long-lasting large-scale damage to the natural environment that may harm the health or survival of the population
+173.3|x|ANY|order or carry out, as occupier, the transfer of parts of one's own civilian population to occupied territory|in breach of international law; in time of war, armed conflict or occupation
+# čl. 174 Ratni zločin protiv ranjenika i bolesnika
+174|x|ANY|order or commit a war crime against the wounded, sick, shipwrecked, medical or religious personnel: an act of items a to c|in breach of international law; in time of war or armed conflict||Ko kršeći pravila...djela:
+174.a|x|ANY|commit a war crime against the wounded and sick by murder, torture, inhuman treatment, biological, medical or other scientific experiments, or taking tissue or organs for transplantation
+174.b|x|ANY|commit a war crime against the wounded and sick by causing great suffering, bodily injury or injury to health
+174.c|x|ANY|commit a war crime against the wounded and sick by unlawful, large-scale destruction or appropriation of material, medical transport and stocks of medical institutions or units not justified by military needs
+# čl. 175 Ratni zločin protiv ratnih zarobljenika
+175|x|ANY|order or commit a war crime against prisoners of war: an act of items a to c|in breach of international law||Ko kršeći pravila...djela:
+175.a|x|ANY|commit a war crime against prisoners of war by murder, torture, inhuman treatment, biological, medical or other scientific experiments, or taking tissue or organs for transplantation
+175.b|x|ANY|commit a war crime against prisoners of war by causing great suffering, bodily injury or injury to health
+175.c|x|ANY|commit a war crime against prisoners of war by forcing service in enemy armed forces or denying a fair and impartial trial
+# čl. 176 Organiziranje grupe ljudi i podstrekavanje na učinjenje krivičnih djela genocida, zločina protiv čovječnosti i ratnih zločina
+176.1|x|ANY|organise a group of people in order to commit the offences of čl. 171 to 175 (genocide, crimes against humanity, war crimes)
+176.2|x|ANY|become a member of the group of st. 1 (group for genocide, crimes against humanity or war crimes)
+176.3|o|C|impose a fine or prison of up to three years on a member of the group of st. 1|the member reveals the group before committing an offence in it or for it|@
+176.3|p|C|release from punishment a member of the group of st. 1|the member reveals the group before committing an offence in it or for it
+176.4|x|ANY|call for or instigate the offences of čl. 171 to 175 (genocide, crimes against humanity, war crimes)
+# čl. 177 Protupravno ubijanje i ranjavanje neprijatelja
+177.1|x|ANY|kill or wound an enemy who laid down arms, surrendered unconditionally or has no means of defence|in breach of international law; in time of war or armed conflict
+177.2|x|ANY|commit the killing of st. 1 (unlawful killing of an enemy) in an aggravated form|done cruelly or perfidiously, for gain or other base motives, or several persons were killed
+177.3|x|ANY|order that there be no survivors of the enemy army in battle, or fight the enemy on that basis|in breach of international law; in time of war or armed conflict
+# čl. 178 Protupravno oduzimanje stvari od ubijenih i ranjenih na ratištu
+178.1|x|ANY|order or carry out the unlawful taking of things from the killed or wounded on the battlefield
+178.2|x|ANY|commit the offence of st. 1 (taking things from the killed and wounded) in an aggravated form|done cruelly
+# čl. 179 Povrede zakona ili običaja rata
+179.1|x|ANY|order a breach of the laws or customs of war, or breach them|in time of war or armed conflict
+179.2|d|LAW|breaches of the laws or customs of war in st. 1 include poison weapons or other means causing unnecessary suffering; ruthless destruction of towns or villages or devastation not justified by military needs; attack on undefended places; seizure, destruction or damage of religious, charitable, educational, scientific and artistic institutions and works; plunder of public or private property
+# čl. 180 Individualna i komandna odgovornost
+180.1|d|LAW|a person who plans, orders, commits, instigates or helps in planning, preparing or committing the offences of čl. 171 to 175 and 177 to 179 is guilty of that offence|||Osoba koja planira...krivično djelo.
+180.1|d|LAW|the official position of a person, also of a head of state or government, neither frees from guilt nor mitigates the punishment|||Službeni položaj bilo
+180.2|d|LAW|a superior is not freed from guilt by the fact that a subordinate committed an offence of čl. 171 to 175 or 177 to 179|the superior knew or could have known that the subordinate was about to commit it or had committed it, and failed to take necessary and reasonable measures to prevent it or have the perpetrator punished
+180.3|d|LAW|acting on the order of a government or superior does not free a person from guilt|||Činjenica da je...krivice
+180.3|p|C|mitigate the punishment of a person who acted on the order of a government or superior|the court finds that the interests of justice require it||ali može utjecati
+# čl. 181 Povreda parlamentara
+181|x|ANY|insult, ill-treat or detain a parlementaire or their escort, prevent their return or otherwise breach their inviolability|in breach of international law; in time of war or armed conflict
+# čl. 182 Neopravdano odgađanje povratka ratnih zarobljenika
+182|x|ANY|order or carry out an unjustified delay of the return of prisoners of war or civilians|in breach of international law; after the end of a war or armed conflict
+# čl. 183 Uništavanje kulturnih, historijskih i religijskih spomenika
+183.1|x|ANY|destroy cultural, historical or religious monuments, buildings or institutions serving science, art, education, humanitarian or religious purposes|in breach of international law; in time of war or armed conflict
+183.2|x|ANY|commit the offence of st. 1 (destroying monuments) in an aggravated form|a clearly recognisable object under special protection of international law as cultural and spiritual heritage was destroyed
+# čl. 184 Zloupotreba međunarodnih znakova
+184.1|x|ANY|abuse or wear without authorisation the flag or emblem of the United Nations, the Red Cross or corresponding signs, or other recognised international signs marking objects for protection from military action
+184.2|x|ANY|commit the offence of st. 1 (abuse of international signs) in an aggravated form|during a state of war or direct danger of war
+# čl. 185 Zasnivanje ropskog odnosa i prijevoz osoba u ropskom odnosu
+185.1|x|ANY|put or keep another in slavery or a similar relation, buy, sell or hand over such a person, mediate in it, or instigate another to sell their freedom or that of a person they support or care for|in breach of international law
+185.2|x|ANY|buy, sell, hand over or mediate in buying, selling or handing over persons under 18|in breach of international law; for adoption, removal of body parts, exploitation by labour or other unlawful purposes|@; age_under=18
+185.3|x|ANY|transport persons in slavery or a similar relation|in breach of international law
+# čl. 186 Međunarodna trgovina ljudima
+186.1|x|ANY|recruit, transport, hand over, hide or receive a person for the purpose of exploiting them in a state where they have no residence or of which they are not a citizen (international trafficking in persons)|by force or threat of it or other coercion, abduction, fraud or deceit, abuse of power, influence or a position of helplessness, or payments or benefits to win over a person who controls another
+186.2|x|ANY|recruit, induce, transport, hand over, hide or receive a person under 18 for exploitation by prostitution or other sexual exploitation, forced labour or services, slavery or a similar relation, servitude, removal of body parts or other exploitation in a state where they have no residence or of which they are not a citizen||@; age_under=18
+186.3|x|OFO|commit the offence of st. 1 or 2 (international trafficking in persons)|in the exercise of official duty
+186.4|x|ANY|forge, obtain or issue a travel or identity document, or use, keep, take away, alter, damage or destroy another's|for the purpose of enabling international trafficking in persons
+186.5|x|ANY|use the services of a victim of international trafficking in persons
+186.6|x|ANY|commit the offence of st. 1 or 2 (international trafficking in persons) with grave outcome|it caused graver impairment of health, grievous bodily injury or death of the victims
+186.7|d|LAW|exploitation in st. 1: prostitution of another or other sexual exploitation, forced labour or services, slavery or a similar relation, servitude, removal of body parts or other exploitation
+186.8|o|C|confiscate the objects, means of transport and premises used for the offence of international trafficking in persons
+186.9|d|LAW|it is of no influence on the offence of international trafficking in persons whether the victim consented to the exploitation
+186.10|x|P|conduct criminal proceedings against a victim of international trafficking in persons forced by the perpetrator to take part in another offence|the victim's conduct was a direct consequence of the status of victim
+# čl. 186a Organizirana međunarodna trgovina ljudima
+186a.1|x|ANY|organise or lead a group or other association that by joint action commits the offence of čl. 186 (international trafficking in persons)
+186a.2|x|ANY|commit an offence within the group or association of st. 1 or otherwise help it (organised international trafficking in persons)
+186a.3|o|C|apply čl. 250 st. 4 and 5 (organised crime) to a member of the group or association of st. 1
+# čl. 187 Međunarodno navođenje na prostituciju
+187.1|x|ANY|induce, incite or lure another to provide sexual services, otherwise enable their handing over for it, or take part in organising or running sexual services, in a state where the person has no residence or of which they are not a citizen|for profit or other benefit
+187.2|d|LAW|it is of no influence on the offence (international inducement to prostitution) that the person was already engaged in prostitution
+# čl. 188 Nezakonito uskraćivanje identifikacijskih dokumenata
+# čl. 189 Krijumčarenje ljudi
+189.1|x|ANY|take one or more migrants or other persons across the state border without permission or enable it, or make, procure or possess false travel or identity documents for that purpose|with the aim of obtaining a benefit for oneself or another
+189.2|x|ANY|recruit, transport, hide, protect or otherwise enable the stay in BiH of smuggled persons
+189.3|x|ANY|commit the offence of st. 1 or 2 (smuggling of persons) in an aggravated form|in an organised group or group for organised crime, by abuse of official position, in a way that endangers the life, health or safety of the smuggled persons, or treating them exploitatively, inhumanely or degradingly
+189.4|x|ANY|commit the offence of st. 1 or 2 (smuggling of persons) against a person under 18||@; age_under=18
+189.5|x|ANY|commit the offence of st. 1 or 2 (smuggling of persons) with fatal outcome|one or more smuggled persons died because of it
+189.6|o|C|confiscate the objects or means of transport used for the offence (smuggling of persons)
+# čl. 189a Organiziranje grupe ili udruženja za izvršenje krivičnog djela ‘krijumčarenje migranata’
+189a.1|x|ANY|organise a group or other association to commit the offence of čl. 189 (smuggling of persons)
+189a.2|x|ANY|become a member of the group or association of st. 1 or otherwise help it
+189a.3|o|C|apply čl. 250 (organised crime) to the organiser or leader and the members of the group that committed the offences of st. 1
+# čl. 190 Mučenje i drugi oblici surovog i nečovječnog postupanja
+190.1|x|OFSX|cause another physical or mental pain or severe suffering (torture)|to obtain information or a confession, to punish for an offence committed or suspected, or to intimidate or coerce for any reason based on discrimination
+190.2|x|OFSX|order or instigate the offence of st. 1 (torture), consent to it expressly, or know of it and consent tacitly
+# čl. 190a Prisilni nestanak
+190a.1|x|OFSX|confine another or otherwise take away their freedom of movement and refuse to admit it, or hide information on the person's fate or whereabouts, putting them outside the protection of the law (enforced disappearance)
+190a.2|x|OFS|order or instigate the offence of st. 1 (enforced disappearance), consent to it expressly, or know of it and consent tacitly
+190a.3|x|superior (pretpostavljeni)|fail to take all necessary and reasonable measures to prevent the offence of st. 1 (enforced disappearance) or refer it to the state authorities for investigation and prosecution|knew, or consciously disregarded information, that a subordinate committed it or was about to; was responsible for and controlled the acts concerned
+190a.4|d|LAW|acting on the order of a government or superior does not free a person from guilt for enforced disappearance; it may influence mitigation if the court finds that the interests of justice require it|||Činjenica da je...zahtijevaju.
+190a.4|x|C|punish a person who refuses to carry out such an order|||Lice koje odbije
+# čl. 191 Uzimanje talaca
+191.1|x|ANY|confine another or otherwise take away or restrict their freedom of movement, or hold them and threaten to kill, injure or go on holding them as a hostage|with the aim of forcing BiH, another state or an international intergovernmental organisation to do or not do something as a condition of release
+191.2|x|ANY|commit the offence of st. 1 (taking hostages) with fatal outcome|the abducted person died because of it
+191.3|x|ANY|kill the abducted person with intent when committing the offence of st. 1 (taking hostages)
+# čl. 192 Ugrožavanje osoba pod međunarodnopravnom zaštitom
+192.1|x|ANY|confine a person under international legal protection or restrict their freedom of movement to force them or another to do or not do something, use other violence against their person or freedom, or attack their official premises, private accommodation or means of transport|for the attack: it could endanger the person or their freedom
+192.2|x|ANY|commit the offence of st. 1 (endangering persons under international protection) with fatal outcome|one or more persons died because of it
+192.3|x|ANY|kill a person with intent when committing the offence of st. 1 (endangering persons under international protection)
+192.4|x|ANY|endanger the safety of a person of st. 1 by a serious threat to attack them, their official premises, private dwelling or means of transport
+# čl. 193 Neovlašteni promet oružjem i vojnom opremom te proizvodima dvojne upotrebe
+193.1|x|ANY|import, export, transport or mediate in trade in weapons or military equipment without a licence or contrary to international law, give false data or omit facts in the licensing procedure, or fail to register a contract on weapons or military equipment|the licence and the registration are laid down by a law of BiH
+193.2|x|ANY|commit the offence of st. 1 (unauthorised trade in weapons) as to products, software or technology that can be used for military purposes
+193.3|x|ANY|organise a group of people in order to commit the offence of st. 1 (unauthorised trade in weapons)
+193.4|x|ANY|commit the offence of st. 1 (unauthorised trade in weapons) by negligence (the text cites 'člana 1. ovog zakona')||||čl. 193 st. 1
+193.5|x|ANY|commit the offence of st. 2 (unauthorised trade in dual-use products) by negligence
+193.6|o|C|confiscate the weapons, military equipment and dual-use products and the means for their transport or distribution
+# čl. 193a Nedozvoljeno oružje i druga sredstva borbe
+193a.1|x|ANY|make, improve, produce, procure, stockpile, offer, buy, mediate in, transfer, possess or transport chemical or biological weapons or other means of combat forbidden by international law|contrary to the regulations of BiH or international law
+193a.2|x|ANY|use chemical or biological weapons or means of combat forbidden by international law
+193a.3|x|ANY|use riot control agents as a method of warfare
+193a.4|x|ANY|order the use of, or use, chemical or biological weapons or means or methods of combat forbidden by international law|in time of war or armed conflict
+193a.5|x|ANY|commit the offence of st. 1, 2 or 3 (forbidden weapons) with grave outcome|one or more persons died, or grave consequences for human or animal health or the environment occurred
+193a.6|x|ANY|prepare militarily the use of the weapons, means or methods of st. 2
+193a.7|o|C|confiscate the chemical or biological weapons, other forbidden means of combat and riot control agents and the means for their transport or distribution
+# čl. 193b Neovlašteni promet hemikalijama
+193b.1|x|ANY|import, export, transport or mediate in the sale of or trade in chemicals without a licence, or give untrue data in the licensing procedure|the licence is laid down by the Law on Implementation of the Chemical Weapons Convention
+193b.2|x|ANY|organise a group of people in order to commit the offence of st. 1 (unauthorised trade in chemicals)
+193b.3|x|ANY|commit the offence of st. 1 (unauthorised trade in chemicals) by negligence
+193b.4|o|C|confiscate the chemicals of this article
+# čl. 193c Aktivnosti protivne režimima propisanim Zakonom o implementaciji Konvencije o zabrani razvijanja, proizvodnje, gomilanja i korištenja hemijskog oružja i o njegovom uništavanju
+193c.1|x|ANY|act contrary to the regimes for activities with chemicals of List 1 and List 2 of the Law on Implementation of the Chemical Weapons Convention
+193c.2|x|ANY|act contrary to the regimes for activities with chemicals of List 3 of the Law on Implementation of the Chemical Weapons Convention
+193c.3|x|ANY|store chemicals without the licence laid down by the Law on Implementation of the Chemical Weapons Convention
+193c.4|o|C|confiscate the chemicals of st. 3
+# čl. 194 Neovlašteno pribavljanje i raspolaganje nuklearnim materijalom
+194.1|x|ANY|obtain, receive, hand over, enable another to possess, possess, use, transfer, process, dispose of, store or spread nuclear or other radioactive material or a device|without authorisation
+194.2|x|ANY|obtain nuclear or other radioactive material or a device by theft, fraud, force, threat or other intimidation
+194.3|x|ANY|commit the offence of st. 1 or 2 (nuclear material) causing danger|danger to human life or health, or of large extent to property or the environment
+194.4|x|ANY|commit the offence of st. 1, 2 or 3 (nuclear material) with grave outcome|one or more persons died, or damage of large extent to property or the environment occurred
+194.5|x|ANY|commit the offence of st. 1 or 3 (nuclear material) by negligence
+194.6|x|ANY|commit the offence of st. 4 (nuclear material with grave outcome) by negligence
+194.7|x|ANY|threaten to use nuclear material to endanger human life or property of large extent|with the aim of forcing a state, an international organisation or a natural or legal person to do or not do something
+194.8|o|C|confiscate the nuclear or other radioactive material or device and the means for their transport
+# čl. 194a Ugrožavanje nuklearnog objekta
+194a.1|x|ANY|interfere with the operation of a nuclear facility, or use or damage one in a way that causes danger of the release of nuclear or other radioactive material
+194a.2|x|ANY|commit the offence of st. 1 (endangering a nuclear facility) causing danger|danger to human life or health, or of large extent to property or the environment
+194a.3|x|ANY|commit the offence of st. 1 or 2 (endangering a nuclear facility) by negligence
+194a.4|x|ANY|commit the offence of st. 1 or 2 (endangering a nuclear facility) with grave outcome|one or more persons died, or damage of large extent to property or the environment occurred
+194a.5|x|ANY|commit the offence of st. 4 (endangering a nuclear facility with grave outcome) by negligence
+194a.6|x|ANY|threaten to commit an act of st. 1 or 2 (endangering a nuclear facility)
+# čl. 195 Neovlašteni promet opojnim drogama
+195.1|x|ANY|sell, transfer, offer for sale, buy, keep, carry or transport for sale, mediate in, send, deliver, import, export or otherwise put into international circulation narcotic drugs|without authorisation; internationally
+195.2|x|ANY|organise a group of people in order to commit the offence of st. 1 (unauthorised trade in narcotic drugs), or become a member of such a group
+195.3|x|ANY|make, procure, mediate in or give for use equipment, material or a substance in an international transaction|without authorisation; knowing that it will be used to produce narcotic drugs
+195.4|o|C|confiscate the narcotic drugs and the means for producing them
+# čl. 196 Piratstvo
+196.1|x|crew member or passenger of a ship or aircraft (not military or public)|commit unlawful violence or other coercion against another ship or aircraft or persons or things on it|on the high seas or territory under no state's authority; with intent to obtain a benefit or cause damage
+196.2|x|ANY|commit the offence of st. 1 (piracy) with grave outcome|one or more persons died, a ship or aircraft was destroyed or other great destruction occurred
+196.3|x|ANY|kill one or more persons with intent when committing the offence of st. 1 (piracy)
+# čl. 197 Otmica zrakoplova ili broda ili zauzimanje fiksne platforme
+197.1|x|ANY|take over or control an aircraft in flight, a ship, a floating object or a fixed platform|by force, threat of force or other intimidation
+197.2|x|ANY|commit the offence of st. 1 (hijacking) with grave outcome|one or more persons died, the aircraft, ship, floating object or platform was destroyed or other property damage occurred
+197.3|x|ANY|kill a person with intent when committing the offence of st. 1 (hijacking)
+# čl. 198 Ugrožavanje sigurnosti zračne ili morske plovidbe ili fiksnih platformi
+198.1|x|ANY|endanger the safety of a flight by violence against a person in an aircraft in flight, destroying or damaging an aircraft in service, placing explosives in it, destroying or damaging navigation devices or interfering with them, giving false information, omitting the duty of flight safety control or other violence
+198.2|x|ANY|use violence against a person at an international airport, destroy or gravely damage airport devices or an aircraft out of service, or interfere with airport services
+198.3|x|ANY|endanger safe navigation, a ship, a floating object or a fixed platform by violence against a person on it, destroying or damaging it or its cargo, placing explosives, destroying or damaging maritime navigation devices or interfering with them, giving false information or other violence
+198.4|x|ANY|kill a person with intent when committing the offence of st. 1 to 3 (endangering air or sea navigation or fixed platforms)
+198.5|x|ANY|commit the offence of st. 1 to 3 (endangering air or sea navigation or fixed platforms) with grave outcome|one or more persons died, or damage of large extent to the aircraft, ship, floating object or platform or other property occurred
+198.6|x|ANY|commit the offence of st. 1 to 3 (endangering air or sea navigation or fixed platforms) by negligence
+198.7|x|ANY|commit the offence of st. 6 (negligent endangering of navigation) with grave outcome|one or more persons died, or damage of large extent to the aircraft, ship, floating object or platform or other property occurred
+# čl. 199 Uništenje i uklanjanje znakova koji služe sigurnosti zračnog saobraćaja
+199|x|ANY|destroy, damage or remove a sign serving the safety of air traffic
+# čl. 200 Zloupotreba telekomunikacionih znakova
+200|x|ANY|send an international distress or danger signal maliciously or without need, deceive by a telecommunication signal that there is safety, or abuse an internationally agreed telecommunication signal
+# čl. 201 Terorizam
+201.1|x|ANY|commit a terrorist act|with the aim of seriously intimidating the population, compelling an authority of BiH, the government of another country or an international organisation to do or not do something, or seriously destabilising or destroying the basic political, constitutional, economic or social structures of BiH, another country or an international organisation
+201.2|x|ANY|commit the offence of st. 1 (terrorism) with fatal outcome|one or more persons died because of it
+201.3|x|ANY|kill a person with intent when committing the offence of st. 1 (terrorism)
+201.4|x|ANY|procure or prepare a means, remove an obstacle or take another action that creates the conditions for the offence of st. 1 (terrorism)
+201.5|d|LAW|terrorist act in this article: any of the acts of items a to i that by its nature or context may seriously damage a state or an international organisation|||Teroristički čin, u...organizaciju:
+201.5.a|d|LAW|terrorist act: an attack on a person's life that may cause death
+201.5.b|d|LAW|terrorist act: an attack on a person's physical integrity
+201.5.c|d|LAW|terrorist act: unlawful confinement or restriction of freedom of movement to force the person or another to do, not do or suffer something (abduction), or taking hostages
+201.5.d|d|LAW|terrorist act: great damage to objects of BiH, of another state's government or public objects, transport, infrastructure including information systems, a fixed platform on the continental shelf, a public place or private property, likely to endanger human life or cause considerable economic damage
+201.5.e|d|LAW|terrorist act: hijacking an aircraft, ship or other means of public or goods transport
+201.5.f|d|LAW|terrorist act: production, possession, acquisition, transport, supply, use or training in the use of weapons, explosives, nuclear, biological or chemical weapons or radioactive material, and research and development of biological and chemical weapons or radioactive material
+201.5.g|d|LAW|terrorist act: releasing dangerous materials or causing fire, explosion or flood that endangers human lives
+201.5.h|d|LAW|terrorist act: disrupting or stopping the supply of water, electricity or another basic natural resource, endangering human lives
+201.5.i|d|LAW|terrorist act: a threat to commit an act of items a) to h)
+# čl. 202 Finansiranje terorističkih aktivnosti
+202.1|x|ANY|give, collect or otherwise secure funds in any way, directly or indirectly, whether or not the terrorist activities were carried out or the funds used|with the aim that they be used, or knowing that they will be used, for the offences of čl. 191, 192, 194, 194a, 196 to 201, 202a, 202b or 202c, or for another offence that may cause death or grave injury of civilians in order to intimidate the population or compel an authority or international organisation
+202.2|x|ANY|give, collect or otherwise secure funds in any way, directly or indirectly, a) with the aim that they be used for any purpose by terrorist organisations or individual terrorists, or b) knowing that they will be used by them for the offences of st. 1
+202.3|o|C|confiscate the funds collected for or resulting from the offence of st. 1 (financing of terrorism)
+202.4|d|LAW|funds in st. 1 and 2: funds of every kind, in things or rights, material or immaterial, movable or immovable, however acquired, and legal documents or instruments in any form proving ownership
+# čl. 202a Javno podsticanje na terorističke aktivnosti
+202a|x|ANY|publicly, by media, distribute or otherwise address a message to the public that aims to incite another to an offence of čl. 191, 192, 194, 194a, 196 to 202 or 202b to 202d (terrorist activities)||||čl. 194; čl. 194a; čl. 196; čl. 197; čl. 198; čl. 199; čl. 200; čl. 201; čl. 202; čl. 202b; čl. 202c; čl. 202d
+# čl. 202b Vrbovanje radi terorističkih aktivnosti
+202b|x|ANY|recruit or induce another to commit, take part in or help an offence of čl. 191, 192, 194, 194a, 196 to 202, 202a or 202c, or to join a terrorist group to commit it
+# čl. 202c Obuka za izvođenje terorističkih aktivnosti
+202c.1|x|ANY|train another to make or use explosives, firearms or other weapons, harmful or dangerous substances or explosive devices, or teach other concrete methods or skills|for the purpose of an offence of čl. 191, 192, 194, 194a, 196 to 202, 202a or 202b
+202c.2|x|ANY|give means for the training or make premises or another space available|knowing that they will be used for the offence of st. 1 (training for terrorist activities)
+# čl. 202d Organiziranje terorističke grupe
+202d.1|x|ANY|organise a terrorist group or otherwise associate at least three persons|in order to commit an offence of čl. 191, 192, 194, 194a, 196 to 202 or 202a to 202c|@; persons_min=3
+202d.2|x|ANY|become a member of the group of st. 1 or otherwise take part in the activities of a terrorist group, giving financial or any other help included
+202d.3|o|C|impose a fine or prison of up to three years on a member of the group of st. 1 (terrorist group)|the member reveals the group before committing an offence in it or for it|@
+202d.3|p|C|release from punishment a member of the group of st. 1 (terrorist group)|the member reveals the group before committing an offence in it or for it
+# čl. 203 Neizvršavanje naredbi i presuda Međunarodnog krivičnog suda
+203|x|official in the institutions of BiH, the entities or Brčko District (službena osoba)|refuse to act on an order of the International Criminal Court to arrest, detain or surrender a person, or to execute its final and enforceable judgment, or otherwise prevent the execution of either
+# čl. 203a Neizvršavanje odluka visokog predstavnika
+203a.1|x|OFALL|fail to apply, implement, execute or otherwise respect a decision of the High Representative for BiH, or prevent or otherwise obstruct its application, implementation or execution
+203a.2|p|C|punish more leniently a person of st. 1 (not executing a decision of the High Representative)|ordered directly or indirectly to act so; felt compelled in order not to lose the means of living or be ill-treated at work; warned the superior that such acts could be an offence
+203a.3|o|C|release from punishment a person of st. 1 (not executing a decision of the High Representative)|ordered directly or indirectly to act so; informed the competent prosecutor of it
+203a.4|o|C|impose the security measure banning performance of duty|for the offence of st. 1 (not executing a decision of the High Representative)
+203a.5|d|LAW|a conviction for the offence of st. 1 (not executing a decision of the High Representative) has the legal consequences of items a to d|||...ima za pravnu posljedicu osude
+203a.5.a|d|LAW|legal consequence of a conviction: the end of official duty and of employment|a conviction for the offence of st. 1
+203a.5.b|d|LAW|legal consequence of a conviction: loss of decorations|a conviction for the offence of st. 1
+203a.5.c|d|LAW|legal consequence of a conviction: a ban on performing official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+203a.5.d|d|LAW|legal consequence of a conviction: a ban on acquiring official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+# čl. 204 Povreda ravnopravnosti u vršenju privredne djelatnosti
+204|x|ANY|restrict the free movement of people, goods, services and capital between the entities or between them and Brčko District, deny or restrict the right of a company or other legal person to trade in goods and services there, put it in an unequal position in the conditions of work or trade, or restrict the free exchange of goods and services between them|by abuse of an official or influential position or authority in the institutions of BiH
+# čl. 205 Krivotvorenje novca
+205.1|x|ANY|make false money or alter genuine money with the aim of putting it into circulation, or put false money into circulation
+205.2|x|ANY|obtain false money with the aim of putting it into circulation as genuine
+205.3|x|ANY|commit the offence of st. 1 or 2 (forgery of money) with grave consequences|a disturbance in the economy of BiH occurred because of it
+205.4|x|ANY|put into circulation false money received as genuine, or fail to report that false money was made or put into circulation|for the failure to report: knowing of it
+205.5|o|C|confiscate the false money
+# čl. 206 Krivotvorenje vrijednosnih papira
+206.1|x|ANY|make false securities issued under regulations of BiH, alter genuine ones or put false ones into circulation|for making and altering: with the aim of putting them into circulation
+206.2|x|ANY|commit the offence of st. 1 (forgery of securities) with grave consequences|a disturbance in the economy of BiH occurred because of it
+206.3|o|C|confiscate the false securities
+# čl. 207 Krivotvorenje znakova za vrijednost
+207.1|x|ANY|make false revenue stamps, postage stamps or other value tokens issued under regulations of BiH, alter genuine ones, use such false tokens as genuine or obtain them|for making, altering and obtaining: with the aim of using them as genuine or giving them to another for use
+207.2|x|ANY|commit the offence of st. 1 (forgery of value tokens) with tokens of larger value|the value tokens are of larger value
+207.3|x|ANY|give cancelled value tokens the appearance of unused ones by removing the cancelling stamp or otherwise, for reuse, or use or sell such used tokens as valid
+207.4|o|C|confiscate the false value tokens
+# čl. 208 Krivotvorenje znakova za obilježavanje robe, mjera i tegova
+208.1|x|ANY|make false seals, stamps, marks or other signs for marking domestic or foreign goods such as gold, silver, cattle or wood, or alter genuine ones, with the aim of using them as genuine, or use such false signs as genuine|it endangers the common economic space of BiH
+208.2|x|ANY|forge measures or weights|it endangers the common economic space of BiH
+208.3|o|C|confiscate the false signs, measures and weights
+# čl. 209 Pranje novca
+209.1|x|ANY|receive, exchange, hold, dispose of, use in business, convert or transfer money or other property, or otherwise hide or try to hide its nature, source, location, disposal, movement, ownership or another right (money laundering)|knowing that it was obtained by an offence; the offence was committed abroad, on the whole territory of BiH, of two entities or of one entity and Brčko District, or is laid down by the Criminal Code of BiH or another law at state level
+209.2|x|ANY|commit the offence of st. 1 (money laundering) being also the perpetrator of or accomplice in the offence by which the money or gain was obtained
+209.3|x|ANY|commit the offence of st. 1 (money laundering) with a large value|the money or gain exceeds 200,000 KM
+209.4|x|ANY|commit the offence of st. 1 or 2 (money laundering) being negligent as to the fact that the money or gain was obtained by an offence
+209.5|o|C|confiscate the money, property benefit, income, profit or other benefit from the property benefit obtained by the offence of st. 1 to 4 (money laundering)
+209.6|p|C|infer knowledge, intent or purpose as elements of the offence of st. 1 (money laundering) from objective factual circumstances
+# čl. 210 Porezna utaja ili prevara
+210.1|x|ANY|evade payments laid down by the tax legislation of BiH by not giving required data or giving false data on taxable income or other facts relevant to the amount|the tax evaded exceeds 10,000 KM
+210.2|x|ANY|file an untrue tax return stating a refund or credit of indirect taxes|with the aim of obtaining the right to a refund or credit; the amount exceeds 10,000 KM
+210.3|x|ANY|commit the offence of st. 1 or 2 (tax evasion or fraud) with a larger amount|the amount evaded, or the refund or credit stated, exceeds 50,000 KM
+210.4|x|ANY|commit the offence of st. 1 or 2 (tax evasion or fraud) with a very large amount|the amount evaded, or the refund or credit stated, exceeds 200,000 KM
+# čl. 210a Nedozvoljen promet akciznih proizvoda
+210a.1|x|ANY|produce, put into circulation or sell products without the control and tax stamps laid down by the tax legislation of BiH
+210a.2|o|C|confiscate the products of st. 1
+# čl. 210b Nedozvoljeno skladištenje robe
+210b.1|x|ANY|store goods taxed under the tax legislation of BiH in premises not registered for it, or allow goods to be stored in one's premises not registered for it
+210b.2|x|ANY|store in registered premises goods taxed under the tax legislation of BiH without the prescribed documents on origin and tax paid
+# čl. 211 Neplaćanje poreza
+211.1|x|ANY|prevent the collection of declared tax under the tax legislation of BiH by transferring or alienating property, closing the business or otherwise|the tax evaded exceeds 50,000 KM
+211.2|x|ANY|commit the offence of st. 1 (non-payment of tax) with a larger amount|the tax evaded exceeds 100,000 KM (printed '100.0000 KM')|@; threshold_km=100000
+211.3|x|ANY|commit the offence of st. 1 (non-payment of tax) with a very large amount|the tax evaded exceeds 200,000 KM
+211.4|p|C|release from punishment the perpetrator of the offence of st. 1 to 3 (non-payment of tax)|the perpetrator pays the obligations
+# čl. 212 Nedopuštena trgovina
+212.1|x|ANY|sell, buy or exchange goods or objects whose trade is forbidden or restricted by regulations of BiH or international law|without authorisation; no other offence with a heavier punishment is committed by it
+212.2|o|C|confiscate the goods and objects of st. 1
+# čl. 213 Nedopuštena proizvodnja
+213.1|x|ANY|produce or process goods whose production or processing is forbidden by regulations of BiH or international law|no other offence with a heavier punishment is committed by it
+213.2|o|C|confiscate the goods of st. 1 and the means for their production or processing
+# čl. 214 Krijumčarenje
+214.1|x|ANY|carry goods of larger value across the customs line, or engage in carrying goods across it|avoiding customs control
+214.2|x|ANY|carry across the customs line goods whose import or export is forbidden, restricted or needs special approval|without the approval; avoiding customs control
+214.3|x|ANY|commit the offence of st. 1 or 2 (smuggling of goods) in an aggravated form|the goods are dangerous to life, health or public safety, or weapons, force or threat were used
+214.4|o|C|confiscate the goods, substances and other objects of st. 1 to 3
+214.5|o|C|confiscate the means of transport whose hidden places were used for carrying the goods or that was meant for the offence of st. 1 to 3 (smuggling of goods)|the owner or user knew, or could or should have known, of it
+# čl. 215 Organiziranje grupe ljudi ili udruženja za krijumčarenje ili rasturanje neocarinjene robe
+215.1|x|ANY|organise a group of people or other association for organised smuggling, or a network of dealers or agents for the sale or distribution of goods not cleared through customs
+215.2|x|ANY|become a member of the group or association of st. 1 (smuggling or distribution of uncleared goods)
+# čl. 216 Carinska prevara
+216.1|x|ANY|make or submit to the customs body a forged customs document, certificate or other false document|with the aim of avoiding customs or other import duties; the amount exceeds 5,000 KM
+216.2|x|ANY|commit the offence of st. 1 (customs fraud) with a larger amount|the obligation exceeds 20,000 KM
+216.3|x|ANY|commit the offence of st. 1 (customs fraud) with a very large amount|the obligation exceeds 80,000 KM
+# čl. 217 Primanje dara i drugih oblika koristi
+217.1|x|OFFF; for mediating: any person|demand or accept a gift or other benefit, or accept the promise of one, for oneself or another, to do within one's function what must not be done or not do what must be done; or mediate in such bribery
+217.2|x|OFFF; for mediating: any person|demand or accept a gift or benefit, or accept the promise of one, for oneself or another, to do within one's function what must be done or not do what must not be done; or mediate in such bribery
+217.3|x|OFFF|demand or accept a gift or other benefit for oneself or another after the act or omission of st. 1 or 2 and in connection with it
+217.4|o|C|confiscate the gift or pecuniary gain received
+# čl. 218 Davanje dara i drugih oblika koristi
+218.1|x|ANY|give or promise an official or responsible person in the institutions of BiH, a foreign official, international official, arbitrator or lay judge included, a gift or other benefit to do within their function what they must not do or not do what they must do; or mediate in such bribery
+218.2|x|ANY|give or promise an official or responsible person in the institutions of BiH, a foreign official, international official, arbitrator or lay judge included, a gift or other benefit to do within their function what they must do or not do what they must not do; or mediate in such bribery
+218.3|p|C|release from punishment the perpetrator of the offence of st. 1 or 2 (giving a bribe)|the bribe was given at the request of the official or responsible person; the perpetrator reported the offence before it was discovered or before learning that it was
+218.4|o|C|confiscate the gift or pecuniary gain received
+# čl. 219 Primanje nagrade ili drugog oblika koristi za trgovinu uticajem
+219.1|x|ANY|demand, receive or accept, directly or indirectly, a reward or other benefit or the promise of one, for oneself or another, to mediate that an official or responsible person in the institutions of BiH, foreign official, international official, arbitrator or lay judge does or does not perform an official or other act|by using one's real or supposed official, social or influential position or other status
+219.2|x|ANY|mediate that an official or responsible person in the institutions of BiH, foreign official, international official, arbitrator or lay judge does or does not perform an official or other act|by using one's official, social or influential position or other status
+219.3|x|ANY|demand, receive or accept a reward or other benefit for oneself or another for committing the offence of st. 2 (trading in influence)
+219.4|o|C|confiscate the reward or other benefit received
+# čl. 219a Davanje nagrade ili drugog oblika koristi za trgovinu uticajem
+219a.1|x|ANY|give, offer or promise, directly or indirectly, a reward or other benefit to a person with an official, social or influential position or other status to mediate that an official or responsible person in the institutions of BiH, foreign official, international official, arbitrator or lay judge does or does not perform an official or other act
+219a.2|p|C|release from punishment the perpetrator of the offence of st. 1 (reward for trading in influence)|committed at the request of the person with the official, social or influential position or other status; the perpetrator reported the offence before it was discovered or before learning that it was
+219a.3|o|C|confiscate the reward or other benefit received
+219a.3|p|C|return the reward or other benefit to the person who gave it|in the case of st. 2 (given on request and reported)
+# čl. 219b Podmićivanje na izborima i u službi koja se finansira iz javnih sredstava
+219b.1|x|ANY|ask for, demand or take, directly or indirectly, money, a financial instrument or another value, benefit, advantage, service or incentive, or an offer or promise of it, for oneself or another (a legal person included), to do what must not be done or omit what must be done in an official duty or an upcoming official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH; or mediate in such passive bribery
+219b.2|x|ANY|ask for, demand or take, directly or indirectly, money, a financial instrument or another value, benefit, advantage, service or incentive, or an offer or promise of it, for oneself or another (a legal person included), to do what must be done or omit what must not be done in an official duty or an upcoming official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH; or mediate in such passive bribery
+219b.3|x|ANY|offer, promise or give, directly or indirectly, money, a financial instrument or another value, benefit, advantage, service or incentive to a person, for them or another (a legal person included), so that they do what they must not do or omit what they must do; or mediate in such active bribery|the person can use an official duty or an upcoming official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH
+219b.4|x|ANY|offer, promise or give, directly or indirectly, money, a financial instrument or another value, benefit, advantage, service or incentive to a person, for them or another (a legal person included), so that they do what they must do or omit what they must not do; or mediate in such active bribery|the person can use an official duty or an upcoming official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH
+219b.5|x|ANY|do what must not be done or omit what must be done in an official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH|it would not have been done but for money, a financial instrument or another value, benefit, advantage, service or incentive, for oneself or another, whenever received or promised
+219b.6|d|LAW|the offences of this article exist whether or not the perpetrator of st. 1, 2 or 5, or the person whom the perpetrator of st. 3 or 4 tried to move, met the conditions to act (had not taken up the duty, was not competent, or for any other reason)
+219b.7|o|C|impose the security measure banning the duty named in st. 1 to 5|for the offences of st. 1 to 5 (bribery in elections and publicly financed service)
+219b.8|o|C|confiscate the money, financial instrument, other value, benefit or other incentive of st. 1 to 5
+219b.9|o|C|confiscate the pecuniary gain, income, profit or other benefit deriving from the gain obtained by the offences of st. 1 to 5, and every other benefit deriving from the value, benefit, advantage, service or other incentive
+219b.10|d|LAW|convictions for the offences of st. 1 to 5 (bribery in elections and publicly financed service) have the legal consequences of items a) to d)
+219b.10.a|d|LAW|legal consequence of a conviction: the end of the official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH, and the end of such employment|a conviction for an offence of st. 1 to 5
+219b.10.b|d|LAW|legal consequence of a conviction: loss of decorations|a conviction for an offence of st. 1 to 5
+219b.10.c|d|LAW|legal consequence of a conviction: a ban on performing an official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH for five years from the day the punishment was served, remitted or time-barred|a conviction for an offence of st. 1 to 5|ban_years=5; deadline_from=the day the punishment was served, remitted or time-barred
+219b.10.d|d|LAW|legal consequence of a conviction: a ban on acquiring an official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds at the level of BiH for five years from the day the punishment was served, remitted or time-barred|a conviction for an offence of st. 1 to 5|ban_years=5; deadline_from=the day the punishment was served, remitted or time-barred
+# čl. 220 Zloupotreba položaja ili ovlaštenja
+220.1|x|OFF|obtain a benefit for oneself or another, cause damage to another or gravely violate another's right by using one's official position or powers, exceeding the limits of one's official powers or not performing one's official duties
+220.2|x|OFF|commit the offence of st. 1 (abuse of office or official powers) with a pecuniary gain over 10,000 KM|the pecuniary gain obtained exceeds 10,000 KM
+220.3|x|OFF|commit the offence of st. 1 (abuse of office or official powers) with a pecuniary gain over 50,000 KM|the pecuniary gain obtained exceeds 50,000 KM
+220.4|o|C|confiscate the benefit obtained
+# čl. 221 Pronevjera u službi
+221.1|x|ANY|appropriate money, securities or other movables entrusted to one in service or at work in institutions of BiH|with the aim of obtaining an unlawful pecuniary gain for oneself or another
+221.2|x|ANY|commit the offence of st. 1 (embezzlement in service) with a pecuniary gain over 10,000 KM|the pecuniary gain obtained exceeds 10,000 KM
+221.3|x|ANY|commit the offence of st. 1 (embezzlement in service) with a pecuniary gain over 50,000 KM|the pecuniary gain obtained exceeds 50,000 KM
+221.4|o|C|confiscate the money, securities or other movables and the benefit obtained
+# čl. 222 Prevara u službi
+222.1|x|OFF|mislead an authorised person into an unlawful payment by submitting false accounts or otherwise|with the aim of obtaining an unlawful pecuniary gain for oneself or another
+222.2|x|OFF|commit the offence of st. 1 (fraud in service) with a pecuniary gain over 10,000 KM|the pecuniary gain obtained exceeds 10,000 KM
+222.3|x|OFF|commit the offence of st. 1 (fraud in service) with a pecuniary gain over 50,000 KM|the pecuniary gain obtained exceeds 50,000 KM
+222.4|o|C|confiscate the pecuniary gain obtained
+# čl. 223 Posluga u službi
+223|x|ANY|make use of money, a security or other movables entrusted to one in service or at work in institutions of BiH, or give them to another for use|without authorisation
+# čl. 224 Nesavjestan rad u službi
+224.1|x|OFF|act plainly carelessly in the performance of duty, by breach of a law, other regulation or general act or by omitting the duty of supervision|another's right is gravely violated, or property damage over 1,000 KM occurs, because of it
+224.2|x|OFF|commit the offence of st. 1 (careless work in service) in an aggravated form|another's right is gravely violated, or property damage over 10,000 KM occurs, because of it
+# čl. 225 Odavanje službene tajne
+# čl. 226 Krivotvorenje službene isprave
+226.1|x|OFF|enter untrue data or leave out an important datum in an official or business document, register or file, certify one with untrue content by one's signature or official seal, or enable its making by them
+226.2|x|OFF|use an untrue official or business document, register or file in service or business as if true, or destroy, hide, damage to a larger extent or otherwise make unusable an official or business document, register or file
+# čl. 227 Protuzakonita naplata i isplata
+227|x|OFF|collect from another what they do not owe or more than they owe, or pay out or hand over less in a payment or delivery
+# čl. 228 Protuzakonito oslobođenje osobe lišene slobode
+228|x|OFS|free unlawfully a person deprived of liberty entrusted to one's guard, help them escape, or enable a forbidden contact or correspondence to prepare the escape
+# čl. 229 Protuzakonito prisvajanje stvari pri pretresanju ili izvršenju
+229|x|OFS|take away a movable in a search of a dwelling, premises or persons or in an enforcement|with the aim of obtaining an unlawful pecuniary gain for oneself or another by appropriating it
+# čl. 230 Neprijavljivanje krivičnog djela ili učinioca
+230.1|x|ANY|fail to report a perpetrator one knows of, or an offence one knows was committed|the offence is punishable by long-term prison; the timely discovery of the perpetrator or offence depends on the report
+230.2|x|official or responsible person (službena ili odgovorna osoba)|fail to report an offence learnt of in the performance of one's duty|the offence is punishable by five years of prison or more|offence_prison_from_years=5
+230.3|x|C|punish for the offence of st. 1 or 2 (not reporting an offence or its perpetrator)|the person is the spouse or cohabiting partner of the perpetrator, blood relative in the direct line, brother or sister, adopter or adoptee and their spouse or cohabiting partner, or defence counsel, doctor or religious confessor of the perpetrator
+# čl. 231 Neprijavljivanje osobe koja je optužena od strane Međunarodnog krivičnog suda
+231.1|x|ANY|fail to report the movement or whereabouts of a person indicted by the International Criminal Court|knows of the indictment and of the whereabouts; the timely finding of the person depends on the report
+231.2|x|C|punish for the offence of st. 1 (not reporting an indictee of the International Criminal Court)|the person is the spouse or cohabiting partner of the perpetrator, blood relative in the direct line, brother or sister, adopter or adoptee and their spouse or cohabiting partner, or defence counsel, doctor or religious confessor of the perpetrator
+# čl. 231a Neprijavljivanje mjesta masovne grobnice
+231a|x|ANY|fail to report the place of a mass grave|knows the place
+# čl. 232 Pomoć učiniocu poslije učinjenog krivičnog djela
+232.1|x|ANY|hide the perpetrator of an offence laid down by a law of BiH, help them not to be discovered by concealing tools, traces or otherwise, hide a person convicted under a law of BiH, or act to prevent the execution of a punishment, security measure or institutional educational measure
+232.2|x|ANY|help the perpetrator of an offence punishable by three years of prison or more under a law of BiH||@; offence_prison_from_years=3
+232.3|x|ANY|help the perpetrator of an offence punishable by long-term imprisonment under a law of BiH
+232.4|x|C|impose for the offence of st. 1 (helping a perpetrator after the offence) a punishment heavier in kind or amount than the one imposed for the offence as to which the help was given
+232.5|x|C|punish for the offence of st. 1 to 3 (helping a perpetrator after the offence)|the person is the spouse or cohabiting partner of the perpetrator, blood relative in the direct line, brother or sister, adopter or adoptee and their spouse or cohabiting partner, or defence counsel, doctor or religious confessor of the perpetrator
+# čl. 233 Pomoć osobi optuženoj od strane Međunarodnog krivičnog suda
+233.1|x|ANY|help or hide a person indicted by the International Criminal Court, or help them not to be discovered
+233.2|x|C|punish for the offence of st. 1 (helping an indictee of the International Criminal Court)|the person is the spouse or cohabiting partner of the perpetrator, blood relative in the direct line, brother or sister, adopter or adoptee and their spouse or cohabiting partner, or defence counsel, doctor or religious confessor of the perpetrator
+# čl. 234 Lažno prijavljivanje
+234.1|x|ANY|report a certain person as having committed an offence laid down by a law of BiH|knowing that the person is not the perpetrator
+234.2|x|ANY|cause criminal proceedings to be started against a person for an offence laid down by a law of BiH by planting traces of an offence or otherwise|knowing that the person is not the perpetrator
+234.3|x|ANY|report oneself as having committed an offence laid down by a law of BiH|one did not commit it
+234.4|x|ANY|report that an offence laid down by a law of BiH was committed|knowing that it was not committed
+# čl. 235 Davanje lažnog iskaza
+235.1|x|WIT|give a false statement in court, misdemeanour, administrative or disciplinary proceedings before the institutions of BiH
+235.2|x|party|give a false statement when heard as a party in evidence in civil or administrative proceedings before the institutions of BiH|the decision in the proceedings is based on that statement
+235.3|x|WIT|give a false statement in criminal proceedings
+235.4|x|WIT|commit the offence of st. 3 (false statement in criminal proceedings) with grave outcome|particularly grave consequences for the accused occurred because of it
+235.5|o|C|impose a fine or prison of up to six months for a false statement|the perpetrator voluntarily revokes the false statement before the final decision|@
+235.5|p|C|release from punishment for a false statement|the perpetrator voluntarily revokes the false statement before the final decision
+# čl. 236 Sprečavanje dokazivanja
+236.1|x|ANY|induce a witness or expert witness in court, misdemeanour, administrative or disciplinary proceedings before the institutions of BiH to a false statement by force, threat, another form of coercion or the promise of a gift or other benefit
+236.2|x|ANY|hide, damage, destroy or make unusable another's object or document that serves as evidence|with the aim of preventing or considerably impeding evidence in court, misdemeanour, administrative or disciplinary proceedings before the institutions of BiH
+# čl. 237 Povreda tajnosti postupka
+237.1|x|ANY|reveal to another a fact or means containing information from investigative, court, misdemeanour or administrative proceedings before the institutions of BiH that may not by law be published or is designated as secret by the Court of BiH or an authorised person|without authorisation
+237.2|x|ANY|publish, mediate in publishing, enable publication of or make accessible a fact or means containing information from investigative, court, misdemeanour or administrative proceedings before the institutions of BiH that may not by law be published or is designated as secret by the Court of BiH or an authorised person|without authorisation
+# čl. 238 Kršenje zakona od strane sudije
+238|x|judge of the Constitutional Court of BiH or of the Court of BiH|make an unlawful decision or otherwise break the law in the exercise of official duty|with the aim of obtaining a benefit for another or causing them damage
+# čl. 239 Neizvršenje odluke Ustavnog suda Bosne i Hercegovine, Suda Bosne i Hercegovine, Doma za ljudska prava ili Evropskog suda za ljudska prava
+239.1|x|OFALL|fail to apply, implement, execute or otherwise respect a final and binding decision of the Constitutional Court of BiH (an interim measure included), or a final and enforceable decision or interim measure of the Court of BiH, the Human Rights Chamber or the European Court of Human Rights, or prevent or otherwise obstruct its application, implementation or execution
+239.2|p|C|punish more leniently a person of st. 1 (not executing a court decision)|ordered directly or indirectly to act so; felt compelled in order not to lose the means of living or be ill-treated at work; warned the superior that such acts could be an offence
+239.3|o|C|release from punishment a person of st. 1 (not executing a court decision)|ordered directly or indirectly to act so; informed the competent prosecutor of it
+239.4|o|C|impose the security measure banning performance of duty|for the offence of st. 1 (not executing a court decision)
+239.5|d|LAW|a conviction for the offence of st. 1 (not executing a court decision) has the legal consequences of items a to d|||...ima za pravnu posljedicu osude
+239.5.a|d|LAW|legal consequence of a conviction: the end of official duty and of employment|a conviction for the offence of st. 1
+239.5.b|d|LAW|legal consequence of a conviction: loss of decorations|a conviction for the offence of st. 1
+239.5.c|d|LAW|legal consequence of a conviction: a ban on performing official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+239.5.d|d|LAW|legal consequence of a conviction: a ban on acquiring official duty in a legislative, executive, judicial, administrative or any other body financed wholly or partly from public funds|a conviction for the offence of st. 1
+# čl. 240 Otkrivanje identiteta zaštićenog svjedoka
+240.1|x|ANY|communicate, hand over or otherwise act to reveal data on, or information that may lead to, the identity of a person who gave or is to give evidence before the institutions of BiH|without authorisation; the data may not by law be published or are declared secret by the Court of BiH or an authorised person
+240.2|x|judge of the Court of BiH or other official (službeno lice)|make the data or information of st. 1 (protected witness) accessible to an unauthorised person
+240.3|x|ANY|publish, mediate in publishing, enable publication of or make accessible the data or information of st. 1 (protected witness)|without authorisation
+240.4|x|ANY|pass on or make accessible revealed but unpublished data or information of st. 1 (protected witness) come upon by chance|knowing their nature
+240.5|x|perpetrator of the offence of st. 1 or 3 (protected witness)|not reveal, at the request of the competent body, the source and way of learning the data or information
+240.6|x|perpetrator of the offence of st. 4 (protected witness)|not reveal, at the request of the competent body, the source and way of learning the data or information
+# čl. 241 Ometanje rada pravosuđa
+241.1|x|ANY|use physical force, threat, intimidation, or promise, offer or give an undue benefit to induce a false statement or prevent a statement or evidence|in criminal proceedings under a law of BiH
+241.2|x|ANY|use physical force, threat or intimidation to prevent a judge, prosecutor or law enforcement official from performing official duty|in connection with criminal proceedings under a law of BiH
+# čl. 241a Sprečavanje službenog lica u vršenju službene radnje
+241a.1|x|ANY|prevent an official in the institutions of BiH from performing an official act within their powers, or coerce them to perform one|by force or by the threat of direct force
+241a.2|x|ANY|commit the offence of st. 1 (obstructing an official) in an aggravated form|the official was ill-treated or slightly injured, or the use of a weapon was threatened
+241a.3|x|ANY|commit the offence of st. 1 or 2 (obstructing an official) against an official performing security tasks of BiH, arresting a perpetrator or guarding a person deprived of liberty
+241a.4|p|C|release from punishment the perpetrator of the offence of st. 1 to 3 (obstructing an official)|provoked by unlawful or rough conduct of the official
+# čl. 241b Napad na službeno lice u vršenju poslova sigurnosti, otkrivanju ili lišenju slobode počinioca krivičnih djela
+241b.1|x|ANY|attack or seriously threaten to attack an official in the institutions of BiH, or a person helping them, performing security tasks of BiH, discovering or arresting perpetrators or guarding a person deprived of liberty
+241b.2|x|ANY|commit the offence of st. 1 (attack on an official in security work) in an aggravated form|the official or the person helping them was slightly injured, or the use of a weapon was threatened
+241b.3|x|ANY|commit the offence of st. 1 (attack on an official in security work) with grievous injury|the official or the person helping them was grievously injured
+241b.4|p|C|release from punishment the perpetrator of the offence of st. 1 to 3 (attack on an official in security work)|provoked by unlawful or rough conduct of the official or the person helping them
+# čl. 242 Zloupotreba autorskih prava
+242.1|x|ANY|publish, show, perform, transmit or otherwise communicate to the public under one's own or another's name another's copyright work under a law of BiH, or allow it
+242.2|x|ANY|publish, show, perform, transmit or otherwise communicate to the public another's work marked with the author's name or pseudonym without stating it, put parts of another's work in one's own in a forbidden way, or allow it
+242.3|x|ANY|destroy, distort, mutilate or otherwise change another's copyright work|without the author's permission
+242.4|x|ANY|publish, show, transmit or otherwise communicate to the public a performer's performance without stating the performer's name or pseudonym|unless the performer wants to stay anonymous
+242.5|x|ANY|destroy, distort, mutilate or otherwise change a performer's recorded performance|without the performer's permission
+242.6|x|ANY|commit the offence of st. 1 to 5 (abuse of copyright) in an aggravated form|a considerable gain was obtained or considerable damage caused; the perpetrator aimed at it
+# čl. 243 Nedozvoljeno korištenje autorskih prava
+243.1|x|ANY|fix, reproduce, distribute, rent, import, show, perform, broadcast, make available, translate, adapt or otherwise use a copyright work|without the permission of the author, right holder or authorised person where a law of BiH requires it, or against their ban
+243.2|x|ANY|record, reproduce, distribute, rent, import, show, perform, broadcast, make available or otherwise use a performer's performance|without the permission of the performer or authorised person where a law of BiH requires it, or against their ban
+243.3|x|ANY|produce, import, distribute, rent or enable the use of equipment or means whose basic or main purpose is to remove or defeat technical protection of authors' or performers' rights|with the aim of enabling unauthorised use of a work or performance
+243.4|x|person with whom the objects are found|have objects meant for, used in or produced by the offence of st. 1 to 3 (unauthorised use of copyright)|knew, or could or should have known, of it
+243.5|x|ANY|commit the offence of st. 1 to 3 (unauthorised use of copyright) in an aggravated form|a considerable gain was obtained or considerable damage caused; the perpetrator aimed at it
+243.6|o|C|confiscate and destroy objects meant for, used in or produced by the offence of st. 1 to 3 (unauthorised use of copyright)
+# čl. 244 Nedozvoljeno korištenje prava proizvođača zvučne snimke
+244.1|x|ANY|broadcast, copy, distribute, rent, import or make available to the public a phonogram|without the permission of its producer where a law of BiH requires it, or against their ban
+244.2|x|ANY|re-broadcast a broadcast, or record, copy or distribute a recording of it|without the permission of the holder of rights in broadcasts where a law of BiH requires it, or against a ban
+244.3|x|ANY|commit the offence of st. 1 or 2 (rights of phonogram producers and broadcasters) in an aggravated form|a considerable gain was obtained or considerable damage caused; the perpetrator aimed at it
+244.4|o|C|confiscate and destroy objects meant for, used in or produced by the offence of st. 1 to 3 (rights of phonogram producers and broadcasters)
+# čl. 245 Nedozvoljeno korištenje prava radiodifuzije
+245.1|x|ANY|produce, assemble, alter, import, export, sell, rent or otherwise distribute a device or system for decoding an encrypted satellite signal|without the permission of its authorised distributor; knows or must know that it mainly serves for decoding such a signal
+245.2|x|ANY|commit the offence of st. 1 (devices for decoding a satellite signal) in an aggravated form|a considerable gain was obtained or considerable damage caused; the perpetrator aimed at it
+245.3|o|C|confiscate and destroy objects meant for, used in or produced by the offence of st. 1 and 2 (devices for decoding a satellite signal)
+# čl. 246 Nedozvoljena distribucija satelitskog signala
+246.1|x|ANY|receive and further distribute an encrypted satellite signal decoded without the permission of its authorised distributor|knows or must know that it was decoded without authorisation
+246.2|x|ANY|commit the offence of st. 1 (unauthorised distribution of a satellite signal) in an aggravated form|a considerable gain was obtained or considerable damage caused; the perpetrator aimed at it
+# čl. 246a Neizvršenje i odbijanje izvršenja naređenja
+246a.1|x|MIL|fail or refuse to execute a superior's order in connection with the service|the service became impossible or difficult, or danger to human life or property of large value occurred
+246a.2|x|MIL|resist a guard, patrol, duty or other military person in similar service, or not obey their call or not execute or refuse their order
+246a.3|x|MIL|commit the offence of st. 1 or 2 (not executing an order) with grave consequences|extremely grave consequences for the military service were caused
+246a.4|x|MIL|commit the offence of st. 1 (not executing an order) by negligence
+246a.5|p|C|punish more leniently or release from punishment the perpetrator of the offence of st. 1, 2 or 4 (not executing an order)|provoked by unlawful or improper conduct of the superior, guard, patrol, duty or other military person
+# čl. 246b Odbijanje primanja i upotrebe oružja
+246b|x|MIL|refuse to receive a weapon or use it by order or under the rules of service|contrary to regulations and without justified reason
+# čl. 246c Protivljenje nadređenom
+246c.1|x|MIL|resist, together with other military persons, a superior's order in connection with the service, or refuse to execute it or to perform one's duty
+246c.2|x|MIL|commit the offence of st. 1 (resisting a superior) in an organised way
+246c.3|x|MIL|use a weapon when committing the offence of st. 1 or 2 (resisting a superior)
+246c.4|x|ANY|organise or in any way lead the offence of st. 1, 2 or 3 (resisting a superior)
+246c.5|x|MCO|take part in the offence of st. 1, 2 or 3 (resisting a superior)
+246c.6|x|MIL|kill a person by negligence when committing the offence of st. 3 (resisting a superior with a weapon)
+246c.7|x|MIL|kill a person with intent when committing the offence of st. 3 (resisting a superior with a weapon)
+246c.8|p|C|punish more leniently or release from punishment the perpetrator of the offence of st. 1 (resisting a superior)|provoked by unlawful or improper conduct of the superior
+# čl. 246d Povreda stražarske, čuvarske, patrolne ili druge slične službe
+246d.1|x|MIL|act contrary to the regulations on guard, watch, patrol or similar service|it caused grave consequences for the service or gravely endangered it
+246d.2|x|MIL|commit the offence of st. 1 (breach of guard service) near a store of weapons, military equipment or explosives or another important object
+246d.3|x|MIL|commit the offence of st. 1 or 2 (breach of guard service) with grave outcome|a person was grievously injured, property damage of large extent was caused or other grave consequences occurred
+246d.4|x|MIL|commit the offence of st. 1 or 2 (breach of guard service) with fatal outcome|a person was killed
+246d.5.a|x|MIL|commit the offence of st. 1 (breach of guard service) by negligence
+246d.5.b|x|MIL|commit the offence of st. 2 (breach of guard service near an important object) by negligence
+246d.5.c|x|MIL|commit the offence of st. 3 (breach of guard service with grave outcome) by negligence
+246d.5.d|x|MIL|commit the offence of st. 4 (breach of guard service with fatal outcome) by negligence
+246d.6|x|MIL|commit the offence of st. 5 (negligent breach of guard service) with the consequence of st. 3 or 4
+# čl. 246e Prinuda prema vojnom licu u obavljanju službene dužnosti
+246e.1|x|ANY|prevent a military person from performing official duty or coerce them to perform it|by force or the threat of direct force
+246e.2|x|ANY|gravely insult or slightly injure the military person when committing the offence of st. 1 (coercion of a military person)
+246e.3|x|ANY|use a weapon when committing the offence of st. 1 or 2 (coercion of a military person)
+246e.4|p|C|punish more leniently or release from punishment the perpetrator of the offence of st. 1 (coercion of a military person)|provoked by unlawful or improper conduct of the military person
+# čl. 246f Napad na vojno lice u obavljanju službe
+246f.1|x|ANY|attack or seriously threaten to attack a military person performing official duty
+246f.2|x|ANY|commit the offence of st. 1 (attack on a military person) in an aggravated form|the military person was slightly injured, or a weapon was used
+246f.3|x|ANY|commit the offence of st. 1 (attack on a military person) with grave outcome|the military person was grievously injured, or grave consequences for the service were caused
+246f.4|x|ANY|kill the military person with intent when committing the offence of st. 1 (attack on a military person)
+246f.5|p|C|punish more leniently or release from punishment the perpetrator of the offence of st. 1 or 2 (attack on a military person)|provoked by unlawful or improper conduct of the military person
+# čl. 246g Zlostavljanje podređenog ili mlađeg
+246g.1|x|MCO|ill-treat a subordinate or junior, or treat them in a way that offends human dignity|in the service or in connection with it
+246g.2|x|MCO|commit the offence of st. 1 (ill-treatment of a subordinate) against several persons
+# čl. 246h Podnošenje neistinitih prijava i izvještaja
+246h.1|x|MIL|submit an untrue report or leave out of it a fact that may not be left out|in official duty or service; it caused grave harmful consequences for the service or gravely endangered it, endangering human life or property of large value
+246h.2|x|MIL|commit the offence of st. 1 (untrue reports) in an aggravated form|the report was extremely important, or extremely harmful consequences were caused
+246h.3|x|MIL|commit the offence of st. 2 (untrue important reports) by negligence
+# čl. 246i Nepreduzimanje mjera za zaštitu vojne jedinice
+246i.1|x|MCO|fail to take prescribed, ordered or clearly needed measures to protect the life and health of people entrusted, keep combat objects and means in order, supply the unit, protect livestock or secure works or objects|it caused grave harmful consequences for the service or gravely endangered it, or endangered human life, gravely human health or property of large value
+246i.2|x|MCO|commit the offence of st. 1 (not protecting a military unit) with grave outcome|a person was grievously injured, or property damage of large extent or other grave consequences were caused
+246i.3|x|MCO|commit the offence of st. 1 (not protecting a military unit) with fatal outcome|one or more persons died because of it
+246i.4|x|MCO|commit the offence of st. 1 (not protecting a military unit) by negligence
+246i.5|x|MCO|commit the offence of st. 4 (negligently not protecting a military unit) with the consequence of st. 2
+246i.6|x|MCO|commit the offence of st. 4 (negligently not protecting a military unit) with the consequence of st. 3
+# čl. 246j Neosiguranje na vojnim vježbama
+246j.1|x|MIL|fail to take prescribed, ordered or clearly needed safety measures in an exercise, training or experiment|it endangered human life, gravely human health or property of large value
+246j.2|x|MIL|commit the offence of st. 1 (no safety at military exercises) with grave outcome|a person was grievously injured, or property damage of large extent or other grave consequences were caused
+246j.3|x|MIL|commit the offence of st. 1 (no safety at military exercises) with fatal outcome|one or more persons died because of it
+246j.4|x|MIL|commit the offence of st. 1 (no safety at military exercises) by negligence
+246j.5|x|MIL|commit the offence of st. 4 (negligently no safety at military exercises) with the consequence of st. 2
+246j.6|x|MIL|commit the offence of st. 4 (negligently no safety at military exercises) with the consequence of st. 3
+# čl. 246k Nepropisan ili nepažljiv odnos prema povjerenom oružju i vojnoj opremi
+246k.1|x|ANY|keep or handle improperly or carelessly entrusted weapons or military equipment of a military unit or institution|it caused their larger damage, destruction or loss
+246k.2|x|STORE|fail to take measures to protect or maintain the stored means|it caused their larger damage, destruction or loss
+246k.3|x|STORE|commit the offence of st. 2 (careless keeping of a store) with property damage of larger extent|property damage of larger extent was caused
+246k.4|x|STORE|commit the offence of st. 2 (careless keeping of a store) by negligence
+246k.5|x|STORE|commit the offence of st. 4 (negligent keeping of a store) with the consequence of st. 3
+# čl. 246l Protuzakonito raspolaganje povjerenim oružjem ili vojnom opremom
+246l|x|ANY|unlawfully appropriate, alienate, pledge, give to another for use, damage or destroy entrusted weapons or military equipment serving defence
+# čl. 246m Krađa oružja i vojne opreme
+246m.1|x|ANY|take away weapons, military equipment or a part of combat means serving defence|with the aim of obtaining an unlawful gain by appropriating them
+246m.2|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) in the aggravated forms of items a to f||@|Kaznom zatvora od...učini:
+246m.2.a|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) by breaking into a closed building, room, safe or other closed space or overcoming other larger obstacles
+246m.2.b|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) as a member of a group associated for theft
+246m.2.c|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) in an especially dangerous or impudent way
+246m.2.d|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) carrying a weapon or dangerous tool for attack or defence
+246m.2.e|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) using the state caused by a fire, flood, earthquake or similar disaster
+246m.2.f|x|ANY|commit the offence of st. 1 (theft of weapons and military equipment) as to a thing of large value|the perpetrator aims at a gain of that value
+# čl. 246n Nedopušteni ulazak u vojna postrojenja i neovlašteno pravljenje skica i crteža vojnih postrojenja ili borbenih sredstava
+246n.1|x|ANY|enter military installations for reconnaissance|without authorisation; knowing that access is forbidden
+246n.2|x|ANY|sketch, draw, photograph or otherwise record military installations or combat means|without authorisation
+# čl. 246o Samovoljno udaljenje i bijeg iz vojne jedinice ili službe
+246o.1|x|MIL|leave the unit or service arbitrarily and not return to duty within ten days, or not return in that time from permitted absence||@; absence_days_over=10
+246o.2|x|MIL|stay outside the unit or service without permission more than twice in a period shorter than ten days, or leave it arbitrarily during an important task or increased combat readiness
+246o.3|x|MIL|hide to avoid service in the Armed Forces of BiH, or leave the unit or service arbitrarily or stay away after permitted absence and not return within thirty days||@; absence_days_over=30
+246o.4|x|MIL|leave the country or stay outside it|with the aim of avoiding service in the Armed Forces of BiH
+246o.5|x|MIL|prepare to flee the country|with the aim of avoiding service in the Armed Forces of BiH
+246o.6|p|C|punish more leniently or release from punishment the perpetrator of the offence of st. 1 (absence from the unit)|the perpetrator voluntarily reports to the competent body
+246o.7|p|C|punish more leniently the perpetrator of the offence of st. 3 or 4 (desertion)|the perpetrator voluntarily reports to the competent body
+# čl. 246p Kažnjavanje za krivična djela počinjena za vrijeme ratnog stanja ili vanrednog stanja ili kad je izdato naređenje za angažiranje i upotrebu Oružanih snaga Bosne i Hercegovine
+246p.1|x|ANY|commit an offence of čl. 246a st. 2, 246b, 246c st. 1, 246d st. 1, 2 or 5, 246e st. 1 or 2, 246f st. 1 or 2, 246g, 246h, 246i st. 1, 4, 5 or 6, 246j st. 1, 4, 5 or 6, 246k st. 1, 4 or 5, 246n or 246o st. 1 or 2|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given
+246p.2|x|ANY|commit an offence of čl. 246d st. 3 or 6, 246e st. 3, 246f st. 3, 246i st. 2 or 3, 246j st. 2 or 3, 246k st. 2 or 3, 246l, 246m st. 1 or 246o st. 3 or 5|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given
+246p.3|x|ANY|commit an offence of čl. 246a st. 1 or 3, 246b, 246c st. 2, 3 or 4, 246d st. 4, 246f st. 4, 246m st. 2 or 246o st. 4 (čl. 246b is named in st. 1 too, with another punishment)|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given|||čl. 246b
+# čl. 246r Prelazak i predaja neprijatelju
+246r.1|x|MIL|join the enemy army|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given
+246r.2|x|MIL|surrender to the enemy before all means and ways of defence are exhausted|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given
+# čl. 246s Neispunjenje dužnosti za vrijeme borbe
+246s.1|x|MIL|not perform one's duty during or directly before combat|it caused harmful consequences for the unit, the security operation or the combat situation
+246s.2|x|MIL|commit the offence of st. 1 (not performing duty in combat) with grave consequences|especially grave consequences were caused
+# čl. 246t Napuštanje dužnosti za vrijeme borbe bez dopuštenja
+246t.1|x|MIL|leave one's duty without permission during or directly before combat
+246t.2|x|MIL|commit the offence of st. 1 (leaving duty in combat) with grave consequences|especially grave consequences were caused
+# čl. 246u Napuštanje položaja protivno naređenju
+246u.1|x|MCO|leave a position with the entrusted unit against an order before all means of defence are exhausted
+246u.2|x|MCO|commit the offence of st. 1 (leaving a position) with grave consequences|especially grave consequences were caused
+# čl. 246v Napuštanje oštećenog plovila ili aviona prije vremena
+246v.1|x|commander of a combat vessel (komandant borbenog plovila)|leave a damaged vessel before performing one's duty under the regulations on service on vessels|during a state of war, direct danger of war or state of emergency, or when an order to engage and use the Armed Forces of BiH was given
+246v.2|x|crew member of a combat vessel or military aircraft|leave a damaged vessel before the commander's order to leave it, or a damaged military aircraft|for the vessel: during a state of war, direct danger of war or state of emergency, or when an order to engage and use the Armed Forces of BiH was given; for the aircraft: in time of war
+246v.3.a|x|commander of a combat vessel (komandant borbenog plovila)|commit the offence of st. 1 (leaving a damaged vessel) with grave consequences|especially grave consequences were caused
+246v.3.b|x|crew member of a combat vessel or military aircraft|commit the offence of st. 2 (leaving a damaged vessel or aircraft) with grave consequences|especially grave consequences were caused
+# čl. 246z Ostavljanje neprijatelju neoštećenih borbenih sredstava
+246z.1|x|MIL|let an essentially undamaged military store, vessel, aircraft, tank or other combat means fall into enemy hands
+246z.2|x|ANY|let essentially undamaged installations or other objects of great importance for defence fall into enemy hands|against an order
+246z.3|x|ANY|commit the offence of st. 1 or 2 (leaving undamaged combat means to the enemy) by negligence
+# čl. 246q Slabljenje borbene gotovosti i borbene situacije
+246q.1|x|ANY|weaken combat readiness in the unit or harm the combat situation by causing discontent, spreading alarming news, fleeing, throwing away weapons or ammunition, spreading fear or otherwise|during or directly before combat
+246q.2|x|MCO|fail to take needed measures against a subordinate or military person of lower rank who weakens combat readiness or harms the combat situation|during or directly before combat
+246q.3|x|ANY|commit the offence of st. 1 or 2 (weakening combat readiness) with grave consequences|especially grave consequences were caused
+# čl. 246x Neosiguranje vojne jedinice
+246x.1|x|MIL|fail to secure the entrusted unit|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given; it caused grave consequences for the unit
+246x.2|x|MIL|commit the offence of st. 1 (not securing a military unit) with especially grave consequences|especially grave consequences for the unit were caused
+246x.3|x|MIL|commit the offence of st. 1 (not securing a military unit) by negligence
+246x.4|x|MIL|commit the offence of st. 3 (negligently not securing a military unit) with the consequence of st. 2
+# čl. 246y Neizvještavanje vojnih organa
+246y.1|x|ANY|fail to inform a superior, senior or the command of an event that clearly requires urgent military measures|during a state of war or emergency, or when an order to engage and use the Armed Forces of BiH was given
+246y.2|x|ANY|commit the offence of st. 1 (not informing military bodies) with grave consequences|grave consequences were caused
+# čl. 246w Izricanje disciplinske kazne ili disciplinske mjere
+246w|p|any authority (the text names none)|impose on a military person a disciplinary punishment or measure instead of a criminal sanction|the offence is one against the Armed Forces of BiH (this chapter) punishable by prison of up to three years; it is especially light; the interests of the service require it|offence_prison_max_years=3
+# čl. 246ww Odgovornost za krivično djelo učinjeno po naređenju nadređenog
+246ww|d|LAW|there is no offence where a subordinate realises its features on a superior's order given within official duty|unless the order concerns genocide, a war crime, a crime against humanity or another offence punishable by ten years of prison or more, or it is clear that executing it is an offence|offence_prison_from_years=10
+# čl. 247 Dogovor za učinjenje krivičnih djela
+247|x|ANY|agree with another to commit an offence|the offence is laid down by a law of BiH and punishable by three years of prison or more; no special punishment is laid down for agreeing on that offence|offence_prison_from_years=3
+# čl. 248 Pripremanje krivičnog djela
+248|x|ANY|procure or prepare means, remove obstacles or take another action that creates the conditions for directly committing an offence but is not part of it|the offence is laid down by a law of BiH and punishable by three years of prison or more; no special punishment is laid down for preparing that offence|offence_prison_from_years=3
+# čl. 249 Udruživanje radi činjenja krivičnih djela
+249.1|x|ANY|organise a group of people, or otherwise associate three or more persons, with the aim of committing offences laid down by a law of BiH|no special punishment is laid down for such organising or associating to commit a particular offence|persons_min=3
+249.2|x|ANY|become a member of the group or association of st. 1 (association to commit offences)
+249.3|p|C|release from punishment a member who reveals the group or association|before committing an offence in it or for it
+249.4|o|C|impose a fine or prison of up to one year on the organiser|the organiser prevented the offence of st. 1 by revealing the group or association or otherwise|@
+249.4|p|C|release the organiser from punishment|the organiser prevented the offence of st. 1 by revealing the group or association or otherwise
+# čl. 250 Organizirani kriminal
+250.1|x|ANY|commit an offence laid down by a law of BiH as a member of a group for organised crime|no special punishment is laid down for the particular offence
+250.2|x|ANY|commit an offence as a member of a group for organised crime, for graver offences|the offence is laid down by a law of BiH and punishable by five years of prison or more; no special punishment is laid down for the particular offence|offence_prison_from_years=5
+250.3|x|ANY|organise or in any way lead a group for organised crime that by joint action commits or attempts an offence laid down by a law of BiH
+250.4|x|ANY|become a member of a group for organised crime that by joint action commits or attempts an offence laid down by a law of BiH|no special punishment is laid down for the particular offence
+250.5|p|C|release from punishment a member of the group for organised crime of st. 1 to 4 who reveals the group
+# čl. 251 Izvršenje krivičnopravnih sankcija
+251|o|Ministry of Justice of BiH, competent entity ministries and competent body of Brčko District|reach an agreement on the execution of criminal sanctions in institutions under the competence of the entities or the District|within three months from the entry into force of this Law|deadline_months=3; deadline_from=entry into force of this Law
+# čl. 252 Stupanje na snagu ovog zakona
+252|d|LAW|the Law entered into force on 1 March 2003||date=2003-03-01

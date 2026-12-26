@@ -202,6 +202,10 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
 
+## Administrative disputes (MH-2316)
+
+`corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.
+
 ## Law on obligations (MH-2320)
 
 Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only brcko`. The Assembly's register has no law on obligations (MH-2299).

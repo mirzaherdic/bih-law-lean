@@ -29,6 +29,19 @@ Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
 - **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
   speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.
 
+## Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316)
+
+Acts: `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine`
+
+- **Norms**: all 52 articles, in `scripts/corpus/entity_administrative_disputes_norms.txt` (with the RS law). Addressees as in the FBiH law (`corpus/notes/fbih.md`), with `Basic Court of the Brčko District (Osnovni sud)`,
+  `Appellate Court of the Brčko District (Apelacioni sud)`, `mayor (gradonačelnik)`. Items printed '1.' (čl. 9, 10, 23, 49) are further norms on the paragraph.
+- **References that do not fit**, kept as printed: čl. 27 st. 2 ('stavu 2 ovog člana'; the reasons are in st. 1), čl. 45 st. 3 ('člana 40 stav 1'; one paragraph), čl. 46 st. 3 ('zahtjevu iz člana 42').
+- **Leads for the candidate search, read but not searched or decided**:
+  - čl. 3 speaks of final decisions of the Appellate Court and čl. 32 sends legal remedies to the Zakon o parničnom postupku, while an appeal is expressly given only in čl. 46;
+  - čl. 48 st. 3 fines the responsible person 500 to 2,000 KM for not executing a decision, čl. 49 st. 2 the same range for a misdemeanour with the same act; fines against the Zakon o prekršajima čl. 12;
+  - čl. 24 (may annul an act whose lawfulness cannot be assessed) and čl. 30 st. 3 (must annul a null act);
+  - čl. 19 st. 1 gives the Appeals Commission 30 days; compare the time limits of the Zakon o upravnom postupku.
+
 ## Law on obligations applied in the District (MH-2320)
 
 `corpus/brcko/zakon-o-obligacionim-odnosima`: the SFRJ law to 57/89 without the articles in `meta.json` `excerpt`; every ingested article has its norms (2367).

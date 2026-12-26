@@ -1,0 +1,267 @@
+# GLAVA IV, security measures (mjere bezbjednosti)
+71 | d | LAW | purpose of security measures: to remove states or conditions that may influence the perpetrator to commit offences in future | within the general purpose of criminal sanctions
+72..1 | p | C | impose the security measure of compulsory psychiatric treatment and custody in a health institution on a perpetrator
+72..2 | p | C | impose the security measure of compulsory psychiatric treatment at liberty on a perpetrator
+72..3 | p | C | impose the security measure of compulsory treatment of addiction on a perpetrator
+72..4 | p | C | impose the security measure of a ban on exercising an occupation, activity or duty on a perpetrator
+72..5 | p | C | impose the security measure of a ban on attending certain sports events on a perpetrator
+72..6 | p | C | impose the security measure of a ban on approaching and communicating with a certain person on a perpetrator
+72..7 | p | C | impose the security measure of compulsory psychosocial treatment on a perpetrator
+72..8 | p | C | impose the security measure of removal from the common household on a perpetrator
+72..9 | p | C | impose the security measure of confiscation of objects on a perpetrator
+72..10 | p | C | impose the security measure of a ban on driving a motor vehicle on a perpetrator
+73 | p | C | impose one or more security measures on a perpetrator | the conditions this Code lays down for imposing them are met
+74.1 | o | C | impose compulsory psychiatric treatment and custody in a health institution | the perpetrator committed the offence in a state of mental incapacity (neuračunljivost) or substantially reduced capacity; the gravity of the offence and the degree of mental disturbance show a danger that the perpetrator could commit the same or a more serious offence; treatment and custody in such an institution are needed to remove the danger
+74.2 | o | C | discontinue the measure of st. 1 (compulsory psychiatric treatment and custody) | the court finds that the need for treatment and custody of the perpetrator in a health institution has ceased | | Mjeru bezbjednosti...zdravstvenoj ustanovi.
+74.2 | o | C | decide again every year whether treatment and custody in the health institution are still needed | | interval_years=1 | Sud svake godine...i dalje potrebno.
+74.3 | o | C | count the time spent in the health institution towards the length of the punishment imposed | the perpetrator committed the offence in a state of substantially reduced capacity and was sentenced to prison | | Učiniocu koji je...izrečene kazne.
+74.3 | p | C | order that the convicted person be sent to serve the rest of the prison sentence or be released on parole (uslovni otpust) | the perpetrator committed the offence in a state of substantially reduced capacity and was sentenced to prison; the time spent in the health institution is shorter than the punishment imposed | | Ako je to vrijeme...uslovni otpust.
+74.3 | o | C | take particularly into account the success of the treatment, the convicted person's state of health, the time spent in the health institution and the rest of the prison sentence not served | deciding on release on parole after treatment and custody in a health institution | | Pri odlučivanju...nije izdržao.
+74.4 | d | LAW | the measure of st. 1 (compulsory psychiatric treatment and custody) may last longer than the prison sentence | imposed along with a prison sentence
+75.1 | o | C | impose compulsory psychiatric treatment at liberty | the perpetrator committed the offence in a state of mental incapacity (neuračunljivost); the perpetrator could commit the same or a more serious offence; treatment at liberty is enough to remove the danger
+75.2 | p | C | impose the measure of st. 1 (compulsory psychiatric treatment at liberty) on a perpetrator without mental capacity for whom treatment and custody in a health institution were ordered | the court finds from the results of the treatment that treatment and custody in the institution are no longer needed, only treatment at liberty
+75.3 | p | C | impose compulsory psychiatric treatment at liberty also on a perpetrator who committed the offence in a state of substantially reduced capacity or who was released on parole under čl. 74 st. 3 | the conditions of st. 1 are met
+75.4 | x | C | let compulsory psychiatric treatment at liberty last longer than three years | | duration_years_max=3 | Mjera bezbjednosti...tri godine.
+75.4 | o | C | decide again every year whether treatment at liberty is still needed | | interval_years=1 | Sud svake godine...i dalje potrebno.
+75.5 | p | C | impose compulsory psychiatric treatment and custody in a health institution | a case of st. 1, 2 or 3 (compulsory psychiatric treatment at liberty); the perpetrator does not undergo the treatment at liberty, leaves it of their own accord, or despite the treatment becomes so dangerous to their surroundings that treatment in a health institution is needed
+76.1 | p | C | impose compulsory treatment of addiction | the perpetrator committed the offence under the decisive influence of addiction to alcohol or narcotic drugs; danger that because of the addiction they will commit offences in future too
+76.2 | o | C | have the measure of st. 1 (compulsory treatment of addiction) executed in an institution for the execution of punishment or in a health or other specialised institution | | | Mjera bezbjednosti...specijalizovanoj ustanovi.
+76.2 | o | C | count the time spent in the institution for the execution of this measure towards the prison sentence | compulsory treatment of addiction was imposed along with a prison sentence | | Ako je ova mjera...u kaznu zatvora.
+76.2 | d | LAW | compulsory treatment of addiction may last longer than the prison sentence imposed, but not longer than three years, and is executed at liberty after the time of the prison sentence has passed | imposed along with a prison sentence | duration_years_max=3 | U tom slučaju...na slobodi.
+76.3 | p | C | order the perpetrator to undergo treatment of addiction at liberty | when imposing a suspended sentence; taking particularly into account the perpetrator's readiness to undergo such treatment | | Pri izricanju...takvom liječenju.
+76.3 | p | C | order that the suspended sentence be revoked or that this measure be executed by force in a health or other specialised institution | treatment of addiction at liberty was ordered with a suspended sentence; the perpetrator does not undergo it without a justified reason or leaves it of their own accord | | Ako se učinilac...specijalizovanoj ustanovi.
+76.4 | d | LAW | compulsory treatment of addiction lasts until the reasons for which it was imposed are removed, but not longer than three years | | duration_years_max=3
+77.1 | o | C | impose a ban on the full or partial exercise of an occupation, activity or duty | the perpetrator abused their occupation, activity or duty to commit the offence; danger that by exercising it they will commit an offence again
+77.2 | o | C | impose a ban on the full exercise of an occupation, activity or duty that involves direct contact with children | the offence was committed to the detriment of the sexual integrity of a child
+77.3 | o | C | set the ban of st. 1 (occupation, activity or duty) at not less than one and not more than ten years from the finality of the decision, not counting the time spent in prison or in a health institution for custody and treatment | | ban_min_years=1; ban_max_years=10; deadline_from=finality of the decision | Sud određuje...trajanja ove mjere.
+77.3 | o | C | impose the ban of st. 2 (occupations with direct contact with children) without a time limit | | | Mjera bezbjednosti iz stava 2....ograničenja.
+77.4 | o | C | revoke the suspended sentence | the ban of st. 1 or 2 (occupation, activity or duty) was imposed along with the suspended sentence; the perpetrator breaks the ban during the probation time
+77.5 | p | LEG | make the imposition of the ban on an occupation, activity or duty compulsory by law
+78.1 | p | C | impose a ban on attending certain sports events | necessary for the protection of general safety
+78.2 | o | PERP | report in person to an official at the police station of the area where they happen to be, directly before the start of certain sports events, and stay in its premises during the event | the ban of st. 1 (attending certain sports events) was imposed
+78.3 | o | C | set the ban of st. 1 (attending certain sports events) at not less than one and not more than five years from the finality of the decision, not counting the time spent in prison | | ban_min_years=1; ban_max_years=5; deadline_from=finality of the decision
+78.4 | o | C | order that the suspended sentence will be revoked if the perpetrator breaks the ban on attending certain sports events or does not perform the duty of st. 2 (reporting to and staying at the police station) | the court imposes a suspended sentence
+78.5 | p | LEG | make the ban on attending certain sports events compulsory by law
+79.1 | p | C | for a set time ban the perpetrator from approaching the injured party at a set distance, from access to the area around their home or workplace, and from further disturbing or communicating with them | an offence with elements of violence; it can be justifiably expected that the further performance of such acts would be dangerous to the injured party
+79.2 | p | C | ban the perpetrator, by the measure of st. 1, from approaching and communicating with another person | such conduct of the perpetrator would be psychological harassment of the injured party
+79.3 | o | C | set the ban on approaching and communicating at not less than six months and not more than two years from the finality of the judgment, not counting the time spent serving prison or in a health institution for custody and treatment | | ban_min_months=6; ban_max_years=2; deadline_from=finality of the judgment
+79.4 | o | C | revoke the suspended sentence and impose the punishment that was determined (utvrđena kazna) | the perpetrator breaks the ban on approaching or communicating of st. 1 or 2 during the probation time set by the suspended sentence
+79.5 | o | C | revoke parole (uslovni otpust) | the perpetrator breaks the ban on approaching or communicating of st. 1 or 2 during parole
+80.1 | p | C | impose compulsory psychosocial treatment | an offence with elements of violence; the perpetrator's earlier life and psychological characteristics show a danger that they will repeat such or a similar offence; psychosocial treatment is needed to remove the danger
+80.2 | o | C | set compulsory psychosocial treatment at not less than six months and not more than two years from the finality of the decision | | duration_months_min=6; duration_years_max=2; deadline_from=finality of the decision
+80.3 | o | PRIS | execute compulsory psychosocial treatment in the prison | the measure was imposed along with a prison sentence | | Ako je ova...kazne zatvora.
+80.3 | o | C | revoke parole (uslovni otpust) | the convicted person, after release on parole, does not continue compulsory psychosocial treatment in another suitable institution | | Ako osuđeni...će se opozvati.
+80.4 | o | C | revoke the suspended sentence and impose the punishment that was determined (utvrđena kazna) | the perpetrator does not undergo compulsory psychosocial treatment during the probation time set by the suspended sentence
+81.1 | p | C | impose removal from the common household | an offence with elements of violence against a person with whom the perpetrator lives in a common household; danger that the perpetrator will again commit violence against a member of the household; removal is necessary to remove the danger
+81.2 | o | C | set removal from the common household at not less than six months and not more than two years, not counting the time spent serving prison or in an institution for treatment | | ban_min_months=6; ban_max_years=2
+81.3 | o | C | revoke parole (uslovni otpust) | the convicted person does not act according to the measure of removal from the common household or breaks it
+81.4 | o | PERP | leave the flat, house or other dwelling that forms the common household with the victim, in the presence of a police officer, at once after the judgment becomes final | removal from the common household was imposed
+81.5 | o | person removed from the household | contribute to the maintenance of the persons who stayed in the household in the way the court sets
+82.1 | o | C | confiscate objects and means created by the commission of the offence
+82.2 | o | C | confiscate from the perpetrator objects and means used or intended for the commission of the offence | whether they are owned by the perpetrator or by a third person
+82.3 | p | owner of the confiscated object or means | have the object or means returned | the owner did not take part in the offence; not where they knew or could have known that it would be used for the offence; not where they acquired it although they knew or could have known that it was used for or created by an offence
+82.4 | d | LAW | confiscation of objects not owned by the perpetrator does not affect the rights of third persons to compensation of damage from the perpetrator
+82.5 | p | C | confiscate objects and means also where the perpetrator of the unlawful act is not guilty | the conditions of st. 1 (created by the commission of the offence) are met
+82.6 | o | C | decide on the confiscation of objects in the procedure laid down by law also where criminal proceedings against the perpetrator are not possible | for factual or legal reasons
+82.7 | p | LEG | make the confiscation of objects or means or their destruction compulsory by law | | | Zakonom se može...uništavanje.
+82.7 | p | LEG | lay down by law special conditions for the confiscation of certain objects and means in particular cases | | | Zakonom se mogu...slučajevima.
+82.8 | d | LAW | confiscated objects and means become the property of Republika Srpska
+82a.1 | p | C | impose a ban on driving motor vehicles of a certain kind or category | an offence against the safety of public traffic; danger that the perpetrator will commit such an offence again when driving
+82a.2 | d | LAW | the measure of st. 1 (driving ban) comprises withdrawal of the driving licence or a ban on issuing one during the measure
+82a.3 | o | C | set the driving ban of st. 1 at not less than three months and not more than five years from the finality of the decision, not counting the time spent serving prison or in a health institution for custody and treatment | | ban_min_months=3; ban_max_years=5; deadline_from=finality of the decision
+82a.4 | d | LAW | the driving ban of st. 1 comprises a ban on using a foreign driving licence in the territory of Republika Srpska for three months to five years | the measure was imposed on a person who has a foreign driving licence | ban_min_months=3; ban_max_years=5
+82a.5 | o | C | apply čl. 66 and čl. 70 st. 7 to a perpetrator who does not comply with the driving ban | the ban was imposed along with a suspended sentence or with a punishment replaced by community service (rad u javnom interesu)
+# GLAVA V, confiscation of the material gain
+83.1 | o | C | confiscate the material gain obtained by an offence and the income or other benefits arising from it
+83.2 | o | C | confiscate the gain of st. 1 by the court decision that establishes the commission of the offence | under the conditions laid down by this Code
+83.3 | o | C | decide on the confiscation of the material gain in the procedure laid down by law also where criminal proceedings against the perpetrator are not possible | for legal or factual reasons
+83.4 | x | C | reduce the confiscated material gain by the amount of the means invested in the criminal activity
+84.1 | o | C | confiscate from the perpetrator money, valuables and any other material gain obtained by the offence | | | Od učinioca...krivičnim djelom
+84.1 | o | C | oblige the perpetrator to pay an amount of money proportionate to the material gain obtained | confiscation of the money, valuables or other gain is not possible | | ako oduzimanje nije...imovinskoj koristi.
+84.1 | o | C | confiscate the material gain obtained by the offence from the person to whom it was transferred | transferred without payment or for a payment that does not correspond to the real value; the person knew or could have known that the gain was obtained by an offence | | Imovinska korist pribavljena krivičnim djelom oduzeće...pribavljena krivičnim djelom.
+84.2 | o | C | confiscate property lawfully acquired with which the gain obtained by the offence was merged | only up to the assessed value of the gain obtained by the offence
+84.3 | o | C | apply the measures of this article, in the same way and to the same extent as to the gain, to income or other benefits from the gain obtained by the offence, from property into which it was converted or from property with which it was merged
+85.1 | o | C | order confiscation of the material gain in so far as it exceeds the property claim awarded to the injured party | a property claim was awarded to the injured party in the criminal proceedings
+85.2 | p | INJ | ask to be satisfied from the amount of the confiscated value | the injured party was referred to civil proceedings with their property claim; civil proceedings are started within six months from the finality of the decision referring to them; satisfaction is asked within three months from the finality of the decision establishing the claim | deadline_months=6; deadline_from=finality of the decision referring to civil proceedings
+85.3 | p | INJ | demand satisfaction from the confiscated value | the injured party did not file a property claim in the criminal proceedings; civil proceedings to establish the claim are started within three months from learning of the judgment confiscating the gain, at the latest two years from the finality of the confiscation decision; satisfaction is asked within three months from the finality of the decision establishing the claim | deadline_months=3; deadline_years=2
+# GLAVA VI, legal consequences of a conviction
+86.1 | d | LAW | convictions for certain offences or to certain punishments may have as a legal consequence the end or loss of certain rights or a ban on acquiring certain rights
+86.2 | d | LAW | legal consequences of a conviction cannot arise | a fine or a suspended sentence was imposed or the perpetrator was released from punishment
+86.3 | x | LEG | lay down legal consequences of a conviction otherwise than by law | | | Pravne posljedice...samo zakonom
+86.3 | d | LAW | legal consequences of a conviction arise by force of the law that lays them down | | | nastupaju po sili...propisane.
+87.1.1 | d | LAW | legal consequence (end or loss of rights): end of the performance of certain jobs or functions in bodies of Republika Srpska, state bodies, companies and other legal persons
+87.1.2 | d | LAW | legal consequence (end or loss of rights): end of employment or of the exercise of a certain title, occupation or profession
+87.1.3 | d | LAW | legal consequence (end or loss of rights): withdrawal of permits or approvals issued by decision of competent bodies of Republika Srpska, or of a status recognised by decision of competent bodies
+87.1.4 | d | LAW | legal consequence (end or loss of rights): withdrawal of decorations
+87.2.1 | d | LAW | legal consequence (ban on acquiring rights): ban on performing certain jobs or functions in bodies of Republika Srpska, companies and other legal persons
+87.2.2 | d | LAW | legal consequence (ban on acquiring rights): ban on appearing in the press, on radio, television or at public gatherings, on publishing activity or on taking part in founding associations
+87.2.3 | d | LAW | legal consequence (ban on acquiring rights): ban on acquiring a certain occupation or a promotion in service
+87.2.4 | d | LAW | legal consequence (ban on acquiring rights): ban on acquiring certain permits or approvals granted by decision of competent bodies
+88.1 | d | LAW | legal consequences of a conviction arise on the day the judgment becomes final
+88.2 | x | AUTH | apply a legal consequence consisting in a ban on acquiring certain rights for more than five years from the day the punishment was served, remitted or time-barred | unless a law lays down a shorter time for a certain legal consequence | ban_max_years=5; deadline_from=punishment served, remitted or time-barred
+88.3 | d | LAW | legal consequences of a conviction end when the conviction is deleted
+# GLAVA VII, rehabilitation and data from the criminal record
+89.1 | d | LAW | by rehabilitation the conviction is deleted, all its legal consequences end and the convicted person is considered not convicted (neosuđivan)
+89.2 | d | LAW | rehabilitation arises either by force of law (zakonska rehabilitacija) or by a court decision on the request of the convicted person (sudska rehabilitacija)
+89.3 | d | LAW | rehabilitation does not affect rights of third persons based on the conviction
+89.4 | p | CON | enjoy, also before rehabilitation, all rights laid down by the constitution, laws and other regulations | after prison or juvenile prison is served, remitted or time-barred; except rights limited by a security measure imposed or by a legal consequence of the conviction | | Poslije izdržane...posljedice osude.
+89.4 | p | CON | enjoy the rights of st. 4 (all rights laid down by the constitution, laws and other regulations) also on parole (uslovni otpust) | except rights limited by a security measure imposed or by a legal consequence of the conviction | | Ovo vrijedi...otpustu.
+89.5 | x | REC | delete a conviction to life imprisonment or a conviction for an offence committed to the detriment of the sexual integrity of a child
+90.1 | d | LAW | rehabilitation by force of law (zakonska rehabilitacija) can apply only to persons not previously convicted or by law considered not convicted
+90.2.1 | d | LAW | deletion by force of law of a conviction releasing from punishment: one year from the finality of the court decision | no new offence in that time | deletion_years=1; deadline_from=finality of the court decision
+90.2.2 | d | LAW | deletion by force of law of a suspended sentence: one year from the end of the probation time | no new offence in that time | deletion_years=1; deadline_from=end of the probation time
+90.2.3 | d | LAW | deletion by force of law of a conviction to a fine, withdrawal of the driving licence or prison of up to one year: three years | no new offence in that time | deletion_years=3; deadline_from=punishment executed, served, remitted or time-barred
+90.2.4 | d | LAW | deletion by force of law of a conviction to prison of more than one and up to three years: five years | no new offence in that time | deletion_years=5; deadline_from=punishment executed, served, remitted or time-barred
+90.2.5 | d | LAW | deletion by force of law of a conviction to prison of more than three and up to five years: ten years | no new offence in that time | deletion_years=10; deadline_from=punishment executed, served, remitted or time-barred
+90.2.6 | d | LAW | deletion by force of law of a conviction to prison of more than five and up to ten years: 15 years | no new offence in that time | deletion_years=15; deadline_from=punishment served, remitted or time-barred
+90.3 | d | LAW | rehabilitation by force of law does not arise if an accessory punishment is not executed, if criminal proceedings for a new offence last, if the confiscation of the material gain obtained by the offence is not fully executed or if security measures imposed still last
+90.4 | d | LAW | the conviction is considered deleted at the moment when the conditions of this article for its deletion from the criminal record are met
+91.1 | p | C | order the deletion from the criminal record of a conviction to prison of more than ten years | the convicted person requests it; twenty years have passed since the punishment was served, remitted or time-barred; the convicted person committed no new offence in that time | prison_over_years=10; deletion_years=20; deadline_from=punishment served, remitted or time-barred
+91.2 | o | C | take into account the convicted person's conduct after serving the punishment, the nature of the offence and other circumstances that may matter for whether deletion is justified | deciding on the deletion of a conviction
+91.3 | x | C | grant rehabilitation by court decision (sudska rehabilitacija) | criminal proceedings for a new offence last or the confiscation of the material gain obtained by the offence is not fully executed
+92.1 | o | REC | enter all final judgments in the criminal record, under the Rulebook on keeping the criminal record | | | Sve pravosnažno...kaznene evidencije
+92.1 | c | MINJ | adopt the Rulebook on keeping the criminal record (Pravilnik o vođenju kaznene evidencije) | | | Pravilnikom o vođenju...ministar pravde
+92.2 | o | REC | keep, within the criminal record, a special register of persons finally convicted of offences committed to the detriment of the sexual integrity of a child | | | U okviru...djeteta.
+92.2 | d | LAW | the content and extent of the data of the special register, their keeping and the conditions for giving data from it are regulated by a special regulation | | | Sadržaj i obim...propisom.
+93.1 | p | REC | give data from the criminal record to a court, the prosecutor's office and the bodies of internal affairs in connection with criminal proceedings against a person previously convicted, to the bodies competent for the execution of criminal sanctions, and to the competent bodies taking part in proceedings for amnesty, pardon or deletion of a conviction
+93.2 | p | REC | give data from the criminal record to competent bodies, companies and other legal persons | on a reasoned request; certain legal consequences of the conviction or security measures still last, or there is a justified interest based on law
+93.3 | d | LAW | giving data from the special register of persons finally convicted of offences committed to the detriment of the sexual integrity of a child is regulated by a special regulation
+93.4 | x | REC | give anyone data on a deleted conviction
+93.5 | x | A | require citizens to submit evidence that they have or have not been convicted
+93.6 | p | REC | give citizens data on whether they have or have not been convicted | at their request; only if they need the data to exercise their rights or interests
+94.1 | p | C | decide that the security measure of a ban on exercising an occupation, activity or duty ends | three years have passed since the day it began to be applied | deadline_years_min=3; deadline_from=application of the measure
+94.2 | p | C | order that a legal consequence of the conviction consisting in a ban on acquiring a certain right ends | three years have passed since the punishment was served, remitted or time-barred | deadline_years_min=3; deadline_from=punishment served, remitted or time-barred
+94.3 | o | C | take into account the convicted person's conduct after the conviction, their readiness to compensate the damage caused by the offence and return the material gain, and other circumstances that show that ending the measure or consequence is justified | assessing whether to end a security measure or a legal consequence of the conviction
+94.4 | d | LAW | the end of legal consequences of a conviction does not affect rights of third persons based on the conviction
+# GLAVA VIII, limitation (zastarjelost)
+95.1.1 | x | P | undertake criminal prosecution after 40 years from the offence | the law allows a punishment of more than twenty years for the offence | limitation_years=40; deadline_from=commission of the offence
+95.1.2 | x | P | undertake criminal prosecution after 30 years from the offence | the law allows prison of more than fifteen years for the offence | limitation_years=30; deadline_from=commission of the offence
+95.1.3 | x | P | undertake criminal prosecution after 25 years from the offence | the law allows prison of more than ten years for the offence | limitation_years=25; deadline_from=commission of the offence
+95.1.4 | x | P | undertake criminal prosecution after 20 years from the offence | the law allows prison of more than five years for the offence | limitation_years=20; deadline_from=commission of the offence
+95.1.5 | x | P | undertake criminal prosecution after 15 years from the offence | the law allows prison of more than three years for the offence | limitation_years=15; deadline_from=commission of the offence
+95.1.6 | x | P | undertake criminal prosecution after 10 years from the offence | the law allows prison of more than one year for the offence | limitation_years=10; deadline_from=commission of the offence
+95.1.7 | x | P | undertake criminal prosecution after 5 years from the offence | the law allows prison of up to one year or a fine for the offence | limitation_years=5; deadline_from=commission of the offence
+95.2 | o | C | determine the limitation period by the heaviest punishment laid down | several punishments are laid down for the offence
+95.3 | d | LAW | prosecution of offences for which life imprisonment is laid down is not subject to limitation
+96.1 | d | LAW | limitation of prosecution runs from the day the offence was committed, or, where the consequence caused by it occurs later, from the day the consequence occurred
+96.2 | d | LAW | limitation of prosecution for continuing offences (trajna krivična djela) runs from the moment the unlawful state ends
+96.3 | d | LAW | limitation runs from the day the victim comes of age | offences against sexual integrity, marriage and family committed to the detriment of a child
+96.4 | d | LAW | limitation does not run while prosecution by law cannot begin or be continued
+96.5 | d | LAW | limitation is interrupted by every procedural act undertaken to detect and prosecute the perpetrator for the offence committed
+96.6 | d | LAW | limitation is interrupted also when the perpetrator commits another offence while it runs
+96.7 | d | LAW | with every interruption limitation starts to run again
+96.8 | d | LAW | prosecution is time-barred in any case when twice the time the law requires for limitation of prosecution has passed
+97..1 | x | C | execute the punishment imposed after 40 years | prison of more than twenty years was imposed | limitation_years=40
+97..2 | x | C | execute the punishment imposed after 30 years | prison of more than fifteen years was imposed | limitation_years=30
+97..3 | x | C | execute the punishment imposed after 25 years | prison of more than ten years was imposed | limitation_years=25
+97..4 | x | C | execute the punishment imposed after 20 years | prison of more than five years was imposed | limitation_years=20
+97..5 | x | C | execute the punishment imposed after 15 years | prison of more than three years was imposed | limitation_years=15
+97..6 | x | C | execute the punishment imposed after 10 years | prison of more than one year was imposed | limitation_years=10
+97..7 | x | C | execute the punishment imposed after 5 years | prison of up to one year or a fine was imposed | limitation_years=5
+97..8 | d | LAW | the execution of life imprisonment is not subject to limitation
+98.1 | x | C | execute a fine imposed as an accessory punishment or the withdrawal of the driving licence after five years | | limitation_years=5; deadline_from=finality of the judgment
+98.2 | x | C | execute security measures after five years | | limitation_years=5; deadline_from=finality of the decision
+99.1 | d | LAW | limitation of the execution of a punishment runs from the day the judgment became final, or, where a suspended sentence was revoked, from the day the decision on revocation became final
+99.2 | d | LAW | limitation of execution does not run while by law the punishment cannot be executed
+99.3 | d | LAW | limitation of execution is interrupted by every act of the competent body undertaken to execute the punishment
+99.4 | d | LAW | with every interruption limitation of execution starts to run again
+99.5 | d | LAW | the execution of a punishment is time-barred in any case when twice the time the law requires for its limitation has passed | not while the execution of the punishment is under way
+99.6 | d | LAW | st. 2, 3, 4 and 5 (suspension, interruption and absolute limitation of execution) apply accordingly to limitation of the execution of security measures
+# GLAVA IX, amnesty and pardon
+100 | d | LAW | amnesty: persons covered by the act of amnesty are released from prosecution or fully or partly from the execution of the punishment, the punishment imposed is replaced by a more lenient one, the conviction is deleted or a certain legal consequence of the conviction is ended
+101.1 | d | LAW | pardon: a person specified by name is fully or partly released from the execution of the punishment, the punishment imposed is replaced by a more lenient one or by a suspended sentence, the conviction is deleted, or a legal consequence of the conviction or a security measure is ended or shortened
+101.2 | x | authority granting pardon | pardon a person sentenced to life imprisonment before they have served twenty-five years of prison | | served_min_years=25
+102 | d | LAW | amnesty and pardon do not affect rights of third persons based on the conviction
+# GLAVA X, liability of legal persons
+103.1 | d | LAW | Glava X lays down the liability of a legal person for an offence the perpetrator committed in its name, for its account or for its benefit | except Bosnia and Herzegovina, Republika Srpska, the Federation of BiH, Brčko District, a canton, city, municipality and local community
+103.2 | d | LAW | the application of certain punishments or other criminal sanctions for legal persons may be excluded or limited for certain legal persons | under the conditions laid down by this Code
+103.3 | d | LAW | the provisions of the general part of this Code apply accordingly to legal persons | Glava X does not provide otherwise
+103.4 | o | C | conduct criminal proceedings against legal persons under the Law on Criminal Procedure of Republika Srpska
+104.1 | d | LAW | a domestic or foreign legal person is liable for offences committed in the territory of Republika Srpska | in accordance with this Code
+104.2 | d | LAW | a domestic or foreign legal person with its seat or activity in the territory of Republika Srpska is liable for an offence committed outside that territory | in accordance with this Code; the offence is against Republika Srpska, its citizens or domestic legal persons
+104.3 | d | LAW | a domestic legal person is liable for an offence committed outside the territory of Republika Srpska against a foreign state, foreign citizens or foreign legal persons | in accordance with this Code; under the conditions of čl. 12
+105..1 | d | LAW | a legal person is liable for an offence the perpetrator committed in its name, for its account or for its benefit | the features of the offence arise from a decision, order or approval of its managing or supervisory bodies
+105..2 | d | LAW | a legal person is liable for an offence the perpetrator committed in its name, for its account or for its benefit | its managing or supervisory bodies influenced the perpetrator or enabled them to commit the offence
+105..3 | d | LAW | a legal person is liable for an offence the perpetrator committed in its name, for its account or for its benefit | the legal person has at its disposal a material gain realised unlawfully or uses objects created by the offence
+105..4 | d | LAW | a legal person is liable for an offence the perpetrator committed in its name, for its account or for its benefit | its managing or supervisory bodies failed to exercise due supervision of the lawfulness of the workers' work
+106.1 | d | LAW | a legal person is liable for the offence also where the perpetrator is not criminally liable for it | the conditions of čl. 105 are met
+106.2 | d | LAW | the liability of a legal person does not exclude the criminal liability of natural or responsible persons for the offence committed
+106.3 | d | LAW | a legal person may be liable for offences committed by negligence | under the conditions of čl. 105 tač. 4 (failure of due supervision) | | Za krivična djela...ovog zakonika | čl. 105 tač. 4
+106.3 | p | C | punish a legal person more mildly | it is liable for an offence committed by negligence under čl. 105 tač. 4 | | u tom slučaju...kazniti. | čl. 105 tač. 4
+106.4 | d | LAW | a legal person is liable within the limits of the perpetrator's liability | apart from the perpetrator there is no other person or body in the legal person that could direct or supervise the perpetrator
+107.1 | d | LAW | a legal person in bankruptcy or liquidation may be liable for an offence whether it was committed before or during the bankruptcy or liquidation proceedings | | | Pravno lice...toku postupka stečaja ili likvidacije
+107.1 | x | C | impose a punishment on a legal person in bankruptcy or liquidation proceedings | | | ali se pravnom licu...ne izriče kazna
+107.1 | o | C | impose the security measure of confiscation of objects or confiscate the material gain obtained by the offence | the legal person is in bankruptcy or liquidation proceedings | | pravnom licu u postupku...krivičnim djelom.
+107.2 | o | C | impose the punishments and other criminal sanctions on the legal successor of the legal person whose criminal liability was established | the legal person ceased to exist before the criminal proceedings ended with final effect; its criminal liability was established in the proceedings; its managing or supervisory bodies knew of the offence before it ceased to exist
+107.3 | o | C | impose the security measure of confiscation of objects on, or confiscate the material gain obtained by the offence from, the legal successor of a legal person whose criminal liability was established | the managing or supervisory bodies knew of the offence
+107.4 | o | C | execute the criminal sanction imposed under st. 2 and 3 (on the legal successor) | the legal person ceased to exist after the criminal proceedings ended with final effect
+108.1 | d | LAW | a legal person is liable where the perpetrator began the planned offence but did not complete it (attempt) | under the conditions of čl. 105; the law lays down punishment also for the attempt of that offence
+108.2 | o | C | punish the legal person for an attempt with the punishment laid down for the completed offence | | | Pravno lice...dovršeno krivično djelo
+108.2 | p | C | punish the legal person more mildly for an attempt | | | a može se i blaže kazniti
+108.3 | p | C | release the legal person from punishment | its managing or supervisory bodies prevented the perpetrator from completing the offence begun
+109.1 | d | LAW | each legal person is liable under čl. 105 | two or more legal persons take part in committing the offence (saučesništvo)
+109.2 | d | LAW | each legal person is liable within the limits of its own liability, independently of the liability of the other legal persons | complicity of legal persons under st. 1
+110.1 | p | C | punish a legal person more mildly | its managing or supervisory body voluntarily reports the perpetrator after the offence was committed
+110.2 | p | C | release a legal person from punishment | after the offence its managing or supervisory body decides to return the material gain realised unlawfully, to remove the harmful consequences caused or to communicate data on the grounds for the liability of other legal persons
+111..1 | p | C | impose a fine on a legal person for an offence
+111..2 | p | C | impose the punishment of confiscation of property on a legal person for an offence
+111..3 | p | C | impose the punishment of termination of the legal person for an offence
+112.1 | o | C | keep the fine for a legal person between 5,000 KM and 5,000,000 KM | | fine_min_km=5000; fine_max_km=5000000
+112.2 | p | C | impose on a legal person a fine whose highest measure is twice the damage caused or the gain obtained | the legal person's offence caused material damage to another or obtained an unlawful material gain | multiplier=2
+112.3 | o | C | carry out forced collection of the fine without delay | the fine is not paid within the time set by the judgment
+113.1 | p | C | impose the punishment of confiscation of property on a legal person | the offence is punishable by prison of five years or a heavier punishment | offence_prison_from_years=5
+113.2 | p | C | confiscate at least half of the property of the legal person, a larger part of it or all of it | the activity of the legal person was used wholly or predominantly to commit the offence | share_min=1/2
+113.3 | p | creditor | be satisfied from the confiscated bankruptcy estate | bankruptcy proceedings are a consequence of the punishment of confiscation of property
+114.1 | p | C | impose the punishment of termination of the legal person | the activity of the legal person was used wholly or predominantly to commit the offence
+114.2 | p | C | impose the punishment of confiscation of property along with the punishment of termination of the legal person
+114.3 | o | C | order the opening of liquidation proceedings | the punishment of termination of the legal person was imposed
+114.4 | p | creditor | be paid from the property of the legal person | the punishment of termination of the legal person was imposed on it
+115.1 | o | C | take into account the economic power of the legal person, besides the general rules for determining punishment | determining the punishment of a legal person
+115.2 | x | C | impose on a legal person a fine exceeding half the value of its property | the offence is one for which confiscation of property is imposed along with the fine | share_max=1/2
+116..1 | p | C | impose on a legal person the security measure of publication of the judgment, besides confiscation of objects
+116..2 | p | C | impose on a legal person the security measure of a ban on performing a certain economic activity, besides confiscation of objects
+117.1 | o | C | impose the security measure of publication of the judgment | it would be useful for the public to learn of the conviction, especially where publication would help to remove a danger to human life or health, ensure traffic safety or bring some benefit to the economy
+117.2 | o | C | assess whether to publish the conviction in the press, on radio or television or in several media, and whether to publish its reasoning in full or in extract | having regard to the significance of the offence and the need for the public to learn of the conviction; taking into account that the manner of publication should inform all in whose interest the judgment is published
+118.1 | p | C | by the security measure of a ban on a certain activity, ban a legal person from producing certain products, performing certain jobs, or engaging in certain trade in goods or other business or activities
+118.2 | o | C | impose the measure of st. 1 (ban on a certain activity) on a legal person | its further engagement in the activity would be dangerous to human life and health or harmful to the economic or financial operations of other persons or to the economy, or it was already punished for the same or a similar offence in the two years before the offence
+118.3 | o | C | set the ban of st. 1 (certain activity of a legal person) at one to five years from the finality of the conviction | | ban_min_years=1; ban_max_years=5; deadline_from=finality of the conviction
+119.1 | o | C | confiscate from the legal person the material gain obtained by the offence | the legal person obtained a material gain by the offence
+119.2 | o | C | confiscate the material gain from the legal successor or successors | it cannot be confiscated from the legal person because the legal person has ceased to exist | | Ukoliko se...pravnih sljednikâ
+119.2 | o | C | confiscate the material gain from the founders of the legal person, or the shareholders or members of the company, who are jointly and severally obliged to pay the amount of money corresponding to the gain obtained | it cannot be confiscated from the legal person because the legal person has ceased to exist; there are no legal successors | | Ukoliko se...prestalo da postoji + a ako oni ne postoje...imovinskoj koristi.
+120.1.1 | d | LAW | legal consequence of the conviction of a legal person: ban on working on the basis of a permit, authorisation or concession issued by competent bodies of the state
+120.1.2 | d | LAW | legal consequence of the conviction of a legal person: ban on working on the basis of a permit, authorisation or concession issued by competent institutions of Republika Srpska
+120.2 | d | LAW | legal consequences of the conviction of a legal person may arise also where a fine was imposed on it for the offence
+121.1 | d | LAW | čl. 95 applies to limitation of the prosecution of a legal person
+121.2.1 | x | C | execute a fine imposed on a legal person after five years | | limitation_years=5; deadline_from=finality of the judgment
+121.2.2 | x | C | execute the punishment of confiscation of property or of termination of the legal person after ten years | | limitation_years=10; deadline_from=finality of the judgment
+121.3 | x | C | execute a security measure imposed on a legal person after three years | | limitation_years=3; deadline_from=finality of the decision
+122 | d | LAW | legal persons may be criminally liable for offences of this Code and for other offences laid down by laws of Republika Srpska
+# GLAVA XI, meaning of terms
+123.1.1 | d | LAW | territory of Republika Srpska: the land territory and water surfaces within its borders and the air space above them
+123.1.2 | d | LAW | criminal legislation of Republika Srpska: this Code and all criminal provisions in other laws of Republika Srpska
+123.1.3 | d | LAW | official (službeno lice): an elected or appointed functionary in bodies of legislative, executive and judicial power, units of local self-government and other bodies and public institutions or services that perform administrative, professional and other tasks within the rights and duties of the authority that founded them; a constitutional court judge, judge, prosecutor or attorney general (pravobranilac); a person who permanently or occasionally performs official duty in those public bodies or institutions, a notary, enforcement officer (izvršitelj) and arbitrator; an authorised person in a company or other legal person entrusted with public powers by law, a regulation based on law or an arbitration agreement, who performs a certain duty within those powers; another person who performs a certain official duty on the basis of a law or a regulation based on law; and a person factually entrusted with certain official duties
+123.1.4 | d | LAW | where only an official or a responsible person is named as perpetrator of certain offences, all those persons may be perpetrators of them | unless the features of the offence or a regulation show that only some of them can be
+123.1.5 | d | LAW | foreign official (strano službeno lice): a member of a legislative, executive, administrative or judicial body of a foreign state, a public functionary of an international organisation and its bodies, a judge or other functionary of an international court, or another official of an international court working with or without payment, in service in Republika Srpska | | | strano službeno lice...u Republici Srpskoj.
+123.1.5 | d | LAW | also considered a foreign official: a member, functionary or officer of a legislative or executive body of a foreign state; a judge, juror, member, functionary or officer of a court of a foreign state or of an international court; a prosecutor; a member, functionary or officer of an international organisation and its bodies; an arbitrator in foreign or international arbitration; another foreign person who performs a certain official duty on the basis of a law or a regulation based on law; and a person factually entrusted with certain official duties for a foreigner in Republika Srpska (owners, co-owners, representatives of firms in Republika Srpska) | | | Stranim službenim licem...firmi u Republici Srpskoj)
+123.1.6 | d | LAW | responsible person (odgovorno lice) in a legal person: a person who on the basis of law, regulation or authorisation performs certain tasks of management, supervision or other tasks of the legal person's activity, and a person factually entrusted with those tasks | | | odgovornim licem...tih poslova.
+123.1.6 | d | LAW | an official is also considered a responsible person | offences for which a responsible person is named as perpetrator; the offences are not laid down in the chapter on offences against official duty or as offences of an official | | Odgovornim licem smatra se...službenog lica
+123.1.7 | d | LAW | child as the victim of an offence: a person under eighteen | | age_under=18
+123.1.8 | d | LAW | several persons (više lica): at least two persons | | count_min=2
+123.1.9 | d | LAW | group (grupa): at least three persons connected for the occasional or permanent commission of offences; it need not have defined roles of its members, continuity of membership or a developed structure | | count_min=3
+123.1.10 | d | LAW | organised criminal group (organizovana kriminalna grupa): an association of three or more persons, the organiser or leader included, who associated to commit offences punishable by prison of three years or a heavier punishment | | count_min=3; offence_prison_from_years=3
+123.1.11 | d | LAW | secret of Republika Srpska: data or a document designated as such by law, another regulation or a general act of the competent body adopted on the basis of law, whose disclosure would have harmful consequences for the security or interest of Republika Srpska
+123.1.12 | d | LAW | official secret (službena tajna): data or a document declared an official secret by a law or another regulation of Republika Srpska or by a general act of a competent institution of Republika Srpska adopted on the basis of law
+123.1.13 | d | LAW | professional secret (profesionalna tajna): data on the personal or family life of clients (stranke) that lawyers, defence counsel, notaries, doctors or other health workers, religious confessors and other professionals learn in exercising their occupation or profession
+123.1.14 | d | LAW | business secret (poslovna tajna): data and documents declared a business secret by law, another regulation or a decision of the competent body, whose disclosure would have or could have harmful consequences for a company or other legal person
+123.1.15 | d | LAW | document (dokument ili isprava): any object suitable or intended to serve as evidence of a fact relevant to legal relations
+123.1.16 | d | LAW | money (novac): metal and paper money that is by law in circulation in Bosnia and Herzegovina or in a foreign state
+123.1.17 | d | LAW | value tokens (znaci za vrijednost) include foreign value tokens and domestic and foreign postage stamps no longer in circulation
+123.1.18 | d | LAW | movable thing (pokretna stvar) includes any energy produced or collected to give light, heat or motion, a telephone impulse, and registered data resulting from electronic data processing (computer data or program)
+123.1.19 | d | LAW | force (sila) includes the use of hypnosis or stupefying means | with the aim of bringing someone against their will into an unconscious state or making them unable to resist
+123.1.20 | d | LAW | motor vehicle (motorno vozilo): any motor-driven means of transport in land, water and air traffic
+123.1.21 | d | LAW | hate crime (krivično djelo iz mržnje): an offence committed wholly or partly because of a person's race, national or ethnic affiliation, language, religious belief, skin colour, sex or sexual orientation, state of health or other personal characteristic
+123.1.22 | d | LAW | the offence exists whether the act was done once or several times | the act of the offence is defined by an imperfective verb (trajni glagol)
+123.1.23 | d | LAW | the expression 'shall not be punished' (neće se kazniti) means that in that case there is no criminal offence
+123.1.24 | d | LAW | material gain from an offence (imovinska korist): the direct gain, consisting of any increase or prevented decrease of property that came about by committing the offence, the property into which the direct gain was converted or changed, and any other benefit obtained from the direct gain or from that property, whether in the territory of Republika Srpska or outside it
+123.1.25 | d | LAW | property (imovina): property of any kind, material or immaterial, movable or immovable, and legal documents or instruments proving the right to such property
+123.2 | d | LAW | grammatical expressions for the male or female gender cover both sexes and are used in the corresponding grammatical gender when this Code is applied

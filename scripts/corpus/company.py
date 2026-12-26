@@ -22,6 +22,10 @@
                      of 67/13 (legacy .doc, its Word list numbers lost) is checked word by word against the 67/13 gazette
                      page APIF posted (Wayback Machine; its letters read with shifted_cyrillic.py), which gives back the
                      paragraph numbers, and the three amending laws are applied by amend.py (RS_ACTS).
+  rs-companies       Закон о привредним друштвима (RS) 127/08 with 58/09, 100/11, 67/13, 100/17, 82/19, 17/23 and 45/25
+                     (MH-303), built the same way: the Assembly's Latin text is corrected to the gazette page (a YU
+                     Cyrillic font), written in Cyrillic and compared with it again keeping case and punctuation; its
+                     division and section titles are read by companies_outline.
 
 fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json
 notes ("replace" and "join", fetch_act.prepare). The Brčko Zakon o preduzećima has a fourth division level
@@ -53,6 +57,7 @@ from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of,
                        split_articles)
 from tax import BRCKO_LETTERHEAD, brcko_page, brcko_url, split_lines  # noqa: E402
 import fbih_register  # noqa: E402
+import fetch_act  # noqa: E402
 from property import BILLS, BILLS_2026, COURT, COURT_SOURCE  # noqa: E402
 import rs_education  # noqa: E402
 
@@ -556,6 +561,451 @@ RS_ACTS = {
         "recipe": "company.py",
         "other_urls": ["https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=registraciji%20poslovnih"],
     },
+}
+
+# The RS Ministry of Energy and Mining posts the gazette pages of the Zakon o privrednim društvima and of five of its amending
+# laws (mper/PAO/Documents on vladars.rs); read from the Wayback Machine (vladars.rs does not answer from the runner).
+MPER = "https://web.archive.org/web/{}id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/"
+
+# Where the Assembly's adopted text of 127/08 words the law differently from the gazette page: (article, adopted wording,
+# gazette wording, occurrences in the article[, title field]); amend.py replaces them (whole words) before the amendments.
+# "drukčije" for the gazette's "drugačije" (25 places), "sati"/"sata" for "časova"/"časa", ekavian "izveštaj",
+# "vrednosti", "poslednji", typing errors ("nadležog", "komlementara", "knjugu", "duštvo", "otvrenog", "usplate"), case
+# and number (čl. 26 "kojom", 169 "dokumenta", 247 "kojim", 363 "članovima", 441 "članu"), and two article titles and
+# one section title.
+CORRECTIONS_127_08 = [
+    ('čl. 26', 'kojim', 'kojom', 1),
+    ('čl. 38', '(2) Informacija čije', '(2) Informacije čije', 1),
+    ('čl. 50', 'drukčije', 'drugačije', 1),
+    ('čl. 66', 'izveštaja', 'izvještaja', 1),
+    ('čl. 70', 'drukčije', 'drugačije', 1),
+    ('čl. 75', 'drukčije', 'drugačije', 1),
+    ('čl. 78', 'drukčije', 'drugačije', 1),
+    ('čl. 78', 'nadležog', 'nadležnog', 1),
+    ('čl. 95', 'komlementara', 'komplementara', 1),
+    ('čl. 115', 'knjugu', 'knjigu', 1),
+    ('čl. 134', 'sati', 'časova', 1),
+    ('čl. 140', 'drukčije', 'drugačije', 1),
+    ('čl. 164', 'navođem', 'navođenjem', 1),
+    ('čl. 169', 'dokumenata', 'dokumenta', 1),
+    ('čl. 181', 'drukčije', 'drugačije', 1),
+    ('čl. 209', 'drukčije', 'drugačije', 1),
+    ('čl. 212', 'financijskih', 'finansijskih', 1),
+    ('čl. 216', 'duštvo', 'društvo', 1),
+    ('čl. 218', 'poslednji', 'posljednji', 1),
+    ('čl. 231', 'smanjen osnovnog kapital', 'smanjen osnovni kapital', 1),
+    ('čl. 238', 'registaru', 'registru', 1),
+    ('čl. 244', 'registaru', 'registru', 1),
+    ('čl. 247', 'kojem', 'kojim', 1),
+    ('čl. 267', 'drukčije', 'drugačije', 1),
+    ('čl. 269', 'sati', 'časova', 1),
+    ('čl. 270', 'drukčije', 'drugačije', 1),
+    ('čl. 275', 'sata', 'časa', 1),
+    ('čl. 275', 'sati', 'časova', 2),
+    ('čl. 281', 'drukčije', 'drugačije', 1),
+    ('čl. 300', 'drukčije', 'drugačije', 1),
+    ('čl. 302', 'upražnjeno mjesta', 'upražnjeno mjesto', 1),
+    ('čl. 302', 'drukčije', 'drugačije', 1),
+    ('čl. 303', 'drukčije', 'drugačije', 1),
+    ('čl. 312', 'potpisuje', 'potpisuju', 1),
+    ('čl. 323', 'kompletnostnosti', 'kompletnosti', 1),
+    ('čl. 323', 'dostavljaju', 'dostavlja', 1),
+    ('čl. 324', 'otvrenog', 'otvorenog', 1),
+    ('čl. 334', 'drukčije', 'drugačije', 1),
+    ('čl. 350', 'drukčije', 'drugačije', 1),
+    ('čl. 351', 'drukčije', 'drugačije', 1),
+    ('čl. 362', 'primjenjuje', 'primjenjuju', 1),
+    ('čl. 363', 'ili članova društva podnijeti', 'ili članovima društva podnijeti', 1),
+    ('čl. 364', 'odgovora', 'odgovara', 1),
+    ('čl. 366', 'drukčije', 'drugačije', 1),
+    ('čl. 368', 'podrazumijeva', 'podrazumijevaju', 1),
+    ('čl. 372', 'vrednosti', 'vrijednosti', 1),
+    ('čl. 374', 'dijeljenika', 'djeljenika', 2),
+    ('čl. 374', 'društvo dijeljenik prenosi', 'društvo djeljenik prenosi', 1),
+    ('čl. 374', 'drukčije', 'drugačije', 1),
+    ('čl. 385', 'izještaju', 'izvještaju', 1),
+    ('čl. 387', 'drukčije', 'drugačije', 2),
+    ('čl. 388', 'vrednosti', 'vrijednosti', 1),
+    ('čl. 399', 'drukčije', 'drugačije', 1),
+    ('čl. 406', 'čije', 'čiji', 1),
+    ('čl. 412', 'toj osnovi', 'tom osnovu', 1),
+    ('čl. 413', 'toj osnovi', 'tom osnovu', 1),
+    ('čl. 413', 'dijeljenika', 'djeljenika', 4),
+    ('čl. 424', 'drukčije', 'drugačije', 1),
+    ('čl. 441', 'usplate', 'isplate', 1),
+    ('čl. 441', 'suprotno član 228. stav 5, čl.', 'suprotno članu 228. stav 5, čl.', 1),
+    ('čl. 441', 'izveštaj', 'izvještaj', 1),
+    ('čl. 441', 'suprotno član 228. stav 5. i član 230.', 'suprotno članu 228. stav 5. i članu 230.', 1),
+    ('čl. 442', 'drukčije', 'drugačije', 1),
+    ('čl. 259', 'Objava', 'Objavljivanje', 1, 'heading'),
+    ('čl. 342', 'Objava', 'Objavljivanje', 1, 'heading'),
+    ('*', 'između ortaka i društva', 'između ortaka društva', 5, 'section'),
+]
+
+
+def correction_edits(rows: list[tuple]) -> list[dict]:
+    """The rows of CORRECTIONS_127_08 as amend.py edits."""
+    out = []
+    for row in rows:
+        article, old, new, count = row[:4]
+        edit = {"op": "replace", "article": article, "old": old, "new": new, "count": count, "word": True}
+        if len(row) > 4:
+            edit["field"] = row[4]
+        out.append(edit)
+    return out
+
+
+
+# Where the Assembly's adopted text of 100/11 (Cyrillic) words its text differently from the gazette page: (adopted wording,
+# gazette wording), each found exactly once; the edits follow the gazette. In inserted text: the point labels of the new
+# čl. 3v st. 2 (the adopted text skips 'в)'), word order in čl. 108 st. 2 and čl. 438 st. 2, 'пуномоћ' (feminine) for
+# 'пуномоћје' and 'унапријед' in the new čl. 278a, 'акције које' in čl. 438 st. 2 and 'члана 438б.' in čl. 438д st. 4; and
+# commas.
+GAZETTE_WORDING_100_11 = [
+    ("г) лично име заступника пословне јединице и обим овлашћења заступника,\nд) назив, правну форму и сједиште оснивача "
+     "пословне јединице,\nђ) назив и сједиште регистра у којем је оснивач пословне јединице регистрован,\nе) лично име "
+     "заступника оснивача пословне јединице и\nж) податак",
+     "в) лично име заступника пословне јединице и обим овлашћења заступника,\nг) назив, правну форму и сједиште оснивача "
+     "пословне јединице,\nд) назив и сједиште регистра у којем је оснивач пословне јединице регистрован,\nђ) лично име "
+     "заступника оснивача пословне јединице и\nе) податак"),
+    ("основни капитал се може повећати до половине основног капитала друштва, који постоји",
+     "основни капитал може се повећати до половине основног капитала друштва, који постоји"),
+    ("додаје се запета и ријечи: „у складу са чланом 265", "додају се запета и ријечи: „у складу са чланом 265"),
+    ("само на основу писаног пуномоћја које је дужна", "само на основу писане пуномоћи коју је дужна"),
+    ("односно пуномоћја за гласање, који може бити", "односно пуномоћ за гласање, која може бити"),
+    ("датих пуномоћја за гласање", "датих пуномоћи за гласање"),
+    ("упутствима датим у пуномоћју", "упутствима датим у пуномоћи"),
+    ("по пуномоћју својих клијената", "по пуномоћи својих клијената"),
+    ("која по пуномоћју остварују", "која по пуномоћи остварују"),
+    ("не могу се унапред искључити", "не могу се унапријед искључити"),
+    ("ријеч : „потврђеног“ замјењују се", "ријеч: „потврђеног“ замјењује се"),
+    ("друштва се одбијају од основног капитала", "друштва одбијају се од основног капитала"),
+    ("акције који припадају неком другом лицу", "акције које припадају неком другом лицу"),
+    ("и члан 438б. став 3.", "и члана 438б. став 3."),
+    # commas (33 in inserted text, 2 in the amending sentences)
+    ('његове пословне јединице,',
+     'његове пословне јединице'),
+    ('одржавање скупштине акционара,',
+     'одржавање скупштине акционара'),
+    ('који гласају писаним путем, ако',
+     'који гласају писаним путем ако'),
+    ('основног капитала),',
+     'основног капитала)'),
+    ('позива сваком акционару,',
+     'позива сваком акционару'),
+    ('става 1. овог члана, и',
+     'става 1. овог члана и'),
+    ('своје име а',
+     'своје име, а'),
+    ('својих клијената,',
+     'својих клијената'),
+    ('своје дјелатности,',
+     'своје дјелатности'),
+    ('име акционара,',
+     'име акционара'),
+    ('тачка в) која',
+     'тачка в), која'),
+    ('извршна директора,',
+     'извршна директора'),
+    ('извршни одбор,',
+     'извршни одбор'),
+    ('берзанско тржиште,',
+     'берзанско тржиште'),
+    ('извјештаје друштва,',
+     'извјештаје друштва'),
+    ('тржишној вриједности,',
+     'тржишној вриједности'),
+    ('глава Vа) која',
+     'глава Vа), која'),
+    ('одлуке о преносу акција, појединим',
+     'одлуке о преносу акција појединим'),
+    ('од управног одбора,',
+     'од управног одбора'),
+    ('примјерености висине накнаде,',
+     'примјерености висине накнаде'),
+    ('није потребан,',
+     'није потребан'),
+    ('Прије одржавања скупштине акционара, у',
+     'Прије одржавања скупштине акционара у'),
+    ('рада скупштине,',
+     'рада скупштине'),
+    ('одлуке за пренос акција, контролни',
+     'одлуке за пренос акција контролни'),
+    ('за побијање,',
+     'за побијање'),
+    ('акција у судски регистар, орган',
+     'акција у судски регистар орган'),
+    ('Централном регистру,',
+     'Централном регистру'),
+    ('правни интерес,',
+     'правни интерес'),
+    ('скупштине друштва,',
+     'скупштине друштва'),
+    ('акционар има,',
+     'акционар има'),
+    ('и друго) као',
+     'и друго), као'),
+    ('пријему захтјева понуди',
+     'пријему захтјева, понуди'),
+    ('1. овог закона,',
+     '1. овог закона'),
+    ('става 1. овог члана, средства',
+     'става 1. овог члана средства'),
+    ('новчане накнаде,',
+     'новчане накнаде'),
+    ('оснивачки акт,',
+     'оснивачки акт'),
+]
+
+
+# The same for 67/13 (Latin adopted text, legacy .doc): the paragraph number '(2)' of the new čl. 243a, which the .doc keeps as
+# Word list numbering outside its text, and the grammar of an amending sentence.
+GAZETTE_WORDING_67_13 = [
+    ("Poslije člana 243. dodaje se novi naziv", "Poslije člana 243. dodaju se novi naziv"),
+    ("poreskog duga.\nPovećanje osnovnog kapitala iz stava 1.", "poreskog duga.\n(2) Povećanje osnovnog kapitala iz stava 1."),
+]
+
+
+# The same for 82/19: two typing errors in the new čl. 435 st. 6 and 7.
+GAZETTE_WORDING_82_19 = [
+    ("podatak o procijenjoj vrijednosti", "podatak o procijenjenoj vrijednosti"),
+    ("a procijenja vrijednost akcija", "a procijenjena vrijednost akcija"),
+]
+
+
+DIO = re.compile(r"^Dio (prvi|drugi|treći)$")
+ROMAN_CHAPTER = re.compile(r"^[IVX]+ [A-ZČĆŽŠĐ]")
+DECIMAL_TITLE = re.compile(r"^(\d{1,2}(?:\.\d{1,2})*)\.?\s+[A-ZČĆŽŠĐ][^:;]*[^.,:;]$")
+
+
+def companies_outline(lines: list[str]) -> tuple[list[str], list[tuple[str, str]]]:
+    """The titles of the RS Zakon o privrednim društvima: three 'Dio' (each title on two lines: 'Dio drugi' / 'PRAVNE FORME
+    PRIVREDNIH DRUŠTAVA', recorded 'Dio drugi - PRAVNE FORME PRIVREDNIH DRUŠTAVA'), chapters in capitals numbered in Roman
+    figures ('III DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU'), and section titles numbered in up to three levels ('9. Osnovni
+    kapital i rezerve društva', '9.2. Povećanje osnovnog kapitala', '9.2.1. Osnovna načela'), recorded as the "section"
+    'level 1 / level 2 / level 3'. A numbered line is a section title only where a title or an article heading follows
+    within three lines (an article's own title stands between it and the heading). Returns the lines without these titles
+    and the (part, section) of each article heading, in order."""
+    out, places = [], []
+    dio, chapter, sections = "", "", []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        ahead = lines[i + 1:i + 4]
+        if DIO.match(line):
+            dio, chapter, sections = f"{line} - {lines[i + 1]}", "", []
+            i += 2
+            continue
+        if ROMAN_CHAPTER.match(line) and fetch_act.is_division(line):
+            chapter, sections = line, []
+            i += 1
+            continue
+        m = DECIMAL_TITLE.match(line)
+        if m and any(fetch_act.heading_of(a) or DECIMAL_TITLE.match(a) for a in ahead):
+            number = m.group(1).split(".")
+            sections = [s for s in sections if number[:len(s[0])] == s[0] and len(s[0]) < len(number)] + [(number, line)]
+            i += 1
+            continue
+        if fetch_act.heading_of(line):
+            places.append((" / ".join(t for t in (dio, chapter) if t), " / ".join(s for _, s in sections)))
+        out.append(line)
+        i += 1
+    return out, places
+
+
+# The same for 17/23: a case form in the new čl. 174 st. 3, one in čl. 416e st. 7 and "iz člana" printed twice in čl. 416z.
+GAZETTE_WORDING_17_23 = [
+    ("u istom roku se o tome obavještava člana društva", "u istom roku se o tome obavještava član društva"),
+    ("vrijednosti primijenjeni prilikom", "vrijednosti primijenjene prilikom"),
+    ("iz člana iz člana 416g.", "iz člana 416g."),
+]
+
+
+# (article, adopted text, gazette text): the adopted text of 127/08 differs from the gazette page in these marks and capitals
+# (the comparison in Cyrillic, which keeps them)
+MARKS_127_08 = [
+    ("čl. 18", "a u postupku stečaja ''u stečaju''.", "a u postupku stečaja “u stečaju”."),
+    ("čl. 165", "obavezu revizije finansijskih izvještaja,", "obavezu revizije finansijskih izvještaja."),
+    ("čl. 260", "Smanjenje osnovnog odnosno upisanog", "Smanjenje osnovnog, odnosno upisanog"),
+    ("čl. 309", "članova upravnog odbora uključujući", "članova upravnog odbora, uključujući"),
+    ("čl. 309", "Internet stranici", "internet stranici"),
+    ("čl. 312", "koji se ''uzdržao od glasanja'' i odluke", "koji se “uzdržao od glasanja” i odluke"),
+    ("čl. 319", "saglasno sa odlukom osim ako", "saglasno sa odlukom, osim ako"),
+    ("čl. 322", "za razrješenje ili bez njega", "za razrješenje ili bez njega."),
+    ("čl. 326", "koga imenuje sud, određuje", "koga imenuje sud određuje"),
+    ("čl. 329", "skupštine akcionara, ako:", "skupštine akcionara ako:"),
+    ("čl. 337", "ili druge mjere, ako:", "ili druge mjere ako:"),
+    ("čl. 344", "likvidacije djelatnosti, poslove", "likvidacije djelatnosti poslove"),
+    ("čl. 363", "u Republici Srpskoj, koje ima", "u Republici Srpskoj koje ima"),
+    ("čl. 363", "ili izvan nje, mora", "ili izvan nje mora"),
+    ("čl. 363", "u budućnosti,;", "u budućnosti,"),
+    ("čl. 365", "ovog zakona, sačinjava", "ovog zakona sačinjava"),
+    ("čl. 374", "postaju akcionari odnosno", "postaju akcionari, odnosno"),
+    ("čl. 380", "najviše 90 dana, prije", "najviše 90 dana prije"),
+    ("čl. 390", "Društvo sticalac, akcije", "Društvo sticalac akcije"),
+    ("čl. 391", "prema trećim licima prelazi", "prema trećim licima, prelazi"),
+    ("čl. 393", "matičnim društvom ne primjenjuju", "matičnim društvom, ne primjenjuju"),
+    ("čl. 415", "pravne forme društava, mogu", "pravne forme društava mogu"),
+    ("čl. 432", "i obrnuto, primjenjuju", "i obrnuto primjenjuju"),
+    ("čl. 439", "(većinski akcionar), obavezan", "(većinski akcionar) obavezan"),
+    ("čl. 441", "od 500 KM do 3.000 KM", "od 500 KM do 3.000 KM."),
+    ("čl. 442", "ovog zakona, postojeća", "ovog zakona postojeća"),
+    ("čl. 444", "(1) Od dana primjene ovog zakona, osnivači", "(1) Od dana primjene ovog zakona osnivači"),
+    ("čl. 444", "(2) Od dana primjene ovog zakona, osnivači", "(2) Od dana primjene ovog zakona osnivači"),
+    ("čl. 445", "ovog zakona, prestaje", "ovog zakona prestaje"),
+]
+
+
+def companies_marks(act: dict, articles: list[dict]) -> list[str]:
+    """Marks the adopted text of 127/08 prints otherwise than the gazette page throughout: quotation marks ("…" and „…“ for
+    “…”), the point after an article or paragraph number before ')' in the penal provisions of čl. 441 ('(član 22)' for
+    '(član 22.)'), and two section titles in capitals."""
+    quotes = points = 0
+    for a in articles:
+        for i, p in enumerate(a["paragraphs"]):
+            p, n = re.subn(r'"([^"„“”]*)"|„([^"„“”]*)“', lambda m: f"“{m[1] or m[2]}”", p)
+            quotes += n
+            if a["article"] == "čl. 441":
+                p, n = re.subn(r"(?<=\d)\)(?=[,;. ]|$)(?<!\(\d\))", ".)", p)
+                points += n
+            a["paragraphs"][i] = p
+        if a.get("section"):
+            a["section"] = (a["section"].replace("1. STATUSNE PROMJENE", "1. Statusne promjene")
+                            .replace("2. PROMJENA PRAVNE FORME PRIVREDNIH DRUŠTAVA", "2. Promjena pravne forme privrednih društava"))
+    return [f"The adopted text of 127/08 was also given the gazette page's quotation marks ({quotes} pairs) and the points after the "
+            f"numbers cited in parentheses in čl. 441 ({points})."]
+
+
+RS_ACTS["rs-companies"] = {
+    "slug": "zakon-o-privrednim-drustvima",
+    "title": "Закон о привредним друштвима",
+    "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+    "published": {"issue": "127/08", "date": "2008-12-31",
+                  "source": "the masthead of Službeni glasnik Republike Srpske 127/08 on its gazette page ('Сриједа, 31. "
+                            "децембар 2008. године')"},
+    "base": {"act": "127/08", "url": RS_ASSEMBLY + "Zakon_o_privrednim_drustvima_0.zip",
+             "file": "Zakon_o_privrednim_drustvima_0.zip"},
+    "outline": companies_outline,
+    "title_above": True,
+    "line_fixes": [("Čla 267.", "Član 267."), ("D i o d r u g i", "Dio drugi"), ("D i o t r e ć i", "Dio treći"),
+                   ("1.Pojam", "1. Pojam"), ("9.1.1 Osnovna načela", "9.1.1. Osnovna načela"),
+                   ("9.1.2 Rezerve društva", "9.1.2. Rezerve društva"),
+                   # list items the .doc breaks over lines (hard line breaks), joined
+                   ('g) osnivački akt ne sadrži podatke o poslovnom imenu društva, vrijednosti i',
+                    'g) osnivački akt ne sadrži podatke o poslovnom imenu društva, vrijednosti i vrsti uloga svakog osnivača ili iznosa osnovnog kapitala koji je propisan ovim zakonom ili o djelatnosti društva,'),
+                   ('vrsti uloga svakog osnivača ili iznosa osnovnog kapitala koji je propisan', None),
+                   ('ovim zakonom ili o djelatnosti društva,', None),
+                   ('b) njegovo dijete, roditelji, brat, sestra, unuk ili bračni drug bilo koga od',
+                    'b) njegovo dijete, roditelji, brat, sestra, unuk ili bračni drug bilo koga od ovih lica,'),
+                   ('ovih lica,', None),
+                   ('nj) listu svih prenosa udjela uključujući i zalog i bilo koji drugi prenos',
+                    'nj) listu svih prenosa udjela uključujući i zalog i bilo koji drugi prenos licu koje time ne postaje član društva i'),
+                   ('licu koje time ne postaje član društva i', None),
+                   ('v) istupanjem (povlačenjem) u skladu sa osnivačkim aktom ili ugovorom',
+                    'v) istupanjem (povlačenjem) u skladu sa osnivačkim aktom ili ugovorom članova društva,'),
+                   ('članova društva,', None),
+                   ('g) istupanjem (povlačenjem) uz povredu osnivačkog akta ili ugovora članova',
+                    'g) istupanjem (povlačenjem) uz povredu osnivačkog akta ili ugovora članova društva,'),
+                   ('društva,', None),
+                   ('a) ako društvo ima rezerve koje se mogu koristiti za ove namjene i ako ih',
+                    'a) ako društvo ima rezerve koje se mogu koristiti za ove namjene i ako ih koristi za ova sticanja,'),
+                   ('koristi za ova sticanja,', None),
+                   ('v) sticanja akcija u postupku prinudne prodaje na osnovu sudske odluke za',
+                    'v) sticanja akcija u postupku prinudne prodaje na osnovu sudske odluke za plaćanje duga akcionarskom društvu od strane akcionara, ako nema drugog načina naplate i'),
+                   ('plaćanje duga akcionarskom društvu od strane akcionara, ako nema drugog', None),
+                   ('načina naplate i', None),
+                   ('i) finansijske izvještaje, izvještaje o poslovanju i izvještaj nezavisnog',
+                    'i) finansijske izvještaje, izvještaje o poslovanju i izvještaj nezavisnog revizora,'),
+                   ('revizora,', None),
+                   ('v) sadrži poštansku adresu gdje se šalje prijava potraživanja od',
+                    'v) sadrži poštansku adresu gdje se šalje prijava potraživanja od povjerioca i'),
+                   ('povjerioca i', None),
+                   ('l) povrijedi pravilo o ograničenju isplate i zabranjenim isplatama',
+                    'l) povrijedi pravilo o ograničenju isplate i zabranjenim isplatama iz čl. 225. i 226. ovog zakona;'),
+                   ('iz čl. 225. i 226. ovog zakona;', None),
+                   ('lj) ne sazove sjednicu skupštine na način propisan ovim zakonom',
+                    'lj) ne sazove sjednicu skupštine na način propisan ovim zakonom (čl. 133, 134, 267, 278. i 271),'),
+                   ('(čl. 133, 134, 267, 278. i 271),', None),
+                   ('m) ne drži i ne čuva akta i dokumenta na način propisan ovim',
+                    'm) ne drži i ne čuva akta i dokumenta na način propisan ovim zakonom (čl. 169, 333. i 335) i'),
+                   ('zakonom (čl. 169, 333. i 335) i', None),
+                   # spaces around point labels
+                   ('b)dio iznosa uplaćenog društvu za sticanje zamjenskih obveznica ili obveznica sa opcijom kupovine akcija koji prelazi nominalni iznos izdatih obveznica,',
+                    'b) dio iznosa uplaćenog društvu za sticanje zamjenskih obveznica ili obveznica sa opcijom kupovine akcija koji prelazi nominalni iznos izdatih obveznica,'),
+                   ('v ) prestaju sva ovlašćenja organa akcionarskog društva i',
+                    'v) prestaju sva ovlašćenja organa akcionarskog društva i')],
+    "text_fixes": MARKS_127_08,
+    "fix": companies_marks,
+    "gazette_pages": {
+        "127/08": {"url": MPER.format("20260106222131") + "ZakonPrivrednaDru%C5%A1tva12708.pdf",
+                   "file": "ZakonPrivrednaDrustva12708.pdf", "decode": "yu_cyrillic",
+                   "start": "ЗАКОН\nО ПРИВРЕДНИМ ДРУШТВИМА\nДио први", "end": "Број: 01-1882/08",
+                   "drop": [(" ЈУ Службени гласник Републике Српске, Бања Лука", "српског народа")]},
+        "58/09": {"url": MPER.format("20260106203913") + "IzmeneZakonPrivrednaDru%C5%A1tva5809.pdf",
+                  "file": "IzmeneZakonPrivrednaDrustva5809.pdf", "decode": "yu_cyrillic",
+                  "start": "Члан 1.\n(1) У Закону о привредним друштвима", "end": "Број: 01-961/09",
+                  "drop": [(" Страна 2 - Број 58", "30. јун 2009.")]},
+        "100/11": {"url": MPER.format("20260106213841") + "IzmeneZakonPrivrednaDru%C5%A1tva10011.pdf",
+                   "file": "IzmeneZakonPrivrednaDrustva10011.pdf",
+                   "start": "ЗА КОН\nО ИЗ МЈЕ НА МА И ДО ПУ НА МА ЗА КО НА О", "end": "Број: 01-1417/11"},
+        "67/13": {"url": MPER.format("20260106222022") + "IzmeneZakonPrivrednaDru%C5%A1tva6713.pdf",
+                  "file": "IzmeneZakonPrivrednaDrustva6713.pdf",
+                  "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nПРИВРЕДНИМ ДРУШТВИМА", "end": "Број: 01-1670/13",
+                  "drop": [("8.08.2013. СЛУЖБЕНИ ГЛАСНИК", "Број 67 23")]},
+        "82/19": {"url": MPER.format("20260107013710") + "Izmjene%20zakona%20o%20privrednim%20dru%C5%A1tvima%2082%2019.pdf",
+                  "file": "Izmjene_zakona_o_privrednim_drustvima_82_19.pdf",
+                  "start": "ЗАКОН\nО ИЗМЈЕНАМА ЗАКОНА О ПРИВРЕДНИМ ДРУШТВИМА", "end": "Број: 02/1-021-897/19",
+                  "drop": [("14 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ", "Број 82 4.10.2019.")]},
+        "17/23": {"url": MPER.format("20260106203921") + "Zakon%20o%20izmjenama%20zakona%20o%20privrednim%20dru%C5%A1tvima%2017%2023%20.pdf",
+                  "file": "Zakon_o_izmjenama_zakona_o_privrednim_drustvima_17_23.pdf",
+                  "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nПРИВРЕДНИМ ДРУШТВИМА", "end": "Број: 02/1-021-98/23",
+                  "lookalikes": True},   # Latin 'o' and 'C' typed in Cyrillic words ('oроку')
+    },
+    "cyrillic": True,        # the gazette prints it in Cyrillic, the adopted text is Latin (MH-413's option)
+    "division_dash": False,  # the page prints 'I - ОРТАЧКО ДРУШТВО', but 'Дио други' and its title on two lines
+    "amendments": [
+        # 58/09: the Assembly's law page prints the text and links no file
+        {"act": "58/09", "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-zakona-o-privrednim-"
+                                "drustvima", "file": "zakon-o-izmjenama-zakona-o-privrednim-drustvima.html",
+         "start": "Član 1.\n1) U Zakonu", "end": "Broj: 01-961/09", "compare": True},
+        # 100/11: the Latin law page links the file of 67/13; the Cyrillic page (/ci/) links the adopted text, in Cyrillic
+        {"act": "100/11", "url": RS_ASSEMBLY + "zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip",
+         "file": "zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip", "end": "Број: 01-1417/11",
+         "compare_spaced": True, "gazette_wording": GAZETTE_WORDING_100_11},
+        {"act": "67/13", "url": RS_ASSEMBLY + "Zakon_o_izmj_i_dop_Zakona_o_privrednim_drustvima_1.zip",
+         "file": "Zakon_o_izmj_i_dop_Zakona_o_privrednim_drustvima_1.zip", "end": "Broj: 01-1670/13", "compare": True,
+         "gazette_wording": GAZETTE_WORDING_67_13},
+        # 100/17: no gazette page found (not among the Ministry's copies)
+        {"act": "100/17", "url": RS_ASSEMBLY + "Zakon%20o%20izmjenama%20i%20dopuni%20Zakona%20o%20privrednim%20drustvima_ci.zip",
+         "file": "Zakon_o_izmjenama_i_dopuni_Zakona_o_privrednim_drustvima_ci.zip", "end": "Број: 02/1-021-1096/17", "cyrillic_text": True},
+        {"act": "82/19", "url": RS_ASSEMBLY + "Zak%20o%20izmj%20Zak%20o%20privrednim%20drustvima_la.zip",
+         "file": "Zak_o_izmj_Zak_o_privrednim_drustvima_la.zip", "end": "PREDSJEDNIK\nBroj: 02/1-021-897/19", "compare": True,
+         "gazette_wording": GAZETTE_WORDING_82_19},
+        {"act": "17/23", "url": RS_ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip",
+         "file": "Zakon_o_izmj_i_dop_Zakona_o_privrednim_drustvima_la.zip", "end": "Broj: 02/1-021-98/23", "compare": True,
+         "gazette_wording": GAZETTE_WORDING_17_23},
+        # 45/25: no gazette page found; the Assembly's Cyrillic text
+        {"act": "45/25", "url": RS_ASSEMBLY + "zakon_o_izmj_i_dop_zakona_o_privrednim_drustvima_ci.zip",
+         "file": "zakon_o_izmj_i_dop_zakona_o_privrednim_drustvima_ci.zip", "end": "Број: 02/1-021", "cyrillic_text": True},
+    ],
+    "corrections": correction_edits(CORRECTIONS_127_08),
+    "notes": [
+        "No official consolidated text: the adopted text of 127/08 (National Assembly of Republika Srpska) corrected to the gazette "
+        "page and written in Cyrillic, as Službeni glasnik Republike Srpske prints it, with the seven amending laws applied (58/09, "
+        "100/11, 67/13, 100/17, 82/19, 17/23, 45/25).",
+        "Gazette pages of 127/08, 58/09, 100/11, 67/13, 82/19 and 17/23: copies of the Ministry of Energy and Mining (vladars.rs, read "
+        "in the Wayback Machine). None was found of 100/17 and 45/25: their edits were checked against the Assembly's Cyrillic text only.",
+        "58/09 čl. 2 (čl. 446) put off the application of the law from 1 July 2009 to 1 January 2010.",
+        "67/13 čl. 3 ('u odgovarajućem padežu'): 'sudski registar' replaced by 'registar poslovnih subjekata' in the whole text as it "
+        "then stood; 67/13 čl. 19: 'kontrolni akcionar' by 'otkupilac' in čl. 438 to 438d.",
+        "čl. 235 (17/23 čl. 29) and čl. 243a (100/17 čl. 5) were deleted: kept as '(брисано)' without their titles.",
+        "Kept as printed: čl. 165 st. 2 and čl. 323 st. 2 have no item г); čl. 291 st. 1 v) ends with a point before the item g) that "
+        "17/23 čl. 34 added; čl. 441 st. 3 has no 'и' before its last item after 17/23 čl. 49; 45/25 čl. 3 prints the heading of čl. "
+        "443b as '443б.'; čl. 210 st. 6 still says 'тачка г)' although 67/13 čl. 8 made the dividend item д).",
+        "17/23 čl. 50 and 45/25 čl. 3 add čl. 443a and 443b, whose 'овог закона' speaks of the entry into force of the amending law.",
+    ],
+    "recipe": "company.py",
+    "other_urls": ["https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=privrednim%20dru%C5%A1tvima"],
 }
 
 MARKER = re.compile(r"^(DIO|GLAVA|ODJELJAK|PODODJELJAK)\s+\d+\s*:")

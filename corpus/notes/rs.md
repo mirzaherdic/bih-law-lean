@@ -148,6 +148,18 @@ Acts: `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavlja
   - RE čl. 6 (any certificate of employment) vs SE čl. 6 (for an indefinite time); RE čl. 4 (proof of no pending proceedings also in BiH) vs SE čl. 4 (country of origin);
   - RR čl. 2 (no record of persons who regained citizenship under RL čl. 28 or got it under čl. 17), RR čl. 3 b (withdrawal of citizenship of BiH, not of Republika Srpska) vs RL čl. 19, 26, 34 st. 2.
 
+## Закон о привредним друштвима Републике Српске (MH-303)
+
+Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25)
+
+- **Text**: consolidated here (`scripts/corpus/company.py`, entry `rs-companies`; 291 edits in `scripts/corpus/amendments/rs-zakon-o-privrednim-drustvima.json`), in Cyrillic as the gazette prints it; article ids are Latin (`čl. 416đ`). Sources and their gaps: `corpus/sources/rs--finance.md`, "Company law (MH-303)".
+- **Structure**: general čl. 1–47; ortačko društvo čl. 48–84; komanditno čl. 85–98; d.o.o. čl. 99–178; a.d. čl. 179–337; liquidation čl. 338–356; connected companies čl. 357–367; reorganisation čl. 368–432; large property čl. 433, 434; dissenting shareholders čl. 435–437; squeeze-out čl. 438–440; fines čl. 441; final čl. 442–446.
+- **As printed**: no item г) in čl. 165 st. 2 and čl. 323 st. 2; no title on čl. 231, 329, 421.
+- **Leads, not searched** (seen at ingestion):
+  - squeeze-out: default interest runs from the delivery of the court's decision to the company (čl. 438a st. 3) or from the entry in the register (čl. 438v st. 7);
+  - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
+  - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
+
 ## Decrees on state aid (MH-2207)
 
 Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (P), `rs/uredba-o-dodjeli-drzavne-pomoci-privrednim-subjektima-za-obavljanje-javnih-usluga-od-opsteg-ekonomskog-interesa` (S), `rs/uredba-o-uslovima-i-postupku-za-dodjelu-drzavne-pomoci-male-vrijednosti-de-minimis-pomoc` (M), `rs/uredba-o-nacinu-i-postupku-prijavljivanja-drzavne-pomoci-u-republici-srpskoj` (N), `rs/uredba-o-metodologiji-izrade-godisnjeg-izvjestaja-i-popisa-dodijeljene-drzavne-pomoci-u-republici-srpskoj` (R)
@@ -237,6 +249,33 @@ Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dob
     capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
     References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
   - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
+
+## Zakon o upravnim sporovima (MH-2316)
+
+Acts: `rs/zakon-o-upravnim-sporovima`
+
+- **Norms**: all 70 articles, in `scripts/corpus/entity_administrative_disputes_norms.txt` (with the Brčko law). Paragraphs have no numbers and are cited by position. Addressees as in the
+  FBiH law (`corpus/notes/fbih.md`), with `district court (okružni sud)` and `Supreme Court of Republika Srpska (…)`. A second time limit after a repeated request is `further_deadline_days`. The items '1.' of čl. 65 st. 1 are further norms on the paragraph.
+- **References that do not fit**, kept as printed: čl. 56, 60, 61, 62 and 65 st. 1 (list in `meta.json`); from čl. 55 on most point one or more articles too low.
+- **Leads for the candidate search, read but not searched or decided**:
+  - fines: čl. 65 st. 1 item 1 fines a missing decision under čl. 14 st. 2; item 4 speaks of files the *court* does not send;
+  - postponement: before 63/11 a claimant who had asked the authority could not ask the court (čl. 14 st. 4); now both roads are open, and the court's postponement lasts at most 60 days while the
+    authority's lasts until the final decision (st. 2);
+  - čl. 42 st. 2: no reopening after five years, with exceptions; čl. 41 st. 1 tač. 6 (a party left out) is not among them;
+  - čl. 45 st. 1 (single judge, no hearing) and čl. 46 st. 4 (the same judgment decides the main matter) against čl. 29 st. 3 (facts established at a hearing);
+  - čl. 6 (panel of three only in complex cases) against čl. 26, 28 and 29 st. 3, which speak only of the panel;
+  - čl. 17 gives the second-instance body 60 days; compare the time limits of the Zakon o opštem upravnom postupku.
+
+## Krivični zakonik Republike Srpske (MH-2314)
+
+Acts: `rs/krivicni-zakonik-republike-srpske`
+
+- **Norms**: 1,605, every paragraph and list item of the 435 articles, written by hand in `scripts/corpus/rs_criminal_code_norms/`; change them there and run
+  `rs_criminal_code_norms.py`. Text: `rs_criminal_code.py`. Conventions: `corpus/conventions/criminal-law.md`.
+- **In doubt**: čl. 321a (entry into force) and čl. 359b (U-20/26); each norm says so in `conditions`. Rely on neither without reading the notes of meta.json.
+- **Stale references, as printed**: čl. 46 st. 4 and 6 (st. 5 for st. 3); čl. 64 st. 5 (čl. 63 st. 1 for čl. 62 st. 1); čl. 147 st. 1 (čl. 144, now stalking, 145 for čl. 145, 146); čl. 297 st. 1
+  (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
+- **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
 
 ## Zakon o obligacionim odnosima (MH-2320)
 

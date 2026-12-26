@@ -784,7 +784,9 @@
    "title": "Krivični zakonik Republike Srpske",
    "dir": "rs/krivicni-zakonik-republike-srpske",
    "batch": "criminal-code-rs",
-   "text_gap": "corpus holds an excerpt only; the whole code (64/17 to 78/26) is to be re-ingested"
+   "issues": [
+    "MH-2341"
+   ]
   },
   {
    "jurisdictions": [
@@ -1175,7 +1177,7 @@
    "topic": "criminal",
    "title": "Krivični zakon Bosne i Hercegovine",
    "gap": "criminal-procedure",
-   "gazette": "3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 8/17, 35/18, 46/21, 81/23",
+   "gazette": "3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
    "batch": "criminal-code-state"
   },
   {
@@ -1511,13 +1513,13 @@
    ],
    "topic": "company",
    "title": "Zakon o privrednim društvima",
+   "dir": "rs/zakon-o-privrednim-drustvima",
    "gap": "company",
    "gazette": "127/08 with seven amending acts, last 17/23 and 45/25",
    "issues": [
     "MH-303",
     "MH-81"
-   ],
-   "note": "A work-in-progress commit up to 82/19 is in the worktree of MH-303 (d19ecb7c9): reuse it."
+   ]
   },
   {
    "jurisdictions": [
@@ -1847,6 +1849,10 @@
    ],
    "topic": "constitution",
    "title": "Ustav Zeničko-dobojskog kantona",
+   "dir": "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+   "issues": [
+    "MH-2343"
+   ],
    "gap": "constitutions",
    "gazette": "Službene novine Federacije BiH 7/96; amendments in the cantonal gazette 1/96, 10/00, 8/04, 10/04",
    "batch": "constitutions-zdk-bpk"
@@ -1857,8 +1863,14 @@
    ],
    "topic": "constitution",
    "title": "Ustav Bosansko-podrinjskog kantona Goražde",
+   "dir": "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+   "issues": [
+    "MH-2342",
+    "MH-2343"
+   ],
+   "text_gap": "the Bosnian text of Amendments XLVI-XLVIII, 8/04 (čl. 53 st. 4, čl. 56 st. 2, 3, 5)",
    "gap": "constitutions",
-   "gazette": "8/98, 10/00, 5/03",
+   "gazette": "8/98, 10/00, 5/03, 8/04",
    "batch": "constitutions-zdk-bpk"
   },
   {

@@ -32,6 +32,12 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   carry: agreeing on, preparing, not reporting it, helping its perpetrator; never the penalty of the norm itself), `threshold_m3` (felled wood), `persons_min`, `ban_years` (a legal
   consequence of a fixed length). A milder punishment for revealing or revoking (čl. 340 st. 4, 348 st. 5) is an `obligation` for the court with its values, the release beside it a
   `permission` (`.2`). A legal consequence of a conviction laid down with an offence (čl. 382b st. 10) is a `definition`, one per item: it comes by force of law.
+- RS Krivični zakonik (MH-2314) follows the bullets above, with the ijekavian or Serbian terms in the addressees (`perpetrator (učinilac)`, `prosecutor (tužilac)`, `injured party (oštećeni)`, the
+  table WHO of `scripts/corpus/rs_criminal_code_norms.py`). Items that are offences have a norm each, without one for the whole paragraph. `life_prison`: "alternative" ('ili kaznom doživotnog zatvora');
+  `fine`: also "only"; `driving_licence_withdrawal`: "cumulative". Limits for offences committed for gain are separate norms (the FBiH code has one norm with `…_gain` keys: compare with care).
+  - Value keys: `daily_amount_min_km`, `daily_amount_max_km`, `served_min_months`, `served_min_years` (part served before parole or pardon), `amount_max_km` (a value up to the amount), `offence_prison_over_years`
+    (strictly more than), `speed_over_limit_kmh`, `alcohol_over_g_kg`, `multiplier`, `amount_km` (the amount equal to a day of prison).
+  - The lowest prison sentence is three months and the highest thirty years (čl. 46 st. 1): a bound missing in a norm's values is that one.
 - Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) uses, besides `court (sud)`, `convicted person (osuđeni)` and `convicted minor (osuđeni
   maloljetnik)`: `prison administration (ustanova za izdržavanje kazne)` for 'ustanova', also where a duty in the passive ('osigurat će se') names nobody; `prison director (rukovodilac /
   direktor ustanove)`; `prison official (službena osoba ustanove)`; `prison doctor (ljekar ustanove)`; `disciplinary commission (disciplinska komisija ustanove)`; `Conditional Release Commission
@@ -49,3 +55,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
     for using a firearm (čl. 145 st. 1) is a `permission`, one per item, with the restrictions of the article in its conditions.
   - Value keys: `term_years`, `salary_months`, `salaries_min`, `reference_months` (the months an average salary is taken from), `experience_years_min`, `duration_days_max`, `duration_days_over`, `absence_days_over`, `persons_per_educator_max`,
     `minors_per_educator`, `interval_months`, `leave_working_days_min`, `leave_working_days_max`, `rest_hours_per_day_min`, `share_percent`.
+- The state criminal code (MH-2313, `state/krivicni-zakon-bosne-i-hercegovine`, čl. 1–252) follows the same rules: `official or responsible person in the institutions of BiH`, `military person (vojno lice)`,
+  `military commander (vojni starješina)`, `prosecutor (tužitelj) or juvenile judge (sudija za maloljetnike)` for the educational recommendations, `social welfare body (nadležni organ socijalne zaštite)`. An act listed as an item of one
+  offence (genocide, crimes against humanity, war crimes, čl. 171–175; čl. 164 st. 3, 246m st. 2) has a norm of its own with the penalty of the paragraph. Penalties and `threshold_km` are read from the text by the script, not typed.
+  Further value keys: `offence_prison_over_years`, `offence_prison_max_years` (the punishment the offence must carry, as `offence_prison_from_years`), `duration_min_months`, `duration_max_months`, `duration_min_years`, `duration_max_years`.

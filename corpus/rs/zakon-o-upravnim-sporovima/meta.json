@@ -1,0 +1,31 @@
+{
+  "title": "Zakon o upravnim sporovima",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-upravnim-sporovima",
+    "https://web.archive.org/web/20071115005921id_/http://www.vladars.net/pdf/zakon_o_upravnim_sporovima.pdf",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-upravnim-sporovima"
+  ],
+  "fetched_at": "2026-12-26T11:47:43Z",
+  "consolidated": false,
+  "articles": 70,
+  "notes": [
+    "Law of the National Assembly of Republika Srpska, adopted on 16 November 2005 (Broj: 01-722/05), promulgated by the decree of the President of the Republic of 29 November 2005 (Broj: 01-020-688/05), Službeni glasnik Republike Srpske 109/05 (8 December 2005). In force on the eighth day after publication (čl. 69); it repealed the Zakon o upravnim sporovima 12/94.",
+    "Not an official consolidated text: none exists on a free official site (the gazette's e-RP database is paid). The text is 109/05 with the Zakon o izmjenama i dopunama Zakona o upravnim sporovima 63/11 (21 June 2011; adopted 2 June 2011; in force on the eighth day after publication) applied by hand: čl. 14 st. 4 replaced, čl. 18, 24 st. 2 and 31 st. 3 changed, čl. 18 st. 2 and čl. 49a added, čl. 49 replaced.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2005 to 124/26 (gazette_toc.py --match 'UPRAVNIM SPOROVIMA' --match 'UPRAVNOM SPORU', read 2026-12-26) name these two laws and no other. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. 63/11 cites the law as 'broj 109/05', so no amendment came before it.",
+    "Base text: the National Assembly's adopted text (.doc), compared with the Government of RS's Cyrillic copy (vladars.net, 'zakon_o_upravnim_sporovima.pdf', made on 13 January 2006, read via the Wayback Machine) word by word, with case and punctuation, and corrected to that copy ('text_fixes' in the recipe). The copy is not a gazette page: it has no masthead, but it opens with the number 1246 and prints the decree of promulgation. No gazette page of 109/05 or 63/11 was found. The text of 63/11 is printed on the Assembly's own page, with no file attached; its Latin text types the letter 'e' in most words as the Cyrillic 'е', read here as 'e'.",
+    "The law numbers no paragraph and cites them by position. The line breaks are those of the Assembly's .doc. In čl. 24, 26, 32, 38 and 65 the text layer of the Government's copy ends a line after a full stop or colon at the right margin; it is not read as a new paragraph.",
+    "Kept as published: čl. 65 st. 1 numbers its items '1.' to '8.' where the other lists have '1)'; ’ćutanja administracije‘ with its quotation marks (čl. 49a st. 3); 'pojedinačinim' (čl. 53); and references that do not fit the numbering: čl. 56 st. 1 (the action is in čl. 55, not 54), čl. 60 st. 1 (čl. 55, not 52), čl. 61 st. 3 (čl. 60 st. 1, not 59), čl. 62 (čl. 61 st. 1, not 60), čl. 65 st. 1 items 4 (čl. 38, not 37 st. 3), 6 (čl. 52, not 51 st. 1), 7 (čl. 61, not 60) and 8 (čl. 64, not 63). The Assembly's text and the Government's copy both print them so.",
+    "Decisions of the Constitutional Court of RS on this law were looked for only by a web search and in the citations of later court decisions, which name '109/05 i 63/11' and no decision; one could have been missed.",
+    "129 corrections to the wording of the Government's copy of 109/05 and 7 edits of the amending laws applied by scripts/corpus/rs_administrative_disputes.py (amend.py); every inserted text was found in the amending law's adopted text (no gazette page of an amending law was found)."
+  ],
+  "published": {
+    "issue": "109/05",
+    "date": "2005-12-08",
+    "source": "act list of Službeni glasnik Republike Srpske 109/2005 on online.slglasnik.org (MH-2316)"
+  },
+  "paragraphs_by_position": true
+}

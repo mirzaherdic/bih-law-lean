@@ -107,9 +107,9 @@ and RS rulebooks and decrees, and the Brčko rulebooks (no reachable source); fi
 
 Company law (MH-79; recipe `scripts/corpus/company.py`, details in `sources/`, "Company laws (MH-79)"): the Brčko Zakon o
 preduzećima and Zakon o registraciji poslovnih subjekata and the FBiH Zakon o registraciji poslovnih subjekata are ingested, and the
-FBiH Zakon o privrednim društvima (81/15, 75/21; labels restored from the Securities Commission's copy; MH-301). Not yet, each filed as
-its own issue: the RS Zakon o privrednim društvima (127/08 and seven amending acts, no consolidated text; MH-303), the RS Zakon o
-registraciji poslovnih subjekata (67/13, 15/16, 84/19, 1/26; the Assembly's .doc drops some paragraph numbers; MH-302). The state Okvirni zakon
+FBiH Zakon o privrednim društvima (81/15, 75/21; labels restored from the Securities Commission's copy; MH-301). The RS laws
+are ingested too: the Zakon o registraciji poslovnih subjekata (67/13 to 1/26; MH-302) and the Zakon o privrednim društvima (127/08 with
+seven amending acts, no consolidated text; MH-303). The state Okvirni zakon
 o registraciji poslovnih subjekata u BiH (42/04, never amended) is ingested from the courts' register of business entities (MH-304).
 Company bylaws (MH-80, Tier 1 dependencies only): one, the FBiH decree on companies with state capital (Zakon o privrednim društvima čl. 247 st. 7),
 incomplete; the others checked and left out are in `sources/fbih--business.md`, "Company bylaws: the dependency check (MH-80)".
