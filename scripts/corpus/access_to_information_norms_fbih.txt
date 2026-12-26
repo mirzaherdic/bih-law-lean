@@ -1,0 +1,92 @@
+# Norms of the FBiH law on free access to information (32/01, 48/11), written by hand after reading each article (MH-2331).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes: access_to_information_norms.py.
+@ fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine
+1..1 | d | LAW | governs access to information held by public bodies in order to establish that information under their control is a significant public good and that public access to it promotes transparency and accountability, necessary for the democratic process
+1..2 | d | LAW | governs access to information held by public bodies in order to establish that every natural or legal person has the right of access to the greatest possible extent, in line with the public interest, and that public bodies have the corresponding duty to disclose
+1..3 | d | LAW | governs access to information held by public bodies in order to enable every natural person to ask for amendment of, and make remarks on, their personal information under the control of a public body
+2 | d | LAW | is interpreted so as to ease and encourage, to the greatest extent and without delay, disclosure of information under the control of a public body at the lowest acceptable price
+3..1 | d | information (informacija) | is any material conveying facts, opinions, data or other content, including any copy or part of it, regardless of form, characteristics, time of making and classification
+*3..2 | d | PB | is a body or legal person in the Federation: a legislative, executive, judicial or administrative body, a legal person with public powers founded under law, and a legal person owned or controlled by the Federation, a canton, municipality or city or whose work a public body supervises
+3..3 | d | control (kontrola) | is the possession of information or enabling access to information
+3..4 | d | personal information (lična informacija) | is any information relating to a natural person who can be identified directly or indirectly by facts, in particular an identification number or physical, mental, economic, ethnic, religious, cultural or social identity
+3..5 | d | CPB | is the public body that controls the requested information, and also the public body that made it or for which it was made | | | nadležni javni organ - javni organ...sačinjena informacija.
+3..5 | d | CPB | is the public body whose competence is closest to the requested information | the public body that made the information or for which it was made cannot be established | | Ako se javni organ
+4 | p | natural or legal person | access information under the control of a public body | | | Svako fizičko...javnog organa
+4 | o | PB | disclose the information under its control | | | a svaki javni organ...saopći
+4 | d | right of access (pravo pristupa) | can be limited only in the way and under the conditions laid down by this Law | | | Pravo pristupa informacijama može
+5..1 | d | CPB | can establish requested information as exempt from disclosure only by assessing each single case | it establishes an exception under čl. 6, 7 and 8 for all or part of the information; and the condition of tač. 2 is met | | | čl. 6; čl. 7; čl. 8
+5..2 | d | CPB | can establish requested information as exempt from disclosure only by assessing each single case | it establishes, after the public interest test of čl. 9, that disclosure is not in the public interest; and the condition of tač. 1 is met
+6..1 | p | CPB | establish an exception from disclosure | disclosure can reasonably be expected to cause significant harm to the Federation's legitimate aims: the interests of defence and security and the protection of public safety
+6..2 | p | CPB | establish an exception from disclosure | disclosure can reasonably be expected to cause significant harm to the Federation's legitimate aims: the prevention and detection of crime
+6..3 | p | CPB | establish an exception from disclosure | disclosure can reasonably be expected to cause significant harm to the Federation's legitimate aims: the protection of decision-making in a public body, including opinions, advice or recommendations of persons employed in it or working for it; not for factual, statistical, scientific or technical information
+7.1 | o | CPB | notify the third party in writing without delay of the particulars of the request and warn it that the information will be disclosed unless it answers in writing within 15 days of receiving the notice that it regards the information as confidential, with reasons for the harm disclosure could cause | it reasonably establishes that the request includes confidential commercial interests of a third party | response_deadline_days=15; deadline_from=receipt of the notice
+7.2 | o | CPB | establish the exception from disclosure of the requested information | it received the third party's answer of st. 1
+8 | o | CPB | establish an exception from disclosure of the requested information | it reasonably establishes that the information includes personal interests relating to the privacy of a third person
+9.1 | o | CPB | disclose the requested information despite an exception under čl. 6, 7 or 8 | justified by the public interest | | Nadležni javni organ saopćava...javnim interesom. | čl. 6; čl. 7; čl. 8
+9.1 | o | CPB | take account of every benefit and harm that can result from disclosure | | | Pri tome uzima
+9.2 | o | CPB | consider, in deciding whether disclosure is justified by the public interest, circumstances including any failure to respect a legal duty, any offence, injustice, abuse of power or negligence in official duty, unauthorised use of public funds, and danger to the health or safety of an individual, the public or the environment
+9.3 | o | CPB | notify the third party by a decision that the information will be disclosed 15 days after it receives the decision | disclosure of information established as an exception under čl. 7 and 8 is found to be in the public interest | disclosure_after_days=15; deadline_from=receipt of the decision | Ako se utvrdi...tog rješenja. | čl. 7; čl. 8
+9.3 | o | CPB | state in the decision the right to appeal, the name and address of the body, the time limit and costs of the appeal, and the right to turn to the Ombudsman of BiH with contact data | | | Navedeno rješenje sadrži
+10 | o | CPB | separate the exempt part and disclose the rest of the information | a part is established as an exception; unless the separation makes the information incomprehensible
+11.1 | o | APP | file the request for access with the public body believed to be competent
+11.2.1 | o | APP | make the request in writing in one of the official languages of the Federation
+11.2.2 | o | APP | give in the request enough data on the nature and/or content of the information for the public body to find it with reasonable effort
+11.2.3 | o | APP | state in the request the applicant's name and address
+11.3 | d | request relating to personal information | can be filed only by the natural person to whom it relates, their statutory representative or a person the applicant authorised in writing | besides the conditions of st. 2 | | Ako se zahtjev odnosi...pristup informaciji.
+11.3 | o | APP | sign the request and show the prescribed personal document with a photograph | the request is filed by the natural person to whom it relates | | Ako zahtjev podnese fizičko...sa fotografijom.
+11.3 | o | legal representative; proxy | sign the request and show the prescribed personal document with a photograph, proof of statutory representation or power of attorney, and a copy of the applicant's personal document | the request is filed by the statutory representative or the person authorised in writing | | Ako zahtjev podnese zakonski
+11.4 | x | PB | examine whether the request is justified or demand reasons for it
+12.1 | o | PB | notify the applicant by a decision that the request cannot be processed | the formal conditions of čl. 11 st. 2 or 3 are missing; such notice is possible | deadline_days=8; deadline_from=receipt of the request | Ako javni organ...navedenog razloga. | čl. 11 st. 2; čl. 11 st. 3
+12.1 | o | PB | state in the decision the right to appeal, the name and address of the body, the time limit and costs of the appeal, and the right to turn to the Ombudsman with contact data | | | Navedeno rješenje sadrži
+12.2 | o | PB | include in the decision of st. 1 all specific questions that can clarify the request and a copy of the guide of čl. 20 tač. 1 | the request is not in line with čl. 11 st. 2 tač. 2 | | | čl. 11 st. 2 tač. 2; čl. 20 tač. 1
+12.3 | o | PB | notify the applicant by the decision of st. 1 and 2 that an altered request will be regarded as a new request
+13.1 | o | PB | deliver the request to the competent public body without delay and notify the applicant in writing | it received the request and is not competent | deadline_days=8; deadline_from=receipt of the request | Ako javni organ koji primi...podnosioca zahtjeva.
+13.1 | o | PB | not deliver the request to the competent public body, but notify that body of its particulars | it establishes within the time limit that it holds the requested information | | Ako javni organ koji je primio
+13.1 | o | PB | act under čl. 14 as the competent public body | the competent public body does not oppose that the request be processed | | Ukoliko se nadležni | čl. 14
+13.2 | d | PB | is regarded as the competent public body | the seat of the competent public body cannot be established; it received the request and controls the information | | Ako se ne može utvrditi...nadležnim javnim organom.
+13.2 | o | PB | notify the applicant in writing of the reasons it cannot meet the request | the seat of the competent public body cannot be established; it does not control the information | deadline_days=8; deadline_from=receipt of the request | Ako se ne može utvrditi sjedište nadležnog javnog organa, a javni organ koji je primio zahtjev nema | čl. 13 st. 1
+14.1 | o | CPB | take all actions needed to obtain the requested information and consider all facts and circumstances relevant to the request
+14.2 | o | CPB | deliver to the applicant a decision granting access | it grants access in full or in part | | Kada nadležni...podnosiocu zahtjeva.
+14.2.1 | o | CPB | state in the decision that the applicant can access the information personally on its premises
+14.2.2 | o | CPB | state in the decision the possibility and costs of copying, with the remark that copying is enabled after payment | | | obavještenje o mogućnosti umnožavanja...izvršene uplate.
+14.2.2 | o | CPB | enable copying at a time acceptable to both the applicant and the competent public body | copying is unusually complex or lengthy | | Kada je umnožavanje
+14.2.3 | o | CPB | enclose with the decision a copy of the requested information | it is provided free of charge under čl. 16 | | | čl. 16
+14.3.1 | o | CPB | notify the applicant by a decision stating the legal basis for the exemption, including all material questions important for the decision, with the public interest factor | it refuses access in full or in part
+14.3.2 | o | CPB | notify the applicant by a decision with instruction on the right to an objection (prigovor), the name and address of the body, the time limit and the costs | it refuses access in full or in part
+14.4 | p | dissatisfied party (nezadovoljna stranka) | file an objection (prigovor) with the head of the body against the decision of st. 3 | | deadline_days=8; deadline_from=receipt of the decision
+14.5 | d | decision on the objection (rješenje po prigovoru) | is final in the administrative procedure | | | Rješenje doneseno...upravnom postupku
+14.5 | p | dissatisfied party (nezadovoljna stranka) | start an administrative dispute before the competent court against the decision on the objection | | | protiv njega nezadovoljna
+14.6 | o | CPB | deliver the decisions of st. 2 and 3 as soon as possible | | deadline_days=15; deadline_from=receipt of the request | Rješenja iz st. 2...prijema zahtjeva.
+14.6 | d | time limit of 15 days | is extended in line with the time limits of čl. 7 and čl. 9 st. 3 | the request is processed under those provisions | | Za zahtjeve koji...tim odredbama. | čl. 7; čl. 9 st. 3
+14.6 | o | CPB | notify the applicant in writing, by urgent procedure, of the extension and its reasons | the time limit is extended | | Nadležni javni organ po hitnom
+15.1 | o | CPB | secure access to information in one of the official languages of the Federation and, if possible and reasonable, in the original language that differs from them
+15.2 | d | CPB | need not translate the requested information from one official language to another
+16.1 | x | PB | charge a reimbursement or fee for requests, decisions or notices under this Law | | | Javni organ ne naplaćuje...ovog zakona.
+16.1 | d | price (cijena) | is set only for the costs of copying, in line with the instruction of the federal minister of justice | | | Cijena se određuje
+16.2 | x | PB | charge the costs of the first ten pages of photocopies of standard size | | free_pages=10
+17.1 | p | natural person to whom the information relates | secure that their personal information under the control of a public body is accurate and, with regard to the purpose of collection or use, up to date, complete, relevant and not otherwise misleading
+17.2.1 | p | APP | request the amendment of their personal information | after access to it was granted | | zahtjev za izmjenu navedenih ličnih informacija | čl. 17 st. 1
+17.2.1 | p | CPB | refuse the request for amendment | it reasonably establishes that the information meets the conditions of st. 1 | | koji nadležni javni organ može odbiti...ovog člana
+17.2.1 | o | CPB | notify the applicant by a decision in line with čl. 14 st. 3 | it refuses the request for amendment | | Ako nadležni javni organ | čl. 14 st. 3
+17.2.2 | p | APP | file signed remarks on their personal information, which must relate to the information they are attached to | after access to it was granted | | primjedbe koje se...kojima se prilažu. | čl. 17 st. 1
+17.2.2 | o | CPB | attach the remarks to the information and notify the applicant in writing as soon as possible that this was done | | deadline_days=15; deadline_from=receipt of the remarks | Nadležni javni organ što
+18 | o | PB | take, within its possibilities, the measures needed to help a natural or legal person who seeks to exercise a right under this Law
+19 | o | PB | appoint an information officer who processes requests under this Law | | | Javni organ dužan...ovog zakona.
+19 | o | PB | deliver the name and contact data of the information officer to the Ombudsman | the officer was appointed | | Nakon određivanja
+20..1 | o | PB | publish a free guide enabling every person to access information under its control, with contact data, the elements of the request procedure and a sample request, kinds of exceptions, access procedure, copying costs, legal remedies and time limits, referring to the index register
+20..2 | o | PB | publish an index register of the kinds of information under its control, the forms in which they are available and where they can be accessed, available in line with tač. 1
+20..3 | o | PB | publish quarterly data on the number of requests, kinds of information sought, exceptions established, decisions made in the procedure and final decisions, and deliver them to the Parliament of the Federation and the Ombudsman | | reports_per_year=4
+20..4 | o | PB | publish a yearly report on its competence, policy, work, organisation and finances, including the proposed budget and the yearly financial report, and deliver it to the Parliament of the Federation | | reports_per_year=1
+21 | c | OMB | perform its functions under this Law within its mandate and responsibilities laid down by the Constitution of BiH and the state law on the Ombudsman for Human Rights | | | | Ustav Bosne i Hercegovine; Zakon o ombudsmenu za ljudska prava Bosne i Hercegovine
+22..1 | p | OMB | consider making and delivering information such as guides and general recommendations on the application of this Law
+22..2 | p | OMB | consider including in the yearly report a special part on its activities under this Law
+22..3 | p | OMB | consider proposing instructions on the application of this Law to all competent bodies in the Federation, in cooperation with the institution of the Ombudsman for BiH and the Ombudsman of RS
+23 | o | PB | help public bodies of BiH and RS | the application of the corresponding laws on free access to information requires their cooperation
+24.1 | o | MJ | take all appropriate measures, in particular issue instructions, for the effective application of this Law | | | Federalni ministar pravde dužan...ovog zakona.
+24.1 | o | MJ | set the costs of copying under čl. 16 | | deadline_months=3; deadline_from=entry into force of this Law | Federalni ministar pravde utvrdit | čl. 16
+24.2 | o | government (Vlada Federacije BiH) | sign an agreement with the Government of RS and the Council of Ministers of BiH to secure the application of čl. 23 | | deadline_months=3; deadline_from=entry into force of this Law
+25.1 | d | LAW | the law on administrative procedure (2/98, 48/99) applies to questions of procedure | they are not governed by this Law | | | Zakon o upravnom postupku
+25.2 | d | LAW | does not limit rights and duties on access to information under laws on court procedure, including evidence, on exemption from the duty to testify, or on administrative fees, including fees for obtaining original documents but excluding fees for filing requests and making decisions
+25.3 | d | later laws (zakoni usvojeni nakon ovog zakona) | cannot in any way limit the rights and duties laid down by this Law | their purpose is not to amend this Law
+25.4 | d | LAW | the sanctions of criminal laws, laws on misdemeanours, laws on administration and other laws in force in the Federation apply to every violation of this Law
+26 | d | LAW | enters into force on the eighth day after publication and applies six months after entry into force | | days_after_publication=8; application_after_months=6

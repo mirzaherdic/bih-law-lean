@@ -25,6 +25,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state.md` |
 | State bylaws on state aid (MH-2206) | `notes/state.md` |
 | State decision on de minimis aid (MH-2223) | `notes/state.md` |
+| Zakon o ravnopravnosti spolova u BiH (MH-2331) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
@@ -86,6 +87,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
+| Zakon o slobodi pristupa informacijama u FBiH (MH-2331) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Ustav Federacije BiH and the High Representative's decisions on it (MH-2327) | `notes/fbih--constitution.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
@@ -211,13 +213,14 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
-| Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
 | Ustav Republike Srpske (MH-63, MH-2328) | `notes/rs.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Zakon o zaštiti od klevete and Zakon o javnom okupljanju (MH-2332) | `notes/rs.md` |
-| Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
 | Strike, safety at work and labour disputes (MH-2325) | `notes/rs.md` |
+| Zakon o upravnim sporovima (MH-2316) | `notes/rs--administration.md` |
+| Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs--administration.md` |
+| Zakon o slobodi pristupa informacijama RS (MH-2331) | `notes/rs--administration.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
@@ -228,6 +231,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Defamation, peaceful assembly, choice of entity citizenship (MH-2332) | `notes/brcko.md` |
 | Courts and review of legal acts (MH-2318) | `notes/brcko.md` |
 | Strike and safety at work in Brčko District (MH-2325) | `notes/brcko.md` |
+| Zakon o slobodi pristupa informacijama u Brčko distriktu BiH (MH-2331) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

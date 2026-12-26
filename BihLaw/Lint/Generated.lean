@@ -110,6 +110,7 @@ import BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHe
 import BihLaw.Lint.Generated.FbihZakonOPravimaBranilacaIClanovaNjihovihPorodica
 import BihLaw.Lint.Generated.FbihZakonOPrekrsajima
 import BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr
+import BihLaw.Lint.Generated.FbihZakonOSlobodiPristupaInformacijamaUFederacijiBosneIHerce
 import BihLaw.Lint.Generated.FbihZakonOStecaju
 import BihLaw.Lint.Generated.FbihZakonOSumama
 import BihLaw.Lint.Generated.FbihZakonOTrzistuVrijednosnihPapira
@@ -134,6 +135,7 @@ import BihLaw.Lint.Generated.RsZakonOPenzijskomIInvalidskomOsiguranju
 import BihLaw.Lint.Generated.RsZakonOPoljoprivrednomZemljistu
 import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj
+import BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama
 import BihLaw.Lint.Generated.RsZakonOStrajku
 import BihLaw.Lint.Generated.RsZakonOStvarnimPravima
 import BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske

@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+  "source_urls": [
+    "https://www.sarajevo.ba/bs/documents/129/download",
+    "https://www.sarajevo.ba/bs/documents/130/download",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/izmjene_48_11.pdf"
+  ],
+  "fetched_at": "2026-12-26T13:23:38Z",
+  "consolidated": false,
+  "articles": 26,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 32/01 (24. 7. 2001), amended by 48/11 (1. 8. 2011). In force on the eighth day after publication, applied six months later (čl. 26).",
+    "Not an official consolidated text: none was found. The text is 32/01 with 48/11 applied by hand (amend.py). 48/11 rewrote the refusal decision and brought in the objection (prigovor) to the head of the body and the administrative dispute (čl. 14 st. 3 to 5), named the Ombudsman of BiH (čl. 9, 21), made the Zakon o upravnom postupku apply to what the law does not settle (čl. 25 st. 1) and removed the guide's delivery to the ombudsman and the libraries (čl. 20 tač. 1).",
+    "Both texts are the City of Sarajevo's copies (sarajevo.ba, documents 129 and 130). 32/01 was compared letter by letter, without diacritics, with the Government's register (fbihvlada.gov.ba, '11 bos.htm'): only typing slips and small variants differ, among them čl. 7 'i upozorava' here and 'ili upozorava' there. 48/11 has the same words in the copies of the Ministry of Health of Kanton Sarajevo and, as adopted, of the Parliament (parlamentfbih.gov.ba). The gazette pages were not read.",
+    "Amending acts looked for in the act lists of Službene novine FBiH 2001 to 2026 (gazette_toc.py --match 'PRISTUPA INFORMACIJAMA', 2026-12-26): 48/11 only. Issues whose list was not conclusive: 2012: 72; 2018: 90; 2019: 59, 61; 2022: 4, 5. The instruction in 57/01 is a bylaw, not ingested.",
+    "Kept as printed: čl. 20 tač. 1 repeats 'za informiranje, bitne elemente postupka …'; čl. 25 st. 2 'na na'; čl. 17 st. 2 'ponosioca' and 'člana 14. stav 3. alineja 2)' for tačka 2. After 48/11, čl. 9 st. 3 and čl. 12 st. 1 still speak of an appeal (žalba) where čl. 14 has the objection (prigovor), and čl. 20 tač. 2 still refers to the duties of delivery in tač. 1, which 48/11 deleted.",
+    "Decisions of the Constitutional Court of FBiH on this law were not searched.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 48/11 čl. 1: replace čl. 9; 48/11 čl. 2: replace_paragraph čl. 14; 48/11 čl. 2: insert_paragraph čl. 14; 48/11 čl. 2: insert_paragraph čl. 14; 48/11 čl. 2: replace čl. 14; 48/11 čl. 3: replace čl. 20; 48/11 čl. 4: replace_article čl. 21; 48/11 čl. 5: replace_paragraph čl. 25."
+  ],
+  "published": {
+    "issue": "32/01",
+    "date": "2001-07-24",
+    "source": "act list of Službene novine FBiH 32/01 on sluzbenilist.ba (gazette_toc.py, MH-2331)"
+  }
+}

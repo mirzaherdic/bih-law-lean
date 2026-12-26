@@ -4,6 +4,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 
 | Block | File in `corpus/` |
 |---|---|
+| Laws on free access to information of FBiH (32/01, 48/11) and RS (20/01) (MH-2331) | `conventions/access-to-information.md` |
 | Asylum law (MH-415, state Zakon o azilu) | `conventions/asylum.md` |
 | Banking and AML laws (MH-119) | `conventions/banking.md` |
 | Banking and AML bylaws (MH-120) | `conventions/banking.md` |
@@ -117,6 +118,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Value keys of nature protection laws (MH-1652) | `conventions/environment.md` |
 | Anti-discrimination law (MH-1788, the state Zakon o zabrani diskriminacije) | `conventions/equality.md` |
 | Rulebook on data on discrimination (MH-1791, 51/23) | `conventions/equality.md` |
+| State law on gender equality (MH-2331, 32/10) | `conventions/equality.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |

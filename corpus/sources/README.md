@@ -4,7 +4,7 @@ Every section of the source records in this directory and the files that hold it
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
-| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs`, `brcko`, `several` |
+| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs--administration`, `brcko`, `several` |
 | Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs--labour`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
@@ -355,7 +355,7 @@ Every section of the source records in this directory and the files that hold it
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
 | Criminal code and juvenile justice law (MH-2315) | `brcko` |
 | Juvenile justice law (MH-2315) | `rs--criminal-law` |
-| Administrative disputes (MH-2316) | `rs`, `brcko` |
+| Administrative disputes (MH-2316) | `rs--administration`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Courts and review of legal acts (MH-2318) | `brcko` |
 | Courts and the Constitutional Court (MH-2318) | `rs` |
@@ -368,4 +368,6 @@ Every section of the source records in this directory and the files that hold it
 | Strike, safety at work and labour disputes (MH-2325) | `rs--labour` |
 | Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
 | Zeničko-dobojski kanton: labour law (MH-2326) | `canton-zenicko-dobojski` |
+| Law on free access to information (MH-2331) | `fbih--administration`, `rs--administration`, `brcko` |
+| Law on gender equality (MH-2331) | `state` |
 | Public assembly and defamation in RS and Brčko, entity citizenship in Brčko (MH-2332) | `several--public-order` |

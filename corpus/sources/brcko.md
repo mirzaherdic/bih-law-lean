@@ -289,3 +289,10 @@ Built by `scripts/corpus/labour_rs_brcko.py` from the Assembly's register (`skup
 | 7/21 | the same folder, '001B07-21 …' | `7436ab7b8ef3eee78daadbf16a1cbe75d82c586c5de028f6c89061d54a5010bb` |
 
 - **Amendment check**: the folders hold nothing else. The gazette pages were not read, so the dates of publication are not known.
+
+## Law on free access to information (MH-2331)
+
+`corpus/brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine` (38/25), built by `scripts/corpus/access_to_information.py --only brcko`. Read on 2026-12-26.
+
+- **Text**: Assembly's register, folder 'Zakon o slobodi pristupa informacijama u Brc--ko distriktu BiH', '01B38-25 …', the only file in the folder; SHA-256 `f13d7bbfe7c08db78609aa9e0aa5e987c8de1ea2f09ac238da111eb8eeaa5b36`.
+- **Not read**: the gazette page, so the day of publication is not known; the register's title in the Tier 1 list ('… Brčko distrikta …') differs from the law's own.

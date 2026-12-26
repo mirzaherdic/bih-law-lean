@@ -132,3 +132,12 @@ Acts: `brcko/zakon-o-strajku`, `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radn
   for safety may have higher education below university level (čl. 38 st. 1), a licence needs university education since 7/21 (čl. 52); the inspector's ban on an
   authorised organisation has no appeal (čl. 66 st. 2), his other decisions have (čl. 64 st. 3). References that miss: čl. 36, čl. 64 st. 2 (čl. 6 for čl. 5), čl. 71 st. 1 tač. a,
   čl. 72 st. 2, čl. 73 st. 1 tač. b, d, f, čl. 75 st. 2.
+
+## Zakon o slobodi pristupa informacijama u Brčko distriktu BiH (MH-2331)
+
+Acts: `brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine` (38/25); 267 norms, every paragraph and list item linked.
+
+- Conventions: `corpus/conventions/access-to-information.md`.
+- **It follows the state law 61/23** with other bodies: second instance by kind of institution (čl. 37: Appeals Commission, Judicial Commission, management board), supervision by the administrative inspection, 60 days for the Basic Court (čl. 30).
+- **Wrong references as printed**: čl. 27 st. 3 tač. d and h and čl. 51 cite numbered paragraphs of čl. 3, 2 and 45, which have none.
+- **To compare inside the act**: čl. 26 st. 4 (extension by 8 days) with čl. 29 st. 3 (appeal when no decision 'u roku od 15 dana'); čl. 29 st. 5 with st. 10 (both 30 days); čl. 20 st. 3 with st. 4; čl. 27 st. 2 with čl. 50.
