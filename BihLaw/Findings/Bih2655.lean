@@ -33,7 +33,8 @@ Modelling choices.
 * The conviction becomes final during the mandate ('prestaje mandat').
 * The dean is not covered: čl. 71 st. 7 leaves the decision to the council.
 * After prison KZ allows the measure and nothing collides (`no_collision_after_prison`).
-* `enacted` of the cantonal norm is left out: the day of 5/25 is not in the corpus record, and across two legal orders no rule uses it.
+* `enacted` of the cantonal norm is the day 5/25 entered into force, 15. 4. 2025 (`norms.jsonl`; added in the cross-check MH-2304); across two legal orders no
+  rule uses it.
 
 **Priority.** Two legal orders: neither the special nor the later law prevails, and no clause of either yields.
 -/
@@ -103,6 +104,7 @@ def cantonal : Norm OfficeHolder Measure :=
   { source := { jurisdiction := .canton "Zeničko-dobojski", rank := .law, act := "Zakon o visokom obrazovanju",
                 gazette := "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
                 article := "čl. 62 st. 1 tač. e" }
+    enacted := 20250415
     scope := fun h => Covered h.office ∧ Convicted h.conviction.sanction ∧ h.finalDuringMandate = true ∧ ¬ h.conviction.Deleted
     deontic := .duty fun _ m => m.onConviction = true }
 
