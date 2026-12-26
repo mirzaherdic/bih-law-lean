@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2373 · Cross-check: BIH-2997, 2998, 2999, 3000 and 3006 certified (Constitution of Kanton Sarajevo vs the FBiH Constitution and the state election law)
 - 2026-12-26 · MH-2374 · Cross-check: BIH-3001 and BIH-3005 certified (2 of 2); BIH-3001 now also proved on the narrow reading of 'druge'
 - 2026-12-26 · MH-2370 · FBiH law on obligations: BIH-3362 (insignificant defect too costly to remove: rescission or not) and BIH-3363 (material from both parties: who bears the risk) proved once; BIH-3361 (lessor who denied defects) and BIH-3364 (fixed price, late contractor) rejected with proofs
 - 2026-12-26 · MH-2371 · Human rights treaties and the FBiH criminal and misdemeanour procedure: BIH-3367, 3368, 3369, 3370 proved once (3367 and 3369 on an open term, 3370 on the literal reading of ZKP čl. 410 st. 3); cross-check of 3367, 3368, 3369: MH-2489; that of 3370 waits for MH-2456
