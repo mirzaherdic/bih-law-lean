@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2174 · BIH-3145 to 3151 proved once (RS rulebook on evidence for naturalisation 86/14 vs the RS law on citizenship 59/14); BIH-3147 retitled ('unjustly taken'); two cross-checks filed.
 - 2026-12-26 · MH-2166 · BIH-3135 to 3141 (RS and FBiH citizenship laws vs the state citizenship law: withdrawal, gazette, Brčko, who decides, entry into force) proved once; title of BIH-3138 made exact
 - 2026-12-26 · MH-2187 · Labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko searched against the state law on discrimination; 7 candidates (BIH-3394 to 3400): women underground and half-time work of fathers in both cantons, night work of mothers, leave of fathers and employment ending at pension conditions in Brčko
 - 2026-12-26 · MH-2175 · BIH-3152 to 3155 proved once (RS evidence rulebook 86/14 against the state rulebooks 7/14 and the RS procedure law). BIH-3155 restated: the state form of the guarantee, now in the corpus (entry Prilog, 6 norms), has no line for the consent either; the two forms differ in the time limit for the administrative dispute (two months, 30 days).

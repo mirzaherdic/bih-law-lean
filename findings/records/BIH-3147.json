@@ -1,6 +1,6 @@
 {
   "id": "BIH-3147",
-  "title": "Returned emigrant whose citizenship of the former Yugoslavia was unlawfully taken: procedure discontinued without proof that the present citizenship ended (RS evidence rulebook 86/14 čl. 8 st. 1, čl. 9 st. 3) vs that condition does not apply (Zakon o državljanstvu RS čl. 40)",
+  "title": "Returned emigrant whose citizenship of the former Yugoslavia was unjustly taken: no citizenship without proof that the present citizenship ended (RS evidence rulebook 86/14 čl. 8 st. 1, čl. 9 st. 3) vs that condition does not apply (Zakon o državljanstvu RS čl. 40)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -34,7 +34,19 @@
       "quote": "Zahtjev iz člana 11. stav 1. tačka đ) ovog zakona ne odnosi se na iseljenike koji ispunjavaju uslove iz člana 14. ovog zakona i kojima je prije stupanja na snagu ovog zakona nepravično oduzeto državljanstvo bivše SFRJ"
     }
   ],
-  "explanation": "The daughter of a man who emigrated from Banja Luka to Canada and was unlawfully stripped of the citizenship of the SFRJ has returned to Banja Luka and applies under čl. 13. Čl. 40 frees such emigrants and two generations of their descendants from giving up their present citizenship, so she may become a citizen and stay a Canadian. The rulebook has the guarantee given to every applicant under čl. 13 on the terms that the earlier citizenship ends, and discontinues the procedure when she brings no proof of that within its term. Its only exceptions are čl. 11 st. 1 (treaty states, čl. 16) and st. 2 (giving up not allowed or not reasonable to ask); čl. 40 is not named. No twin: the state guarantee rulebook 7/14 čl. 5 st. 1 frees all returned emigrants, as the state law čl. 13 st. 1 does; the difference between the two laws for other emigrants is BIH-3120. Doubts: (1) čl. 11 st. 2 of the rulebook may be read as covering a person whom the law itself does not ask, but it refers to tač. đ of čl. 11 and tač. b of čl. 12 and gives war as its example; (2) the guarantee is given 'if she meets the conditions laid down by the Law', which may be read as bringing in čl. 40, but the end of the earlier citizenship is named as a condition of its own. Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md).",
+  "explanation": "The daughter of a man who emigrated from Banja Luka to Canada and was unjustly stripped of the citizenship of the SFRJ has returned to Banja Luka and applies under čl. 13. Čl. 40 frees such emigrants and two generations of their descendants from giving up their present citizenship, so she may become a citizen and stay a Canadian. The rulebook has the guarantee given to every applicant under čl. 13 on the terms that the earlier citizenship ends, and discontinues the procedure when she brings no proof of that within its term. The clash is proved for the time when her guarantee is still valid: she then meets every condition of the law and may be made a citizen, and the rulebook does not allow it before her Canadian citizenship has ended. After the term the law's own tač. k (a valid guarantee), from which čl. 40 does not free her, is no longer met, so nothing collides (no_collision_after_term), unless k is read as following tač. đ; then the discontinuance collides too (conflict_after_term_if_k_follows_dj). The finding stands on either reading of k. Its only exceptions are čl. 11 st. 1 (treaty states, čl. 16) and st. 2 (giving up not allowed or not reasonable to ask); čl. 40 is not named. No twin: the state guarantee rulebook 7/14 čl. 5 st. 1 frees all returned emigrants, as the state law čl. 13 st. 1 does; the difference between the two laws for other emigrants is BIH-3120. Doubts: (1) čl. 11 st. 2 of the rulebook may be read as covering a person whom the law itself does not ask, but it refers to tač. đ of čl. 11 and tač. b of čl. 12 and gives war as its example (with that exemption nothing collides, no_collision_if_freed); (2) the guarantee is given 'if she meets the conditions laid down by the Law', which may be read as bringing in čl. 40, but the end of the earlier citizenship is named as a condition of its own; (3) when a citizenship was taken 'nepravično' is for the ministry to decide (an open term, taken as given). Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md); proved in MH-2174.",
   "found_in": "MH-1774",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3147",
+    "theorem": "BihLaw.Findings.Bih3147.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "nepravično oduzeto državljanstvo bivše SFRJ, odnosno bivše Kraljevine Jugoslavije",
+      "article": "čl. 40",
+      "decided_by": "the Ministry of Administration and Local Self-Government, which decides on the application, under review by the court",
+      "why": "the law does not say when a citizenship was taken unjustly; the theorem takes as given that the ministry finds it so"
+    }
+  ]
 }

@@ -21,6 +21,8 @@ RL against SL is MH-1765, SE and SR against SL MH-1427, GR against SL MH-1414: n
 | BIH-3154 | RE čl. 5 vs RS ZUP 124 st. 3 | duty_conflict, who obtains proof of taxes | BIH-2354, 1845 |
 | BIH-3155 | RE čl. 12 st. 1 vs GR 6 st. 1 | duty_conflict, form of the guarantee (restated in MH-2175: time limit for the court action) | |
 
+MH-2174 proved BIH-3145 to 3151 once.
+
 ## Dropped pairs: evidence rulebook within itself
 
 | Pair | Result |
