@@ -1,0 +1,91 @@
+{
+ "act_dir": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+ "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+ "version": "13/10 with 61/13 and 68/20 applied here (no official consolidated text)",
+ "id": "rs-zdm-72",
+ "module": "RsZdm72",
+ "title": "RS law on children in criminal proceedings čl. 72 st. 2 and čl. 79 st. 6: whether the protective provisions (čl. 76, 82, 94, 111, 112) apply, by age and joinder",
+ "situation": {
+  "name": "JuvenileProceedings",
+  "doc": "Proceedings against a person who committed the offence as a juvenile, by the age when they start or at the trial and by joinder with proceedings against an adult."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "navršene godine života u vrijeme pokretanja postupka, odnosno suđenja",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 72 st. 2",
+    "quote": "Одредбе чл. 76, 81. став 3, 82, 94, 111. и 112. овог закона не примјењују се у поступку према учиниоцу који је у вријеме покретања поступка, односно суђења напунио 21 годину живота."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "joined",
+   "kind": "bool",
+   "name": "jedinstven postupak za maloljetnika i punoljetne učinitelje",
+   "evidence": {
+    "article": "čl. 79 st. 6",
+    "quote": "Када се проводи јединствен поступак за малољетника и пунољетне учиниоце"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Protection",
+  "doc": "whether the provisions named in both paragraphs (čl. 76, 82, 94, 111, 112) are applied to the person",
+  "values": [
+   {
+    "ctor": "notApplied",
+    "label": "не примјењују се"
+   },
+   {
+    "ctor": "applied",
+    "label": "увијек се примјењују"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "for separate proceedings against a person under 21 the provisions apply by their own words; the two paragraphs state only an exception and a rule for joined proceedings, so an uncovered case is no gap",
+ "rules": [
+  {
+   "cite": "čl. 72 st. 2",
+   "norm": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku#cl-72-2",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     21
+    ]
+   ],
+   "out": "notApplied",
+   "evidence": "Одредбе чл. 76, 81. став 3, 82, 94, 111. и 112. овог закона не примјењују се у поступку према учиниоцу који је у вријеме покретања поступка, односно суђења напунио 21 годину живота."
+  },
+  {
+   "cite": "čl. 79 st. 6",
+   "norm": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku#cl-79-6",
+   "given": [
+    [
+     "joined",
+     true,
+     "Када се проводи јединствен поступак за малољетника и пунољетне учиниоце"
+    ]
+   ],
+   "when": [],
+   "out": "applied",
+   "evidence": "(6) Када се проводи јединствен поступак за малољетника и пунољетне учиниоце, у погледу малољетника увијек се примјењују одредбе чл. од 76. до 78, од 81. до 86, 89, 90, 92, од 94. до 103, 110. став 3, 111, 112, 115. и 119. овог закона, а остале одредбе"
+  }
+ ],
+ "readings": [
+  "'Maloljetnik' in čl. 79 st. 6 is the person who was a juvenile at the time of the offence (čl. 2 st. 3), whatever the age at the trial, as in čl. 72 st. 1.",
+  "The outcome concerns the provisions named in both paragraphs: čl. 76, 82, 94, 111 and 112, and čl. 81 st. 3."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

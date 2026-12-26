@@ -1,0 +1,143 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-sloboda",
+ "module": "BrckoKzSloboda",
+ "title": "Brčko Krivični zakon čl. 176 and 177: imprisonment for unlawful deprivation of liberty, by its length, purpose and outcome",
+ "situation": {
+  "name": "Deprivation",
+  "doc": "An unlawful deprivation of liberty of an adult by one private person, by its length in days, its purpose and whether the victim died of it."
+ },
+ "measures": [
+  {
+   "field": "days",
+   "name": "trajanje lišenja slobode",
+   "unit": "dan",
+   "evidence": {
+    "article": "čl. 176 st. 2",
+    "quote": "trajalo duže od trideset dana"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "coerce",
+   "kind": "bool",
+   "name": "cilj prisiljavanja",
+   "evidence": {
+    "article": "čl. 177 st. 1",
+    "quote": "s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi"
+   }
+  },
+  {
+   "field": "death",
+   "kind": "bool",
+   "name": "smrt osobe",
+   "evidence": {
+    "article": "čl. 176 st. 3",
+    "quote": "izgubilo život"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Penalty",
+  "doc": "the range of imprisonment laid down for the act",
+  "values": [
+   {
+    "ctor": "upto3",
+    "label": "novčanom kaznom ili kaznom zatvora do tri godine."
+   },
+   {
+    "ctor": "p2_8",
+    "label": "od dvije do osam godina."
+   },
+   {
+    "ctor": "p5",
+    "label": "najmanje pet godina."
+   },
+   {
+    "ctor": "m6_5",
+    "label": "od šest mjeseci do pet godina."
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every unlawful deprivation of liberty",
+  "evidence": {
+   "article": "čl. 176 st. 1",
+   "quote": "Ko drugoga protivpravno zatvori, drži zatvorena ili mu na drugi način protivpravno oduzme slobodu kretanja,"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 176 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-176-1",
+   "given": [],
+   "when": [],
+   "out": "upto3",
+   "evidence": "Ko drugoga protivpravno zatvori, drži zatvorena ili mu na drugi način protivpravno oduzme slobodu kretanja, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 176 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-176-2",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "days",
+     30
+    ]
+   ],
+   "out": "p2_8",
+   "evidence": "Ako je protivpravno oduzimanje slobode trajalo duže od trideset dana ili je počinjeno na svirep način ili je licu kome je protivpravno oduzeta sloboda zbog toga teško narušeno zdravlje ili su nastupile druge teške posljedice, učinilac će se kazniti kaznom zatvora od dvije do osam godina."
+  },
+  {
+   "cite": "čl. 176 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-176-3",
+   "given": [
+    [
+     "death",
+     true,
+     "izgubilo život"
+    ]
+   ],
+   "when": [],
+   "out": "p5",
+   "evidence": "Ako je zbog krivičnog djela iz stava 1 ovoga člana lice kome je protivpravno oduzeta sloboda izgubilo život, učinilac će se kazniti kaznom zatvora najmanje pet godina."
+  },
+  {
+   "cite": "čl. 177 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-177-1",
+   "given": [
+    [
+     "coerce",
+     true,
+     "s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi"
+    ]
+   ],
+   "when": [],
+   "out": "m6_5",
+   "evidence": "Ko drugog protivpravno zatvori, drži zatvorena ili mu na drugi način oduzme ili ograniči slobodu kretanja s ciljem da njega ili koga drugog prisili da što učini, ne učini ili trpi, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  }
+ ],
+ "readings": [
+  "Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched.",
+  "čl. 177 st. 1 adds the purpose of coercion to the act of čl. 176 st. 1, čl. 176 st. 2 and 3 add length and death: st. 1 of čl. 176 is narrower than none, and the other two cross with čl. 177."
+ ],
+ "outside": [
+  {
+   "article": "čl. 177 st. 2",
+   "quote": "Ko krivično djelo iz stava 1 ovoga člana učini prema djetetu",
+   "status": "unsupported",
+   "why": "a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

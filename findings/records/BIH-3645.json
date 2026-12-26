@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3645",
+  "title": "Brčko Krivični zakon: buying and hiding a thing known to come from an offence, six months to five years as money laundering (čl. 265 st. 1) vs a fine or up to three years as concealment (čl. 294 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 265 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ko novac ili drugu imovinu za koju zna da su pribavljeni počinjenjem krivičnog djela, direktno ili indirektno primi, zamijeni, drži, raspolaže njima, koristi u privrednom ili drugom poslovanju, vrši konverziju ili njihov prijenos ili na drugi način prikrije ili pokuša prikriti njihovu prirodu, izvor, lokaciju, raspolaganje, kretanje, vlasništvo ili drugo pravo, kaznit će se kaznom zatvora u trajanju od šest mjeseci do pet godina."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 294 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ko stvar za koju zna da je pribavljena krivičnim djelom ili ono što je za nju dobijeno prodajom ili zamjenom, kupi, primi u zalog ili na drugi način pribavi, prikrije ili proda, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+    }
+  ],
+  "explanation": "A person buys a bicycle knowing that it was stolen and hides it in a shed. They hide the location of property known to come from an offence (čl. 265 st. 1), and buy and hide a thing known to come from one (čl. 294 st. 1). Čl. 294 allows a fine; čl. 265 demands at least six months and allows five years. The conditions cross: čl. 265 reaches money, rights and mere holding or use; čl. 294 only things, but also what was got for them and a mere purchase. Doubt: if every act of čl. 265 must serve to hide the origin, a buyer who hides nothing falls under čl. 294 only; this buyer hides the thing. The FBiH twin is BIH-2237 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26"
+}

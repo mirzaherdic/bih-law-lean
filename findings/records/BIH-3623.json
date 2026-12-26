@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3623",
+  "title": "Fine of a legal person for an offence that caused damage or brought a gain: up to ten or twenty times that amount (Brčko Krivični zakon čl. 148 st. 1, 2) vs at most 5,000,000 KM or twice the amount (čl. 136 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 148 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Za krivična djela s propisanom novčanom kaznom ili kaznom zatvora do tri godine, pravno lice će se kazniti novčanom kaznom do 850.000 KM ili do deseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 148 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Za krivična djela s propisanom kaznom zatvora preko tri godine, pravno lice će se kazniti novčanom kaznom najmanje 2500.000 KM ili do dvadeseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 136 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Novčana kazna koja se izriče pravnom licu ne može biti manja od 5.000 KM niti veća od 5.000.000 KM."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 136 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ako je krivičnim djelom pravnog lica drugome prouzrokovana imovinska šteta ili je pribavljena protivpravna imovinska korist, najveća mjera izrečene novčane kazne može iznositi dvostruki iznos te štete, odnosno koristi."
+    }
+  ],
+  "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine of up to ten times the gain; 8,000,000 KM is within it. Čl. 136 forbids it on either paragraph: it is above 5,000,000 KM (st. 1) and above twice the gain (st. 2). For offences with more than three years čl. 148 st. 2 goes up to twenty times. Every offence falls under st. 1 or st. 2 of čl. 148, so compared whole the two articles govern the same fines and neither is the narrower. Doubt: one paragraph of čl. 148 alone is narrower than čl. 136 and would prevail; then the limit of čl. 136 st. 2 would never matter. Čl. 148 st. 2 prints '2500.000 KM'; the amount is not relied on. The FBiH twin is BIH-2168 (certified). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26"
+}

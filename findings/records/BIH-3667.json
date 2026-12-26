@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3667",
+  "title": "'Dijete' fixed twice in the Brčko law on children and juveniles in criminal proceedings: every person under 18 (čl. 2 st. 1) and, 'u daljnjem tekstu', a person who had not turned 14 at the time of the offence (čl. 2 st. 2)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+      "article": "čl. 2 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku/000%2044-11%20Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku.pdf",
+      "quote": "Dijete je, u skladu sa ovim zakonom, svako lice koje nije navršilo 18 godina života."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+      "article": "čl. 2 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku/000%2044-11%20Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku.pdf",
+      "quote": "Prema djetetu koje u vrijeme izvršenja krivičnog djela nije navršilo 14 godina (u daljnjem tekstu: dijete) ne mogu se izreći krivične sankcije niti primijeniti druge mjere predviđene ovim zakonom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+      "article": "čl. 2 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku/000%2044-11%20Zakon%20o%20zas--titi%20i%20postupanju%20sa%20djecom%20i%20maloljetnicima%20u%20krivic--nom%20postupku.pdf",
+      "quote": "Maloljetnik je dijete koje je u vrijeme izvršenja krivičnog djela navršilo 14 godina, a nije navršilo 18 godina života (u daljnjem tekstu: maloljetnik) i prema kome se mogu izreći krivične sankcije i druge mjere predviđene ovim zakonom."
+    }
+  ],
+  "explanation": "Who is affected: whoever applies a later rule on the 'dijete', most of all in proceedings on offences against children. St. 1 gives the term for the law, st. 2 introduces the same word for the text that follows with another content. A person of 15 is a child by st. 1 and not by st. 2. Doubts: (1) st. 2 may be a short name for a subclass whose sense the context shows, st. 1 the general definition; then there is no defect, but the law never says so; (2) čl. 2 st. 3 calls the juvenile a 'dijete' who had turned 14, which only the sense of st. 1 allows. The RS law deleted the words 'u daljem tekstu' in its čl. 2 st. 2, so it has no such defect. The FBiH twin is BIH-2155 (certified). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26",
+  "defect": {
+    "term": "Dijete",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A person aged 15 who committed an offence at 15 is a 'dijete' by st. 1 (under 18) and not by st. 2, which keeps the word in the rest of the law for a person who had not turned 14 at the time of the offence. No meaning of the term agrees with both on that person.",
+    "reading": "St. 2's 'u daljnjem tekstu: dijete' is read as fixing the term for the rest of the law, of equal rank with st. 1. Read the other way, as an abbreviation used only where the context is criminal responsibility, st. 1 alone defines the term and nothing fails."
+  }
+}

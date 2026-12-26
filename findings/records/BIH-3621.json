@@ -1,0 +1,63 @@
+{
+  "id": "BIH-3621",
+  "title": "Brčko Krivični zakon čl. 54 st. 2 tač. b with čl. 43 st. 1, 2: a single prison sentence for joined offences must exceed each sentence determined, stay below their sum and at most 20 years, in full years and months: no such sentence for 20 years and two years, nor for one year and one month",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 54 st. 2 tač. b",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "b) ako je za krivična djela u sticaju sud utvrdio kazne zatvora, jedinstvena kazna zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije dostići zbir utvrđenih kazni niti preći dvadeset godina;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 54 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ako je izvršilac jednom radnjom ili s više radnji izvršio više krivičnih djela za koja mu se istovremeno sudi, sud će prvo utvrditi kazne za svako od tih krivičnih djela, pa će za sva krivična djela izreći jedinstvenu kaznu dugotrajnog zatvora, jedinstvenu kaznu zatvora ili jedinstvenu novčanu kaznu."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 54 st. 2 tač. c",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "c) ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dostići zbir pojedinačnih kazni zatvora;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 43 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 43 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Kazna zatvora izriče se na pune godine i mjesece, a do šest mjeseci i na pune dane."
+    }
+  ],
+  "explanation": "Who: a court that sentences one person for several offences. Witness 1: 20 years for one offence and two years for another. The single sentence must exceed 20 years and may not exceed 20 years. Long-term imprisonment (item c) needs two sentences of more than ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but above six months prison is imposed only in full years and months (čl. 43 st. 2). Doubts: (1) a court will probably absorb the smaller sentence, but the text says 'mora biti veća'; (2) a continued offence is left out. The FBiH twin is BIH-2166 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
+    "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
+  }
+}

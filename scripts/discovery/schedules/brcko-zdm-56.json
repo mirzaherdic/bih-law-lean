@@ -1,0 +1,100 @@
+{
+ "act_dir": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+ "version": "44/11 as published",
+ "id": "brcko-zdm-56",
+ "module": "BrckoZdm56",
+ "title": "Brčko law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
+ "situation": {
+  "name": "JuvenileSentence",
+  "doc": "A final sentence of juvenile imprisonment, by its length in whole years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne maloljetničkog zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 56 tač. a",
+    "quote": "pet godina ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od pet godina"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "the years from finality after which the penalty is no longer carried out",
+  "values": [
+   {
+    "ctor": "y5",
+    "label": "pet godina"
+   },
+   {
+    "ctor": "y3",
+    "label": "tri godine"
+   },
+   {
+    "ctor": "y2",
+    "label": "dvije godine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sentence of juvenile imprisonment",
+  "evidence": {
+   "article": "čl. 56",
+   "quote": "Kazna maloljetničkog zatvora neće se izvršiti kada od dana pravosnažnosti presude kojom je kazna izrečena protekne:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 56 tač. a",
+   "norm": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-56-ta",
+   "when": [
+    [
+     "gt",
+     "length",
+     5
+    ]
+   ],
+   "out": "y5",
+   "evidence": "pet godina ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od pet godina"
+  },
+  {
+   "cite": "čl. 56 tač. b",
+   "norm": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-56-tb",
+   "when": [
+    [
+     "gt",
+     "length",
+     3
+    ]
+   ],
+   "out": "y3",
+   "evidence": "tri godine ako je izrečena kazna maloljetničkog zatvora u trajanju dužem od tri godine"
+  },
+  {
+   "cite": "čl. 56 tač. c",
+   "norm": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-56-tc",
+   "when": [
+    [
+     "le",
+     "length",
+     3
+    ]
+   ],
+   "out": "y2",
+   "evidence": "dvije godine ako je izrečena kazna maloljetničkog zatvora u trajanju do tri godine."
+  }
+ ],
+ "readings": [
+  "Tač. b says 'dužem od tri godine' and names no upper end; read as written it covers a sentence of more than five years too, which tač. a covers by itself.",
+  "Lengths are counted in whole years; čl. 51 st. 1 also allows months. The thresholds are whole years, so a length with months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "known": []
+}

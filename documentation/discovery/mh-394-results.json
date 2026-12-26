@@ -4241,6 +4241,2785 @@
       "known": []
     },
     {
+      "id": "brcko-kz-125",
+      "title": "Brčko Krivični zakon čl. 125 st. 1 and 2: time to the deletion of a prison sentence, by its length",
+      "module": "BihLaw.Discovery.BrckoKz125",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-148",
+      "title": "Brčko Krivični zakon čl. 148 st. 1 and 2: fixed amounts of the fine for a legal person, by the prison laid down for the offence",
+      "module": "BihLaw.Discovery.BrckoKz148",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 148 st. 1",
+          "status": "unsupported",
+          "why": "a multiple of a measure (the damage or gain); read by hand against čl. 136 st. 2"
+        },
+        {
+          "article": "čl. 148 st. 2",
+          "status": "unsupported",
+          "why": "a multiple of a measure; read by hand against čl. 136 st. 2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-18",
+      "title": "Brčko Krivični zakon čl. 18 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 71)",
+      "module": "BihLaw.Discovery.BrckoKz18",
+      "rules": 2,
+      "features": [
+        {
+          "field": "measure",
+          "kind": "enum",
+          "values": [
+            "psychiatric",
+            "addiction",
+            "occupation",
+            "driving",
+            "sport",
+            "approach",
+            "treatment",
+            "household",
+            "objects"
+          ],
+          "article": "čl. 71"
+        }
+      ],
+      "assignments": 9,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 4,
+              "features": {
+                "measure": "sport"
+              },
+              "point": []
+            },
+            {
+              "assignment": 5,
+              "features": {
+                "measure": "approach"
+              },
+              "point": []
+            },
+            {
+              "assignment": 6,
+              "features": {
+                "measure": "treatment"
+              },
+              "point": []
+            },
+            {
+              "assignment": 7,
+              "features": {
+                "measure": "household"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-262",
+      "title": "Brčko Krivični zakon čl. 245 and 262: false data for a loan to a legal person, by the value obtained",
+      "module": "BihLaw.Discovery.BrckoKz262",
+      "rules": 6,
+      "features": [
+        {
+          "field": "credit",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 262 st. 1"
+        },
+        {
+          "field": "rep",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 245 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 245 st. 1",
+                "čl. 245 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 245 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 245 st. 1",
+                "čl. 245 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 245 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 245 st. 2",
+                "čl. 245 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 245 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 1",
+                "čl. 262 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 262 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 1",
+                "čl. 262 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 262 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 2",
+                "čl. 262 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 262 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 1",
+                "čl. 245 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 1",
+                "čl. 245 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 2",
+                "čl. 245 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 2",
+                "čl. 245 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 1",
+                "čl. 245 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 2",
+                "čl. 245 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 3",
+                "čl. 245 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 3",
+                "čl. 245 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 262 st. 3",
+                "čl. 245 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "credit": true,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "credit": true,
+                  "rep": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "credit": false,
+                  "rep": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3647",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-377",
+      "title": "Brčko Krivični zakon čl. 241 and 377: abuse of powers by a responsible person for the company's gain, by the gain",
+      "module": "BihLaw.Discovery.BrckoKz377",
+      "rules": 5,
+      "features": [
+        {
+          "field": "abuse",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 377 st. 1"
+        },
+        {
+          "field": "company",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 241 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 241 st. 1",
+                "čl. 241 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 241 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3648",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                },
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 1",
+                "čl. 377 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 377 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 1",
+                "čl. 377 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 377 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                },
+                {
+                  "id": "BIH-3663",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 2",
+                "čl. 377 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 377 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 2",
+                "čl. 241 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "abuse": true,
+                  "company": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 3",
+                "čl. 241 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "abuse": true,
+                  "company": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 1",
+                "čl. 241 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "abuse": true,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 2",
+                "čl. 241 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "abuse": true,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 377 st. 3",
+                "čl. 241 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "abuse": true,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "abuse": true,
+                  "company": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "abuse": false,
+                  "company": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3650",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-46",
+      "title": "Brčko Krivični zakon čl. 46 st. 1 and 2: revoking conditional release for a new offence, by the prison imposed for it",
+      "module": "BihLaw.Discovery.BrckoKz46",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-dijete",
+      "title": "Brčko Krivični zakon čl. 200, 207d, 207e, 218a: imprisonment for sexual intercourse with a child, by age, consent, force and relationship",
+      "module": "BihLaw.Discovery.BrckoKzDijete",
+      "rules": 8,
+      "features": [
+        {
+          "field": "nonconsent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 200 st. 1"
+        },
+        {
+          "field": "force",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 200 st. 2"
+        },
+        {
+          "field": "trusted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 207d st. 2"
+        },
+        {
+          "field": "incest",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 218a"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "nonconsent": false,
+                "force": false,
+                "trusted": false,
+                "incest": false
+              },
+              "point": [
+                15
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 207d st. 1",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207d st. 1",
+                "čl. 207d st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 207d st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207d st. 2",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207e st. 1",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": true
+                },
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 207d st. 1"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3625",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 207d st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 207d st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3625",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207d st. 1",
+                "čl. 207d st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 207d st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3625",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207d st. 3",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 207d st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 207d st. 2",
+                "čl. 207d st. 3"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 207e st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 207d st. 1"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 200 st. 3"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 200 st. 3",
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3626",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 3",
+                "čl. 218a"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": false,
+                  "incest": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 207d st. 2"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 207e st. 1"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3626",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                },
+                {
+                  "id": "BIH-3627",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 3",
+                "čl. 207e st. 1"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "nonconsent": false,
+                  "force": false,
+                  "trusted": true,
+                  "incest": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3626",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                },
+                {
+                  "id": "BIH-3628",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 200 st. 2"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "nonconsent": true,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 1",
+                "čl. 207d st. 3"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "nonconsent": true,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 200 st. 2",
+                "čl. 200 st. 3"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "nonconsent": true,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "nonconsent": false,
+                  "force": true,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "nonconsent": true,
+                  "force": false,
+                  "trusted": false,
+                  "incest": false
+                },
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3625",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-kz-sloboda",
+      "title": "Brčko Krivični zakon čl. 176 and 177: imprisonment for unlawful deprivation of liberty, by its length, purpose and outcome",
+      "module": "BihLaw.Discovery.BrckoKzSloboda",
+      "rules": 4,
+      "features": [
+        {
+          "field": "coerce",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 177 st. 1"
+        },
+        {
+          "field": "death",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 176 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 177 st. 2",
+          "status": "unsupported",
+          "why": "a child, a threat to kill the hostage or a group: outside the situation type (one to ten years)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 176 st. 1",
+                "čl. 176 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 176 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 176 st. 1",
+                "čl. 176 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "coerce": false,
+                  "death": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 176 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 176 st. 2",
+                "čl. 176 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "coerce": false,
+                  "death": true
+                },
+                "point": [
+                  31
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "coerce": false,
+                  "death": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 176 st. 1",
+                "čl. 177 st. 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "coerce": true,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 177 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 176 st. 2",
+                "čl. 177 st. 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "coerce": true,
+                  "death": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "coerce": false,
+                  "death": false
+                },
+                "point": [
+                  31
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "coerce": true,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 176 st. 3",
+                "čl. 177 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "coerce": true,
+                  "death": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "coerce": false,
+                  "death": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "coerce": true,
+                  "death": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3644",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "brcko-pz-226",
       "title": "Brčko Porodični zakon čl. 226 and 284: interim maintenance ordered ex officio or only on a proposal, by who claims it",
       "module": "BihLaw.Discovery.BrckoPz226",
@@ -4792,6 +7571,135 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "brcko-zdm-56",
+      "title": "Brčko law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
+      "module": "BihLaw.Discovery.BrckoZdm56",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 56 tač. a",
+                "čl. 56 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 56 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  4
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-zdm-72",
+      "title": "Brčko law on children in criminal proceedings čl. 72 st. 2 and čl. 79 st. 6: whether the protective provisions (čl. 76, 82, 94, 111, 112) apply, by age and joinder",
+      "module": "BihLaw.Discovery.BrckoZdm72",
+      "rules": 2,
+      "features": [
+        {
+          "field": "joined",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 79 st. 6"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 72 st. 2",
+                "čl. 79 st. 6"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "joined": true
+                },
+                "point": [
+                  21
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "joined": false
+                },
+                "point": [
+                  21
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "joined": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3668",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {
@@ -30903,6 +33811,135 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "rs-zdm-56",
+      "title": "RS law on children in criminal proceedings čl. 56: limitation period for carrying out juvenile imprisonment, by its length",
+      "module": "BihLaw.Discovery.RsZdm56",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 56 tač. a",
+                "čl. 56 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 56 tač. a",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  4
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zdm-72",
+      "title": "RS law on children in criminal proceedings čl. 72 st. 2 and čl. 79 st. 6: whether the protective provisions (čl. 76, 82, 94, 111, 112) apply, by age and joinder",
+      "module": "BihLaw.Discovery.RsZdm72",
+      "rules": 2,
+      "features": [
+        {
+          "field": "joined",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 79 st. 6"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 72 st. 2",
+                "čl. 79 st. 6"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "joined": true
+                },
+                "point": [
+                  21
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "joined": false
+                },
+                "point": [
+                  21
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "joined": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3669",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {

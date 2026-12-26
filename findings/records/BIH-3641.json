@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3641",
+  "title": "Brčko Krivični zakon: an official who uses personal data from a computer database without authority, three months to three years (čl. 183 st. 4) vs a fine or up to six months (čl. 190)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 183 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Službeno lice koje učini krivično djelo iz stavova 1, 2 i 3 ovog člana u obavljanju službe, kaznit će se za djelo iz stavova 1 i 2 ovog člana zatvorom od tri mjeseca do tri godine, a za djelo iz stava 3 ovog člana zatvorom od šest mjeseci do pet godina."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 183 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ko neovlašteno prodre u kompjutersku bazu ličnih podataka ili te podatke neovlašteno koristi ili ih učini dostupnim drugom licu, kaznit će se kaznom zatvora do šest mjeseci."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 190",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Službeno ili odgovorno lice u Brčko distriktu koje bez pristanka pojedinca protivno zakonskim uslovima prikuplja, obrađuje ili koristi njegove lične podatke ili te podatke koristi suprotno zakonu dozvoljenoj svrsi njihova prikupljanja, kaznit će se novčanom kaznom ili kaznom zatvora do šest mjeseci."
+    }
+  ],
+  "explanation": "An official looks up a neighbour's data in the office's database and uses them against the law. Čl. 183 st. 4 (the act of st. 2 by an official in service) allows two years and starts at three months; čl. 190 allows a fine and ends at six months. The conditions cross: čl. 183 needs a computer database and an official in service, čl. 190 also reaches a responsible person and data on paper, and needs a breach of a law and no consent. The FBiH twin is BIH-2231 (certified; there čl. 193 asks for a gross breach, čl. 190 of Brčko does not). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26"
+}

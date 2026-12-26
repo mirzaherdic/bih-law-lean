@@ -1,0 +1,268 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-dijete",
+ "module": "BrckoKzDijete",
+ "title": "Brčko Krivični zakon čl. 200, 207d, 207e, 218a: imprisonment for sexual intercourse with a child, by age, consent, force and relationship",
+ "situation": {
+  "name": "ChildVictim",
+  "doc": "One sexual intercourse or equal act with a child, by the age of the child, the consent, the force and the relationship."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "dob djeteta",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 207d st. 1",
+    "quote": "s djetetom mlađim od 15 godina"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "nonconsent",
+   "kind": "bool",
+   "name": "bez pristanka (čl. 200 st. 1)",
+   "evidence": {
+    "article": "čl. 200 st. 1",
+    "quote": "bez njegovog pristanka"
+   }
+  },
+  {
+   "field": "force",
+   "kind": "bool",
+   "name": "sila ili prijetnja (čl. 200 st. 2, čl. 207d st. 3)",
+   "evidence": {
+    "article": "čl. 200 st. 2",
+    "quote": "upotrebom sile ili prijetnje"
+   }
+  },
+  {
+   "field": "trusted",
+   "kind": "bool",
+   "name": "srodnik ili lice kojem je dijete povjereno (čl. 207d st. 2, čl. 207e st. 1)",
+   "evidence": {
+    "article": "čl. 207d st. 2",
+    "quote": "srodnik po krvi u pravoj liniji"
+   }
+  },
+  {
+   "field": "incest",
+   "kind": "bool",
+   "name": "krvni srodnik u pravoj liniji, brat ili sestra (čl. 218a)",
+   "evidence": {
+    "article": "čl. 218a",
+    "quote": "s krvnim srodnikom u pravoj liniji ili s bratom ili sestrom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Penalty",
+  "doc": "the range of imprisonment laid down for the act",
+  "values": [
+   {
+    "ctor": "p1_8",
+    "label": "kaznom zatvora od jedne do osam godina"
+   },
+   {
+    "ctor": "p3_10",
+    "label": "kaznom zatvora od tri do deset godina"
+   },
+   {
+    "ctor": "p5_15",
+    "label": "kaznom zatvora od pet do 15 godina"
+   },
+   {
+    "ctor": "p1_10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "p3_12",
+    "label": "kaznom zatvora od tri do 12 godina"
+   },
+   {
+    "ctor": "p3",
+    "label": "kaznom zatvora najmanje tri godine"
+   },
+   {
+    "ctor": "p6m_5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sexual intercourse or equal act with a child",
+  "evidence": {
+   "article": "čl. 2 st. 13",
+   "quote": "Dijete je lice koje nije navršilo 18 godina života."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 200 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-200-1",
+   "when": [],
+   "given": [
+    [
+     "nonconsent",
+     true,
+     "bez njegovog pristanka"
+    ]
+   ],
+   "out": "p1_8",
+   "evidence": "Ko s drugim licem bez njegovog pristanka učini spolni odnos ili s njim izjednačenu spolnu radnju ili navede drugo lice da bez svog pristanka s trećim licem učini spolni odnos ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od jedne do osam godina."
+  },
+  {
+   "cite": "čl. 200 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-200-2",
+   "when": [],
+   "given": [
+    [
+     "force",
+     true,
+     "upotrebom sile ili prijetnje"
+    ]
+   ],
+   "out": "p3_10",
+   "evidence": "Ko drugo lice upotrebom sile ili prijetnje da će neposredno napasti na njegov život ili tijelo ili na život ili tijelo njemu bliskog lica prisili na spolni odnos ili s njim izjednačenu spolnu radnju, kaznit će se kaznom zatvora od tri do deset godina."
+  },
+  {
+   "cite": "čl. 200 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-200-3",
+   "when": [
+    [
+     "gt",
+     "age",
+     15
+    ]
+   ],
+   "given": [
+    [
+     "nonconsent",
+     true,
+     "krivično djelo iz stavova 1 i 2 ovoga člana"
+    ]
+   ],
+   "out": "p5_15",
+   "evidence": "Ko krivično djelo iz stavova 1 i 2 ovoga člana učini prema članu porodice ili prema djetetu starijem od 15 godina, na naročito svirep ili naročito ponižavajući način, ili iz mržnje, ili je silovano lice teško tjelesno povrijeđeno, ili mu je teško narušeno zdravlje, ili je silovano žensko lice ostalo trudno, ili ako je istom prilikom prema istoj žrtvi učinjeno više spolnih odnosa ili s njim izjednačenih spolnih radnji od više učinilaca, kaznit će se kaznom zatvora od pet do 15 godina."
+  },
+  {
+   "cite": "čl. 207d st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-207d-1",
+   "when": [
+    [
+     "lt",
+     "age",
+     15
+    ]
+   ],
+   "given": [],
+   "out": "p1_10",
+   "evidence": "Ko učini spolni odnos ili s njim izjednačenu spolnu radnju s djetetom mlađim od 15 godina ili ga navede da učini spolni odnos ili s njim izjednačenu spolnu radnju s trećim licem, kaznit će se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 207d st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-207d-2",
+   "when": [
+    [
+     "lt",
+     "age",
+     15,
+     {
+      "ref": "čl. 207d",
+      "quote": "s djetetom mlađim od 15 godina",
+      "words": "djelo iz stava 1 ovoga člana",
+      "inherit": true
+     }
+    ]
+   ],
+   "given": [
+    [
+     "trusted",
+     true,
+     "srodnik po krvi u pravoj liniji"
+    ]
+   ],
+   "out": "p3_12",
+   "evidence": "Ako djelo iz stava 1 ovoga člana učini srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojilac, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili drugo lice kojem je dijete povjereno radi učenja, vaspitanja, čuvanja, staranja ili njege, učinilac će se kazniti kaznom zatvora od tri do 12 godina."
+  },
+  {
+   "cite": "čl. 207d st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-207d-3",
+   "when": [
+    [
+     "lt",
+     "age",
+     15,
+     {
+      "ref": "čl. 207d",
+      "quote": "s djetetom mlađim od 15 godina",
+      "words": "djelo iz stava 1 ovoga člana",
+      "inherit": true
+     }
+    ]
+   ],
+   "given": [
+    [
+     "force",
+     true,
+     "upotrebom sile ili prijetnje"
+    ]
+   ],
+   "out": "p3",
+   "evidence": "Ako je djelo iz stava 1 ovoga člana učinjeno upotrebom sile ili prijetnje ili iskorištavanjem duševne poremećenosti ili nemoćnog stanja djeteta ili na naročito svirep ili ponižavajući način ili od strane više lica ili je usljed djela nastupila teška tjelesna povreda, teško narušenje zdravlja ili trudnoća lica prema kojoj je djelo učinjeno, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 207e st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-207e-1",
+   "when": [
+    [
+     "ge",
+     "age",
+     15
+    ]
+   ],
+   "given": [
+    [
+     "trusted",
+     true,
+     "Srodnik po krvi u pravoj liniji"
+    ]
+   ],
+   "out": "p1_10",
+   "evidence": "Srodnik po krvi u pravoj liniji do bilo kojeg stepena, u pobočnoj liniji zaključno s četvrtim stepenom, očuh, maćeha, usvojilac, staratelj, nastavnik, vaspitač, ljekar, vjerski službenik ili drugo lice koja učini obljubu ili s njom izjednačenu spolnu radnju s djetetom koje je navršilo 15 godina koje mu je povjereno na čuvanje, učenje, vaspitanje, staranje ili njegu ili ga navede da učini spolni odnos ili s njim izjednačenu spolnu radnju s trećim licem, kaznit će se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 218a",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-218a",
+   "when": [],
+   "given": [
+    [
+     "incest",
+     true,
+     "s krvnim srodnikom u pravoj liniji ili s bratom ili sestrom"
+    ]
+   ],
+   "out": "p6m_5",
+   "evidence": "Ko učini spolni odnos ili s njim izjednačenu spolnu radnju s krvnim srodnikom u pravoj liniji ili s bratom ili sestrom, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  }
+ ],
+ "readings": [
+  "Two different ranges are different outcomes (Outcomes.exact): the grid says only that the ranges differ. Whether a sentence exists that fits both (3–10 years fits 1–10 and 3–12) is read afterwards from the ranges, not searched.",
+  "The victim is a child (čl. 2 st. 13, under 18). The grid value 15 is the 15th birthday; every age after it sorts as above 15 ('starijem od 15 godina').",
+  "'Trusted' joins the relatives and the persons entrusted with the child of čl. 207d st. 2 and čl. 207e st. 1.",
+  "čl. 200 st. 3 takes the acts of st. 1 (no consent) and st. 2 (force); the rule carries the first, since force excludes consent. Its other circumstances (cruelty, hatred, grave injury, several perpetrators) are read by hand.",
+  "čl. 207e st. 2 (weakness) has its range by reference to st. 1 and prints none, so it is read by hand.",
+  "'Prijetnja' in čl. 207d st. 3 is wider than the threat to life or body of čl. 200 st. 2; the feature is the force both name."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

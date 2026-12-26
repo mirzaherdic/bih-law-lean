@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3655",
+  "title": "Brčko Krivični zakon: selling goods with a label that names another firm as their maker, up to one year (čl. 258) vs up to three years and a fine (čl. 259 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 258",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ko se u cilju obmane kupca ili korisnika usluga posluži tuđom firmom, žigom, zaštitnim znakom ili posebnom oznakom robe ili unese pojedina obilježja tuđe oznake u svoju firmu, žig, zaštitni znak ili posebnu oznaku robe, kaznit će se kaznom zatvora do jedne godine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 259 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "Ko s ciljem obmane kupaca stavi u promet proizvode s oznakom u koju su uneseni podaci koji ne odgovaraju sadržaju, vrsti, porijeklu ili kvalitetu proizvoda, ili stavi u promet proizvode koji po svojoj težini ili kvalitetu ne odgovaraju onome što se redovno pretpostavlja kod takvih proizvoda, ili stavi u promet proizvode bez oznake o sadržaju, vrsti, porijeklu ili kvalitetu proizvoda kad je takva oznaka propisana, kaznit će se kaznom zatvora do tri godine i novčanom kaznom."
+    }
+  ],
+  "explanation": "A trader sells shoes with a label that names a known firm and its seat as their maker, though another made them elsewhere. Two years is allowed by čl. 259 st. 1 and forbidden by čl. 258. The conditions cross: čl. 258 needs another's firm or mark, also in advertising; čl. 259 false data on content, kind, origin or quality on goods put on the market, also without another's mark. Doubt: 'porijeklo' may mean the maker or only the place; this label is false as to both. The FBiH twin is BIH-2248 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26"
+}

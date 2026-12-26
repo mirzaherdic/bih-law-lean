@@ -1,0 +1,168 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-377",
+ "module": "BrckoKz377",
+ "title": "Brčko Krivični zakon čl. 241 and 377: abuse of powers by a responsible person for the company's gain, by the gain",
+ "situation": {
+  "name": "Abuse",
+  "doc": "One abuse of powers by a responsible person, by the gain obtained and whether it meets čl. 377 st. 1 and čl. 241 st. 1."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "pribavljena imovinska korist",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 377 st. 2",
+    "quote": "pribavljena imovinska korist koja prelazi 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "abuse",
+   "kind": "bool",
+   "name": "iskorištavanje položaja ili ovlašćenja uz pribavljenu korist (čl. 377 st. 1)",
+   "evidence": {
+    "article": "čl. 377 st. 1",
+    "quote": "iskorištavanjem svog službenog položaja ili ovlasti"
+   }
+  },
+  {
+   "field": "company",
+   "kind": "bool",
+   "name": "povreda ovlasti s ciljem koristi za pravnu osobu (čl. 241 st. 1)",
+   "evidence": {
+    "article": "čl. 241 st. 1",
+    "quote": "s ciljem pribavljanja protivpravne imovinske koristi za to pravno lice"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina."
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina."
+   },
+   {
+    "ctor": "y3",
+    "label": "kaznom zatvora najmanje tri godine."
+   },
+   {
+    "ctor": "y1to8",
+    "label": "kaznom zatvora od jedne do osam godina."
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares two offences; the act lays down no outcome for every abuse.",
+ "rules": [
+  {
+   "cite": "čl. 377 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-377-1",
+   "when": [],
+   "given": [
+    [
+     "abuse",
+     true,
+     "iskorištavanjem svog službenog položaja ili ovlasti"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Službeno ili odgovorno lice u Brčko distriktu Bosne i Hercegovine koje iskorištavanjem svog službenog položaja ili ovlasti, prekoračivši granice svoje službene ovlasti ili ne obavivši svoje službene dužnosti, pribavi sebi ili drugome kakvu korist, drugome nanese kakvu štetu ili teže povrijedi prava drugoga, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 377 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-377-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "abuse",
+     true,
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 10.000 KM, počinilac će se kazniti kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 377 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-377-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "abuse",
+     true,
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y3",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 50.000 KM, počinilac će se kazniti kaznom zatvora najmanje tri godine."
+  },
+  {
+   "cite": "čl. 241 st. 1",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-241-1",
+   "when": [],
+   "given": [
+    [
+     "company",
+     true,
+     "s ciljem pribavljanja protivpravne imovinske koristi za to pravno lice"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Odgovorno lice u pravnom licu koje s ciljem pribavljanja protivpravne imovinske koristi za to pravno lice:\na) stvara ili drži nedozvoljene fondove u zemlji ili van nje;\nb) sastavljanjem isprava neistinitog sadržaja, lažnim bilansama, procjenama ili inventurom ili drugim lažnim prikazivanjem ili prikrivanjem činjenica, neistinito prikazuje stanje i kretanje sredstava i ishoda poslovanja, pa time dovede u zabludu upravu pravna lica pri donošenju odluka o poslovima upravljanja;\nc) uskrati plaćanje poreznih i drugih fiskalnih obaveza utvrđenih zakonom;\nd) sredstva kojima raspolaže koristi protivno njihovoj namjeni;\ne) na drugi način grubo povrijedi ovlasti raspolaganja, korištenja ili upravljanja imovinom pravnog lica, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 241 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-241-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "company",
+     true,
+     "krivičnim djelom iz stava 1 ovoga člana"
+    ]
+   ],
+   "out": "y1to8",
+   "evidence": "Ako je krivičnim djelom iz stava 1 ovoga člana pribavljena imovinska korist koja prelazi 200.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount ('koja prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead.",
+  "'Krivičnim djelom iz stava 1. ovog člana' carries the features of st. 1."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

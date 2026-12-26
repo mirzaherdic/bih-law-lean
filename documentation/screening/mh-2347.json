@@ -1,0 +1,545 @@
+{
+ "issue": "MH-2347",
+ "kind": "sweep",
+ "title": "Brčko Krivični zakon and the Brčko and RS laws on children and juveniles in criminal proceedings, each within itself, with the constitutions and human rights treaties",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "040ba36f6619e42a913e3da0201f46b6113a6473a8c5da555bf17b3b9efa7cf9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "fdf7e818d85ba072af97d83f3ff62d3f22e82a5280834356ea10b7acbf7fd630",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
+   "fingerprint": "ff836de6e5df66743890f164b0ee0c3ce2974ca7da29791833a255709f304dc8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 1–395 (all)"
+    ],
+    "note": "K = Brčko Krivični zakon, read whole. Every offence compared with the others whose facts can meet it, with the FBiH findings as a map; specialty and concurrence tested first. BIH-3621 and 3622 are listed under impossible_duty, BIH-3624 under gap.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "findings": [
+     "BIH-3623",
+     "BIH-3625",
+     "BIH-3626",
+     "BIH-3627",
+     "BIH-3628",
+     "BIH-3629",
+     "BIH-3630",
+     "BIH-3631",
+     "BIH-3632",
+     "BIH-3633",
+     "BIH-3634",
+     "BIH-3635",
+     "BIH-3636",
+     "BIH-3637",
+     "BIH-3638",
+     "BIH-3639",
+     "BIH-3640",
+     "BIH-3641",
+     "BIH-3642",
+     "BIH-3643",
+     "BIH-3644",
+     "BIH-3645",
+     "BIH-3646",
+     "BIH-3647",
+     "BIH-3648",
+     "BIH-3649",
+     "BIH-3650",
+     "BIH-3651",
+     "BIH-3652",
+     "BIH-3653",
+     "BIH-3654",
+     "BIH-3655",
+     "BIH-3656",
+     "BIH-3657",
+     "BIH-3658",
+     "BIH-3659",
+     "BIH-3660",
+     "BIH-3661",
+     "BIH-3662",
+     "BIH-3663",
+     "BIH-3664",
+     "BIH-3665",
+     "BIH-3666"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "M čl. 1–201 (all)",
+     "K čl. 1–20, 43–78, 110–148"
+    ],
+    "note": "M = Brčko law 44/11, read whole, and against K: čl. 10 and 14 of K and čl. 11 of M settle the overlap.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "findings": [
+     "BIH-3668",
+     "BIH-3670",
+     "BIH-3672",
+     "BIH-3674",
+     "BIH-3676",
+     "BIH-3678",
+     "BIH-3680"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "R čl. 1–201 (all)",
+     "RS courts law čl. 30, 31"
+    ],
+    "note": "R = RS law 13/10, 61/13, 68/20, read whole beside M.",
+    "acts": [
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "findings": [
+     "BIH-3669",
+     "BIH-3671",
+     "BIH-3673",
+     "BIH-3675",
+     "BIH-3677",
+     "BIH-3679",
+     "BIH-3681"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "M and R: detention, hearings, publicity, separation, appeals",
+     "K čl. 5"
+    ],
+    "note": "Against ECHR čl. 5–7, 14, Protocol 7 čl. 2–4, the Covenant čl. 9, 10, 14, 15, 24, Constitution of BiH čl. II, RS Constitution čl. 15, 17, 21, 22, 36, 37, 124 and Brčko Statut čl. 16. The Convention on the Rights of the Child is not in corpus/.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "M and R against the Brčko and RS laws on criminal procedure and on the enforcement of sanctions",
+     "K against the penal provisions of other Brčko laws"
+    ],
+    "note": "Outside this issue; not compared.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "issue": "MH-239"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 18, 71",
+     "K čl. 176, 177, 200, 207d, 207e, 218a, 241, 245, 262, 377"
+    ],
+    "note": "Kind of security measure; consent, force, trust, kinship, aim, death and capacity as yes/no features. Collisions no rule orders are in the findings or dropped in the leads file.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-kz-18.json",
+     "scripts/discovery/schedules/brcko-kz-46.json",
+     "scripts/discovery/schedules/brcko-kz-125.json",
+     "scripts/discovery/schedules/brcko-kz-148.json",
+     "scripts/discovery/schedules/brcko-kz-262.json",
+     "scripts/discovery/schedules/brcko-kz-377.json",
+     "scripts/discovery/schedules/brcko-kz-sloboda.json",
+     "scripts/discovery/schedules/brcko-kz-dijete.json",
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-kz-18 brcko-kz-46 brcko-kz-125 brcko-kz-148 brcko-kz-262 brcko-kz-377 brcko-kz-sloboda brcko-kz-dijete"
+    ],
+    "findings": [
+     "BIH-3624",
+     "BIH-3625",
+     "BIH-3626",
+     "BIH-3628",
+     "BIH-3644",
+     "BIH-3647",
+     "BIH-3650"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K: the other offences"
+    ],
+    "note": "Told apart by open descriptions of the act, not by a closed set of features; compared by reading (semantic).",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "M čl. 72 st. 2, 79 st. 6",
+     "R čl. 72 st. 2, 79 st. 6"
+    ],
+    "note": "Joinder as a feature beside the age.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zdm-56.json",
+     "scripts/discovery/schedules/brcko-zdm-72.json",
+     "scripts/discovery/schedules/rs-zdm-56.json",
+     "scripts/discovery/schedules/rs-zdm-72.json",
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zdm-56 brcko-zdm-72 rs-zdm-56 rs-zdm-72"
+    ],
+    "findings": [
+     "BIH-3668",
+     "BIH-3669"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "M and R beyond čl. 56, 72, 79"
+    ],
+    "note": "No further list of cases with one outcome each; the measures are chosen by the court.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 46, 125, 148, 176, 177, 200, 207d, 207e, 241, 245, 262, 377"
+    ],
+    "note": "Years of prison, days of detention, amounts in KM and the age of the child. No collision or gap in čl. 46, 125 and 148.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-kz-18.json",
+     "scripts/discovery/schedules/brcko-kz-46.json",
+     "scripts/discovery/schedules/brcko-kz-125.json",
+     "scripts/discovery/schedules/brcko-kz-148.json",
+     "scripts/discovery/schedules/brcko-kz-262.json",
+     "scripts/discovery/schedules/brcko-kz-377.json",
+     "scripts/discovery/schedules/brcko-kz-sloboda.json",
+     "scripts/discovery/schedules/brcko-kz-dijete.json",
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-kz-18 brcko-kz-46 brcko-kz-125 brcko-kz-148 brcko-kz-262 brcko-kz-377 brcko-kz-sloboda brcko-kz-dijete"
+    ],
+    "findings": [
+     "BIH-3625",
+     "BIH-3626",
+     "BIH-3628",
+     "BIH-3644",
+     "BIH-3647",
+     "BIH-3650"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K čl. 267a, 326, 378, 381 and the offences with no number"
+    ],
+    "note": "'100.0000 KM' and '5000 KM' are printed in forms the tool does not read, čl. 378 and 381 are graded by open words; read by hand.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "M čl. 56, 72, 79",
+     "R čl. 56, 72, 79"
+    ],
+    "note": "Length of the sentence (no defect) and the age of 21.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zdm-56.json",
+     "scripts/discovery/schedules/brcko-zdm-72.json",
+     "scripts/discovery/schedules/rs-zdm-56.json",
+     "scripts/discovery/schedules/rs-zdm-72.json",
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zdm-56 brcko-zdm-72 rs-zdm-56 rs-zdm-72"
+    ],
+    "findings": [
+     "BIH-3668",
+     "BIH-3669"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "M and R beyond čl. 56, 72, 79"
+    ],
+    "note": "Single time limits with no second one on the same matter, or limits compared by reading (čl. 35, 40, 42, 168: semantic).",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 1–395 (all)",
+     "M čl. 1–201 (all)",
+     "R čl. 1–201 (all)"
+    ],
+    "note": "Every condition read. The dead rule of the FBiH law (BIH-2154) is not in M or R, whose čl. 2 st. 3 begins at 14; R čl. 47 st. 3 still works for prison under six months.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 1–395 (all)"
+    ],
+    "note": "Every duty read. The single sentence of čl. 54 st. 2 a and b.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "findings": [
+     "BIH-3621",
+     "BIH-3622"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "M čl. 1–201 (all)",
+     "R čl. 1–201 (all)"
+    ],
+    "note": "Every duty and time limit read; each can be met alone. The pair čl. 42 st. 3 and 168 st. 4 is a conflict of two duties (semantic).",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 1–395 (all)"
+    ],
+    "note": "11 definitions. The circles the tool asks about are the ordinary sense of the word (vojno lice, imovina, krivično djelo). 'Maloljetnik' is no longer defined: weighed in BIH-3639 and 3640.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "M čl. 1–201 (all)"
+    ],
+    "note": "21 definitions. 'Dijete' twice in čl. 2. The circle organ starateljstva – centar za socijalni rad names one body and harms nothing.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "findings": [
+     "BIH-3667"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "R čl. 1–201 (all)"
+    ],
+    "note": "20 definitions. Čl. 2 st. 2 no longer fixes 'dijete' again; the circle organ starateljstva – centar za socijalni rad as in M.",
+    "acts": [
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "K čl. 1–395 (all)"
+    ],
+    "note": "The act does not say it punishes every wrong (čl. 4), so silence on an act is no gap; the limitation of execution of security measures is a domain it governs.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "findings": [
+     "BIH-3624"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "M čl. 1–201 (all)",
+     "R čl. 1–201 (all)"
+    ],
+    "note": "No matter the laws promise to govern is left without a rule.",
+    "acts": [
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K čl. 1–395 (all)",
+     "M čl. 1–201 (all)",
+     "R čl. 1–201 (all)"
+    ],
+    "note": "One version of each act is in force. Provisions of 3/24 and 14/24 stand beside older ones of the same act, which gives no priority; the transitional articles concern pending cases only.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "K čl. 1–395 (all)",
+     "M čl. 1–201 (all)",
+     "R čl. 1–201 (all)"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "acts": [
+     "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+     "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

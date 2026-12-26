@@ -1074,6 +1074,16 @@ class Answers(unittest.TestCase):
         ("state-kz-216", "čl. 210 st. 4", "čl. 216 st. 1"): "MH-2345: over 200,000 KM čl. 216 st. 3 displaces its lower paragraphs, and it has the same band as čl. 210 st. 4",
         ("state-kz-216", "čl. 210 st. 4", "čl. 216 st. 2"): "MH-2345: over 200,000 KM čl. 216 st. 3 displaces its lower paragraphs, and it has the same band as čl. 210 st. 4",
         ("fbih-pls-19", "čl. 19 st. 4", "čl. 21 st. 2"): "MH-1704: collides read literally, but čl. 19 can be read as the act's own remedy for a harmful budget; taken out of BIH-2278, reason in its explanation",
+        ("brcko-kz-dijete", "čl. 200 st. 2", "čl. 218a"): "MH-2347: čl. 200 st. 3 displaces st. 1 and 2 for a family member; recorded against st. 3 as BIH-3628",
+        ("brcko-kz-dijete", "čl. 207d st. 3", "čl. 218a"): "MH-2347: čl. 207d st. 2 and 4 displace st. 3 for a blood relative; recorded against st. 2 as BIH-3628",
+        ("brcko-kz-dijete", "čl. 200 st. 2", "čl. 207d st. 2"): "MH-2347: čl. 207d st. 4 has force by a trusted person against a child under 15 and is the narrower rule",
+        ("brcko-kz-dijete", "čl. 207d st. 2", "čl. 207d st. 3"): "MH-2347: čl. 207d st. 4 has the case where both hold",
+        ("brcko-kz-dijete", "čl. 200 st. 2", "čl. 207e st. 1"): "MH-2347: čl. 200 st. 3 displaces st. 2 for a child over 15; recorded against st. 3 as BIH-3626",
+        ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 1"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
+        ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 218a"): "MH-2347: čl. 200 st. 3 displaces st. 1 and 2 for a family member; recorded against st. 3 as BIH-3628",
+        ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 2"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
+        ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 200 st. 2"): "MH-2347: whoever is forced does not consent, so st. 2 is the graver and narrower form of st. 1",
+        ("brcko-kz-dijete", "čl. 200 st. 1", "čl. 207d st. 3"): "MH-2347: a child under 15 cannot validly consent and čl. 207d asks for no refusal, so čl. 207d is the special rule by age",
     }
 
     def test_no_new_candidates(self):

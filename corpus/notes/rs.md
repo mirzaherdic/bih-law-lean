@@ -200,7 +200,7 @@ Acts: `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-po
 
 - **Norms**: 887, every paragraph read. The wording started from the parallel FBiH and Brčko acts; every provision whose text differs was read against the RS text and rewritten.
   List labels are Cyrillic, so an item's norm sits on its paragraph and its action begins '(tač. …)' in Latin letters.
-- **Leads, not searched**: čl. 77 st. 2 and 87 st. 2 cite čl. 23 for the police warning, which is in čl. 22 (61/13 and 68/20 changed both). čl. 162 st. 4 cites čl. 163
+- **Leads** (searched in MH-2347: wrong references only): čl. 77 st. 2 and 87 st. 2 cite čl. 23 for the police warning, which is in čl. 22 (61/13 and 68/20 changed both). čl. 162 st. 4 cites čl. 163
   st. 4 for an age limit that stands in st. 6.
 
 ## Krivični zakonik Republike Srpske (MH-2314)

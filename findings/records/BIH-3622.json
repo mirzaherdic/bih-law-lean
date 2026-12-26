@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3622",
+  "title": "Brčko Krivični zakon čl. 54 st. 2 tač. a with čl. 43b: a single long-term sentence for joined offences must exceed each sentence determined and may not exceed 45 years: impossible where 45 years is determined for one of them",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 54 st. 2 tač. a",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "a) ako je za krivična djela u sticaju sud utvrdio kazne dugotrajnog zatvora ili dugotrajnog zatvora i zatvora, jedinstvena kazna dugotrajnog zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije preći 45 godina;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "article": "čl. 43b tač. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "quote": "1) Za najteže oblike teških krivičnih djela izvršenih s umišljajem može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
+    }
+  ],
+  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
+    "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+  }
+}

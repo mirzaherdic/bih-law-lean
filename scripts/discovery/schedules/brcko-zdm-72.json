@@ -1,0 +1,91 @@
+{
+ "act_dir": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 44/11",
+ "version": "44/11 as published",
+ "id": "brcko-zdm-72",
+ "module": "BrckoZdm72",
+ "title": "Brčko law on children in criminal proceedings čl. 72 st. 2 and čl. 79 st. 6: whether the protective provisions (čl. 76, 82, 94, 111, 112) apply, by age and joinder",
+ "situation": {
+  "name": "JuvenileProceedings",
+  "doc": "Proceedings against a person who committed the offence as a juvenile, by the age when they start or at the trial and by joinder with proceedings against an adult."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "navršene godine života u vrijeme pokretanja postupka, odnosno suđenja",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 72 st. 2",
+    "quote": "Odredbe članova 76, 81 stava 3, 82, 94, 111 i 112 ovog zakona ne primjenjuju se u postupku prema učiniocu koji je u vrijeme pokretanja postupka, odnosno suđenja napunio 21 godinu života."
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "joined",
+   "kind": "bool",
+   "name": "jedinstven postupak za maloljetnika i punoljetne učinitelje",
+   "evidence": {
+    "article": "čl. 79 st. 6",
+    "quote": "Kada se provodi jedinstven postupak za maloljetnika i punoljetne učinioce"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Protection",
+  "doc": "whether the provisions named in both paragraphs (čl. 76, 82, 94, 111, 112) are applied to the person",
+  "values": [
+   {
+    "ctor": "notApplied",
+    "label": "ne primjenjuju se"
+   },
+   {
+    "ctor": "applied",
+    "label": "uvijek se primjenjuju"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "for separate proceedings against a person under 21 the provisions apply by their own words; the two paragraphs state only an exception and a rule for joined proceedings, so an uncovered case is no gap",
+ "rules": [
+  {
+   "cite": "čl. 72 st. 2",
+   "norm": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-72-2",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "age",
+     21
+    ]
+   ],
+   "out": "notApplied",
+   "evidence": "Odredbe članova 76, 81 stava 3, 82, 94, 111 i 112 ovog zakona ne primjenjuju se u postupku prema učiniocu koji je u vrijeme pokretanja postupka, odnosno suđenja napunio 21 godinu života."
+  },
+  {
+   "cite": "čl. 79 st. 6",
+   "norm": "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-79-6",
+   "given": [
+    [
+     "joined",
+     true,
+     "Kada se provodi jedinstven postupak za maloljetnika i punoljetne učinioce"
+    ]
+   ],
+   "when": [],
+   "out": "applied",
+   "evidence": "(6) Kada se provodi jedinstven postupak za maloljetnika i punoljetne učinioce, u pogledu maloljetnika uvijek se primjenjuju odredbe članova od 76 do 78, od 81 do 86, 89, 90, 92, od 94 do 103, 110 stav 3, 111, 112, 115 i 119 ovog zakona, a ostale odredbe"
+  }
+ ],
+ "readings": [
+  "'Maloljetnik' in čl. 79 st. 6 is the person who was a juvenile at the time of the offence (čl. 2 st. 3), whatever the age at the trial, as in čl. 72 st. 1.",
+  "The outcome concerns the provisions named in both paragraphs: čl. 76, 82, 94, 111 and 112, and čl. 81 st. 3."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

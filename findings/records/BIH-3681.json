@@ -1,0 +1,66 @@
+{
+  "id": "BIH-3681",
+  "title": "First-instance court for a juvenile tried together with an adult: the basic court, as in any criminal proceedings against a juvenile (RS courts law čl. 30 item a 4) vs the second-instance court (RS law on children and juveniles in criminal proceedings čl. 15 st. 2 with čl. 79 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sudovima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 44/15, 100/17",
+      "article": "čl. 30",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_sudovima_0.zip",
+      "quote": "Osnovni sud nadležan je da u prvom stepenu sudi: … za bilo koji krivični postupak protiv maloljetnika,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "Суд другог степена надлежан је да одлучује о жалбама против одлука првостепених судова, а у случајевима из члана 79. став 2. овог закона, суди у првом степену."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 79 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "Изузетно, након окончаног припремног поступка, а на образложен приједлог тужиоца, поступак према малољетнику може се спојити с поступком против пунољетног лица и спровести по одредбама овог закона само ако је спајање поступка неопходно за свестрано разјашњење ствари. О спајању поступка одлучује судија за малољетнике."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 15 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "За сва кривична дјела учињена од стране малољетника надлежан је да одлучује суд првог степена."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sudovima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 44/15, 100/17",
+      "article": "čl. 31 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_sudovima_0.zip",
+      "quote": "Okružni sud nadležan je da u prvom stepenu sudi: … za krivična djela za koja je zakonom propisana kazna veća od deset godina ili dugotrajni zatvor, ako zakonom nije određena nadležnost drugog suda,"
+    }
+  ],
+  "explanation": "Who: a juvenile charged with an offence committed together with an adult, and the basic and district courts. Witness: a 17-year-old and an adult are charged with one theft; after the preparatory proceedings the judge joins the two proceedings (čl. 79 st. 2). The courts law gives the basic court 'bilo koji krivični postupak protiv maloljetnika', with no reservation for other laws, although item 1) of the same list has one. The law on juveniles says that in the cases of čl. 79 st. 2 the second-instance court tries at first instance. The case has one first-instance court. Priority: same order and rank. The courts law (37/12) is later than čl. 15 (13/10), the law on juveniles is special for joined cases; čl. 13 of that law says that the courts it names conduct the proceedings, and no clause of the courts law orders the two. On the subject, joined cases are narrower than any proceedings against a juvenile, which speaks for the law on juveniles and is the main doubt. The Brčko law has no such rule in its čl. 15, so nothing collides there. The FBiH twin is BIH-2285 (candidate, proved twice and kept open on the question of priority). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "neophodno za svestrano razjašnjenje stvari",
+      "article": "čl. 79 st. 2",
+      "decided_by": "the judge for juveniles, on the prosecutor's motion; no appeal (čl. 79 st. 5)",
+      "why": "the law gives no criteria"
+    }
+  ]
+}

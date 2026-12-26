@@ -1,0 +1,198 @@
+{
+ "act_dir": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+ "version": "19/20 (consolidated by the Assembly's Legislative Commission) with 3/24 and 14/24 applied here",
+ "id": "brcko-kz-18",
+ "module": "BrckoKz18",
+ "title": "Brčko Krivični zakon čl. 18 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 71)",
+ "situation": {
+  "name": "SecurityMeasure",
+  "doc": "A security measure imposed by a final decision, by its kind in the list of čl. 71."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "measure",
+   "kind": "enum",
+   "type": "MeasureKind",
+   "name": "vrsta sigurnosne mjere",
+   "evidence": {
+    "article": "čl. 71",
+    "quote": "Učiniocima krivičnih djela mogu se izreći ove mjere sigurnosti"
+   },
+   "values": [
+    {
+     "ctor": "psychiatric",
+     "label": "obavezno psihijatrijsko liječenje",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "obavezno psihijatrijsko liječenje"
+     }
+    },
+    {
+     "ctor": "addiction",
+     "label": "obavezno liječenje od ovisnosti",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "obavezno liječenje od ovisnosti"
+     }
+    },
+    {
+     "ctor": "occupation",
+     "label": "zabrana vršenja poziva, djelatnosti ili dužnosti",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana vršenja poziva, djelatnosti ili dužnosti"
+     }
+    },
+    {
+     "ctor": "driving",
+     "label": "zabrana upravljanja motornim vozilom",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana upravljanja motornim vozilom"
+     }
+    },
+    {
+     "ctor": "sport",
+     "label": "zabrana prisustvovanja određenim sportskim priredbama",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana prisustvovanja određenim sportskim priredbama"
+     }
+    },
+    {
+     "ctor": "approach",
+     "label": "zabrana približavanja i komunikacije s određenim licem",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "zabrana približavanja i komunikacije s određenim licem"
+     }
+    },
+    {
+     "ctor": "treatment",
+     "label": "obavezan psihosocijalni tretman",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "obavezan psihosocijalni tretman"
+     }
+    },
+    {
+     "ctor": "household",
+     "label": "udaljenje iz zajedničkog domaćinstva",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "udaljenje iz zajedničkog domaćinstva"
+     }
+    },
+    {
+     "ctor": "objects",
+     "label": "oduzimanje predmeta",
+     "evidence": {
+      "article": "čl. 71",
+      "quote": "oduzimanje predmeta"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "when execution is time-barred",
+  "values": [
+   {
+    "ctor": "fiveYears",
+    "label": "pet godina od dana pravosnažnosti odluke"
+   },
+   {
+    "ctor": "asLong",
+    "label": "onoliko vremena koliko je sud odredio za trajanje te mjere."
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every security measure of čl. 71",
+  "evidence": {
+   "article": "čl. 71",
+   "quote": "Učiniocima krivičnih djela mogu se izreći ove mjere sigurnosti"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 18 st. 2",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-18-2",
+   "given": [
+    [
+     "measure",
+     "psychiatric",
+     "mjere sigurnosti obaveznog psihijatrijskog liječenja"
+    ]
+   ],
+   "when": [],
+   "out": "fiveYears",
+   "evidence": "Zastara izvršenja mjere sigurnosti obaveznog psihijatrijskog liječenja, mjere sigurnosti obaveznog liječenja od ovisnosti i mjere sigurnosti oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene.",
+   "or": [
+    {
+     "given": [
+      [
+       "measure",
+       "addiction",
+       "mjere sigurnosti obaveznog liječenja od ovisnosti"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastara izvršenja mjere sigurnosti obaveznog psihijatrijskog liječenja, mjere sigurnosti obaveznog liječenja od ovisnosti i mjere sigurnosti oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+    },
+    {
+     "given": [
+      [
+       "measure",
+       "objects",
+       "mjere sigurnosti oduzimanja predmeta"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastara izvršenja mjere sigurnosti obaveznog psihijatrijskog liječenja, mjere sigurnosti obaveznog liječenja od ovisnosti i mjere sigurnosti oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 18 st. 3",
+   "norm": "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine#cl-18-3",
+   "given": [
+    [
+     "measure",
+     "occupation",
+     "mjere sigurnosti zabrane obavljanja poziva, djelatnosti ili dužnosti"
+    ]
+   ],
+   "when": [],
+   "out": "asLong",
+   "evidence": "Zastara izvršenja mjere sigurnosti zabrane obavljanja poziva, djelatnosti ili dužnosti i mjere sigurnosti zabrane upravljanja motornim vozilom nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere.",
+   "or": [
+    {
+     "given": [
+      [
+       "measure",
+       "driving",
+       "mjere sigurnosti zabrane upravljanja motornim vozilom"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastara izvršenja mjere sigurnosti zabrane obavljanja poziva, djelatnosti ili dužnosti i mjere sigurnosti zabrane upravljanja motornim vozilom nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "'vršenja' (čl. 71 tač. c) and 'obavljanja' (čl. 18 st. 3) name one measure."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

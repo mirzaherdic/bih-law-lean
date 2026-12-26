@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2347 · Brčko criminal code and the Brčko and RS laws on children and juveniles searched: 61 candidates (BIH-3621 to 3681); certification MH-2445
 - 2026-12-26 · MH-2354 · RS bankruptcy law (16/16) and liquidation law (82/19) searched, also against the company and registration laws: 9 candidates (BIH-3710 to 3716, 3794, 3795; four on voluntary liquidation of companies, čl. 338–355 of the company law), 2 schedules (rs-zlp-24, rs-zlp-51), record mh-2354.json
 - 2026-12-26 · MH-2364 · BIH-3316 to BIH-3320 (state civil service, police and indirect taxation laws against the Social Charter čl. 8 st. 2) rejected: the Charter binds the state, not the employer (not_genuine), as in MH-1996; the direct reading is proved settled for each ground.
 - 2026-12-26 · MH-2365 · FBiH law on civil procedure: BIH-3332 (two exclusive venues for a rent suit born of an enforcement) and BIH-3333 (incomplete claim not sent back: withdrawn or rejected) proved once; gap BIH-3334 narrowed and kept as a candidate

@@ -1,0 +1,38 @@
+{
+  "id": "BIH-3679",
+  "title": "Juvenile who comes of age while serving juvenile imprisonment stays in the juvenile institution unless reintegration will not have a better effect among adults (RS law on children and juveniles in criminal proceedings čl. 175 st. 3): it moves those whom the move does not help, against the purpose of čl. 31 st. 1",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 175 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "Малољетници који за вријеме извршења казне малољетничког затвора постану пунољетни и даље настављају да бораве у заводу за малољетнике или у одјељењу за млађа пунољетна лица, осим ако њихова друштвена реинтеграција неће имати већи ефекат ако се смјесте у завод за одрасле."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 13/10, 61/13, 68/20",
+      "article": "čl. 31 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zastiti_i_postupanju_sa_djecom_i_maloljtnicima_u_kriv._pos..zip",
+      "quote": "У оквиру опште сврхе кривичних санкција, сврха кривичних санкција према малољетницима је да се пружањем заштите, бриге, помоћи и надзора, као и обезбјеђењем општег и стручног оспособљавања утиче на развој и јачање личне одговорности малољетника, обезбиједи васпитање и правилан развој његове личности, како би се обезбиједило поновно укључивање малољетника у друштвену заједницу."
+    }
+  ],
+  "explanation": "Who is affected: persons who turn 18 in a prison for juveniles, and the prison administration. The exception has one negation too many: read as written, the person leaves the juvenile institution when placement among adults would not serve reintegration better, and stays when it would. The purpose of the sanctions is the return to society (čl. 31 st. 1). Doubt: a court or administration will read the meant sense; the finding is about the text as written. The kind has no proof predicate, so this stays a candidate. The FBiH twin is BIH-2162 (candidate, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "found_in": "MH-2347",
+  "found_at": "2026-12-26",
+  "defect": {
+    "purpose_norm": 2,
+    "purpose": "како би се обезбиједило поновно укључивање малољетника у друштвену заједницу",
+    "rule_norm": 1,
+    "situation": "a person who turned 18 while serving juvenile imprisonment and whose reintegration would be no better served, or would be harmed, by placement in a prison for adults",
+    "why_inverted": "the exception of čl. 175 st. 3 is met exactly when placement among adults will not have a better effect on reintegration, so the rule ends the stay in the juvenile institution in the very cases in which staying serves the purpose, and keeps the person there where the move would serve it"
+  }
+}
