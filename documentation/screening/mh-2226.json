@@ -1,0 +1,245 @@
+{
+ "issue": "MH-2226",
+ "kind": "sweep",
+ "title": "Find candidates: state Zakon o carinskim prekršajima within itself and against the state Zakon o prekršajima čl. 4, 19 to 34",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine",
+   "fingerprint": "497e0f5ed3c0b31e8ca1cd93b9023e11ffcac250be9a4f409ef6a5f000a06c70",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-prekrsajima",
+   "fingerprint": "66a57c8c49f8e303acc01f91ee5f98d1e997c2107a5867ae34e354a52a38eb12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+   "fingerprint": "cfa5ed79a8e6011c73e584c5ab9e30d3bb37aa66376a9de2248b09cfd34a9777",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "28/22 čl. 1–46",
+     "the articles of 58/15 that čl. 4–29 cite"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "Every article read and compared within the act; the items of čl. 4–29 compared with the duties of the customs policy law they cite. Each lead of the issue is answered in the leads file. Čl. 30–32 were compared with only part of the articles of the decision 13/19 they cite.",
+    "findings": [
+     "BIH-3405",
+     "BIH-3406",
+     "BIH-3407",
+     "BIH-3408",
+     "BIH-3409",
+     "BIH-3410",
+     "BIH-3411",
+     "BIH-3412",
+     "BIH-3413",
+     "BIH-3414"
+    ],
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "28/22 čl. 1–46 against Zakon o prekršajima čl. 1–49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "Both acts read whole. 28/22 is later than every provision of the Zakon o prekršajima and special, and that law has no clause on contrary laws: each difference is settled for 28/22. All 103 fine ranges are within čl. 19, the limitation periods within čl. 22 and 25.",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine",
+     "state/zakon-o-prekrsajima"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "28/22 čl. 1–46 against Zakon o postupku indirektnog oporezivanja čl. 1–5, 36, 39, 103–128"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "Priority rests on čl. 2 st. 2 and 108 st. 3 of the procedure law; the doubt is in each finding.",
+    "findings": [
+     "BIH-3415",
+     "BIH-3416",
+     "BIH-3417",
+     "BIH-3418"
+    ],
+    "related": [
+     "BIH-3194",
+     "BIH-3196",
+     "BIH-3197",
+     "BIH-3206",
+     "BIH-3237"
+    ],
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine",
+     "state/zakon-o-postupku-indirektnog-oporezivanja"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "The penal articles sort offenders and conduct, but the outcome is a range with a floor and a ceiling left to the court, and the conduct is described in open words: no schedule takes it. Compared by reading (see semantic).",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "The amounts are the ranges of fines themselves, not thresholds that sort cases; a schedule bounds an outcome from above only. The two limitation periods (čl. 39, 40) stand alone. The ranges were compared with the limits of the Zakon o prekršajima, another act, by a script outside the tool (see semantic).",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "Every condition and reference read. Čl. 34 st. 1 names acts of čl. 16 and 17 that čl. 25 does not cover: empty items of a list, not a dead rule.",
+    "findings": [
+     "BIH-3419"
+    ],
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "The duties are few: guarantee (čl. 34 st. 7), collection of duties (čl. 37), replacement value (čl. 34 st. 3). Each can be met.",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "28/22 čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "8 definitions, no pair of one term in the act; the one circle is the words 'carinski nadzor' inside their own definition ('robu koja podliježe carinskom nadzoru'), which names the goods and is harmless. The pairs with 58/15 čl. 4 are in another act; they agree except for 'lice', which each act defines for itself.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine corpus/state/zakon-o-prekrsajima corpus/state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ],
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "Read against the domain of čl. 1. Silences found (no ban on activity for a sole trader in čl. 33; čl. 44 on offences from before 1. 8. 2022 prosecuted later) are outside any domain the act states expressly.",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "28/22 čl. 44–46",
+     "28/22 čl. 1–43 against the dates of the Zakon o prekršajima, 58/15 and 89/05"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "One version, in force 14. 5. 2022, applied from 1. 8. 2022 with 58/15. Čl. 30 st. 1 tač. d applies from a later day not known here; no finding rests on it. The transitional rule keeps the earlier law only for proceedings already begun.",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "28/22 čl. 1–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2226-customs-misdemeanours.md"
+    ],
+    "note": "No quotas, shares or composition rules on parts of one whole.",
+    "acts": [
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -130,12 +130,10 @@ Act: `state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine` (28/22)
 - **In force** from 14. 5. 2022, applied from 1. 8. 2022, the day the customs policy law 58/15 began to apply (čl. 46 st. 1; how the day was found: `meta.json`). Čl. 30 st. 1 tač. d
   applies from a later day, not established here.
 - **Structure**: breaches of the customs policy law (ZCPBiH) čl. 4–29, of its implementing Odluka čl. 30–32; protective measures čl. 33–36; duties and buy-back čl. 37, 38; limitation
-  čl. 39, 40; who starts and conducts the proceedings čl. 41–43. The duties breached stand in those two acts, neither in `corpus/`: the item names their articles in brackets.
+  čl. 39, 40; who starts and conducts the proceedings čl. 41–43. The duties breached stand in those two acts: the item names their articles in brackets.
 - **Which law the court applies**: čl. 43, the procedural provisions of the entity or Brčko misdemeanour law and the substantive provisions of this law; it does not name the state Zakon o prekršajima.
 - **Reference that does not fit**, kept as printed: čl. 34 st. 1 and 2 cite čl. 16 'stav (1)'; čl. 16 has one paragraph without a number.
-- **Leads, not findings** (read at extraction, not searched): absolute limitation after six years (čl. 40 st. 2) and three years to start proceedings (čl. 39), with the state Zakon o prekršajima čl. 22 st. 2 (a law may
-  set at most three years); čl. 43 with čl. 8 of that law; the same conduct in several penal articles (false documents: čl. 4 st. 1 tač. c, 11, 12, 19, 29; hidden and undeclared goods: čl. 7, 8, 24;
-  customs marks: čl. 15 st. 1 tač. d, 22 st. 1 tač. a).
+- **Searched** (MH-2226): `documentation/leads/mh-2226-customs-misdemeanours.md` (BIH-3405 to BIH-3419, dropped pairs, what decides priority against the Zakon o prekršajima and the indirect tax procedure law).
 
 ## Zakon o komunikacijama (MH-1659)
 

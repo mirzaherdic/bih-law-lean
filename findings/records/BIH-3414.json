@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3414",
+  "title": "Refusal to unload declared goods for customs inspection: 500 to 7.000 KM (state Zakon o carinskim prekršajima čl. 18 st. 1 tač. h) vs 1.000 to 3.000 KM for not enabling the inspection (čl. 20 st. 1 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "Novčanom kaznom u iznosu od 500,00 KM do 7.000,00 KM kaznit će se za prekršaj pravno lice ili drugo lice ako"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 18 st. 1 tač. h",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "za potrebe obavljanja pregleda robe i prijevoznih sredstava kojima se ona prevozi ne istovari ili ne raspakira robu nakon što je to od njega zatražio carinski organ"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "Novčanom kaznom u iznosu od 1.000,00 KM do 3.000,00 KM kaznit će se za prekršaj pravno lice ili drugo lice ako"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 20 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "nakon prijave robe carinskom organu ne omogući pregled robe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 103 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da činjenje ili nečinjenje može biti prekršaj više od jednog propisa sankcija, primjenjuje se propis za najveću sankciju."
+    }
+  ],
+  "explanation": "Who: a firm that has declared goods. Witness: the customs office asks it to unload and unpack them for inspection and it refuses. A fine of 5.000 KM is allowed by čl. 18 and forbidden by čl. 20; so is one of 700 KM. Specialis: the conditions cross; čl. 18 also covers goods not yet declared and the inspection of the vehicle, čl. 20 other ways of preventing an inspection. Further doubt: the two cite different articles of 58/15 (57 st. 3; 80), though both serve the same inspection. Priority: one law, one text (28/22), no posterior and no clause of its own on concurrence. One misdemeanour or two: both provisions describe the same act of the same person on the same goods or document (docs/method/conflicts.md, \"Two fine ranges for one act\"); if a court saw two, each range would bound its own fine (state Zakon o prekršajima čl. 21) and nothing would collide. Main doubt, to be decided first when certifying: Zakon o postupku indirektnog oporezivanja čl. 103 st. 3 has the rule with the greatest sanction applied where one act falls under several, and st. 1 names customs matters. If it reaches the courts in customs cases, it names the rule to apply and the pair is settled. Against that: that law is applied by the Authority (čl. 4 st. 1, 127 st. 5) and leaves customs misdemeanours to a special law (čl. 108 st. 3), and 28/22 čl. 43 has the courts apply the material provisions 'ovog zakona'. Leads: documentation/leads/mh-2226-customs-misdemeanours.md.",
+  "found_in": "MH-2226",
+  "found_at": "2026-12-26"
+}

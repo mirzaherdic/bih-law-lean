@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3416",
+  "title": "Customs declaration with false data that causes a loss of duties: 150 to 200 % of the loss (Zakon o postupku indirektnog oporezivanja čl. 119 st. 3 to 5) vs 1.500 to 50.000 KM for a legal person (state Zakon o carinskim prekršajima čl. 12 st. 1 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 119 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Prekršaj indirektnih poreza je podnošenje prijava indirektnih poreza ili carinskih isprava koje sadrže nepotpune, netačne ili lažne podatke."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 119 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Kazna za prekršaj iz stava (3) ovog člana je iznos od 150% do 200% od osnovice za sankciju."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "Novčanom kaznom u iznosu od 1.500,00 KM do 50.000,00 KM kaznit će se za prekršaj pravno lice ili drugo lice ako"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 12 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "u carinskoj deklaraciji neistinito, netačno ili nepotpuno navede podatke o količini, kvalitetu, vrsti, tarifnoj oznaci, vrijednosti ili porijeklu robe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 108 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Prekršaji u carinskoj oblasti propisat će se posebnim zakonom."
+    }
+  ],
+  "explanation": "Who: an importing firm. Witness: it declares too low a value and 100.000 KM of import duties go unpaid. The procedure law fines 150.000 to 200.000 KM (the base is the damage, čl. 119 st. 4), 28/22 at most 50.000 KM. The two agree only for losses up to about 33.000 KM. The same shape in čl. 116 st. 4 of the procedure law (returns and documents 'u vezi sa carinskim obavezama', 50 to 200 %) and against čl. 11 of 28/22 (documents, up to 60.000 KM). Priority: one legal order, one rank. The procedure law (89/05) is earlier and says that it applies where other laws are contrary to it (čl. 2 st. 2); 28/22 is later, special for customs, and has no such clause: the rules point opposite ways, as in BIH-1600 (docs/method/conflicts.md, \"Two laws that each claim priority\"). Main doubt: čl. 108 st. 3 of the procedure law says that misdemeanours in the customs area will be laid down by a special law, now 28/22. If that sentence gives customs breaches over to it entirely, the procedure law itself gives way and the pair is settled for 28/22. Against that, the procedure law punishes customs breaches itself in the same chapter (čl. 116 st. 1, 119 st. 1) and names customs matters in čl. 103 st. 1. Import and export duties are indirect taxes (Zakon o sistemu indirektnog oporezivanja čl. 1 st. 2). Second doubt: its čl. 103 st. 3 applies only the greatest sanction where one act falls under several rules. Leads: documentation/leads/mh-2226-customs-misdemeanours.md.",
+  "found_in": "MH-2226",
+  "found_at": "2026-12-26"
+}

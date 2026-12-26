@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3406",
+  "title": "Forged document that evades an import restriction but no duties, handed to customs: 10.000 to 200.000 KM for a legal person (state Zakon o carinskim prekršajima čl. 4 st. 1 tač. c) vs 500 to 2.000 KM (čl. 19 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "Novčanom kaznom u iznosu od 10.000,00 KM do 200.000,00 KM kaznit će se za prekršaj pravno lice ili drugo lice ako"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 4 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "podnese nadležnom carinskom organu ispravu, informaciju, uvjerenje ili bilo koji drugi dokument koji je netačan, lažan ili krivotvoren u namjeri da izbjegne bilo kakvu zabranu ili ograničenje navedeno u stavu (1) tač. a) i b) ovog člana"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 19 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "Novčanom kaznom u iznosu od 500,00 KM do 2.000,00 KM kaznit će se za prekršaj pravno lice ili drugo lice ako podnese nadležnom carinskom organu ispravu, informaciju, uvjerenje ili bilo koji drugi dokument koji je netačan, lažan ili krivotvoren, a koji nije imao za posljedicu izbjegavanje plaćanja dažbina odnosno njihovo plaćanje u manjem iznosu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 103 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da činjenje ili nečinjenje može biti prekršaj više od jednog propisa sankcija, primjenjuje se propis za najveću sankciju."
+    }
+  ],
+  "explanation": "Who: a firm. Witness: it files a forged certificate for restricted goods whose duties are correctly declared and paid. The document serves to avoid the restriction (čl. 4 st. 1 tač. c) and had no effect on the duties (čl. 19 st. 1). The ranges do not meet for any offender: responsible person and sole trader 5.000 to 20.000 against 200 to 1.000 KM, natural person 3.000 to 10.000 against 100 to 500 KM. Specialis: the conditions cross; čl. 4 also covers documents that lower the duties, čl. 19 documents with no link to a restriction. Further doubt: čl. 19 may be meant as a residual rule for harmless false documents, but its only stated condition is about duties, not restrictions. Priority: one law, one text (28/22), no posterior and no clause of its own on concurrence. One misdemeanour or two: both provisions describe the same act of the same person on the same goods or document (docs/method/conflicts.md, \"Two fine ranges for one act\"); if a court saw two, each range would bound its own fine (state Zakon o prekršajima čl. 21) and nothing would collide. Main doubt, to be decided first when certifying: Zakon o postupku indirektnog oporezivanja čl. 103 st. 3 has the rule with the greatest sanction applied where one act falls under several, and st. 1 names customs matters. If it reaches the courts in customs cases, it names the rule to apply and the pair is settled. Against that: that law is applied by the Authority (čl. 4 st. 1, 127 st. 5) and leaves customs misdemeanours to a special law (čl. 108 st. 3), and 28/22 čl. 43 has the courts apply the material provisions 'ovog zakona'. Leads: documentation/leads/mh-2226-customs-misdemeanours.md.",
+  "found_in": "MH-2226",
+  "found_at": "2026-12-26"
+}

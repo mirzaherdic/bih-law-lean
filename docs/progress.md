@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2226 · State law on customs misdemeanours (28/22) searched within itself, against the state Zakon o prekršajima (all settled for 28/22) and against the indirect tax procedure law: 15 candidates (BIH-3405 to 3419)
 - 2026-12-26 · MH-2266 · BIH-3278, 3279 proved once (Kanton 10, Posavina: institution names in Latin only vs the cantons' own constitutions); BIH-3280 rejected (council secretary not one of the 'općinski dužnosnici')
 - 2026-12-26 · MH-2263 · BIH-3262, 3273 (seats of a list in the assemblies of Kanton 10 and Posavina) and BIH-3261, 3274 (final decisions of their cantonal courts) proved once; cross-check filed. BIH-3262 restated: its main theorem rests on the sentence on vacant seats, since the one on the seats is misprinted in 3/96
 - 2026-12-26 · MH-2230 · BIH-3237 rejected: ZPIO čl. 109 st. 2 (a fine for each of several misdemeanours) and čl. 103 st. 3 (one misdemeanour under several rules) do not meet; the literal reading proved as a control

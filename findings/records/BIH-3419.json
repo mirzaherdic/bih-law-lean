@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3419",
+  "title": "Handling goods in a duty-free shop contrary to 58/15 čl. 115 st. 3: fined (state Zakon o carinskim prekršajima čl. 18 st. 1 tač. d), but that paragraph has no rule on handling goods",
+  "kind": "dead_rule",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskim prekršajima Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 28/22",
+      "article": "čl. 18 st. 1 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/aaSOa8R2btI=",
+      "quote": "postupa s robom u bescarinskoj prodavnici u suprotnosti s članom 115. stav (3) ZCPBiH"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o carinskoj politici u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 58/15",
+      "article": "čl. 115 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=",
+      "quote": "Bescarinska prodavnica može se otvoriti u dijelu međunarodnog aerodroma koji je određen za tranzit ili odlazak putnika u međunarodnom saobraćaju. Otvaranje bescarinske prodavnice odobrava se kao carinsko skladište iz stava (2) ovog člana."
+    }
+  ],
+  "explanation": "Čl. 18 st. 1 tač. d fines whoever handles goods in a duty-free shop contrary to čl. 115 st. 3 of the customs policy law. That paragraph says only where such a shop may be opened and how its opening is approved. It neither orders nor forbids anything about goods, so no handling is contrary to it. The word 'bescarinsk-' stands nowhere else in 58/15, nor in the part of the implementing decision 13/19 that is in corpus/ (an excerpt). Doubts: (1) the place ('tranzit ili odlazak putnika') may imply that goods are sold only to departing or transit passengers, and then a sale to others is contrary to it; (2) as a warehouse the shop has the duties of čl. 118 and 119, but tač. a and b already fine those. The rule is one point of a list; the other points are not affected. Leads: documentation/leads/mh-2226-customs-misdemeanours.md.",
+  "found_in": "MH-2226",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "u suprotnosti s članom 115. stav (3) ZCPBiH",
+    "why_unsatisfiable": "58/15 čl. 115 st. 3 regulates only the place and the approval of a duty-free shop; it lays down no way of handling goods, so no handling of goods can be contrary to it."
+  }
+}
