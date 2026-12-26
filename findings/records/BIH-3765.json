@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3765",
+  "title": "Early election of the National Assembly after it is dissolved or shortens its term: may be held up to 90 days later (Izborni zakon BiH čl. 14.3 st. 2) vs must be held within 60 days of the decision (Ustav Republike Srpske čl. 72 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 14.3 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Prijevremeni izbori bit će održani u roku od 90 dana od dana raspuštanja izabranog organa, odnosno prestanka mandata u skladu s ustavom i zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 72 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "izbori za novu Narodnu skupštinu moraju se održati u roku od 60 dana od dana donošenja odluke o skraćivanju mandata"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 14.3 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Od dana raspisivanja prijevremenih izbora do dana održavanja izbora ne može proći manje od 30 ni više od 90 dana."
+    }
+  ],
+  "explanation": "Addressee: the body that sets the date, by the state law the Central Election Commission. Witness: the Assembly shortens its term with effect at once and the Commission sets the election for the 80th day. The state law allows it, the Constitution does not. An election between the 30th and the 60th day meets both, so this is a permission against a limit, not two duties that cannot both be met. Doubts: (1) the state limit may be read as an outer limit that leaves shorter ones standing, but the Commission sets the date by its own law (st. 1, 6); (2) 'u skladu s ustavom i zakonom' in st. 2 refers to how the mandate ended, not to the time limit; (3) for an Assembly dissolved by the President (čl. 72 st. 7) the Constitution counts from 'the decision on shortening the term', which is not taken in that case; the witness is therefore a shortened term. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "found_in": "MH-2358",
+  "found_at": "2026-12-26"
+}

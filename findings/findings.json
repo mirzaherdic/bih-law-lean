@@ -190329,5 +190329,917 @@
       "condition": "Суд за људска права",
       "why_unsatisfiable": "The branch needs a question put by the Human Rights Court of the Federation. The constitutional provisions on that court ceased to apply (čl. IX.11e) and čl. IV.C.10 st. 4 lets only the Supreme Court and a cantonal court put a question, so no question can come from it."
     }
+  },
+  {
+    "id": "BIH-3756",
+    "title": "Letters of a suspect held by the post office, urgent case: the prosecutor may order their seizure (RS Zakon o krivičnom postupku čl. 131 st. 4) vs the secrecy of correspondence may be departed from only on a court decision (Ustav Republike Srpske čl. 22 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 131 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Наредбу за привремено одузимање пошиљки може издати и тужилац, ако постоји опасност од одгађања, с тим да о њеном потврђивању одлучује судија за претходни поступак у року од 48 часова од привременог одузимања пошиљки."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 22 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se može propisati da se samo na osnovu odluke suda može odstupiti od načela nepovredivosti slobode i tajnosti dopisivanja i drugih oblika opštenja"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 22 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Sloboda i tajnost dopisivanja i drugih oblika opštenja su nepovredivi."
+      }
+    ],
+    "explanation": "Addressee: the prosecutor. Witness: a letter to a suspect lies at the post office and delay is dangerous; the prosecutor orders its seizure and no judge has decided yet. The code allows it, with confirmation by a judge within 48 hours; the Constitution lets a law permit departures only on the basis of a court decision and makes no exception for urgency. The Constitution does make such an exception elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3), so its absence here looks deliberate. Doubts: (1) seizure without opening may be thought to touch only the freedom of correspondence, not its secrecy: st. 1 protects both; čl. 131 st. 9 has the prosecutor open the items and does not say that confirmation must come first; (2) the later confirmation may be thought to be the 'decision of a court' on which the measure rests, though it comes after it. Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3757",
+    "title": "Search of a home without a warrant in Republika Srpska: may be made without witnesses (Zakon o krivičnom postupku čl. 128 st. 1) vs a search is made in the presence of two witnesses (Ustav Republike Srpske čl. 24 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 128 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Овлашћено службено лице може ући у стан и друге просторије без налога и без свједока, по потреби, извршити претресање"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Pretres se vrši u prisustvu dva svjedoka."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine"
+      }
+    ],
+    "explanation": "Addressee: the police officer. Witness: an offender caught in the act runs into a flat; the officer enters, searches it and calls no witnesses although two neighbours are at hand. The code allows it. The Constitution requires two witnesses at a search (st. 2, second sentence); st. 3 then releases the officer from the court's decision only ('i bez odluke suda'), not from the witnesses. Doubts: (1) the sentence on witnesses stands in the paragraph on searches under a warrant and may be read as belonging to it alone; then st. 3 is silent and nothing collides; (2) in a true emergency witnesses cannot be found; the code does not limit the permission to that case, hence the witness chosen here. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3758",
+    "title": "Entering a home to fetch a witness who is to be brought to court by force: allowed without a warrant for the home (RS Zakon o krivičnom postupku čl. 128 st. 1) vs entry without one only to catch an offender or to save people and property (Ustav Republike Srpske čl. 24)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 128 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "ако се у стану или другој просторији налази лице које се по наредби суда треба притворити или принудно довести"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Stan je nepovrediv."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "na osnovu naloga suda može ući u stan ili druge prostorije protiv volje njihovog držaoca"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 146 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Уколико се свједок не одазове позиву, нити свој изостанак оправда, суд може изрећи новчану казну до 5.000 КМ или наредити принудно довођење."
+      }
+    ],
+    "explanation": "Addressee: the police officer. Witness: a court orders that a witness who ignored a summons be brought by force; the witness is in the flat of a friend, who refuses entry. The code lets the officer enter without a warrant and, as needed, search. The Constitution makes the home inviolable and names two ways in against the holder's will: a court's warrant (st. 2) and, without a court decision, catching an offender or saving people and property (st. 3). A witness is no offender. Doubts: (1) the order to bring the witness is itself a court's order and may be thought to be the 'nalog suda' of st. 2; but it names a person, not a home, and here the home is a third person's; (2) st. 3 may be read as listing grounds for a search, not for mere entry; the code allows both. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3759",
+    "title": "Terrorism suspect held by the police and the prosecutor in Republika Srpska: up to 96 hours before a request to a judge (Zakon o krivičnom postupku čl. 204 st. 2, 5) vs at most three days without a court decision (Ustav Republike Srpske čl. 15 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 204 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "а када је ријеч о кривичним дјелима тероризма, у року од 72 часа"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 204 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Тужилац је дужан да лице лишено слободе испита без одгађања, а најкасније у року од 24 часа и у том року одлучи да ли ће лице лишено слободе пустити на слободу или ће поставити образложени приједлог за одређивање притвора"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 15 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Pritvor se određuje odlukom suda, a samo izuzetno, pod uslovima određenim zakonom, odlukom drugog zakonom ovlašćenog organa – najduže do tri dana."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 204 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Судија за претходни поступак ће одмах, а најкасније у року од 24 часа донијети одлуку о приједлогу за одређивање притвора."
+      }
+    ],
+    "explanation": "Addressee: the police and the prosecutor. Witness: a person suspected of terrorism is brought to the prosecutor in the 72nd hour and is still held in the 90th, when the prosecutor asks for detention; the judge may take another 24 hours (st. 6), so that up to five days pass without a court decision. The code allows each step; the Constitution allows a body other than a court to detain for at most three days. For offences punishable by life imprisonment the same sum is 48 + 24 = 72 hours before the judge's own day, for others 24 + 24. Doubts: (1) the code calls this 'lišenje slobode i zadržavanje' and keeps 'pritvor' for the court's measure; if the Constitution's 'pritvor' means only that, čl. 15 st. 4 would say nothing about the police, although it speaks precisely of a decision of another body; (2) the days before the judge may be counted from the bringing to the prosecutor; the text says only 'three days'. On the same reading čl. 15 st. 5 (a written reasoned decision handed over at the time of detention) is not met either, as čl. 204 st. 3 asks only that the person be instructed under čl. 5. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3760",
+    "title": "Defence counsel whose submission insults the court or is aimed at delay: fined (RS Zakon o krivičnom postupku čl. 61, 218 st. 1) vs counsel cannot be called to account for acts taken in the defence (Ustav Republike Srpske čl. 19 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 218 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Суд може током поступка новчаном казном до 5.000 КМ казнити тужиоца, браниоца, пуномоћника или законског заступника и оштећеног, ако су њихови поступци очигледно усмјерени на одуговлачење кривичног поступка."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 19 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Branilac ne može biti pozvan na odgovornost za radnje preduzete u postupku odbrane."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 61",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Суд ће новчаном казном до 5.000 КМ казнити тужиоца, браниоца, пуномоћника, законског заступника и оштећеног који у поднеску или усмено вријеђа суд."
+      }
+    ],
+    "explanation": "Addressee: the court. Witness: counsel files one motion after another in the defence of the accused, and the court finds that they are plainly meant to delay the case. The code lets the court fine counsel up to 5.000 KM, and for an insult in a submission orders it (čl. 61). The Constitution says without exception that counsel cannot be called to account for acts taken in the defence. A motion is such an act. Doubts: (1) an insult, or abuse of procedure, may be thought to fall outside 'acts taken in the defence'; this is weaker for motions, which are defence acts by their nature; (2) 'odgovornost' may be thought to mean only criminal or civil liability; the text has no such limit, while čl. 126 st. 1 on judges names 'krivičnom ili građanskom postupku'. The fines for disorder in the courtroom (čl. 257 st. 3 and 4) are left out: disturbing order is not an act of defence. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3761",
+    "title": "Main hearing on compulsory psychiatric treatment when the accused is too ill to attend, in Republika Srpska: held without calling them (Zakon o krivičnom postupku čl. 383a st. 2) vs an accused may not be tried in their absence (Ustav Republike Srpske čl. 18 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 383a st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Оптужени ће бити позван ако је његово стање такво да може присуствовати главном претресу."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 18 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Optuženom licu ne može se suditi u njegovoj odsutnosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 18 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Optuženom koji nije dostupan sudu može se suditi u odsutnosti samo u zakonom određenim slučajevima."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 383b st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Ако суд на основу изведених доказа утврди да је оптужени учинио одређено противправно дјело"
+      }
+    ],
+    "explanation": "Addressee: the court. Witness: the accused lies in a psychiatric ward of the town and cannot attend; the court does not call them, holds the main hearing, finds that they committed the act and orders placement in an institution. The code provides for this (added by 91/17; its general ban in čl. 262 gives way to the later, special rule). The Constitution forbids trying an accused in their absence and allows an exception by law only for one 'who is not available to the court'. Doubts: (1) a person too ill to attend may be called not available to the court; but the words fit one whom the court cannot reach, and here the court knows where the person is; (2) these proceedings end in a measure and not in a conviction, so they may be thought not to be a 'trial'; the code speaks of the accused and of a main hearing and has the court find that they did the act; (3) counsel is mandatory (čl. 383 st. 4), which softens the breach but does not make the accused present. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3762",
+    "title": "Person unlawfully detained in Republika Srpska who had caused the detention by improper conduct: no compensation (Zakon o krivičnom postupku čl. 412 st. 3) vs everyone unlawfully deprived of liberty has a right to it (Ustav Republike Srpske čl. 17 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 412 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Накнада штете не припада лицу које је својим недопуштеним поступцима проузроковало лишење слободе."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 17 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Lice koje je neopravdano osuđeno ili nezakonito i bez osnova lišeno slobode, ima pravo na rehabilitaciju, naknadu štete, javno izvinjenje i druga zakonom utvrđena prava."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 412 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "је усљед грешке или незаконитог рада органа неосновано лишено слободе"
+      }
+    ],
+    "explanation": "Of the kind of BIH-3368 (Federation, against the Convention). Addressee: the Ministry of Justice and the court that decide on the claim. Witness: a person pressed a witness and was then detained without the reasonable suspicion or procedure that the law requires. The code names such a person among those entitled (čl. 412 st. 1 tač. v) and then refuses compensation because their conduct caused the detention; the Constitution gives everyone unlawfully and groundlessly deprived of liberty a right to it, with no exception for conduct. The words 'zakonom utvrđena' govern the other rights, not compensation, and čl. 49 st. 2 lets a law lay down only the manner of using a right. The European Convention čl. 5 st. 5 says the same. Doubts: (1) causation: if the error of the authority caused the detention, the conduct did not, and st. 3 never meets tač. v; (2) st. 3 may be read as meant for lawful but unfounded detention only (tač. a), which its second sentence names and its first does not. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3763",
+    "title": "Person wrongly convicted in Republika Srpska after deliberately giving a false confession: no compensation (Zakon o krivičnom postupku čl. 408 st. 2) vs everyone convicted without justification has a right to it (Ustav Republike Srpske čl. 17 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 408 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Осуђени нема право на накнаду штете ако је својим лажним признањем или на други начин намјерно проузроковао своју осуду, осим ако је на то био принуђен."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 17 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Lice koje je neopravdano osuđeno ili nezakonito i bez osnova lišeno slobode, ima pravo na rehabilitaciju, naknadu štete, javno izvinjenje i druga zakonom utvrđena prava."
+      }
+    ],
+    "explanation": "Addressee: the Ministry of Justice and the court that decide on the claim. Witness: a parent confesses to the offence of their child, is convicted and served the sentence; the case is reopened and they are acquitted. The code refuses compensation; the Constitution gives the person convicted without justification a right to it without a condition. Doubts: (1) a conviction the person brought about on purpose may be said to be 'justified' as far as the state is concerned, so that 'neopravdano' does not cover it; (2) the exclusion follows a general principle, and Protocol 7 to the European Convention, čl. 3, has a like one for a person responsible for the undisclosed fact; it is a minimum standard and does not limit a wider right in the entity's Constitution. Hence low. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3764",
+    "title": "President of Republika Srpska sentenced by a final judgment to six months or more in prison: the mandate ends that day (Izborni zakon BiH čl. 1.10 st. 1 tač. 4) vs ends early only by resignation or recall (Ustav Republike Srpske čl. 87 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.10 st. 1 tač. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "danom pravosnažnosti sudske presude kojom je osuđen na kaznu zatvora u trajanju od šest mjeseci ili duže"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 87 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Predsjedniku Republike prestaje mandat prije isteka vremena na koje je biran u slučaju ostavke ili opoziva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.10 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Izabranom članu organa vlasti na bilo kom nivou prestaje mandat danom nastupanja nekog od razloga za prestanak mandata utvrđenih zakonom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 83 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Predsjednika i potpredsjednike Republike biraju građani neposrednim i tajnim glasanjem na vrijeme od četiri godine."
+      }
+    ],
+    "explanation": "Of the kind of BIH-2367 (judges, certified). Addressee: the President and the Central Election Commission. Witness: in the second year of the term a final judgment sentences the President to a year in prison; there is no resignation and no recall. By the state law the mandate of an elected member of an authority at any level ends on that day and the Commission establishes it; the Constitution names two ways in which the President's mandate ends early, and this is neither. The same holds for the Vice-Presidents (čl. 87 st. 2). Doubts: (1) the list of čl. 87 may be read as not closed: death is not in it either, though it plainly ends the mandate; that is an end by nature and not by a rule; (2) čl. 89 st. 1 leaves the procedure of nomination, election and recall to 'the law', not the grounds on which a mandate ends; (3) the head of an entity may be thought not to be a 'member' of an authority; čl. 1.1a and chapter 12 of the state law treat the office as an elected one. No decision of a court or of the Commission on this question was looked for or read. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3765",
+    "title": "Early election of the National Assembly after it is dissolved or shortens its term: may be held up to 90 days later (Izborni zakon BiH čl. 14.3 st. 2) vs must be held within 60 days of the decision (Ustav Republike Srpske čl. 72 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Prijevremeni izbori bit će održani u roku od 90 dana od dana raspuštanja izabranog organa, odnosno prestanka mandata u skladu s ustavom i zakonom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "izbori za novu Narodnu skupštinu moraju se održati u roku od 60 dana od dana donošenja odluke o skraćivanju mandata"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 3",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Od dana raspisivanja prijevremenih izbora do dana održavanja izbora ne može proći manje od 30 ni više od 90 dana."
+      }
+    ],
+    "explanation": "Addressee: the body that sets the date, by the state law the Central Election Commission. Witness: the Assembly shortens its term with effect at once and the Commission sets the election for the 80th day. The state law allows it, the Constitution does not. An election between the 30th and the 60th day meets both, so this is a permission against a limit, not two duties that cannot both be met. Doubts: (1) the state limit may be read as an outer limit that leaves shorter ones standing, but the Commission sets the date by its own law (st. 1, 6); (2) 'u skladu s ustavom i zakonom' in st. 2 refers to how the mandate ended, not to the time limit; (3) for an Assembly dissolved by the President (čl. 72 st. 7) the Constitution counts from 'the decision on shortening the term', which is not taken in that case; the witness is therefore a shortened term. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3766",
+    "title": "Who calls the elections of the National Assembly of Republika Srpska: the President of the Republic for early ones and the Assembly for the others (Ustav Republike Srpske čl. 72 st. 5, 70 st. 1) vs the Central Election Commission of BiH (Izborni zakon BiH čl. 1.14 st. 2, 14.3 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Izbore raspisuje predsjednik Republike."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Centralna izborna komisija BiH donosi odluku o raspisivanju prijevremenih izbora kojom se utvrđuje tačan datum održavanja izbora"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 70 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "raspisuje izbore za narodne poslanike i za predsjednika Republike"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.14 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Centralna izborna komisija BiH raspisuje izbore u skladu s ovim zakonom"
+      }
+    ],
+    "explanation": "Of the kind of BIH-2997 (Kanton Sarajevo). Addressee: the President, the Assembly and the Commission. Witness: the Assembly shortens its term; the Constitution has the President call the election, the state law has the Commission do so and fix the date. For regular elections, also of the President, the pair is čl. 70 st. 1 item 7 against čl. 1.14 st. 2 ('na svim nivoima vlasti'). One election has one act that calls it. Within the Constitution the two provisions do not collide: čl. 72 st. 5 is special for early elections. Doubt: if each text only asks that its own body also call the election, both acts can be taken, but then one of them has no effect (BIH-2997, control no_collision_if_both_may_call). Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3767",
+    "title": "Term of a National Assembly of Republika Srpska chosen at early elections: four years (Ustav Republike Srpske čl. 72 st. 1) vs only the rest of the current term (Izborni zakon BiH čl. 14.3 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Narodni poslanici se biraju na četiri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat članova organa izabranih na prijevremenim izborima traje do isteka tekućeg mandata organa izabranih na redovnim izborima."
+      }
+    ],
+    "explanation": "Addressee: the deputies and the Central Election Commission. Witness: the Assembly shortens its term in the second year and a new one is chosen at early elections. By the state law the new deputies serve to the end of the four years begun by the old Assembly; by the Constitution they are elected for four years, whatever the election. In the third year after the early election the first norm has the seats vacated and the second has them kept. The Constitution knows early elections (st. 5: 'izbori za novu Narodnu skupštinu') and makes no exception for them; čl. 91 st. 2 ties a new Government to every newly elected Assembly. Čl. 11.1 st. 4 of the state law also says four years, but there čl. 14.3 is the special rule. Doubts: (1) 'na četiri godine' may be read as the length of the term of the Assembly as an institution, which a new composition completes; (2) čl. 71 st. 4 leaves the 'election and end of the mandate' of deputies to the law, which may be thought to cover this; it speaks of deputies' mandates and cannot well undo čl. 72 st. 1. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3768",
+    "title": "President of Republika Srpska chosen at early elections: for four years (Ustav Republike Srpske čl. 83 st. 2) vs only for the rest of the current term (Izborni zakon BiH čl. 14.3 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 83 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Predsjednika i potpredsjednike Republike biraju građani neposrednim i tajnim glasanjem na vrijeme od četiri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat članova organa izabranih na prijevremenim izborima traje do isteka tekućeg mandata organa izabranih na redovnim izborima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 14.3 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Ako je neki izabrani organ raspušten, odnosno ako mu prestane mandat u skladu s ustavom i zakonom"
+      }
+    ],
+    "explanation": "The twin of the finding on the National Assembly. Addressee: the President and the Central Election Commission. Witness: the President resigns in the third year and a successor is chosen at an early election. By the state law the successor serves to the end of the old term, by the Constitution four years. Doubts: (1) whether čl. 14.3 covers an office held by one person: st. 1 speaks of an elected body whose mandate ends, st. 4 of 'members' of bodies; čl. 1.10 and chapter 12 use the same words for all elected office; (2) the Constitution says nothing about filling a vacancy in the middle of a term and may be thought to have regulated only regular elections, though čl. 87 provides for resignation and recall. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3769",
+    "title": "Term of the deputies of the National Assembly of Republika Srpska when war or an immediate danger of war lasts beyond the fourth year: extended for its duration (Ustav Republike Srpske čl. 72 st. 3) vs four years (Izborni zakon BiH čl. 1.3a st. 2, 11.1 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Za vrijeme ratnog stanja i neposredne ratne opasnosti mandat Narodne skupštine se produžava dok to stanje traje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 11.1 st. 4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat poslanika Narodne skupštine Republike Srpske traje četiri (4) godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 1.3a st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat članova predstavničkih tijela izabranih na redovnim izborima traje četiri godine"
+      }
+    ],
+    "explanation": "Of the kind of BIH-3472 (Tuzlanski kanton). Addressee: the deputies and the Central Election Commission, which must hold the next election. Witness: an immediate danger of war is declared in the last month of the fourth year and lasts eight months. By the Constitution the Assembly keeps its mandate for that time; by the state law the term ends after four years. A keyword search of the election law for war and emergencies found nothing; it postpones an election by at most thirty days (čl. 14.2 st. 4). Doubts: (1) an exceptional rule may be thought to fill a gap that the four-year rule does not address; the state law has no exception and its own answer for elections that cannot be held; (2) čl. 72 st. 1 of the Constitution has the same four years, and there st. 3 is plainly the exception; the state law does not contain that exception. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3770",
+    "title": "Term of the President of Republika Srpska when war or an immediate danger of war lasts beyond the fourth year: extended for its duration (Ustav Republike Srpske čl. 85 st. 1) vs four years (Izborni zakon BiH čl. 12.4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 85 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "U slučaju neposredne ratne opasnosti ili ratnog stanja, mandat predsjednika Republike produžava se dok takvo stanje traje, odnosno dok se ne stvore uslovi za izbor predsjednika Republike."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 12.4",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Mandat predsjednika i potpredsjednika Republike Srpske traje četiri (4) godine."
+      }
+    ],
+    "explanation": "The twin of the finding on the National Assembly. Addressee: the President (by čl. 85 st. 2 also the Vice-President) and the Central Election Commission. Witness: an immediate danger of war is declared in the last month of the fourth year and lasts eight months. The Constitution extends the mandate, the state law ends it after four years; it has no exception for war (keyword search) and postpones an election by at most thirty days (čl. 14.2 st. 4). Doubt: an exceptional rule may be thought to fill a gap that the state rule does not address. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3771",
+    "title": "Runner-up for President of Republika Srpska who belongs to the Others: cannot become Vice-President (Ustav Republike Srpske čl. 83 st. 4) vs no public authority may discriminate on the ground of national origin (Protocol 12 to the European Convention čl. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 83 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "za potpredsjednike su izabrani kandidati iz druga dva konstitutivna naroda koji imaju najveći broj glasova iza izabranog predsjednika Republike"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "quote": "Nikog nijedan organ vlasti ne smije diskriminirati ni po kojem osnovu, kao što je navedeno u stavu 1."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      }
+    ],
+    "explanation": "Addressee: the Central Election Commission, which declares who is elected. Witness: a candidate who is a Jew, a Roma or declares no nationality wins more votes than every candidate of the two other constituent peoples. The Constitution has the two Vice-Presidents taken from those peoples, so the candidate is passed over because of origin; the Protocol forbids a public authority to do so. The Convention and its protocols apply directly in BiH and above other law (čl. II st. 2, also st. 4 of the BiH Constitution). Čl. 12.3 of the Izborni zakon BiH has the same rule and wants the President too from a constituent people. RS čl. 80 st. 5 ('dva potpredsjednika iz različitih konstitutivnih naroda') agrees with čl. 83 st. 4. Doubts: (1) whether a difference is 'discrimination' depends on whether it has a reasonable justification (the preamble of the Protocol, on measures for equality); this is a judgment, an open term for a proof; (2) the preamble to the High Representative's amendments of the Federation's Constitution in the corpus says that the Constitutional Court's decision U 14/12 of 26 March 2015 was still not carried out and links it to the presidents' election; the decision itself is not in the corpus and was not read, so what it says about this article must be read before certification. Priority: the BiH Constitution puts the Protocol first, which names the norm to apply; the entity's text stands. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3772",
+    "title": "Suspending human rights during a state of emergency declared in Republika Srpska for a flood: allowed (Ustav Republike Srpske čl. 81 st. 3, 70 st. 4) vs derogation only when a public danger threatens the life of the nation (European Convention čl. 15 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 81 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "mogu se, izuzetno, dok to stanje traje, obustaviti pojedine odredbe Ustava koje se odnose na donošenje zakona, drugih propisa i opštih akata i preduzimanja mjera republičkih organa i na pojedine ljudske slobode i prava"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 15 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "U doba rata ili druge javne opasnosti koja prijeti opstanku nacije, svaka visoka strana ugovornica može preduzeti mjere koje odstupaju od njenih obaveza po ovoj konvenciji, i to u najnužnijoj mjeri koju zahtijeva hitnost situacije"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 70 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Vanredno stanje za Republiku ili dio Republike u slučaju ugrožavanja bezbjednosti, usljed elementarnih nepogoda (poplava, zemljotresa i požara)"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini."
+      }
+    ],
+    "explanation": "Addressee: the National Assembly, or the President when it cannot meet. Witness: a flood in one part of the Republic; the Assembly declares an emergency there and suspends čl. 12 (liberty) or čl. 30 (assembly), rights that čl. 81 st. 3 does not list among the untouchable ones. The entity's Constitution asks only for an emergency, 'exceptionally' and for as long as it lasts. The Convention lets a party depart from its obligations only in war or in a danger that threatens the life of the nation, only as far as strictly required, and gives that power to the 'high contracting party', the state, which must notify the Council of Europe (st. 3). Doubts: (1) suspending an article of the entity's Constitution does not by itself suspend the Convention, which goes on applying directly; the pair is a conflict only for measures that the ordinary limits of the Convention (čl. 5 st. 1, 11 st. 2) would not allow; (2) whether a danger threatens the life of the nation is a judgment, an open term; the witness is a local flood, which does not; (3) čl. 49 st. 5 has čl. 13, 22 to 26, 28 and 30 exercised in line with the Convention, but that provision can itself be suspended. Priority: the BiH Constitution puts the Convention first. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3773",
+    "title": "Property of a foreign investor in Republika Srpska in time of war or emergency: a law may restrict its disposal or use (Ustav Republike Srpske čl. 56 st. 2) vs rights from invested capital cannot be restricted by law (čl. 57 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 56 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Za vrijeme ratnog stanja, neposredne ratne opasnosti ili vanrednog stanja zakonom se može ograničiti raspolaganje ili utvrditi poseban način korišćenja dijela sredstava pravnih i fizičkih lica."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 57 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Svojinska i druga prava stranog ulagača stečena na osnovu uloženog kapitala, ne mogu se ograničiti ili oduzeti zakonom ili drugim propisom."
+      }
+    ],
+    "explanation": "Addressee: the National Assembly. Witness: an emergency is declared and a law limits for its duration the disposal of fuel stocks of all companies, among them stocks that belong to a foreign investor by virtue of the capital invested. The first provision allows it for all legal and natural persons, the second forbids any law to restrict the investor's rights and has no exception. Neither is the narrower: one is special by time, the other by person, and both are of one act. Against čl. 56 st. 1 (restriction or taking with fair compensation at any time) čl. 57 st. 2 is the special rule, and nothing is recorded. Doubts: (1) a wartime rule may be thought to come before all others by its nature; the act does not say so, while čl. 81 st. 3 gives a separate way to suspend rights in war; (2) the amendments that wrote the two provisions were not dated, since the source's footnotes were dropped; a later one could prevail by posterior. On 'A ban on using a power the same act gives' (docs/method/conflicts.md): the ban names no ground, but the fourth condition is missing, as no other ban of the Constitution on limiting property writes such an exception out; the finding stays a candidate. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3774",
+    "title": "Thing of special cultural or natural value owned by a foreign investor in Republika Srpska: its use may be restricted by law for full compensation (Ustav Republike Srpske čl. 59 st. 1) vs rights from invested capital cannot be restricted by law (čl. 57 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 59 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Upotreba i iskorišćavanje stvari od posebnog kulturnog, naučnog, umjetničkog ili istorijskog značaja ili od značaja za zaštitu prirode i čovjekove okoline mogu se na osnovu zakona ograničiti, uz punu naknadu vlasniku."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 57 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Svojinska i druga prava stranog ulagača stečena na osnovu uloženog kapitala, ne mogu se ograničiti ili oduzeti zakonom ili drugim propisom."
+      }
+    ],
+    "explanation": "Addressee: the National Assembly and the body that applies the law. Witness: a foreign company acquires a historic building with the capital it invests; a law on monuments restricts how such buildings may be used, for full compensation. The first provision allows it for every owner, the second forbids it for this one. Neither is narrower: one is special by the kind of thing, the other by the owner. Doubts: (1) full compensation may be thought to leave the investor's right whole; čl. 57 st. 2 bans the restriction itself and does not mention compensation; (2) the amendments that wrote the two provisions were not dated, so posterior could not be tried. On 'A ban on using a power the same act gives' (docs/method/conflicts.md): the ban names no ground, but the fourth condition is missing, as no other ban of the Constitution on limiting property writes such an exception out; the finding stays a candidate. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3775",
+    "title": "Business of a foreign person already working in Republika Srpska: a law may restrict enterprise to protect the environment or health (Ustav Republike Srpske čl. 52 st. 1) vs the conditions of its work cannot be changed to its detriment (čl. 57 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 52 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Slobodno preduzetništvo može se zakonom ograničiti radi zaštite interesa Republike, čovjekove okoline, zdravlja i bezbjednosti ljudi."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 57 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Jamči se pravo stranom licu da obavlja privrednu ili drugu djelatnost i prava po osnovu poslovanja, pod uslovima koji se ne mogu mijenjati na njegovu štetu."
+      }
+    ],
+    "explanation": "Addressee: the National Assembly. Witness: a foreign company runs a tannery; a new law sets a stricter limit for waste water for all tanneries. Čl. 52 st. 1 allows it to protect the environment, čl. 57 st. 3 forbids changing the conditions of the foreign company's work to its detriment. Neither is narrower: one is special by ground, the other by person. Doubts: (1) 'conditions' may mean only those promised to the foreign person (a permit, a contract), not general rules for everybody; then nothing collides; (2) čl. 35 has everyone protect the environment under the law, which speaks for general rules reaching the foreign person too; (3) the amendments that wrote the two provisions were not dated, so posterior could not be tried. On 'A ban on using a power the same act gives' (docs/method/conflicts.md): the ban names no ground, but the fourth condition is missing, as no other ban of the Constitution on limiting property writes such an exception out; the finding stays a candidate. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3776",
+    "title": "New Government after the National Assembly of Republika Srpska is dissolved: must be elected within at most 50 days (Ustav Republike Srpske čl. 94 st. 10), though the Assembly that elects it may lawfully be chosen only on the 60th day (čl. 72 st. 5, 93 st. 2)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 94 st. 10",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Predsjednik Republike predlaže kandidata za predsjednika Vlade u roku od 10 dana od dana usvajanja ostavke, izglasavanja nepovjerenja ili prestanka mandata prethodnoj Vladi zbog raspuštanja ili skraćivanja mandata Narodne skupštine, a nova Vlada mora biti izabrana u roku od 40 dana od dana predlaganja kandidata za predsjednika nove Vlade."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "izbori za novu Narodnu skupštinu moraju se održati u roku od 60 dana od dana donošenja odluke o skraćivanju mandata"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 93 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Vlada je izabrana ako je za njen izbor glasala većina od ukupnog broja narodnih poslanika."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 72 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Skraćivanjem mandata Narodne skupštine prestaje i mandat Vlade."
+      }
+    ],
+    "explanation": "Addressee: the President and the deputies. Witness: the Assembly shortens its term, which also ends the Government's mandate (čl. 72 st. 6); the election of a new Assembly is held on the 60th day. The President must propose a candidate within 10 days, and the Government must be elected within 40 days of the proposal, so by the 50th day at the latest. It can be elected only by a majority of all deputies (čl. 93 st. 2), and between the end of the old Assembly and the election there are none. The situation is one the act itself names ('zbog raspuštanja ili skraćivanja mandata'), and an election on the 60th day is lawful. The state election law makes it harder still: at least 30 days between the call and the election (čl. 14.3 st. 3) and up to 90 days in all (st. 2). Doubts: (1) the old Assembly may be thought to sit until the new one meets; the text gives such a rule for the Government (čl. 94 st. 9) and none for the Assembly; (2) an early election, soon enough for the new Assembly to meet by the 50th day, avoids the problem; the claim is about the lawful case where the election is later; (3) the President might wait and propose late, which breaks the first time limit instead of the second. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The Assembly has shortened its term, which ended the Government's mandate that day, and the election of the new Assembly is lawfully held on the 60th day after the decision.",
+      "why_impossible": "The Government must be elected by the 50th day at the latest (10 days for the proposal and 40 for the election), by a majority of all deputies; from the end of the old Assembly until the election on the 60th day there are no deputies who could vote."
+    }
+  },
+  {
+    "id": "BIH-3777",
+    "title": "Strikers who want to gather in a public square in Republika Srpska: the place of gathering may not be outside the workplace (Zakon o štrajku čl. 5 st. 2) vs assembly may be limited only to protect the safety of people and property (Ustav Republike Srpske čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o štrajku",
+        "gazette": "Službeni glasnik Republike Srpske 111/08, 23/20",
+        "article": "čl. 5 st. 2",
+        "url": "https://web.archive.org/web/20220308195844id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Zakon-o-strajku.pdf",
+        "quote": "Ako se štrajk ispoljava okupljanjem radnika, mjesto okupljanja učesnika u štrajku ne može biti van radne sredine poslodavca."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Građani imaju pravo na mirno okupljanje i javni protest."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Sloboda okupljanja može se zakonom ograničiti samo radi zaštite bezbjednosti ljudi i imovine."
+      }
+    ],
+    "explanation": "Addressee: the workers on strike. Witness: the strikers want to carry on their strike by a peaceful, notified gathering in the town square; nobody's safety is at risk. The law on strikes forbids any place of gathering outside the employer's working environment, for no stated reason; the Constitution gives the right to peaceful assembly and public protest and lets a law limit it only to protect the safety of people and property. Doubts: (1) čl. 42 of the Constitution leaves the conditions of a strike to the law, so the rule may be read as defining what counts as a strike: the workers may gather in the square as citizens under the law on public assembly, only not as part of the strike; on that reading nothing collides; (2) the law on public assembly (`rs/zakon-o-javnom-okupljanju`) was not searched here. Čl. 11 of the European Convention points the same way. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which does not settle the pair. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "found_in": "MH-2358",
+    "found_at": "2026-12-26"
   }
 ]

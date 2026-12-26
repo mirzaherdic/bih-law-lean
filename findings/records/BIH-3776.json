@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3776",
+  "title": "New Government after the National Assembly of Republika Srpska is dissolved: must be elected within at most 50 days (Ustav Republike Srpske čl. 94 st. 10), though the Assembly that elects it may lawfully be chosen only on the 60th day (čl. 72 st. 5, 93 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 94 st. 10",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Predsjednik Republike predlaže kandidata za predsjednika Vlade u roku od 10 dana od dana usvajanja ostavke, izglasavanja nepovjerenja ili prestanka mandata prethodnoj Vladi zbog raspuštanja ili skraćivanja mandata Narodne skupštine, a nova Vlada mora biti izabrana u roku od 40 dana od dana predlaganja kandidata za predsjednika nove Vlade."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 72 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "izbori za novu Narodnu skupštinu moraju se održati u roku od 60 dana od dana donošenja odluke o skraćivanju mandata"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 93 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Vlada je izabrana ako je za njen izbor glasala većina od ukupnog broja narodnih poslanika."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 72 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Skraćivanjem mandata Narodne skupštine prestaje i mandat Vlade."
+    }
+  ],
+  "explanation": "Addressee: the President and the deputies. Witness: the Assembly shortens its term, which also ends the Government's mandate (čl. 72 st. 6); the election of a new Assembly is held on the 60th day. The President must propose a candidate within 10 days, and the Government must be elected within 40 days of the proposal, so by the 50th day at the latest. It can be elected only by a majority of all deputies (čl. 93 st. 2), and between the end of the old Assembly and the election there are none. The situation is one the act itself names ('zbog raspuštanja ili skraćivanja mandata'), and an election on the 60th day is lawful. The state election law makes it harder still: at least 30 days between the call and the election (čl. 14.3 st. 3) and up to 90 days in all (st. 2). Doubts: (1) the old Assembly may be thought to sit until the new one meets; the text gives such a rule for the Government (čl. 94 st. 9) and none for the Assembly; (2) an early election, soon enough for the new Assembly to meet by the 50th day, avoids the problem; the claim is about the lawful case where the election is later; (3) the President might wait and propose late, which breaks the first time limit instead of the second. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "found_in": "MH-2358",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The Assembly has shortened its term, which ended the Government's mandate that day, and the election of the new Assembly is lawfully held on the 60th day after the decision.",
+    "why_impossible": "The Government must be elected by the 50th day at the latest (10 days for the proposal and 40 for the election), by a majority of all deputies; from the end of the old Assembly until the election on the 60th day there are no deputies who could vote."
+  }
+}

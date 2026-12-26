@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3759",
+  "title": "Terrorism suspect held by the police and the prosecutor in Republika Srpska: up to 96 hours before a request to a judge (Zakon o krivičnom postupku čl. 204 st. 2, 5) vs at most three days without a court decision (Ustav Republike Srpske čl. 15 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 204 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "а када је ријеч о кривичним дјелима тероризма, у року од 72 часа"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 204 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "Тужилац је дужан да лице лишено слободе испита без одгађања, а најкасније у року од 24 часа и у том року одлучи да ли ће лице лишено слободе пустити на слободу или ће поставити образложени приједлог за одређивање притвора"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 15 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Pritvor se određuje odlukom suda, a samo izuzetno, pod uslovima određenim zakonom, odlukom drugog zakonom ovlašćenog organa – najduže do tri dana."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 204 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "Судија за претходни поступак ће одмах, а најкасније у року од 24 часа донијети одлуку о приједлогу за одређивање притвора."
+    }
+  ],
+  "explanation": "Addressee: the police and the prosecutor. Witness: a person suspected of terrorism is brought to the prosecutor in the 72nd hour and is still held in the 90th, when the prosecutor asks for detention; the judge may take another 24 hours (st. 6), so that up to five days pass without a court decision. The code allows each step; the Constitution allows a body other than a court to detain for at most three days. For offences punishable by life imprisonment the same sum is 48 + 24 = 72 hours before the judge's own day, for others 24 + 24. Doubts: (1) the code calls this 'lišenje slobode i zadržavanje' and keeps 'pritvor' for the court's measure; if the Constitution's 'pritvor' means only that, čl. 15 st. 4 would say nothing about the police, although it speaks precisely of a decision of another body; (2) the days before the judge may be counted from the bringing to the prosecutor; the text says only 'three days'. On the same reading čl. 15 st. 5 (a written reasoned decision handed over at the time of detention) is not met either, as čl. 204 st. 3 asks only that the person be instructed under čl. 5. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "found_in": "MH-2358",
+  "found_at": "2026-12-26"
+}
