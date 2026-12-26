@@ -90,6 +90,15 @@ Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` 
 - **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
 - **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.
 
+## Defamation, peaceful assembly, choice of entity citizenship (MH-2332)
+
+Acts: `brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine` (14/03), `brcko/zakon-o-mirnom-okupljanju` (29/20), `brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva` (32/09)
+
+- **Norms**: 42, 119 and 32, in `scripts/corpus/assembly_defamation_norms.txt`. The defamation law follows the FBiH law (`corpus/notes/fbih--obligations.md`) with other article numbers; its third item of čl. 7 st. 1 is printed '(c)' and stands on the paragraph.
+- **Leads, read but not searched or decided**: assembly law čl. 15 st. 3 (ban 48 hours before) next to čl. 11 st. 3 (notice allowed until 48 hours before) and čl. 16 st. 1 (appeal until 24 hours before), st. 4 (decision within 24 hours);
+  čl. 29 st. 1 a) fines a breach of čl. 11 st. 1, also for a notice under st. 3; čl. 27 st. 2 (observer) next to st. 3; fines against čl. 12 of the misdemeanour law.
+  Citizenship law čl. 4 st. 4 (change only once), čl. 6 st. 2 (child's consent over 14) and čl. 7 against the citizenship laws of BiH, the Federation and Republika Srpska, which it must follow (čl. 1 st. 3).
+
 ## Courts and review of legal acts (MH-2318)
 
 Acts: `brcko/zakon-o-sudovima-brcko-distrikta-bih`, `brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih`

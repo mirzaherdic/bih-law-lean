@@ -217,7 +217,7 @@ Every section of the source records in this directory and the files that hold it
 | The law on the rights of veterans (33/04 to 6/26) (MH-1589) | `fbih--social-protection` |
 | Demobilised veterans (54/19 to 59/26) and the control of legality (82/09 to 103/21) (MH-1609) | `fbih--social-protection` |
 | Environment, animals, cultural monuments and advocates (MH-1624) | `fbih--environment` |
-| FBiH cantons: laws on weapons and on public order (MH-1625) | `several` |
+| FBiH cantons: laws on weapons and on public order (MH-1625) | `several--public-order` |
 | Tuzlanski kanton: weapons and public order laws (MH-1625) | `canton-tuzlanski` |
 | Unsko-sanski kanton: weapons and public order laws (MH-1625) | `canton-unsko-sanski` |
 | Zeničko-dobojski kanton: weapons and public order laws (MH-1625) | `canton-zenicko-dobojski` |
@@ -292,7 +292,7 @@ Every section of the source records in this directory and the files that hold it
 | The law on the Institute for medical assessment (70/07 to 25/22) (MH-1954) | `fbih--social-protection` |
 | Bills of exchange, cheques, securities market, obligations (MH-1964) | `fbih--business` |
 | Treaties on maternity protection at work (MH-1970) | `state--labour` |
-| FBiH cantons: laws on public gatherings (MH-1977) | `several` |
+| FBiH cantons: laws on public gatherings (MH-1977) | `several--public-order` |
 | Tuzlanski kanton: law on public gatherings (MH-1977) | `canton-tuzlanski` |
 | Unsko-sanski kanton: laws on public gatherings (MH-1977) | `canton-unsko-sanski` |
 | Zeničko-dobojski kanton: laws on public gatherings (MH-1977) | `canton-zenicko-dobojski` |
@@ -363,3 +363,4 @@ Every section of the source records in this directory and the files that hold it
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
 | Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
 | Zeničko-dobojski kanton: labour law (MH-2326) | `canton-zenicko-dobojski` |
+| Public assembly and defamation in RS and Brčko, entity citizenship in Brčko (MH-2332) | `several--public-order` |

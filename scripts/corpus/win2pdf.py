@@ -13,7 +13,8 @@ of its subpaths (the base letter and the diacritic or the counter), checked agai
 The table was built from 4/00 (each class looked at in context; about 800 glyphs) and extended from the Zakon o
 sprečavanju pranja novca 14/03 (MH-320: the bold š, ž, Ć of its headings and the en dash). A second table (SERIF) reads
 the Courier of the Zakon o registru zemljišta i prava na zemljištu 11/01 (MH-392), whose caron and acute accent have
-the same point counts and are told apart by their shape. A path the table does not know
+the same point counts and are told apart by their shape. The Times of the Zakon o zaštiti od klevete 14/03 was added
+in MH-2332. A path the table does not know
 gives U+FFFD, so the caller can refuse text that still holds one (the Cyrillic lettering of the Assembly's stamp
 under the signature is such a path).
 
@@ -32,13 +33,15 @@ ACCENTED = {
     (8, 21): "č", (5, 21): "ć", (8, 35): "š", (8, 14): "ž",
     (8, 20): "Č", (8, 24): "Č", (8, 27): "Č", (8, 32): "Š", (8, 37): "Š", (8, 11): "Ž", (8, 13): "Ž",
     (8, 28): "š", (8, 15): "ž", (5, 20): "Ć",
+    # Times New Roman, regular and bold, as drawn by the Zakon o zaštiti od klevete 14/03 (MH-2332).
+    (8, 22): "č", (5, 22): "ć", (5, 24): "ć", (8, 34): "š", (8, 18): "ž", (8, 19): "ž", (8, 26): "Č", (8, 40): "Š",
 }
 # A letter with a diacritic is about 0.74 em tall in lower case and 0.94 em in capitals. Some lower-case bold letters
 # have the point counts of a regular capital (the bold č of 14/03 is drawn like the regular Č, (8, 20)): a "capital"
 # lower than this is read in lower case.
 CAPITAL_MIN = 0.85
 # Letters with a counter (inner subpath) instead of a diacritic.
-BARRED = {(10, 23): "đ", (15, 16): "Đ"}
+BARRED = {(10, 23): "đ", (15, 16): "Đ", (11, 33): "đ"}
 # Courier (regular, bold and their italics) as drawn by the Zakon o registru zemljišta i prava na zemljištu 11/01 (MH-392):
 # its caron and acute accent both have 12 to 14 points, so the point counts give only the base letter, and the accent's
 # shape gives the diacritic: a caron is a V (lowest point in the middle), an acute accent a slanted stroke (lowest point at
@@ -89,7 +92,7 @@ def outline(subpaths, size):
         return letter.upper() if height >= SERIF_CAPITAL_MIN * size else letter
     if key == (7,) and height < 0.1 * size and 0.45 * size < right - left < 0.65 * size:
         return "–"  # en dash (0.556 em wide in Helvetica), drawn as a flat bar
-    if key in ((10,), (10, 10)) and height < 0.3 * size:
+    if key in ((10,), (10, 10), (17, 17)) and height < 0.3 * size:
         # Quotation mark(s) shaped like commas, set above the baseline: the closing mark (”, ’) has its tail,
         # a single lowest point, at the left; the opening mark (“, ‘) has a flat bottom.
         sub = subpaths[0]

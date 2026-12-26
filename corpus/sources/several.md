@@ -2,6 +2,9 @@
 
 Blocks of the per-issue source records that concern several legal orders at once (the lead paragraph of a sweep over every level: what was searched, where, with which recipe), moved unchanged from `corpus/SOURCES.md` by MH-642. Each sits under its issue's heading; the same heading in the legal orders' files (`corpus/sources/<jurisdiction>.md`) holds the rows and notes on that legal order's acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/several--public-order.md`: Laws on weapons, public order, public gatherings and defamation, and on entity citizenship in Brčko.
+
 ## Administrative procedure bylaws (MH-58)
 
 The bylaws the four administrative procedure laws in `corpus/` call for, found by reading every "propisuje", "propisat će /
@@ -290,44 +293,6 @@ the same first numbers and says that only Unsko-sanski, Posavski and Zapadnoherc
 | Zapadnohercegovački | 3/09, 18/11, 11/17 (ended 2/99, 9/00, 5/03, 10/04) | **Ingested**, amendments applied |
 | Sarajevo | 22/00 – prečišćeni tekst (19/97, 14/00) | **Ingested**: the official consolidated text |
 | Kanton 10 | 4/98, 13/00, 10/05 | **Ingested** (MH-1685), amendments applied; 13/00 is posted by the Cantonal Court in Livno |
-
-## FBiH cantons: laws on weapons and on public order (MH-1625)
-
-Lead of MH-1313: KZ FBiH čl. 371 against cantonal rules on handing weapons in. Searched on 2026-12-24.
-
-| Canton | Weapons | Public order | Status |
-|---|---|---|---|
-| Unsko-sanski | 15/21, 16/22 | 15/10 | **Ingested** (`canton-unsko-sanski.md`) |
-| Zeničko-dobojski | 9/13 – prečišćeni tekst, 1/14, 13/18 | 12/16 – prečišćeni tekst, 6/17, 10/21 | **Ingested** (`canton-zenicko-dobojski.md`) |
-| Tuzlanski | 3/25, 10/26 | 9/01, 11/01, 11/07, 14/11, 5/21 | **Ingested** (`canton-tuzlanski.md`) |
-| Posavski | 4/18, 11/22, 8/25 (earlier 7/09, 7/10, 9/14) | 2/16, 18/21 (earlier 5/00) | **Ingested** (`canton-posavski.md`, MH-1648) |
-| Bosansko-podrinjski | 10/17, 13/19, 11/21, 16/23 (a new law was drafted in June 2026) | 11/14 (ended 10/00, 8/08, 9/08) | **Ingested** in MH-1647 (`canton-bosansko-podrinjski.md`) |
-| Srednjobosanski | 12/14, 9/15, 10/22 | 3/10 | **Ingested** in MH-1649 (`canton-srednjobosanski.md`) |
-| Hercegovačko-neretvanski | 5/17, 5/20 | 9/09 | **Ingested** (`canton-hercegovacko-neretvanski.md`): public order MH-1649, weapons MH-1675 |
-| Zapadnohercegovački | 5/17, 16/18, 9/19, 2/21 (a new law was drafted in April 2026) | 4/09 | **Ingested** (`canton-zapadnohercegovacki--police.md`, MH-1648) |
-| Sarajevo | 18/26 (ended 1/18, 13/18, 30/19) | 18/07, 7/08, 34/20 | **Ingested** in MH-1647 (`canton-sarajevo.md`) |
-| Kanton 10 | 7/26 (ended 6/13, 8/13, 7/18, 6/21) | 6/23, 7/23 | **Ingested** (`canton-10.md`; public order in MH-1649, weapons in MH-1677) |
-
-The gazette numbers of the rows not ingested come from the ministries' pages and from citations: each is to be checked in the issue itself.
-
-## FBiH cantons: laws on public gatherings (MH-1977)
-
-Gap found in MH-1651: ZDK public order law čl. 1 announces the conditions for public gatherings, and no article lays them down. Searched on 2026-12-25.
-
-| Legal order | Law | Status |
-|---|---|---|
-| Unsko-sanski | 4/24: mirno okupljanje, javne priredbe | **Ingested** (`canton-unsko-sanski.md`) |
-| Zeničko-dobojski | 18/23: mirno okupljanje, javne priredbe | **Ingested** (`canton-zenicko-dobojski.md`) |
-| Tuzlanski | 1/12, 11/15: javno okupljanje | **Ingested** (`canton-tuzlanski.md`) |
-| Federation | No law of its own found: the act lists of Službene novine FBiH 1996 to 2026 (issues to 100/26; `gazette_toc.py`, 'okuplj', 'skupov', 'skupu') name only a rulebook on the registrars' yearly meeting (55/15) and the appointment of a group to prepare a preliminary draft of a law on public gatherings (11/17). Not conclusive for 72/12, 90/18, 59/19, 61/19, 4/22 and 5/22, whose lists show no act | Nothing to ingest |
-| Republic law taken over | Zakon o javnim skupovima, Službene novine SR BiH 41/90, Službeni list RBiH 13/93, 13/94 | Not ingested, no free official text found. ZDK 10/16 čl. 46 ended its application in that canton. **No canton is left without a law of its own** (MH-2000: a law was found and read for each of the ten), so whether it still applies in such a canton does not arise. Only HNK čl. 20 (čl. 21 before 13/08) ends earlier law on the subject without naming it. Whether anything of it remains beside the cantonal laws was not examined, since its text was not found |
-| Srednjobosanski | 10/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-srednjobosanski.md`) |
-| Zapadnohercegovački | 17/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-zapadnohercegovacki--police.md`) |
-| Posavski | 13/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-posavski.md`) |
-| Kanton 10 | 5/24: mirno okupljanje, javne priredbe | **Ingested** in MH-2000 (`canton-10--police-and-weapons.md`) |
-| Sarajevo | 32/09, 11/11: javno okupljanje | **Ingested** in MH-2000 (`canton-sarajevo--police-and-pay.md`) |
-| Bosansko-podrinjski | 11/15: javno okupljanje | **Ingested** in MH-2000 (`canton-bosansko-podrinjski--police-and-pay.md`) |
-| Hercegovačko-neretvanski | 4/00, 13/08: javno okupljanje | **Ingested** in MH-2000 (`canton-hercegovacko-neretvanski.md`) |
 
 ## Archives: the Federation's decrees and the cantons' laws (MH-2107)
 

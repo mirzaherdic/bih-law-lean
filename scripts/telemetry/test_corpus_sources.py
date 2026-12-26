@@ -190,9 +190,9 @@ class CorpusSourcesSplit(unittest.TestCase):
         # a search that found no act to ingest is still recorded under its legal order (MH-186).
         cantons = set(re.findall(r"\(`(canton-[a-z0-9-]+)`\)", self.files["SOURCES.md"]))
         for name in self.files:
-            if name.startswith("sources/") and name not in ("sources/several.md", INDEX):
+            if name.startswith("sources/") and name != INDEX:
                 stem = Path(name).stem.split("--")[0]   # a part is named after its file: `fbih--finance`
-                self.assertTrue((CORPUS / stem).is_dir() or stem in cantons, name)
+                self.assertTrue((CORPUS / stem).is_dir() or stem in cantons or stem == "several", name)
 
     def test_references_name_existing_files_and_no_moved_section_is_cited_in_sources_md(self):
         tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()

@@ -325,6 +325,16 @@ Acts: `rs/zakon-o-doprinosima`
   - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
   - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
 
+## Zakon o zaštiti od klevete and Zakon o javnom okupljanju (MH-2332)
+
+Acts: `rs/zakon-o-zastiti-od-klevete` (37/01), `rs/zakon-o-javnom-okupljanju` (118/08)
+
+- **Norms**: 44 and 153, in `scripts/corpus/assembly_defamation_norms.txt`. The defamation law's items are Cyrillic: on the paragraph, `(item a)`, `(item b)`, `(item v)`, `(item g)`. The assembly law's items đ) and ž) likewise.
+- **Assembly law čl. 12 breaks off** after item đ) in the adopted text, and its 'na udaljenosti najmanje 50 metara' is read as nearer than 50 m. Čl. 29 applies čl. 13 to 22 to public events: read them with every norm on those articles.
+- **Leads, read but not searched or decided**: assembly law čl. 13 st. 2 (ban at the latest 24 hours before) next to čl. 14 st. 4 (24 hours for the appeal); čl. 30 st. 1 (no report) next to st. 6, which applies the rules on public events to
+  gatherings for gain although st. 1 excludes those; čl. 31 st. 1 and 32 against the limits of fines in the misdemeanour law; čl. 21 (may stop an unreported assembly) next to čl. 13 (must ban it).
+  Defamation law čl. 5 (civil liability) next to the offences against honour in the criminal code of RS (MH-2314).
+
 ## Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318)
 
 Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republike-srpske`
