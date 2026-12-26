@@ -134508,9 +134508,13 @@
         "quote": "upražnjeno mjesto oglašava se putem javnog konkursa"
       }
     ],
-    "explanation": "Found in MH-1525. Addressee: the responsible person in the institution that seeks the new advertisement. Witness: an advertisement published on 1 March 2025 is annulled on 1 June 2025; on 1 April 2026 the institution asks for the post to be advertised again. The ban of čl. 21a ended on 1 March 2026 and čl. 19 st. 3 sends a vacant post to a public competition, but čl. 63a st. 9 a) fines the attempt until 1 June 2026. The clash exists for every advertisement annulled later than the day it was published, in the time between the two anniversaries. Dates: both provisions were inserted by 43/09, so neither is later. Priority: one act, the same post and the same act, no clause. Doubts: (1) čl. 21a contains only a ban; that the post may be advertised after it is read from its end and from čl. 19 st. 3, and a reader who sees two bans can honour both by waiting for the longer one; (2) a penal provision may be read as sanctioning only what the substantive one forbids, so that 'poništenja' is a slip; (3) it cites čl. 28 st. 8 (the oath), a wrong reference left as printed. The Agency advertises (čl. 21 st. 1), the fine is for the institution's responsible person who tries to have it advertised. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+    "explanation": "Found in MH-1525. Addressee: the responsible person in the institution that seeks the new advertisement. Witness: an advertisement published on 1 March 2025 is annulled on 1 June 2025; on 1 April 2026 the institution asks for the post to be advertised again. The ban of čl. 21a ended on 1 March 2026 and čl. 19 st. 3 sends a vacant post to a public competition, but čl. 63a st. 9 a) fines the attempt until 1 June 2026. The clash exists for every advertisement annulled later than the day it was published, in the time between the two anniversaries. Dates: both provisions were inserted by 43/09, so neither is later. Priority: one act, the same post and the same act, no clause. Doubts: (1) čl. 21a contains only a ban; that the post may be advertised after it is read from its end and from čl. 19 st. 3, and a reader who sees two bans can honour both by waiting for the longer one; (2) a penal provision may be read as sanctioning only what the substantive one forbids, so that 'poništenja' is a slip; (3) it cites čl. 28 st. 8 (the oath), a wrong reference left as printed. The Agency advertises (čl. 21 st. 1), the fine is for the institution's responsible person who tries to have it advertised. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Proved in MH-1857 (theorem conflict: GenuineConflict, unsettled_within_act_of_incomparable; no open term). The question of doubt (1) is answered so: the end of a ban grants nothing by itself (BIH-0628), but čl. 19 st. 3 is a rule of its own that sends every vacant post no transfer can fill to a public competition; čl. 21a takes the post out of it for one year from the publication (written as its exception), and after that year čl. 19 st. 3 governs again. The permission is therefore čl. 19 st. 3, not the silence of čl. 21a. Doubt (2): the offence is read by its words, 'od dana poništenja', as in BIH-0627; read by reference to čl. 21a nothing collides (no_collision_by_reference). A third reading, čl. 63a as a second limit on čl. 19 st. 3 beside čl. 21a, also leaves no collision (no_collision_if_second_limit), but then the year of čl. 21a decides nothing, since an advertisement is annulled only after it was published (second_limit_empties_21a). The finding rests on not taking these two readings; this is an inference, no clause says it.",
     "found_in": "MH-1525",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2482",
+      "theorem": "BihLaw.Findings.Bih2482.conflict"
+    }
   },
   {
     "id": "BIH-2483",
@@ -134557,9 +134561,21 @@
         "quote": "Državni službenik razriješen dužnosti u skladu sa stavom 1. tač. h), l), m) i n) ne može biti primljen u državnu službu tri godine od dana razrješenja."
       }
     ],
-    "explanation": "Found in MH-1525. Addressee: the body that made the appointment. Duty is taken by the oath (čl. 28 st. 8), so an appointed servant who refuses it without justification has not taken duty. Witness: a servant appointed from 1 March refuses the oath that day for no reason. Čl. 28 st. 9 has the body annul the appointment, which removes it, and bars the person from competitions for two years from the final act; čl. 50 st. 1 h) has the employment end by dismissal, which presupposes an appointment that stands, and st. 2 bars admission for three years from the dismissal (čl. 22 st. 1 f) likewise counts three years for a refused oath). One case cannot be closed both by annulling the appointment and by dismissing from it. Dates: čl. 50 st. 1 h) is from 19/02; čl. 28 st. 9 and čl. 50 st. 2 were inserted by 43/09. Priority: one act, so the later wording does not decide. The scopes cross: st. 9 also covers a servant who does not appear, h) also a justified refusal and a refusal to sign. Doubts: (1) h) may be read as the special rule for refusing the oath, st. 9 as the rule for not appearing; (2) h) may be read as applying to a servant already in service who refuses an oath later; (3) the two bans differ in kind (competitions, admission) and may run together, so the clash rests on the two acts to be issued. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+    "explanation": "Found in MH-1525. Addressee: the body that made the appointment. Duty is taken by the oath (čl. 28 st. 8), so an appointed servant who refuses it without justification has not taken duty. Witness: a servant appointed from 1 March refuses the oath that day for no reason. Čl. 28 st. 9 has the body annul the appointment, which removes it, and bars the person from competitions for two years from the final act; čl. 50 st. 1 h) has the employment end by dismissal, which presupposes an appointment that stands, and st. 2 bars admission for three years from the dismissal (čl. 22 st. 1 f) likewise counts three years for a refused oath). One case cannot be closed both by annulling the appointment and by dismissing from it. Dates: čl. 50 st. 1 h) is from 19/02; čl. 28 st. 9 and čl. 50 st. 2 were inserted by 43/09. Priority: one act, so the later wording does not decide. The scopes cross: st. 9 also covers a servant who does not appear, h) also a justified refusal and a refusal to sign. Doubts: (1) h) may be read as the special rule for refusing the oath, st. 9 as the rule for not appearing; (2) h) may be read as applying to a servant already in service who refuses an oath later; (3) the two bans differ in kind (competitions, admission) and may run together, so the clash rests on the two acts to be issued. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Proved in MH-1857 (theorem conflict: GenuineConflict, unsettled_within_act_of_incomparable), if the body finds the refusal, and staying away without a word, unjustified. Both acts fall to one body: the Agency or the body competent for the appointment appoints (čl. 28 st. 1, 2) and dismisses (čl. 51 st. 1, 2). The clash is in the acts: a dismissal needs an appointment that stands. If a dismissal could stand beside the annulment nothing would collide (compatible_if_side_by_side). Doubt (1), h) as the special rule: the conditions cross, since st. 9 covers a servant who does not come and h) a justified refusal and a refusal to sign after the oath. H) would be the special rule only if every refusal of the oath is unjustified and the refusal to sign is left aside (settled_if_refusal_never_justified); h) lacks the word 'neopravdano' that st. 9 has. This is the weakest point of the finding. Doubt (2): h) does not say that it concerns servants who took duty earlier, and čl. 28 st. 8 asks for the oath only when duty is taken.",
     "found_in": "MH-1525",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2483",
+      "theorem": "BihLaw.Findings.Bih2483.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neopravdano",
+        "article": "čl. 28 st. 9",
+        "decided_by": "the body that made the appointment (the Agency or the institution), then the Appeals Board and the court",
+        "why": "the law does not say which reasons justify not taking duty"
+      }
+    ]
   },
   {
     "id": "BIH-2484",
@@ -134682,7 +134698,7 @@
     "title": "Disciplinary procedure against a civil servant of an institution of BiH suspended from duty because of that procedure alone: stayed until a final court judgment, though no court case exists (state Zakon o državnoj službi čl. 58 st. 5 tač. b) vs to be carried out and ended with a measure (čl. 55 st. 3 tač. b; čl. 58 st. 5 tač. a)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -134722,9 +134738,14 @@
         "quote": "državni službenik koji je suspendiran prima puni iznos plaće do okončanja krivičnog, odnosno disciplinskog postupka"
       }
     ],
-    "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened for unjustified absences, with no crime in question; the institution suspends the servant because witnesses may be influenced (čl. 58 st. 3 b)). Čl. 58 st. 5 b) stays the disciplinary procedure 'u slučaju preventivne suspenzije' until the final judgment of the competent court; no court case exists, so the stay has no end. Čl. 55 st. 3 b) has the institution carry the procedure out and impose the measure or forward the case, and čl. 58 st. 5 a) counts on the disciplinary procedure ending while the servant is suspended. Dates: item b) was written when the law knew preventive suspension only with criminal proceedings (19/02, čl. 58 rewritten by 48/05 čl. 21); 43/09 čl. 27 added st. 3 and the words 'odnosno disciplinskog' in item a), and left item b). Scope amendment. Priority: one act; b) is limited to suspended servants, so it could be the special rule. Doubts: (1) on that reading the procedure never ends and the full pay runs on, which defeats st. 3 and a); (2) b) may be read as concerning only the suspension with criminal proceedings of st. 1 and 2, as čl. 57 st. 1 does, and then there is no conflict; nothing in its words says so. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+    "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened for unjustified absences, with no crime in question; the institution suspends the servant because witnesses may be influenced (čl. 58 st. 3 b)). Čl. 58 st. 5 b) stays the disciplinary procedure 'u slučaju preventivne suspenzije' until the final judgment of the competent court; no court case exists, so the stay has no end. Čl. 55 st. 3 b) has the institution carry the procedure out and impose the measure or forward the case, and čl. 58 st. 5 a) counts on the disciplinary procedure ending while the servant is suspended. Dates: item b) was written when the law knew preventive suspension only with criminal proceedings (19/02, čl. 58 rewritten by 48/05 čl. 21); 43/09 čl. 27 added st. 3 and the words 'odnosno disciplinskog' in item a), and left item b). Scope amendment. Priority: one act; b) is limited to suspended servants, so it could be the special rule. Doubts: (1) on that reading the procedure never ends and the full pay runs on, which defeats st. 3 and a); (2) b) may be read as concerning only the suspension with criminal proceedings of st. 1 and 2, as čl. 57 st. 1 does, and then there is no conflict; nothing in its words says so. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Certify session (MH-1857): rejected.",
     "found_in": "MH-1525",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2486",
+      "theorem": "BihLaw.Findings.Bih2486.not_genuine"
+    },
+    "rejected_reason": "Settled, proved in Lean (MH-1857): BihLaw.Findings.Bih2486.not_genuine (and settled). Čl. 58 st. 5 b) can be read in two ways and neither leaves a genuine conflict. By its words it governs disciplinary procedures against every suspended servant; čl. 55 st. 3 b) governs every disciplinary procedure, so b) is strictly narrower in the same act and is the special rule. Read only for a suspension because of a criminal matter (st. 1 and 2), for which st. 3 a) and st. 5 a) speak because they count on the disciplinary procedure running and ending during the suspension, it says nothing about the servant suspended under st. 3, and čl. 55 st. 3 b) applies alone (no_collision_if_criminal_only). St. 5 a) orders full pay until the procedure ends, not that it end; pay and stay can both be kept (pay_compatible). What remains is a drafting fault: 43/09 added the disciplinary suspension and did not adjust b), which by its words stays such a procedure without an end."
   },
   {
     "id": "BIH-2487",
@@ -134771,7 +134792,7 @@
     "title": "Civil servant of an institution of BiH dismissed because criminal proceedings are pending and then acquitted: returns to the former post (state Zakon o državnoj službi čl. 57 st. 2 tač. a) vs may not be admitted to the civil service for three years from the dismissal (čl. 50 st. 1 tač. n, st. 2; čl. 22 st. 1 tač. g)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -134811,9 +134832,14 @@
         "quote": "da se protiv nje ne vodi krivični postupak"
       }
     ],
-    "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened against a servant and a criminal procedure on the same facts begins on 1 March 2025; the servant no longer meets the condition of čl. 22 st. 1 g) and is dismissed under čl. 50 st. 1 n) on 1 April 2025; on 1 April 2026 a final judgment acquits the servant. Čl. 57 st. 2 a) returns the servant to the former post; čl. 50 st. 2 bars admission to the civil service until 1 April 2028. Dates: čl. 57 from 19/02; čl. 50 st. 1 n) and st. 2 inserted by 43/09. Priority: one act, the scopes cross, no clause. Doubts: (1) 'vraća se' may be a return to a post kept during a suspension, not an admission; čl. 57 may presuppose that the servant was suspended and not dismissed; (2) čl. 58 is the special rule for pending criminal proceedings and may exclude a dismissal under n) for g), in which case the situation does not arise; it orders suspension only in listed cases; (3) čl. 57 speaks of the facts considered in disciplinary proceedings, so the case needs both proceedings. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+    "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened against a servant and a criminal procedure on the same facts begins on 1 March 2025; the servant no longer meets the condition of čl. 22 st. 1 g) and is dismissed under čl. 50 st. 1 n) on 1 April 2025; on 1 April 2026 a final judgment acquits the servant. Čl. 57 st. 2 a) returns the servant to the former post; čl. 50 st. 2 bars admission to the civil service until 1 April 2028. Dates: čl. 57 from 19/02; čl. 50 st. 1 n) and st. 2 inserted by 43/09. Priority: one act, the scopes cross, no clause. Doubts: (1) 'vraća se' may be a return to a post kept during a suspension, not an admission; čl. 57 may presuppose that the servant was suspended and not dismissed; (2) čl. 58 is the special rule for pending criminal proceedings and may exclude a dismissal under n) for g), in which case the situation does not arise; it orders suspension only in listed cases; (3) čl. 57 speaks of the facts considered in disciplinary proceedings, so the case needs both proceedings. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Certify session (MH-1857): rejected.",
     "found_in": "MH-1525",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2488",
+      "theorem": "BihLaw.Findings.Bih2488.not_genuine"
+    },
+    "rejected_reason": "No case falls under both provisions, proved in Lean (MH-1857): BihLaw.Findings.Bih2488.not_genuine (and no_collision, settled_pending). (1) Čl. 50 st. 1 n) does not cover čl. 22 st. 1 g) where čl. 57 and 58 govern: these are strictly narrower rules of the same act for a servant against whom a criminal procedure runs. They suspend the servant with full pay until its end (čl. 58 st. 5 a), an acquittal brings the servant back (čl. 57 st. 2 a), and a conviction ends the employment only with a prison sentence over six months (čl. 50 st. 1 k). If the opening of the procedure were already a ground of dismissal, they would have almost nothing left to govern. (2) Čl. 57 st. 2 a) brings back the servant whom the suspension removed: it names 'preventivnoj suspenziji u vezi s tim postupkom' and no dismissal, so it governs servants in service, and čl. 50 st. 2 those dismissed. Both steps are inferences from the act's words, not a clause. The provisions would collide only if čl. 57 st. 2 a) also brought back a dismissed servant and that return were an admission to the service (conflict_if_return_is_admission); if the return is no new admission, both can be honoured (compatible_if_return_is_no_admission)."
   },
   {
     "id": "BIH-2489",

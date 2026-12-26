@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1857 · Certify, state Zakon o državnoj službi, batch 1: BIH-2482 (new advertisement after an annulled one) and BIH-2483 (refused oath) proved once; BIH-2486 (stay of the disciplinary procedure) and BIH-2488 (return after acquittal) rejected with theorems
 - 2026-12-26 · MH-1858 · State Zakon o državnoj službi, batch 2: BIH-2484, 2485, 2487 proved as impossible duties (cross-check filed); BIH-2489 rejected, the severance table can no longer meet a case at five or ten years; recheck of BIH-1308 filed
 - 2026-12-26 · MH-1850 · Indirect Taxation Authority's disciplinary rulebook, batch 1: BIH-2457 (30 vs 60 days to sue, on an open term), 2458 (30 days vs one year) and 2466 (damages withheld without consent) proved; BIH-2462, 2465 rejected with theorems; BIH-2459, 2469 left candidates (reach of the delegation)
 - 2026-12-26 · MH-1855 · Police pay bases above the 90% cap: BIH-2470, 2471, 2472 (ZDK, 2024, 2025, second half of 2026) and BIH-2473, 2474 (SBK, second halves of 2024 and 2025) proved once, on the open term of BIH-2412; BIH-2475 left to MH-2288 (at most five per issue); cross-check MH-2287

@@ -68,3 +68,9 @@ Certify: MH-1857 (BIH-2482, 2483, 2486, 2488), MH-1858 (BIH-2484, 2485, 2487, 24
   written contract) and the Pravilnik (none). No pair of one term.
 - **Joint compliance:** the only composition rule is the selection commission (čl. 24 st. 2). It can be composed wherever the institution has two civil servants; where it has not, BIH-2484.
 - **Gap, dead rule:** every article read against its own domain; nothing beyond the leads above.
+
+## Settled in MH-1857
+
+- BIH-2482 and BIH-2483 proved once. The readings are in the findings and modules (not to be opened before a cross-check's own module is committed).
+- BIH-2486 rejected: čl. 58 st. 5 b) is the special rule against čl. 55 st. 3 b) by its words, and on the other reading (only a suspension because of a criminal matter) nothing collides.
+- BIH-2488 rejected: čl. 57 and 58 displace čl. 50 st. 1 n) for a pending criminal procedure, and čl. 57 st. 2 a) brings back a suspended servant, not a dismissed one.

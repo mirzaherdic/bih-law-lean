@@ -3,7 +3,7 @@
   "title": "Civil servant of an institution of BiH dismissed because criminal proceedings are pending and then acquitted: returns to the former post (state Zakon o državnoj službi čl. 57 st. 2 tač. a) vs may not be admitted to the civil service for three years from the dismissal (čl. 50 st. 1 tač. n, st. 2; čl. 22 st. 1 tač. g)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "da se protiv nje ne vodi krivični postupak"
     }
   ],
-  "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened against a servant and a criminal procedure on the same facts begins on 1 March 2025; the servant no longer meets the condition of čl. 22 st. 1 g) and is dismissed under čl. 50 st. 1 n) on 1 April 2025; on 1 April 2026 a final judgment acquits the servant. Čl. 57 st. 2 a) returns the servant to the former post; čl. 50 st. 2 bars admission to the civil service until 1 April 2028. Dates: čl. 57 from 19/02; čl. 50 st. 1 n) and st. 2 inserted by 43/09. Priority: one act, the scopes cross, no clause. Doubts: (1) 'vraća se' may be a return to a post kept during a suspension, not an admission; čl. 57 may presuppose that the servant was suspended and not dismissed; (2) čl. 58 is the special rule for pending criminal proceedings and may exclude a dismissal under n) for g), in which case the situation does not arise; it orders suspension only in listed cases; (3) čl. 57 speaks of the facts considered in disciplinary proceedings, so the case needs both proceedings. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+  "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened against a servant and a criminal procedure on the same facts begins on 1 March 2025; the servant no longer meets the condition of čl. 22 st. 1 g) and is dismissed under čl. 50 st. 1 n) on 1 April 2025; on 1 April 2026 a final judgment acquits the servant. Čl. 57 st. 2 a) returns the servant to the former post; čl. 50 st. 2 bars admission to the civil service until 1 April 2028. Dates: čl. 57 from 19/02; čl. 50 st. 1 n) and st. 2 inserted by 43/09. Priority: one act, the scopes cross, no clause. Doubts: (1) 'vraća se' may be a return to a post kept during a suspension, not an admission; čl. 57 may presuppose that the servant was suspended and not dismissed; (2) čl. 58 is the special rule for pending criminal proceedings and may exclude a dismissal under n) for g), in which case the situation does not arise; it orders suspension only in listed cases; (3) čl. 57 speaks of the facts considered in disciplinary proceedings, so the case needs both proceedings. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Certify session (MH-1857): rejected.",
   "found_in": "MH-1525",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2488",
+    "theorem": "BihLaw.Findings.Bih2488.not_genuine"
+  },
+  "rejected_reason": "No case falls under both provisions, proved in Lean (MH-1857): BihLaw.Findings.Bih2488.not_genuine (and no_collision, settled_pending). (1) Čl. 50 st. 1 n) does not cover čl. 22 st. 1 g) where čl. 57 and 58 govern: these are strictly narrower rules of the same act for a servant against whom a criminal procedure runs. They suspend the servant with full pay until its end (čl. 58 st. 5 a), an acquittal brings the servant back (čl. 57 st. 2 a), and a conviction ends the employment only with a prison sentence over six months (čl. 50 st. 1 k). If the opening of the procedure were already a ground of dismissal, they would have almost nothing left to govern. (2) Čl. 57 st. 2 a) brings back the servant whom the suspension removed: it names 'preventivnoj suspenziji u vezi s tim postupkom' and no dismissal, so it governs servants in service, and čl. 50 st. 2 those dismissed. Both steps are inferences from the act's words, not a clause. The provisions would collide only if čl. 57 st. 2 a) also brought back a dismissed servant and that return were an admission to the service (conflict_if_return_is_admission); if the return is no new admission, both can be honoured (compatible_if_return_is_no_admission)."
 }

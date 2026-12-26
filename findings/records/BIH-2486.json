@@ -3,7 +3,7 @@
   "title": "Disciplinary procedure against a civil servant of an institution of BiH suspended from duty because of that procedure alone: stayed until a final court judgment, though no court case exists (state Zakon o državnoj službi čl. 58 st. 5 tač. b) vs to be carried out and ended with a measure (čl. 55 st. 3 tač. b; čl. 58 st. 5 tač. a)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "državni službenik koji je suspendiran prima puni iznos plaće do okončanja krivičnog, odnosno disciplinskog postupka"
     }
   ],
-  "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened for unjustified absences, with no crime in question; the institution suspends the servant because witnesses may be influenced (čl. 58 st. 3 b)). Čl. 58 st. 5 b) stays the disciplinary procedure 'u slučaju preventivne suspenzije' until the final judgment of the competent court; no court case exists, so the stay has no end. Čl. 55 st. 3 b) has the institution carry the procedure out and impose the measure or forward the case, and čl. 58 st. 5 a) counts on the disciplinary procedure ending while the servant is suspended. Dates: item b) was written when the law knew preventive suspension only with criminal proceedings (19/02, čl. 58 rewritten by 48/05 čl. 21); 43/09 čl. 27 added st. 3 and the words 'odnosno disciplinskog' in item a), and left item b). Scope amendment. Priority: one act; b) is limited to suspended servants, so it could be the special rule. Doubts: (1) on that reading the procedure never ends and the full pay runs on, which defeats st. 3 and a); (2) b) may be read as concerning only the suspension with criminal proceedings of st. 1 and 2, as čl. 57 st. 1 does, and then there is no conflict; nothing in its words says so. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
+  "explanation": "Found in MH-1525. Addressee: the institution. Witness: disciplinary proceedings are opened for unjustified absences, with no crime in question; the institution suspends the servant because witnesses may be influenced (čl. 58 st. 3 b)). Čl. 58 st. 5 b) stays the disciplinary procedure 'u slučaju preventivne suspenzije' until the final judgment of the competent court; no court case exists, so the stay has no end. Čl. 55 st. 3 b) has the institution carry the procedure out and impose the measure or forward the case, and čl. 58 st. 5 a) counts on the disciplinary procedure ending while the servant is suspended. Dates: item b) was written when the law knew preventive suspension only with criminal proceedings (19/02, čl. 58 rewritten by 48/05 čl. 21); 43/09 čl. 27 added st. 3 and the words 'odnosno disciplinskog' in item a), and left item b). Scope amendment. Priority: one act; b) is limited to suspended servants, so it could be the special rule. Doubts: (1) on that reading the procedure never ends and the full pay runs on, which defeats st. 3 and a); (2) b) may be read as concerning only the suspension with criminal proceedings of st. 1 and 2, as čl. 57 st. 1 does, and then there is no conflict; nothing in its words says so. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project. Certify session (MH-1857): rejected.",
   "found_in": "MH-1525",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2486",
+    "theorem": "BihLaw.Findings.Bih2486.not_genuine"
+  },
+  "rejected_reason": "Settled, proved in Lean (MH-1857): BihLaw.Findings.Bih2486.not_genuine (and settled). Čl. 58 st. 5 b) can be read in two ways and neither leaves a genuine conflict. By its words it governs disciplinary procedures against every suspended servant; čl. 55 st. 3 b) governs every disciplinary procedure, so b) is strictly narrower in the same act and is the special rule. Read only for a suspension because of a criminal matter (st. 1 and 2), for which st. 3 a) and st. 5 a) speak because they count on the disciplinary procedure running and ending during the suspension, it says nothing about the servant suspended under st. 3, and čl. 55 st. 3 b) applies alone (no_collision_if_criminal_only). St. 5 a) orders full pay until the procedure ends, not that it end; pay and stay can both be kept (pay_compatible). What remains is a drafting fault: 43/09 added the disciplinary suspension and did not adjust b), which by its words stays such a procedure without an end."
 }
