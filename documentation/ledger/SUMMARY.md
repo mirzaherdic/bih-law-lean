@@ -13,14 +13,14 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 20 | 32 | 186 | 293 | 0 | 0 | 0 | 395 | 531 |
-| finite_case | 15 | 32 | 230 | 223 | 10 | 99 | 294 | 23 | 500 |
-| threshold_grid | 28 | 32 | 245 | 225 | 42 | 150 | 197 | 7 | 530 |
+| finite_case | 15 | 32 | 230 | 223 | 11 | 99 | 294 | 22 | 500 |
+| threshold_grid | 28 | 32 | 245 | 225 | 42 | 151 | 196 | 7 | 530 |
 | dead_rule | 21 | 32 | 122 | 294 | 0 | 0 | 11 | 446 | 469 |
 | impossible_duty | 21 | 32 | 122 | 303 | 0 | 0 | 12 | 436 | 478 |
 | definition_defect | 17 | 0 | 153 | 74 | 0 | 0 | 124 | 558 | 244 |
 | gap | 21 | 32 | 125 | 394 | 0 | 0 | 12 | 342 | 572 |
 | temporal_scope | 20 | 32 | 120 | 433 | 3 | 0 | 35 | 283 | 605 |
-| joint_compliance | 13 | 32 | 246 | 125 | 0 | 40 | 469 | 1 | 416 |
+| joint_compliance | 13 | 32 | 246 | 125 | 0 | 35 | 474 | 1 | 416 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,13 +30,13 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | administrative-procedure | 9 | 0 | 28 | 27 | 0 | 4 | 12 | 10 | 64 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 64 | 13 | 0 | 1 | 2 | 3 | 7 | 77 |
-| constitutions | 29 | 0 | 69 | 20 | 0 | 26 | 25 | 91 | 118 |
+| constitutions | 29 | 0 | 69 | 20 | 0 | 22 | 29 | 91 | 118 |
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 75 | 79 | 0 | 8 | 26 | 40 | 186 |
-| other | 67 | 160 | 1103 | 895 | 17 | 182 | 929 | 1497 | 2225 |
+| other | 67 | 160 | 1103 | 895 | 18 | 182 | 929 | 1496 | 2225 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
@@ -58,9 +58,9 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-unsko-sanski | 0 | 0 | 30 | 161 | 2 | 14 | 55 | 48 | 191 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 99 | 2 | 33 | 106 | 157 | 152 |
 | canton-zenicko-dobojski | 3 | 0 | 45 | 41 | 7 | 16 | 42 | 106 | 89 |
-| fbih | 67 | 72 | 498 | 544 | 11 | 88 | 384 | 656 | 1181 |
+| fbih | 67 | 72 | 498 | 544 | 12 | 89 | 383 | 655 | 1181 |
 | rs | 9 | 40 | 522 | 479 | 0 | 46 | 125 | 139 | 1050 |
-| state | 47 | 56 | 313 | 533 | 2 | 95 | 429 | 665 | 949 |
+| state | 47 | 56 | 313 | 533 | 2 | 90 | 434 | 665 | 949 |
 
 ## Acts with recorded analysis
 
@@ -531,7 +531,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/zakon-o-stvarnim-pravima` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `fbih/zakon-o-udruzenjima-i-fondacijama` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `fbih/zakon-o-udruzenjima-i-fondacijama` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-ugostiteljskoj-djelatnosti` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-upravljanju-otpadom` | searched | partial | partial | searched | searched | searched | searched | searched | partial | pending |
@@ -661,8 +661,8 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/konvencija-mor-broj-183-o-zastiti-materinstva` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
-| `state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | stale | searched | searched | searched | searched | searched | unsupported | not_applicable |
-| `state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima` | searched | unsupported | stale | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -764,11 +764,11 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | unsupported |
-| `state/protokol-broj-12-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/protokol-broj-12-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/protokol-broj-16-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
-| `state/protokol-broj-4-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/protokol-broj-4-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
-| `state/protokol-broj-7-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `state/protokol-broj-7-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/protokol-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | partial | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/sporazum-o-dvojnom-drzavljanstvu-izmedju-kraljevine-svedske-i-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -1073,6 +1073,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-2078.json (MH-2078)`
 - `documentation/screening/mh-2083.json (MH-2083)`
 - `documentation/screening/mh-2084.json (MH-2084)`
+- `documentation/screening/mh-2085.json (MH-2085)`
 - `documentation/screening/mh-2089.json (MH-2089)`
 - `documentation/screening/mh-209.json (MH-209)`
 - `documentation/screening/mh-2091.json (MH-2091)`
@@ -1200,4 +1201,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2697.
+Findings named by `searched` entries (new or related): 2710.

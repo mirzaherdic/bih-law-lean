@@ -16,4 +16,4 @@ Part of `corpus/notes/state.md`, which names the other parts.
   which BIH-2989 rests on, are kept as MH-2059 wrote them). Conventions: `corpus/conventions/human-rights.md`. The preambles, and the ratification decisions of Protocols 12 and 16, have no norms (no id form).
 - **Wording to compare with the authentic text before a finding rests on it**: Covenant čl. 9 st. 2 (charge 'pismenim putem'), čl. 9 st. 5 (no 'unlawful' before arrest), čl. 2 st. 3 ('žalba' for remedy); Convention čl. 2 st. 1
   (still prints the death penalty, which Protocols 6 and 13 abolish), čl. 13 ('pravni lijek' without 'djelotvorni', which only the heading has), čl. 28 st. 3, čl. 47 st. 2 and 3. The norm's `action` says so.
-- The candidate search follows in MH-2084 (within themselves, criminal and misdemeanour procedure) and MH-2085 (foreigners, associations, defamation, gatherings).
+- The candidate search follows in MH-2084 (within themselves, criminal and misdemeanour procedure). Against the laws on foreigners, associations, defamation and gatherings it was done in MH-2085 (BIH-3371 to BIH-3385 without 3379 and 3384).

@@ -175748,5 +175748,957 @@
     "explanation": "Who: an accused person who acted while insane (neuračunljivost). Witness: the act was done in a passing mental disorder, which čl. 36 st. 1 of the Krivični zakon FBiH counts as insanity too ('privremene duševne poremećenosti'); by the end of the trial the person is well. Čl. 410 st. 3 tells the court to order compulsory placement for six months; the only condition it states is the state of mind at the time of the act. The Convention allows detention of 'mentalno oboljele osobe'. A person who is well is not one, and after a finding of insanity there is no conviction on which point a could rest (Court's Guide on Article 5, 28 February 2025, § 66, citing Luberti v. Italy). So the court must order the placement and may not. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2); that decides which rule a court applies, but the law still commands the opposite (docs/method/conflicts.md). The treaty text in the corpus is an unofficial translation; the cited words were compared with the Court's English text. The disorder must be shown at the date of the measure that takes the liberty away (Guide, § 126) and must persist (Winterwerp v. the Netherlands, 24 October 1979, § 39, as quoted in Tokić and Others v. Bosnia and Herzegovina, 12455/04 and others, 8 July 2008, § 64). Doubts to decide before a proof. (1) St. 1 lets the prosecutor propose the placement only when 'postoje zakonom određeni uvjeti' for compulsory placement of a person with serious mental disturbances; that law is not in the corpus. A court may carry those conditions into st. 3 and ask for them again at judgment. St. 3 does not say so, and the proposal is made with the indictment, before the change. (2) The prosecutor may withdraw only when the evidence points to sanity at the time of the act (st. 5), not when the person has recovered; whether they may still drop the proposal is open. (3) An appeal is allowed (15 days), and a later court decides on further placement (st. 4); neither removes the duty at the time of judgment. (4) Where the illness lasts, both rules are met. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
     "found_in": "MH-2084",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3371",
+    "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the right of every person to associate with others (Covenant on Civil and Political Rights čl. 22 st. 1, 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 11 st. 1",
+        "quote": "(1) Strancima je zabranjeno osnivanje političkih stranaka.",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 1",
+        "quote": "1. Svako lice ima pravo da se slobodno udruži sa drugim licima, uključujući i pravo na osnivanje sindikata i učlanjenje u iste radi zaštite svojih interesa.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 2",
+        "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by peaceful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for one of the listed aims. The Convention pair is not claimed: its čl. 16 lets states limit the political activity of foreigners notwithstanding čl. 10, 11 and 14; the Covenant has no such clause. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The Covenant's čl. 25 gives the conduct of public affairs, voting and election to 'svaki građanin' only; a party serves these ends, so čl. 22 may be read with it. (3) Founding is forbidden, membership is not mentioned; the pair is about founders only. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3372",
+    "title": "Foreigner in BiH without a passport who has an unpaid fine or debt for damage: no travel document until it is paid (state Zakon o strancima čl. 44 st. 1 tač. b) vs the freedom of everyone to leave any country (Covenant čl. 12 st. 2, 3; Protocol 4 to the European Convention čl. 2 st. 2, 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 44 st. 1",
+        "quote": "(1) Putna isprava za stranca neće se izdati strancu:",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 44 st. 1 tač. b",
+        "quote": "b) koji je osuđen na kaznu zatvora ili novčanu kaznu ili mu je izrečena mjera oduzimanja imovinske koristi ili je dužan nadoknaditi štetu, dok kaznu ne izdrži, odnosno dok novčanu kaznu ne plati, ili dok ne vrati imovinsku korist, odnosno dok ne nadoknadi štetu; ili",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 44 st. 4",
+        "quote": "(4) Izuzetno od stava (1) tačka b) ovog člana, putni list za strance može se izdati strancu koji je u postupku prisilnog udaljenja iz BiH radi povratka u državu porijekla ili državu uobičajenog boravka ili treću državu koja ga prihvata.",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 12 st. 2",
+        "quote": "2. Svako lice ima pravo da napusti bilo koju zemlju, uključujući i svoju.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 12 st. 3",
+        "quote": "3. Naprijed navedena prava mogu biti ograničena samo ako su ova ograničenja zakonom predviđena, ako su ona potrebna radi zaštite nacionalne sigurnosti, javnog reda, javnog zdravlja ili morala ili prava i slobode drugih lica, i ako su u skladu sa ostalim pravima koja priznaje ovaj pakt.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 4 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda, kojim se osiguravaju određena prava i slobode koje nisu uključene u Konvenciju i Prvi protokol uz nju",
+        "article": "čl. 2 st. 2",
+        "quote": "2. Svako je slobodan da napusti bilo koju zemlju, uključujući i vlastitu.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol broj 4 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda, kojim se osiguravaju određena prava i slobode koje nisu uključene u Konvenciju i Prvi protokol uz nju",
+        "article": "čl. 2 st. 3",
+        "quote": "3. Nikakva ograničenja ne mogu se postaviti u odnosu na ostvarivanje ovih prava osim onih koja su u skladu sa zakonom i koja su nužna u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, radi očuvanja javnog poretka, za sprječavanje kriminala, za zaštitu morala ili radi zaštite prava i sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a stateless person residing in BiH, whose only possible travel document is the one of čl. 41 and 42, who owes a small fine or damages and wants to make a short journey abroad, with no danger of flight. Čl. 44 st. 1 says the document 'neće se izdati' until the fine or the damage is paid; an issued one is taken away (st. 2). No size of the debt, means of the debtor or purpose of the journey is weighed. The only exception is the travel sheet for a person being removed by force (st. 4); under tač. a, for pending proceedings, the body may consent (see BIH-1890), under tač. b nobody can. Both treaties let everyone leave and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; securing a debt or a sentence can be such an aim, so the case is one where the ban serves none. For a prison sentence not yet served the ban is much easier to defend; the pair is about fines and damages. (2) Čl. 42 st. 1 issues the documents of stateless persons under the conditions of international conventions, which may displace čl. 44; no such convention was read. (3) A refused paper is no order to stay, but without one the border cannot be crossed. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3373",
+    "title": "Same-sex partner of a BiH citizen who asks for residence to join the partner: outside the close family, because marriage and extramarital union are of one man and one woman (state Zakon o strancima čl. 50 st. 4 tač. a, čl. 6 tač. l, m) vs family life without discrimination (European Convention čl. 14 with čl. 8; Covenant čl. 26)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 50 st. 4 tač. a",
+        "quote": "a) bračni odnosno vanbračni partner državljanina BiH, ili stranca s odobrenim boravkom u BiH, ili stranca s priznatim izbjegličkim statusom, pod uslovom da je brak, odnosno vanbračna zajednica pravovaljana u BiH, u skladu s članom 6. (Definicije) tač. l) i m) ovog zakona;",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 6 tač. l",
+        "quote": "l) brak je zakonom uređena zajednica života jednog muškarca i jedne žene;",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 6 tač. m",
+        "quote": "m) vanbračna zajednica je zajednica života jednog muškarca i jedne žene koji nisu u braku ili vanbračnoj zajednici s trećim licem, a koja traje najmanje tri godine, ili kraće ako je u njoj rođeno zajedničko dijete;",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 50 st. 1",
+        "quote": "(1) Privremeni boravak po osnovu spajanja porodice može se odobriti članovima uže porodice:",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 8 st. 1",
+        "quote": "1. Svako ima pravo na poštivanje svog privatnog i porodičnog života, doma i prepiske.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 26",
+        "quote": "Sva su lica jednaka pred zakonom i imaju pravo bez ikakve diskriminacije na podjednaku zaštitu zakona. U tom smislu, zakon mora da zabranjuje svaku diskriminaciju i da osigura svim licima podjednaku i uspješnu zaštitu protiv svake diskriminacije, naročito u pogledu rase, boje, spola, jezika, vjere, političkog ili drugog uvjerenja, nacionalnog ili socijalnog porijekla, imovnog stanja, rođenja ili svakog drugog stanja.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a foreigner who has lived for five years in a stable union with a BiH citizen of the same sex and meets every other condition of čl. 49 and 50. A partner of the other sex in the same position is a member of the close family and may get residence; this one is not, since both unions are defined as those of 'jednog muškarca i jedne žene', and the Service has to refuse. The treaties promise the enjoyment of family life and the protection of the law without discrimination on any ground, sex and 'drugi status' among them. Doubts to decide before a proof. (1) Neither treaty names sexual orientation; it must be read into 'spol' or 'drugi status'. (2) Neither text prints that a difference with a good reason is no discrimination, but it is generally read so; whether the reason exists is open. (3) No treaty provision gives a foreigner a right to reside; čl. 14 needs the case to fall within family life under čl. 8. (4) The law may leave another ground of residence, such as humanitarian reasons; it would not be the same position. (5) Residence 'može se odobriti': the discretion covers only persons inside the close family, so it does not help here. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3374",
+    "title": "Foreigner residing in the Federation for less than a year who wants to found an association: not among the possible founders (FBiH Zakon o udruženjima i fondacijama čl. 11 st. 1) vs the freedom of association of everyone (Covenant čl. 22; European Convention čl. 11, 14)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o udruženjima i fondacijama",
+        "article": "čl. 11 st. 1",
+        "quote": "Udruženje mogu osnovati najmanje tri fizička odnosno pravna lica koja su državljani Bosne i Hercegovine, ili stranci koji su stalno nastanjeni ili borave duže od jedne godine na teritoriji Federacije sami ili zajedno s građanima Federacije.",
+        "gazette": "Službene novine Federacije BiH 45/02",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 1",
+        "quote": "1. Svako lice ima pravo da se slobodno udruži sa drugim licima, uključujući i pravo na osnivanje sindikata i učlanjenje u iste radi zaštite svojih interesa.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 2",
+        "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: three foreigners, lawfully resident in the Federation for eleven months, who want to found a chess club. Founders are citizens of BiH, or foreigners settled permanently or residing 'duže od jedne godine'; no exception and no discretion. The treaties give the freedom to 'svako lice' and 'svako'. The Convention's čl. 16 does not help: a chess club is no political activity. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a year of residence may be defended as a sign of a lasting tie. (2) People may still meet and act together without registration; whether the freedom includes a legal person is not in the texts. (3) Citizenship and length of residence must count as 'drugi status' or 'svaka druga okolnost' for the part on discrimination. (4) The state law on associations is another way with its own conditions, not compared here. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3375",
+    "title": "Foreigner without residence in BiH who wants to join an association of the Federation: cannot be a member (FBiH Zakon o udruženjima i fondacijama čl. 16 st. 1) vs the freedom of association of everyone (Covenant čl. 22; European Convention čl. 11, 14)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o udruženjima i fondacijama",
+        "article": "čl. 16 st. 1",
+        "quote": "Član udruženja može biti državljanin Bosne i Hercegovine, strano lice koje ima stalni ili privremeni boravak u Bosni i Hercegovini, ili pravno lice koje dobrovoljno pristupi udruženju na način propisan statutom.",
+        "gazette": "Službene novine Federacije BiH 45/02",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 1",
+        "quote": "1. Svako lice ima pravo da se slobodno udruži sa drugim licima, uključujući i pravo na osnivanje sindikata i učlanjenje u iste radi zaštite svojih interesa.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 2",
+        "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a foreigner who lives across the border, or stays in BiH without a visa for a month, and wants to join a mountaineering association that would accept them. A foreign member must have permanent or temporary residence in BiH; a foreign natural person without it is left out, although a legal person is not asked for a seat. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The list of members may be read as not exclusive ('može biti'), so that the statute could admit others; then there is no ban. (3) Čl. 16 st. 3 allows honorary members, who may be foreigners, but with the rights the statute gives them. (4) The Covenant binds a state towards persons on its territory and under its jurisdiction (čl. 2 st. 1): take the visitor who is in BiH. (5) No fine is laid down for admitting such a member. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3376",
+    "title": "Association fined again for not reporting a change of data that goes on working lawfully: its work must be banned (FBiH Zakon o udruženjima i fondacijama čl. 44 st. 1 tač. 3, čl. 51 st. 1 tač. 3) vs only limits necessary in a democratic society (Covenant čl. 22 st. 2; European Convention čl. 11 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o udruženjima i fondacijama",
+        "article": "čl. 44 st. 1",
+        "quote": "Udruženju odnosno fondaciji zabranit će se rad:",
+        "gazette": "Službene novine Federacije BiH 45/02",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o udruženjima i fondacijama",
+        "article": "čl. 44 st. 1 tač. 3",
+        "quote": "3) ako nakon prekršajnog kažnjavanja u povratu (član 50.) nastavi da djeluje.",
+        "gazette": "Službene novine Federacije BiH 45/02",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o udruženjima i fondacijama",
+        "article": "čl. 51 st. 1 tač. 3",
+        "quote": "3) ako Federalnom ministarstvu odnosno kantonalnom organu ne prijavi promjene podataka koje se upisuju u registar u roku od 30 dana od dana nastupanja promjene (član 33.);",
+        "gazette": "Službene novine Federacije BiH 45/02",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 1",
+        "quote": "1. Svako lice ima pravo da se slobodno udruži sa drugim licima, uključujući i pravo na osnivanje sindikata i učlanjenje u iste radi zaštite svojih interesa.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 22 st. 2",
+        "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a charity fined twice for reporting its new address later than 30 days, which has since reported it and goes on with its lawful work. Čl. 44 says the work 'zabranit će se' if the association 'nakon prekršajnog kažnjavanja u povratu … nastavi da djeluje'; tač. 2 already covers continued work outside the statute, so tač. 3 reaches associations that merely go on. The court has no milder measure and no test of the weight of the misdemeanour. The treaties allow only limits needed for a listed aim, and none is served by dissolving this charity. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Tač. 3 cites čl. 50, which is about supervision; the misdemeanours are in čl. 51. The reference must be read as a slip, or the ground is empty. (3) 'Nastavi da djeluje' may be read as going on in the breach, which makes the rule narrower but still covers a third late report. (4) The court may read the treaties into čl. 44 when it decides on the prosecutor's motion. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3377",
+    "title": "Peaceful gathering held without notice that disturbs nobody: the police must break it up (HNK Zakon o javnom okupljanju čl. 11) vs only limits necessary in a democratic society (Covenant čl. 21; European Convention čl. 11)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 11",
+        "quote": "Policijska uprava će prekinuti javno okupljanje i zatražiti od učesnika da se raziđu ako javno okupljanje nije prijavljeno ili se održava protivno prijavi.",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 3 st. 1",
+        "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja.",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police department in Hercegovačko-neretvanski kanton and ten people who stand silently before a town hall on the day an event moved them to it, blocking nobody. Notice is due 72 hours before (čl. 3 st. 1); the law knows no spontaneous gathering. Čl. 11 says the police 'će prekinuti' every gathering that was not notified or departs from the notice; no danger is asked for. The treaties protect peaceful assembly and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) A gathering without an organiser may fall outside 'organizovana' in čl. 2 st. 1; then take one called by one person that morning. (3) Čl. 3 st. 2 frees some usual gatherings from notice; a protest in the open is not among them. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3378",
+    "title": "Peaceful assembly notified late, with no danger to anyone: the police must ban it (KS Zakon o javnom okupljanju čl. 16 st. 1 tač. c) vs only limits necessary in a democratic society (Covenant čl. 21; European Convention čl. 11)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 16 st. 1",
+        "quote": "(1) Nadležni policijski organ rješenjem će zabraniti održavanje mirnog okupljanja ako:",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 16 st. 1 tač. c",
+        "quote": "c) nije blagovremeno i uredno prijavljeno, kada je prijavljivanje obavezno,",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 10 st. 2",
+        "quote": "(2) Prijava iz stava (1) ovog člana podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja.",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police and the organiser of a small standing protest in a square who sends a complete notice four days before, without a special reason for the delay. Notice is due at least five days before (čl. 10 st. 2), 48 hours only for specially justified reasons (st. 4). The ban is laid down for every assembly that is not notified in time and duly, beside separate grounds for danger to people and order, so it applies where there is none. The treaties allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) Spontaneous assemblies are free of notice only on the places set aside for them (čl. 8 st. 2, 14). (3) An incomplete notice may be completed (čl. 11 st. 5); a late one cannot be cured. (4) The decision is due 48 hours before the assembly (čl. 16 st. 2), which leaves time for it in this case. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3380",
+    "title": "Peaceful assembly notified late, with no danger to anyone: the police must ban it (BPK Zakon o javnom okupljanju čl. 16 st. 1 tač. j) vs only limits necessary in a democratic society (Covenant čl. 21; European Convention čl. 11)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 16 st. 1",
+        "quote": "(1) Полицијска управа рјешењем ће забранити одржавање мирног окупљања ако:",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 16 st. 1",
+        "quote": "ј) мирно окупљање није благовремено и уредно пријављено.",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 12 st. 2",
+        "quote": "(2) Пријава из става (1) овог члана подноси се Полицијској управи Горажде (у даљем тексту: Полицијска управа), најкасније пет дана прије почетка одржавања мирног окупљања.",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police and the organiser of a small standing protest in a square who sends a complete notice four days before, without a special reason for the delay. Notice is due at least five days before (čl. 12 st. 2), 72 hours only for specially justified reasons (st. 3). The ban is laid down for every assembly that is not notified in time and duly, beside separate grounds for danger to people and order, so it applies where there is none. The treaties allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; a duty to give notice is as such a limit the treaties can bear. The pair is about the automatic ban, not about the notice or the fine. (2) Spontaneous assemblies are free only on the places set aside for them (čl. 8 st. 2, 9 st. 2). (3) An incomplete notice may be completed (čl. 14 st. 6); a late one cannot be cured. (4) The decision is due 48 hours before the assembly (čl. 16 st. 2), which leaves time for it in this case. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3381",
+    "title": "Peaceful assembly in a protected nature park: banned unless it promotes nature protection or marks a historic date (KS Zakon o javnom okupljanju čl. 15 tač. c, čl. 16 st. 1 tač. d) vs freedom of assembly without distinction by opinion (Covenant čl. 21 with čl. 2 st. 1; European Convention čl. 11 with čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 15 tač. c",
+        "quote": "c) u nacionalnim parkovima i zaštićenim parkovima prirode, osim mirnih okupljanja koja imaju za cilj unapređenje i popularizaciju zaštite prirode i čovjekove okoline, kao i obilježavanje značajnih historijskih datuma,",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 16 st. 1",
+        "quote": "(1) Nadležni policijski organ rješenjem će zabraniti održavanje mirnog okupljanja ako:",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 16 st. 1 tač. d",
+        "quote": "d) je prijavljeno na prostorima na kojima se, u skladu sa ovim zakonom, ne može održavati,",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 2 st. 1",
+        "quote": "1. Države članice ovog pakta obavezuju se da poštuju i garantiraju svim licima koja se nalaze na njihovoj teritoriji i koja potpadaju pod njihovu nadležnost, prava priznata ovim paktom bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, imovno stanje, rođenje ili svaku drugu okolnost.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police and twenty people who want to stand for an hour on a car park inside a protected nature park to ask for better pay for its rangers. A group of the same size, at the same place and hour, that promotes nature protection or marks an important historic date may meet; this one may not, and the notified assembly must be banned. The only difference is what the assembly says, and its effect on nature is the same. The treaties give the right without distinction by opinion and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Protection of nature is not among the aims the texts list; it may be drawn from public order, health or the rights of others. (3) Whether the aim of an assembly is an 'opinion' or 'svaka druga okolnost'. (4) The assembly may be held elsewhere; the ban concerns the place. (5) The case needs a protected nature park in the canton, which the text of the law presupposes; no list of parks was read. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3382",
+    "title": "Peaceful assembly in a protected nature park: banned unless it promotes nature protection (TK Zakon o javnom okupljanju čl. 14 tač. d, čl. 17 tač. c) vs freedom of assembly without distinction by opinion (Covenant čl. 21 with čl. 2 st. 1; European Convention čl. 11 with čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 14 tač. d",
+        "quote": "d) u zaštićenim parkovima prirode, osim mirnih okupljanja koja imaju za cilj unapređenje i popularizaciju zaštite prirode i čovjekove okoline,",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 17",
+        "quote": "Zabranit će se održavanje mirnog okupljanja, ako:",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 17 tač. c",
+        "quote": "c) ako je prijavljeno održavanje mirnog okupljanja na prostorima na kojima se, na temelju ovog zakona, ne smiju održati,",
+        "gazette": "Službene novine Tuzlanskog kantona 1/12, 11/15",
+        "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 2 st. 1",
+        "quote": "1. Države članice ovog pakta obavezuju se da poštuju i garantiraju svim licima koja se nalaze na njihovoj teritoriji i koja potpadaju pod njihovu nadležnost, prava priznata ovim paktom bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, imovno stanje, rođenje ili svaku drugu okolnost.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police and twenty people who want to stand for an hour on a car park inside a protected nature park to ask for better pay for its rangers. A group of the same size, at the same place and hour, that promotes nature protection may meet; this one may not, and the notified assembly must be banned. The only difference is what the assembly says, and its effect on nature is the same. The treaties give the right without distinction by opinion and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Protection of nature is not among the aims the texts list; it may be drawn from public order, health or the rights of others. (3) Whether the aim of an assembly is an 'opinion' or 'svaka druga okolnost'. (4) The assembly may be held elsewhere; the ban concerns the place. (5) The case needs a protected nature park in the canton, which the text of the law presupposes; no list of parks was read. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3383",
+    "title": "Peaceful assembly in a protected nature park: banned unless it promotes nature protection or marks a historic date (BPK Zakon o javnom okupljanju čl. 10 st. 1 tač. c, čl. 16 st. 1 tač. f) vs freedom of assembly without distinction by opinion (Covenant čl. 21 with čl. 2 st. 1; European Convention čl. 11 with čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 10 st. 1",
+        "quote": "ц) у националним парковима и заштићеним парковима природе, осим мирних окупљања која имају за циљ унапређење и популаризацију заштите природе и човјекове околине, као и обиљежавање значајних историјских датума,",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 16 st. 1",
+        "quote": "(1) Полицијска управа рјешењем ће забранити одржавање мирног окупљања ако:",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "article": "čl. 16 st. 1",
+        "quote": "ф) је пријављено на просторима на којима се, у складу са овим законом, не може одржавати,",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 2 st. 1",
+        "quote": "1. Države članice ovog pakta obavezuju se da poštuju i garantiraju svim licima koja se nalaze na njihovoj teritoriji i koja potpadaju pod njihovu nadležnost, prava priznata ovim paktom bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, imovno stanje, rođenje ili svaku drugu okolnost.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: the police and twenty people who want to stand for an hour on a car park inside a protected nature park to ask for better pay for its rangers. A group of the same size, at the same place and hour, that promotes nature protection or marks an important historic date may meet; this one may not, and the notified assembly must be banned. The only difference is what the assembly says, and its effect on nature is the same. The treaties give the right without distinction by opinion and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Protection of nature is not among the aims the texts list; it may be drawn from public order, health or the rights of others. (3) Whether the aim of an assembly is an 'opinion' or 'svaka druga okolnost'. (4) The assembly may be held elsewhere; the ban concerns the place. (5) The case needs a protected nature park in the canton, which the text of the law presupposes; no list of parks was read. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3385",
+    "title": "Foreigner who wants to hold or speak at a peaceful assembly in Kanton Sarajevo: only after approval by the police (KS Zakon o javnom okupljanju čl. 18 st. 1, 2) vs freedom of assembly and expression without distinction by national origin (Covenant čl. 21, 19, 2, 26; European Convention čl. 11, 14)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 18 st. 1",
+        "quote": "(1) Strane fizičke i pravne osobe mogu organizovati mirno okupljanje, odnosno istupati na javnom skupu, samo nakon podnošenja zahtjeva i izdavanja odobrenja nadležnog policijskog organa.",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 18 st. 2",
+        "quote": "(2) Zahtjev iz stava (1) ovog člana podnosi se najkasnije pet dana prije početka mirnog okupljanja, odnosno istupanja na javnom skupu.",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "article": "čl. 10 st. 1",
+        "quote": "(1) Organizator, odnosno njegov zastupnik, dužan je podnijeti prijavu za održavanje mirnog okupljanja kako je to ovim Zakonom određeno.",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 21",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja ili morala ili prava i sloboda drugih lica.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 19 st. 2",
+        "quote": "2. Svako lice ima pravo na slobodu izražavanja; ovo pravo bez obzira na granice, podrazumijeva slobodu iznalaženja, primanja i širenja informacija i ideja svih vrsta, u usmenom, pismenom, štampanom ili umjetničkom obliku, ili na bilo koji način po slobodnom izboru.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 2 st. 1",
+        "quote": "1. Države članice ovog pakta obavezuju se da poštuju i garantiraju svim licima koja se nalaze na njihovoj teritoriji i koja potpadaju pod njihovu nadležnost, prava priznata ovim paktom bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, imovno stanje, rođenje ili svaku drugu okolnost.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "article": "čl. 26",
+        "quote": "Sva su lica jednaka pred zakonom i imaju pravo bez ikakve diskriminacije na podjednaku zaštitu zakona. U tom smislu, zakon mora da zabranjuje svaku diskriminaciju i da osigura svim licima podjednaku i uspješnu zaštitu protiv svake diskriminacije, naročito u pogledu rase, boje, spola, jezika, vjere, političkog ili drugog uvjerenja, nacionalnog ili socijalnog porijekla, imovnog stanja, rođenja ili svakog drugog stanja.",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 1",
+        "quote": "1. Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 11 st. 2",
+        "quote": "2. Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "article": "čl. 14",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      }
+    ],
+    "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in Sarajevo who is asked, two days before, to say a few words at an assembly already notified by citizens. A citizen needs nothing to speak, and gives only a notice to organise (čl. 10). The foreigner may do either 'samo nakon' a request, five days before, and an approval; without them the speech is forbidden, whatever it says. For political assemblies only the Covenant is compared, since the Convention's čl. 16 lets states limit the political activity of foreigners; for others, such as one for a playground, the Convention stands too, unless that also counts as political. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) An approval is not a ban: it can be refused only on the grounds of čl. 16 (čl. 18 st. 3). The conflict is clearest for the speaker who learns of the invitation less than five days before, as čl. 18 has no shorter period for special reasons. (3) Citizenship must count as 'nacionalno porijeklo' or another status; a difference with a good reason may be no discrimination. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "found_in": "MH-2085",
+    "found_at": "2026-12-26"
   }
 ]

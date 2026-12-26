@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2085 · Treaty rights (Covenant, European Convention, Protocols 4, 7, 12) against the laws on foreigners, associations, defamation and the ten cantonal gathering laws: 13 candidates, BIH-3371 to BIH-3385 without 3379 and 3384; none against the defamation law and six gathering laws.
 - 2026-12-26 · MH-2087 · Certify, Kanton Sarajevo Constitution batch 2: BIH-3001 (new municipal revenue only after a referendum) and BIH-3005 (quotas in the City council vs proportional lists) proved once; BIH-3002 rejected (the two rules divide different money, not_genuine); BIH-3003 reviewed, stays a competence candidate. Cross-check filed: MH-2374.
 - 2026-12-26 · MH-2319 · Family codes of RS (17/23 with 27/24, 20/25, 61/25: 351 articles, 918 norms) and Brčko (23/07: 294 articles, 748 norms) ingested, every paragraph and item read; gap `family` filled; one candidate search filed
 - 2026-12-26 · MH-2024 · FBiH Zakon o parničnom postupku searched within itself and against the FBiH laws that lean on it: 3 candidates (BIH-3332 to 3334); the leads of the issue decided

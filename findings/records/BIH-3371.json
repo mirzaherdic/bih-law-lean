@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3371",
+  "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the right of every person to associate with others (Covenant on Civil and Political Rights čl. 22 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "article": "čl. 11 st. 1",
+      "quote": "(1) Strancima je zabranjeno osnivanje političkih stranaka.",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Međunarodni pakt o građanskim i političkim pravima",
+      "article": "čl. 22 st. 1",
+      "quote": "1. Svako lice ima pravo da se slobodno udruži sa drugim licima, uključujući i pravo na osnivanje sindikata i učlanjenje u iste radi zaštite svojih interesa.",
+      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Međunarodni pakt o građanskim i političkim pravima",
+      "article": "čl. 22 st. 2",
+      "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
+      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+    }
+  ],
+  "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by peaceful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for one of the listed aims. The Convention pair is not claimed: its čl. 16 lets states limit the political activity of foreigners notwithstanding čl. 10, 11 and 14; the Covenant has no such clause. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The Covenant's čl. 25 gives the conduct of public affairs, voting and election to 'svaki građanin' only; a party serves these ends, so čl. 22 may be read with it. (3) Founding is forbidden, membership is not mentioned; the pair is about founders only. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "found_in": "MH-2085",
+  "found_at": "2026-12-26"
+}
