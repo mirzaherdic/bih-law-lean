@@ -126478,6 +126478,15 @@
         "rank": "law",
         "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 8 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
         "article": "čl. 12 st. 1 tač. a",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
         "quote": "emigranti koji su se vratili u Federaciju"
@@ -126510,9 +126519,13 @@
         "quote": "emigranti koji su se vratili u Bosnu i Hercegovinu"
       }
     ],
-    "explanation": "A man left Banja Luka for Australia, lost the citizenship of BiH, and now returns to live in Sarajevo. The state law gives every emigrant who returned to BiH a right to citizenship on application, without the three years of permanent residence and without giving up his Australian citizenship; the authorities of an entity decide (čl. 31 st. 2). The Federation's law gives this right only to one who left the territory of the Federation, so the Federal Ministry must refuse him. Republika Srpska does not take him either: its law counts him an emigrant (59/14, čl. 14) but wants him to have returned to Republika Srpska (čl. 13 st. 1 tač. a). What is left is ordinary naturalisation under čl. 8, with the two conditions the state law frees him from. The same holds for his children and grandchildren (tač. b of both articles). Doubts: (1) the state law does not define an emigrant, and the entity law may be read as filling that in, but it then takes the right away from persons who are emigrants from BiH in any ordinary sense; (2) the citizenship acquired through the Federation is also that of the Federation, which may want a tie to its territory, but čl. 12 already asks for the return there; (3) for one who left before the Federation existed, 'sa teritorije Federacije' may be read by today's border. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A man left Banja Luka for Australia in 1970 to settle there, became an Australian citizen and lost his Yugoslav citizenship. He now returns to live in Sarajevo. The state law gives every emigrant who returned to BiH a right to citizenship on application, without the three years of permanent residence and without giving up his Australian citizenship; the authorities of an entity decide (čl. 31 st. 2). The Federation's law gives this right only to one who left the territory of the Federation, and whoever is not freed by čl. 12 needs the three years and the end of the earlier citizenship (čl. 8 st. 1 tač. b, f), so the Federal Ministry must refuse him. Republika Srpska does not take him either: its law counts him an emigrant (59/14, čl. 14) but wants him to have returned to Republika Srpska (čl. 13 st. 1 tač. a), and even then to meet the conditions of its čl. 11, three years of residence there among them. What is left is ordinary naturalisation under čl. 8, with the two conditions the state law frees him from. The same seems to hold for his children and grandchildren (tač. b of both articles); this is not formalized. Doubts: (1) the state law does not define an emigrant, and the entity law may be read as filling that in, but it then takes the right away from persons who are emigrants from BiH in any ordinary sense, and it defines the word only 'u smislu ovog zakona', while the state law binds the entity laws (čl. 1 st. 2) and not the reverse; under that reading nothing collides (proved as a control); (2) the citizenship acquired through the Federation is also that of the Federation, which may want a tie to its territory, but čl. 12 already asks for the return there; (3) for one who left before the Federation existed, 'sa teritorije Federacije' may be read by today's border; Banja Luka lies outside it on either reading; (4) one whose citizenship of BiH ended by renunciation or release has a way of his own in čl. 14 of the state law, which may take him out of čl. 13: the proof leaves such persons out. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Proved once in MH-1766. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1761",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2340",
+      "theorem": "BihLaw.Findings.Bih2340.conflict"
+    }
   },
   {
     "id": "BIH-2341",
@@ -126530,6 +126543,15 @@
         "article": "čl. 9",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
         "quote": "Stranac - bračni partner državljanina Federacije može steći državljanstvo Federacije pod sljedećim uvjetima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 8 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva"
       },
       {
         "jurisdiction": "state",
@@ -126550,9 +126572,13 @@
         "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine"
       }
     ],
-    "explanation": "A Turkish woman has been married for six years to a citizen of Republika Srpska; both live in Sarajevo, where she has just been granted permanent residence. Under the state law the spouse of a citizen of BiH may acquire citizenship with permanent residence anywhere in BiH, and the authorities of an entity decide (čl. 31 st. 2). The Federation's law opens this only to the spouse of a citizen of the Federation, and the rulebook 85/16 (čl. 25 st. 1 tač. d) asks for the certificate of the spouse's citizenship of the Federation, so the Federal Ministry must refuse her. Republika Srpska opens it to the spouse of its citizen only with permanent residence in Republika Srpska (59/14, čl. 12 st. 1 tač. v). Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; (2) there are ways round: her husband may give up his citizenship of Republika Srpska for that of the Federation, since he lives there (FBiH law čl. 27 st. 1), or she may wait three years and apply for ordinary naturalisation with its further conditions (čl. 8); the state law asks for neither. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A Turkish woman has been married for six years to a citizen of Republika Srpska; both live in Sarajevo, where she has just been granted permanent residence. Under the state law the spouse of a citizen of BiH may acquire citizenship with permanent residence anywhere in BiH, and the authorities of an entity decide (čl. 31 st. 2). The Federation's law opens this only to the spouse of a citizen of the Federation, and the rulebook 85/16 (čl. 25 st. 1 tač. d) asks for the certificate of the spouse's citizenship of the Federation, and without that ground a foreigner needs three years of permanent residence (čl. 8 st. 1 tač. b), so the Federal Ministry must refuse her. Republika Srpska opens it to the spouse of its citizen only with permanent residence in Republika Srpska (59/14, čl. 12 st. 1 tač. v). Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; a refusal by itself breaks neither law; (2) there are ways round: her husband may give up his citizenship of Republika Srpska for that of the Federation, since he lives there (FBiH law čl. 27 st. 1), or she may wait three years and apply for ordinary naturalisation with its further conditions (čl. 8); the state law asks for neither. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Proved once in MH-1766. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1761",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2341",
+      "theorem": "BihLaw.Findings.Bih2341.conflict"
+    }
   },
   {
     "id": "BIH-2342",

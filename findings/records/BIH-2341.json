@@ -16,6 +16,15 @@
       "quote": "Stranac - bračni partner državljanina Federacije može steći državljanstvo Federacije pod sljedećim uvjetima"
     },
     {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 34/16",
+      "article": "čl. 8 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+      "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva"
+    },
+    {
       "jurisdiction": "state",
       "rank": "law",
       "act": "Zakon o državljanstvu Bosne i Hercegovine",
@@ -34,7 +43,11 @@
       "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine"
     }
   ],
-  "explanation": "A Turkish woman has been married for six years to a citizen of Republika Srpska; both live in Sarajevo, where she has just been granted permanent residence. Under the state law the spouse of a citizen of BiH may acquire citizenship with permanent residence anywhere in BiH, and the authorities of an entity decide (čl. 31 st. 2). The Federation's law opens this only to the spouse of a citizen of the Federation, and the rulebook 85/16 (čl. 25 st. 1 tač. d) asks for the certificate of the spouse's citizenship of the Federation, so the Federal Ministry must refuse her. Republika Srpska opens it to the spouse of its citizen only with permanent residence in Republika Srpska (59/14, čl. 12 st. 1 tač. v). Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; (2) there are ways round: her husband may give up his citizenship of Republika Srpska for that of the Federation, since he lives there (FBiH law čl. 27 st. 1), or she may wait three years and apply for ordinary naturalisation with its further conditions (čl. 8); the state law asks for neither. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A Turkish woman has been married for six years to a citizen of Republika Srpska; both live in Sarajevo, where she has just been granted permanent residence. Under the state law the spouse of a citizen of BiH may acquire citizenship with permanent residence anywhere in BiH, and the authorities of an entity decide (čl. 31 st. 2). The Federation's law opens this only to the spouse of a citizen of the Federation, and the rulebook 85/16 (čl. 25 st. 1 tač. d) asks for the certificate of the spouse's citizenship of the Federation, and without that ground a foreigner needs three years of permanent residence (čl. 8 st. 1 tač. b), so the Federal Ministry must refuse her. Republika Srpska opens it to the spouse of its citizen only with permanent residence in Republika Srpska (59/14, čl. 12 st. 1 tač. v). Doubts: (1) 'može steći' gives no right to a favourable decision, only the possibility, and it is that possibility the entity law closes; a refusal by itself breaks neither law; (2) there are ways round: her husband may give up his citizenship of Republika Srpska for that of the Federation, since he lives there (FBiH law čl. 27 st. 1), or she may wait three years and apply for ordinary naturalisation with its further conditions (čl. 8); the state law asks for neither. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either), the RS law 59/14 as adopted by the National Assembly, not compared with the gazette page. Proved once in MH-1766. Found in MH-1414, decided in MH-1761 (documentation/leads/mh-1414-state-citizenship-law.md).",
   "found_in": "MH-1761",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2341",
+    "theorem": "BihLaw.Findings.Bih2341.conflict"
+  }
 }

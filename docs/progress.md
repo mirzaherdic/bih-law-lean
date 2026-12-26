@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1766 · BIH-2340 (emigrant from Republika Srpska returned to the Federation) and BIH-2341 (foreign spouse of a citizen of Republika Srpska living in the Federation) proved once against the state citizenship law; cross-check filed
 - 2026-12-26 · MH-1764 · Cross-check of BIH-1976 (daily copy of the register data in the server's building, FBiH rulebook on technical protection vs Zakon o matičnim knjigama): second blind formalization proves it; certified
 - 2026-12-26 · MH-2140 · Norms of the archive laws of Zapadnohercegovački (14/26, 239), Posavski (9/22, 137) and Kanton 10 (10/26, 166); every paragraph and item linked; leads for MH-2141 in documentation/leads/mh-1715-archive-law.md
 - 2026-12-26 · MH-1757 · BIH-2317 to 2322 proved once (state citizenship law 22/16 and guarantee rulebook 7/14); BIH-2319 and 2322 also with čl. 17 read as a limit on the power
