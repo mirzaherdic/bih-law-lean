@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1957 · Cross-check of four penalty-range conflicts in the FBiH Krivični zakon (sexual offences against children): BIH-2220 to 2223 certified
 - 2026-12-26 · MH-2328 · Norms of the rest of the RS Constitution: 402 new (465 in all), every paragraph and item read, norms_partial removed; the deletion markers '(brisan Amandmanom …)' are read as deleted; follow-up candidate search filed
 - 2026-12-26 · MH-2327 · Constitutions of BiH and FBiH and the High Representative's three decisions on the latter: all norms extracted (738 new); candidate search filed as MH-2357
 - 2026-12-26 · MH-2330 · Norms of the rest of the state election law: 1239 new norms (1286 in all, 307 of 307 articles, every paragraph and item read), norms_partial removed; candidate search filed as MH-2359
