@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3091",
+  "title": "Money aid for the serious illness of a family member when another member of the family employed in the Srednjobosanski kanton bodies has already received it: refused (decree on allowances 2/26 čl. 7 tač. f) vs due to the civil servant or employee in the case of a family member's serious illness (law on pay and fees 12/25 čl. 34 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama koje nemaju karakter plate i dodatku na platu",
+      "gazette": "Službene novine Srednjobosanskog kantona 2/26",
+      "article": "čl. 7 tač. f",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf",
+      "quote": "da nijedan član uže porodice koji je zaposlen u kantonalnim organima nije ostvario pravo na naknadu po istom osnovu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 34 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "U slučaju ozljede na radu ili teške bolesti državnog službenika ili namještenika ili člana njegove uže porodice isplaćuje se jednokratna novčana pomoć."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 35 st. 5",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "Ako u organu državne službe istog nivoa vlasti rade dva člana ili više članova porodice, troškovi ukopa iz stava (3) isplaćuju se samo jednom zaposlenom članu porodice."
+    }
+  ],
+  "explanation": "Addressee: the body that decides on the aid. Witness: both parents work in cantonal bodies and their child falls seriously ill. One parent receives the aid; the other asks for it. The decree makes it a condition that no family member employed in the cantonal bodies has used the right on the same ground, so the request is refused. The law gives the aid in the case of a serious illness of a member of the family of 'državnog službenika ili namještenika' and has no such limit. That the law knows the limit is shown by čl. 35 st. 5, which sets it for funeral costs only; for a death the decree therefore agrees with the law and is not part of this finding. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Common period: the law from 4 December 2025, the decree from 19 January 2026. Doubts: (1) the strongest: 'jednokratna novčana pomoć' for one case of illness may be read as one aid for the case, however many of the family are employed; (2) the Government may set the way of realising the right (čl. 34 st. 4), which may be read to include a rule against double payment. Related: BIH-2609, BIH-2610. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+  "found_in": "MH-2091",
+  "found_at": "2026-12-25"
+}

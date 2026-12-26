@@ -254,7 +254,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH: base for police salaries, 2024 to 2026 (MH-1836) | `fbih--labour-and-civil-service` |
 | Kanton 10: base for police salaries, 2024 to 2026 (MH-1842) | `canton-10--police-and-weapons` |
 | Kanton Sarajevo: base for police salaries, 2024 to 2026 (MH-1842) | `canton-sarajevo--police-and-pay` |
-| Srednjobosanski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842) | `canton-srednjobosanski` |
+| Srednjobosanski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842) | `canton-srednjobosanski--government-and-pay` |
 | Zeničko-dobojski kanton: laws on the execution of the budget, 2024 to 2026 (MH-1842) | `canton-zenicko-dobojski--police-and-pay` |
 | ŽZH: base for police salaries, 2024 to 2026 (MH-1842) | `canton-zapadnohercegovacki--police` |
 | Županija Posavska: base for salaries, 2023 to 2026 (MH-1842) | `canton-posavski` |
@@ -298,13 +298,14 @@ Every section of the source records in this directory and the files that hold it
 | Law on protection against defamation (MH-2030) | `fbih--business` |
 | Kanton Sarajevo: law on the ministries and other administrative bodies (MH-2042) | `canton-sarajevo` |
 | Kanton Sarajevo: Constitution and law on the Government (MH-2054) | `canton-sarajevo--constitution-and-government` |
-| SBK: appeals against the cantonal administration; the law on cantonal administration (MH-2058) | `canton-srednjobosanski` |
+| SBK: appeals against the cantonal administration; the law on cantonal administration (MH-2058) | `canton-srednjobosanski--government-and-pay` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `state--human-rights` |
 | Hercegovačko-neretvanski kanton: law on catering (MH-2060) | `canton-hercegovacko-neretvanski` |
 | Law on catering (MH-2060) | `fbih--business` |
-| SBK: decree on working bodies and their fees (MH-2073) | `canton-srednjobosanski` |
+| SBK: decree on working bodies and their fees (MH-2073) | `canton-srednjobosanski--government-and-pay` |
 | Srednjobosanski kanton: Constitution (MH-2074) | `canton-srednjobosanski` |
-| SBK: law on pay and fees in the bodies of government (MH-2078) | `canton-srednjobosanski` |
+| SBK: law on pay and fees in the bodies of government (MH-2078) | `canton-srednjobosanski--government-and-pay` |
+| SBK: bylaws under the law on pay and fees: allowances, official travel, flat payment (MH-2091) | `canton-srednjobosanski--government-and-pay` |
 | Law on archival material (MH-2105) | `fbih--administration` |
 | Archives: the Federation's decrees and the cantons' laws (MH-2107) | `several` |
 | Bosansko-podrinjski kanton: law on archival material (MH-2111) | `canton-bosansko-podrinjski` |

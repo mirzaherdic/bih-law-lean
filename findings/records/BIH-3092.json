@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3092",
+  "title": "Money aid for the serious illness, disability or death of a close family member whose extra costs another person bears: only if the Srednjobosanski kanton civil servant or employee states that he or she bears the costs (decree on allowances 2/26 čl. 7 tač. g) vs for every member of the immediate family (law on pay and fees 12/25 čl. 34 st. 1, 3, čl. 35 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama koje nemaju karakter plate i dodatku na platu",
+      "gazette": "Službene novine Srednjobosanskog kantona 2/26",
+      "article": "čl. 7 tač. g",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf",
+      "quote": "da državni službenik ili namještenik da izjavu, ovjerenu kod nadležnog organa, da on snosi dodatne troškove na osnovu teške bolesti, invalidnosti i smrti člana uže porodice"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "U slučaju teške invalidnosti, državnog službenika ili namještenika ili člana njegove uže porodice, isplaćuje se jednokratna novčana pomoć."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 34 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "U slučaju ozljede na radu ili teške bolesti državnog službenika ili namještenika ili člana njegove uže porodice isplaćuje se jednokratna novčana pomoć."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 35 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "Naknada iz stava (1) ovog člana isplaćuje se i u slučaju smrti člana uže porodice državnog službenika ili namještenika."
+    }
+  ],
+  "explanation": "Addressee: the body that decides on the aid. Witness: the employee's mother, who lives in another town on her own pension, falls seriously ill; a brother who is not employed by the canton pays the extra costs, so the employee cannot truthfully give the statement. The law pays the aid for the illness of a member of the immediate family; parents are members without a common household (čl. 35 st. 2). The decree makes the statement one of the conditions that must be met ('trebaju biti ispunjeni sljedeći uslovi'). Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Common period: the law from 4 December 2025, the decree from 19 January 2026. Twin: BIH-2610 (institutions of BiH). Doubts: (1) the law leaves the Government the way of realising the right (čl. 34 st. 2, 4, čl. 35 st. 4), and the statement may be seen as part of it; it still refuses the aid to a person the law names. (2) For a death the law calls the payment 'naknada za troškove ukopa' (čl. 35 st. 1), which speaks for the decree's condition; the clash is clearer for illness and disability. (3) Čl. 35 st. 2 defines the family 'u smislu stava (1) ovog člana'; for čl. 34 the law has no definition of its own. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+  "found_in": "MH-2091",
+  "found_at": "2026-12-25"
+}

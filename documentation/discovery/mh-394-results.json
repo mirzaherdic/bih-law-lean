@@ -27332,6 +27332,35 @@
       "known": []
     },
     {
+      "id": "sbk-usp-6",
+      "title": "SBK decree on the costs of official travel čl. 6 st. 1: the per diem of a civil servant by the length of the official travel",
+      "module": "BihLaw.Discovery.SbkUsp6",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 6 st. 1",
+          "status": "unsupported",
+          "why": "a computed number of per diems (one for each 24 hours); read by hand (documentation/leads/mh-2091-sbk-pay-bylaws.md)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zg-59",
       "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
       "module": "BihLaw.Discovery.SbkZg59",

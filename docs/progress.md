@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2091 · Srednjobosanski kanton bylaws of 2/26 on allowances, official travel and the flat payment ingested (285 norms) and compared with the law on pay and fees: 8 candidates (BIH-3088 to BIH-3095)
 - 2026-12-25 · MH-1732 · SBK law on fire protection and firefighting (15/12) searched, within itself and against the FBiH law (64/09, 77/25) and related laws; every lead of MH-1726 has a result; 17 candidates (BIH-3070 to 3086), schedule sbk-zzpv-153; follow-ups MH-2125, MH-2126
 - 2026-12-26 · MH-2111 · Archive laws of the Bosansko-podrinjski (11/03), Unsko-sanski (6/99 with 10/03) and Zeničko-dobojski kanton (4/06) ingested, transcribed by hand; two of them found the archive as a public institution, Goražde's names no form
 - 2026-12-25 · MH-1729 · State rulebook on the entry and stay of foreigners searched against the aliens law: 21 candidates (BIH-3049 to 3069), one discovery schedule; certify batches MH-2119 to MH-2122

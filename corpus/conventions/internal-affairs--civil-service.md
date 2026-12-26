@@ -277,6 +277,8 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   and `base_percent_max` (share of the pay base), `amount_km`, `distance_km_over`, `net_salary_percent`, `net_pay_percent`, `days_max`, `days_over`, `full_from_hours`, `half_hours_min`, `half_hours_max`. A list of countries with amounts (MH-1916): one norm for each amount, its rows in the action and the quote, `count` for their number.
 - Srednjobosanski kanton law on pay and fees in the bodies of government (MH-2078, 12/25; Bosnian): the officials of čl. 2 a) to c) and the Attorney are one addressee where an article names them together. A table has one norm for each
   grade or post (`pay_grade`, `coefficient`). Further value keys: `salary_bases_max` (multiple of the pay base), `severance_months`, `percent_of_average_net_salary`, `sick_leave_days_above`.
+- Its bylaws of 2/26 (MH-2091; Bosnian): a condition of a right that an article lists by letter is a `definition` ('condition of the right to the aid'). A table annex has one norm for each row (`Prilog 1 tač. N`, `amount_km`), a form one
+  norm for what it asks. Further value keys: `average_net_salaries`, `per_diems`, `hours_above`, `document_age_months_max`, `disability_percent_min`, `hotel_stars_max`.
 - State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian): `public office-holder (nosilac javne
   funkcije)`, `former public office-holder (…)` for the duties after the office (čl. 13, 16 st. 5), `Commission for deciding on conflicts of interest (Komisija …)`, `member of
   the Commission`, `chair of the Commission`, `Joint Committee for Administrative Affairs of the Parliamentary Assembly (Zajednička komisija …)`, `Department of the

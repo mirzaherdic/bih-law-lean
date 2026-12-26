@@ -302841,5 +302841,63 @@
         }
       ]
     }
+  },
+  "sbk-usp-6": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c6_1_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c6_1_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c6_1_k1 c6_1_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c6_1_k2 c6_1_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

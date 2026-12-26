@@ -1,0 +1,259 @@
+{
+ "issue": "MH-2091",
+ "kind": "sweep",
+ "title": "Ingest and compare: Srednjobosanski kanton bylaws of 2/26 on the flat payment, allowances and official travel against the law on pay and fees (12/25), the budget execution law for 2026 and the canton's Constitution",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada",
+   "fingerprint": "7519a5dea757934468d375c37f25b011a8a013e74af310d3621af4c1c28cb853",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu",
+   "fingerprint": "3650a0cceccb71fc518565e10c7ace1b98116ae0af8e97a8eb3257354e2e253e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja",
+   "fingerprint": "5c7f36de84b8ac41fee271db5a81c19a1d643e6f31b711eb2810169077011ff4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "decision čl. 1–4",
+     "allowances decree čl. 1–18",
+     "travel decree čl. 1–23, Prilog 1–4"
+    ],
+    "note": "Each act read whole, within itself and against the pay law čl. 5, 7–9, 17, 18, 22, 23, 25, 31–35, 39, 40, the budget execution law for 2026 čl. 21 and the Constitution of the canton čl. 34. Dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-3088",
+     "BIH-3089",
+     "BIH-3090",
+     "BIH-3091",
+     "BIH-3092",
+     "BIH-3093",
+     "BIH-3094",
+     "BIH-3095"
+    ],
+    "related": [
+     "BIH-2581",
+     "BIH-2609",
+     "BIH-2610",
+     "BIH-2994",
+     "BIH-2995"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "allowances decree čl. 3, 7, 10",
+     "decision čl. 2"
+    ],
+    "note": "No tool was run: the provisions add up conditions or amounts and do not sort one case into outcomes. Read by hand: the conditions of čl. 7 add up (all must be met), the increases of čl. 10 add up by st. 3, the fees of the decision go by the kind of sitting. No case gets two different answers inside an act.",
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu",
+     "canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The travel decree sorts its cases by hours only: threshold_grid.",
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "travel decree čl. 6 st. 1"
+    ],
+    "note": "Per diem by hours: no overlap; no gap from 8 hours.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-usp-6.json",
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-usp-6"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "travel decree čl. 6 st. 1 (one per diem for every 24 hours)",
+     "travel decree čl. 7 st. 2"
+    ],
+    "note": "Computed numbers and shares. Read by hand.",
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "allowances decree čl. 2 st. 1, čl. 3 st. 1–2, čl. 4 st. 3, čl. 7"
+    ],
+    "note": "No grid: single limits (2 km, over 70 km, 60 %, six months), each stated once and equal to the law's where the law has one. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "Fixed amounts for each sitting; the flat payment of three bases is under the law's four.",
+    "acts": [
+     "canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision čl. 1–4",
+     "allowances decree čl. 1–18",
+     "travel decree čl. 1–23, Prilog 1–4"
+    ],
+    "note": "Conditions read: each can be met. Travel decree čl. 10 st. 4 refers to a distance that čl. 3 st. 2 does not have: a slip in a reference, in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "allowances decree čl. 2 st. 6, čl. 7, čl. 13 st. 2",
+     "travel decree čl. 14, 16"
+    ],
+    "note": "Time limits read: none has passed before it can be met. The six months run from the proof of the illness or from acquiring the right.",
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu",
+     "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The decision sets no duty with a time limit.",
+    "acts": [
+     "canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "allowances decree čl. 4 st. 2",
+     "travel decree čl. 3, 5, 11"
+    ],
+    "note": "One definition read by the tool, no circle. The travel decree's term for official travel differs from the law's: BIH-3094 (semantic).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "travel decree čl. 6 st. 1, čl. 13",
+     "allowances decree čl. 2 st. 6–7, čl. 16 st. 2"
+    ],
+    "note": "Under 8 hours there is no per diem, an outcome. The table of 9/25 fills the time until a new one. Who signs the prime minister's own order is not said; the Government's rules of procedure are not in the corpus.",
+    "evidence": [
+     "scripts/discovery/schedules/sbk-usp-6.json",
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ],
+    "acts": [
+     "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja",
+     "canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-dodatku-na-platu"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The decision's list of sittings is closed; other sittings carry no fee.",
+    "acts": [
+     "canton-srednjobosanski/odluka-o-visini-pausala-i-drugih-naknada"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "decision čl. 3–4",
+     "allowances decree čl. 16–18",
+     "travel decree čl. 21–23"
+    ],
+    "note": "Two acts in force before publication. The transitional rules and the repeals meet without a hole.",
+    "findings": [
+     "BIH-3088",
+     "BIH-3089"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2091-sbk-pay-bylaws.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}

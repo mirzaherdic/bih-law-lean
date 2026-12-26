@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3094",
+  "title": "Task of an elected official, holder of executive function or adviser of Srednjobosanski kanton outside the seat of the institution but within the canton: not official travel (decree on official travel 2/26 čl. 3 st. 2, čl. 17 st. 1) vs official travel (law on pay and fees 12/25 čl. 18 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama troškova za službena putovanja",
+      "gazette": "Službene novine Srednjobosanskog kantona 2/26",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf",
+      "quote": "smatra se putovanje kada je državni službenik upućen u mjesto van teritorije Srednjobosanskog kantona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Uredba o naknadama troškova za službena putovanja",
+      "gazette": "Službene novine Srednjobosanskog kantona 2/26",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202-26.pdf",
+      "quote": "odredbe ove Uredbe primjenjuju se i na naknade troškova za službeno putovanje izabranih dužnosnika, nosilaca izvršnih funkcija i savjetnika"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "upućeni na službeno putovanje imaju pravo na naknadu troškova dnevnice, noćenja, prijevoza i ostalih izdataka nastalih u vezi sa službenim putovanjem"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o platama i naknadama u organima vlasti Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/25",
+      "article": "čl. 18 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2012%20slz.pdf",
+      "quote": "Službenim putovanjem, u smislu ovog Zakona, smatra se obavljanje poslova izvan sjedišta institucije u kojem izabrani dužnosnik, nosilac izvršne funkcije i savjetnik obavlja svoju dužnost."
+    }
+  ],
+  "explanation": "Addressee: the body that counts and pays the costs. Witness: the Prime Minister's adviser, whose office is in Travnik, is sent to Jajce, in the same canton, for a ten-hour task. By the law work outside the seat of the institution is official travel, and the adviser has the right to the per diem and the costs. By the decree, which applies to these persons too, official travel in BiH is only travel to a place outside the canton, so neither the per diem nor the transport is due. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Common period: the law from 4 December 2025, the decree from 6 February 2026. The law gives the decree the amounts and the way they are counted (čl. 18 st. 3), not the term. Doubts: (1) čl. 17 st. 1 of the decree says its provisions apply to the allowances 'za službeno putovanje' of these persons; it can be read to take the term from the law and only the amounts from the decree, which would remove the clash. Against that, st. 1 applies 'odredbe ove Uredbe' without exception. (2) Čl. 17 st. 1 is about elected officials and advisers; for civil servants the law has no definition (čl. 31 st. 1 speaks of travel 'na području Federacije, odnosno Bosne i Hercegovine'), so they are not in this finding. (3) An official with an official car has no transport costs, but still the per diem. Related: BIH-2581. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+  "found_in": "MH-2091",
+  "found_at": "2026-12-25"
+}

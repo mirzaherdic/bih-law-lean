@@ -212,6 +212,7 @@ import BihLaw.Discovery.SbkPoc14
 import BihLaw.Discovery.SbkUrt10
 import BihLaw.Discovery.SbkUrt11
 import BihLaw.Discovery.SbkUrt8
+import BihLaw.Discovery.SbkUsp6
 import BihLaw.Discovery.SbkZg59
 import BihLaw.Discovery.SbkZpnov37
 import BihLaw.Discovery.SbkZpnps19

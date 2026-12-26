@@ -1,0 +1,102 @@
+{
+  "act_dir": "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja",
+  "act": "Uredba o naknadama troškova za službena putovanja",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 2/26",
+  "version": "2/26 as published (corpus/, MH-2091)",
+  "id": "sbk-usp-6",
+  "module": "SbkUsp6",
+  "title": "SBK decree on the costs of official travel čl. 6 st. 1: the per diem of a civil servant by the length of the official travel",
+  "situation": {
+    "name": "OfficialTravel",
+    "doc": "An official travel of a civil servant of Srednjobosanski kanton, by its length in hours, within one day of 24 hours."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "trajanje službenog putovanja (sati)",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 6 st. 1",
+        "quote": "Za službeno putovanje koje traje duže od 12 sati, obračunava se jedna dnevnica"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PerDiem",
+    "doc": "the per diem calculated for the travel",
+    "values": [
+      {
+        "ctor": "jedna",
+        "label": "jedna dnevnica"
+      },
+      {
+        "ctor": "pola",
+        "label": "pola dnevnice"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "hours",
+        8
+      ]
+    ],
+    "doc": "official travel of 8 hours or more: st. 1 names travel longer than 12 hours and of 8 to 12 hours; for shorter travel the decree gives no per diem, which is an outcome (no right), not a gap",
+    "evidence": {
+      "article": "čl. 6 st. 1",
+      "quote": "za službeno putovanje koje traje 8 do 12 sati, pola dnevnice"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 6 st. 1 clause 1",
+      "norm": "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja#cl-6-1.2",
+      "when": [
+        [
+          "gt",
+          "hours",
+          12
+        ]
+      ],
+      "out": "jedna",
+      "evidence": "Za službeno putovanje koje traje duže od 12 sati, obračunava se jedna dnevnica"
+    },
+    {
+      "cite": "čl. 6 st. 1 clause 2",
+      "norm": "canton-srednjobosanski/uredba-o-naknadama-troskova-za-sluzbena-putovanja#cl-6-1.3",
+      "when": [
+        [
+          "ge",
+          "hours",
+          8
+        ],
+        [
+          "le",
+          "hours",
+          12
+        ]
+      ],
+      "out": "pola",
+      "evidence": "za službeno putovanje koje traje 8 do 12 sati, pola dnevnice"
+    }
+  ],
+  "readings": [
+    "The length of the travel in whole hours. 'duže od 12 sati' is above 12 (gt); '8 do 12 sati' takes both ends in (ge 8, le 12).",
+    "The two sentences are read for one travel or one remainder within a day of 24 hours; travel over several days is counted by the first sentence of st. 1 (one per diem for every 24 hours)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 6 st. 1",
+      "quote": "Jedna dnevnica za službeno putovanje obračunava se za svaka 24 sata provedena na službenom putovanju.",
+      "status": "unsupported",
+      "why": "a computed number of per diems (one for each 24 hours); read by hand (documentation/leads/mh-2091-sbk-pay-bylaws.md)"
+    }
+  ],
+  "known": []
+}

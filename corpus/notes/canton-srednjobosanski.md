@@ -4,6 +4,9 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 for kinds of act in `corpus/conventions/` (the canton's police officials law: `corpus/conventions/internal-affairs.md`,
 MH-197). Each section names its acts' directories under `corpus/`.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/canton-srednjobosanski--government-and-pay.md`: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws.
+
 ## Police officials law (MH-197)
 
 The SBK Zakon o policijskim službenicima Kantona Središnja Bosna (MH-197; Croatian edition, 12/06, 1/08, 12/09 with 9/18 and 7/24, `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna`) is built from the Ministry of Internal Affairs' text (mupsbk-ksb.gov.ba, not gazette pages), which works in 1/08 and 12/09; the issues 12/06, 1/08 and 12/09 are on no free official site, so the base wording is unchecked against the gazette. 9/18 (čl. 104a, 104b, POGLAVLJE Xa) and 7/24 (37 amending articles; in force 15. 6. 2024) are applied from the Croatian edition of their issues by `scripts/corpus/sbk_internal_affairs.py`. Five edits of 7/24 quote words the Ministry's text prints differently (čl. 64 st. (4), 70 st. (2), 72 st. (1), 101 st. (1), 112 st. (6)); each is applied as the change it names (`meta.json` notes). Since 7/24 rewrote čl. 68 with five paragraphs, čl. 132 tač. d) cites a st. (6) that no longer exists (LINT-00114). Since 7/24 deleted čl. 46 tač. g) (the ICTY condition) and wrote it into čl. 135 st. (4), the exemption there from 'točke b) članka 46.' (the age limit) reads as printed, the ICTY condition now a condition of the exemption. The unofficial chapter and section titles ('Odjeljak 1 - …') are kept in `part`. The interior law (Zakon o unutarnjim poslovima, 3/97 … 4/05) was transcribed from the Ministry's scan in MH-773 (its own section below).
@@ -295,53 +298,6 @@ Act: `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu`
 - The deadlines of čl. 159 and 160 run from the entry into force of the federal law (2009), so they had passed when this law was published.
 - Doubtful references, printed so in 15/12: čl. 23 st. (2) and čl. 46 st. (1) cite čl. 21 st. (4), which only refers on to the federal law's čl. 22 st. (4); čl. 39
   cites čl. 48 of the Zakon o građenju 11/05, since replaced by 10/14. Čl. 88 st. (2) cites 'člana 29. ovoga zakona', the categories of buildings.
-
-## Laws on the execution of the budget, 2024 to 2026 (MH-1842)
-
-Acts: `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu`, `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu`
-
-- **All three are read whole** (2026: MH-1854; 2024 and 2025: MH-1863). 2024 states the budget positions in long paragraphs, one norm each; 2025 and 2026 in lists. The letters of the lists in čl. 30, 31 and 34 differ between 2025 and 2026.
-- **Slips printed in 2025, said in the norms**: čl. 28 st. 5, čl. 30 st. 6, čl. 31 st. 6 (7/25). Leads: `documentation/leads/mh-1863-budget-execution-laws-2024-2025.md`.
-- **Slips printed in 2026, said in the norms**: čl. 25 st. 3 and 4 cite their own number, čl. 26 st. 2 has no verb, čl. 32 st. 5 says 'na osnovu Vlade', čl. 41 st. 1 cites čl. 7 st. 5 of the debt law (45/25 has three paragraphs there).
-  Leads: `documentation/leads/mh-1854-cantonal-budget-execution-laws.md`.
-- **The base of the first half-year is not in the text**: each amendment of July replaces the amount in čl. 21 st. 2. From 1 January to 30 June it was 385 KM (2024), 425 KM (2025), 480 KM (2026): `meta.json`.
-- **Conflict clause**: čl. 57 puts the law before other laws and rules on the rights of budget users; it is a cantonal law, so this does not reach federal law.
-- **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.
-
-## Odluka o osnivanju Komisije za drugostepeno upravno rješavanje (MH-2058)
-
-Act: `canton-srednjobosanski/odluka-o-osnivanju-komisije-za-drugostepeno-upravno-rjesavanje`
-
-- **Who decides appeals in the canton**: čl. 1 gives the Government's Commission the appeals against first-instance decisions of all cantonal administrative bodies and institutions made under cantonal law. Read it whenever a cantonal law lets a ministry
-  decide and names nobody for the appeal (public order law čl. 5). A law that names a body or excludes the appeal goes before it (building law čl. 37 st. 6, laws of 10/24 on gatherings čl. 16 and on events čl. 10).
-- **Not for decisions under federal law**: those go to the federal body (FBiH law on administrative procedure čl. 224 st. 4).
-- **Before 21 May 2026** the decision of 2003 set up the same Commission (čl. 10).
-- **It is a Government decision.** The FBiH law (čl. 224 st. 1) wants the body 'određen zakonom kantona'; the cantonal law it rests on, Zakon o Vladi čl. 17 st. 1 tač. g), was not read.
-- **Norms (MH-2065)**: 22, every paragraph linked. Fees per completed case are `fee_km_per_case`. Unnumbered paragraphs are further norms on the article (`#cl-7`, `#cl-7.2`).
-- **Inspectors of the Kantonalna uprava za inspekcijske poslove** have no minister, so ZOOU čl. 126 st. 2 tač. 2 names nobody for them; where no special law does, the Commission hears the appeal.
-- **What was compared**: `documentation/leads/mh-2065-sbk-appeals-commission.md`; its entry into force against the canton's Constitution: BIH-2994; the fees against the decree 4/26: next section.
-
-## Uredba on working bodies and the fees for work in them (MH-2073)
-
-Act: `canton-srednjobosanski/uredba-o-nacinu-osnivanja-i-utvrdjivanju-visine-naknade-za-rad-radnih-tijela` (4/26, in force 19. 3. 2026; 55 norms)
-
-- **Which fee rule applies** goes by the kind of body: permanent or occasional, of the Government or of a cantonal body (čl. 3, 10). A permanent body of the Government set up under a special regulation is paid per case, without a ceiling (čl. 10 st. 2).
-- **It replaces the decision of 2005** (3/05, 12/05), ended by 4/26 item 366; the budget execution law for 2026 čl. 21 st. 10 still names that one.
-- **Pay law 12/25 čl. 38** is its basis: see the next section.
-- **Norms**: ceilings are `amount_max_km` with `interval_months`; the secretary's half is `percent_of_member_fee`. The second paragraph of čl. 11 st. (2) has no number: its norm is on st. 2.
-- **Compared** with the commission for appeals: BIH-2991 to 2993, `documentation/leads/mh-2073-sbk-working-bodies-fees.md`.
-
-## Zakon o platama i naknadama u organima vlasti (MH-2078)
-
-Act: `canton-srednjobosanski/zakon-o-platama-i-naknadama-u-organima-vlasti-srednjobosanskog-kantona` (12/25, in force 4. 12. 2025; 181 norms)
-
-- **Commission fees, čl. 38**: at most 1.5 × the base a month (st. 1); how commissions are set up and the fee is realised goes to a regulation of the Government (the decree 4/26), the exact amount for each commission to an act of the Government or the head (st. 2). St. 2 divides powers; it does not say which text prevails.
-- **The base is not in the law** (čl. 5): the budget execution law sets it each year. For 2026: 500 KM from 1 July, 480 KM before.
-- **Fees paid by persons** (st. 3) are outside the maximum, except the two groups of st. 4, for which it applies again.
-- **Officials' sick pay** (čl. 10) is 70 % after 42 days, to 12 months: BIH-3011, 3012. Civil servants' and employees' rules are elsewhere in the act.
-- **It is not bound by the FBiH pay law 45/10** in coefficients, percentages and amounts: `fbih--labour-and-civil-service.md`, "What binds cantons".
-- **Norms**: tables of čl. 9, 20 and 21 have one norm for each grade or post. The earlier law (2/12 to 5/24) is not in the corpus.
-- **Compared** with the decree, the decision on the commission for appeals and the FBiH laws: `documentation/leads/mh-2078-sbk-pay-law.md`.
 
 ## Ustav Srednjobosanskog kantona (MH-2074)
 
