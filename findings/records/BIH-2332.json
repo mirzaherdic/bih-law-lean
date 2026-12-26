@@ -41,9 +41,22 @@
       "article": "čl. 28 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
       "quote": "Dijete koje državljanstvo BiH stiče porijeklom ili potpunim usvojenjem, u skladu sa članom 8., stiče državljanstvo entiteta roditelja ili usvojitelja koji posjeduje državljanstvo BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 25",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "smatra se da već imaju državljanstvo jednog od entiteta"
     }
   ],
-  "explanation": "A child is born in Sarajevo to two citizens of Republika Srpska who live there and declare that they want it to be a citizen of the Federation. The FBiH law gives it that citizenship from birth (čl. 29 st. 1). The state law gives a child who acquires citizenship of BiH by descent the citizenship of its parents' entity; both are of Republika Srpska, so it is a citizen of Republika Srpska. An agreement of the parents counts only where they are of different entities and the birth was abroad (st. 2 tač. b). The registrar must enter one or the other. Doubts: (1) the state law lets a person change the entity citizenship after moving (čl. 29), which could reach the same end by another way, but the FBiH law gives the citizenship at birth, not by change; (2) nothing says outright that a person cannot hold both entity citizenships, but the state law speaks throughout of one (čl. 25, 27 to 30). The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A child is born in a Sarajevo hospital to two citizens of Republika Srpska who live in Pale and declare that they want it to be a citizen of the Federation. The FBiH law gives it that citizenship from birth (čl. 6 st. 2, čl. 29 st. 1). The state law gives a child who acquires citizenship of BiH by descent the citizenship of its parents' entity; both are of Republika Srpska, so it is a citizen of Republika Srpska. An agreement of the parents counts there only where they are of different entities and the birth was abroad (st. 2 tač. b). The registrar must enter one or the other. The same holds where one parent is a citizen of Republika Srpska living in the Federation and the other a foreigner (čl. 6 st. 3), and for a birth abroad to two citizens of Republika Srpska living in the Federation (čl. 26 st. 1). Doubts: (1) nothing says outright that a person cannot hold both entity citizenships, and if one could, nothing would collide (`no_collision_if_both_can_be_held`); but the state law speaks throughout of one: čl. 25 ('državljanstvo jednog od entiteta'), čl. 28 (one entity for each case), čl. 29 (after a move the citizenship 'se mijenja'); (2) the state law lets a person change the entity citizenship after moving (čl. 29), which could reach the same end where the family lives in the Federation; but the FBiH law gives the citizenship at birth, not by change, and čl. 6 st. 2 also covers parents who live in Republika Srpska, as here. The state law asks entity laws to agree with it (čl. 1 st. 2), and the FBiH law says it regulates in agreement with the state law (čl. 1): both say what the FBiH law must be and do not settle the clash. Proved in MH-1759, for all three provisions. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
   "found_in": "MH-1414",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2332",
+    "theorem": "BihLaw.Findings.Bih2332.conflict"
+  }
 }

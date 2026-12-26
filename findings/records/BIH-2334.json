@@ -23,9 +23,22 @@
       "article": "čl. 28 st. 2 tač. b",
       "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
       "quote": "u slučaju sticanja porijeklom, državljanstvo entiteta roditelja koji je u diplomatsko-konzularnom predstavništvu Bosne i Hercegovine upisao dijete u matičnu knjigu rođenih"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o državljanstvu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+      "article": "čl. 25",
+      "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+      "quote": "smatra se da već imaju državljanstvo jednog od entiteta"
     }
   ],
-  "explanation": "A child is born in Stuttgart; the father is a citizen of the Federation, the mother of Republika Srpska, and they do not agree. The mother has the child entered at the consulate; the father applies directly to the registry in Tuzla, as čl. 30 st. 3 of the FBiH law allows. By the state law the child is a citizen of Republika Srpska, by the FBiH law of the Federation. Doubts: (1) the case needs two applications; with one, made at the consulate, the two rules agree if the mission counts as the way to the federal registry (rulebook 85/16 čl. 15 st. 1 tač. e names both); (2) a child entered in one register should not be entered again, which makes the case rare. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A child is born in Stuttgart; the father is a citizen of the Federation, the mother of Republika Srpska, and they do not agree. The mother has the child entered at the consulate; the father applies directly to the registry in Tuzla, as čl. 30 st. 3 of the FBiH law allows. By the state law the child is a citizen of Republika Srpska, by the FBiH law of the Federation. Doubts: (1) the case needs two applications, by different parents; with one, or two by the same parent, nothing collides (`no_collision_without_both`, `no_collision_if_same_parent`). The rulebook 85/16 čl. 15 st. 1 tač. e names the mission beside the authorities in the Federation; (2) a child entered in one register should not be entered again, which makes the case rare; neither the citizenship law nor čl. 54 of the FBiH law on registers says so; (3) nothing says outright that a person cannot hold both entity citizenships, and if one could, nothing would collide (`no_collision_if_both_can_be_held`); but the state law speaks throughout of one: čl. 25 ('državljanstvo jednog od entiteta'), čl. 28 (one entity for each case), čl. 29 (after a move the citizenship 'se mijenja'). The state law asks entity laws to agree with it (čl. 1 st. 2), and the FBiH law says it regulates in agreement with the state law (čl. 1): both say what the FBiH law must be and do not settle the clash. Proved in MH-1759. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
   "found_in": "MH-1414",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2334",
+    "theorem": "BihLaw.Findings.Bih2334.conflict"
+  }
 }
