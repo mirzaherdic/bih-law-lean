@@ -206,8 +206,7 @@ Nine decisions of the Council of Ministers in `corpus/state/`, built by `scripts
 - **The Council's consolidated text** is an old Word file whose paragraph and item numbers are Word list numbers: read it with `doc_text.py --lists`. It has all articles
   (čl. 1 to 121); MH-1794 took čl. 33 to 121 from it. In čl. 32i to 32z it changes single words of the gazette; the gazette's words are kept here.
 - **Act lists**: 2013–2026, body VISOKO; the issues not conclusive are in `meta.json`.
-- **Seen, not ingested**: the Council's rulebook on property and interest reports 20/24 (`/page/akt/EuDaTJz30ohz4nh78h77g=`) with 57/24,
-  37/25, 14/26 (correction 20/26), 33/26 and 86/26, issued under čl. 86i of the law.
+- **Issued under čl. 86i of the law**: the Council's rulebook on property and interest reports 20/24 with its amendments, ingested in MH-1795 (section above).
 
 ## Rules of procedure of the High Judicial and Prosecutorial Council, the whole act (MH-1794)
 

@@ -10,6 +10,7 @@ import BihLaw.Discovery.BihPubs27
 import BihLaw.Discovery.BihPuio19e
 import BihLaw.Discovery.BihPuio19j
 import BihLaw.Discovery.BihVstv23
+import BihLaw.Discovery.BihVstvImovina19
 import BihLaw.Discovery.BihZosbs185
 import BihLaw.Discovery.BihZospi26
 import BihLaw.Discovery.BihZpi29

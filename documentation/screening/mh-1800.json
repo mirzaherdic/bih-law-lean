@@ -1,0 +1,200 @@
+{
+ "issue": "MH-1800",
+ "kind": "sweep",
+ "title": "Council rulebook on reports on property and interests (20/24 to 86/26) within itself and against čl. 86 to 86k of the law on the Council",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima",
+   "fingerprint": "829a9b40eac4e88fbbd183a3fd6961cc849db3059d23cb027342433b045735dc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine",
+   "fingerprint": "8800fbb3da862823e41392c8349a4123f3ca226dee94b32b3802ea5dbbd39078",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "rulebook čl. 1–33, 17a, 19a, 27a, Prilog",
+     "law čl. 86–86k, 44, 65–71, 87, 91"
+    ],
+    "note": "Every article and the form read, within the rulebook and against the law; every lead of MH-1795 answered (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "findings": [
+     "BIH-3176",
+     "BIH-3177",
+     "BIH-3178",
+     "BIH-3179",
+     "BIH-3180",
+     "BIH-3181",
+     "BIH-3182"
+    ],
+    "related": [
+     "BIH-2361"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 19 st. 1, 5, 6"
+    ],
+    "note": "Time limit by kind of report: each kind has one limit, none has two and none is left out.",
+    "evidence": [
+     "scripts/discovery/schedules/bih-vstv-imovina-19.json",
+     "BihLaw/Discovery/BihVstvImovina19.lean"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-vstv-imovina-19"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "rulebook čl. 4, 7 st. 15, 26 st. 2, 27a st. 2, 29"
+    ],
+    "note": "Lists of grounds with open terms and different duties for one case, not alternative values of one outcome. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "rulebook čl. 4 st. 3, 4, 5 st. 1, 7 st. 3, 8, 9, 11, 13, 21 st. 1, 2, 24 st. 2, 25 st. 2, 26 st. 5, 27 st. 5, 27a st. 1, 29 st. 2, 5, 30 st. 1, 33 st. 2",
+     "rulebook čl. 26 st. 2 b with law čl. 86c st. 3"
+    ],
+    "note": "Time limits that run from different events, and shares of two measures (submitters, reports) in two acts: the grid takes neither. Not searched by the tool; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "rulebook Prilog, čl. 7 st. 7, 13, 8 st. 2, the other articles"
+    ],
+    "note": "Each amount or number stands once for its own thing (5.000, 25, 500 and 1.000 KM for different entries; four experts, eleven staff); no two rules sort one measure.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–33, 17a, 19a, 27a, Prilog"
+    ],
+    "note": "Every condition read. Čl. 19 st. 4 and 32 st. 1 have limbs that may never apply (a promoted judge's initial report; a natural person's 'rukovodilac javnog organa'), but both rules have other cases (leads file).",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–33, 17a, 19a, 27a, Prilog"
+    ],
+    "note": "Every duty read with what starts its time limit. The work report of čl. 5 st. 1 is two duties that clash (BIH-3180), recorded once as a conflict. The report used at a promotion before 30 April can be brought in under čl. 19a st. 5.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1–33, 17a, 19a, 27a, Prilog"
+    ],
+    "note": "The tool lists two definitions (promotion čl. 19 st. 3, additional check čl. 27 st. 1) and one circle: 'dodatna provjera' names itself in 'u fazi dodatne provjere', harmless. By reading: čl. 26 st. 1 describes the additional check too, with the same content.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 1 st. 1 with čl. 3–33"
+    ],
+    "note": "The domain čl. 1 names (work of the Department, form and filing, register, publication, check, agreements, misdemeanour proceedings, experts) read against the chapters: each has its rules. Missing time limits (annexes of a promoted judge, a dispute left open after the meeting of čl. 7 st. 11) are left to the Council's decision.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 6–8, 10, 17a, 19a, 21, 33; 86/26 čl. 10 (meta.json)"
+    ],
+    "note": "The law's čl. 86 to 86e apply from 28. 2. 2025; every rulebook norm in a candidate is in force today (latest change published 1. 12. 2026), so both sides govern together. Experts engaged before 86/26 keep the earlier rules: the witnesses of BIH-3179, 3181 and 3182 are later engagements.",
+    "evidence": [
+     "documentation/leads/mh-1800-property-reports-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No quotas or shares of one whole and no composition rules: at most four experts and at most eleven staff are separate ceilings."
+   }
+  ]
+ }
+}

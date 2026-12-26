@@ -12,15 +12,15 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 25 | 138 | 275 | 0 | 0 | 0 | 378 | 456 |
-| finite_case | 13 | 25 | 188 | 199 | 10 | 58 | 319 | 22 | 425 |
-| threshold_grid | 24 | 25 | 204 | 193 | 43 | 128 | 211 | 6 | 446 |
-| dead_rule | 19 | 25 | 74 | 293 | 0 | 0 | 11 | 412 | 411 |
-| impossible_duty | 19 | 25 | 74 | 302 | 0 | 0 | 12 | 402 | 420 |
-| definition_defect | 17 | 0 | 91 | 91 | 0 | 0 | 80 | 555 | 199 |
-| gap | 19 | 25 | 75 | 381 | 0 | 0 | 12 | 322 | 500 |
-| temporal_scope | 18 | 25 | 70 | 433 | 0 | 0 | 35 | 253 | 546 |
-| joint_compliance | 11 | 25 | 202 | 134 | 0 | 37 | 424 | 1 | 372 |
+| semantic | 18 | 25 | 137 | 276 | 0 | 0 | 0 | 378 | 456 |
+| finite_case | 13 | 25 | 187 | 200 | 10 | 58 | 319 | 22 | 425 |
+| threshold_grid | 24 | 25 | 203 | 193 | 43 | 129 | 211 | 6 | 445 |
+| dead_rule | 19 | 25 | 73 | 293 | 0 | 0 | 11 | 413 | 410 |
+| impossible_duty | 19 | 25 | 73 | 302 | 0 | 0 | 12 | 403 | 419 |
+| definition_defect | 17 | 0 | 90 | 91 | 0 | 0 | 80 | 556 | 198 |
+| gap | 19 | 25 | 74 | 382 | 0 | 0 | 12 | 322 | 500 |
+| temporal_scope | 18 | 25 | 69 | 434 | 0 | 0 | 35 | 253 | 546 |
+| joint_compliance | 11 | 25 | 201 | 134 | 0 | 37 | 425 | 1 | 371 |
 | amendment_regression | 3 | 0 | 284 | 3 | 0 | 117 | 395 | 32 | 290 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 | health | 17 | 8 | 76 | 169 | 4 | 24 | 91 | 171 | 270 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
-| other | 76 | 40 | 715 | 845 | 14 | 154 | 861 | 1405 | 1676 |
+| other | 76 | 40 | 706 | 849 | 14 | 155 | 862 | 1408 | 1671 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -60,7 +60,7 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 380 | 553 | 11 | 82 | 366 | 642 | 1079 |
 | rs | 0 | 32 | 277 | 484 | 0 | 46 | 111 | 140 | 793 |
-| state | 44 | 0 | 300 | 509 | 2 | 65 | 406 | 614 | 853 |
+| state | 44 | 0 | 291 | 513 | 2 | 66 | 407 | 617 | 848 |
 
 ## Acts with recorded analysis
 
@@ -738,6 +738,7 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 | `state/pravilnik-o-vrsenju-nadzora-nad-provedbom-zakona-o-jedinstvenom-maticnom-broju` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-vrsenju-nadzora-nad-provodjenjem-zakona-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
@@ -984,6 +985,7 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 - `documentation/screening/mh-1792.json (MH-1792)`
 - `documentation/screening/mh-1793.json (MH-1793)`
 - `documentation/screening/mh-180.json (MH-180)`
+- `documentation/screening/mh-1800.json (MH-1800)`
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
 - `documentation/screening/mh-1818.json (MH-1818)`
@@ -1151,4 +1153,4 @@ Acts: 834 (809 with extracted norms). Techniques: 10. Pairs: 8340.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2508.
+Findings named by `searched` entries (new or related): 2515.

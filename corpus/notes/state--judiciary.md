@@ -38,7 +38,7 @@ Act: `state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-
   no gazette printed: not in `corpus/`, do not build a finding on them.
 - **Norms**: 253, every paragraph, item and point. Addressees as for the law (MH-1431), with `external monitoring experts (stručnjaci za vanjsko praćenje)`,
   `international partner (međunarodni partner)`, `head of the Department (šef Odjela)`, `person submitting the report (podnosilac izvještaja)`.
-- **Leads, not findings** (read at extraction, not searched; MH-1800 takes them):
+- **Leads, not findings** (read at extraction; searched in MH-1800, `documentation/leads/mh-1800-property-reports-rulebook.md`: BIH-3176 to 3182):
   - čl. 19 st. 6 asks a report for the year the term ended and the next one; čl. 86 st. 9 of the law only 'za prvu narednu godinu nakon prestanka mandata';
   - čl. 19 st. 4 (a late initial report goes to the Council to annul the appointment) with čl. 44 and 86d st. 6 of the law, where annulment follows a negative check;
   - čl. 19 st. 2 and 26 st. 4: at a promotion the last annual report is taken; čl. 19a st. 5 still asks those promoted for a form with all annexes;

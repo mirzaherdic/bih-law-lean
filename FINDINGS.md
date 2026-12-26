@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1010** (cross-checked: **1010**) · Candidates: **1271** · Rejected: **630**
+Certified: **1010** (cross-checked: **1010**) · Candidates: **1278** · Rejected: **630**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -31059,6 +31059,54 @@ Who: an institution, for example a municipal body, that receives a complaint abo
 - **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 11 st. 2 tač. g (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
   > na osnovu zakona koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu ličnih podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka
 
+### BIH-3176 · Complaint against a judge lodged with the Disciplinary Counsel: external experts have full access (Council rulebook on property reports čl. 13 st. 2 tač. b) vs secret for everyone but the Council (Zakon o VSTV čl. 71 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the experts who monitor the work of the Department for property reports, and the Disciplinary Counsel. Witness: the Counsel receives a complaint that a judge breached a duty and investigates it; no action has been filed; the Department does not have the complaint; an expert who follows the check of that judge's report asks to see it. The rulebook gives the expert full access to complaints and to the results of checking them; the law keeps the complaint and what the investigation gathered secret for all but the Council, at its request. Priority: the rulebook is issued under čl. 86i of the law; lex superior says the law applies but does not settle the pair. Doubts: (1) čl. 86h st. 2 of the law (63/23, later and special) gives the experts every document the Department holds, so a complaint the Department has is another case; the witness leaves it out; (2) the experts are engaged by the Council, and access through the Council at its request might be read as access of the Council itself, but čl. 71 names only the Council and st. 2 of the same article names the international experts separately; (3) čl. 86h st. 4 has the experts follow the disciplinary proceedings, but only after the Department informed the Counsel of irregularities, and it says nothing of complaints. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 13 st. 2 tač. b (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/EuDaTJz30ohz4nh78h77g=)
+  > Stručnjaci imaju potpuni pristup sljedećim podacima: … pritužbama protiv lica navedenih u izvještaju o imovini i interesima, rezultatima provjere pritužbi
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 71 st. 1 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Pritužba ili dopis koji zaprimi Ured disciplinskog tužioca u kojem se navode povrede dužnosti od strane sudija ili tužilaca, kao i informacije prikupljene tokom istrage predstavljaju tajnu, izuzev za Vijeće, po njegovom zahtjevu.
+
+### BIH-3177 · Secret data relevant to the work of the Department for property reports: external experts have full access (Council rulebook čl. 13 st. 2 tač. c) vs excluded from their access (Zakon o VSTV čl. 86h st. 2; Zakon o zaštiti tajnih podataka čl. 10)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the external experts and the staff of the Department. Witness: in an additional check the Department obtains a document classified under the secret data law (čl. 86f st. 7 of the law on the Council foresees that its staff use secret data); an expert without a security clearance asks for it. The rulebook gives full access to all data relevant to the Department's work, without exception; the law takes out data protected by the rules on secret data, and the secret data law allows access only on its own conditions. Priority: bylaw under law; lex superior says the law applies but does not settle. Doubts: (1) čl. 13 st. 1 of the rulebook speaks of data needed for the tasks of čl. 86h of the law, and st. 3 sends to the law on personal data (not to the one on secret data), so st. 2 may have to be read within čl. 86h; its words 'potpuni pristup' and 'svim podacima' do not say so; (2) 'osim' in čl. 86h st. 2 limits a right; the prohibition itself is in čl. 10 of the secret data law. An expert with a clearance is outside the witness. Čl. 7 st. 1 of the secret data law opens the grade INTERNO to all who work in a body: take a higher grade. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 13 st. 2 tač. c (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/EuDaTJz30ohz4nh78h77g=)
+  > Stručnjaci imaju potpuni pristup sljedećim podacima: … svim podacima relevantnim za izvršenje nadležnosti Odjela
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 86h st. 2 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Stručnjaci iz stava (1) ovog člana imaju neposredan i nesmetan pristup svim informacijama, podacima o licima i njihovim izvještajima, kao i dokumentaciji kojom raspolaže Odjel, osim podataka koji su zaštićeni propisima o zaštiti tajnih podataka.
+- **BiH (state)**, Zakon o zaštiti tajnih podataka, čl. 10 (Službeni glasnik BiH 54/05, 12/09) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fbacc872-428b-4f32-9bfb-b07f033cd18c&langTag=bs)
+  > Pristup tajnim podacima moguć je samo uz uslove utvrđene Zakonom i drugim podzakonskim propisima izdatim na osnovu Zakona, odnosno međunarodnim ili regionalnim sporazumima koje je zaključila Bosna i Hercegovina.
+
+### BIH-3178 · Complaint about a judge's property report received by the Disciplinary Counsel: passed on to the Department for property reports (Council rulebook čl. 27a st. 3) vs secret for everyone but the Council, at its request (Zakon o VSTV čl. 71 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the Office of the Disciplinary Counsel. Witness: a citizen writes to the Counsel that a judge's published report hides a flat; that alleges a breach of duty (čl. 56 st. 1 tač. l of the law); the Council has not asked for the letter. The rulebook has the Counsel pass it to the Department; the law makes it secret for all but the Council, and for the Council only at its request. Priority: bylaw under law; lex superior says the law applies but does not settle. Doubts: (1) the Department is a unit of the Council's Secretariat, so 'Vijeće' in čl. 71 might take it in; against it, the law names the Council, its Secretariat and the Department apart (čl. 15, 86f), and nobody asked for the letter here; (2) čl. 86c st. 2 of the law lets the Department act on reasoned complaints by anyone, but does not say that the Counsel hands over those it received; (3) the rulebook adds 'u skladu s primjenjivim procedurama Vijeća', which might leave room for the secrecy; (4) a complaint that alleges no breach of duty is outside čl. 71. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 27a st. 3 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/gztz5k76kjn45hPpk9UjTohz4nh78h77MM=)
+  > Prigovori/pritužbe na objavljene izvještaje o imovini i interesima i rezultate analiza i provjera izvještaja o imovini i interesima imenovanih nosilaca pravosudnih funkcija, kao i članova Vijeća, a koje zaprimi Ured disciplinskog tužioca VSTV-a BiH ili druga organizaciona jedinica VSTV-a BiH, prosljeđuju se Odjelu
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 71 st. 1 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Pritužba ili dopis koji zaprimi Ured disciplinskog tužioca u kojem se navode povrede dužnosti od strane sudija ili tužilaca, kao i informacije prikupljene tokom istrage predstavljaju tajnu, izuzev za Vijeće, po njegovom zahtjevu.
+
+### BIH-3179 · Immunity of the international staff who monitor the Department for property reports: immune from legal process of any kind under the Council's rulebook (čl. 17a st. 2) vs to be regulated by an agreement of the Council of Ministers and the Council (Zakon o VSTV čl. 91 st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the Council, and a court or prosecutor asked to proceed against such a person. Witness: an international expert in the monitoring programme is charged with an offence outside the work, and no agreement between the Council of Ministers and the Council covers it. By the rulebook the expert is immune from legal process of any kind; by the law immunities are regulated by that agreement, not by an act of the Council alone, and the only immunity the law gives itself is from civil liability for acts in office (čl. 71 st. 2). Priority: bylaw under law; lex superior says the law applies but does not settle; čl. 86i does not name immunity among the matters of the rulebook. Doubts: (1) the rulebook cites čl. 84 of the Financial Framework Partnership Agreement between the European Commission and BiH, which is not in the corpus and was not read: if that treaty gives the immunity, the rulebook only repeats it; (2) čl. 91 st. 7 speaks of immunities 'u vezi sa diplomatskim statusom', perhaps not of staff without that status, who then have no basis in the law at all; (3) whether an agreement under čl. 91 st. 7 exists was not checked. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 17a st. 2 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/FnFROtlhNRo=)
+  > cjelokupno međunarodno osoblje potrebno za provođenje vanjskog praćenja uživa imunitet tokom provođenja Programa, uključujući imunitet od pravnog postupka bilo koje vrste.
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 91 st. 7 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Privilegije i imuniteti u vezi sa diplomatskim statusom međunarodnih stručnjaka reguliraju se sporazumom između Vijeća ministara Bosne i Hercegovine i Vijeća.
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 71 st. 2 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Osoblje Vijeća i Ureda disciplinskog tužioca i međunarodni stručnjaci koji su potpisali ugovor s Vijećem ili su ustupljeni od strane stranih vlada neće biti odgovorni u građanskom postupku za bilo koju radnju učinjenu tokom vršenja svojih službenih dužnosti.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -37113,6 +37161,39 @@ o Penzioner.
   > ZAPOSLENI NA ODREĐENO VRIJEME | ZAPOSLENI NA NEODREĐENO VRIJEME | NEZAPOSLENI | STUDENT | PENZIONER | UKUPNO
 - **BiH (state)**, Zakon o zabrani diskriminacije, čl. 6 st. 1 tač. a (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
   > uključujući pristup zaposlenju, zanimanju i samozapošljavanju
+
+### BIH-3180 · Six-month work report of the Department for property reports: published within 21 days of the end of the period vs published only after the Council's next session has taken note of it (Council rulebook čl. 5 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the Department. Witness: the period ends on 30 June and the first session of the Council after it is on 22 July. The first sentence has the report published by 21 July; the third has it published after the Council took note of it, so not before 22 July. Not far-fetched: the Council's rules of procedure (Poslovnik VSTV čl. 26 st. 1) hold regular sessions, as a rule, in the third week of the month. Priority: one paragraph of one act, the same cases, no clause. Doubts: (1) the 21 days may be meant for making the report only, but the sentence says 'izraditi i objaviti'; (2) the president may call an extraordinary session in time (Poslovnik čl. 26 st. 4), which the Department cannot do itself: the witness is a period without one; (3) that the reporting period is the calendar half-year is not said. Low: a delay of days. The law asks only for one report a year (čl. 86g st. 2). The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 5 st. 1 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/EuDaTJz30ohz4nh78h77g=)
+  > Odjel je dužan izraditi i objaviti šestomjesečni izvještaj o radu, najkasnije u roku od 21 dana po okončanju izvještajnog perioda.
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 5 st. 1 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/EuDaTJz30ohz4nh78h77g=)
+  > Izvještaj o radu se dostavlja predsjedniku VSTV-a BiH i izlaže na prvoj narednoj sjednici Vijeća. Vijeće prima k znanju šestomjesečni izvještaj koji se potom, bez odlaganja, objavljuje na internetskoj stranici Vijeća.
+
+### BIH-3181 · Ending the engagement of an external expert before its term: the international partner may replace the expert at any moment (Council rulebook čl. 7 st. 14) vs only on the listed grounds (čl. 7 st. 15)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the international partner and the expert. Witness: after one year of four the partner wants another person as the expert; the expert has not resigned, is fit, and none of the grounds of st. 15 (resignation, lasting incapacity, serious breach, neglect, conflict of interest, conviction) is met. St. 14 allows the replacement at any moment and asks only for the procedure of engagement; st. 15 lets the term end early on one or more of the listed grounds, so a contrario not without one. The law engages the experts for four years (čl. 86h st. 1). Priority: one article of one act. Doubts: (1) the ban is an argument a contrario from a list that does not say 'samo'; (2) st. 14 may only say who starts a replacement and how, with st. 15 giving the grounds, and then both hold together; (3) if st. 14 is about one actor only (the partner), it may be the special rule. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 7 st. 14 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/FnFROtlhNRo=)
+  > Međunarodni partner može u svakom trenutku zamijeniti nezavisnog stručnjaka ili nekog od pomoćnog osoblja, u skladu s postupkom za njihovo zapošljavanje i angažman.
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 7 st. 15 (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/FnFROtlhNRo=)
+  > Mandat nezavisnog stručnjaka može biti okončan prije isteka na osnovu jednog ili više od sljedećih razloga:
+
+### BIH-3182 · External expert engaged at the age of 67: engaged for four years (Zakon o VSTV čl. 86h st. 1) vs engagement ends by itself at 70 (Council rulebook čl. 8 st. 2 tač. g)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-1800 (documentation/leads/mh-1800-property-reports-rulebook.md). Who: the Council, which engages the experts. Witness: it engages an expert aged 67, who meets every condition of čl. 8 of the rulebook. The law fixes the period at four years, to the age of 71; under the rulebook the engagement ends at 70, after three. Priority: bylaw under law; lex superior says the law applies but does not settle, and the narrower scope of the rulebook does not count across ranks. Doubts: (1) a term of four years may leave room for earlier ends that depend on the person, as with resignation or death; the law names none for the experts, while for judges it sets the age limit itself (čl. 90); (2) the Council could avoid the case by engaging nobody over 66, but the rulebook does not ask that; (3) čl. 86i lets the rulebook regulate the advisory role of the experts, perhaps with conditions of engagement. The rulebook's text is the project's own consolidation; the law's is the Parliamentary Assembly's unofficial one (their meta.json).
+
+- **BiH (state)**, Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine, čl. 86h st. 1 (Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs)
+  > Stručnjaci se angažiraju na period od četiri godine
+- **BiH (state)**, Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima, čl. 8 st. 2 tač. g (Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26) [source](https://www.sluzbenilist.ba/page/akt/3pWuN8XKvz8=)
+  > stručnjaci mogu biti angažovani na poziciji do navršetka 70 (sedamdeset) godina života, a po ispunjenju uslova starosnog kriterija automatski im prestaje angažman.
 
 ## Rejected candidates
 

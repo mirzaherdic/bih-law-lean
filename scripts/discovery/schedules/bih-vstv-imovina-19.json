@@ -1,0 +1,134 @@
+{
+ "act_dir": "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima",
+ "act": "Pravilnik Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine u vezi s izvještavanjem o imovini i interesima",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 20/24, 57/24, 37/25, 14/26, 20/26, 33/26, 86/26",
+ "version": "consolidated by the project from the gazette, to 86/26",
+ "id": "bih-vstv-imovina-19",
+ "module": "BihVstvImovina19",
+ "title": "Council rulebook on property and interest reports čl. 19 st. 1, 5, 6: time limit for each kind of report",
+ "situation": {
+  "name": "PropertyReport",
+  "doc": "A report on property and interests due from a judge, a prosecutor or a member of the Council, by its kind. Promotions, where the last annual report is used (čl. 19 st. 2), and the transitional first reports (čl. 33 st. 1) are left out."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kind",
+   "kind": "enum",
+   "type": "ReportKind",
+   "name": "the kind of report",
+   "evidence": {
+    "article": "čl. 19 st. 1",
+    "quote": "početni izvještaj"
+   },
+   "values": [
+    {
+     "ctor": "initial",
+     "label": "početni izvještaj",
+     "evidence": {
+      "article": "čl. 19 st. 1",
+      "quote": "početni izvještaj"
+     }
+    },
+    {
+     "ctor": "annual",
+     "label": "godišnji izvještaj",
+     "evidence": {
+      "article": "čl. 19 st. 5",
+      "quote": "godišnji izvještaj"
+     }
+    },
+    {
+     "ctor": "afterTerm",
+     "label": "kojem je prestao mandat",
+     "evidence": {
+      "article": "čl. 19 st. 6",
+      "quote": "kojem je prestao mandat"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "FilingLimit",
+  "doc": "the time limit for filing",
+  "values": [
+   {
+    "ctor": "days30",
+    "label": "30 dana od dana imenovanja"
+   },
+   {
+    "ctor": "april30",
+    "label": "do 30. aprila"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every kind of report the form lists (Prilog: Početni; Godišnji; Nakon prestanka mandata)",
+  "evidence": {
+   "article": "čl. 1 st. 1",
+   "quote": "postupak dostavljanja obrasca izvještaja o imovini i interesima iz člana 86. Zakona"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 19 st. 1",
+   "norm": "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima#cl-19-1",
+   "given": [
+    [
+     "kind",
+     "initial",
+     "početni izvještaj"
+    ]
+   ],
+   "when": [],
+   "out": "days30",
+   "evidence": "podnosi početni izvještaj za prethodnu kalendarsku godinu u roku od 30 dana od dana imenovanja na funkciju."
+  },
+  {
+   "cite": "čl. 19 st. 5",
+   "norm": "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima#cl-19-5",
+   "given": [
+    [
+     "kind",
+     "annual",
+     "godišnji izvještaj"
+    ]
+   ],
+   "when": [],
+   "out": "april30",
+   "evidence": "dostavlja Vijeću godišnji izvještaj do 30. aprila svake sljedeće godine."
+  },
+  {
+   "cite": "čl. 19 st. 6",
+   "norm": "state/pravilnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine-u-vezi-s-izvjestavanjem-o-imovini-i-interesima#cl-19-6",
+   "given": [
+    [
+     "kind",
+     "afterTerm",
+     "kojem je prestao mandat"
+    ]
+   ],
+   "when": [],
+   "out": "april30",
+   "evidence": "Sudija, tužilac odnosno član Vijeća, kojem je prestao mandat, Vijeću dostavlja izvještaj za godinu u kojoj mu je prestao mandat i za prvu narednu kalendarsku godinu nakon prestanka mandata, do 30. aprila godine koja slijedi kalendarsku godinu za koju se dostavlja izvještaj."
+  }
+ ],
+ "readings": [
+  "The report for the year in which the term ended is the report after the end of the term (st. 6), not an annual report (st. 5): st. 6 names the person whose term ended."
+ ],
+ "outside": [
+  {
+   "article": "čl. 19 st. 2",
+   "quote": "U postupku napredovanja kao početni izvještaj koristit će se posljednji godišnji izvještaj dostavljen za prethodnu kalendarsku godinu.",
+   "status": "unsupported",
+   "why": "no filing and no time limit: an earlier report takes the place of the initial one"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
