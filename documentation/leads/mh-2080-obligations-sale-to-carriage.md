@@ -18,6 +18,8 @@ Rule used for the pairs with the general part (corpus/notes/fbih--obligations.md
 | BIH-3365 | Solidity defects, later acquirer: own six months (645 st. 1) / predecessor's period (642) | own or derived right |
 | BIH-3366 | Carriers chosen by the consignor in one contract: joint liability (677 st. 3) / own part (678) | 'odredio' may mean separate contracts |
 
+Outcome in MH-2370: BIH-3362 and BIH-3363 proved once; BIH-3361 rejected (čl. 575 extends the liability of čl. 573 and 574) and BIH-3364 rejected (čl. 637 names the fixed price and the late contractor).
+
 ## Leads the issue named
 
 | Lead | Result |

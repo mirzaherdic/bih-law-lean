@@ -177423,7 +177423,7 @@
     "title": "Lease: the lessor is not liable for a defect the lessee knew of (čl. 574 st. 1) vs is liable for all defects if it claimed that there are none (čl. 575)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -177447,7 +177447,12 @@
     ],
     "explanation": "Who is affected: lessors and lessees under this law (leases regulated by special provisions are outside the chapter, čl. 568). Situation: the lessor claims that the thing has no defects, but it has one the lessee knows of, or could not have failed to notice, when the contract is concluded. Čl. 574 st. 1 frees the lessor from liability for it; čl. 575 makes it liable for 'all' defects. Neither is narrower: čl. 574 applies without any claim of the lessor, čl. 575 also to unknown defects, and neither names the other. The grid search (scripts/discovery/schedules/fbih-zoo-574.json) finds the same point. NOT in conflict: unknown defects, and leases in which the lessor claimed nothing. Doubts: (1) the heading of čl. 575 ('Proširenje odgovornosti za materijalne nedostatke') suggests that it widens the liability of čl. 573 and 574, so it may be the exception; (2) for sale the law solves the same case expressly and more narrowly (čl. 480 st. 3: only defects the buyer 'could easily notice'), which suggests that a defect actually known stays outside; the text of čl. 575 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 574, 575 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2080",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "The act's own words make čl. 575 an exception to čl. 574 st. 1, proved in Lean (MH-2370): BihLaw.Findings.Bih3361.not_genuine. Čl. 575 stands right after čl. 573 and 574 under the heading \"Proširenje odgovornosti za materijalne nedostatke\" and makes the lessor who denied every defect liable for \"sve nedostatke\". Liability can be extended only to cases in which there is none: minor defects (čl. 573 st. 2) and those the lessee knew or could not have missed (čl. 574 st. 1). If čl. 575 gave way to čl. 574, it would add nothing to čl. 573 for a defect that disturbs the use and is not minor (nothing_added_if_575_gives_way). This is an inference from heading, order and words, not a clause. The reading not taken: side by side the conditions cross and the two collide (conflict_literal). For sale, čl. 480 st. 3 extends the liability only to defects the buyer \"mogao lako opaziti\"; that is another contract, and čl. 575 says \"sve\" instead.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3361",
+      "theorem": "BihLaw.Findings.Bih3361.not_genuine"
+    }
   },
   {
     "id": "BIH-3362",
@@ -177476,9 +177481,27 @@
         "quote": "Kad se radi o neznatnom nedostatku, naručilac se ne može koristiti pravom na raskid ugovora."
       }
     ],
-    "explanation": "Who is affected: customers and contractors under a contract for work and, through čl. 641, under a building contract. Situation: the work has a small defect, duly notified, which can be removed only at excessive cost, and the contractor refuses to remove it. Čl. 618 st. 3 gives the customer, 'at its choice', a reduction of the remuneration or rescission; čl. 620 st. 4 bars rescission for an insignificant defect. The case is common: cost is most often excessive when the defect is small. Neither is narrower: čl. 618 st. 3 covers every defect, čl. 620 st. 4 also defects that are cheap to remove. The grid search (scripts/discovery/schedules/fbih-zoo-618.json) finds the same point. NOT in conflict: reduction of the remuneration and damages, which both leave. Doubts: (1) čl. 620 st. 4 can be read as a limit on every rescission because of defects (as čl. 131 in the general part), then it is an exception to čl. 618 st. 3 too; (2) or, by its place after st. 3, only as a limit on the rescission of čl. 620 st. 3, then čl. 618 st. 3 stands; the text says neither; (3) both 'preterani troškovi' and 'neznatan nedostatak' are open terms that a court decides. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 618, 620 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Who is affected: customers and contractors under a contract for work and, through čl. 641, under a building contract. Witness: a floor is slightly uneven; the work is usable and not contrary to the express terms; the customer gave due notice, and the contractor refuses the removal because it would cost far more than the defect takes from the value. If a court finds the costs excessive and the defect insignificant (two open terms), čl. 618 st. 3 gives the customer, 'at its choice', a reduction of the remuneration or rescission, and čl. 620 st. 4 bars rescission. Cost is most often excessive when the defect is small. Priority: the conditions cross. Čl. 618 st. 3 covers serious defects and work contrary to the express terms too, čl. 620 st. 4 also defects that are cheap to remove; no clause orders them. NOT in conflict: reduction of the remuneration and damages, which both leave. Doubts, two readings that point opposite ways and that the text does not decide: (1) čl. 620 st. 4 limits every rescission for a defect (its words name no paragraph; čl. 131 has the like general rule), so it is an exception to čl. 618 st. 3 (no_conflict_if_general_limit). It is a ban on using a power the same act gives; the fourth condition of docs/method/conflicts.md for reading such a ban as a limit (another ban on the same conduct that writes its exception) is missing, so the pair is not settled that way. (2) By its place after st. 3 it limits only the rescission of čl. 620 st. 3, and čl. 618 st. 3 stands (no_collision_if_only_after_time_limit). Formalized in MH-2370 (BihLaw.Findings.Bih3362.conflict, GenuineConflict). Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); not compared with the gazette. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts have the same words, so this record covers them too; that the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2080",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3362",
+      "theorem": "BihLaw.Findings.Bih3362.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zahteva preterane troškove",
+        "article": "čl. 618 st. 3",
+        "decided_by": "the court that decides the dispute",
+        "why": "the law gives no measure for when the costs of removal are excessive"
+      },
+      {
+        "term": "neznatnom nedostatku",
+        "article": "čl. 620 st. 4",
+        "decided_by": "the court that decides the dispute",
+        "why": "the law gives no measure for when a defect is insignificant"
+      }
+    ]
   },
   {
     "id": "BIH-3363",
@@ -177512,20 +177535,33 @@
         "act": "Zakon o obligacionim odnosima",
         "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
         "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "article": "čl. 626 st. 2",
+        "quote": "U tom slučaju, poslenik ima pravo na naknadu samo ako je stvar propala ili bila oštećena posle dolaska naručioca u docnju, ili ako se naručilac nije odazvao njegovom urednom pozivu da stvar pregleda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
         "article": "čl. 601 st. 2",
         "quote": "Ali ugovor ostaje ugovor o delu ako se naručilac obavezao dati bitan deo materijala potreban za izradu stvari."
       }
     ],
-    "explanation": "Who is affected: customers and contractors who each give a part of the material. Situation: the thing is destroyed by chance before the handover, the customer not being in delay. Čl. 601 st. 2 names such contracts expressly (the customer gives 'an essential part of the material', so the rest comes from the contractor). Čl. 625 st. 1 puts the risk on the contractor because it gave material, čl. 626 st. 1 on the customer because it did. The whole risk of one thing cannot lie on both. The grid search (scripts/discovery/schedules/fbih-zoo-625.json) finds the same point, and no gap. NOT in conflict: material from one party only, delay of the customer (čl. 625 st. 3) and a thing already approved (čl. 625 st. 2). Doubts: (1) 'dao materijal' may mean the whole or the main material, so that no rule, or the rule for the main part, covers the mixed case; (2) the two rules may be read together, each party bearing the loss of its own material; but čl. 625 st. 1 also takes the contractor's remuneration away, and čl. 626 st. 1 speaks of the risk of the thing, not of the material. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 625, 626, 601 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+    "explanation": "Who is affected: customers and contractors who each give a part of the material. Witness: the customer gave the wood, an essential part, the contractor the rest of the material for a cupboard; a fire nobody caused destroys it before the handover; the customer is not in delay. Čl. 601 st. 2 names such contracts expressly (the customer gives 'bitan deo materijala', so the rest comes from the contractor). Čl. 625 st. 1 puts the risk on the contractor because it gave material, čl. 626 st. 1 on the customer because it did. The whole risk of one thing cannot lie on both. Priority: the conditions cross (each article also covers the case in which only its party gave material) and no clause orders them. NOT in conflict: material from one party only, delay of the customer (čl. 625 st. 3) and a thing handed over or approved (čl. 625 st. 2). Doubts: (1) 'dao materijal' may mean the whole material, since čl. 601 st. 2 says 'deo' where a part is meant; then the articles never meet (no_collision_if_whole), but the mixed contract has no rule on risk. (2) Each party may bear the loss of its own material (no_collision_if_own_material). In the ordinary case that meets both articles, for čl. 626 st. 2 also denies the contractor its remuneration as a rule (the earlier version of this record overlooked that). But the articles speak of the risk of the thing, and the reading does not reach the second case of čl. 626 st. 2: where the customer did not answer a due call to inspect, the contractor has a right to remuneration, while čl. 625 st. 1 gives none as long as the thing is not handed over (conflict_remuneration). That case needs a customer with a justified reason, or the work counts as received (čl. 614 st. 2). Formalized in MH-2370 (BihLaw.Findings.Bih3363.conflict, GenuineConflict). Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); not compared with the gazette. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts have the same words, so this record covers them too; that the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2080",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3363",
+      "theorem": "BihLaw.Findings.Bih3363.conflict"
+    }
   },
   {
     "id": "BIH-3364",
     "title": "Building contract with a fixed price and a late contractor: the rise above five per cent (čl. 636 st. 2, 3) vs only the rise above ten per cent (čl. 637)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -177567,7 +177603,12 @@
     ],
     "explanation": "Who is affected: building contractors and customers. Situation: the parties agreed that the price will not change; the contractor is late through its own fault; before the agreed end of the works the prices of the elements rose so that the works should cost 12 per cent more. Čl. 636 st. 2 and 3 let the late contractor claim the difference above five per cent (seven per cent); čl. 637 st. 2 only the difference above ten (two per cent). St. 1 of čl. 636, for the contractor who was on time, yields to the contract ('Ako ugovorom u pogledu izmene cene nije predviđeno što drugo'); st. 2 does not repeat those words. NOT in conflict: contracts without such a clause, contractors on time (čl. 636 st. 1 yields), and rises after the delay (excluded by čl. 636 st. 4 and 637 st. 2). Doubt: the clause on a fixed price is the special case ('i pored ovakve odredbe ugovora'), and st. 2 may silently share the condition of st. 1; otherwise a late contractor would stand better than one on time, which nobody can have wanted. This is probably a drafting slip; the text leaves it open. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 636, 637 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
     "found_in": "MH-2080",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Čl. 637 takes contracts with a fixed price out of čl. 636, also for the late contractor, proved in Lean (MH-2370): BihLaw.Findings.Bih3364.not_genuine. (1) Čl. 637 says what such a clause does: \"i pored ovakve odredbe ugovora\" presupposes that the clause otherwise shuts out the claims of čl. 636. (2) It has the late contractor in view: st. 2 speaks of a rise \"posle njegovog dolaska u docnju\", so its ten per cent for earlier rises is meant for that contractor too; čl. 639 st. 2, the mirror rule, says \"a oni su izvršeni u ugovorenom roku\" where only work on time is meant. (3) Otherwise a contractor late through its own fault could claim more than one on time, whose claim yields to the contract (čl. 636 st. 1). Čl. 636 st. 2 keeps its use without such a clause (late_not_empty). This is an inference, not a clause. The reading not taken: st. 2 does not repeat the reservation of st. 1, so it stands against the clause, and at a rise of 12 per cent čl. 636 gives seven per cent, čl. 637 two (conflict_literal). The RS text of the law has čl. 20 (parties may depart from the law unless a provision or its meaning says otherwise), which points the same way; the article is missing from the FBiH text in the corpus and is not relied on.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3364",
+      "theorem": "BihLaw.Findings.Bih3364.not_genuine"
+    }
   },
   {
     "id": "BIH-3365",

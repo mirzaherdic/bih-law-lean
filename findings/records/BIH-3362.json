@@ -25,7 +25,25 @@
       "quote": "Kad se radi o neznatnom nedostatku, naručilac se ne može koristiti pravom na raskid ugovora."
     }
   ],
-  "explanation": "Who is affected: customers and contractors under a contract for work and, through čl. 641, under a building contract. Situation: the work has a small defect, duly notified, which can be removed only at excessive cost, and the contractor refuses to remove it. Čl. 618 st. 3 gives the customer, 'at its choice', a reduction of the remuneration or rescission; čl. 620 st. 4 bars rescission for an insignificant defect. The case is common: cost is most often excessive when the defect is small. Neither is narrower: čl. 618 st. 3 covers every defect, čl. 620 st. 4 also defects that are cheap to remove. The grid search (scripts/discovery/schedules/fbih-zoo-618.json) finds the same point. NOT in conflict: reduction of the remuneration and damages, which both leave. Doubts: (1) čl. 620 st. 4 can be read as a limit on every rescission because of defects (as čl. 131 in the general part), then it is an exception to čl. 618 st. 3 too; (2) or, by its place after st. 3, only as a limit on the rescission of čl. 620 st. 3, then čl. 618 st. 3 stands; the text says neither; (3) both 'preterani troškovi' and 'neznatan nedostatak' are open terms that a court decides. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 618, 620 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Who is affected: customers and contractors under a contract for work and, through čl. 641, under a building contract. Witness: a floor is slightly uneven; the work is usable and not contrary to the express terms; the customer gave due notice, and the contractor refuses the removal because it would cost far more than the defect takes from the value. If a court finds the costs excessive and the defect insignificant (two open terms), čl. 618 st. 3 gives the customer, 'at its choice', a reduction of the remuneration or rescission, and čl. 620 st. 4 bars rescission. Cost is most often excessive when the defect is small. Priority: the conditions cross. Čl. 618 st. 3 covers serious defects and work contrary to the express terms too, čl. 620 st. 4 also defects that are cheap to remove; no clause orders them. NOT in conflict: reduction of the remuneration and damages, which both leave. Doubts, two readings that point opposite ways and that the text does not decide: (1) čl. 620 st. 4 limits every rescission for a defect (its words name no paragraph; čl. 131 has the like general rule), so it is an exception to čl. 618 st. 3 (no_conflict_if_general_limit). It is a ban on using a power the same act gives; the fourth condition of docs/method/conflicts.md for reading such a ban as a limit (another ban on the same conduct that writes its exception) is missing, so the pair is not settled that way. (2) By its place after st. 3 it limits only the rescission of čl. 620 st. 3, and čl. 618 st. 3 stands (no_collision_if_only_after_time_limit). Formalized in MH-2370 (BihLaw.Findings.Bih3362.conflict, GenuineConflict). Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); not compared with the gazette. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts have the same words, so this record covers them too; that the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3362",
+    "theorem": "BihLaw.Findings.Bih3362.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zahteva preterane troškove",
+      "article": "čl. 618 st. 3",
+      "decided_by": "the court that decides the dispute",
+      "why": "the law gives no measure for when the costs of removal are excessive"
+    },
+    {
+      "term": "neznatnom nedostatku",
+      "article": "čl. 620 st. 4",
+      "decided_by": "the court that decides the dispute",
+      "why": "the law gives no measure for when a defect is insignificant"
+    }
+  ]
 }

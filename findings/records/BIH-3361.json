@@ -3,7 +3,7 @@
   "title": "Lease: the lessor is not liable for a defect the lessee knew of (čl. 574 st. 1) vs is liable for all defects if it claimed that there are none (čl. 575)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who is affected: lessors and lessees under this law (leases regulated by special provisions are outside the chapter, čl. 568). Situation: the lessor claims that the thing has no defects, but it has one the lessee knows of, or could not have failed to notice, when the contract is concluded. Čl. 574 st. 1 frees the lessor from liability for it; čl. 575 makes it liable for 'all' defects. Neither is narrower: čl. 574 applies without any claim of the lessor, čl. 575 also to unknown defects, and neither names the other. The grid search (scripts/discovery/schedules/fbih-zoo-574.json) finds the same point. NOT in conflict: unknown defects, and leases in which the lessor claimed nothing. Doubts: (1) the heading of čl. 575 ('Proširenje odgovornosti za materijalne nedostatke') suggests that it widens the liability of čl. 573 and 574, so it may be the exception; (2) for sale the law solves the same case expressly and more narrowly (čl. 480 st. 3: only defects the buyer 'could easily notice'), which suggests that a defect actually known stays outside; the text of čl. 575 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 574, 575 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "The act's own words make čl. 575 an exception to čl. 574 st. 1, proved in Lean (MH-2370): BihLaw.Findings.Bih3361.not_genuine. Čl. 575 stands right after čl. 573 and 574 under the heading \"Proširenje odgovornosti za materijalne nedostatke\" and makes the lessor who denied every defect liable for \"sve nedostatke\". Liability can be extended only to cases in which there is none: minor defects (čl. 573 st. 2) and those the lessee knew or could not have missed (čl. 574 st. 1). If čl. 575 gave way to čl. 574, it would add nothing to čl. 573 for a defect that disturbs the use and is not minor (nothing_added_if_575_gives_way). This is an inference from heading, order and words, not a clause. The reading not taken: side by side the conditions cross and the two collide (conflict_literal). For sale, čl. 480 st. 3 extends the liability only to defects the buyer \"mogao lako opaziti\"; that is another contract, and čl. 575 says \"sve\" instead.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3361",
+    "theorem": "BihLaw.Findings.Bih3361.not_genuine"
+  }
 }

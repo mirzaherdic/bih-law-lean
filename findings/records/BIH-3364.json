@@ -3,7 +3,7 @@
   "title": "Building contract with a fixed price and a late contractor: the rise above five per cent (čl. 636 st. 2, 3) vs only the rise above ten per cent (čl. 637)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who is affected: building contractors and customers. Situation: the parties agreed that the price will not change; the contractor is late through its own fault; before the agreed end of the works the prices of the elements rose so that the works should cost 12 per cent more. Čl. 636 st. 2 and 3 let the late contractor claim the difference above five per cent (seven per cent); čl. 637 st. 2 only the difference above ten (two per cent). St. 1 of čl. 636, for the contractor who was on time, yields to the contract ('Ako ugovorom u pogledu izmene cene nije predviđeno što drugo'); st. 2 does not repeat those words. NOT in conflict: contracts without such a clause, contractors on time (čl. 636 st. 1 yields), and rises after the delay (excluded by čl. 636 st. 4 and 637 st. 2). Doubt: the clause on a fixed price is the special case ('i pored ovakve odredbe ugovora'), and st. 2 may silently share the condition of st. 1; otherwise a late contractor would stand better than one on time, which nobody can have wanted. This is probably a drafting slip; the text leaves it open. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 636, 637 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Čl. 637 takes contracts with a fixed price out of čl. 636, also for the late contractor, proved in Lean (MH-2370): BihLaw.Findings.Bih3364.not_genuine. (1) Čl. 637 says what such a clause does: \"i pored ovakve odredbe ugovora\" presupposes that the clause otherwise shuts out the claims of čl. 636. (2) It has the late contractor in view: st. 2 speaks of a rise \"posle njegovog dolaska u docnju\", so its ten per cent for earlier rises is meant for that contractor too; čl. 639 st. 2, the mirror rule, says \"a oni su izvršeni u ugovorenom roku\" where only work on time is meant. (3) Otherwise a contractor late through its own fault could claim more than one on time, whose claim yields to the contract (čl. 636 st. 1). Čl. 636 st. 2 keeps its use without such a clause (late_not_empty). This is an inference, not a clause. The reading not taken: st. 2 does not repeat the reservation of st. 1, so it stands against the clause, and at a rise of 12 per cent čl. 636 gives seven per cent, čl. 637 two (conflict_literal). The RS text of the law has čl. 20 (parties may depart from the law unless a provision or its meaning says otherwise), which points the same way; the article is missing from the FBiH text in the corpus and is not relied on.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3364",
+    "theorem": "BihLaw.Findings.Bih3364.not_genuine"
+  }
 }

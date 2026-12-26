@@ -30,11 +30,24 @@
       "act": "Zakon o obligacionim odnosima",
       "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
       "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "article": "čl. 626 st. 2",
+      "quote": "U tom slučaju, poslenik ima pravo na naknadu samo ako je stvar propala ili bila oštećena posle dolaska naručioca u docnju, ili ako se naručilac nije odazvao njegovom urednom pozivu da stvar pregleda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
       "article": "čl. 601 st. 2",
       "quote": "Ali ugovor ostaje ugovor o delu ako se naručilac obavezao dati bitan deo materijala potreban za izradu stvari."
     }
   ],
-  "explanation": "Who is affected: customers and contractors who each give a part of the material. Situation: the thing is destroyed by chance before the handover, the customer not being in delay. Čl. 601 st. 2 names such contracts expressly (the customer gives 'an essential part of the material', so the rest comes from the contractor). Čl. 625 st. 1 puts the risk on the contractor because it gave material, čl. 626 st. 1 on the customer because it did. The whole risk of one thing cannot lie on both. The grid search (scripts/discovery/schedules/fbih-zoo-625.json) finds the same point, and no gap. NOT in conflict: material from one party only, delay of the customer (čl. 625 st. 3) and a thing already approved (čl. 625 st. 2). Doubts: (1) 'dao materijal' may mean the whole or the main material, so that no rule, or the rule for the main part, covers the mixed case; (2) the two rules may be read together, each party bearing the loss of its own material; but čl. 625 st. 1 also takes the contractor's remuneration away, and čl. 626 st. 1 speaks of the risk of the thing, not of the material. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts of the law have čl. 625, 626, 601 with the same words, so this record covers them too. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
+  "explanation": "Who is affected: customers and contractors who each give a part of the material. Witness: the customer gave the wood, an essential part, the contractor the rest of the material for a cupboard; a fire nobody caused destroys it before the handover; the customer is not in delay. Čl. 601 st. 2 names such contracts expressly (the customer gives 'bitan deo materijala', so the rest comes from the contractor). Čl. 625 st. 1 puts the risk on the contractor because it gave material, čl. 626 st. 1 on the customer because it did. The whole risk of one thing cannot lie on both. Priority: the conditions cross (each article also covers the case in which only its party gave material) and no clause orders them. NOT in conflict: material from one party only, delay of the customer (čl. 625 st. 3) and a thing handed over or approved (čl. 625 st. 2). Doubts: (1) 'dao materijal' may mean the whole material, since čl. 601 st. 2 says 'deo' where a part is meant; then the articles never meet (no_collision_if_whole), but the mixed contract has no rule on risk. (2) Each party may bear the loss of its own material (no_collision_if_own_material). In the ordinary case that meets both articles, for čl. 626 st. 2 also denies the contractor its remuneration as a rule (the earlier version of this record overlooked that). But the articles speak of the risk of the thing, and the reading does not reach the second case of čl. 626 st. 2: where the customer did not answer a due call to inspect, the contractor has a right to remuneration, while čl. 625 st. 1 gives none as long as the thing is not handed over (conflict_remuneration). That case needs a customer with a justified reason, or the work counts as received (čl. 614 st. 2). Formalized in MH-2370 (BihLaw.Findings.Bih3363.conflict, GenuineConflict). Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); not compared with the gazette. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later. The same holds in RS and Brčko (MH-2350): their texts have the same words, so this record covers them too; that the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md).",
   "found_in": "MH-2080",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3363",
+    "theorem": "BihLaw.Findings.Bih3363.conflict"
+  }
 }
