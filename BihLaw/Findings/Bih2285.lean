@@ -24,10 +24,11 @@ tač. 1 a); the fourth indent has none, so `yields` is unset. Čl. 28 tač. 3 g)
 competence at first and second instance, and is not read as such a reservation (as in BIH-1866). The other reading: `settled_if_reservation`.
 
 **Priority.** The ZM is later and its rule strictly narrower. The clause of ZS čl. 80 st. 2 points to the ZS. The rules point opposite ways,
-which `docs/method/conflicts.md` keeps as a finding (BIH-1600). The ZM has no clause of its own on contrary laws, so "Two laws that each claim
-priority" does not apply: čl. 13 ('postupak vode sudovi određeni ovim zakonom') names courts and says nothing of other laws; čl. 201 ('uskladit će se
-odredbe … drugih propisa iz oblasti zaštite prava djece i maloljetnika sa ovim zakonom') orders laws to be aligned and does not name the ZS. If either
-were such a clause, being later it would settle the pair (`settled_if_juvenile_law_has_clause`).
+which `docs/method/conflicts.md` keeps as a finding (BIH-1600). That holds only if the ZM has no clause of its own on contrary laws ("Two laws that
+each claim priority"). Čl. 11, added here in the cross-check (MH-2103), may be one: the criminal laws it names 'i drugi opći propisi, primjenjuju se ako
+ovim zakonom nije drugačije propisano'. Whether 'drugi opći propisi' reaches the ZS is open, and the finding stays a candidate. No such clause: čl. 13 ('postupak vode sudovi određeni ovim zakonom') names courts and says nothing of other laws; čl. 201 ('uskladit će se
+odredbe … drugih propisa iz oblasti zaštite prava djece i maloljetnika sa ovim zakonom') orders laws to be aligned and does not name the ZS. If any of
+these were such a clause, being later it would settle the pair (`settled_if_juvenile_law_has_clause`).
 -/
 
 namespace BihLaw.Findings.Bih2285
@@ -189,7 +190,7 @@ theorem settled_if_reservation :
       { municipalCourt with overrides := fun _ => False, yields := fun src => src.act ≠ courtsAct } :=
   settled_unless_clause _ _ _ (fun h => h)
 
-/-- If the ZM had a clause of its own (čl. 13 or 201 so read), the later clause would count and the earlier not, against this law. -/
+/-- If the ZM has a clause of its own (čl. 11, 13 or 201 so read), the later clause would count and the earlier not, against this law. -/
 theorem settled_if_juvenile_law_has_clause :
     Settled { secondInstanceCourt with overrides := fun src => src.act = courtsAct }
       { municipalCourt with overrides := fun src => src.act ≠ courtsAct ∧ src.act ≠ juvenileLawSource.act } :=
