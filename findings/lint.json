@@ -4255,6 +4255,21 @@
   "found_in": "MH-2217"
  },
  {
+  "id": "LINT-00319",
+  "category": "broken_internal_ref",
+  "act": "state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina",
+  "article": "čl. 17",
+  "quote": "stava (3) tačka c) ovog člana",
+  "target": "čl. 17 st. 3",
+  "target_act": "state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina",
+  "target_article": "čl. 17",
+  "target_paragraph": 3,
+  "evidence": "state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina čl. 17 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateOdlukaOUvjetimaIPostupkuOstvarivanjaPravaNaOslobadjanje.lint_00319",
+  "found_in": "MH-2235"
+ },
+ {
   "id": "LINT-00320",
   "category": "broken_internal_ref",
   "act": "state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini",

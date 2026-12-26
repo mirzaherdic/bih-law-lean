@@ -60,6 +60,21 @@ finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na
 
 - **Amendments**: act lists 2005–2026, no act amending 28/22 (issues with an empty act list not covered are named in `meta.json`).
 
+## Decision on exemption from import and export duties (MH-2235)
+
+`corpus/state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina`, built by `scripts/corpus/state_customs_exemptions.py`. Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| Odluka 24/18 (17. 4. 2018) | act page of sluzbenilist.ba, `PQMVaPuNJM0=`, free | The text, 104 articles; its five annexes are ten images on the page |
+| Annexes 1 to 5 | the same images | Transcribed by hand: `scripts/corpus/transcribed/state-customs-exemptions-annexes-24-18.txt` |
+| Gazette pages of 24/18 | UIO, `uino.gov.ba/portal/wp-content/uploads/PROPISI/3_Carina/4_Odluke/B/B-11-Odluka-…-B.pdf`; annexes `B-11-1-P1-…` to `B-11-5-P5-…` (scans with an OCR layer) | Compared word by word: only misread letters and page headers differ. The OCR layer of annex 2 holds one line, so annex 2 was not compared |
+| Odluka 79/26 (4. 11. 2026) | act page `N7GJhgqwpNs=`; gazette pages in the UIO folder, `B-H-S-11-6-…-79-26-04-11-2026.pdf` (three languages, text layer) | Applied by `amend.py` (3 edits); both texts agree |
+
+- **UIO notices** on the decision (`B-11-5-2-…-19-04-18.pdf`, `B-11-5-3-…-26-12-18.pdf`): applied from 25. 4. 2018; how UIO reads čl. 24, 26 and 34. Not law, not ingested.
+- **Related, not ingested**: the instruction of the Ministry of Civil Affairs on certificates that an international agreement gives a ground for exemption (8/19), used under čl. 92 st. 1 tač. a.
+- **Repealed by it** (čl. 103), not in `corpus/`: decisions 19/05 (four), 77/10 and their amendments.
+
 ## Tax bylaws (MH-74)
 
 | Legal order | Bylaw (law it implements) | Source | Status |
@@ -227,7 +242,7 @@ The act lists show the titles only: which decree replaced which has to be read i
 | Bylaw | Gazette | Act page | Needed? |
 |---|---|---|---|
 | Odluka o provođenju Zakona o carinskoj politici u BiH (čl. 276 st. 1) | 13/19; 54/19, 21/20, 47/21 (twice), 49/21, 4/22, 23/22, 6/23, 28/26 | `WUZrKpU9vmY=` | **Ingested in part** (MH-2236, below): the chapters of the articles whose breach the customs misdemeanours law 28/22 čl. 30–32 fines (28–32, 41, 106, 107, 112, 184, 203, 210, 222, 225, 272, 277, 279, 280, 288, 316, 374, 410, 411, 413, 414, 417–431, 448, 449, 452, 462, 492–494) and čl. 566 (application). The technical annexes are not |
-| Odluka o uvjetima i postupku ostvarivanja prava na oslobađanje od plaćanja uvoznih i izvoznih dažbina (čl. 208) | 24/18; 79/26 | `PQMVaPuNJM0=`; `N7GJhgqwpNs=` | Yes: it sets the conditions of the exemptions of čl. 207 and began their application |
+| Odluka o uvjetima i postupku ostvarivanja prava na oslobađanje od plaćanja uvoznih i izvoznih dažbina (čl. 208) | 24/18; 79/26 | `PQMVaPuNJM0=`; `N7GJhgqwpNs=` | **Ingested** (MH-2235, below): it sets the conditions of the exemptions of čl. 207 and began their application |
 | Odluka o nepreferencijalnom porijeklu robe (čl. 32 st. 2) | 37/19 | `8M2Y9PAXFHQ=` | Not now: mostly technical rules per tariff heading |
 
 ## Decision implementing the customs policy law (MH-2236)

@@ -38885,7 +38885,7 @@ e) odličan.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **160** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **161** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -39826,6 +39826,12 @@ broken internal reference: 2
 
 - LINT-00320 (probable, broken internal reference) čl. 289: “stava (1) tačka b), stava (2) tačka c), stava (3) tačka d), stava (4) tačka d) i stava (5) tačka d) ovog člana” → čl. 289 st. 3 tač. d. state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini čl. 289 st. 3 lists 3 lettered points (a, b, c) and no point d. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateOdlukaOProvodjenjuZakonaOCarinskojPoliticiUBosniIHerceg.lint_00320`
 - LINT-00321 (probable, broken internal reference) čl. 331: “člana 289. stav (3) tač. a), c) i d) ove odluke” → čl. 289 st. 3 tač. d. state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini čl. 289 st. 3 lists 3 lettered points (a, b, c) and no point d. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateOdlukaOProvodjenjuZakonaOCarinskojPoliticiUBosniIHerceg.lint_00321`
+
+### corpus/state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina
+
+broken internal reference: 1
+
+- LINT-00319 (certain, broken internal reference) čl. 17: “stava (3) tačka c) ovog člana” → čl. 17 st. 3. state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina čl. 17 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateOdlukaOUvjetimaIPostupkuOstvarivanjaPravaNaOslobadjanje.lint_00319`
 
 ### corpus/state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine
 

@@ -41,6 +41,20 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
   - čl. 4 tač. a ('lice' in three points) with 28/22 čl. 2 tač. g (five points);
   - čl. 4 tač. d and čl. 276 st. 2 cite čl. 32 st. 3 for a regulation that st. 2 provides for.
 
+## Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235)
+
+Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina` (24/18, 79/26); no norms yet
+
+- **Dates.** In force 25. 4. 2018, the day čl. 207 of the customs policy law began to apply; 79/26 in force 12. 11. 2026 (car for a disabled person: 45.000 KM for 30.000 KM, čl. 60 st. 4).
+- **Structure**: definitions čl. 1–3; one section (odjeljak A to AT) for each of the 41 exemptions of čl. 207 tač. a of the law, in its order, čl. 4–92: as a rule one article on the condition and the ban on disposal, one
+  on the request and decision; common rules čl. 93–95 (30 days for a decision, end of customs supervision); export duties čl. 96, 97; final provisions čl. 98–104; annexes 1–5 are lists of goods by tariff code.
+- **How a request is decided** differs by section: in the administrative procedure, by a note in the declaration or on the request, or orally.
+- **Leads, not searched** (seen at ingest):
+  - čl. 36 st. 1 exempts the goods of annex 1 'bez obzira na to ko je primalac'; the law's čl. 207 tač. a, 17 names goods 'namijenjeni obrazovnim, naučnim ili kulturološkim ustanovama ili organizacijama';
+  - limits the law's čl. 207 does not state: value of a gift (čl. 18, 26), of small consignments (čl. 24), of a car for a disabled person (čl. 60 st. 4), excluded goods; the law's čl. 208 leaves 'uslove i postupak' to the decision;
+  - čl. 93 st. 2 (30 days) and the time limits of the administrative and indirect tax procedure laws;
+  - VAT law čl. 26 tač. 2 (customs exemptions carry over to VAT, except čl. 207 tač. a, 1 to 6).
+
 ## Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236)
 
 Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt; no norms yet

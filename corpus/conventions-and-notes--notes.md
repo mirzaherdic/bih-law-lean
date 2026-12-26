@@ -31,6 +31,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
 | Zakon o carinskoj politici u BiH (MH-2227) | `notes/state--indirect-taxation.md` |
+| Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235) | `notes/state--indirect-taxation.md` |
 | Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236) | `notes/state--indirect-taxation.md` |
 | Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state--judiciary.md` |
 | Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state--judiciary.md` |

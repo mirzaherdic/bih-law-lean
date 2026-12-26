@@ -329,6 +329,7 @@ Every section of the source records in this directory and the files that hold it
 | SBK: police allowances: the Government's decree and the police collective agreement (MH-2217) | `canton-srednjobosanski--government-and-pay` |
 | State decisions on de minimis aid (MH-2223) | `state--finance` |
 | Customs policy law (MH-2227) | `state--finance` |
+| Decision on exemption from import and export duties (MH-2235) | `state--finance` |
 | Decision implementing the customs policy law (MH-2236) | `state--finance` |
 | Kanton 10: Constitution (MH-2241) | `canton-10` |
 | Županija Posavska: Constitution (MH-2241) | `canton-posavski` |
