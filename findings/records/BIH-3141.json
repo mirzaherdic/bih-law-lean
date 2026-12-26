@@ -25,7 +25,11 @@
       "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu"
     }
   ],
-  "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. The RS rule also covers renunciation, withdrawal and agreements, for which see BIH-3140. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3141",
+    "theorem": "BihLaw.Findings.Bih3141.conflict"
+  }
 }

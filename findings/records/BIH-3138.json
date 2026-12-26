@@ -1,6 +1,6 @@
 {
   "id": "BIH-3138",
-  "title": "Resident of the Brčko Distrikt who has already chosen or changed entity citizenship once: no second change (Zakon o državljanstvu RS čl. 30 st. 4) vs a change on request without limit (Zakon o državljanstvu BiH čl. 30 st. 1)",
+  "title": "Resident of the Brčko Distrikt who has already once chosen or changed to the citizenship of Republika Srpska: no second time (Zakon o državljanstvu RS čl. 30 st. 4) vs a change on request without limit (Zakon o državljanstvu BiH čl. 30 st. 1)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo."
     }
   ],
-  "explanation": "A man living in Brčko chose the citizenship of Republika Srpska, later changed it to that of the Federation, and now wants the first one back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The RS law allows it once on the basis of residence in Brčko and so refuses him. Twin of BIH-2336 (FBiH law). Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to Republika Srpska and change there under čl. 29 st. 1. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A man living in Brčko chose the citizenship of Republika Srpska, later changed it to that of the Federation, and now wants the first one back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The RS law allows it once on the basis of residence in Brčko and so refuses him. Twin of BIH-2336 (FBiH law). The RS law counts only how often the citizenship of Republika Srpska was chosen or taken by change, so an earlier choice of the Federation's does not use up the right. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, and then nothing collides (no_collision_if_left_to_entities), but it names none and leaves no power to set them; (2) he may move to Republika Srpska and change there under čl. 29 st. 1. The law of the Brčko Distrikt on the choice and change of entity citizenship (32/09 čl. 4 st. 4) has the same limit for a change; it too must agree with the state law (its čl. 1 st. 3) and settles nothing. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on the same reading as BIH-2336. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3138",
+    "theorem": "BihLaw.Findings.Bih3138.conflict"
+  }
 }

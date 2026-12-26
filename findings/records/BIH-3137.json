@@ -34,7 +34,11 @@
       "quote": "Lice koje izgubi državljanstvo BiH istovremeno gubi i državljanstvo entiteta."
     }
   ],
-  "explanation": "The Federal Ministry releases a man whose address can no longer be found. The ruling appears in the Službene novine Federacije on 1 March and in the Službeni glasnik BiH on 20 March, or never. By the FBiH law his citizenship of the Federation ended on 1 March; by the state law he was a citizen of BiH until 20 March, and the two citizenships end together. Twin of BIH-3136 (RS law). Doubts: (1) each law may be read as dating only its own citizenship, but the state law says that the two end at the same time; (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The Federal Ministry releases a man whose address can no longer be found. The ruling appears in the Službene novine Federacije on 1 March and in the Službeni glasnik BiH on 20 March, or never. By the FBiH law his citizenship of the Federation ended on 1 March; by the state law he was a citizen of BiH until 20 March, and the two citizenships end together. Twin of BIH-3136 (RS law). Doubts: (1) each law may be read as dating only its own citizenship, and then nothing collides (no_collision_if_each_its_own), but both laws say that the two end at the same time (FBiH law čl. 2 st. 2, state law čl. 27); (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 from čl. 24 st. 2 of the state law with its čl. 27, for a release that could take effect when first published, also where it is never published in the Službeni glasnik BiH. Renunciation and withdrawal are decided by the Ministry of Civil Affairs (FBiH law čl. 33 tač. d). Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3137",
+    "theorem": "BihLaw.Findings.Bih3137.conflict"
+  }
 }

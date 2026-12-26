@@ -34,7 +34,11 @@
       "quote": "Lice koje izgubi državljanstvo BiH istovremeno gubi i državljanstvo entiteta."
     }
   ],
-  "explanation": "The ministry releases a man whose address can no longer be found. The ruling appears in the Službeni glasnik Republike Srpske on 1 March and in that of BiH on 20 March, or never. By the RS law his citizenship of Republika Srpska ended on 1 March, and with it that of BiH (čl. 2 st. 2). By the state law he was a citizen of BiH until 20 March, and the two citizenships end together. The FBiH law has the same difference (BIH-3137). Doubts: (1) each law may be read as dating only its own citizenship, but both say that the two end at the same time; (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The ministry releases a man whose address can no longer be found. The ruling appears in the Službeni glasnik Republike Srpske on 1 March and in that of BiH on 20 March, or never. By the RS law his citizenship of Republika Srpska ended on 1 March, and with it that of BiH (čl. 2 st. 2). By the state law he was a citizen of BiH until 20 March, and the two citizenships end together. The FBiH law has the same difference (BIH-3137). Doubts: (1) each law may be read as dating only its own citizenship, and then nothing collides (no_collision_if_each_its_own), but both say that the two end at the same time; (2) publication in both gazettes on one day avoids the clash, but no rule orders it. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 from čl. 24 st. 2 of the state law with its čl. 27, for a ruling that could take effect when first published, also where it is never published in the Službeni glasnik BiH. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3136",
+    "theorem": "BihLaw.Findings.Bih3136.conflict"
+  }
 }
