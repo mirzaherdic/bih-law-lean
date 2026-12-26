@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3097",
+  "title": "Fine on the responsible person of a holder of archival material that is a legal person, Bosansko-podrinjski kanton: 1.400–2.000, 800–1.400 or 800–1.000 KM (Zakon o arhivskoj građi čl. 42) vs 100–1.000 KM for the same acts (čl. 43 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+      "article": "čl. 42 st. 1",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+      "quote": "Novčanom kaznom od 1.400 KM do 2.000 KM kaznit će se za prekršaj odgovorno lice stvaraoca i imaoca registraturne i arhivske građe"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+      "article": "čl. 43 st. 2",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+      "quote": "Za radnje iz člana 42. ovog Zakona, kaznit će se i odgovorno lice u pravnom licu novčanom kaznom u iznosu od 100 do 1.000 KM."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+      "article": "čl. 2",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+      "quote": "općinskih službi za upravu, kao i udruženja građana i drugih pravnih i fizičkih lica koja su organizovana na nivou Kantona (u daljem tekstu: stvaraoci i imaoci registraturne građe)"
+    }
+  ],
+  "explanation": "Lead of MH-2111, decided in MH-2133. Čl. 42 fines the responsible person of a creator or holder of registry and archival material for acts listed in three groups (1.400–2.000, 800–1.400, 800–1.000 KM); čl. 43 st. 2 fines the responsible person in a legal person 100–1.000 KM for the same acts. Where the creator is a legal person both cover its responsible person, and for the acts of čl. 42 st. 1 no fine is in both ranges. It is one misdemeanour, since čl. 43 st. 2 punishes the acts of čl. 42 themselves.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3097",
+    "theorem": "BihLaw.Findings.Bih3097.settled"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2133): BihLaw.Findings.Bih3097.settled (and not_genuine). For the acts of čl. 42 st. 1 the ranges do not meet (collide), but čl. 43 st. 2 is the special rule: čl. 42 covers the responsible person of every creator or holder, čl. 43 st. 2 the same acts by the responsible person in one that is a legal person. The creators of čl. 2 also include bodies that are no legal persons (municipal administration services, which are part of the municipality), so čl. 43 st. 2 is strictly narrower (moreSpecific) and čl. 42 keeps its own cases. The rejection rests on such creators existing: if every creator with a responsible person were a legal person, the two would have the same conditions and the pair would be genuine (genuine_if_all_legal_persons).",
+  "found_in": "MH-2133",
+  "found_at": "2026-12-26"
+}

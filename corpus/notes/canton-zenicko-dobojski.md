@@ -273,3 +273,14 @@ Acts: `canton-zenicko-dobojski/zakon-o-izvrsavanju-budzeta-zenicko-dobojskog-kan
 - **2024**: 4/24 put 415 KM for the whole year in place of the 379,50 KM first published.
 - **Citing**: the 2026 law numbers the last three paragraphs of čl. 18 '(1)', '(2)', '(3)' again; their norms cite 'čl. 18' and name the place in `conditions`.
 - **Leads**: `documentation/leads/mh-1842-cantonal-police-pay-bases.md`.
+
+## Zakon o arhivskoj građi (MH-2133)
+
+Act: `canton-zenicko-dobojski/zakon-o-arhivskoj-gradji` (4/06, as published; 173 norms)
+
+- Close to the FBiH law 45/02 in čl. 1 to 33 (`corpus/notes/fbih.md`, MH-2105), with municipal archives beside the canton's: 'Arhiv Kantona, odnosno arhiv' is `Archive of the Canton or the municipal archive`, 'arhiv' alone after
+  čl. 34 st. 3 the municipal one, 'arhivi' `archives`.
+- Paragraphs are cited by position; items ('1.', 'a.', dashes) are further norms on their paragraph.
+- **Čl. 51 st. 1 t. 4** cites čl. 36 (the study before founding) for the conditions of starting work, which are in čl. 37: a wrong reference, no finding. The norm's `refs` keep čl. 36, its `conditions` say so.
+- **Čl. 53 st. 1 t. 6** fines destroying 'kopiju arhivske građe' and cites čl. 25 st. 1, which forbids destroying the material itself 'i ako je kopirana'.
+- **Čl. 46**: the closing words 'te predaje osnivaču Kantona' are garbled; the norm says so.

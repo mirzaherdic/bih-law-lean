@@ -1,0 +1,209 @@
+{
+ "issue": "MH-2133",
+ "kind": "sweep",
+ "title": "Norm extraction of the archive laws of Bosansko-podrinjski (11/03), Unsko-sanski (6/99, 10/03) and Zeničko-dobojski kanton (4/06), and decision of the three leads of MH-2111: BIH-3096 (candidate), BIH-3097 (rejected), one wrong reference; everything else deferred to MH-2138",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+   "fingerprint": "bfc46ba28b13958ecc8b6148c6af8dcaddd7dde14ceb1a553d26a1ec353a2faa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+   "fingerprint": "815fdfa1006efcc3ba46adbea964eef715567c02a7997c1ed0a858c8a71eae4d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji",
+   "fingerprint": "1ec20f332a3c2c8d3f15c51331b8f7a52f3d74f3597f1b45a948bd2c3cc87c2e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "USK čl. 42 st. 4 with čl. 43, 44 st. 2 and 4",
+     "BPK čl. 42 with čl. 2, 43 st. 1 and 2"
+    ],
+    "findings": [
+     "BIH-3096",
+     "BIH-3097"
+    ],
+    "note": "Leads of MH-2111, read against the whole acts. USK: two authors of the same appointment; candidate with the doubt of a misprint. BPK: one misdemeanour with two ranges, settled by specialis (rejected with a theorem). Third lead, ZDK čl. 51 st. 1 t. 4: it cites čl. 36 (the study before founding) for the conditions of starting work, which are in čl. 37; a wrong reference, no finding."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article except the pairs above",
+     "Zakon o arhivskoj građi BPK (11/03): every article except the pairs above",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "Only the leads above were decided in MH-2133; the ordinary reading of the rest is the work of MH-2138."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-2138",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti",
+     "canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji",
+     "canton-zenicko-dobojski/zakon-o-arhivskoj-gradji"
+    ],
+    "provisions": [
+     "Zakon o arhivskoj djelatnosti USK (6/99, 10/03): every article",
+     "Zakon o arhivskoj građi BPK (11/03): every article",
+     "Zakon o arhivskoj građi ZDK (4/06): every article"
+    ],
+    "note": "MH-2133 extracts the norms and decides three leads; it does not search the acts with this technique. MH-2138 does."
+   }
+  ]
+ }
+}

@@ -201,6 +201,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Police collective agreement (MH-1825) | `notes/canton-bosansko-podrinjski.md` |
 | Yearly acts on the execution of the budget (MH-1853) | `notes/canton-bosansko-podrinjski.md` |
 | Laws on the execution of the budget, the whole texts (MH-1861) | `notes/canton-bosansko-podrinjski.md` |
+| Zakon o arhivskoj građi (MH-2133) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -275,6 +276,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o oružju i municiji Unsko-sanskog kantona (MH-1643) | `notes/canton-unsko-sanski.md` |
 | Police pay decision and police collective agreement (MH-1817) | `notes/canton-unsko-sanski.md` |
 | Rulebook on the permanent police supplement and agreements on the police pay base (MH-1827) | `notes/canton-unsko-sanski.md` |
+| Zakon o arhivskoj djelatnosti (MH-2133) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |
@@ -307,3 +309,4 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o lokalnoj samoupravi (MH-1388) | `notes/canton-zenicko-dobojski.md` |
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (MH-1644) | `notes/canton-zenicko-dobojski.md` |
 | Laws on the execution of the budget, 2024 to 2026 (MH-1842) | `notes/canton-zenicko-dobojski.md` |
+| Zakon o arhivskoj građi (MH-2133) | `notes/canton-zenicko-dobojski.md` |

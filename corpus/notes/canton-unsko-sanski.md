@@ -136,3 +136,16 @@ Acts: `canton-unsko-sanski/pravilnik-o-radnim-mjestima-za-koja-se-dodjeljuje-tra
 - **The rulebook was not aligned with 8/24**: its čl. 5 has 30%, the law 35% (BIH-2440); its čl. 6 cites čl. 87 st. 4 of the law, now st. 5, and names the 'policijski komesar', now the director.
 - **Citing.** The rulebook numbers no paragraph: čl. 5 has st. 1 and 2 by position; the posts of čl. 6 ('1.' … '7.') are one norm each on the article.
 - **Leads**: `documentation/leads/mh-1827-usk-police-supplement-and-base.md`.
+
+## Zakon o arhivskoj djelatnosti (MH-2133)
+
+Act: `canton-unsko-sanski/zakon-o-arhivskoj-djelatnosti` (6/99 with 10/03 applied; 171 norms)
+
+- Its own text, older than the FBiH law 45/02. It says 'stvaraoci i posjednici' in the duties and 'stvaralac i imalac' in the fines: `creator or possessor …` and `creator or holder …` keep the difference. `Archive of the
+  Canton (Arhiv; Kantonalni arhiv)` is the canton's own archive; `Archive (Arhiv)` without it (čl. 40) is any archive.
+- Paragraphs are cited by position; items with a dash are further norms on their paragraph, the items '1)' of čl. 47 are `tač.`.
+- **Value keys** of čl. 20 and 21: `period_years_min` (the material opens after that time) and `period_years_from_birth_min`, as in the Kanton Sarajevo law.
+- **Čl. 42 st. 4** is extracted as printed: the director appoints the management board. The gazette's page (6/99 p. 250) prints 'Direktor'; the sense may be 'Direktora' (the board appoints the director). Čl. 44 st. 2 gives
+  the board to the Government: BIH-3096.
+- **Read through a misprint**, said in the norm: čl. 2 st. 3 ('popisi'), 27 ('predsjednika'), 31 st. 4 (the words on other conditions), 36 ('propisuje').
+- **Not in the act**: 10/03 čl. 3 (the programme of the examination is set by the minister) is a provision of the amending law (`meta.json`) and has no norm here.

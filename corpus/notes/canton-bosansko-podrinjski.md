@@ -261,3 +261,12 @@ Acts: the three laws of the section above.
 - **2024, čl. 46.** St. 1 and 2 are one sentence broken by a line, so one norm on st. 2 covers both (`coverage.jsonl`).
 - **Wrong references as printed**: 2025 and 2026 čl. 16 st. 4 and 5, 2025 čl. 52 st. 8. The norms keep the text.
 - Compared in `documentation/leads/mh-1861-bpk-budget-execution-laws.md`.
+
+## Zakon o arhivskoj građi (MH-2133)
+
+Act: `canton-bosansko-podrinjski/zakon-o-arhivskoj-gradji` (11/03, as published; 132 norms)
+
+- The text follows the FBiH law 45/02 almost word for word, one article number lower from čl. 10 on; addressees and actions are those of `corpus/notes/fbih.md` (MH-2105), with `Archive of the Canton (Arhiv Kantona)`.
+  Different here: municipal administration services among the creators (čl. 2), the examination (čl. 36), the Ministry that regulates archival tasks (čl. 40, 41).
+- Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
+- **Čl. 42 and 43 st. 2**: in a legal person čl. 43 st. 2 sets the fine of the responsible person, čl. 42 elsewhere (BIH-3097, rejected).

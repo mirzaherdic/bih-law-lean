@@ -161134,6 +161134,82 @@
     "found_at": "2026-12-25"
   },
   {
+    "id": "BIH-3096",
+    "title": "Who appoints and dismisses the management board of the archive of Unsko-sanski kanton: the director of the archive, on the consent of the Government (Zakon o arhivskoj djelatnosti čl. 42 st. 4) vs the Government of the Canton (čl. 44 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o arhivskoj djelatnosti",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+        "article": "čl. 42 st. 4",
+        "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+        "quote": "Direktor Arhiva imenuje i razrješava upravni odbor Arhiva na osnovu saglasnosti Vlade Kantona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o arhivskoj djelatnosti",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+        "article": "čl. 44 st. 2",
+        "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+        "quote": "Predsjednika i članove upravnog odbora imenuje i razrješava Vlada Kantona."
+      }
+    ],
+    "explanation": "Lead of MH-2111, recorded in MH-2133. Both provisions speak of every appointment and dismissal of the management board (upravni odbor) of the canton's archive. Čl. 42 st. 4 gives the act to the director, who needs the Government's consent; čl. 44 st. 2 gives it to the Government itself. An act of appointment has one author: the director's act with a consent is not an act of the Government, and an act of the Government is not one of the director. Witness: a board whose four-year term (čl. 44 st. 4) has ended. Priority: one act; the conditions are the same, no clause orders them. The amending law 10/03 changed čl. 44 st. 1 and 3 (three members, one of the employees) and left both provisions as they were. Doubt, to be decided when certifying: čl. 42 st. 4 may be a misprint of 'Direktora Arhiva imenuje … upravni odbor' (the board appoints the director on the Government's consent). For that reading: st. 2, 3 and 5 of čl. 42 are on the appointment of the director and no other provision says who appoints the director; the board is the director's governing body (čl. 43), so its appointment by the director would be odd. Against it: the page of the gazette (6/99 p. 250, read again in MH-2133) prints 'Direktor', the nominative, which makes the director the subject. On the corrected reading nothing collides. Severity medium: the validity of the board's acts depends on who appointed it, but one institution is concerned.",
+    "found_in": "MH-2133",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3097",
+    "title": "Fine on the responsible person of a holder of archival material that is a legal person, Bosansko-podrinjski kanton: 1.400–2.000, 800–1.400 or 800–1.000 KM (Zakon o arhivskoj građi čl. 42) vs 100–1.000 KM for the same acts (čl. 43 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+        "article": "čl. 42 st. 1",
+        "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+        "quote": "Novčanom kaznom od 1.400 KM do 2.000 KM kaznit će se za prekršaj odgovorno lice stvaraoca i imaoca registraturne i arhivske građe"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+        "article": "čl. 43 st. 2",
+        "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+        "quote": "Za radnje iz člana 42. ovog Zakona, kaznit će se i odgovorno lice u pravnom licu novčanom kaznom u iznosu od 100 do 1.000 KM."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o arhivskoj građi Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/03",
+        "article": "čl. 2",
+        "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/bpk/4.pdf",
+        "quote": "općinskih službi za upravu, kao i udruženja građana i drugih pravnih i fizičkih lica koja su organizovana na nivou Kantona (u daljem tekstu: stvaraoci i imaoci registraturne građe)"
+      }
+    ],
+    "explanation": "Lead of MH-2111, decided in MH-2133. Čl. 42 fines the responsible person of a creator or holder of registry and archival material for acts listed in three groups (1.400–2.000, 800–1.400, 800–1.000 KM); čl. 43 st. 2 fines the responsible person in a legal person 100–1.000 KM for the same acts. Where the creator is a legal person both cover its responsible person, and for the acts of čl. 42 st. 1 no fine is in both ranges. It is one misdemeanour, since čl. 43 st. 2 punishes the acts of čl. 42 themselves.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3097",
+      "theorem": "BihLaw.Findings.Bih3097.settled"
+    },
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2133): BihLaw.Findings.Bih3097.settled (and not_genuine). For the acts of čl. 42 st. 1 the ranges do not meet (collide), but čl. 43 st. 2 is the special rule: čl. 42 covers the responsible person of every creator or holder, čl. 43 st. 2 the same acts by the responsible person in one that is a legal person. The creators of čl. 2 also include bodies that are no legal persons (municipal administration services, which are part of the municipality), so čl. 43 st. 2 is strictly narrower (moreSpecific) and čl. 42 keeps its own cases. The rejection rests on such creators existing: if every creator with a responsible person were a legal person, the two would have the same conditions and the pair would be genuine (genuine_if_all_legal_persons).",
+    "found_in": "MH-2133",
+    "found_at": "2026-12-26"
+  },
+  {
     "id": "BIH-3098",
     "title": "Written test in a secondary-school subject for which the curriculum prescribes no written forms of testing (Srednjobosanski kanton rulebook on the assessment of pupils 4/13): at least one in each half-year (čl. 19 st. 1) vs only in subjects for which the curriculum prescribes them (čl. 15 st. 1)",
     "kind": "duty_conflict",

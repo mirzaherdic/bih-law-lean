@@ -66,6 +66,30 @@ Leads for the norm extraction and candidate search:
   person 100 to 1.000 KM for the same acts (the same pattern as SBK čl. 42 and 43).
 - ZDK čl. 51 t. 4 cites čl. 36 for the conditions of starting work, which are in čl. 37.
 
+## Norm extraction in three more cantons (MH-2133)
+
+The three leads of MH-2111 are decided:
+
+| Lead | Result |
+|---|---|
+| USK čl. 42 st. 4 / 44 st. 2 | **BIH-3096**, candidate. The gazette's page prints 'Direktor'; doubt: a misprint of 'Direktora' (the board appoints the director) |
+| BPK čl. 42 / 43 st. 2 | **BIH-3097**, rejected: čl. 43 st. 2 is the special rule for a legal person (`settled`). The same pattern in FBiH čl. 43 / 44 st. 2 and SBK čl. 42 / 43 st. 2 needs its own reading of who the creators are |
+| ZDK čl. 51 t. 4 | No finding: a wrong reference (čl. 36 for čl. 37). The rule keeps its sense from its own words |
+
+New leads for MH-2138, read while extracting, none searched or tested:
+
+- **BPK** čl. 8 st. 1 makes the material of every creator of čl. 2 the property of the Canton, private legal and natural persons included; čl. 9 st. 2 leaves private persons theirs. FBiH čl. 8 and 9 are the same.
+- **BPK** čl. 26 st. 1 binds private holders; not informing the Archive of the sale is fined in čl. 42 st. 2 t. 2 (responsible person) and čl. 44 (natural person).
+- **USK** čl. 6 (public registry material is inalienable) and čl. 13 st. 2 (selected material may go to a buyer of raw materials).
+- **USK** čl. 22 st. 1 lets the director open material before the periods of čl. 20 and 21; čl. 48 st. 2 fines the Archive that allows use before them, with no exception.
+- **USK** čl. 14 st. 1 and 3, 20 and 21: the time of handing over, of opening, and material still needed in work.
+- **ZDK** čl. 19 (all material up to 1945 and of 1992 to 1995 goes to the canton's archive, no time set) and čl. 20 (30 years, also to a municipal archive).
+- **ZDK** čl. 39 st. 2 obliges the archive to start misdemeanour proceedings and to order the defects removed at once.
+- **ZDK** čl. 51 t. 4 presupposes that the Ministry establishes the conditions before work begins; only čl. 45 lets it check them, afterwards.
+- **ZDK** čl. 53 fines the holder of **registry** material for the duties čl. 14 puts on holders of **archival** material.
+- **ZDK** čl. 53 st. 3 and 54 st. 3 fine a natural person for offences whose st. 1 names a holder and 'drugo pravno lice'.
+- **All three**: the fines against the limits of the FBiH Zakon o prekršajima (`docs/method/conflicts.md`, "Čl. 113 …"), and the periods of FBiH čl. 19, 21 and 22 through its čl. 10 st. 3.
+
 ## Tuzlanski and Hercegovačko-neretvanski kanton (MH-2112)
 
 Compared with FBiH 35/05 čl. 47: cantonal administrative bodies are ministries and administrations (st. 1), cantonal administrative organisations are institutes,
