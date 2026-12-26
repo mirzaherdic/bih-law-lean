@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2260 · Kanton 10, within its own order: BIH-3252 (mayor, Constitution čl. 62 c vs 67; scope now amendment), 3268 (mayor, local self-government law), 3269 (councillors' term), 3270 (budget law in force before publication) proved once, with BIH-2510 (the same čl. 45 vs the FBiH Constitution)
 - 2026-12-26 · MH-2261 · Certify batch 2 of MH-2254 (Constitution of Kanton 10): BIH-3253 (who forms the Government) and BIH-3254 (president of the Assembly) proved once; BIH-3255 (vital interests) and BIH-3263 (a seat for each municipality) rejected with theorems
 - 2026-12-26 · MH-2215 · BIH-3222 and BIH-3224 proved (each on a stated reading, the other reading as a control); BIH-3214 rejected: a registered taxpayer is outside Zakon o PDV čl. 44 st. 1 by its st. 2
 - 2026-12-26 · MH-2214 · VAT law against its rulebook (MH-1813 batch 4): BIH-3215, 3216, 3230, 3231, 3233 proved once; BIH-3234 stays a candidate (open: whether the tool charge belongs to the base of the exported parts, Zakon o PDV čl. 20 st. 2 tač. 4)
