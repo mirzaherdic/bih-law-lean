@@ -274,3 +274,14 @@ Acts: `state/zakon-o-vijecu-ministara-bosne-i-hercegovine`, `state/odluka-o-dono
   - čl. 10f st. 3 (the signed statement and certificate are public) beside čl. 10d st. 8 (personal data protection law);
   - čl. 26 and 27: the ministries of foreign affairs and of defence are in the field of neither committee;
   - čl. 46a: a law on the organisation of the Council of Ministers was to be adopted within a year.
+
+## Zakon o sistemu državne pomoći u BiH (MH-2196)
+
+Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20); no norms yet
+
+- **Scope.** Aid given at every level (čl. 3 st. 2: state, entities, Brčko, cantons, cities, municipalities), except agriculture and fishery, defence and some infrastructure (čl. 4 st. 2). It binds the FBiH and RS acts that hand out aid.
+- **Times.** The implementing body passes the application on within 30 days (čl. 12 st. 2), the Council decides within 60 days of a complete one (st. 5). The law says nothing of what follows when the Council is late.
+- **Stand-still.** Aid may be granted only after approval (čl. 12 st. 6), except aid of čl. 6 st. 1 and small aid (čl. 6a); approval ex post is possible (st. 7). The bar is on granting, not on preparing or informing (used in BIH-2027).
+- **Leads, not searched**: čl. 12 st. 5 speaks of the decision 'iz stava (1)', the decisions are in st. 3; čl. 12 st. 1 and 6, 14 st. 2 and 24 st. 1 say 'dozvoljena' for what čl. 6 calls 'odobrena' since 39/20;
+  čl. 5 st. 3 calls aid given against čl. 12 unlawful, čl. 12 st. 7 allows approval afterwards; čl. 11 st. 3 and 4 ask for seven of eight members both to sit and to vote for; the Council of Ministers' decision 64/13 gives 90 days after the decision on recovery,
+  čl. 18 st. 3 before it; the guarantee rulebook 98/25 čl. 3 st. 1 tač. e takes a 'mišljenje' as enough, the law speaks of a decision of the Council.

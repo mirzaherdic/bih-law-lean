@@ -144,3 +144,37 @@ laws: next section.
 | state | Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti (CoM) | 8/26 (`/page/akt/dqohz4nh78h771NRZTYCg=`) | **Ingested** (48); replaced 41/15, 24/23 |
 | state | Uputstvo o primjeni ciljanih i proporcionalnih mjera prema rizičnim neprofitnim organizacijama … (CoM) | 35/26 (`/page/akt/d3LQnldnmaU=`) | **Ingested** (27) |
 | state | Decisions of the Central Bank on buying and selling KM and foreign cash with banks | 64/18, 22/21 | Not ingested: operational decisions of the Central Bank, not bylaws of the banking or AML laws listed in the roadmap |
+
+## Law on the system of state aid (MH-2196)
+
+`corpus/state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini`, built by `scripts/corpus/state_state_aid.py` (edits: `scripts/corpus/amendments/state-zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini.json`). Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| 10/12 (7. 2. 2012), 39/20 (3. 7. 2020) | act pages of sluzbenilist.ba, `rHkD0Nb8YIU=` and `HfW4hMiSLGg=`, free | The text; 39/20 applied (35 edits) |
+| Gazette pages of both | the State Aid Council (Vijeće za državnu pomoć BiH), `szdp.gov.ba/data/dokumenti/pdf/Zakon o sustavu DP BOS.pdf`, `Izmjene Zakona BOS.pdf` | Every line of the act pages found in them; they give the heading of čl. 18, which the act page of 10/12 leaves out |
+| 'Integralni tekst' | the same folder, `Bos Integralni tekst Zakona … - BOS-converted.pdf`, for internal use | Comparison only: typing slips, no difference in content |
+
+- **szdp.gov.ba** does not answer from the runner (connection timeout); the Wayback Machine has its pages and files of 2015 to 2025 (now and then 503: try again). `Content/Read/13` lists the law, `Content/Read/1056` the decrees, `Content/Read/1062` the rules of procedure.
+- **Constitutional Court of BiH**, 72/15 (`eLIIhOOFAE4=`): čl. 7 st. 2, 9 st. 3 and 11 st. 4 are constitutional.
+- **Amendments**: act lists 2011–2026, 39/20 only; issues not conclusive are in `meta.json`.
+
+**Bylaws under the law** (act lists of the three gazettes 2012–2026, `gazette_toc.py --match 'DRZAVN\w* (POMO|POTPOR)'`, for FBiH also 'DE MINIMIS'; appointments and competitions left out). None is ingested; "file" is the Council's copy in the Wayback Machine.
+The act lists show the titles only: which decree replaced which has to be read in the texts.
+
+| Legal order | Bylaw | Gazette | Text |
+|---|---|---|---|
+| state | Odluka o postupcima i obrascima za podnošenje obavijesti o državnoj pomoći i praćenje državne pomoći (Council of Ministers, čl. 24 st. 2) | 64/13 | act page `R0DwXjmmVEE=` |
+| state | Poslovnik o radu Vijeća za državnu pomoć BiH; replaced 26/13, 19/14 | 4/17 | act page `7lvyL98PFNg=` |
+| FBiH | Uredba o načinu vođenja i metodologiji popisa programa državne pomoći | 48/12, 24/14 | not found |
+| FBiH | Uredba o načinu i procedurama prijavljivanja državne pomoći | 104/13 | file `Uredba o nacinu i procedurama prijavljivanja DP u FBiH - BOS.pdf` |
+| FBiH | Uredba o metodologiji izrade godišnjeg izvještaja o dodijeljenoj državnoj pomoći | 41/15 | file `Uredba o metodologiji izrade godisnjeg izvjestaja …` |
+| FBiH | Uredba o namjeni, kriterijima i uslovima za dodjelu državne pomoći; an earlier one of the same title 99/13 (also in Službeni glasnik BiH 99/13, `6b3EIdAWEl4=`) | 27/18 | file `Uredba o namjeni i kriterijima - bos.pdf` |
+| FBiH | Uredba o uslovima za dodjelu državne pomoći u obliku naknade … usluga od općeg ekonomskog interesa | 27/18 | file `Uredba o uslugama od opceg ekonomskog interesa - bos .pdf` |
+| FBiH | Uredba o uslovima i postupku dodjele pomoći male vrijednosti – de minimis pomoći; an earlier one of nearly the same title 27/18 (file `Uredba o deminimis pomoci - bos.pdf`) | 22/25 | not looked for beyond the Council's site |
+| RS | Уредба о начину вођења и методологији пописа програма државне помоћи | 45/12 | not found |
+| RS | Уредба о начину и поступку пријављивања државне помоћи | 105/13 | file `Uredba o nacinu i postupku prijavljivanja u RS - Bos.pdf` (Bosnian) |
+| RS | Уредба о методологији израде Годишњег извјештаја и Пописа додијељене државне помоћи | 54/14 | file `Uredba o metodologiji izrade izvjestaja B.pdf` (Bosnian) |
+| RS | Уредба о намјени, критеријумима и условима за додјелу државне помоћи; an earlier one of the same title 105/13 | 111/20 | file `Uredba o namjeni i kriterijima u RS.pdf`, not opened |
+| RS | Уредба о додјели државне помоћи … јавних услуга од општег економског интереса; Уредба о условима и поступку за додјелу … de minimis | 111/20 | files `Uredba o dodjeli DP.pdf`, `Uredba o de minimis DP.pdf`, not opened |
+| Brčko | not searched | | |
