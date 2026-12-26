@@ -16,12 +16,16 @@
       "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranaca iz zemlje ili zaštitna mjera udaljivanja stranaca sa teritorije Bosne i Hercegovine od strane organa čiji je legalitet uspostavljen Ustavom i da je ova odluka još uvijek na snazi"
     }
   ],
-  "explanation": "A foreigner who was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions to be met ('ako ispunjava slijedeće uslove'), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody meets tač. d. What was meant is that no such measure is in force. The FBiH law has the same words in čl. 8 st. 1 tač. d (BIH-1950). Doubts: (1) a court or the authority would read the point as it was meant, since the literal text empties čl. 9; (2) 'ova odluka' has no other decision in the point to refer to. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A foreigner who was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions to be met ('ako ispunjava slijedeće uslove'), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody meets tač. d. What was meant is that no such measure is in force. The FBiH law has the same words in čl. 8 st. 1 tač. d (BIH-1950). Doubts: (1) a court or the authority would read the point as it was meant, since the literal text empties čl. 9 (so read it has cases, live_as_meant); the evidence rulebook 7/14 čl. 2 asks only for proof that no measure was imposed; (2) 'ova odluka' has no other decision in the point to refer to. The proof leaves the other eleven points open: the rule is dead whatever they ask. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
   "found_in": "MH-1414",
   "found_at": "2026-12-25",
   "defect": {
     "rule_norm": 1,
     "condition": "i da je ova odluka još uvijek na snazi",
     "why_unsatisfiable": "the point asks at once that no measure was imposed and that the decision imposing it is still in force; a decision that was never made cannot be in force"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2321",
+    "theorem": "BihLaw.Findings.Bih2321.defect"
   }
 }

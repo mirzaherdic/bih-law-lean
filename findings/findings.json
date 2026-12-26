@@ -125531,9 +125531,13 @@
         "quote": "bez ispunjavanja uslova iz člana 9. stav (1), tač. b) i f)."
       }
     ],
-    "explanation": "A recognised refugee who has lived in Sarajevo for six years applies for citizenship without a guarantee. The rulebook says she does not obtain one, and its čl. 3 st. 1 gives her none. The law lists the conditions refugees and stateless persons are freed from (tač. b, c, f, i, j), those for returned emigrants (b, f) and those for persons of special benefit (čl. 15: a, b, f); the guarantee of tač. l is in none of the lists, so without it she does not meet čl. 9, and citizenship acquired without its conditions may be withdrawn (čl. 23 tač. c). The rulebook also frees citizens of states with a dual citizenship treaty, whom tač. f frees from giving up their citizenship and tač. l does not mention. The FBiH pair of the same content (BIH-1942) turns on a reference in the FBiH law to the state regulation; the state law's tač. l has no such reference. Doubts: (1) the guarantee serves only the release from another citizenship (rulebook čl. 4 st. 1), which these persons need not give up, so the condition may be read as following tač. f; (2) čl. 49 has the Ministry specify the issue of the guarantee by a bylaw, which may be read as covering who needs one. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A recognised refugee who has lived in Sarajevo for six years applies for citizenship without a guarantee. The rulebook says she does not obtain one, and its čl. 3 st. 1 gives her none. The law lists the conditions refugees and stateless persons are freed from (tač. b, c, f, i, j), those for returned emigrants (b, f) and those for persons of special benefit (čl. 15: a, b, f); the guarantee of tač. l is in none of the lists, so without it she does not meet čl. 9, and citizenship acquired without its conditions may be withdrawn (čl. 23 tač. c). The proof covers returned emigrants, persons of special benefit and citizens of treaty states too (conflict_emigrant, conflict_special_benefit, conflict_treaty_state). The rulebook also frees citizens of states with a dual citizenship treaty, whom tač. f frees from giving up their citizenship and tač. l does not mention. The FBiH pair of the same content (BIH-1942) turns on a reference in the FBiH law to the state regulation; the state law's tač. l has no such reference. Doubts: (1) the guarantee serves only the release from another citizenship (rulebook čl. 4 st. 1), which these persons need not give up, so the condition may be read as following tač. f, and then nothing collides (no_collision_if_l_follows_f); but the lists name the points they free from, and the evidence rulebook 7/14 čl. 7 st. 1 has refugees prove points e and g, which čl. 12 leaves out as it leaves out l; (2) čl. 49 has the Ministry specify the issue of the guarantee by a bylaw, which may be read as covering who needs one, though 'precizirati izdavanje' speaks of how it is issued. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2317",
+      "theorem": "BihLaw.Findings.Bih2317.conflict"
+    }
   },
   {
     "id": "BIH-2318",
@@ -125580,9 +125584,21 @@
         "quote": "Dijete mlađe od 18 godina čiji je jedan roditelj stekao državljanstvo BiH ima pravo da dobije državljanstvo BiH naturalizacijom ako ono ima odobren privremeni ili stalni boravak na teritoriji Bosne i Hercegovine."
       }
     ],
-    "explanation": "A Turkish woman has become a citizen of BiH; her ten-year-old son, a citizen of Turkey, has permanent residence in Zenica. The law gives him a right to citizenship on two facts, a parent who acquired it and a permit to stay; unlike čl. 9 and 10 it does not ask him to give up his citizenship. The rulebook treats him like the applicants of čl. 9: his submission must hold a request for the guarantee or for exemption from it, the guarantee is given on the terms that he gives up his citizenship, and if he shows no proof of its end in two years the procedure is discontinued. The body must grant under the one and discontinue under the other. Doubts: (1) čl. 11 calls the acquisition 'naturalizacijom', which may bring in the general conditions of čl. 9; but čl. 12 to 15 say so expressly where they rely on čl. 9, and čl. 11 does not; (2) čl. 3 st. 1 gives the guarantee 'na njegov zahtjev', so a child might apply without one; st. 2 says what the submission holds. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A Turkish woman has become a citizen of BiH; her ten-year-old son, a citizen of Turkey, has permanent residence in Zenica. The law gives him a right to citizenship on two facts, a parent who acquired it and a permit to stay; unlike čl. 9 and 10 it does not ask him to give up his citizenship. The rulebook treats him like the applicants of čl. 9: his submission must hold a request for the guarantee or for exemption from it, the guarantee is given on the terms that he gives up his citizenship, and if he shows no proof of its end in two years the procedure is discontinued. The body must grant under the one and discontinue under the other. Doubts: (1) čl. 11 calls the acquisition 'naturalizacijom', which may bring in the general conditions of čl. 9; but čl. 12 to 15 say so expressly where they rely on čl. 9, and čl. 11 does not, and with čl. 9 tač. a (18 years) it would have no case (dead_if_article9_conditions); (2) čl. 3 st. 1 gives the guarantee 'na njegov zahtjev', so a child might apply without one; st. 2 says what the submission holds, and without a guarantee čl. 2 st. 3 has no term to run (no_collision_without_guarantee); (3) čl. 4 lets citizens hold another citizenship only under a treaty, and may be read into čl. 11 as a condition, which would remove the clash (no_collision_if_loss_required); the law writes that condition where it wants it (čl. 9 tač. f, čl. 10 tač. b). The theorem takes as given that the body finds none of the grounds of čl. 9 st. 2 (danger to security, contrary interests), which bar every naturalisation. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2318",
+      "theorem": "BihLaw.Findings.Bih2318.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+        "article": "čl. 9 st. 2",
+        "decided_by": "the entity authority that decides on the application, with the Ministry of Civil Affairs, under review by the court",
+        "why": "an overall assessment of the applicant's situation without a closed list of reasons; the theorem takes as given that the body does not find it met"
+      }
+    ]
   },
   {
     "id": "BIH-2319",
@@ -125620,9 +125636,13 @@
         "quote": "Državljanstvo BiH se ne može izgubiti ako bi lice koje je u pitanju time ostalo bez državljanstva (apatrid), osim u slučaju utvrđenim članom 23. tačka a)."
       }
     ],
-    "explanation": "A man living in Vienna has a written guarantee that he will get Austrian citizenship once he gives up his own. Čl. 19 st. 1 gives him the right to renounce, čl. 21 tač. d allows release on the same ground for those living in BiH. Citizenship ends when the ruling reaches him (čl. 19 st. 3, 24); until Austria grants its own he has none. Čl. 17 forbids a loss that leaves a person without citizenship, and its only exception is fraud (čl. 23 tač. a). The FBiH law repeats the three rules (BIH-1953); this is the state law's own pair, and the one the Ministry of Civil Affairs applies, as it decides on renunciation (čl. 31 st. 1). Doubts: (1) čl. 19 and 21 may be read as special rules which treat a guarantee as enough, with the annulment of čl. 20 as the remedy when it fails; but čl. 17 names its exception and leaves them out, and čl. 20 covers renunciation only; (2) 'ostalo bez državljanstva' may mean lasting statelessness. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A man living in Vienna has a written guarantee that he will get Austrian citizenship once he gives up his own. Čl. 19 st. 1 gives him the right to renounce, čl. 21 tač. d allows release on the same ground for those living in BiH. Citizenship ends when the ruling reaches him (čl. 19 st. 3, 24); until Austria grants its own he has none. Čl. 17 forbids a loss that leaves a person without citizenship, and its only exception is fraud (čl. 23 tač. a). The FBiH law repeats the three rules (BIH-1953); this is the state law's own pair, and the one the Ministry of Civil Affairs applies, as it decides on renunciation (čl. 31 st. 1). Doubts: (1) čl. 19 and 21 may be read as special rules which treat a guarantee as enough, with the annulment of čl. 20 as the remedy when it fails; but čl. 17 names its exception and leaves them out, čl. 20 covers renunciation only, and a guarantee does not always leave a person without citizenship, so its case is not narrower than čl. 17 (conflict_guarantee_alone); (2) 'ostalo bez državljanstva' may mean lasting statelessness, which the witness, whose promised citizenship never comes, also meets (conflict_lasting); (3) čl. 17 may be read as a limit on renunciation and release, and then nothing collides (not_genuine_if_limit). docs/method/conflicts.md, 'A ban on using a power the same act gives', does not settle it: no other ban of the act shows that such bans reach these grounds, and the limit would leave the words on a guarantee only the case of a citizenship that comes the same day. The proof covers release too (conflict_release); (4) the cross-check of the FBiH twin BIH-1953 (MH-1752) left it a candidate on another reading, which holds here too: a guarantee and a citizenship held are different facts, compared one by one, and if who has only a guarantee is always without citizenship when this one ends, čl. 19 and 21 are the special rule and prevail, so there is no defect (settled_if_guarantee_leaves_without). Čl. 20 speaks for it, the single exception of čl. 17 against it; no clause decides. The twins are to be decided alike. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2319",
+      "theorem": "BihLaw.Findings.Bih2319.conflict"
+    }
   },
   {
     "id": "BIH-2320",
@@ -125651,9 +125671,13 @@
         "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu, ukoliko Ministarstvo ne odredi da nisu ispunjeni uslovi iz čl. 9., 10., 11., 12., 13., 14., 21. i 22."
       }
     ],
-    "explanation": "An entity ministry releases a woman from citizenship under čl. 21, serves the ruling on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 24 st. 1 her citizenship ended on 1 March; by čl. 32 st. 2 the decision has no force until 10 May, and the Ministry may still send it back. In April one rule makes her a foreigner, the other a citizen entitled to a passport. The FBiH law has the same pair (BIH-1952); this one binds the bodies of both entities. Doubts: (1) nothing collides if the ruling is served only once it is in force, but no article orders that; (2) čl. 32 may be read as special for decisions of the entities, but čl. 24 names release, which only the entities decide (čl. 31 st. 2). Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "An entity ministry releases a woman from citizenship under čl. 21, serves the ruling on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 24 st. 1 her citizenship ended on 1 March; by čl. 32 st. 2 the decision has no force until 10 May, and the Ministry may still send it back. In April one rule makes her a foreigner, the other a citizen entitled to a passport. The FBiH law has the same pair (BIH-1952); this one binds the bodies of both entities. Doubts: (1) nothing collides if the ruling is served only once it is in force, but no article orders that (no_collision_if_served_in_force); (2) čl. 32 may be read as special for decisions of the entities, but čl. 24 names release, which only the entities decide (čl. 31 st. 2), and čl. 32 also covers rulings not yet served, so neither is narrower (conflict_release_part); if only rulings already served were compared, čl. 32 would be the narrower rule and prevail, as the cross-check of BIH-1952 shows, but the words of čl. 24 on release answer that. The proof counts two months as 59 days, the least they can be. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2320",
+      "theorem": "BihLaw.Findings.Bih2320.conflict"
+    }
   },
   {
     "id": "BIH-2321",
@@ -125673,13 +125697,17 @@
         "quote": "da mu nije izrečena mjera sigurnosti protjerivanja stranaca iz zemlje ili zaštitna mjera udaljivanja stranaca sa teritorije Bosne i Hercegovine od strane organa čiji je legalitet uspostavljen Ustavom i da je ova odluka još uvijek na snazi"
       }
     ],
-    "explanation": "A foreigner who was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions to be met ('ako ispunjava slijedeće uslove'), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody meets tač. d. What was meant is that no such measure is in force. The FBiH law has the same words in čl. 8 st. 1 tač. d (BIH-1950). Doubts: (1) a court or the authority would read the point as it was meant, since the literal text empties čl. 9; (2) 'ova odluka' has no other decision in the point to refer to. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A foreigner who was never expelled applies for citizenship. Tač. d asks that no measure of expulsion or removal was imposed on the applicant 'and that this decision is still in force'. Both parts are conditions to be met ('ako ispunjava slijedeće uslove'), joined by 'i'. If no measure was imposed there is no decision that could be in force; if one is in force, a measure was imposed. As printed nobody meets tač. d. What was meant is that no such measure is in force. The FBiH law has the same words in čl. 8 st. 1 tač. d (BIH-1950). Doubts: (1) a court or the authority would read the point as it was meant, since the literal text empties čl. 9 (so read it has cases, live_as_meant); the evidence rulebook 7/14 čl. 2 asks only for proof that no measure was imposed; (2) 'ova odluka' has no other decision in the point to refer to. The proof leaves the other eleven points open: the rule is dead whatever they ask. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
     "found_at": "2026-12-25",
     "defect": {
       "rule_norm": 1,
       "condition": "i da je ova odluka još uvijek na snazi",
       "why_unsatisfiable": "the point asks at once that no measure was imposed and that the decision imposing it is still in force; a decision that was never made cannot be in force"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2321",
+      "theorem": "BihLaw.Findings.Bih2321.defect"
     }
   },
   {
@@ -125709,9 +125737,13 @@
         "quote": "Državljanstvo BiH se ne može izgubiti ako bi lice koje je u pitanju time ostalo bez državljanstva (apatrid), osim u slučaju utvrđenim članom 23. tačka a)."
       }
     ],
-    "explanation": "A man naturalised in 1994 gave up his earlier citizenship and has no other. The Ministry reviews his status and asks for information; he does not answer in time. Čl. 44 st. 3 lets the Ministry withdraw his citizenship for that alone. Čl. 17 forbids a loss that leaves a person stateless and excepts only fraud under čl. 23 tač. a. St. 4 of čl. 44 opens with the condition that the person does not become stateless; st. 3 has none. Doubts: (1) čl. 44 may be read as a special and later rule for persons naturalised from 1992 to 2006, but neither rule's cases lie within the other's, and čl. 17 names its only exception; (2) st. 3 may be read with the condition of st. 4, which would remove the clash. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A man naturalised in 1994 gave up his earlier citizenship and has no other. The Ministry reviews his status and asks for information; he does not answer in time. Čl. 44 st. 3 lets the Ministry withdraw his citizenship for that alone. Čl. 17 forbids a loss that leaves a person stateless and excepts only fraud under čl. 23 tač. a. St. 4 of čl. 44 opens with the condition that the person does not become stateless; st. 3 has none. Doubts: (1) čl. 44 may be read as a special and later rule for persons naturalised from 1992 to 2006, but neither rule's cases lie within the other's, and čl. 17 names its only exception; (2) st. 3 may be read with the condition of st. 4, which would remove the clash; (3) the main one: čl. 17 may be read as a limit on the power of čl. 44 st. 3, and then nothing collides and the finding would be rejected (not_genuine_if_limit), while st. 3 keeps those who hold another citizenship (still_allows_dual). For it: withdrawal is allowed only on listed grounds, čl. 17 names no ground, and by excepting one ground of withdrawal it shows that it reaches the others. Against it: docs/method/conflicts.md, 'A ban on using a power the same act gives', asks for another ban of the act that shows this, and the nearest, čl. 44 st. 4, writes the bar on statelessness into its own grounds, while st. 3 just before it does not. As that condition is not met in words, the finding stays a candidate with this doubt, also if a cross-check proves the literal collision, until the method says whether a ban's own exception is enough. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2322",
+      "theorem": "BihLaw.Findings.Bih2322.conflict"
+    }
   },
   {
     "id": "BIH-2323",

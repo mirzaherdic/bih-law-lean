@@ -43,7 +43,19 @@
       "quote": "Dijete mlađe od 18 godina čiji je jedan roditelj stekao državljanstvo BiH ima pravo da dobije državljanstvo BiH naturalizacijom ako ono ima odobren privremeni ili stalni boravak na teritoriji Bosne i Hercegovine."
     }
   ],
-  "explanation": "A Turkish woman has become a citizen of BiH; her ten-year-old son, a citizen of Turkey, has permanent residence in Zenica. The law gives him a right to citizenship on two facts, a parent who acquired it and a permit to stay; unlike čl. 9 and 10 it does not ask him to give up his citizenship. The rulebook treats him like the applicants of čl. 9: his submission must hold a request for the guarantee or for exemption from it, the guarantee is given on the terms that he gives up his citizenship, and if he shows no proof of its end in two years the procedure is discontinued. The body must grant under the one and discontinue under the other. Doubts: (1) čl. 11 calls the acquisition 'naturalizacijom', which may bring in the general conditions of čl. 9; but čl. 12 to 15 say so expressly where they rely on čl. 9, and čl. 11 does not; (2) čl. 3 st. 1 gives the guarantee 'na njegov zahtjev', so a child might apply without one; st. 2 says what the submission holds. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A Turkish woman has become a citizen of BiH; her ten-year-old son, a citizen of Turkey, has permanent residence in Zenica. The law gives him a right to citizenship on two facts, a parent who acquired it and a permit to stay; unlike čl. 9 and 10 it does not ask him to give up his citizenship. The rulebook treats him like the applicants of čl. 9: his submission must hold a request for the guarantee or for exemption from it, the guarantee is given on the terms that he gives up his citizenship, and if he shows no proof of its end in two years the procedure is discontinued. The body must grant under the one and discontinue under the other. Doubts: (1) čl. 11 calls the acquisition 'naturalizacijom', which may bring in the general conditions of čl. 9; but čl. 12 to 15 say so expressly where they rely on čl. 9, and čl. 11 does not, and with čl. 9 tač. a (18 years) it would have no case (dead_if_article9_conditions); (2) čl. 3 st. 1 gives the guarantee 'na njegov zahtjev', so a child might apply without one; st. 2 says what the submission holds, and without a guarantee čl. 2 st. 3 has no term to run (no_collision_without_guarantee); (3) čl. 4 lets citizens hold another citizenship only under a treaty, and may be read into čl. 11 as a condition, which would remove the clash (no_collision_if_loss_required); the law writes that condition where it wants it (čl. 9 tač. f, čl. 10 tač. b). The theorem takes as given that the body finds none of the grounds of čl. 9 st. 2 (danger to security, contrary interests), which bar every naturalisation. Text: the state law is the official consolidated text 22/16; the rulebook 7/14 cites it by the numbers before that text (11a, 12, 13 are now čl. 12, 13, 15). No amending act was found for either. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
   "found_in": "MH-1414",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2318",
+    "theorem": "BihLaw.Findings.Bih2318.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+      "article": "čl. 9 st. 2",
+      "decided_by": "the entity authority that decides on the application, with the Ministry of Civil Affairs, under review by the court",
+      "why": "an overall assessment of the applicant's situation without a closed list of reasons; the theorem takes as given that the body does not find it met"
+    }
+  ]
 }
