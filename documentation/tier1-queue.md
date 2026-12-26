@@ -7,6 +7,8 @@ The rule is in `docs/roadmap.md`, "The bounded queue". This is how to use the gu
 | `scripts/backlog/tier1.json` | the owner's frozen lists (core acts, issues approved before the cutover, owner's issues, gap audits), the core gaps, the limits |
 | `scripts/backlog/tier1.py` | the checks; no network |
 | `scripts/queue.py` | `add`, `check`, `audit`, `park`, `list` |
+| `scripts/backlog/tier1-register.json` | the finite register: every core act, missing act and absence in the 14 legal orders, with its issues (MH-2299) |
+| `scripts/backlog/coverage.py` | what of the register is covered now, and the remainder; `test_coverage.py` |
 | `scripts/backlog/test_tier1.py` | tests on a fake Linear; they write no real issue |
 | `documentation/leads/out-of-scope/mh-123.jsonl` | leads parked by an issue |
 
@@ -58,8 +60,38 @@ session's judgment, and the `decision` text is there for the final audit to read
 A gap names a domain, its legal orders, the most acts it may bring in and the audit that approved it (`approved_by`). The five
 from MH-2298 are the ingests the owner approved by number. A session that ingests an act for a gap adds its folder to the
 gap's `acts` in the same PR; from then on it is a core act. Its main domain (`domains.json`) and legal order must be the
-gap's. New gaps come only from an audit in `gap_audits` (MH-2299). The frozen lists are pinned by a hash in
+gap's. New gaps came only from the audit in `gap_audits` (MH-2299: ten gaps). The frozen lists are pinned by a hash in
 `tier1.py`: only the owner's decision changes them.
+
+## Coverage and the remainder (MH-2299)
+
+```bash
+python3 scripts/backlog/coverage.py            # table by legal order and the remainder; exit 1 while there is one
+python3 scripts/backlog/coverage.py --linear   # exit 1 when a remainder has no open issue: the command for MH-239
+```
+
+The register was closed on 26 December 2026. Nothing is added to it by discovery; a new core gap is the owner's decision.
+Whether an act is in `corpus/`, has all its norms and was searched is read live, so finished work needs no edit. States:
+
+- **covered / partial**: in `corpus/`; partial names what is lacking (text, norms, candidate search).
+- **missing**: it exists and is to be ingested, by the entry's `issues` or its `batch`. **unavailable**: it exists and no source can be read.
+- **inapplicable**, with a basis: `confirmed_absence` (the official act lists or registers were read) or `competence`
+  (another level regulates the matter; no gazette search of its own). **unknown** is neither: whether it exists is not settled.
+
+A session that ingests a missing act:
+
+1. adds its folder to the `acts` of the gap in `tier1.json` (above);
+2. gives it the register's title, or puts `"dir": "rs/…"` in its entry when the official title differs; then
+   `coverage.py` shows it as partial or covered instead of missing;
+3. removes `text_gap` when it completed the text of an excerpt;
+4. when an act turns out not to exist, to be repealed or to have no readable source, writes `state`, `basis` and `evidence` into its entry.
+
+A batch with `"issue": null` was approved and not filed, because the queue was at its limit. The first Tier 1 session that
+finds room files it (`queue.py add`, with the batch's title and its `gaps` or `acts` as reference; body: the batch's entries and
+the steps above). Its number need not be written here: `--linear` finds a batch by its title.
+
+`dependencies` has this audit's decisions on acts outside the core. `optional_leads` and `parked_issues` are not in the
+queue: only the owner moves them.
 
 ## Before a session starts
 

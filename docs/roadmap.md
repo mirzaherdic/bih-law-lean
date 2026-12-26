@@ -69,7 +69,8 @@ jurisdiction, in all 14 legal orders where they apply. **Not Tier 1**: general s
 forms, narrow institutional rules, repetitive collective agreements.
 
 The scope is a frozen list, `scripts/backlog/tier1.json`: approved core acts, approved core gaps (core acts still to be
-ingested) and the issues approved before the cutover. Only a core gap audit the owner ordered (MH-2299) adds gaps.
+ingested) and the issues approved before the cutover. Only a core gap audit the owner ordered (MH-2299) adds gaps. What is covered and
+what remains, act by act: `python3 scripts/backlog/coverage.py` (register `scripts/backlog/tier1-register.json`).
 The rule is the same for ingestion, norm extraction, candidate searches, certification and cross-checks.
 
 An act outside the core is a **dependency** only when a specific core provision or live core finding cannot be decided
@@ -96,7 +97,8 @@ Rules:
 - Record each finished issue in `docs/progress.md` (`python3 scripts/progress.py add`).
 - Priorities come from the title (`scripts/backlog/queue_policy.py`, MH-727): ingestion, source acquisition, norm
   extraction and a canton's candidate search P2 (High), every other follow-up P3 (Medium).
-- MH-239 is the only final audit. It runs when nothing else is open, and files nothing after it.
+- MH-239 is the only final audit. It runs when nothing else is open, and files nothing after it. It starts with
+  `python3 scripts/backlog/coverage.py --linear`.
 
 The old plan is closed. `python3 scripts/plan_backlog.py --dry-run` prints
 it for inspection; no command files, refreshes or reprioritizes it.

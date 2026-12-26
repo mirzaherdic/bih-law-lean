@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2299 · Tier 1 inventory: finite register of core acts in 14 legal orders (scripts/backlog/tier1-register.json), coverage.py lists the remainder for MH-239, ten core gaps added, 21 bounded batches approved
 - 2026-12-26 · MH-1935 · Loss of a post after a conviction vs the FBiH Krivični zakon, police and education inspection: BIH-2662 to 2666 proved once
 - 2026-12-26 · MH-1936 · Independent board members of seven cantons dismissed after a conviction (internal affairs laws of K10, BPK, Posavina, KS, TK, USK, ZDK) vs KZ čl. 117 st. 2: BIH-2667 to 2673 proved once on one shared model; cross-checks filed
 - 2026-12-26 · MH-80 · Company bylaws, Tier 1 dependencies only: every delegation in the five ingested company and registration laws checked. One qualifies: the FBiH decree on the Federation's powers in companies with state capital (20/16 to 101/22; Zakon o privrednim društvima čl. 247 st. 7), 26 articles and its list of companies, **incomplete**: 25/25 and 97/25 have no free text. Registration rulebooks left out as technical (corpus/sources/fbih--business.md). The RS company law and the state Okvirni zakon are not ingested yet, so their bylaws were not checked.

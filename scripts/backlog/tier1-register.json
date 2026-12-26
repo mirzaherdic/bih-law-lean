@@ -1,0 +1,2405 @@
+{
+ "about": "The finite Tier 1 register (MH-2299). What an ingested act still lacks is computed by coverage.py, not written here. Guide: documentation/tier1-queue.md.",
+ "date": "2026-12-26",
+ "jurisdictions": [
+  "state",
+  "fbih",
+  "rs",
+  "brcko",
+  "canton-unsko-sanski",
+  "canton-posavski",
+  "canton-tuzlanski",
+  "canton-zenicko-dobojski",
+  "canton-bosansko-podrinjski",
+  "canton-srednjobosanski",
+  "canton-hercegovacko-neretvanski",
+  "canton-zapadnohercegovacki",
+  "canton-sarajevo",
+  "canton-10"
+ ],
+ "topics": [
+  "administrative",
+  "civil-procedure",
+  "company",
+  "constitution",
+  "courts",
+  "criminal",
+  "data-protection",
+  "discrimination",
+  "employment",
+  "family",
+  "inheritance",
+  "misdemeanours",
+  "obligations",
+  "property",
+  "taxes"
+ ],
+ "batches": {
+  "constitutions-usk-tk": {
+   "title": "Ingest and extract norms: constitutions of Unsko-sanski and Tuzlanski kanton",
+   "gaps": [
+    "constitutions"
+   ],
+   "issue": "MH-2311"
+  },
+  "constitutions-zdk-bpk": {
+   "title": "Ingest and extract norms: constitutions of Zeničko-dobojski and Bosansko-podrinjski kanton",
+   "gaps": [
+    "constitutions"
+   ],
+   "issue": "MH-2312"
+  },
+  "criminal-code-state": {
+   "title": "Ingest and extract norms: state Krivični zakon (3/03 to 81/23)",
+   "gaps": [
+    "criminal-procedure"
+   ],
+   "issue": "MH-2313"
+  },
+  "criminal-code-rs": {
+   "title": "Re-ingest the whole RS Krivični zakonik (64/17 to 78/26) and extract its norms",
+   "acts": [
+    "rs/krivicni-zakonik-republike-srpske"
+   ],
+   "issue": "MH-2314"
+  },
+  "criminal-brcko-juvenile": {
+   "title": "Ingest and extract norms: Brčko criminal code, and the RS and Brčko laws on children and juveniles in criminal proceedings",
+   "gaps": [
+    "criminal-procedure"
+   ],
+   "issue": "MH-2315"
+  },
+  "courts-state": {
+   "title": "Ingest and extract norms: Court of BiH law and rules of the Constitutional Court of BiH",
+   "gaps": [
+    "courts",
+    "constitutions"
+   ],
+   "issue": "MH-2317"
+  },
+  "courts-rs-brcko": {
+   "title": "Ingest and extract norms: courts and constitutional review in RS and Brčko",
+   "gaps": [
+    "courts",
+    "constitutions"
+   ],
+   "issue": "MH-2318"
+  },
+  "administrative-disputes": {
+   "title": "Ingest and extract norms: administrative disputes in RS and Brčko",
+   "gaps": [
+    "administrative-disputes"
+   ],
+   "acts": [
+    "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine"
+   ],
+   "issue": "MH-2316"
+  },
+  "obligations": {
+   "title": "Ingest and extract norms: law on obligations as applied in RS and Brčko",
+   "gaps": [
+    "obligations"
+   ],
+   "issue": "MH-2320"
+  },
+  "family-codes": {
+   "title": "Ingest and extract norms: family codes of RS and Brčko",
+   "gaps": [
+    "family"
+   ],
+   "issue": "MH-2319"
+  },
+  "contributions-rs": {
+   "title": "Ingest and extract norms: RS law on contributions (114/17 to 114/25)",
+   "gaps": [
+    "contributions"
+   ],
+   "issue": "MH-2323"
+  },
+  "insolvency-fbih-brcko": {
+   "title": "Ingest and extract norms: insolvency and liquidation in FBiH and Brčko",
+   "gaps": [
+    "company"
+   ],
+   "issue": "MH-2321"
+  },
+  "insolvency-rs": {
+   "title": "Ingest and extract norms: insolvency and liquidation in RS",
+   "gaps": [
+    "company"
+   ],
+   "issue": "MH-2322"
+  },
+  "non-contentious": {
+   "title": "Ingest and extract norms: non-contentious procedure in FBiH and Brčko",
+   "gaps": [
+    "civil-procedure"
+   ],
+   "issue": "MH-2324"
+  },
+  "labour-rs-brcko": {
+   "title": "Ingest and extract norms: strike, safety at work and labour disputes in RS and Brčko",
+   "gaps": [
+    "employment"
+   ],
+   "issue": "MH-2325"
+  },
+  "labour-cantons": {
+   "title": "Ingest and extract norms: labour laws of Zeničko-dobojski kanton and Kanton Sarajevo",
+   "gaps": [
+    "employment"
+   ],
+   "issue": "MH-2326"
+  },
+  "equality-and-information": {
+   "title": "Ingest and extract norms: state gender equality law; access to information in FBiH, RS and Brčko",
+   "gaps": [
+    "discrimination",
+    "public-information"
+   ],
+   "issue": null
+  },
+  "assembly-and-defamation": {
+   "title": "Ingest and extract norms: public assembly and defamation in RS and Brčko; choice of entity citizenship in Brčko",
+   "gaps": [
+    "assembly",
+    "obligations",
+    "public-information"
+   ],
+   "issue": null
+  },
+  "norms-state-fbih-constitutions": {
+   "title": "Extract norms: rest of the constitutions of BiH and FBiH, with the High Representative's decisions",
+   "acts": [
+    "state/ustav-bosne-i-hercegovine",
+    "fbih/ustav-federacije-bosne-i-hercegovine",
+    "fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine",
+    "fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine",
+    "fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine"
+   ],
+   "issue": "MH-2327"
+  },
+  "norms-rs-constitution": {
+   "title": "Extract norms: rest of the Constitution of Republika Srpska",
+   "acts": [
+    "rs/ustav-republike-srpske"
+   ],
+   "issue": "MH-2328"
+  },
+  "norms-election-law": {
+   "title": "Extract norms: rest of the state election law",
+   "acts": [
+    "state/izborni-zakon-bosne-i-hercegovine"
+   ],
+   "issue": null
+  }
+ },
+ "entries": [
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "constitution",
+   "title": "Statut Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/statut-brcko-distrikta-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "inheritance",
+   "title": "Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dobit",
+   "dir": "brcko/zakon-o-porezu-na-dobit",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dohodak",
+   "dir": "brcko/zakon-o-porezu-na-dohodak",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "company",
+   "title": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine",
+   "issues": [
+    "MH-81",
+    "MH-83"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "company",
+   "title": "Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine",
+   "issues": [
+    "MH-81",
+    "MH-83"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "property",
+   "title": "Zakon o registru zemljišta i prava na zemljištu",
+   "dir": "brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine",
+   "batch": "administrative-disputes"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "property",
+   "title": "Zakon o vlasništvu i drugim stvarnim pravima",
+   "dir": "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima"
+  },
+  {
+   "jurisdictions": [
+    "canton-10"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Hercegbosanske županije",
+   "dir": "canton-10/ustav-hercegbosanske-zupanije"
+  },
+  {
+   "jurisdictions": [
+    "canton-10"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "dir": "canton-10/zakon-o-mirnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-10"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu",
+   "dir": "canton-10/zakon-o-radu"
+  },
+  {
+   "jurisdictions": [
+    "canton-bosansko-podrinjski"
+   ],
+   "topic": "constitution",
+   "title": "Закон о јавном окупљању",
+   "dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-hercegovacko-neretvanski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Hercegovačko-neretvanskog kantona",
+   "dir": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+  },
+  {
+   "jurisdictions": [
+    "canton-hercegovacko-neretvanski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o javnom okupljanju",
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-posavski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Županije Posavske",
+   "dir": "canton-posavski/ustav-zupanije-posavske"
+  },
+  {
+   "jurisdictions": [
+    "canton-posavski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-sarajevo"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Kantona Sarajevo",
+   "dir": "canton-sarajevo/ustav-kantona-sarajevo"
+  },
+  {
+   "jurisdictions": [
+    "canton-sarajevo"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o javnom okupljanju",
+   "dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-srednjobosanski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Srednjobosanskog kantona",
+   "dir": "canton-srednjobosanski/ustav-srednjobosanskog-kantona"
+  },
+  {
+   "jurisdictions": [
+    "canton-srednjobosanski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "dir": "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-tuzlanski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o javnom okupljanju",
+   "dir": "canton-tuzlanski/zakon-o-javnom-okupljanju",
+   "issues": [
+    "MH-1999"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o slobodi mirnog okupljanja",
+   "dir": "canton-unsko-sanski/zakon-o-slobodi-mirnog-okupljanja",
+   "issues": [
+    "MH-1999"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-zapadnohercegovacki"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Županije Zapadnohercegovačke",
+   "dir": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+  },
+  {
+   "jurisdictions": [
+    "canton-zapadnohercegovacki"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "dir": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+   "issues": [
+    "MH-2036"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "canton-zapadnohercegovacki"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu",
+   "dir": "canton-zapadnohercegovacki/zakon-o-radu"
+  },
+  {
+   "jurisdictions": [
+    "canton-zenicko-dobojski"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "dir": "canton-zenicko-dobojski/zakon-o-mirnom-okupljanju",
+   "issues": [
+    "MH-1999"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "criminal",
+   "title": "Krivični zakon Federacije Bosne i Hercegovine",
+   "dir": "fbih/krivicni-zakon-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Odluka kojom se deblokira imenovanje Vlade Federacije Bosne i Hercegovine",
+   "dir": "fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine",
+   "batch": "norms-state-fbih-constitutions"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine",
+   "dir": "fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine",
+   "batch": "norms-state-fbih-constitutions"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Odluka kojom se ispravlja prijevod zvanične Odluke visokog predstavnika kojom se proglašavaju izmjene i dopune Ustava Federacije Bosne i Hercegovine",
+   "dir": "fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine",
+   "batch": "norms-state-fbih-constitutions"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "family",
+   "title": "Porodični zakon Federacije Bosne i Hercegovine",
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Pravilnik o primjeni Zakona o porezu na dobit",
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Pravilnik o primjeni Zakona o porezu na dohodak",
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Federacije Bosne i Hercegovine",
+   "dir": "fbih/ustav-federacije-bosne-i-hercegovine",
+   "batch": "norms-state-fbih-constitutions"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o doprinosima",
+   "dir": "fbih/zakon-o-doprinosima"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "employment",
+   "title": "Zakon o mirnom rješavanju radnih sporova",
+   "dir": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "inheritance",
+   "title": "Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "obligations",
+   "title": "Zakon o obligacionim odnosima",
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "issues": [
+    "MH-2069",
+    "MH-2080",
+    "MH-2094",
+    "MH-2097"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o parničnom postupku",
+   "dir": "fbih/zakon-o-parnicnom-postupku",
+   "issues": [
+    "MH-2024"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dobit",
+   "dir": "fbih/zakon-o-porezu-na-dobit",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dohodak",
+   "dir": "fbih/zakon-o-porezu-na-dohodak"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o postupku pred Ustavnim sudom Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-postupku-pred-ustavnim-sudom-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "misdemeanours",
+   "title": "Zakon o prekršajima",
+   "dir": "fbih/zakon-o-prekrsajima"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Zakon o privrednim društvima",
+   "dir": "fbih/zakon-o-privrednim-drustvima",
+   "issues": [
+    "MH-81",
+    "MH-83"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu",
+   "dir": "fbih/zakon-o-radu"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine",
+   "issues": [
+    "MH-81",
+    "MH-83"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "employment",
+   "title": "Zakon o štrajku",
+   "dir": "fbih/zakon-o-strajku"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "property",
+   "title": "Zakon o stvarnim pravima",
+   "dir": "fbih/zakon-o-stvarnim-pravima"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "courts",
+   "title": "Zakon o sudovima u Federaciji Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnim sporovima",
+   "dir": "fbih/zakon-o-upravnim-sporovima"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnom postupku",
+   "dir": "fbih/zakon-o-upravnom-postupku"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+   "dir": "fbih/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "employment",
+   "title": "Zakon o zaštiti na radu",
+   "dir": "fbih/zakon-o-zastiti-na-radu"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "obligations",
+   "title": "Zakon o zaštiti od klevete Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "property",
+   "title": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+   "dir": "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "criminal",
+   "title": "Krivični zakonik Republike Srpske",
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "batch": "criminal-code-rs",
+   "text_gap": "corpus holds an excerpt only; the whole code (64/17 to 78/26) is to be re-ingested"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Republike Srpske",
+   "dir": "rs/ustav-republike-srpske",
+   "batch": "norms-rs-constitution"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o državljanstvu Republike Srpske",
+   "dir": "rs/zakon-o-drzavljanstvu-republike-srpske"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "inheritance",
+   "title": "Zakon o nasljeđivanju",
+   "dir": "rs/zakon-o-nasljedjivanju"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "administrative",
+   "title": "Закон о општем управном поступку",
+   "dir": "rs/zakon-o-opstem-upravnom-postupku"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o poreskom postupku Republike Srpske",
+   "dir": "rs/zakon-o-poreskom-postupku-republike-srpske",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dobit",
+   "dir": "rs/zakon-o-porezu-na-dobit",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dohodak",
+   "dir": "rs/zakon-o-porezu-na-dohodak",
+   "issues": [
+    "MH-75",
+    "MH-77"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu",
+   "dir": "rs/zakon-o-radu"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "company",
+   "title": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+   "dir": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+   "issues": [
+    "MH-81",
+    "MH-83"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "property",
+   "title": "Закон о стварним правима",
+   "dir": "rs/zakon-o-stvarnim-pravima"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o vanparničnom postupku",
+   "dir": "rs/zakon-o-vanparnicnom-postupku"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "property",
+   "title": "Закон о земљишним књигама Републике Српске",
+   "dir": "rs/zakon-o-zemljisnim-knjigama-republike-srpske"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Drugi fakultativni protokol uz Međunarodni pakt o građanskim i političkim pravima čiji je cilj ukidanje smrtne kazne",
+   "dir": "state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Izborni zakon Bosne i Hercegovine",
+   "dir": "state/izborni-zakon-bosne-i-hercegovine",
+   "batch": "norms-election-law"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+   "dir": "state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Međunarodni pakt o građanskim i političkim pravima",
+   "dir": "state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+   "dir": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+   "dir": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol 13. Evropske konvencije o zaštiti ljudskih prava i osnovnih sloboda, koji se odnosi na ukidanje smrtne kazne u svim okolnostima",
+   "dir": "state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+   "dir": "state/protokol-broj-12-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "issues": [
+    "MH-2084",
+    "MH-2085"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol broj 16 uz Evropsku konvenciju za zaštitu ljudskih prava i temeljnih sloboda",
+   "dir": "state/protokol-broj-16-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "issues": [
+    "MH-2084",
+    "MH-2085"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol broj 4 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda, kojim se osiguravaju određena prava i slobode koje nisu uključene u Konvenciju i Prvi protokol uz nju",
+   "dir": "state/protokol-broj-4-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "issues": [
+    "MH-2084",
+    "MH-2085"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol broj 6. uz Konvenciju o zaštiti ljudskih prava i osnovnih sloboda koji se odnosi na ukidanje smrtne kazne",
+   "dir": "state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol broj 7 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+   "dir": "state/protokol-broj-7-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "issues": [
+    "MH-2084",
+    "MH-2085"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Protokol uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda (Protokol broj 1)",
+   "dir": "state/protokol-uz-konvenciju-za-zastitu-ljudskih-prava-i-osnovnih-sloboda",
+   "issues": [
+    "MH-2084",
+    "MH-2085"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Bosne i Hercegovine",
+   "dir": "state/ustav-bosne-i-hercegovine",
+   "batch": "norms-state-fbih-constitutions"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o akcizama u Bosni i Hercegovini",
+   "dir": "state/zakon-o-akcizama-u-bosni-i-hercegovini"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o carinskoj politici u Bosni i Hercegovini",
+   "dir": "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini",
+   "issues": [
+    "MH-2237"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o državljanstvu Bosne i Hercegovine",
+   "dir": "state/zakon-o-drzavljanstvu-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o porezu na dodatu vrijednost",
+   "dir": "state/zakon-o-porezu-na-dodatu-vrijednost"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o postupku indirektnog oporezivanja",
+   "dir": "state/zakon-o-postupku-indirektnog-oporezivanja"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o postupku prinudne naplate indirektnih poreza",
+   "dir": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "misdemeanours",
+   "title": "Zakon o prekršajima",
+   "dir": "state/zakon-o-prekrsajima"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu u institucijama Bosne i Hercegovine",
+   "dir": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o sistemu indirektnog oporezivanja u Bosni i Hercegovini",
+   "dir": "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine",
+   "dir": "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "employment",
+   "title": "Zakon o štrajku zaposlenih u institucijama Bosne i Hercegovine",
+   "dir": "state/zakon-o-strajku-zaposlenih-u-institucijama-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o Upravi za indirektno oporezivanje",
+   "dir": "state/zakon-o-upravi-za-indirektno-oporezivanje"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnim sporovima Bosne i Hercegovine",
+   "dir": "state/zakon-o-upravnim-sporovima-bosne-i-hercegovine"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnom postupku",
+   "dir": "state/zakon-o-upravnom-postupku"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "discrimination",
+   "title": "Zakon o zabrani diskriminacije",
+   "dir": "state/zakon-o-zabrani-diskriminacije"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "data-protection",
+   "title": "Zakon o zaštiti ličnih podataka",
+   "dir": "state/zakon-o-zastiti-licnih-podataka",
+   "issues": [
+    "MH-106",
+    "MH-108"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "criminal",
+   "title": "Krivični zakon Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 8/17, 35/18, 46/21, 81/23",
+   "batch": "criminal-code-state"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o krivičnom postupku Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "last amendments found: 65/18, 90/24",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "criminal",
+   "title": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+   "gap": "criminal-procedure",
+   "gazette": "13/05, 53/07, 97/07, 37/09, 75/09, 12/10, 100/13, 22/16",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+   "gap": "civil-procedure",
+   "gazette": "36/04, 84/07, 58/13, 94/16, 34/21",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+   "gap": "civil-procedure",
+   "gazette": "18/03",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "company",
+   "title": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+   "gap": "company",
+   "gazette": "42/04",
+   "issues": [
+    "MH-304",
+    "MH-81"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "courts",
+   "title": "Zakon o Sudu Bosne i Hercegovine",
+   "gap": "courts",
+   "gazette": "49/09 (consolidated), 74/09 (ispr.), 97/09",
+   "batch": "courts-state"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "courts",
+   "title": "Pravila Ustavnog suda Bosne i Hercegovine",
+   "gap": "courts",
+   "gazette": "94/14 (consolidated), 47/23, 41/24",
+   "batch": "courts-state",
+   "note": "If the main domain is constitutional law, use the gap constitutions."
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "discrimination",
+   "title": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+   "gap": "discrimination",
+   "gazette": "32/10 (consolidated: 16/03, 102/09), 72/12",
+   "batch": "equality-and-information"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o izvršnom postupku",
+   "gap": "civil-procedure",
+   "gazette": "32/03, 33/06, 39/06 (ispr.), 39/09, 35/12, 46/16, 19/25",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o vanparničnom postupku",
+   "gap": "civil-procedure",
+   "gazette": "2/98, 39/04, 73/05, 11/21",
+   "batch": "non-contentious",
+   "note": "Čl. of 80/14 (inheritance law) may end parts of it."
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Zakon o stečaju",
+   "gap": "company",
+   "gazette": "53/21, 19/25",
+   "batch": "insolvency-fbih-brcko",
+   "note": "53/21 replaced 29/03, 32/04, 42/06, 52/18; the 19/25 act is found by its title in the act list and is to be read at ingest.",
+   "duplicates": [
+    "23/98",
+    "29/03"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Zakon o likvidacionom postupku",
+   "gap": "company",
+   "gazette": "29/03",
+   "batch": "insolvency-fbih-brcko"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+   "gap": "public-information",
+   "gazette": "32/01, 48/11",
+   "batch": "equality-and-information"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o krivičnom postupku Republike Srpske",
+   "gap": "criminal-procedure",
+   "gazette": "53/12, 91/17, 66/18, 15/21 and an amending act without a read number",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+   "gap": "criminal-procedure",
+   "gazette": "63/18 and later amendments",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+   "gap": "criminal-procedure",
+   "gazette": "13/10 and two amending acts",
+   "batch": "criminal-brcko-juvenile"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o parničnom postupku",
+   "gap": "civil-procedure",
+   "gazette": "last amendment found: 29/26",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o izvršnom postupku",
+   "gap": "civil-procedure",
+   "gazette": "64/05, 29/10, 67/13, 66/18 and others amend it",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "misdemeanours",
+   "title": "Zakon o prekršajima Republike Srpske",
+   "gap": "misdemeanours",
+   "gazette": "63/14, 110/16, 100/17 and a later one",
+   "issues": [
+    "MH-98",
+    "MH-100",
+    "MH-102"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "administrative",
+   "title": "Zakon o upravnim sporovima",
+   "gap": "administrative-disputes",
+   "gazette": "109/05, 63/11",
+   "batch": "administrative-disputes"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "obligations",
+   "title": "Zakon o obligacionim odnosima",
+   "gap": "obligations",
+   "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89 with the RS amendments, among them 74/04",
+   "batch": "obligations",
+   "note": "Amendments from before December 2003 are not in the National Assembly register: find them in the gazette."
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "obligations",
+   "title": "Zakon o zaštiti od klevete Republike Srpske",
+   "gap": "obligations",
+   "gazette": "older than the National Assembly register (December 2003)",
+   "batch": "assembly-and-defamation"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "family",
+   "title": "Porodični zakon",
+   "gap": "family",
+   "gazette": "new code of 2023, 27/24, 61/25",
+   "batch": "family-codes",
+   "note": "Gazette numbers to be confirmed at ingest.",
+   "duplicates": [
+    "the earlier code with 41/08"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "taxes",
+   "title": "Zakon o doprinosima",
+   "gap": "contributions",
+   "gazette": "114/17, 112/19, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+   "batch": "contributions-rs",
+   "duplicates": [
+    "31/09 (consolidated)",
+    "116/12"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "courts",
+   "title": "Zakon o sudovima Republike Srpske",
+   "gap": "courts",
+   "gazette": "37/12, 44/15, 100/17",
+   "batch": "courts-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "courts",
+   "title": "Zakon o Ustavnom sudu Republike Srpske",
+   "gap": "constitutions",
+   "gazette": "104/11 and what amends it",
+   "batch": "courts-rs-brcko",
+   "duplicates": [
+    "54/05 (consolidated earlier law)",
+    "97/04"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "company",
+   "title": "Zakon o privrednim društvima",
+   "gap": "company",
+   "gazette": "127/08 with seven amending acts, last 17/23 and 45/25",
+   "issues": [
+    "MH-303",
+    "MH-81"
+   ],
+   "note": "A work-in-progress commit up to 82/19 is in the worktree of MH-303 (d19ecb7c9): reuse it."
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "company",
+   "title": "Zakon o stečaju",
+   "gap": "company",
+   "gazette": "16/16",
+   "batch": "insolvency-rs"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "company",
+   "title": "Zakon o likvidacionom postupku",
+   "gap": "company",
+   "gazette": "82/19",
+   "batch": "insolvency-rs"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "employment",
+   "title": "Zakon o štrajku",
+   "gap": "employment",
+   "gazette": "111/08, 23/20",
+   "batch": "labour-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "employment",
+   "title": "Zakon o zaštiti na radu",
+   "gap": "employment",
+   "gazette": "1/08, 13/10",
+   "batch": "labour-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "employment",
+   "title": "Zakon o mirnom rješavanju radnih sporova",
+   "gap": "employment",
+   "gazette": "91/16",
+   "batch": "labour-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o javnom okupljanju",
+   "gap": "assembly",
+   "gazette": "in the National Assembly register; number not read",
+   "batch": "assembly-and-defamation"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o slobodi pristupa informacijama",
+   "gap": "public-information",
+   "gazette": "older than the National Assembly register (December 2003)",
+   "batch": "equality-and-information"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "criminal",
+   "title": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "19/20 (consolidated), 3/24, 14/24",
+   "batch": "criminal-brcko-juvenile",
+   "duplicates": [
+    "10/03 with amendments to 50/18: in the consolidated text"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "34/13 (consolidated), 27/14, 3/19, 16/20",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "31/11",
+   "issues": [
+    "MH-92",
+    "MH-94",
+    "MH-96"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "criminal",
+   "title": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+   "gap": "criminal-procedure",
+   "gazette": "44/11",
+   "batch": "criminal-brcko-juvenile"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+   "gap": "civil-procedure",
+   "gazette": "28/18, 6/21",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ],
+   "note": "28/18 and the earlier acts: settle at ingest which is in force.",
+   "duplicates": [
+    "8/09, 52/10, 27/14"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+   "gap": "civil-procedure",
+   "gazette": "29/26 (consolidated), decision U-24/25 of the Constitutional Court of BiH (Službeni glasnik BiH 39/26)",
+   "issues": [
+    "MH-85",
+    "MH-87",
+    "MH-89"
+   ],
+   "duplicates": [
+    "39/13, 47/17, 2/21: in the consolidated text"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "civil-procedure",
+   "title": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+   "gap": "civil-procedure",
+   "gazette": "5/01, 36/17",
+   "batch": "non-contentious"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "misdemeanours",
+   "title": "Zakon o prekršajima Brčko distrikta Bosne i Hercegovine",
+   "gap": "misdemeanours",
+   "gazette": "24/07, 6/12, 11/12 (ispr.), 29/16, 6/22",
+   "issues": [
+    "MH-98",
+    "MH-100",
+    "MH-102"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "family",
+   "title": "Porodični zakon Brčko distrikta Bosne i Hercegovine",
+   "gap": "family",
+   "gazette": "23/07",
+   "batch": "family-codes"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "courts",
+   "title": "Zakon o sudovima Brčko distrikta Bosne i Hercegovine",
+   "gap": "courts",
+   "gazette": "18/20 (consolidated)",
+   "batch": "courts-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "courts",
+   "title": "Zakon o postupku ocjene usklađenosti pravnih akata",
+   "gap": "courts",
+   "gazette": "20/10",
+   "batch": "courts-rs-brcko",
+   "note": "Exact title to be read at ingest."
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "company",
+   "title": "Zakon o stečaju",
+   "gap": "company",
+   "gazette": "18/25 (consolidated)",
+   "batch": "insolvency-fbih-brcko",
+   "duplicates": [
+    "16/19, 29/20, 16/22, 13/25: in the consolidated text"
+   ]
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "company",
+   "title": "Zakon o likvidacionom postupku",
+   "gap": "company",
+   "gazette": "16/19",
+   "batch": "insolvency-fbih-brcko"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "employment",
+   "title": "Zakon o štrajku Brčko distrikta Bosne i Hercegovine",
+   "gap": "employment",
+   "gazette": "3/06",
+   "batch": "labour-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "employment",
+   "title": "Zakon o sigurnosti i zaštiti zdravlja radnika na radu",
+   "gap": "employment",
+   "gazette": "20/13, 7/21",
+   "batch": "labour-rs-brcko"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "obligations",
+   "title": "Zakon o zaštiti od klevete Brčko distrikta Bosne i Hercegovine",
+   "gap": "obligations",
+   "gazette": "14/03",
+   "batch": "assembly-and-defamation"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o mirnom okupljanju",
+   "gap": "assembly",
+   "gazette": "29/20",
+   "batch": "assembly-and-defamation"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "constitution",
+   "title": "Zakon o slobodi pristupa informacijama Brčko distrikta Bosne i Hercegovine",
+   "gap": "public-information",
+   "gazette": "38/25",
+   "batch": "equality-and-information"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "constitution",
+   "title": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+   "gap": "public-information",
+   "gazette": "32/09",
+   "batch": "assembly-and-defamation"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Unsko-sanskog kantona",
+   "gap": "constitutions",
+   "gazette": "1/04 (consolidated), 11/04 (amendments)",
+   "batch": "constitutions-usk-tk"
+  },
+  {
+   "jurisdictions": [
+    "canton-tuzlanski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Tuzlanskog kantona",
+   "gap": "constitutions",
+   "gazette": "7/97 and amendments",
+   "batch": "constitutions-usk-tk",
+   "note": "The Assembly's page (skupstinatk.gov.ba/ustav) gave no text; use the gazette archive."
+  },
+  {
+   "jurisdictions": [
+    "canton-zenicko-dobojski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Zeničko-dobojskog kantona",
+   "gap": "constitutions",
+   "gazette": "Službene novine Federacije BiH 7/96; amendments in the cantonal gazette 1/96, 10/00, 8/04, 10/04",
+   "batch": "constitutions-zdk-bpk"
+  },
+  {
+   "jurisdictions": [
+    "canton-bosansko-podrinjski"
+   ],
+   "topic": "constitution",
+   "title": "Ustav Bosansko-podrinjskog kantona Goražde",
+   "gap": "constitutions",
+   "gazette": "8/98, 10/00, 5/03",
+   "batch": "constitutions-zdk-bpk"
+  },
+  {
+   "jurisdictions": [
+    "canton-zenicko-dobojski"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu Zeničko-dobojskog kantona",
+   "gap": "employment",
+   "gazette": "1/17, 7/24, 24/25",
+   "batch": "labour-cantons",
+   "note": "Known from a search listing, not read; numbers to be confirmed in the gazette."
+  },
+  {
+   "jurisdictions": [
+    "canton-sarajevo"
+   ],
+   "topic": "employment",
+   "title": "Zakon o radu u Kantonu Sarajevo",
+   "gap": "employment",
+   "gazette": "19/00",
+   "batch": "labour-cantons",
+   "note": "Known from a search listing, not read. Settle first whether it is still in force: it carries out the earlier FBiH law 43/99."
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "company",
+   "title": "State law on insolvency",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "act lists of every issue of Službeni glasnik BiH 1996-2026 read by title (MH-2299); an issue whose list could not be opened is the only limit"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "obligations",
+   "title": "State law on obligations",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "act lists of every issue of Službeni glasnik BiH 1996-2026 read by title (MH-2299); an issue whose list could not be opened is the only limit; the entities' laws apply"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "taxes",
+   "title": "State law on social contributions",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "act lists of every issue of Službeni glasnik BiH 1996-2026 read by title (MH-2299); an issue whose list could not be opened is the only limit"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "property",
+   "title": "State law on property, land registers",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "no state core act of this kind in corpus/; the entities and Brčko have their own laws, which are in this register"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "inheritance",
+   "title": "State law on inheritance",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "no state core act of this kind in corpus/; the entities and Brčko have their own laws, which are in this register"
+  },
+  {
+   "jurisdictions": [
+    "state"
+   ],
+   "topic": "family",
+   "title": "State law on family",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "no state core act of this kind in corpus/; the entities and Brčko have their own laws, which are in this register"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "data-protection",
+   "title": "FBiH law on personal data",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "act lists of every issue of Službene novine FBiH 1996-2026 read by title (MH-2299); state law 12/25 applies"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "discrimination",
+   "title": "FBiH law on discrimination",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "state law 59/09, 66/16 applies in all legal orders"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "data-protection",
+   "title": "RS law on personal data",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "register of laws of the National Assembly of RS (from December 2003) searched by title (MH-2299); a law from before December 2003 is not excluded by it; state law 12/25 applies"
+  },
+  {
+   "jurisdictions": [
+    "rs"
+   ],
+   "topic": "discrimination",
+   "title": "RS law on discrimination or equality",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "register of laws of the National Assembly of RS (from December 2003) searched by title (MH-2299); state law 59/09, 66/16 applies"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "data-protection",
+   "title": "Brčko law on personal data",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "register of 199 laws of the Brčko Assembly read by title (MH-2299); state law 12/25 applies"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "discrimination",
+   "title": "Brčko law on discrimination",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "register of 199 laws of the Brčko Assembly read by title (MH-2299); state law 59/09, 66/16 applies"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "taxes",
+   "title": "Brčko law on contributions",
+   "state": "inapplicable",
+   "basis": "confirmed_absence",
+   "evidence": "register of 199 laws of the Brčko Assembly read by title (MH-2299); which contributions law applies in the District is a question for MH-77"
+  },
+  {
+   "jurisdictions": [
+    "brcko"
+   ],
+   "topic": "obligations",
+   "title": "Law on obligations applied in Brčko",
+   "state": "unknown",
+   "evidence": "register of 199 laws of the Brčko Assembly read by title (MH-2299): no such law; which text the courts apply is not known",
+   "batch": "obligations"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-tuzlanski",
+    "canton-bosansko-podrinjski",
+    "canton-hercegovacko-neretvanski",
+    "canton-srednjobosanski",
+    "canton-posavski"
+   ],
+   "topic": "employment",
+   "title": "Cantonal labour law",
+   "state": "unknown",
+   "basis": null,
+   "evidence": "none found by a web search and a (selective) list of cantonal laws; no complete act list of the gazette was read, so its absence is not proved; the FBiH law 26/16 applies in any case"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "criminal",
+   "title": "Cantonal code or law on criminal law and procedure",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "civil-procedure",
+   "title": "Cantonal code or law on civil procedure and enforcement",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "administrative",
+   "title": "Cantonal code or law on administrative procedure and disputes",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "misdemeanours",
+   "title": "Cantonal code or law on misdemeanours",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "obligations",
+   "title": "Cantonal code or law on obligations",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "property",
+   "title": "Cantonal code or law on property and land registers",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "inheritance",
+   "title": "Cantonal code or law on inheritance",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "family",
+   "title": "Cantonal code or law on family",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "company",
+   "title": "Cantonal code or law on companies and insolvency",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "taxes",
+   "title": "Cantonal code or law on core taxes and contributions",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "data-protection",
+   "title": "Cantonal code or law on personal data",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "discrimination",
+   "title": "Cantonal code or law on discrimination",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "canton-unsko-sanski",
+    "canton-posavski",
+    "canton-tuzlanski",
+    "canton-zenicko-dobojski",
+    "canton-bosansko-podrinjski",
+    "canton-srednjobosanski",
+    "canton-hercegovacko-neretvanski",
+    "canton-zapadnohercegovacki",
+    "canton-sarajevo",
+    "canton-10"
+   ],
+   "topic": "courts",
+   "title": "Cantonal code or law on courts and jurisdiction",
+   "state": "inapplicable",
+   "basis": "competence",
+   "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  }
+ ],
+ "dependencies": [
+  {
+   "act": "fbih/zakon-o-jedinstvenom-sistemu-registracije-kontrole-i-naplate-doprinosa",
+   "provision": "čl. 30, 31",
+   "verdict": "needed",
+   "core_act": "fbih/zakon-o-prekrsajima",
+   "core_provision": "čl. 22 st. 5",
+   "findings": [
+    "BIH-2545",
+    "BIH-2546"
+   ],
+   "decision": "whether the highest fine for a natural person who pays contributions is 10.000 or 20.000 KM",
+   "issue": "MH-2300",
+   "ingest": "none: already in corpus/"
+  },
+  {
+   "act": "fbih/pravilnik-o-podnosenju-prijava-za-upis-i-promjene-upisa-u-jedinstveni-sistem-registracije-kontrole-i-naplate-doprinosa",
+   "verdict": "not needed",
+   "findings": [
+    "BIH-2560",
+    "BIH-2559",
+    "BIH-2562",
+    "BIH-2563"
+   ],
+   "decision": "none: the findings are within the rulebook, or between it and the registration, pension and health laws; no provision of a core act is decided by them",
+   "issue": "MH-2302, MH-2303: stay parked"
+  },
+  {
+   "act": "bylaws of the company, civil, criminal, misdemeanour and data protection sweeps",
+   "verdict": "not needed",
+   "decision": "no core provision was found that a bylaw decides; the issues MH-80, 82, 86, 88, 93, 95, 99, 101, 105 and 107 close without ingesting unless their session names one"
+  }
+ ],
+ "optional_leads": [
+  "cantonal and entity laws on property, transfer and real estate tax",
+  "expropriation",
+  "protection from domestic violence",
+  "prosecutors' offices",
+  "immunity",
+  "entity election laws",
+  "witness protection and confiscation of assets",
+  "securities",
+  "notaries and attorneys",
+  "the High Judicial and Prosecutorial Council",
+  "financial consolidation of companies"
+ ],
+ "parked_issues": {
+  "why": "deferred by the owner before the queue was bounded although a finding in them cites a core act; the owner decides, nothing moves them automatically (state on 2026-12-26)",
+  "issues": [
+   "MH-565",
+   "MH-1880",
+   "MH-1886",
+   "MH-1901",
+   "MH-1905",
+   "MH-1907",
+   "MH-1908",
+   "MH-1911",
+   "MH-1913",
+   "MH-1914",
+   "MH-1917",
+   "MH-1919",
+   "MH-1926",
+   "MH-1927",
+   "MH-1928",
+   "MH-1930",
+   "MH-1931",
+   "MH-1932",
+   "MH-1938",
+   "MH-1939",
+   "MH-1940",
+   "MH-1941",
+   "MH-1942",
+   "MH-1953",
+   "MH-1960",
+   "MH-1974",
+   "MH-1976",
+   "MH-1978",
+   "MH-1980",
+   "MH-1985",
+   "MH-1986",
+   "MH-2001",
+   "MH-2002",
+   "MH-2003",
+   "MH-2004",
+   "MH-2033",
+   "MH-2037",
+   "MH-2041",
+   "MH-2043",
+   "MH-2044",
+   "MH-2048",
+   "MH-2049",
+   "MH-2055",
+   "MH-2072",
+   "MH-2081",
+   "MH-2092",
+   "MH-2096",
+   "MH-2098",
+   "MH-2100",
+   "MH-2109",
+   "MH-2110",
+   "MH-2118",
+   "MH-2121",
+   "MH-2126",
+   "MH-2129",
+   "MH-2132",
+   "MH-2150",
+   "MH-2154",
+   "MH-2160",
+   "MH-2169",
+   "MH-2172",
+   "MH-2179",
+   "MH-2181",
+   "MH-2186",
+   "MH-2191",
+   "MH-2194",
+   "MH-2199",
+   "MH-2208",
+   "MH-2238",
+   "MH-2239",
+   "MH-2267",
+   "MH-2283",
+   "MH-2284",
+   "MH-2295",
+   "MH-2296",
+   "MH-2297"
+  ]
+ }
+}
