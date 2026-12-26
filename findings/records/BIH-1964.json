@@ -34,7 +34,19 @@
       "quote": "Vijeće, odnosno načelnik/ca može u roku od tri dana nakon donošenja odluke zatražiti da vijeće, odnosno načelnik/ca preispita odluku, ili akt koji smatra štetnim po jednicu lokalne samouprave, a čije izvršenje može proizvesti nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council decides, within the law, to sell municipal land on terms the mayor holds to be ruinous. Within three days the mayor asks for a review and gives the harm as the reason. The federal law allows the request for harm alone. The cantonal law requires the challenger to name the provisions of a higher act the decision breaks, and there are none, so the request the federal law allows does not meet the cantonal duty. The federal law has two reviews, one for unconstitutional or unlawful acts (čl. 20, 30 days) and one for harmful ones (čl. 21, after 15 days, the decision not applied until then); the cantonal law joins them and their grounds with 'i'. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) čl. 34 st. 4 may be read as asking for the higher provisions only where unlawfulness is alleged; (2) the counterpart, an unlawful act that does no irreparable harm (49/06 čl. 20 st. 1 against čl. 34 st. 1), rests on the same 'i' and on an argument a contrario, and is not claimed here; (3) the periods (within 30 days against after 15 days) can both be kept.",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1753 (BihLaw.Findings.Bih1964.conflict). Witness: the council decides, within the law, to sell municipal land on terms the mayor holds to be ruinous. Two days later the mayor asks for a review, names the contested provisions and gives the harm as the reason. The federal law allows the request for harm alone, if the harm is irreparable (an open term, in the same words in both laws). The cantonal law requires every challenger ('osporavatelj odluke mora') to name the provisions of a higher act the decision breaks, and a lawful decision breaks none, so no request can meet the duty (no_request_meets_the_canton). The federal law has two reviews, one for unconstitutional or unlawful acts (čl. 20, 30 days) and one for harmful ones (čl. 21, after 15 days, the decision not applied until then); the cantonal law has one and joins the grounds with 'i'. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) čl. 34 st. 1 could be read as listing alternative grounds and st. 4 as asking for the higher provisions only where a breach is alleged; then nothing collides (no_collision_if_only_for_alleged_breach). St. 4 makes no such exception. (2) The cantonal law does not say that a request made directly under 49/06 čl. 21 is excluded; it is read as the canton's rule on the same review, which binds whoever asks for it. Not claimed: the counterpart, an unlawful act that does no irreparable harm (49/06 čl. 20 st. 1 against čl. 34 st. 1), and the periods, which can both be kept.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1964",
+    "theorem": "BihLaw.Findings.Bih1964.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave",
+      "article": "čl. 21 st. 1",
+      "decided_by": "the organ that asks for the review, then the organ that made the decision",
+      "why": "the law does not say which harm is irreparable"
+    }
+  ]
 }

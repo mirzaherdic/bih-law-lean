@@ -3,7 +3,7 @@
   "title": "Transfer of cantonal powers to a municipality of Unsko-sanski kanton whose majority differs from the canton's: only with the municipality's consent (USK Zakon o lokalnoj samoupravi čl. 14 st. 2) vs a duty of the canton without that condition (FBiH Constitution čl. V.2 st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Svaki kanton može na općinu i grad na svojoj teritoriji prenijeti ovlaštenja u vezi sa obrazovanjem, kulturom, turizmom, lokalnim poslovanjem i humanitarnom djelatnošću te radiom i televizijom, a dužan je to učiniti ako u pogledu nacionalnog sastava većinsko stanovništvo te općine, odnosno grada nije većinsko stanovništvo u kantonu kao cjelini."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality of the canton whose majority population is not the majority in the canton refuses its consent, for instance because it holds the funds to be too small. The Constitution still obliges the canton to transfer the powers in education, culture and the other fields named; the cantonal law allows no law on the transfer without the consent.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'poslovi kantonalnih vlasti' entrusted under čl. 14 may be narrower than the 'ovlaštenja' transferred under čl. V.2; (2) the duty serves the municipality, which may be able to waive it; (3) no population figures were read, so whether the canton has such a municipality was not checked. 49/06 čl. 10 asks only for consultation, which the consent includes, so that pair does not clash. The Zapadnohercegovački law (čl. 16 st. 2) has the same condition.",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); rejected in MH-1753. The case examined: a municipality of the canton whose majority population is not the majority in the canton refuses its consent, for instance because it holds the funds to be too small. The Constitution still obliges the canton to transfer the powers in education, culture and the other fields named. The cantonal law has two forms: own competences (čl. 12) and entrusted tasks (čl. 14), which differ in supervision (čl. 79 st. 3, 80 st. 1) and instructions (čl. 93). Čl. 14 asks for the consent in the second form only. The words are not used strictly throughout: čl. 83 to 85 call entrusted tasks 'preneseni' too. That does not extend čl. 14 st. 2, which speaks of 'povjeravanje' alone. 49/06 čl. 10 asks only for consultation, which the consent includes. The Zapadnohercegovački law (čl. 16 st. 2, 14 st. 2) has the same two rules. No population figures were read.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1972",
+    "theorem": "BihLaw.Findings.Bih1972.not_genuine"
+  },
+  "rejected_reason": "The canton can keep both norms, proved in Lean (MH-1753): BihLaw.Findings.Bih1972.not_genuine. The consent of čl. 14 st. 2 is a condition only of a law that entrusts cantonal tasks ('zakona kojim se ti poslovi povjeravaju'). The Constitution obliges the canton to transfer powers ('prenijeti ovlaštenja') and names no form. A competence a law gives a municipality is its own unless the law says that it is entrusted (cantonal čl. 12 st. 4), so where a municipality refuses entrusted tasks the canton performs its duty by a law that makes the powers the municipality's own (compatible). Only if the consent were a condition of every transfer would the two collide (conflict_if_every_transfer), and the article does not say that."
 }

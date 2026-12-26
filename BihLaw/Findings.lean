@@ -2435,6 +2435,8 @@ import BihLaw.Findings.Bih1962
 import BihLaw.Findings.Bih1962CrossCheck
 import BihLaw.Findings.Bih1963
 import BihLaw.Findings.Bih1963CrossCheck
+import BihLaw.Findings.Bih1964
+import BihLaw.Findings.Bih1965
 import BihLaw.Findings.Bih1966
 import BihLaw.Findings.Bih1966CrossCheck
 import BihLaw.Findings.Bih1967
@@ -2442,6 +2444,8 @@ import BihLaw.Findings.Bih1968
 import BihLaw.Findings.Bih1969
 import BihLaw.Findings.Bih1970
 import BihLaw.Findings.Bih1971
+import BihLaw.Findings.Bih1972
+import BihLaw.Findings.Bih1973
 import BihLaw.Findings.Bih1974
 import BihLaw.Findings.Bih1975
 import BihLaw.Findings.Bih1976

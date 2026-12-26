@@ -51,6 +51,15 @@ None in the ŽP law: it repeats 49/06 nearly word for word.
 
 BIH-1974 (ZDK) and BIH-2276 (Kanton 10) are the same question as BIH-1962 and 1963: look first for a cantonal budget law with a clause like the ŽZH čl. 102.
 
+## Outcome of batch 3 (MH-1753)
+
+| Id | Outcome | Decided by |
+|---|---|---|
+| BIH-1964 | proved, if the harm is irreparable (open term) | USK čl. 34 st. 4 binds every challenger, and a lawful decision breaks no higher provision that could be named |
+| BIH-1965 | proved | 49/06 čl. 59 ties the transfer to the funds and sets no time; čl. 58 st. 2 sets it (7. 3. 2007). If čl. 59 made it wait for the funds, the laws would still collide where the funds came first |
+| BIH-1972 | rejected | the consent is a condition of entrusting only; a transfer as own competence (USK čl. 12 st. 4) keeps the Constitution and čl. 14. The same holds for the ŽZH law (čl. 14 st. 2, 16 st. 2) |
+| BIH-1973 | proved | the reading of BIH-2272 (Kanton 10) |
+
 ## The leads of the issue and of the extractions
 
 | Lead | Disposition | Reason |

@@ -1,6 +1,6 @@
 {
   "id": "BIH-1965",
-  "title": "Preschool and primary education as own competences of the municipalities in Unsko-sanski kanton: not applied until three amending laws enter into force (USK Zakon o lokalnoj samoupravi čl. 99 st. 2) vs own competences the canton may not deny, taken over with the funds (FBiH Zakon o principima lokalne samouprave čl. 8 st. 2, 3, 58 st. 2)",
+  "title": "Preschool and primary education as own competences of the municipalities in Unsko-sanski kanton: not applied until three amending laws enter into force (USK Zakon o lokalnoj samoupravi čl. 99 st. 2) vs own competences the canton may not deny, to be transferred with the funds within six months (FBiH Zakon o principima lokalne samouprave čl. 8 st. 2, 3, 58 st. 2, 59)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -41,9 +41,22 @@
       "article": "čl. 58 st. 2",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
       "quote": "Federacija BiH i kantoni dužni su uskladiti svoje zakone sa ovim zakonom, te izvršiti prijenos poslova i nadležnosti, kao i odgovornosti dodijeljenih jedinicama lokalne samouprave ovim zakonom u roku od šest mjeseci od dana njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 59",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Prijenos poslova i nadležnosti dodijeljenih ovim zakonom, kao i odgovornost jedinica lokalne samouprave za njihovo vršenje, počet će istovremeno s prijenosom sredstava potrebnih za njihovo obavljanje."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton sets out to found and finance a primary school in 2012. 49/06 lists this among its own competences (čl. 8 st. 3, the 14th indent; preschool institutions in the 13th) and obliged the canton to carry out the transfer by March 2007; the cantonal law of 2011 copies the two items (čl. 12 st. 3 i, j) and suspends them for an open time, until three cantonal amending laws are passed. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 49/06 čl. 59 starts the transfer together with the funds, so a suspension until the funding is regulated may only carry that out; against it stands the six-month limit, and that the condition depends on the canton itself; (2) čl. 8 st. 2 allows limits 'u slučajevima i u okvirima utvrđenim ustavom i zakonom', and education is a cantonal competence (FBiH Constitution čl. III.4 b); (3) whether the condition was met is not known: the education laws in the corpus are new laws (19/23, 5/26), not the amendments named, and the public revenue law was not read.",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1753 (BihLaw.Findings.Bih1965.conflict). Witness: on 28. 5. 2011, when the cantonal law enters into force, a municipality sets out to found and finance a primary school. 49/06 lists this among its own competences (čl. 8 st. 3, the 14th indent; preschool institutions in the 13th) and obliged the canton to carry out the transfer by 7. 3. 2007; the cantonal law copies the two items (čl. 12 st. 3 i, j) and suspends them until three cantonal amending laws are in force. What čl. 59 of 49/06 does (repeated in the cantonal čl. 99 st. 1): the transfer starts together with the funds, so neither goes without the other; it does not say when, which čl. 58 st. 2 does. If čl. 59 made the transfer wait for as long as the canton moves no funds, the six months would be empty. Even on that reading the laws collide where the funds were moved and one of the three laws is missing (conflict_if_funds_first); without funds they would not (no_collision_if_unfunded). Čl. 8 st. 2 allows limits set by the constitution and law; the duty of čl. 58 st. 2, on which the proof rests, has no such reservation. Once the three laws are in force nothing collides (no_collision_after_laws). The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) BIH-2281: the FBiH Constitution (čl. III.4 b, V.2) leaves powers in education to the canton save in one case; if it prevails over 49/06 there, the canton's suspension has a ground in it, but the two laws still collide. (2) Whether the condition was met later is not known. The primary education law 5/04 is cited with amendments 7/10, 11/15, 12/19 and 15/20 when the law of 2023 repealed it (19/23 čl. 169), so none came between the cantonal law of 2011 and 11/15; the old preschool law was amended by 23/11. Those amendments and the public revenue law were not read. The laws in force today are new ones (primary 19/23, preschool 5/26), not the amendments named.",
   "found_in": "MH-1380",
-  "found_at": "2026-12-24"
+  "found_at": "2026-12-24",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1965",
+    "theorem": "BihLaw.Findings.Bih1965.conflict"
+  }
 }

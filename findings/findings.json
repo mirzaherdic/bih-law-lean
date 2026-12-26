@@ -106656,13 +106656,25 @@
         "quote": "Vijeće, odnosno načelnik/ca može u roku od tri dana nakon donošenja odluke zatražiti da vijeće, odnosno načelnik/ca preispita odluku, ili akt koji smatra štetnim po jednicu lokalne samouprave, a čije izvršenje može proizvesti nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the council decides, within the law, to sell municipal land on terms the mayor holds to be ruinous. Within three days the mayor asks for a review and gives the harm as the reason. The federal law allows the request for harm alone. The cantonal law requires the challenger to name the provisions of a higher act the decision breaks, and there are none, so the request the federal law allows does not meet the cantonal duty. The federal law has two reviews, one for unconstitutional or unlawful acts (čl. 20, 30 days) and one for harmful ones (čl. 21, after 15 days, the decision not applied until then); the cantonal law joins them and their grounds with 'i'. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) čl. 34 st. 4 may be read as asking for the higher provisions only where unlawfulness is alleged; (2) the counterpart, an unlawful act that does no irreparable harm (49/06 čl. 20 st. 1 against čl. 34 st. 1), rests on the same 'i' and on an argument a contrario, and is not claimed here; (3) the periods (within 30 days against after 15 days) can both be kept.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1753 (BihLaw.Findings.Bih1964.conflict). Witness: the council decides, within the law, to sell municipal land on terms the mayor holds to be ruinous. Two days later the mayor asks for a review, names the contested provisions and gives the harm as the reason. The federal law allows the request for harm alone, if the harm is irreparable (an open term, in the same words in both laws). The cantonal law requires every challenger ('osporavatelj odluke mora') to name the provisions of a higher act the decision breaks, and a lawful decision breaks none, so no request can meet the duty (no_request_meets_the_canton). The federal law has two reviews, one for unconstitutional or unlawful acts (čl. 20, 30 days) and one for harmful ones (čl. 21, after 15 days, the decision not applied until then); the cantonal law has one and joins the grounds with 'i'. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) čl. 34 st. 1 could be read as listing alternative grounds and st. 4 as asking for the higher provisions only where a breach is alleged; then nothing collides (no_collision_if_only_for_alleged_breach). St. 4 makes no such exception. (2) The cantonal law does not say that a request made directly under 49/06 čl. 21 is excluded; it is read as the canton's rule on the same review, which binds whoever asks for it. Not claimed: the counterpart, an unlawful act that does no irreparable harm (49/06 čl. 20 st. 1 against čl. 34 st. 1), and the periods, which can both be kept.",
     "found_in": "MH-1380",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1964",
+      "theorem": "BihLaw.Findings.Bih1964.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "nepopravljivu štetu po interese ili imovinu jedinice lokalne samouprave",
+        "article": "čl. 21 st. 1",
+        "decided_by": "the organ that asks for the review, then the organ that made the decision",
+        "why": "the law does not say which harm is irreparable"
+      }
+    ]
   },
   {
     "id": "BIH-1965",
-    "title": "Preschool and primary education as own competences of the municipalities in Unsko-sanski kanton: not applied until three amending laws enter into force (USK Zakon o lokalnoj samoupravi čl. 99 st. 2) vs own competences the canton may not deny, taken over with the funds (FBiH Zakon o principima lokalne samouprave čl. 8 st. 2, 3, 58 st. 2)",
+    "title": "Preschool and primary education as own competences of the municipalities in Unsko-sanski kanton: not applied until three amending laws enter into force (USK Zakon o lokalnoj samoupravi čl. 99 st. 2) vs own competences the canton may not deny, to be transferred with the funds within six months (FBiH Zakon o principima lokalne samouprave čl. 8 st. 2, 3, 58 st. 2, 59)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -106703,11 +106715,24 @@
         "article": "čl. 58 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
         "quote": "Federacija BiH i kantoni dužni su uskladiti svoje zakone sa ovim zakonom, te izvršiti prijenos poslova i nadležnosti, kao i odgovornosti dodijeljenih jedinicama lokalne samouprave ovim zakonom u roku od šest mjeseci od dana njegovog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "article": "čl. 59",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "quote": "Prijenos poslova i nadležnosti dodijeljenih ovim zakonom, kao i odgovornost jedinica lokalne samouprave za njihovo vršenje, počet će istovremeno s prijenosom sredstava potrebnih za njihovo obavljanje."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton sets out to found and finance a primary school in 2012. 49/06 lists this among its own competences (čl. 8 st. 3, the 14th indent; preschool institutions in the 13th) and obliged the canton to carry out the transfer by March 2007; the cantonal law of 2011 copies the two items (čl. 12 st. 3 i, j) and suspends them for an open time, until three cantonal amending laws are passed. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 49/06 čl. 59 starts the transfer together with the funds, so a suspension until the funding is regulated may only carry that out; against it stands the six-month limit, and that the condition depends on the canton itself; (2) čl. 8 st. 2 allows limits 'u slučajevima i u okvirima utvrđenim ustavom i zakonom', and education is a cantonal competence (FBiH Constitution čl. III.4 b); (3) whether the condition was met is not known: the education laws in the corpus are new laws (19/23, 5/26), not the amendments named, and the public revenue law was not read.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1753 (BihLaw.Findings.Bih1965.conflict). Witness: on 28. 5. 2011, when the cantonal law enters into force, a municipality sets out to found and finance a primary school. 49/06 lists this among its own competences (čl. 8 st. 3, the 14th indent; preschool institutions in the 13th) and obliged the canton to carry out the transfer by 7. 3. 2007; the cantonal law copies the two items (čl. 12 st. 3 i, j) and suspends them until three cantonal amending laws are in force. What čl. 59 of 49/06 does (repeated in the cantonal čl. 99 st. 1): the transfer starts together with the funds, so neither goes without the other; it does not say when, which čl. 58 st. 2 does. If čl. 59 made the transfer wait for as long as the canton moves no funds, the six months would be empty. Even on that reading the laws collide where the funds were moved and one of the three laws is missing (conflict_if_funds_first); without funds they would not (no_collision_if_unfunded). Čl. 8 st. 2 allows limits set by the constitution and law; the duty of čl. 58 st. 2, on which the proof rests, has no such reservation. Once the three laws are in force nothing collides (no_collision_after_laws). The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) BIH-2281: the FBiH Constitution (čl. III.4 b, V.2) leaves powers in education to the canton save in one case; if it prevails over 49/06 there, the canton's suspension has a ground in it, but the two laws still collide. (2) Whether the condition was met later is not known. The primary education law 5/04 is cited with amendments 7/10, 11/15, 12/19 and 15/20 when the law of 2023 repealed it (19/23 čl. 169), so none came between the cantonal law of 2011 and 11/15; the old preschool law was amended by 23/11. Those amendments and the public revenue law were not read. The laws in force today are new ones (primary 19/23, preschool 5/26), not the amendments named.",
     "found_in": "MH-1380",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1965",
+      "theorem": "BihLaw.Findings.Bih1965.conflict"
+    }
   },
   {
     "id": "BIH-1966",
@@ -106938,7 +106963,7 @@
     "title": "Transfer of cantonal powers to a municipality of Unsko-sanski kanton whose majority differs from the canton's: only with the municipality's consent (USK Zakon o lokalnoj samoupravi čl. 14 st. 2) vs a duty of the canton without that condition (FBiH Constitution čl. V.2 st. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -106960,9 +106985,14 @@
         "quote": "Svaki kanton može na općinu i grad na svojoj teritoriji prenijeti ovlaštenja u vezi sa obrazovanjem, kulturom, turizmom, lokalnim poslovanjem i humanitarnom djelatnošću te radiom i televizijom, a dužan je to učiniti ako u pogledu nacionalnog sastava većinsko stanovništvo te općine, odnosno grada nije većinsko stanovništvo u kantonu kao cjelini."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality of the canton whose majority population is not the majority in the canton refuses its consent, for instance because it holds the funds to be too small. The Constitution still obliges the canton to transfer the powers in education, culture and the other fields named; the cantonal law allows no law on the transfer without the consent.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 'poslovi kantonalnih vlasti' entrusted under čl. 14 may be narrower than the 'ovlaštenja' transferred under čl. V.2; (2) the duty serves the municipality, which may be able to waive it; (3) no population figures were read, so whether the canton has such a municipality was not checked. 49/06 čl. 10 asks only for consultation, which the consent includes, so that pair does not clash. The Zapadnohercegovački law (čl. 16 st. 2) has the same condition.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); rejected in MH-1753. The case examined: a municipality of the canton whose majority population is not the majority in the canton refuses its consent, for instance because it holds the funds to be too small. The Constitution still obliges the canton to transfer the powers in education, culture and the other fields named. The cantonal law has two forms: own competences (čl. 12) and entrusted tasks (čl. 14), which differ in supervision (čl. 79 st. 3, 80 st. 1) and instructions (čl. 93). Čl. 14 asks for the consent in the second form only. The words are not used strictly throughout: čl. 83 to 85 call entrusted tasks 'preneseni' too. That does not extend čl. 14 st. 2, which speaks of 'povjeravanje' alone. 49/06 čl. 10 asks only for consultation, which the consent includes. The Zapadnohercegovački law (čl. 16 st. 2, 14 st. 2) has the same two rules. No population figures were read.",
     "found_in": "MH-1380",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1972",
+      "theorem": "BihLaw.Findings.Bih1972.not_genuine"
+    },
+    "rejected_reason": "The canton can keep both norms, proved in Lean (MH-1753): BihLaw.Findings.Bih1972.not_genuine. The consent of čl. 14 st. 2 is a condition only of a law that entrusts cantonal tasks ('zakona kojim se ti poslovi povjeravaju'). The Constitution obliges the canton to transfer powers ('prenijeti ovlaštenja') and names no form. A competence a law gives a municipality is its own unless the law says that it is entrusted (cantonal čl. 12 st. 4), so where a municipality refuses entrusted tasks the canton performs its duty by a law that makes the powers the municipality's own (compatible). Only if the consent were a condition of every transfer would the two collide (conflict_if_every_transfer), and the article does not say that."
   },
   {
     "id": "BIH-1973",
@@ -107000,9 +107030,13 @@
         "quote": "Načelnik se bira direktnim izborom od birača upisanih u Centralni birački spisak u toj općini."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: the mayor of a municipality in the canton is to be elected for a new term. The cantonal law has the council elect the mayor by the majority of the elected councillors; the Constitution has the voters do so directly. One office has one election. The same rule stands in čl. 29 item 5, and čl. 33 st. 1 has the council elect a new mayor within 30 days when the office falls vacant. The cantonal law is of 1997 (official consolidated text 22/00). The act lists of the canton's gazette show no later amendment or repeal, and the bills of 2013 and 2017 that would have replaced it were not adopted (MH-1360). Čl. 58 st. 4 of 49/06 ended provisions contrary to 49/06, and 49/06 does not say who elects the mayor, so it did not end this one.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. The FBiH law on the election and recall of mayors (19/08) carries out the Constitution: čl. 4 st. 1 has the voters elect the mayor. Doubts: (1) whether a federal law ended the cantonal provision expressly: 19/08 (čl. 10, 13) has only the municipal statutes aligned and ended its forerunner 20/04, which was not read; the Izborni zakon BiH (čl. 13.7) leaves the way of election to 'ustavima, entitetskim zakonima i statutom' and ends nothing; (2) mayors are in fact elected by the voters, so the defect is a text left standing. The dismissal by the council (čl. 28 st. 2) against the recall by the citizens (19/08 čl. 6 st. 4) is left to MH-1394.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1753 (BihLaw.Findings.Bih1973.conflict). Witness: the term of the mayor of a municipality in the canton ends and the next one is to be elected. The cantonal law has the council elect the mayor by the majority of the elected councillors; the Constitution has the voters do so directly, and 19/08 čl. 4 st. 1 carries that out (conflict_mayors_law proves the pair with 19/08). One office has one election. The same rule stands in čl. 29 item 5, and čl. 33 st. 1 has the council elect a new mayor within 30 days when the office falls vacant (19/08 čl. 7 st. 2 and 8: an acting person and early elections within 60 days). The same defect and the same reading as BIH-2272 (Kanton 10). 'Na način utvrđen zakonom' in the Constitution leaves the manner of the election to the law, not the electors, whom the same sentence names; if it left them too, nothing would collide (no_collision_if_law_chooses). The cantonal law is of 1997 (official consolidated text 22/00). The act lists of the canton's gazette show no later amendment or repeal, and the bills of 2013 and 2017 that would have replaced it were not adopted (MH-1360). No text read ended the provision: čl. 58 st. 4 of 49/06 ended only provisions contrary to 49/06, which does not say who elects the mayor; the Constitution (čl. IX.11d) orders cantonal laws, and 19/08 (čl. 10) municipal statutes, to be brought into line; the Izborni zakon BiH (čl. 13.7) refers to the constitutions, entity laws and statutes. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Doubts: (1) 19/08 (čl. 13) ended its forerunner 20/04, which is not in the corpus: whether that law ended the cantonal provision expressly was not read; (2) mayors are in fact elected by the voters, so the defect is a text left standing. The dismissal by the council (čl. 28 st. 2) is BIH-2294.",
     "found_in": "MH-1380",
-    "found_at": "2026-12-24"
+    "found_at": "2026-12-24",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1973",
+      "theorem": "BihLaw.Findings.Bih1973.conflict"
+    }
   },
   {
     "id": "BIH-1974",
