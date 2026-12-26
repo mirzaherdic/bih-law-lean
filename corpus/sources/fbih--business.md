@@ -235,3 +235,26 @@ Recipe: `scripts/corpus/catering.py`.
 - **Amendment check**: The act lists of Službene novine FBiH 1996–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, free zones and customs zones in the title, 2026-12-26, MH-2256) show no act amending 25/22. Issues whose list was not conclusive: none after 25/22 (before it, in 2022: 4, 5). Later hit: the Government's consent to a smaller zone 'Visoko' (78/23).
 - **Not ingested**: the earlier law 2/95, 37/04, 43/04 (repealed by čl. 29). The Foreign Investment Promotion Agency also has a copy (`fipa.gov.ba/publikacije_materijali/zakoni/Zakon o slobodnim zonama u FBiH BOS.pdf`; its site times out).
 - **Brčko District** has no law on free zones: none of the 199 titles of the Assembly's register (`https://skupstinabd.ba/index.php/ba/zakon.html`) names one (2026-12-26). The act list of its gazette was not searched.
+
+## Company bylaws: the dependency check (MH-80)
+
+Tier 1 check of what the ingested company and registration laws leave to a bylaw, 2026-12-26. Taken in only where a core provision cannot be decided without the bylaw. Act lists: `gazette_toc.py`, Službene novine FBiH 2005 to 100/26 and
+Službeni glasnik RS 2013 to 2026, titles only. FBiH issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 and RS issues 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104 were not conclusive.
+
+| Core provision | Bylaw | Decision |
+|---|---|---|
+| FBiH Zakon o privrednim društvima čl. 247 st. 7 | Uredba o vršenju ovlaštenja u privrednim društvima sa učešćem državnog kapitala … (20/16, 3/17, 9/17, 69/17, 96/17, 101/22, 25/25, 97/25) | **Ingested, incomplete** (below). Čl. 247 st. 1 and 5 and čl. 249 let the general meeting decide; čl. 9 st. 3 of the decree ties it to the Government's prior consent, so who decides cannot be read from the law alone |
+| the same, čl. 252 st. 3 | Uredba o usavršavanju predsjednika i članova nadzornih odbora i uprava … (71/09, last 19/22) | Not needed: the law itself states the duty to be trained; the decree sets the training |
+| FBiH Zakon o registraciji čl. 10 st. 10, čl. 49a st. 6 | Pravilnik o tehničkoj upotrebi glavne knjige registra (7/13); Pravilnik o sadržaju, obliku i načinu popunjavanja prijave … (34/24) | Not needed: keeping the electronic register, forms and the electronic procedure; the law fixes identity checks, decisions and their force itself. Texts not read |
+| RS Zakon o registraciji čl. 5 st. 3, 7a st. 4, 12a st. 2 | Pravilnik o korišćenju, tehničkim karakteristikama i održavanju elektronskog dijela Registra (14/18, 40/24) | Not needed: technical, and the form for reserving a name. Text not read. No rulebook on the electronic procedure under čl. 7a in the act lists by title |
+| Brčko Zakon o registraciji čl. 8 st. 10, 49 st. 4, 52 st. 2, 65 st. 6 | rulebooks of the Judicial Commission | Not needed: register keeping, forms, electronic procedure. Whether they were adopted was not checked (the gazette's act lists are not free) |
+| Brčko Zakon o preduzećima | none delegated | The doubts of BIH-2040 and BIH-2041 concern a law on public enterprises, not a bylaw |
+
+Not checked, as the laws are not in the corpus yet: the RS Zakon o privrednim društvima (MH-303) and the state Okvirni zakon (42/04, MH-304); no bylaw naming the registration of business entities is in the act lists of Službeni glasnik BiH 2004–2026.
+
+The decree (`corpus/fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine`, recipe `scripts/corpus/fbih_state_capital.py`):
+
+- **Text used**: the Government's registers of decrees, Bosnian pages: 20/16 `/bosanski/zakoni/2016/uredbe/10.html`; 3/17, 9/17, 69/17, 96/17 `/bosanski/zakoni/2017/uredbe/` `1`, `2`, `11`, `17` `.html`; 101/22 `/bs/30-uredba-o-izmjeni-uredbe-o-vrsenju-ovlastenja-…-14129`.
+  Typed copies, not gazette pages; twelve reading errors corrected against the Croatian page (`10h.html`). The register page of 20/16 leaves out the list of companies; 101/22 prints it whole.
+- **Missing**: 25/25 (4. 4. 2025) and 97/25 (19. 12. 2025). The 2025 register names them (nos. 13, 31) without a link; the page names its other decrees follow do not exist for them; the gazette's texts and PDFs need a subscription. The Government put them on the agendas
+  of its 51st session (27. 3. 2025) and 269th urgent session (17. 12. 2025), without texts, and the communiqué of the 51st does not mention them. When found: apply them in the recipe and drop the INCOMPLETE note.

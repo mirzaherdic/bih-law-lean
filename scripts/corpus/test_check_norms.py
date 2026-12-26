@@ -239,6 +239,11 @@ class CheckNorms(unittest.TestCase):
         problems = "\n".join(self.run_check([dict(rows[0], id=rows[0]["id"].replace("state/probni-zakon", rel))]))
         self.assertIn("Prilog 1 is no table", problems)
 
+    def test_annex_called_a_list_without_a_letter(self):   # MH-80: "Lista" of the FBiH decree on companies with state capital
+        self.assertTrue(check_norms.ANNEX.fullmatch("Lista"))
+        self.assertTrue(check_norms.ANNEX.fullmatch("Lista A"))
+        self.assertIsNone(check_norms.ANNEX.fullmatch("Lista AB"))
+
     def test_annex_called_a_list(self):   # MH-1024: "Lista A" of the state Pravilnik o izdavanju diplomatskih pasoša
         annex = {"article": "Lista A", "heading": "", "paragraphs": ["1. Predsjedavajući Predsjedništva BiH", "2. Članovi"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
