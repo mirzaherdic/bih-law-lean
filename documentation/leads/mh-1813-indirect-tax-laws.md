@@ -51,6 +51,9 @@ One act fined by two of these laws (no return, no invoice, unpaid tax; list in t
 Certified: ZPDV čl. 52 st. 7 (interest from the day after 30 days) against PPDV čl. 92 st. 5. Its explanation does not consider ZPIO čl. 14 st. 3 and 4 with čl. 2 st. 2: a later law with a
 priority clause, under which interest on a late refund runs from the end of the time limit for the refund, as in the rulebook. If ZPIO displaces čl. 52 st. 7, the conflict is settled. Filed for a recheck.
 
+Decided in MH-2216: it does, and BIH-0501 is rejected (`docs/method/conflicts.md`, "The priority clause of the indirect tax procedure law"). The end of the interest also differs, the refund order in ZPIO čl. 14
+st. 4 and the transfer of the money in PPDV čl. 92 st. 5. Paying to the later day meets the duty of ZPIO too, so this is no candidate.
+
 ## Pairs dropped
 
 Within and between the laws:

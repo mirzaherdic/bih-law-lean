@@ -141,6 +141,15 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
   reading that leaves older periods standing as a control.
 - **Deletion from the register of fines after five years** (čl. 40 st. 2) is no limitation of the debt: čl. 43 st. 6 says 'brisat će se … i neće biti naplaćena' where both are meant. A longer time to collect is no conflict (BIH-3207, rejected).
 
+## The priority clause of the indirect tax procedure law
+
+State Zakon o postupku indirektnog oporezivanja (89/05, 100/13) čl. 2 st. 2: 'U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona.' Decided in MH-2216 (BIH-0501, rejected):
+
+- **An earlier state law gives way, also one special for its tax** (the VAT law's text of 9/05), as an earlier law does to čl. 113 above. That is an inference: say so and prove the other reading as a control. Date the
+  tax law's provision: one that a law after 89/05 wrote is the later one, a candidate as in BIH-1600.
+- **First read what the procedure law leaves to the tax laws**: čl. 14 st. 1 and 2 leave them the refund and its time limit, not the interest of st. 3 and 4; čl. 136 the appeal.
+- **A rulebook against a tax law so displaced**: write the clause as an `Exception` of the tax law's norm. If the rulebook says what the procedure law says, nothing collides. Always read this law before certifying a rulebook on refunds, interest or control against a tax law.
+
 ## The priority clause of the state discrimination law
 
 State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.' Used in MH-2190:

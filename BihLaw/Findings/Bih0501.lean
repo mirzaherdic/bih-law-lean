@@ -47,6 +47,19 @@ Modelling choices.
   interest for every day from day `f + 31`, so the first day paid is no later than that. The rulebook is read as allowing
   interest that starts on day `d + 61` (a permission: what it says is due is lawful). The kind is `permission_conflict`.
 * Bylaw against law, neither yields: `unsettled_of_rank_ne`.
+
+Recheck (MH-2216): rejected. The Zakon o postupku indirektnog oporezivanja (Službeni glasnik BiH 89/05, 100/13; čl. 2
+and 14 are the text of 89/05), later than čl. 52 (9/05), regulates the interest on a late refund itself:
+* čl. 14 st. 3: 'Kada UIO ne izvrši povrat u datom roku, obavezan je po službenoj dužnosti platiti zateznu kamatu prema
+  članu 10. ovog zakona.' St. 4: 'Zatezna kamata teče od dana isteka roka za povrat do dana izdavanja naloga za povrat.'
+* čl. 2 st. 2: 'U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog
+  zakona.'
+Čl. 14 st. 1 and 2 leave to the law on each tax the refund ('povrat svakog iznosa') and its deadline ('u roku utvrđenom
+zakonom za svaki indirektni porez'), not the interest: čl. 13 st. 1 lists the two apart (tač. a and d), and st. 3 and 4 send
+to čl. 10 of the same law, not to the tax laws. So st. 7's own start of interest is contrary to st. 4 and is not applied;
+the clause is written as an `Exception` of st. 7 (`lawInterestInForce`), and nothing collides (`not_genuine`). The rulebook's
+start is that of st. 4 (`rulebook_follows_procedure_law`). `conflict` stays as the reading not taken: čl. 52 st. 7 applied
+as a special rule for VAT in spite of the clause.
 -/
 
 namespace BihLaw.Findings.Bih0501
@@ -125,7 +138,8 @@ theorem collide : Collide rulebookInterest lawInterest witness :=
 last day (law čl. 39 st. 2), with input tax above output tax, and asks for the refund. St. 4's deadline ends on 9 May;
 the UIO pays on 20 May, so the refund is late. Under law čl. 52 st. 7 interest runs from 10 April, the first day after
 30 days from filing; under rulebook čl. 92 st. 5 it runs from 10 May, the first day after the refund deadline. Interest
-starting on 10 May, which the rulebook allows, leaves unpaid the interest for 10 April to 9 May the law grants. It is a
+starting on 10 May, which the rulebook allows, leaves unpaid the interest for 10 April to 9 May the law grants. This holds
+only if čl. 52 st. 7 still governs, which MH-2216 denies (`not_genuine` below): the reading not taken. It is a
 bylaw of the law and neither yields, so no reconciling rule decides (*lex superior* names the law). -/
 theorem conflict : GenuineConflict rulebookInterest lawInterest :=
   ⟨witness, collide, unsettled_of_rank_ne (fun h => Rank.noConfusion h) (fun h => h) (fun h => h)⟩
@@ -144,5 +158,56 @@ theorem no_collision_in_time (r : Refund) (h : r.paidDay ≤ r.filingDeadline + 
   intro ⟨⟨⟨_, _, _, hl⟩, _⟩, _, _⟩
   simp only [lateUnderSt4] at hl
   omega
+
+/-! ## The law on indirect tax procedure (MH-2216) -/
+
+def procedureSrc (article : String) : Source :=
+  { jurisdiction := .state, rank := .law, act := "Zakon o postupku indirektnog oporezivanja",
+    gazette := "Službeni glasnik BiH 89/05, 100/13", article }
+
+/-- The first day of interest under the procedure law čl. 14 st. 4: "Zatezna kamata teče od dana isteka roka za povrat …".
+The deadline is the tax law's (čl. 14 st. 2), here day `filingDeadline + 60`; its last day is still in time, so the first
+day of delay is the next one. -/
+def procedureStart (r : Refund) : Nat := r.filingDeadline + 61
+
+/-- Procedure law čl. 14 st. 3 and 4: "Kada UIO ne izvrši povrat u datom roku, obavezan je po službenoj dužnosti platiti
+zateznu kamatu …"; the interest "teče od dana isteka roka za povrat …".
+
+Conditions encoded: a refund due and requested, not made within its deadline (not an exporter, as in the other norms).
+Compliant: interest paid from day `procedureStart` or earlier. -/
+def procedureInterest : Norm Refund Interest :=
+  { source := procedureSrc "čl. 14 st. 3 and 4"
+    scope := fun r => r.refundDue = true ∧ r.requested = true ∧ r.exporter = false ∧ lateUnderSt4 r
+    deontic := .duty fun r i => i.fromDay ≤ procedureStart r }
+
+/-- Procedure law čl. 2 st. 2: "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se
+odredbe ovog zakona." It takes out of čl. 52 st. 7 every case in which its start of interest is not that of čl. 14 st. 4. -/
+def procedureLawClause : Exception Refund :=
+  { source := procedureSrc "čl. 2 st. 2 with čl. 14 st. 4"
+    holds := fun r => r.filedDay + 31 ≠ procedureStart r }
+
+/-- Law čl. 52 st. 7 as it applies beside the procedure law. -/
+def lawInterestInForce : Norm Refund Interest :=
+  { lawInterest with exceptions := [procedureLawClause] }
+
+/-- No genuine conflict: wherever the rulebook's start would leave interest under čl. 52 st. 7 unpaid, the two laws name
+different days, so the procedure law's čl. 2 st. 2 has čl. 14 st. 4 applied instead of čl. 52 st. 7. -/
+theorem not_genuine : ¬ GenuineConflict rulebookInterest lawInterestInForce := by
+  intro ⟨r, ⟨_, ⟨_, hex⟩, ⟨i, hi, hn⟩⟩, _⟩
+  apply hex procedureLawClause (List.mem_singleton.mpr rfl)
+  show r.filedDay + 31 ≠ r.filingDeadline + 61
+  have hi' : i.fromDay = r.filingDeadline + 61 := hi
+  have hn' : ¬ i.fromDay ≤ r.filedDay + 31 := hn
+  omega
+
+/-- In the witness of `conflict` the clause removes čl. 52 st. 7. -/
+theorem displaced_in_witness : lawInterestInForce.Defeated witness :=
+  ⟨procedureLawClause, List.mem_singleton.mpr rfl, show (69 : Nat) + 31 ≠ 69 + 61 by decide⟩
+
+/-- The rulebook's start of interest meets the procedure law in every case. -/
+theorem rulebook_follows_procedure_law (r : Refund) : ¬ Collide rulebookInterest procedureInterest r := by
+  intro ⟨_, _, ⟨i, hi, hn⟩⟩
+  have hi' : i.fromDay = r.filingDeadline + 61 := hi
+  exact hn (Nat.le_of_eq hi')
 
 end BihLaw.Findings.Bih0501
