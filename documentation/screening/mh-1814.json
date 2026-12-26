@@ -1,0 +1,109 @@
+{
+ "issue": "MH-1814",
+ "kind": "sweep",
+ "title": "Certify MH-1814: the rules on force and firearms of the USK police officials law (čl. 8, 27–32) read within themselves for one known pair; the rest of the act not searched here",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "The seven articles read with each other. The right to fire at a fleeing vessel (čl. 31 st. 2) against the ban on firearms only to prevent an escape (čl. 28 st. 2), the pair already recorded for the other laws on this model text. The general limits (čl. 8, 27 st. 1, 29 st. 1, 30) limit čl. 31 st. 2 and do not collide with it; the grounds of čl. 29 st. 2 are a doubt written in the finding. Only these articles were read; the other records of this act cover the rest.",
+    "findings": [
+     "BIH-3208"
+    ],
+    "related": [
+     "BIH-0603",
+     "BIH-0914",
+     "BIH-1831"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "No table or classes that sort cases: each article states its own conditions and exceptions, compared by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "Only the time limits of čl. 32 (48 and 24 hours, three and eight days), each for a different step of the report; no bands."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "Each condition read: none can never hold. On the reading that čl. 31 st. 2 gives way to čl. 28 st. 2 it keeps the cases where the officer has another reason. Only these articles were read; the other records of this act cover the rest."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "The duties with a time limit are those of čl. 32: the report by the end of the shift, or within 48 hours, its copy within 48 hours, the opinion in three days, the director's assessment in eight days from the report; each can be met. Only these articles were read; the other records of this act cover the rest."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "These articles define no term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "Read for a use of force without a rule: čl. 27 gives the general rule for every means and čl. 28 to 31 special ones; none found. Only these articles were read; the other records of this act cover the rest."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "One act in its official consolidated text (27/24); these articles have no date or transitional clause of their own."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK police law čl. 8, 27–32"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -14,12 +14,12 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 18 | 25 | 138 | 275 | 0 | 0 | 0 | 379 | 456 |
 | finite_case | 13 | 25 | 188 | 199 | 10 | 59 | 319 | 22 | 425 |
-| threshold_grid | 24 | 25 | 204 | 193 | 43 | 129 | 211 | 6 | 446 |
+| threshold_grid | 24 | 25 | 204 | 192 | 43 | 129 | 212 | 6 | 445 |
 | dead_rule | 19 | 25 | 74 | 293 | 0 | 0 | 11 | 413 | 411 |
 | impossible_duty | 19 | 25 | 74 | 302 | 0 | 0 | 12 | 403 | 420 |
-| definition_defect | 17 | 0 | 91 | 90 | 0 | 0 | 82 | 555 | 198 |
+| definition_defect | 17 | 0 | 91 | 90 | 0 | 0 | 83 | 554 | 198 |
 | gap | 19 | 25 | 75 | 382 | 0 | 0 | 12 | 322 | 501 |
-| temporal_scope | 18 | 25 | 70 | 434 | 0 | 0 | 35 | 253 | 547 |
+| temporal_scope | 18 | 25 | 70 | 433 | 0 | 0 | 36 | 253 | 546 |
 | joint_compliance | 11 | 25 | 202 | 134 | 0 | 37 | 425 | 1 | 372 |
 | amendment_regression | 3 | 0 | 285 | 3 | 0 | 117 | 395 | 32 | 291 |
 
@@ -34,7 +34,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
-| internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
+| internal-affairs | 14 | 0 | 30 | 212 | 14 | 15 | 106 | 39 | 256 |
 | labour | 8 | 24 | 61 | 82 | 0 | 7 | 20 | 38 | 175 |
 | other | 76 | 40 | 706 | 846 | 14 | 156 | 864 | 1408 | 1668 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
@@ -55,7 +55,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | canton-sarajevo | 0 | 32 | 37 | 65 | 2 | 20 | 63 | 91 | 134 |
 | canton-srednjobosanski | 3 | 0 | 42 | 84 | 3 | 11 | 84 | 123 | 129 |
 | canton-tuzlanski | 0 | 0 | 39 | 32 | 10 | 15 | 47 | 117 | 71 |
-| canton-unsko-sanski | 0 | 0 | 38 | 159 | 1 | 10 | 53 | 39 | 197 |
+| canton-unsko-sanski | 0 | 0 | 38 | 157 | 1 | 10 | 56 | 38 | 195 |
 | canton-zapadnohercegovacki | 20 | 0 | 57 | 93 | 2 | 28 | 103 | 147 | 170 |
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 88 | 390 | 551 | 11 | 82 | 368 | 642 | 1087 |
@@ -273,7 +273,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 | `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-oruzju-i-municiji-unsko-sanskog-kantona` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
-| `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | not_applicable | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
+| `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
@@ -987,6 +987,7 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 - `documentation/screening/mh-1793.json (MH-1793)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-1800.json (MH-1800)`
+- `documentation/screening/mh-1814.json (MH-1814)`
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
 - `documentation/screening/mh-1818.json (MH-1818)`
@@ -1154,4 +1155,4 @@ Acts: 835 (810 with extracted norms). Techniques: 10. Pairs: 8350.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2517.
+Findings named by `searched` entries (new or related): 2518.
