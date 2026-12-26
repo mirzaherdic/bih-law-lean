@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1936 · Independent board members of seven cantons dismissed after a conviction (internal affairs laws of K10, BPK, Posavina, KS, TK, USK, ZDK) vs KZ čl. 117 st. 2: BIH-2667 to 2673 proved once on one shared model; cross-checks filed
 - 2026-12-26 · MH-80 · Company bylaws, Tier 1 dependencies only: every delegation in the five ingested company and registration laws checked. One qualifies: the FBiH decree on the Federation's powers in companies with state capital (20/16 to 101/22; Zakon o privrednim društvima čl. 247 st. 7), 26 articles and its list of companies, **incomplete**: 25/25 and 97/25 have no free text. Registration rulebooks left out as technical (corpus/sources/fbih--business.md). The RS company law and the state Okvirni zakon are not ingested yet, so their bylaws were not checked.
 - 2026-12-26 · MH-75 · Norms of the last seven tax laws (2,682; every provision read against its norms): RS tax procedure 654, profit tax 276, income tax 445; FBiH profit tax 304; Brčko Tax Administration 481, profit tax 216, income tax 306. Leads for MH-77 in the notes, among them RS income tax čl. 44: no tax set for 30 to 40 million KM
 - 2026-12-26 · MH-1943 · Cross-check: BIH-2166, BIH-2167, BIH-2168, BIH-2169 certified (FBiH Krivični zakon: single sentence for joined offences čl. 54 st. 2 a and b; fine of a legal person čl. 148 vs 136; admonition ban čl. 61 st. 5)

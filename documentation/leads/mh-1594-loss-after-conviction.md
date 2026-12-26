@@ -18,6 +18,9 @@ A provision is a candidate when all of these hold:
 The ten years of KZ čl. 119 st. 2 concern bans on acquiring, so they are not claimed here. Provisions were found by word searches (Latin and Cyrillic:
 osuđen/osuđivan, presuda, 'kazna za kri-/kaznen-', 'prestane ispunjavati') over the FBiH and cantonal laws, then read in full.
 
+> **Decided in MH-1936:** BIH-2667 to 2673 proved once (cross-checks filed). 'Prestane ispunjavati' covers a conviction during the mandate, not one from before the
+> appointment. A dismissal the assembly must carry out ('će', 'smjenjuje', 'razrješava', without 'može' or a secret ballot) is a legal consequence.
+
 ## Candidates
 
 | Id | Act | Provision | Who loses what |
