@@ -3,6 +3,7 @@
 Records of the sources of particular acts of Republika Srpska (`rs`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/rs--criminal-law.md`: juvenile justice (the Criminal Code is below).
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.

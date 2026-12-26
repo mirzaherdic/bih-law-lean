@@ -1,0 +1,248 @@
+[
+ {
+  "op": "replace",
+  "by": "112/19 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "(1) Doprinosi se ne plaćaju na prihode koji",
+  "new": "Doprinosi se ne plaćaju na prihode koji"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "112/19 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "expect": "(2) Doprinosi se ne plaćaju na prihode od penzijskog"
+ },
+ {
+  "op": "replace",
+  "by": "112/19 čl. 2",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "0,8%",
+  "new": "0,6%"
+ },
+ {
+  "op": "insert_article",
+  "by": "49/21 čl. 1",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "paragraphs": [
+    "(1) Osnovica doprinosa za lica koja su obveznici doprinosa iz člana 3. stav 1. tačka 1) ovog zakona ne može biti niža od najniže bruto plate u Republici, utvrđenoj u skladu sa propisima kojima se uređuje rad, a koja je važeća u mjesecu za koji se doprinosi obračunavaju.",
+    "(2) U slučaju da je lice zaposleno na nepuno radno vrijeme kod više pravnih ili fizičkih lica iz člana 3. stav 1. tačka 1) ovog zakona, a zbir ličnih primanja ne prelazi najnižu bruto platu iz stava 1. ovog člana, obračun i uplatu doprinosa vrše isplatioci srazmjerno obračunatim ličnim primanjima do iznosa najniže plate u Republici, utvrđenoj u skladu sa propisima kojima se uređuje rad, a koja je važeća u mjesecu za koji se doprinosi obračunavaju.",
+    "(3) Uslove, način obračunavanja, prijavljivanja i uplate doprinosa iz ovog člana ministar uređuje pravilnikom propisanim članom 27. ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "119/21 čl. 1",
+  "article": "čl. 6",
+  "old": "3) koje ostvaruje prihod od autorskih prava,",
+  "new": "3) koje ostvaruje prihod od autorskih prava, prava srodnih autorskom pravu i prava industrijske svojine,"
+ },
+ {
+  "op": "replace",
+  "by": "119/21 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "iz člana 5. tačka 7) ovog",
+  "new": "iz člana 5. t. 4) i 7) ovog"
+ },
+ {
+  "op": "replace",
+  "by": "119/21 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "12%",
+  "new": "10,2%"
+ },
+ {
+  "op": "insert_article",
+  "by": "119/21 čl. 4",
+  "after": "čl. 31",
+  "article": {
+   "article": "čl. 31a",
+   "paragraphs": [
+    "Na lična primanja koja su ostvarena prije stupanja na snagu ovog zakona primjenjivaće se odredbe zakona koji je bio na snazi posljednjeg dana u mjesecu za koji se isplaćuju ta lična primanja."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "56/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "upućeno na rad ili stručno usavršavanje",
+  "new": "upućeno na stručno usavršavanje"
+ },
+ {
+  "op": "replace",
+  "by": "56/22 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "objavljenom u „Službenom glasniku Republike Srpske“.",
+  "new": "objavljenom u „Službenom glasniku Republike Srpske“,\n13) lica koja su zaposlena kod poslodavca sa sjedištem u Republici Srpskoj, prijavljena u Jedinstveni sistem registracije, kontrole i naplate doprinosa i od strane tog poslodavca upućena na rad u inostranstvo, dok traje upućivanje."
+ },
+ {
+  "op": "insert_article",
+  "by": "56/22 čl. 2",
+  "after": "čl. 16",
+  "article": {
+   "article": "čl. 16a",
+   "paragraphs": [
+    "Osnovica doprinosa za lica iz člana 3. stav 1. tačka 13) ovog zakona je najniža plata u Republici koja je utvrđena za mjesec za koji se doprinosi obračunavaju."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "132/22 čl. 1",
+  "article": "čl. 4",
+  "old": "kojim se uređuje penzijsko i invalidsko osiguranje.",
+  "new": "kojim se uređuje penzijsko i invalidsko osiguranje,\n4) korisnik prava na novčano primanje u skladu sa zakonom kojim se uređuju prava nezaposlenih roditelja četvoro i više djece u Republici Srpskoj."
+ },
+ {
+  "op": "insert_article",
+  "by": "132/22 čl. 2",
+  "after": "čl. 16a",
+  "article": {
+   "article": "čl. 16b",
+   "paragraphs": [
+    "Osnovica doprinosa za lica iz člana 4. tačka 4) ovog zakona je bruto novčano primanje koje ostvaruje korisnik prava."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "132/22 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "i člana 16. stav 1. ovog zakona",
+  "new": "i člana 16. stav 1, čl. 16a. i 16b. ovog zakona"
+ },
+ {
+  "op": "replace",
+  "by": "132/22 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 2,
+  "old": "i člana 16. stav 1. ovog zakona",
+  "new": "i člana 16. stav 1. i člana 16a. ovog zakona"
+ },
+ {
+  "op": "replace",
+  "by": "112/23 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "i člana 7. ovog zakona",
+  "new": "i člana 7. stav 1. i stav 2. t. 1), 2), 3), 4) i 6) ovog zakona"
+ },
+ {
+  "op": "replace",
+  "by": "112/23 čl. 2",
+  "article": "čl. 14",
+  "old": "Za lica iz člana 8. t. 1)",
+  "new": "Za lica iz člana 7. stav 2. tačka 5) i člana 8. t. 1)",
+  "added": "člana 7. stav 2. tačka 5) i"
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "6) koje samostalno obavlja privrednu ili profesionalnu djelatnost,",
+  "new": "6) koje obavlja preduzetničku djelatnost ili samostalno zanimanje kao osnovno zanimanje, pod uslovom da nije korisnik prava na penziju,"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/24 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) Licima koja samostalno obavljaju privrednu",
+  "text": "(2) Licima koja obavljaju preduzetničku djelatnost, u smislu ovog zakona, smatraju se lica koja obavljaju djelatnost iz člana 14. stav 2. Zakona, kojim se uređuje oporezivanje dohotka fizičkih lica i po tom osnovu su obveznici poreza na dohodak od samostalne djelatnosti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/24 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "expect": "(3) Licima koja samostalno obavljaju profesionalnu",
+  "text": "(3) Licima koja obavljaju djelatnost samostalnog zanimanja, u smislu ovog zakona, smatraju se lica koja obavljaju djelatnost iz člana 14. stav 3. Zakona, kojim se uređuje oporezivanje dohotka fizičkih lica i po tom osnovu su obveznici poreza na dohodak od samostalne djelatnosti."
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 2",
+  "article": "čl. 6",
+  "old": "osiguranje za slučaj nezaposlenosti.",
+  "new": "osiguranje za slučaj nezaposlenosti,\n7) koje ostvaruje dohodak od preduzetničke djelatnosti ili samostalnog zanimanja, a korisnik je prava na penziju,\n8) koje ostvaruje dohodak od preduzetničke djelatnosti ili samostalnog zanimanja kao dopunskog zanimanja."
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 3",
+  "article": "čl. 11",
+  "old": "1) za lica koja samostalno obavljaju privrednu djelatnost iznosi najmanje 60% prosječne bruto plate u Republici za prethodnu godinu, a prema posljednjem podatku Republičkog zavoda za statistiku objavljenom u „Službenom glasniku Republike Srpske“,",
+  "new": "1) za lica koja obavljaju preduzetničku djelatnost u 2025. godini iznosi najmanje 70%, a od 1. januara 2026. godine iznosi najmanje 80% prosječne bruto plate u Republici za prethodnu godinu, a prema posljednjem podatku Republičkog zavoda za statistiku, objavljenom u „Službenom glasniku Republike Srpske“,"
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 3",
+  "article": "čl. 11",
+  "old": "samostalno obavljaju profesionalnu djelatnost",
+  "new": "obavljaju samostalno zanimanje"
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 3",
+  "article": "čl. 11",
+  "old": "iz člana 5. tačka 5) ovog zakona",
+  "new": "iz člana 5. tačka 5) i člana 6. t. 7) i 8) ovog zakona"
+ },
+ {
+  "op": "replace",
+  "by": "110/24 čl. 4",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "Doprinosi se ne plaćaju na prihode koji",
+  "new": "(1) Doprinosi se ne plaćaju na prihode koji"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "110/24 čl. 4",
+  "article": "čl. 21",
+  "after": 1,
+  "text": "(2) Lica koja su korisnici prava na samostalnu penziju iz Fonda penzijskog i invalidskog osiguranja Republike Srpske ne plaćaju doprinose na primanja ostvarena od nedobitnih organizacija čija je osnovna djelatnost pružanje humanitarne i socijalne pomoći."
+ },
+ {
+  "op": "replace",
+  "by": "114/25 čl. 1",
+  "article": "čl. 6",
+  "old": "kao dopunskog zanimanja.",
+  "new": "kao dopunskog zanimanja,\n9) koje je radno angažovano na sezonskim i drugim poslovima privremenog karaktera."
+ },
+ {
+  "op": "replace",
+  "by": "114/25 čl. 2",
+  "article": "čl. 11",
+  "old": "1) za lica koja obavljaju preduzetničku djelatnost u 2025. godini iznosi najmanje 70%, a od 1. januara 2026. godine iznosi najmanje 80% prosječne bruto plate u Republici za prethodnu godinu, a prema posljednjem podatku Republičkog zavoda za statistiku, objavljenom u „Službenom glasniku Republike Srpske“,",
+  "new": "1) za lica koja obavljaju preduzetničku djelatnost iznosi najmanje 70% prosječne bruto plate u Republici za prethodnu godinu, a prema posljednjem podatku Republičkog zavoda za statistiku, objavljenom u „Službenom glasniku Republike Srpske“,"
+ },
+ {
+  "op": "insert_article",
+  "by": "114/25 čl. 3",
+  "after": "čl. 16b",
+  "article": {
+   "article": "čl. 16v",
+   "paragraphs": [
+    "Doprinosi za lica iz člana 6. tačka 9) ovog zakona plaćaju se u iznosu od 16 KM za svaki dan radnog angažovanja u skladu sa odredbama zakona kojima se uređuje radno angažovanje na sezonskim i drugim poslovima privremenog karaktera."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "114/25 čl. 4",
+  "article": "čl. 24",
+  "after": 4,
+  "text": "(5) Obaveza plaćanja doprinosa iz člana 16v. ovog zakona vrši se najkasnije do 20. u mjesecu za prethodni mjesec."
+ }
+]

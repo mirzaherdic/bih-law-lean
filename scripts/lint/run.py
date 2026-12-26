@@ -66,7 +66,7 @@ LINT = ROOT / "findings" / "lint.json"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 # "(brisano)", "(brisan Amandmanom C)", and "Član brisan odredbama člana 23 Zakona o izmjenama …" (Brčko, MH-79)
 # "Briše se." (USK Zakon o prostornom uređenju i građenju 8/25 čl. 112, MH-154)
-DELETED = re.compile(r"^\(?\s*(?:(?:član|članak|члан)\s+)?(brisan|brisano|брисан|брисано|briše se)\b.*\)?\.?$", re.I)
+DELETED = re.compile(r"^\(?\s*(?:(?:član|članak|члан)\s+(?:\d+\w?\s+)?)?(brisan|brisano|брисан|брисано|briše se)\b.*\)?\.?$", re.I)
 
 
 @dataclass

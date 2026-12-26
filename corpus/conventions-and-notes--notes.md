@@ -39,6 +39,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state--judiciary.md` |
 | Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state--judiciary.md` |
 | Civil procedure and enforcement laws (MH-85) | `notes/state--judiciary.md` |
+| Zakon o Sudu BiH (MH-2317) | `notes/state--judiciary.md` |
+| Pravila Ustavnog suda BiH (MH-2317) | `notes/state--judiciary.md` |
 | Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
@@ -202,11 +204,14 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
+| Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Porodični zakon (MH-2319) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
+| Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
 | Porodični zakon Brčko distrikta BiH (MH-2319) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |

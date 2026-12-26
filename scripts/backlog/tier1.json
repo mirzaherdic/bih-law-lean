@@ -60,6 +60,9 @@
       "from_issues": [92, 93],
       "max_acts": 16,
       "acts": [
+        "brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine",
+        "brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+        "rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku",
         "state/krivicni-zakon-bosne-i-hercegovine"
       ]
     },
@@ -95,12 +98,12 @@
         "state/odluka-o-spisku-obrada-za-koje-je-potrebna-procjena-uticaja-na-zastitu-licnih-podataka"
       ]
     },
-    "constitutions": {"domain": "Constitutional law and elections", "jurisdictions": ["state", "rs", "brcko", "canton-unsko-sanski", "canton-posavski", "canton-tuzlanski", "canton-zenicko-dobojski", "canton-bosansko-podrinjski", "canton-srednjobosanski", "canton-hercegovacko-neretvanski", "canton-zapadnohercegovacki", "canton-sarajevo", "canton-10"], "approved_by": 2299, "from_issues": [2299], "max_acts": 8, "acts": ["canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde", "canton-tuzlanski/ustav-tuzlanskog-kantona", "canton-unsko-sanski/ustav-unsko-sanskog-kantona", "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona"]},
-    "courts": {"domain": "Courts and the judiciary", "jurisdictions": ["state", "rs", "brcko"], "approved_by": 2299, "from_issues": [2299], "max_acts": 7, "acts": []},
+    "constitutions": {"domain": "Constitutional law and elections", "jurisdictions": ["state", "rs", "brcko", "canton-unsko-sanski", "canton-posavski", "canton-tuzlanski", "canton-zenicko-dobojski", "canton-bosansko-podrinjski", "canton-srednjobosanski", "canton-hercegovacko-neretvanski", "canton-zapadnohercegovacki", "canton-sarajevo", "canton-10"], "approved_by": 2299, "from_issues": [2299], "max_acts": 8, "acts": ["canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde", "canton-tuzlanski/ustav-tuzlanskog-kantona", "canton-unsko-sanski/ustav-unsko-sanskog-kantona", "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona", "state/pravila-ustavnog-suda-bosne-i-hercegovine"]},
+    "courts": {"domain": "Courts and the judiciary", "jurisdictions": ["state", "rs", "brcko"], "approved_by": 2299, "from_issues": [2299], "max_acts": 7, "acts": ["state/zakon-o-sudu-bosne-i-hercegovine"]},
     "administrative-disputes": {"domain": "Administrative procedure", "jurisdictions": ["rs"], "approved_by": 2299, "from_issues": [2299], "max_acts": 1, "acts": ["rs/zakon-o-upravnim-sporovima"]},
     "obligations": {"domain": "Contracts and obligations", "jurisdictions": ["rs", "brcko"], "approved_by": 2299, "from_issues": [2299], "max_acts": 4, "acts": []},
     "family": {"domain": "Family law", "jurisdictions": ["rs", "brcko"], "approved_by": 2299, "from_issues": [2299], "max_acts": 2, "acts": ["rs/porodicni-zakon", "brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine"]},
-    "contributions": {"domain": "Taxes", "jurisdictions": ["rs"], "approved_by": 2299, "from_issues": [2299], "max_acts": 1, "acts": []},
+    "contributions": {"domain": "Taxes", "jurisdictions": ["rs"], "approved_by": 2299, "from_issues": [2299], "max_acts": 1, "acts": ["rs/zakon-o-doprinosima"]},
     "employment": {"domain": "Labour", "jurisdictions": ["rs", "brcko", "canton-zenicko-dobojski", "canton-sarajevo"], "approved_by": 2299, "from_issues": [2299], "max_acts": 7, "acts": []},
     "discrimination": {"domain": "Equality and non-discrimination", "jurisdictions": ["state"], "approved_by": 2299, "from_issues": [2299], "max_acts": 1, "acts": []},
     "public-information": {"domain": "Public administration, citizenship and asylum", "jurisdictions": ["fbih", "rs", "brcko"], "approved_by": 2299, "from_issues": [2299], "max_acts": 4, "acts": []},
