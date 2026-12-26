@@ -147,3 +147,12 @@ Acts: `rs/pravilnik-o-nacinu-pribavljanja-dokaza-u-postupku-za-sticanje-drzavlja
   - RE Prilog 1 (no appeal, administrative dispute within 30 days) vs RL čl. 32 st. 2 and the law on administrative disputes;
   - RE čl. 6 (any certificate of employment) vs SE čl. 6 (for an indefinite time); RE čl. 4 (proof of no pending proceedings also in BiH) vs SE čl. 4 (country of origin);
   - RR čl. 2 (no record of persons who regained citizenship under RL čl. 28 or got it under čl. 17), RR čl. 3 b (withdrawal of citizenship of BiH, not of Republika Srpska) vs RL čl. 19, 26, 34 st. 2.
+
+## Decrees on state aid (MH-2207)
+
+Acts: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-republici-srpskoj` (P), `rs/uredba-o-dodjeli-drzavne-pomoci-privrednim-subjektima-za-obavljanje-javnih-usluga-od-opsteg-ekonomskog-interesa` (S), `rs/uredba-o-uslovima-i-postupku-za-dodjelu-drzavne-pomoci-male-vrijednosti-de-minimis-pomoc` (M), `rs/uredba-o-nacinu-i-postupku-prijavljivanja-drzavne-pomoci-u-republici-srpskoj` (N), `rs/uredba-o-metodologiji-izrade-godisnjeg-izvjestaja-i-popisa-dodijeljene-drzavne-pomoci-u-republici-srpskoj` (R)
+
+- Language: P, S, M (111/20) and N (105/13) are the Cyrillic edition of the gazette, R (54/14) the Bosnian one in Latin.
+- Structure of P, S and M: paragraphs '(1)', items '1)', sub-items '1.' ('подтачка') and, in P čl. 15 st. 1, dashes. N čl. 9 st. 1 has items 'а)', 'б)', 'в)'. Forms are the entries `Prilog 1` (N) and `Prilog 1` to `Prilog 3` (M).
+- N and R were written under 10/12 before 39/20 amended the state law; P, S and M cite both.
+- **Leads** (seen at ingest, not searched): S čl. 9 (approval of compensation goes through the Ministry within 30 days) next to N čl. 9 st. 1; P čl. 2 (sizes of undertakings) next to the RS law on small and medium enterprises, which is not in `corpus/rs`; R čl. 3 st. 3 (data by 15 May) next to S čl. 9 st. 7 and čl. 18 st. 1 (by 30 April); M čl. 7 st. 1 (200.000 euro) next to S čl. 13 st. 1 (500.000 euro) and the later FBiH and state de minimis rules (22/25, 70/26).

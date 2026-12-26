@@ -139,3 +139,24 @@ only two besides 79/18. **None of the five was ingested: no free official text w
 | rs | Одлука о великим изложеностима | 106/25, 103/26 | **Ingested** (25, MH-323; category 61); 103/26 (УО-304/26, a 4-page scan, transcribed; found on the Agency's page and in the gazette's table of contents) applied (8 edits: čl. 3a–3c added), its čl. 1 st. 1 and čl. 2 apply from 31. 12. 2026; replaced 89/17, 117/17 |
 
 Part 4 (MH-323, 2026-12-15): the RS capital decision 6/24 and large exposures decision 106/25, same recipe, from abrs.ba (`/wp-json/wp/v2/posts?categories=60` and `=61`, posts 'О израчунавању капитала банака и извјештавању' and 'О великим изложеностима'). Tables of contents re-read with `gazette_toc.py --gazette rs --from 2023 --to 2026 --match "izracunavanju kapitala" --match "velikim izlozenost" --match "AGENCIJA ZA BANKARSTVO"` (issues 2024/074 and 2024/104 not conclusive): the capital decision is amended only by 70/26 (УО-289/26), and the large exposures decision by 103/26 (УО-304/26 of 2 November 2026), which MH-323 did not name; both amending decisions are scans, transcribed from renderings (`TRANSCRIBED_70_26`, `TRANSCRIBED_103_26`) and both apply partly or wholly from 31. 12. 2026. Tooling: `replace_lines` takes `exact` (a caption "Табела 1" is not "Табела 10"); `annexes` reads headings "ПРИЛОГ 1. …"; `fetch_act.titles_above` no longer takes a table row (cells joined by " | ") ending the article above as part of the next article's title; the tables and formulas of the capital decision are in `scripts/corpus/rs_capital.py`, each replacement checked word by word against the text-layer lines it replaces. The 16 acts of parts 1–3 rebuild unchanged.
+
+## Decrees on state aid (MH-2207)
+
+Decrees of the Government of Republika Srpska under the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20). Recipe: `scripts/corpus/rs_state_aid.py`
+(sources, corrections and notes in `rs_state_aid_notes.py`). Read on 2026-12-26.
+
+| Decree | Gazette | Source | Status |
+|---|---|---|---|
+| Уредба о намјени, критеријумима и условима за додјелу државне помоћи | 111/20 | State Aid Council, `szdp.gov.ba/data/dokumenti/pdf/Uredba o namjeni i kriterijima u RS.pdf` (Wayback, 9. 7. 2022): gazette pages, Cyrillic, text layer | **Ingested**, 140 articles; repeals the decree of the same title in 105/13 (čl. 139) |
+| Уредба о додјели државне помоћи … јавних услуга од општег економског интереса | 111/20 | the same, `Uredba o dodjeli DP.pdf` | **Ingested**, 19 articles; repeals nothing |
+| Уредба о условима и поступку … de minimis помоћ | 111/20 | the same, `Uredba o de minimis DP.pdf` | **Ingested**, 17 articles and 3 forms; repeals nothing |
+| Уредба о начину и поступку пријављивања државне помоћи | 105/13 | the same, `Uredba o nacinu i postupku prijavljivanja DP u RS - SRP.pdf` (Cyrillic); Bosnian `… u RS - Bos.pdf`, Croatian `… DP u RS - HRV.pdf` | **Ingested** from the Cyrillic edition, 11 articles and the form |
+| Uredba o metodologiji izrade Godišnjeg izvještaja i Popisa dodijeljene državne pomoći | 54/14 | the same, `Uredba o metodologiji izrade izvjestaja B.pdf` (**Bosnian edition**); Croatian `… izvjestaja H.pdf` | **Ingested** from the Bosnian edition, 9 articles; repeals 45/12 (čl. 8); its form is not in the copies |
+| Уредба о начину вођења и методологији пописа програма државне помоћи | 45/12 | not on the Council's site, in the Ministry's archived files or by web search | **Not ingested**: no text found; repealed by 54/14 |
+| Уредба о намјени, критеријумима и условима … (the earlier one) | 105/13 | its beginning is on page 3 of the notification decree's copy | **Not ingested**: only the beginning found; repealed by 111/20 |
+
+- The gazette prints one edition per language ('Језик српског народа', 'Jezik bošnjačkog naroda', Croatian); the Council posted several, and its Serbian page (`Content/Read/1056?title=Uredbe&lang=sr`) links the Cyrillic ones.
+  Its Cyrillic 54/14 (`Izv.iz Sl.gl.RS 54-2014 Ur.o metodol.....pdf`) is an error page in the archive.
+- **Ministry of Finance** (`vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/`, Wayback, 7. 11. 2025): its copies of the three decrees of 111/20 have the same words as the Council's.
+  Its page also links 54/14 and 105/13 (`…/mf/PPP/Pages/…, СГ 54_14.pdf`, `…, СГ 105_13.pdf`): 404 in the archive on every host name of the Government.
+- The Ministry's folder also has the RS Закон о контроли помоћи привредним субјектима, 106/09 (`…/mf/Documents/`), found on the way and not opened: whether it is in force is not known.

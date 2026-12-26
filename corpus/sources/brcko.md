@@ -161,3 +161,16 @@ only). The entity laws name Brčko District in some provisions (FBiH čl. 82 st.
 | brcko | Amandman I na Statut Brčko distrikta Bosne i Hercegovine (No. 01-02-1735-K/26, 16 December 2026; Službeni glasnik Brčko distrikta BiH 40/26) | Assembly, Važni dokumenti: `/images/dokumenti/ba/1735._Amandman_I_na_Statut_Brcko_distrikta_Bosne_i_Hercegovine_BOS.pdf` (Bosnian, one page, text layer, file of 18 December 2026); Croatian `/images/dokumenti/hr/…_H.pdf`, read to compare. `amandman1.pdf` on the same page is listed under the Constitution of BiH (its Amendment I; not opened) | **Applied** to čl. 41 st. 2 (`scripts/corpus/constitutions.py`). The gazette number is the page's label ('40-26'); the issue itself and its day were not read (bdcentral.net: connection timed out, 2026-12-24) |
 
 The Assembly's server refused some connections on 2026-12-24: fetch one file at a time and retry after a few seconds.
+
+## Decrees on state aid (MH-2207)
+
+The Government of Brčko District is one of the bodies that carry out the state Zakon o sistemu državne pomoći u BiH (čl. 4). **No act of the District under that law was found** (2026-12-26):
+
+| Where | What was read | Result |
+|---|---|---|
+| Assembly, register of decisions (`skupstinabd.ba/ba/ing-registar.html?id=/Odluke`, a folder per year, `…&id=/Odluke/2014`) | the file names of all folders, 2006 to 2026 (3,890 files), for 'držav… pomoć', 'potpora', 'de minimis', 'male vrijednosti', 'subvencije', 'podsticaj' | None on state aid. Yearly programmes subsidising interest on loans (2010 to 2014) are aid schemes, not rules on it; not ingested |
+| Assembly, register of laws (`zakon.html`) | the names of its folders | None on state aid; the Zakon o podsticaju u privredi Brčko distrikta is the nearest |
+| State Aid Council, page of decrees (`szdp.gov.ba/Content/Read/1056`, Wayback) | all links | Decrees of the Federation and Republika Srpska only |
+| Government (bdcentral.net), which publishes Službeni glasnik Brčko distrikta | not reachable from the runner | **Not searched**: a decree would be the Government's act, so the gap stays open |
+
+The search went by file names; some name no subject ('Zaključak'). Files are not opened.
