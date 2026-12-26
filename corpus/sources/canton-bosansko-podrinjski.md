@@ -332,4 +332,10 @@ diacritics restored: `scripts/corpus/transcribed/canton-bosansko-podrinjski-usta
 | Amendments XLVI–XLVIII | 8/04 (14. 7. 2004) | **only in English** (Office of the High Representative) |
 
 `www.bpkg.gov.ba` answers programs with a security check, which was not worked around. **Missing:** the Bosnian text of 8/04; the site's yearly volume of 2004 has only its front page and contents (MH-2342).
+**Searched again in MH-2342 (2026-12-26), not found.** The contents of 8/04 (yearly volume of 2004, `sl-nov-bpk-2004.pdf`, copy of the Internet Archive, PDF p. 7) list
+the decision proclaiming Amendments XLVI–XLVIII as item 398 and the amendments as item 399, both on p. 663 of the gazette; the volume prints no such page (41 pages: front pages,
+contents and single last pages). Also read: the Archive's lists of the site's folders `media/images/2011/05/` and `dokumenti/` (the constitution's files are only those of 8/98 and
+5/03), the ohr.int files on this canton's constitution (English only), the site search of gorazde.ba, and web searches by the amendments' numbers and presumed words. The Archive's
+list of the whole domain did not answer. What is needed: a copy of p. 663 of 8/04 from the Assembly's service.
+
 Amendment check (2026-12-26): later acts cite '8/98, 10/00, 5/03 i 8/04'; 9/26 has no amendment. **Not checked:** the registers after 2004.
