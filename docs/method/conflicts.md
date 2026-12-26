@@ -61,9 +61,26 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 - **Treaties**: FBiH and Kanton 10 čl. 1 give way to a treaty that provides otherwise. None does (MH-1970, `documentation/leads/mh-1970-maternity-treaties.md`): the
   revised European Social Charter čl. 8 st. 2 forbids the dismissal too, and its Dodatak lets a state lay down an exception for misconduct but makes none; ILO
   Convention 183 čl. 8 and CEDAW čl. 11 st. 2 a are minimum standards, and more favourable national law is kept (Charter čl. H, CEDAW čl. 23). Going below the
-  Charter is another matter: state čl. 34, a ban by reason, leaves grounds the Charter forbids (BIH-2791, 2792), and so does RS
-  čl. 37 st. 7 on probation (BIH-2824). A special law on public employment that is silent on pregnancy has the protection of the labour law it sends to: a full ban
-  in the FBiH and cantons, the ban by reason in the state laws (BIH-3316 to 3320; `documentation/leads/mh-1995-civil-service-police-maternity.md`).
+  Charter (state čl. 34, RS čl. 37 st. 7) is no finding either: next section. A special law on public employment that is
+  silent on pregnancy has the protection of the labour law it sends to: a full ban in the FBiH and cantons, the ban by reason in the state laws (BIH-3316 to 3320;
+  `documentation/leads/mh-1995-civil-service-police-maternity.md`).
+
+## A treaty that binds only the state
+
+A treaty tells the state how its law should treat an act ('Zemlje potpisnice preuzimaju obavezu da: … smatra nezakonitim da …'); a law allows a private person or an employer that
+act. Decided in MH-1996 for the revised European Social Charter čl. 8 st. 2 (BIH-2791, 2792, 2824, rejected; BIH-3316 to 3320 rest on the same article and raise the same question):
+
+- **Read first whom the treaty binds, and how it says it is applied.** The Charter binds the contracting states, is implemented 'putem zakona i propisa' or other suitable means (čl. I), and its Dodatak,
+  Dio III, says that it holds 'pravne obaveze međunarodnog karaktera, čija je primjena podložna isključivo nadzoru predviđenom u njenom Dijelu IV'. So its Dio II gives an employer no command: put the
+  person whose conduct is judged into the situation, and no situation falls under both norms (`not_genuine`). An employer that is an institution of BiH changes nothing: the duty is about what the law says, not about the notice.
+- **It is not cured, only no collision**: a law below the Charter may breach what BiH undertook, which the Charter leaves to its own supervision. Say so in `rejected_reason`; no defect kind covers it.
+- **Prove the direct reading as a control**, with the priority rules. Between a treaty and a law of the state (both `rank` `law`) *posterior* decides where the scopes cross: date the treaty by its entry into force for BiH
+  and the law's article by the act that last wrote it. So state čl. 71 (60/10) prevails over the Charter (1 December 2008), and the Charter over state čl. 88 (26/04). Against an entity law nothing
+  settles, so there the rejection rests on the addressee alone. The BiH Constitution čl. II st. 2 ranks only the European
+  Convention and its protocols above the laws. The FBiH Constitution čl. VII.3 ranks every treaty in force above the Federation's legislation: that says which norm prevails, not whom it binds, and does not reach state or RS laws.
+- **Exceptions given as examples** ('mogu se predvidjeti izuzeci, na primjer'): the list is open and gives no test, so whether another ground (poor results, an abolished post) may be added is an `OpenTerm`. Never read it as closed.
+- **It does not reach** a treaty that speaks to the person itself (ILO Convention 183 čl. 8 st. 1, 'Protivzakonito je da poslodavac …'), nor one a constitution makes directly
+  applicable (European Convention) or annexes to itself (the 1961 Charter in the FBiH Constitution): decide those on their own words.
 
 ## 'Smatra se' with and without a proviso on proof
 

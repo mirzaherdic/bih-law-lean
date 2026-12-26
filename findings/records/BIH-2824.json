@@ -3,7 +3,7 @@
   "title": "Dismissal of a pregnant worker during probation in Republika Srpska: the employer may end the probation contract early with seven days' notice (Zakon o radu čl. 37 st. 7) vs unlawful until the end of maternity leave under the revised European Social Charter (čl. 8 st. 2)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -55,7 +55,20 @@
   "related": [
     "BIH-2791"
   ],
-  "explanation": "Found in MH-1970. Who: a woman on probation (up to three months, six by agreement: čl. 37 st. 1 and 2) who has told her employer that she is pregnant. The labour law lets the employer end the probation contract before its term with seven days' notice (st. 7). The notice must state reasons (st. 8), but the law names no grounds it must rest on. Čl. 105 forbids only a dismissal because of the pregnancy, and čl. 183 st. 2 forbids during pregnancy only a dismissal under čl. 179 st. 1 t. 1, 3 and 4, not one under čl. 37. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; ending probation early for poor results is none of them. When probation runs out and she did not satisfy, the employment ends by its term (čl. 38 st. 2), which exception c covers: that case is left out. Doubts to decide before a proof. (1) The exceptions are examples ('na primjer'). (2) Čl. 183 st. 2 may be read to reach probation too, if a notice for poor results in probation is seen as one under čl. 179 st. 1 t. 1; the words of čl. 37 st. 7 do not send there. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the two are of different legal orders, and their scopes cross. The Dodatak to čl. 24 lets a state leave probation out of čl. 24, but says nothing of the kind for čl. 8, and BiH did not accept čl. 24.",
+  "explanation": "Found in MH-1970. Who: a woman on probation (up to three months, six by agreement: čl. 37 st. 1 and 2) who has told her employer that she is pregnant. The labour law lets the employer end the probation contract before its term with seven days' notice (st. 7). The notice must state reasons (st. 8), but the law names no grounds it must rest on. Čl. 105 forbids only a dismissal because of the pregnancy, and čl. 183 st. 2 forbids during pregnancy only a dismissal under čl. 179 st. 1 t. 1, 3 and 4, not one under čl. 37. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given from the day she tells the employer until the end of the leave to be treated as unlawful, whatever its reason. The Dodatak names as exceptions misconduct, the undertaking ceasing to operate and the end of a fixed term; ending probation early for poor results is none of them. When probation runs out and she did not satisfy, the employment ends by its term (čl. 38 st. 2), which exception c covers: that case is left out. Doubts, decided in MH-1996 (see the reason for the rejection). (1) The exceptions are examples ('na primjer'). (2) Čl. 183 st. 2 may be read to reach probation too, if a notice for poor results in probation is seen as one under čl. 179 st. 1 t. 1; the words of čl. 37 st. 7 do not send there. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the two are of different legal orders, and their scopes cross. The Dodatak to čl. 24 lets a state leave probation out of čl. 24, but says nothing of the kind for čl. 8, and BiH did not accept čl. 24.",
   "found_in": "MH-1970",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Nothing collides; proved in Lean (MH-1996): BihLaw.Findings.Bih2824.not_genuine. The rule is in docs/method/conflicts.md, \"A treaty that binds only the state\", and decides BIH-2791, BIH-2792 and BIH-2824 alike. (1) Charter čl. 8 st. 2 is an undertaking of the contracting states ('Zemlje potpisnice preuzimaju obavezu da: … smatra nezakonitim …') about how their law treats a notice, and the Dodatak, Dio III, says that the Charter holds 'pravne obaveze međunarodnog karaktera, čija je primjena podložna isključivo nadzoru predviđenom u njenom Dijelu IV'. It forbids the employer nothing, so the permission and the duty judge the conduct of different persons. The law may still fall short of what BiH undertook; that is for the Charter's own supervision, and no collision of two norms. (2) The exceptions of the Dodatak are examples ('na primjer'), so whether a poor probation could be a further one is open; the result does not depend on it. (3) This rejection rests on the addressee alone: if the Charter is read as a ban on the employer itself, and a poor probation is no further exception, the conflict would be genuine, since the norms stand in two legal orders and neither gives way (Bih2824.conflict_if_direct). The words of the Dodatak ('isključivo') speak against that reading.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2824",
+    "theorem": "BihLaw.Findings.Bih2824.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima",
+      "article": "Dodatak",
+      "decided_by": "the bodies of the supervision under Dio IV of the Charter",
+      "why": "the three cases named are examples; the Charter gives no test for others. Used only by the controls on the reading not taken"
+    }
+  ]
 }

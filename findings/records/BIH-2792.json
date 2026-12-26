@@ -3,7 +3,7 @@
   "title": "Employment of a pregnant employee of the institutions of BiH whose post was abolished: ends with 15 days' notice after the time at disposal (state labour law čl. 88 st. 4) vs a notice in pregnancy or maternity leave is unlawful under the revised European Social Charter (čl. 8 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,20 @@
       "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2008"
     }
   ],
-  "explanation": "Found in MH-1970. Who: an employee of an institution of BiH who has told her employer that she is pregnant, or is on maternity leave, when the institution's rulebook abolishes her post. She is put at disposal for two, four or six months by her years of work (čl. 88 st. 1). If no other post is found, her employment ends with 15 days' notice (st. 4). With up to 15 years of work this can fall within the pregnancy or the leave of twelve months, and no provision of the law postpones it: čl. 34 forbids only a dismissal because of the pregnancy. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given in that time, or one that expires in it, to be treated as unlawful. The Dodatak names as an exception that the undertaking ceases to operate, not that one post is abolished while the institution goes on; where the institution itself is abolished, the exception covers the case. Doubts to decide before a proof. (1) The exceptions are examples ('na primjer'). (2) Čl. 88 st. 4 says that the employment ends ('prestaje mu radni odnos'), so it may be an ending by law and no notice by the employer, though it has an 'otkazni rok'. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the scopes cross, so neither is lex specialis; the Charter (2008) is later than čl. 88, which no amending act read in this issue was found to change, so lex posterior may settle the pair for the Charter. ILO Convention 183 čl. 8 st. 1 allows a dismissal on a ground unrelated to pregnancy.",
+  "explanation": "Found in MH-1970. Who: an employee of an institution of BiH who has told her employer that she is pregnant, or is on maternity leave, when the institution's rulebook abolishes her post. She is put at disposal for two, four or six months by her years of work (čl. 88 st. 1). If no other post is found, her employment ends with 15 days' notice (st. 4). With up to 15 years of work this can fall within the pregnancy or the leave of twelve months, and no provision of the law postpones it: čl. 34 forbids only a dismissal because of the pregnancy. The revised Social Charter, whose čl. 8 BiH accepted whole (Međunarodni ugovori 8/08), requires a notice given in that time, or one that expires in it, to be treated as unlawful. The Dodatak names as an exception that the undertaking ceases to operate, not that one post is abolished while the institution goes on; where the institution itself is abolished, the exception covers the case. Doubts, decided in MH-1996 (see the reason for the rejection). (1) The exceptions are examples ('na primjer'). (2) Čl. 88 st. 4 says that the employment ends ('prestaje mu radni odnos'), so it may be an ending by law and no notice by the employer, though it has an 'otkazni rok'. (3) The Charter tells the state what to treat as unlawful and is subject to international supervision only (Dodatak, Dio III). (4) Priority: the scopes cross, so neither is lex specialis; the Charter (2008) is later than čl. 88, which no amending act read in this issue was found to change, so lex posterior may settle the pair for the Charter. ILO Convention 183 čl. 8 st. 1 allows a dismissal on a ground unrelated to pregnancy.",
   "found_in": "MH-1970",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Nothing collides; proved in Lean (MH-1996): BihLaw.Findings.Bih2792.not_genuine. The rule is in docs/method/conflicts.md, \"A treaty that binds only the state\", and decides BIH-2791, BIH-2792 and BIH-2824 alike. (1) Charter čl. 8 st. 2 is an undertaking of the contracting states ('Zemlje potpisnice preuzimaju obavezu da: … smatra nezakonitim …') about how their law treats a notice, and the Dodatak, Dio III, says that the Charter holds 'pravne obaveze međunarodnog karaktera, čija je primjena podložna isključivo nadzoru predviđenom u njenom Dijelu IV'. It forbids the employer nothing, so the permission and the duty judge the conduct of different persons. The law may still fall short of what BiH undertook; that is for the Charter's own supervision, and no collision of two norms. (2) The exceptions of the Dodatak are examples ('na primjer'), so whether an abolished post could be a further one is open; the result does not depend on it. (3) If the Charter is read as a ban on the employer itself, the pair is settled too, for the Charter: the scopes cross, both rank as laws of the state, and the Charter (in force 1 December 2008) is later than čl. 88 of the law of 2004, which none of 60/10, 32/13, 93/17, 59/22 and 88/23 changes: Bih2792.settled_if_direct. If čl. 88 st. 4 ends the employment by force of the law, there is no notice at all for čl. 8 st. 2 to reach.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2792",
+    "theorem": "BihLaw.Findings.Bih2792.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "Mogu se predvidjeti izuzeci, na primjer, u slijedećim slučajevima",
+      "article": "Dodatak",
+      "decided_by": "the bodies of the supervision under Dio IV of the Charter",
+      "why": "the three cases named are examples; the Charter gives no test for others. Used only by the controls on the reading not taken"
+    }
+  ]
 }

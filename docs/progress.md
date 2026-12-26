@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1996 · Certify: the revised European Social Charter čl. 8 st. 2 binds the state only (Dodatak, Dio III), so BIH-2791, 2792 and 2824 are rejected in Lean; rule 'A treaty that binds only the state' in docs/method/conflicts.md
 - 2026-12-26 · MH-1999 · Candidate search of the public gatherings laws of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton (5 acts): 11 candidates, BIH-3321 to BIH-3331 (election rallies, appeal and court periods, unreported gatherings, weapons, night ban); ZDK public order law čl. 1 is no gap
 - 2026-12-26 · MH-2040 · FBiH law on protection against defamation (19/03, 73/05) searched within itself and against the laws on obligations, civil procedure and courts and the constitutions: no candidate; ZPP čl. 1 and ZK čl. 15 decide the pairs that differ (`documentation/leads/mh-2040-defamation.md`)
 - 2026-12-26 · MH-1995 · Civil service and police laws vs Social Charter čl. 8 st. 2 (dismissal of pregnant women): five state candidates (BIH-3316 to 3320); none in the FBiH and cantons, whose labour laws ban the dismissal fully; RS and Brčko laws not in corpus/.
