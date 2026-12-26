@@ -166084,7 +166084,7 @@
     "title": "Foreigner with permanent residence in the Brčko Distrikt: naturalisation in Republika Srpska closed (Zakon o državljanstvu RS čl. 11 st. 1 tač. b, čl. 12 st. 1 tač. v) vs a choice of either entity citizenship (Zakon o državljanstvu BiH čl. 30 st. 3)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -166115,20 +166115,45 @@
         "quote": "Lica sa prebivalištem u Brčko Distriktu Bosne i Hercegovine koja stiču državljanstvo BiH naturalizacijom, biraju svoje entitetsko državljanstvo."
       }
     ],
-    "explanation": "A Chinese trader has had permanent residence in Brčko for five years and applies for citizenship. The state law lets persons from Brčko who are naturalised choose their entity citizenship; he chooses Republika Srpska. An entity decides on naturalisation (čl. 31 st. 2), so he must apply to its ministry, and its law requires three years of permanent residence in Republika Srpska, of a spouse permanent residence there. He is refused. The way of čl. 30 of the RS law is only for those who already are citizens of BiH. The Federation refuses him too (BIH-2330, the mirror). Readings, as for BIH-2330: (1) that the 'prebivalište' of the state law covers a foreigner follows from the state law on aliens (čl. 100 st. 2); (2) the Constitution (Amendment I) calls the territory of the Distrikt a condominium of the entities, so it might be read as territory of Republika Srpska, and then nothing collides (no_collision_if_brcko_is_rs), but čl. 29 st. 2 and čl. 30 of the RS law set the two apart; (3) the choice might be meant only for those naturalised for special benefit by the Council of Ministers (čl. 15), who can then choose under čl. 30 st. 2 of the RS law (no_collision_if_only_special_benefit), but čl. 30 st. 3 of the state law names no ground, and a resident of Brčko who meets čl. 9 or 10 would then have no authority to turn to. (4) The choice might come only after naturalisation, by a person who already is a citizen of BiH (the law of the Brčko Distrikt, 32/09 čl. 7, says 'stekne'); it would then run under čl. 30 st. 2 of the RS law and nothing would collide. Not taken, as for BIH-2330: čl. 30 st. 3 of the state law says 'stiču', a citizen without an entity citizenship already has the choice by st. 2, and since both entity laws ask for residence in the entity, a foreigner living in Brčko would never reach that later choice by čl. 9 or 10. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166, for both articles of the RS law. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A Chinese trader has had permanent residence in Brčko for five years and applies for citizenship. The state law lets persons from Brčko who are naturalised choose their entity citizenship; he chooses Republika Srpska. An entity decides on naturalisation (čl. 31 st. 2), so he must apply to its ministry, and its law requires three years of permanent residence in Republika Srpska, of a spouse permanent residence there. He is refused. The way of čl. 30 of the RS law is only for those who already are citizens of BiH. The Federation refuses him too (BIH-2330, the mirror). Readings, as for BIH-2330: (1) that the 'prebivalište' of the state law covers a foreigner follows from the state law on aliens (čl. 100 st. 2); (2) the Constitution (Amendment I) calls the territory of the Distrikt a condominium of the entities, so it might be read as territory of Republika Srpska, and then nothing collides (no_collision_if_brcko_is_rs), but čl. 29 st. 2 and čl. 30 of the RS law set the two apart; (3) the choice might be meant only for those naturalised for special benefit by the Council of Ministers (čl. 15), who can then choose under čl. 30 st. 2 of the RS law (no_collision_if_only_special_benefit), but čl. 30 st. 3 of the state law names no ground, and a resident of Brčko who meets čl. 9 or 10 would then have no authority to turn to. (4) The choice might come only after naturalisation, by a person who already is a citizen of BiH (the law of the Brčko Distrikt, 32/09 čl. 7, says 'stekne'); it would then run under čl. 30 st. 2 of the RS law and nothing would collide. Not taken, as for BIH-2330: čl. 30 st. 3 of the state law says 'stiču', a citizen without an entity citizenship already has the choice by st. 2, and since both entity laws ask for residence in the entity, a foreigner living in Brčko would never reach that later choice by čl. 9 or 10. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166, for both articles of the RS law. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2394): a second formalization, written without the first, proves the same conflict for both articles of the RS law (conflict, conflict_spouse), on the same facts (five years of permanent residence in Brčko), and takes the same reading of 'teritorija Republike Srpske'; it too proves that nothing collides if the Distrikt counts as such (no_conflict_if_condominium, for čl. 11). Differences, none of which removes the conflict: (1) the first takes all other conditions as one finding of the authority; the second writes out those of state čl. 9 and 10 and keeps three as open terms (knowledge of the language, no threat to security, no ground of refusal under čl. 9 st. 2), so its theorem holds if the authority finds for the applicant on them (see open_terms). The meaning is the same; the second is the more explicit. (2) The second adds as exceptions the other ways into the citizenship of Republika Srpska that do not ask for the residence of čl. 11 st. 1 tač. b: čl. 16 (stateless persons and refugees), čl. 17 (special interest) and čl. 28 (reacquisition). The first treats only special benefit, as a separate ground. The witnesses of both fall under none of them. (3) The first also proves the narrow reading of čl. 30 st. 3 (special benefit only) as a control; the second leaves it out. (4) Both take the choice to be made on naturalisation and not after it. The second adds that the form of the guarantee (state rulebook 7/14, Prilog) promises the citizenship of BiH and of a named entity together, and that čl. 31 st. 4 of the RS law gives a way of filing through the Distrikt only to the citizens of BiH of čl. 30 st. 2 and 3. (5) That the Distrikt is not RS territory in the RS law is an inference in both; the second rests it on čl. 29 st. 1 next to čl. 30 st. 3, the first on čl. 29 st. 2.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3139",
-      "theorem": "BihLaw.Findings.Bih3139.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3139.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3139CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3139CrossCheck.conflict",
+        "issue": "MH-2394"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Bosne i Hercegovine",
+        "article": "čl. 9 st. 1 tač. c (Zakon o državljanstvu BiH)",
+        "why": "what knowledge is sufficient is a judgment on the applicant",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+      },
+      {
+        "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+        "article": "čl. 9 st. 1 tač. h, čl. 10 tač. d (Zakon o državljanstvu BiH)",
+        "why": "a threat to security is a judgment on the applicant",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+      },
+      {
+        "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+        "article": "čl. 9 st. 2 (Zakon o državljanstvu BiH)",
+        "why": "reasonable suspicion and the interests of BiH are judgments on the whole case; the conflict needs the finding that no such ground exists",
+        "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+      }
+    ]
   },
   {
     "id": "BIH-3140",
     "title": "Renunciation, withdrawal and international agreements: decided by the RS Ministry of Administration and Local Self-Government (Zakon o državljanstvu RS čl. 31 st. 1) vs by the Ministry of Civil Affairs (Zakon o državljanstvu BiH čl. 31 st. 1)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -166159,12 +166184,17 @@
         "quote": "Odluke o sticanju ili prestanku državljanstva BiH donosi Ministarstvo civilnih poslova Bosne i Hercegovine (u daljem tekstu: Ministarstvo), osim odluka iz čl. 6., 7., 8., 9., 10., 11., 12., 13., 14., 15., 21., 22. i 42."
       }
     ],
-    "explanation": "A citizen of Republika Srpska living in Vienna renounces her citizenship. The RS law has her apply to the ministry in Banja Luka, which decides on every end of the citizenship of Republika Srpska: renunciation, withdrawal and international agreement as well as release (čl. 19). That end takes the citizenship of BiH with it (čl. 2 st. 2). The state law gives every decision on losing the citizenship of BiH to the Ministry of Civil Affairs except those under the articles it lists; renunciation (čl. 19), withdrawal (čl. 23) and agreements (čl. 18 tač. d) are not listed, nor is acquisition by agreement (čl. 5 tač. e), and čl. 35 st. 1 has that Ministry keep the records of them. The FBiH law leaves renunciation and withdrawal to the state Ministry (čl. 33 tač. d); for agreements see BIH-2325. Doubts: (1) the RS ruling may be read as one on the citizenship of Republika Srpska alone, and then nothing collides (no_collision_if_two_decisions), but it ends that of BiH too, unless the person has that of the Federation, and the ministry's rulebook on records (86/14 čl. 3) lists those whose citizenship of BiH ended by withdrawal 'po rješenju Ministarstva'; (2) nothing collides if the RS ministry only follows a decision of the state Ministry, but its law says nothing of one and sends its own decisions to that Ministry only afterwards (čl. 33 st. 1); (3) the treaties on dual citizenship name no body that decides, and none provides for a loss of citizenship, so that part has no case today. Acquisition by persons of special interest (čl. 17) is not part of the pair: that article itself refers to the state rule on who decides. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 for renunciation, withdrawal and agreements. The FBiH rule gives way 'ako propisom Bosne i Hercegovine nije drugačije određeno' (čl. 33 tač. a), which keeps BIH-2325 open; čl. 31 of the RS law has no such words. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "A citizen of Republika Srpska living in Vienna renounces her citizenship. The RS law has her apply to the ministry in Banja Luka, which decides on every end of the citizenship of Republika Srpska: renunciation, withdrawal and international agreement as well as release (čl. 19). That end takes the citizenship of BiH with it (čl. 2 st. 2). The state law gives every decision on losing the citizenship of BiH to the Ministry of Civil Affairs except those under the articles it lists; renunciation (čl. 19), withdrawal (čl. 23) and agreements (čl. 18 tač. d) are not listed, nor is acquisition by agreement (čl. 5 tač. e), and čl. 35 st. 1 has that Ministry keep the records of them. The FBiH law leaves renunciation and withdrawal to the state Ministry (čl. 33 tač. d); for agreements see BIH-2325. Doubts: (1) the RS ruling may be read as one on the citizenship of Republika Srpska alone, and then nothing collides (no_collision_if_two_decisions), but it ends that of BiH too, unless the person has that of the Federation, and the ministry's rulebook on records (86/14 čl. 3) lists those whose citizenship of BiH ended by withdrawal 'po rješenju Ministarstva'; (2) nothing collides if the RS ministry only follows a decision of the state Ministry, but its law says nothing of one and sends its own decisions to that Ministry only afterwards (čl. 33 st. 1); (3) the treaties on dual citizenship name no body that decides, and none provides for a loss of citizenship, so that part has no case today. Acquisition by persons of special interest (čl. 17) is not part of the pair: that article itself refers to the state rule on who decides. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 for renunciation, withdrawal and agreements. The FBiH rule gives way 'ako propisom Bosne i Hercegovine nije drugačije određeno' (čl. 33 tač. a), which keeps BIH-2325 open; čl. 31 of the RS law has no such words. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2394): a second formalization, written without the first, proves the same conflict on the same case, a renunciation by a person who does not take the citizenship of the Federation, and in one theorem for every ground of the claim (genuine_of_claimed: renunciation, withdrawal, acquisition and loss by agreement). Both rest on the same reading, that a decision on the citizenship of Republika Srpska which carries that of BiH with it is a decision on both, and both prove that nothing collides if each ministry decides on its own citizenship alone (no_conflict_if_separate). For the reading taken the second adds state law čl. 26, which speaks of decisions on the citizenship of BiH 'koje donose entiteti' and binds them to čl. 31 and 32, and čl. 31 st. 2, which counts the entities' own decisions on naturalisation and release among them. Differences, none of which removes the conflict: (1) the first puts the effect on the citizenship of BiH into what the RS law requires, the second into what counts as deciding on that citizenship under the state law; same result. (2) The second writes out the cases without a separate ruling (descent, birth) and, as an exception, the transitional ones (čl. 37 st. 3, municipalities; it puts čl. 38 and 39 with them, which is wider than that paragraph); the first leaves them out of its cases. The state article excepts them too. (3) The first excepts special interest (čl. 17) from the RS rule, the second only from the state rule; nothing collides there in either. (4) For an acquisition the first has the citizenship of BiH always change, the second not where the person has that of the Federation, which is the more exact (that person already is a citizen of BiH); no witness is such a person.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3140",
-      "theorem": "BihLaw.Findings.Bih3140.conflict"
+      "theorem": "BihLaw.Findings.Bih3140.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3140CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3140CrossCheck.conflict",
+        "issue": "MH-2394"
+      }
     }
   },
   {
@@ -166172,7 +166202,7 @@
     "title": "Decisions on naturalisation and release: in force 60 days after delivery to the Ministry of Civil Affairs (Zakon o državljanstvu RS čl. 33 st. 1) vs two months after sending (Zakon o državljanstvu BiH čl. 32 st. 2)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -166194,12 +166224,17 @@
         "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu"
       }
     ],
-    "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. The RS rule also covers renunciation, withdrawal and agreements, for which see BIH-3140. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+    "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. The RS rule also covers renunciation, withdrawal and agreements, for which see BIH-3140. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2394): a second formalization, written without the first, proves the same conflict, with the same exception where the Ministry of Civil Affairs objects and the same way of counting. Its witness is a naturalisation sent and received on 2 March 2026: in force on 1 May by the RS law, on 2 May by the state law; it also proves the clash for a release received three days after it was sent (conflict_later_receipt). Differences, none of which removes the conflict: (1) the second lists each ground with its article in both laws, the first names four groups; both leave the same decisions out of the RS rule and keep renunciation, withdrawal, agreements and special interest outside the state rule. (2) The first also proves the pair with '60 dana' read as two months and shows that nothing collides if delivery is read as sending too; the second takes the words as they stand and does not repeat this. (3) Both show that the two terms can end on one day in a leap year (sent on 1 or 10 January), so the clash is there for most dates, not all.",
     "found_in": "MH-1765",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3141",
-      "theorem": "BihLaw.Findings.Bih3141.conflict"
+      "theorem": "BihLaw.Findings.Bih3141.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3141CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3141CrossCheck.conflict",
+        "issue": "MH-2394"
+      }
     }
   },
   {

@@ -3,7 +3,7 @@
   "title": "Foreigner with permanent residence in the Brčko Distrikt: naturalisation in Republika Srpska closed (Zakon o državljanstvu RS čl. 11 st. 1 tač. b, čl. 12 st. 1 tač. v) vs a choice of either entity citizenship (Zakon o državljanstvu BiH čl. 30 st. 3)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,36 @@
       "quote": "Lica sa prebivalištem u Brčko Distriktu Bosne i Hercegovine koja stiču državljanstvo BiH naturalizacijom, biraju svoje entitetsko državljanstvo."
     }
   ],
-  "explanation": "A Chinese trader has had permanent residence in Brčko for five years and applies for citizenship. The state law lets persons from Brčko who are naturalised choose their entity citizenship; he chooses Republika Srpska. An entity decides on naturalisation (čl. 31 st. 2), so he must apply to its ministry, and its law requires three years of permanent residence in Republika Srpska, of a spouse permanent residence there. He is refused. The way of čl. 30 of the RS law is only for those who already are citizens of BiH. The Federation refuses him too (BIH-2330, the mirror). Readings, as for BIH-2330: (1) that the 'prebivalište' of the state law covers a foreigner follows from the state law on aliens (čl. 100 st. 2); (2) the Constitution (Amendment I) calls the territory of the Distrikt a condominium of the entities, so it might be read as territory of Republika Srpska, and then nothing collides (no_collision_if_brcko_is_rs), but čl. 29 st. 2 and čl. 30 of the RS law set the two apart; (3) the choice might be meant only for those naturalised for special benefit by the Council of Ministers (čl. 15), who can then choose under čl. 30 st. 2 of the RS law (no_collision_if_only_special_benefit), but čl. 30 st. 3 of the state law names no ground, and a resident of Brčko who meets čl. 9 or 10 would then have no authority to turn to. (4) The choice might come only after naturalisation, by a person who already is a citizen of BiH (the law of the Brčko Distrikt, 32/09 čl. 7, says 'stekne'); it would then run under čl. 30 st. 2 of the RS law and nothing would collide. Not taken, as for BIH-2330: čl. 30 st. 3 of the state law says 'stiču', a citizen without an entity citizenship already has the choice by st. 2, and since both entity laws ask for residence in the entity, a foreigner living in Brčko would never reach that later choice by čl. 9 or 10. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166, for both articles of the RS law. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "A Chinese trader has had permanent residence in Brčko for five years and applies for citizenship. The state law lets persons from Brčko who are naturalised choose their entity citizenship; he chooses Republika Srpska. An entity decides on naturalisation (čl. 31 st. 2), so he must apply to its ministry, and its law requires three years of permanent residence in Republika Srpska, of a spouse permanent residence there. He is refused. The way of čl. 30 of the RS law is only for those who already are citizens of BiH. The Federation refuses him too (BIH-2330, the mirror). Readings, as for BIH-2330: (1) that the 'prebivalište' of the state law covers a foreigner follows from the state law on aliens (čl. 100 st. 2); (2) the Constitution (Amendment I) calls the territory of the Distrikt a condominium of the entities, so it might be read as territory of Republika Srpska, and then nothing collides (no_collision_if_brcko_is_rs), but čl. 29 st. 2 and čl. 30 of the RS law set the two apart; (3) the choice might be meant only for those naturalised for special benefit by the Council of Ministers (čl. 15), who can then choose under čl. 30 st. 2 of the RS law (no_collision_if_only_special_benefit), but čl. 30 st. 3 of the state law names no ground, and a resident of Brčko who meets čl. 9 or 10 would then have no authority to turn to. (4) The choice might come only after naturalisation, by a person who already is a citizen of BiH (the law of the Brčko Distrikt, 32/09 čl. 7, says 'stekne'); it would then run under čl. 30 st. 2 of the RS law and nothing would collide. Not taken, as for BIH-2330: čl. 30 st. 3 of the state law says 'stiču', a citizen without an entity citizenship already has the choice by st. 2, and since both entity laws ask for residence in the entity, a foreigner living in Brčko would never reach that later choice by čl. 9 or 10. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166, for both articles of the RS law. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2394): a second formalization, written without the first, proves the same conflict for both articles of the RS law (conflict, conflict_spouse), on the same facts (five years of permanent residence in Brčko), and takes the same reading of 'teritorija Republike Srpske'; it too proves that nothing collides if the Distrikt counts as such (no_conflict_if_condominium, for čl. 11). Differences, none of which removes the conflict: (1) the first takes all other conditions as one finding of the authority; the second writes out those of state čl. 9 and 10 and keeps three as open terms (knowledge of the language, no threat to security, no ground of refusal under čl. 9 st. 2), so its theorem holds if the authority finds for the applicant on them (see open_terms). The meaning is the same; the second is the more explicit. (2) The second adds as exceptions the other ways into the citizenship of Republika Srpska that do not ask for the residence of čl. 11 st. 1 tač. b: čl. 16 (stateless persons and refugees), čl. 17 (special interest) and čl. 28 (reacquisition). The first treats only special benefit, as a separate ground. The witnesses of both fall under none of them. (3) The first also proves the narrow reading of čl. 30 st. 3 (special benefit only) as a control; the second leaves it out. (4) Both take the choice to be made on naturalisation and not after it. The second adds that the form of the guarantee (state rulebook 7/14, Prilog) promises the citizenship of BiH and of a named entity together, and that čl. 31 st. 4 of the RS law gives a way of filing through the Distrikt only to the citizens of BiH of čl. 30 st. 2 and 3. (5) That the Distrikt is not RS territory in the RS law is an inference in both; the second rests it on čl. 29 st. 1 next to čl. 30 st. 3, the first on čl. 29 st. 2.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3139",
-    "theorem": "BihLaw.Findings.Bih3139.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih3139.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3139CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3139CrossCheck.conflict",
+      "issue": "MH-2394"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "da dovoljno poznaje pismo i jezik jednog od konstitutivnih naroda Bosne i Hercegovine",
+      "article": "čl. 9 st. 1 tač. c (Zakon o državljanstvu BiH)",
+      "why": "what knowledge is sufficient is a judgment on the applicant",
+      "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+    },
+    {
+      "term": "da ne predstavlja prijetnju po sigurnost Bosne i Hercegovine",
+      "article": "čl. 9 st. 1 tač. h, čl. 10 tač. d (Zakon o državljanstvu BiH)",
+      "why": "a threat to security is a judgment on the applicant",
+      "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+    },
+    {
+      "term": "ako postoje osnovani razlozi za sumnju da bi se odobravanjem naturalizacije tom licu bila ugrožena sigurnost Bosne i Hercegovine i javni red i mir, ili ako naturalizacija nije u skladu sa interesima Bosne i Hercegovine iz nekog drugog razloga",
+      "article": "čl. 9 st. 2 (Zakon o državljanstvu BiH)",
+      "why": "reasonable suspicion and the interests of BiH are judgments on the whole case; the conflict needs the finding that no such ground exists",
+      "decided_by": "the competent authority of the entity (čl. 31 st. 2), under court review (čl. 34 st. 2)"
+    }
+  ]
 }

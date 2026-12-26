@@ -3,7 +3,7 @@
   "title": "Decisions on naturalisation and release: in force 60 days after delivery to the Ministry of Civil Affairs (Zakon o državljanstvu RS čl. 33 st. 1) vs two months after sending (Zakon o državljanstvu BiH čl. 32 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu"
     }
   ],
-  "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. The RS rule also covers renunciation, withdrawal and agreements, for which see BIH-3140. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "explanation": "The RS ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the RS law it is in force on 30 August, by the state law on 1 September. In between the applicant is a citizen under the one and not under the other, and the state Ministry can still find that the conditions are not met. Twin of BIH-2323 (FBiH law). Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms start from different events, delivery and sending, so where the post takes long the entity's term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-2166 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. The RS rule also covers renunciation, withdrawal and agreements, for which see BIH-3140. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found), the state law is the official consolidated text 22/16. Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Cross-check (MH-2394): a second formalization, written without the first, proves the same conflict, with the same exception where the Ministry of Civil Affairs objects and the same way of counting. Its witness is a naturalisation sent and received on 2 March 2026: in force on 1 May by the RS law, on 2 May by the state law; it also proves the clash for a release received three days after it was sent (conflict_later_receipt). Differences, none of which removes the conflict: (1) the second lists each ground with its article in both laws, the first names four groups; both leave the same decisions out of the RS rule and keep renunciation, withdrawal, agreements and special interest outside the state rule. (2) The first also proves the pair with '60 dana' read as two months and shows that nothing collides if delivery is read as sending too; the second takes the words as they stand and does not repeat this. (3) Both show that the two terms can end on one day in a leap year (sent on 1 or 10 January), so the clash is there for most dates, not all.",
   "found_in": "MH-1765",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3141",
-    "theorem": "BihLaw.Findings.Bih3141.conflict"
+    "theorem": "BihLaw.Findings.Bih3141.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3141CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3141CrossCheck.conflict",
+      "issue": "MH-2394"
+    }
   }
 }
