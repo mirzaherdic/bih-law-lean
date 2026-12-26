@@ -18,6 +18,15 @@
     {
       "jurisdiction": "state",
       "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 104 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Obveznicima indirektnih poreza i subjektima navedenim u članu 18. ovog zakona izreći će se sankcija za prekršaje po osnovu indirektnih poreza kada su za njih odgovorni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
       "act": "Zakon o prekršajima",
       "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
       "article": "čl. 22 st. 2",
@@ -43,7 +52,11 @@
       "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
     }
   ],
-  "explanation": "Who: the Indirect Taxation Authority and a taxpayer. Witness: a tax return with false data is discovered four years after it was filed, and nothing was done in the case before. Under the procedure law the liability lasts until the fifth year, so a sanction may still be imposed; under the Zakon o prekršajima prosecution is barred after two years, or three at most where a law sets a longer period for tax misdemeanours. Not prosecuting after the shorter period honours both only by giving up what the procedure law allows. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Čl. 22 st. 2 speaks of tax misdemeanours itself, which makes it hard to say that the Zakon o prekršajima left them to the older law. Doubts: (1) čl. 113 st. 1 says when liability ends, and the power to impose a sanction until then is inferred from it and from st. 2 ('zastarjelost za izricanje sankcija'); (2) čl. 22 st. 2 is worded for the legislator; if a period of five years cannot stand, either three years or the period of st. 1 applies, and the witness is barred under both. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "explanation": "Who: the Indirect Taxation Authority and a taxpayer. Witness: a tax return with false data is discovered four years after it was filed, and nothing was done in the case before. Under the procedure law the liability lasts until the end of the fifth year (čl. 113 st. 1), and whoever is liable is to be sanctioned (čl. 104 st. 1). Under the Zakon o prekršajima prosecution is barred after two years, or three at most where a law sets a longer period for tax misdemeanours. Not prosecuting after the shorter period honours both only by giving up what the procedure law allows. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and narrower; the Zakon o prekršajima is later (41/07) and general. Specialis and posterior point opposite ways, so nothing settles the pair. The clause of the procedure law (čl. 2 st. 2: it applies where other laws are contrary to it) is earlier than the Zakon o prekršajima and is read as not withstanding it, an inference (docs/method/conflicts.md, \"Two laws that each claim priority\"); at full strength it changes nothing (conflict_with_clause). Readings: (1) čl. 22 st. 2 is worded for the legislator, but st. 1 is not: prosecution \"ne može se preduzeti\" for any misdemeanour laid down by a law of BiH. St. 2 is the only exception, and five years is outside it. This is an inference, as for čl. 19 (MH-1810); if st. 2 spoke to later laws only and left older, longer periods standing, nothing would collide (no_conflict_if_older_periods_stand). (2) Whether three years or the period of st. 1 applies when five cannot stand makes no difference: the theorem holds for every period of at most three years (conflict_for_any_period). (3) The Zakon o prekršajima itself counts indirect tax misdemeanours among those it governs (čl. 42 st. 6, čl. 44 st. 2). (4) Čl. 68 of the Zakon o Upravi za indirektno oporezivanje keeps the special laws for the way the procedure is conducted until the entity laws are aligned; limitation is a matter of substantive law and is not reached. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md. Proved once in MH-2200.",
   "found_in": "MH-1809",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3194",
+    "theorem": "BihLaw.Findings.Bih3194.conflict"
+  }
 }

@@ -3,7 +3,7 @@
   "title": "Fine for an indirect tax misdemeanour still unpaid more than five years after it became final: collectable up to ten years if the period was interrupted (Zakon o postupku indirektnog oporezivanja čl. 38, 39, čl. 114 st. 2) vs deleted from the register in every case after five (state Zakon o prekršajima čl. 40 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Who: the Indirect Taxation Authority and a taxpayer with an unpaid fine. Witness: the fine became final seven years ago; in the third year the Authority served an order for enforced collection, which interrupted the period. Under the procedure law the fine is part of the tax debt (čl. 9 tač. c), a new period of five years runs and collection is possible until the tenth year; under the Zakon o prekršajima the fine was deleted after five years, 'u svakom slučaju'. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubts: (1) čl. 40 st. 2 orders the deletion from the register; that the debt itself ends is inferred from čl. 40 (the register keeps the fine as a debt until it is paid) and is not said; if only the entry goes, nothing collides; (2) for a fine imposed by a court, čl. 42 st. 6 sends the collection to the Authority under the law on enforced collection, without naming a time. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
   "found_in": "MH-1809",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3207",
+    "theorem": "BihLaw.Findings.Bih3207.not_genuine"
+  },
+  "rejected_reason": "The two laws govern different acts, proved in Lean (MH-2200): BihLaw.Findings.Bih3207.not_genuine. Čl. 40 st. 2 of the Zakon o prekršajima orders the entry in the register to be deleted after five years; the procedure law lets the Authority collect the debt. Both can be done. Deletion is not said to end the debt, and the law says so where it means it: \"brisat će se iz Registra novčanih kazni i neće biti naplaćena\" (čl. 43 st. 6). It names limitation periods as such (čl. 22, 23) and has none for the execution of fines. For indirect tax misdemeanours čl. 42 st. 6 sends collection to the Authority under the law on enforced collection, without the tie to the register that st. 4 has for the entity tax administrations; čl. 22 st. 1 of that law sends on to the procedure law. The RS misdemeanour law, built the same way, has both a deletion (čl. 229 st. 3) and a limitation of execution (čl. 100). If the deletion did end the debt, the two would collide (conflict_if_debt_ends)."
 }

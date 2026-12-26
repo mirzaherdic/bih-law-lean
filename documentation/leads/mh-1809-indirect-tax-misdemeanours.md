@@ -44,6 +44,9 @@ These laws within themselves, against each other and their bylaws are MH-1813.
 
 Certify batches: MH-2200 (3194, 3195, 3206, 3207), MH-2201 (3196 to 3201), MH-2202 (3202 to 3205).
 
+Outcome of MH-2200: BIH-3194 and 3195 proved once. BIH-3206 rejected (ZPIO čl. 109 st. 2 takes several misdemeanours by one act out of čl. 103 st. 3; read literally, the later ZP prevails). BIH-3207 rejected (the register entry is deleted,
+the debt is not said to end; ZP čl. 43 st. 6 says both where it means both).
+
 ## The leads of MH-1478
 
 | Lead | Result |

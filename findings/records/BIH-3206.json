@@ -3,7 +3,7 @@
   "title": "One act that breaks two rules on indirect taxes: sanctioned under one of them only, the gravest (Zakon o postupku indirektnog oporezivanja čl. 103 st. 3) vs a fine is fixed for each misdemeanour and the single fine must be higher than each (state Zakon o prekršajima čl. 21)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: whoever fines a taxpayer. Witness: with one act the taxpayer issues an invoice that lacks prescribed content and carries a wrong identification number: a breach of the invoicing duty (čl. 122 st. 2 tač. b, fixed fine 1.000 KM) and of the duty on identification numbers (čl. 122 st. 1 tač. b, fixed fine 500 KM). Under čl. 103 st. 3 only the graver rule applies: 1.000 KM. Under čl. 21 the fine must be more than 1.000 KM and at most 1.500 KM. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubts: (1) čl. 103 st. 3 may mean only one breach described in several rules, which is one misdemeanour, while čl. 21 joins several (docs/method/conflicts.md, \"Two fine ranges for one act\"); its words ('isto činjenje', 'prekršaj više od jednog propisa sankcija') go further; (2) čl. 109 st. 2 of the procedure law itself has a fine imposed for each misdemeanour committed by one act; whether the two fit together is left to MH-1813. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
   "found_in": "MH-1809",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3206",
+    "theorem": "BihLaw.Findings.Bih3206.not_genuine"
+  },
+  "rejected_reason": "The two rules never meet, proved in Lean (MH-2200): BihLaw.Findings.Bih3206.not_genuine. Čl. 109 st. 2 of the same procedure law speaks of several misdemeanours committed by one act (\"jednom radnjom ili propustom … više prekršaja\") and lets a fine follow each. That leaves for čl. 103 st. 3 one misdemeanour that several rules on sanctions describe, a case čl. 118 st. 2 expects. Čl. 21 of the Zakon o prekršajima needs several misdemeanours. This is an inference from the words of the act, not a clause; only so do the words \"jednom radnjom\" of čl. 109 st. 2 keep a use. On the literal reading, by which čl. 103 st. 3 covers every act under several rules, the two do collide (collide_literal: 1.000 KM against more than 1.000 KM), but čl. 103 st. 3 is then not the narrower rule, since one misdemeanour described twice is outside čl. 21, and the later Zakon o prekršajima prevails (settled_literal). Only if the earlier clause of čl. 2 st. 2 of the procedure law withstood the later law would the pair stay open (conflict_literal_with_clause). Whether čl. 103 st. 3 and čl. 109 st. 2 contradict each other within the procedure law is BIH-3237."
 }
