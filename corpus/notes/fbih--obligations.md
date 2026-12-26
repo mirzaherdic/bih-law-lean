@@ -53,7 +53,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
 - **Whose 'ovaj Zakon'.** In čl. 16 st. 5 and 6 the day of entry into force is that of 73/05 (the day after its publication on 28. 12. 2005), not of 19/03: the words were inserted by it.
 - **Competent court**: čl. 13 names the municipal court (73/05; before, the cantonal court) for defamation in the media only.
 - **Unlabelled lists** in čl. 4 b), 7 st. 2 and 10 st. 1: one norm each. The third item of čl. 7 st. 1 is printed '(c)' and has no `tač.` form: it is on `čl. 7 st. 1`, `(item c)` in `action`.
-- **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. The rest is searched in MH-2040.
+- **Compared with the cantonal public order laws** (insults, false news, the internet): no candidate, `documentation/leads/mh-2030-defamation-public-order.md`. **With the laws on obligations, civil procedure and courts**: no candidate (MH-2040), `documentation/leads/mh-2040-defamation.md`; ZPP čl. 1 yields to special laws, ZK čl. 15 leaves other laws only what it does not regulate.
 
 ## Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067, MH-2068)
 

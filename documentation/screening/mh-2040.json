@@ -1,0 +1,183 @@
+{
+ "issue": "MH-2040",
+ "kind": "sweep",
+ "title": "FBiH law on protection against defamation (19/03, 73/05) within itself and against the laws on obligations, civil procedure and courts",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine",
+   "fingerprint": "812a5a359934ca13b1242fae8a55fd7dbf72ffdb31b34b75c8dd1263e61082c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)",
+     "ZOO čl. 154, 158, 172, 189, 190, 192, 198–202, 204–208, 360–393 (as in the corpus)",
+     "ZPP čl. 1, 20, 27, 32, 67, 69, 70, 75, 86–88, 135–141, 268, 269, 273, 278, 378–382, 410, 454, 459",
+     "ZS čl. 1–35, 74–81",
+     "Ustav Federacije čl. II.A.2; Ustav BiH čl. II; European Convention čl. 8, 10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "Whole act read within itself and pair by pair against the listed articles; reasons per pair in the leads file. ZK čl. 15 and ZPP čl. 1 leave the ZK its own rules where the laws differ; the ZOO is earlier and general. The public order laws were compared in MH-2030.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZK čl. 6 st. 3–5",
+     "ZK čl. 7 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "The act sorts liability by public interest, status of the injured party and the exceptions of čl. 7, but the outcomes rest on open terms (intent, negligence, reasonable, public interest) no feature can decide. Not searched by a tool; read: st. 4 and 5 are special to st. 3."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZK čl. 1–5, 8–17"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "triage.py lists no group. Media or other defamation has one rule each (čl. 6 st. 2, 13, 14); no second provision of the act sorts the same case."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZK čl. 12 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "Three months and one year run from different days, and the contrary periods stand in another act (ZOO čl. 376); a schedule takes one act. Read by hand: special and later law."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZK čl. 1–11, 13–17",
+     "ZK čl. 12 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "triage.py lists no threshold group; the other periods (30 and 15 days, three months) are time limits set by one provision each, no conditions that sort cases."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "Read: no condition excludes another. Čl. 7 st. 1 a) (opinion) and čl. 16 st. 3 (claims after a discontinued criminal case) each have cases that meet them.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "Read each duty: čl. 14 st. 2 ('postupiti' within 30 days) is met by serving the claim (ZPP čl. 69); čl. 16 st. 6 (15 days) is spent; čl. 8 and 10 ask for what can be done.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "The run reads no definition here (the list of čl. 4 uses dashes), so čl. 4 was read by hand: four terms, each defined once. The one circle (b), a legal person supervised by a public body, has a least meaning and is harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "The act's domain is civil liability for damage to reputation (čl. 1, 5). The court for defamation outside the media, not named in čl. 13, follows from ZS čl. 27 tač. 2 a); procedure, death of a party without a willing heir and burden of proof from the ZPP and ZOO through čl. 15.",
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZK čl. 1–17 (all)",
+     "ZPP čl. 454, 459",
+     "ZS čl. 74–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "Read: čl. 13 before and after 73/05 against ZS čl. 27 and 80 st. 2 (ended December 2005); čl. 16 st. 4 against ZPP čl. 454, and st. 3, 5, 6: transitional rules for cases pending in 2003 and 2005, spent. ZPP is later than the ZK but yields to special laws (čl. 1).",
+    "whole_act": true,
+    "replaces": [
+     "MH-2030"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZK čl. 1–17 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2040-defamation.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole."
+   }
+  ]
+ }
+}
