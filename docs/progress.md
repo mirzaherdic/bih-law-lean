@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1742 · Cross-check of BIH-1919 and BIH-1920 (seal over the signatory's function; wrongly delivered item, ŽZH office-work rulebook against the federal one): both certified
 - 2026-12-26 · MH-2112 · Ingested the archive laws of Tuzlanski kanton (15/00 with 2/02, 13/11, 11/21 applied; 91 articles) and Hercegovačko-neretvanski kanton (7/04, not 6/04; transcribed, 48 articles). Tuzlanski makes its archive a public institution, HNK names no form; BIH-1889 not disturbed. One lint error (LINT-00310). Norms: MH-2134.
 - 2026-12-26 · MH-2114 · Norms of three FBiH decrees: archival work in administration bodies (22/03, 112) and in legal persons (12/03, 109), the archivist's exam (37/20, 136); every paragraph linked; differences of the twins in corpus/notes/fbih--office-work-and-archives.md (split off fbih.md), leads in documentation/leads/mh-2114-archival-decrees.md. Filed MH-2135 (candidate search).
 - 2026-12-25 · MH-2128 · Norms of the state law on the Council of Ministers (200) and the decision on its Appeals Council (27) extracted, every paragraph and list item linked; the High Representative's authentic interpretation 94/07 ingested as an act of its own (34 norms); leads in corpus/notes/state.md
