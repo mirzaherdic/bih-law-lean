@@ -1,0 +1,85 @@
+{
+  "id": "BIH-3400",
+  "title": "Employment in Brčko ends when the worker meets the conditions for a pension: for a woman insured in Republika Srpska at 58 with 35 years of insurance, for a man of the same age and insurance not (Brčko Zakon o radu čl. 110 tač. c with RS Zakon o penzijskom i invalidskom osiguranju čl. 42) vs no different treatment by sex in dismissal (state Zakon o zabrani diskriminacije čl. 2, 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 110 tač. c",
+      "quote": "kad radnik ispuni uslove za sticanje prava na penziju u skladu s propisima o penzijskom i invalidskom osiguranju entiteta Bosne i Hercegovine, ako se poslodavac i radnik drugačije ne dogovore"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+      "article": "čl. 42 st. 2",
+      "quote": "Osiguranik žena koja nema navršenih 65 godina života ima pravo na starosnu penziju kada navrši 58 godina života i 35 godina staža osiguranja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+      "article": "čl. 42 st. 1",
+      "quote": "Osiguranik koji nema navršenih 65 godina života ima pravo na starosnu penziju kada navrši 60 godina života i 40 godina penzijskog staža."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 1",
+      "quote": "ako posebnim zakonom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 2 st. 1",
+      "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 2 st. 2",
+      "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 6 tač. a",
+      "quote": "zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju kao i radne uslove, naknade, napredovanja u službi i otpuštanja s posla"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "article": "čl. 5 tač. d",
+      "quote": "određuju maksimalnu starosnu dob najprimjereniju za prekid radnog odnosa i određuju starosnu dob kao uslov za penzionisanje"
+    }
+  ],
+  "explanation": "Who: an employer in Brčko with two workers insured in Republika Srpska, a woman and a man, both 58 with 35 years of insurance, on the same work; both want to stay and the employer makes no agreement. Čl. 110 tač. c ends the woman's employment by law, because she now meets the conditions of the RS pension law for women; the man's goes on, since he needs 60 years and 40 years of service, or 65. The state law forbids different treatment by sex in 'otpuštanja s posla'. The RS law gives women an earlier right to a pension, which is an advantage; it is the Brčko law that turns it into the end of the job. The same happens to a woman insured in the Federation (its pension law čl. 142, 143: in 2026 women at 59 years and 6 months with 34 years and 6 months of insurance, men at 64 years and 6 months with 39 years and 6 months). The FBiH, Kanton 10 and Zapadnohercegovački kanton labour laws (čl. 94) use one age and one length of insurance for both sexes. Doubts for the certify session: (1) the employment also goes on if employer and worker agree. An employer that offers every such woman an agreement follows both laws; but where it makes none, the end comes from the law, not from an act of the employer. If that way is open, nothing collides; (2) čl. 5 tač. d of the state law excepts a highest age for the end of employment and an age as a condition for a pension, with a legitimate aim and in proportion. It speaks of age and does not say that the age may differ by sex: open; (3) which entity's fund insures a worker in the District follows the pension laws; the witness is insured in the RS; (4) Čl. 1 of the District's law gives way only 'ako posebnim zakonom nije drugačije određeno': whether the general state ban is such a special law is open; if it is, the pair is settled. (5) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the District's official consolidated text (12/25); the state law is the Parliament's unofficial consolidated text. The RS law is the project's consolidation. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+  "found_in": "MH-2187",
+  "found_at": "2026-12-26"
+}

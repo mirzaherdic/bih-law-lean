@@ -1,0 +1,208 @@
+{
+ "issue": "MH-2187",
+ "kind": "sweep",
+ "title": "Find candidates: labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko against the state law on discrimination",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-radu",
+   "fingerprint": "9b49464921c0ce6360b165380d05eb337002c646fb9b9cb769334cead1088493",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-radu",
+   "fingerprint": "e949026ce27259a4171856443a662a9db6dbad4ebda17f0619969950c0277054",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "e80a4f4b73a4c4a0381992b7e3871fd63758abfabbcd48fc25d5d2edb0045718",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-zabrani-diskriminacije",
+   "fingerprint": "dc33bafc22eb2bd2578165a8833e245d455a7f2081b303b2699f386e9aab028f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Women underground and half-time work of fathers in both cantons (twins of BIH-3165 and 3183); in Brčko night work of mothers, the leave of fathers, and employment that ends at pension conditions differing by sex. Grounds, exceptions, periods and burden of proof were compared and dropped, each with its reason in the leads file.",
+    "findings": [
+     "BIH-3394",
+     "BIH-3395",
+     "BIH-3396",
+     "BIH-3397",
+     "BIH-3398",
+     "BIH-3399",
+     "BIH-3400"
+    ],
+    "related": [
+     "BIH-3165",
+     "BIH-3183",
+     "BIH-3168",
+     "BIH-0053"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Bans with open grounds and open justifications; no closed set of cases with different outcomes to list."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Kanton 10 and ŽZH čl. 12 st. 1, 2, 114",
+     "Brčko čl. 11 st. 1, 2, 130, 131",
+     "ZZD čl. 13 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Periods for a request and a suit that run from dates, in acts of different legal orders: a schedule takes one act of one order. Not searched by a tool; read by hand under semantic."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Brčko čl. 110 tač. c, 173",
+     "ZZD čl. 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Fine ranges, and the pension ages Brčko čl. 110 tač. c takes from the entity laws, stand in different legal orders. Not searched by a tool; read by hand under semantic.",
+    "acts": [
+     "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+     "state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Read: the conditions of each provision can hold together."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "Read: each ban and each duty can be met taken alone."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions definitions.py lists in the four laws",
+     "Kanton 10 and ŽZH čl. 8, 9, Brčko čl. 2, 8, 10, ZZD čl. 2–4, read"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "16 definitions, no term defined twice in one legal order. Two circles in Brčko čl. 2: 'kolektivni ugovor' mentions its own changes, 'opći akt' and 'pravilnik o radu' are kind and example; both harmless. Discrimination and harassment are defined in each law for that law.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-radu corpus/canton-zapadnohercegovacki/zakon-o-radu corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine corpus/state/zakon-o-zabrani-diskriminacije"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 and ŽZH čl. 12 st. 2, 13",
+     "Brčko čl. 11",
+     "ZZD čl. 12, 13"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "The job seeker, not named in čl. 12 st. 2 of the cantonal laws, has the action of čl. 13 and the suit of the state law; Brčko čl. 11 st. 2 names the job seeker."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "State law of 2009 with the changes of 2016, labour laws of 2017 to 2025: all in force together; no transitional clause touches the pairs. The transitional ages of the RS pension law ended with 2024."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Kanton 10 and Zapadnohercegovački kanton Zakon o radu čl. 1, 2, 8–13, 20, 38, 41, 53, 57–74, 77, 94, 102, 114 against the state law on discrimination",
+     "Brčko Zakon o radu čl. 1, 7–11, 20, 21, 38, 51, 54, 57, 68, 75–83a, 86–89, 110, 120, 130, 131, 173 against the state law on discrimination",
+     "ZZD čl. 2–6, 11–15, 19, 24 against the three labour laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2187-state-discrimination-law.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

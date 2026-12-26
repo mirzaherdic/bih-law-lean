@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2187 · Labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko searched against the state law on discrimination; 7 candidates (BIH-3394 to 3400): women underground and half-time work of fathers in both cantons, night work of mothers, leave of fathers and employment ending at pension conditions in Brčko
 - 2026-12-26 · MH-2175 · BIH-3152 to 3155 proved once (RS evidence rulebook 86/14 against the state rulebooks 7/14 and the RS procedure law). BIH-3155 restated: the state form of the guarantee, now in the corpus (entry Prilog, 6 norms), has no line for the consent either; the two forms differ in the time limit for the administrative dispute (two months, 30 days).
 - 2026-12-26 · MH-2183 · Cross-check: BIH-2372 certified; BIH-2369, BIH-2373, BIH-2374 proved twice, kept candidates (open readings: the name of the abolished RS council; whether an investigation is prosecution)
 - 2026-12-26 · MH-2182 · Cross-check: BIH-2366, BIH-2367, BIH-2368 certified (second formalizations written blind; judges' mandate ending by law under Zakon o VSTV čl. 88 against tenure for life in the entity constitutions and the Brčko Statute)

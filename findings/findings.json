@@ -177727,5 +177727,519 @@
     "explanation": "Who is affected: hotel keepers and travel agencies with a contract of allotment. Situation: the exchange rate has not changed; the hotel keeper delivers new prices to the agency on 1 March, having announced no change before, and charges them from 15 April for guests not yet on a list and not confirmed. St. 1 forbids the change, because the agency was not informed at least six months in advance; st. 2 says without a condition that new prices may be applied after a month from their delivery. NOT in conflict: a change because of the exchange rate (excepted by st. 1), services for which the list of guests was delivered (st. 3), confirmed reservations (st. 4), and new prices applied more than six months after the notice. Doubts, both strong: (1) st. 2 may serve only the exception of st. 1, a change because of the exchange rate, for which no other period is given; but it says 'nove cene' without a limit. (2) The two paragraphs may name two steps that apply together: the announcement of a change six months ahead and, later, the delivery of the new price list a month before it applies. Then a hotel keeper has to meet both and nothing collides; but st. 2 is worded as a permission, not as a further condition. Not searched by a tool: the period is the conduct itself, not a condition that sorts cases. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
     "found_in": "MH-2094",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3394",
+    "title": "Work underground in a mine in Kanton 10: a woman may not be employed on it (K10 Zakon o radu čl. 59) vs no different treatment by sex in access to employment (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 59",
+        "quote": "Žena ne može biti uposlena na poslovima pod zemljom (u rudnicima), osim u slučaju ako je uposlena na rukovodećem mjestu koje ne zahtijeva fizički rad ili u službama zdravstvene zaštite i socijalne skrbi"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 1",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 11 st. 2",
+        "quote": "Ne smatraju se diskriminacijom odredbe ovoga zakona, kolektivnog ugovora i ugovora o radu koje se odnose na posebnu zaštitu određenih kategorija radnika sukladno zakonu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 5 tač. b",
+        "quote": "kada, u ograničenim okolnostima, zbog prirode konkretnih profesionalnih aktivnosti koje su u pitanju ili konteksta u kojem se izvršavaju, takvo obilježje predstavlja stvarni i određujući uslov u pogledu izbora zvanja"
+      }
+    ],
+    "explanation": "Who: the employer that runs an underground mine in Kanton 10. Witness: a woman and a man, both trained miners and fit for the work, she neither pregnant nor nursing, apply for physical work at the coal face. The canton's Zakon o radu forbids to employ her on it, whatever she wishes, and fines the employer that does (čl. 168 st. 1 item 37); none of the exceptions of čl. 59 (managing posts without physical work, health and social services, training, occasional entry without physical work) covers the job. The state law forbids to shut her out of the job because of her sex and fines a legal person for it (čl. 19 st. 1). Twin of BIH-3165 (FBiH čl. 59) and of BIH-3396 (Zapadnohercegovački kanton): decide them alike. Doubts for the certify session: (1) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter. If the general ban of the state law does so for work underground, the pair is settled: reject. Against this, the state law names neither the work nor the ban, and čl. 59 stands with its fine; čl. 24 st. 1 of the state law speaks only of proceedings under it. Settle this first. (2) Čl. 5 of the state law (objective and reasonable justification; a real and determining requirement in proportion to a legitimate aim) is an open term. That a narrower ban serves the aim shows in the FBiH Zakon o zaštiti na radu čl. 70 st. 1 and the revised European Social Charter čl. 8 st. 5 (women who are pregnant, have just given birth or are nursing), and in the Brčko labour law čl. 77 st. 2 (at her own request). (3) Čl. 11 st. 2 says that the law's own provisions on special protection are no discrimination: that is the canton's view, and it binds the canton's own ban (čl. 8) only. (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the canton's law as published in 10/22; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3395",
+    "title": "Half-time work after maternity leave in Kanton 10: a mother has the right without a condition, a father only while the mother works full time (K10 Zakon o radu čl. 63) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 63 st. 1",
+        "quote": "žena s djetetom najmanje do jedne godine života ima pravo raditi polovinu punog radnog vremena"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 63 st. 2",
+        "quote": "ako žena za to vrijeme radi u punom radnom vremenu"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "article": "čl. 1",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova"
+      }
+    ],
+    "explanation": "Who: an employer in Kanton 10 that decides on the requests of two workers with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 63 gives the mother half-time work (for twins, a third and every further child until the age of three years), with compensation for the other half under a special law (čl. 68 st. 3), and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu', so he is turned down although nothing but sex tells the two apart. The state law forbids that difference in working conditions and binds private employers too (čl. 2 st. 2). Twin of BIH-3183 (FBiH čl. 63), BIH-3168 (state labour law čl. 38) and of BIH-3397 (Zapadnohercegovački kanton): decide them alike. Doubts for the certify session: (1) čl. 63 refuses the father only a contrario. An employer that grants him the same by its own act (čl. 19 st. 2 allows more favourable rights) follows both laws; what then remains is the compensation, which has no basis for him. If that way is open, nothing collides; (2) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter: if the ban of the state law does so, the pair is settled; (3) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term, and tač. a special measures for women that are temporary. The right begins after maternity leave, so recovery from birth does not explain it, and breastfeeding has its own right (čl. 65); (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the canton's law as published in 10/22; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3396",
+    "title": "Work underground in a mine in Zapadnohercegovački kanton: a woman may not be employed on it (ŽZH Zakon o radu čl. 59) vs no different treatment by sex in access to employment (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 59",
+        "quote": "Žena ne može biti uposlena na poslovima pod zemljom (u rudnicima), osim u slučaju ako je uposlena na rukovodećem mjestu koje ne zahtijeva fizički rad ili u službama zdravstvene zaštite i socijalne skrbi"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 1",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom, a koji je na snazi, nije drukčije određeno"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 11 st. 2",
+        "quote": "Ne smatraju se diskriminacijom odredbe ovoga zakona, kolektivnog ugovora i ugovora o radu koje se odnose na posebnu zaštitu određenih kategorija radnika sukladno zakonu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 5 tač. b",
+        "quote": "kada, u ograničenim okolnostima, zbog prirode konkretnih profesionalnih aktivnosti koje su u pitanju ili konteksta u kojem se izvršavaju, takvo obilježje predstavlja stvarni i određujući uslov u pogledu izbora zvanja"
+      }
+    ],
+    "explanation": "Who: the employer that runs an underground mine in Zapadnohercegovački kanton. Witness: a woman and a man, both trained miners and fit for the work, she neither pregnant nor nursing, apply for physical work at the coal face. The canton's Zakon o radu forbids to employ her on it, whatever she wishes, and fines the employer that does (čl. 167 st. 1 item 38); none of the exceptions of čl. 59 (managing posts without physical work, health and social services, training, occasional entry without physical work) covers the job. The state law forbids to shut her out of the job because of her sex and fines a legal person for it (čl. 19 st. 1). Twin of BIH-3165 (FBiH čl. 59) and of BIH-3394 (Kanton 10): decide them alike. Doubts for the certify session: (1) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter. If the general ban of the state law does so for work underground, the pair is settled: reject. Against this, the state law names neither the work nor the ban, and čl. 59 stands with its fine; čl. 24 st. 1 of the state law speaks only of proceedings under it. Settle this first. (2) Čl. 5 of the state law (objective and reasonable justification; a real and determining requirement in proportion to a legitimate aim) is an open term. That a narrower ban serves the aim shows in the FBiH Zakon o zaštiti na radu čl. 70 st. 1 and the revised European Social Charter čl. 8 st. 5 (women who are pregnant, have just given birth or are nursing), and in the Brčko labour law čl. 77 st. 2 (at her own request). (3) Čl. 11 st. 2 says that the law's own provisions on special protection are no discrimination: that is the canton's view, and it binds the canton's own ban (čl. 8) only. (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the project's reading of 11/17 with 23/25; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3397",
+    "title": "Half-time work after maternity leave in Zapadnohercegovački kanton: a mother has the right without a condition, a father only while the mother works full time (ŽZH Zakon o radu čl. 63) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 63 st. 1",
+        "quote": "žena s djetetom najmanje do jedne godine života ima pravo raditi polovinu punog radnog vremena"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 63 st. 2",
+        "quote": "ako žena za to vrijeme radi u punom radnom vremenu"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 11/17, 23/25",
+        "url": "https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf",
+        "article": "čl. 1",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom, a koji je na snazi, nije drukčije određeno"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova"
+      }
+    ],
+    "explanation": "Who: an employer in Zapadnohercegovački kanton that decides on the requests of two workers with a child under one year whose spouses are both unemployed, a mother and a father. Čl. 63 gives the mother half-time work (for twins, a third and every further child until the age of two years), with compensation for the other half under a special law (čl. 68 st. 3), and gives it to the father only 'ako žena za to vrijeme radi u punom radnom vremenu', so he is turned down although nothing but sex tells the two apart. The state law forbids that difference in working conditions and binds private employers too (čl. 2 st. 2). Twin of BIH-3183 (FBiH čl. 63), BIH-3168 (state labour law čl. 38) and of BIH-3395 (Kanton 10): decide them alike. Doubts for the certify session: (1) čl. 63 refuses the father only a contrario. An employer that grants him the same by its own act (čl. 19 st. 2 allows more favourable rights) follows both laws; what then remains is the compensation, which has no basis for him. If that way is open, nothing collides; (2) čl. 1 of the canton's law gives way where another law 'drukčije' determines a matter: if the ban of the state law does so, the pair is settled; (3) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term, and tač. a special measures for women that are temporary. The right begins after maternity leave, so recovery from birth does not explain it, and breastfeeding has its own right (čl. 65); (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the project's reading of 11/17 with 23/25; the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3398",
+    "title": "Night work in Brčko: the mother of a child under three may not do it even if she wants to, a father may (Brčko Zakon o radu čl. 57 st. 1) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 57 st. 1",
+        "quote": "Zabranjen je noćni rad … majci s djetetom do tri godine života djeteta"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 1",
+        "quote": "ako posebnim zakonom nije drugačije određeno"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 7 st. 3 tač. b",
+        "quote": "pružanje posebne zaštite određenim kategorijama radnika u skladu s ovim zakonom, općim aktom i ugovorom o radu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova"
+      }
+    ],
+    "explanation": "Who: an employer in Brčko that works in shifts. Witness: a mother and a father, each with a child of two and a half years and a spouse at home at night, she neither pregnant nor nursing, both ask for the night shift, which is paid more (čl. 55 st. 8, 91 st. 1). Čl. 57 forbids the employer to give it to her, with a fine (čl. 173 st. 1 tač. ss), and leaves the father free. The state law forbids to treat her worse in working conditions because of her sex. Čl. 57 has no way out by consent: st. 2 excepts minors only, while the ban on overtime for the same mothers falls away with their written consent (čl. 51 st. 3), and so does the one on redistributed hours (čl. 54 st. 4). Not a twin of the bans dropped in MH-1789 (FBiH čl. 41 st. 5, and here Kanton 10 and Zapadnohercegovački kanton čl. 41 st. 5): those end when the child is two and cover adoptive parents and carers too, and those laws read their nouns for both sexes (čl. 2); the Brčko law names the mother alone, until three, and has no such clause. Doubts for the certify session: (1) čl. 5 of the state law excepts a statutory measure with an objective and reasonable justification, an open term; care of a small child is a legitimate aim, but it does not explain why only mothers are kept from the work. The revised European Social Charter čl. 8 st. 4 asks for rules on night work only for women who are pregnant, have recently given birth or are nursing; (2) čl. 7 st. 3 tač. b says that special protection under the law is no discrimination 'u smislu stava 1 ovog člana': the District law's own ban only; (3) Čl. 1 of the District's law gives way only 'ako posebnim zakonom nije drugačije određeno': whether the general state ban is such a special law is open; if it is, the pair is settled. (4) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the District's official consolidated text (12/25); the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3399",
+    "title": "Leave for the care of a newborn after the 42nd day in Brčko: an employed mother has it whether or not the father works, an employed father by agreement only if both parents are employed (Brčko Zakon o radu čl. 79 st. 1 and 4) vs no different treatment by sex in working conditions (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 79 st. 1",
+        "quote": "Za vrijeme trudnoće, porođaja i njege djeteta žena ima pravo na porodiljsko odsustvo u trajanju od jedne godine neprekidno"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 79 st. 4",
+        "quote": "Ukoliko su oba roditelja u radnom odnosu, mogu se sporazumjeti da odsustvo iz stava 1 ovog člana, nakon isteka četrdeset dva (42) dana od dana rođenja djeteta, umjesto majke nastavi koristiti zaposleni otac"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 82 st. 3 tač. a",
+        "quote": "na druga lica koja, u skladu s ovim zakonom, imaju pravo na naknadu plate za vrijeme odsustvovanja s posla zbog njege i staranja o djetetu"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 1",
+        "quote": "ako posebnim zakonom nije drugačije određeno"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova"
+      }
+    ],
+    "explanation": "Who: the employer, and the body of the District that pays the compensation (čl. 82 st. 1). Witness: two employed parents of a child of three months, a mother whose husband has no job and a father whose wife has no job; each asks for leave to care for the child, and each couple agrees. The mother has it for a year without a condition; the father is turned down, because čl. 79 st. 4 lets the parents agree on his leave only 'ukoliko su oba roditelja u radnom odnosu'. The compensation follows the right 'u skladu s ovim zakonom' (čl. 82 st. 3), so he has neither. The state law forbids that difference in working conditions and binds public bodies and private employers (čl. 2 st. 2). The witness is past the 42 days that belong to the birth: st. 4 itself treats the time after them as care that either parent can give. The FBiH, Kanton 10 and Zapadnohercegovački kanton laws (čl. 62 st. 4) ask for the parents' agreement only, so nothing like this arises there. Same shape as BIH-3183 and BIH-3168. Doubts for the certify session: (1) čl. 79 st. 5 tač. c gives the father the leave 'ako iz drugih opravdanih razloga ne može koristiti porođajno odsustvo'. If a mother without a job 'cannot use' it for that reason, he has the right and nothing collides; but then the condition of st. 4 would say nothing. Settle this first; (2) the refusal is a contrario: an employer may give more by its own act (čl. 19 st. 1), but not the compensation from the District's budget; (3) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term: that a parent without a job can care for the child could be one, but the law makes no such condition where the mother claims the leave and the father has no job; (4) Čl. 1 of the District's law gives way only 'ako posebnim zakonom nije drugačije određeno': whether the general state ban is such a special law is open; if it is, the pair is settled. (5) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the District's official consolidated text (12/25); the state law is the Parliament's unofficial consolidated text. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3400",
+    "title": "Employment in Brčko ends when the worker meets the conditions for a pension: for a woman insured in Republika Srpska at 58 with 35 years of insurance, for a man of the same age and insurance not (Brčko Zakon o radu čl. 110 tač. c with RS Zakon o penzijskom i invalidskom osiguranju čl. 42) vs no different treatment by sex in dismissal (state Zakon o zabrani diskriminacije čl. 2, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 110 tač. c",
+        "quote": "kad radnik ispuni uslove za sticanje prava na penziju u skladu s propisima o penzijskom i invalidskom osiguranju entiteta Bosne i Hercegovine, ako se poslodavac i radnik drugačije ne dogovore"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+        "article": "čl. 42 st. 2",
+        "quote": "Osiguranik žena koja nema navršenih 65 godina života ima pravo na starosnu penziju kada navrši 58 godina života i 35 godina staža osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+        "article": "čl. 42 st. 1",
+        "quote": "Osiguranik koji nema navršenih 65 godina života ima pravo na starosnu penziju kada navrši 60 godina života i 40 godina penzijskog staža."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "article": "čl. 1",
+        "quote": "ako posebnim zakonom nije drugačije određeno"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 1",
+        "quote": "Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama prema bilo kojem licu ili grupi lica … spola"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 2 st. 2",
+        "quote": "Zabrana diskriminacije primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica, i u javnom i u privatnom sektoru, u svim oblastima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 6 tač. a",
+        "quote": "zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju kao i radne uslove, naknade, napredovanja u službi i otpuštanja s posla"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 5 tač. d",
+        "quote": "određuju maksimalnu starosnu dob najprimjereniju za prekid radnog odnosa i određuju starosnu dob kao uslov za penzionisanje"
+      }
+    ],
+    "explanation": "Who: an employer in Brčko with two workers insured in Republika Srpska, a woman and a man, both 58 with 35 years of insurance, on the same work; both want to stay and the employer makes no agreement. Čl. 110 tač. c ends the woman's employment by law, because she now meets the conditions of the RS pension law for women; the man's goes on, since he needs 60 years and 40 years of service, or 65. The state law forbids different treatment by sex in 'otpuštanja s posla'. The RS law gives women an earlier right to a pension, which is an advantage; it is the Brčko law that turns it into the end of the job. The same happens to a woman insured in the Federation (its pension law čl. 142, 143: in 2026 women at 59 years and 6 months with 34 years and 6 months of insurance, men at 64 years and 6 months with 39 years and 6 months). The FBiH, Kanton 10 and Zapadnohercegovački kanton labour laws (čl. 94) use one age and one length of insurance for both sexes. Doubts for the certify session: (1) the employment also goes on if employer and worker agree. An employer that offers every such woman an agreement follows both laws; but where it makes none, the end comes from the law, not from an act of the employer. If that way is open, nothing collides; (2) čl. 5 tač. d of the state law excepts a highest age for the end of employment and an age as a condition for a pension, with a legitimate aim and in proportion. It speaks of age and does not say that the age may differ by sex: open; (3) which entity's fund insures a worker in the District follows the pension laws; the witness is insured in the RS; (4) Čl. 1 of the District's law gives way only 'ako posebnim zakonom nije drugačije određeno': whether the general state ban is such a special law is open; if it is, the pair is settled. (5) The closer state law on gender equality (32/10, in the corpus since MH-2331) forbids different treatment by sex in employment too (čl. 12 st. 2, čl. 13), with a justification of its own (čl. 2 st. 5); it was read but not searched here. Text: the District's official consolidated text (12/25); the state law is the Parliament's unofficial consolidated text. The RS law is the project's consolidation. Found in MH-2187 (documentation/leads/mh-2187-state-discrimination-law.md).",
+    "found_in": "MH-2187",
+    "found_at": "2026-12-26"
   }
 ]
