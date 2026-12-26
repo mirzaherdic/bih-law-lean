@@ -31,10 +31,10 @@ twice, the conditions cross, and one band allows what the other forbids. Otherwi
 
 ## Outcome of the certify sessions
 
-- **BIH-2251** proved (MH-1621), if the court finds the violation grave: both paragraphs use the same words. The damage alone is graded and settled.
-- **BIH-2252** proved (MH-1621). Two readings of 'i' in st. 4 would each reconcile the paragraphs, in opposite ways; the text chooses neither. The doubt stays in the finding.
-- **BIH-2258** proved (MH-1621). Even judged by side, a go-between who works for both sides is in both articles.
-- **BIH-2260** proved (MH-1621). Čl. 382b st. 5 is not narrower than čl. 383, not even than its st. 1. Open: whether a bribe is a benefit obtained by the abuse.
+- **BIH-2251** proved (MH-1621), if the court finds the violation grave: both paragraphs use the same words. The damage alone is graded and settled. Certified (MH-1968).
+- **BIH-2252** proved (MH-1621). Two readings of 'i' in st. 4 would each reconcile the paragraphs, in opposite ways; the text chooses neither. The doubt stays in the finding. Cross-checked (MH-1968): both modules prove the collision, it stays a candidate for that open reading.
+- **BIH-2258** proved (MH-1621). Even judged by side, a go-between who works for both sides is in both articles. Certified (MH-1968).
+- **BIH-2260** proved (MH-1621). Čl. 382b st. 5 is not narrower than čl. 383, not even than its st. 1. Certified (MH-1968); where the payer also gains over 50,000 KM it does not matter whether a bribe is a benefit obtained by the abuse.
 - **BIH-2261** rejected (MH-1621). Čl. 392 lies within čl. 383 st. 1, and st. 2 and 3 only grade that offence, so čl. 392 displaces the article at every amount.
 - **BIH-2254** proved (MH-1622): one offence described twice, crossing conditions.
 - **BIH-2253, 2255** rejected (MH-1622), as BIH-2261. Against a judge čl. 358 st. 3 lies within čl. 359a st. 1, and čl. 396 within čl. 393 st. 3; čl. 359a st. 2 and čl. 393 st. 4 only grade those offences.

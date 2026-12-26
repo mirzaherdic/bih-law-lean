@@ -133,6 +133,20 @@ def abuse3IfBribeIsPrice : Norm Case Nat :=
 theorem outside_383_if_bribe_is_price : ¬ abuse3IfBribeIsPrice.applies witness :=
   fun h => absurd h.1.2 (by decide)
 
+/-- The witness when the licence also brings the company that paid for it 60 000 KM of unlawful gain ('pribavi sebi ili drugom', čl. 383 st. 1). -/
+def payerGains : Case := { witness with otherGain := 60000 }
+
+/-- So the finding does not rest on a bribe being a benefit obtained by the abuse (added in the cross-check, MH-1968): with a gain of the payer the bands collide also when
+the bribe is only the price. Such a gain could be a harm that čl. 382b leaves out, which `witness` avoids. -/
+theorem conflict_if_bribe_is_price : GenuineConflict abuse3IfBribeIsPrice boughtBreach :=
+  ⟨payerGains,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨⟨rfl, rfl, Or.inl (by decide)⟩, by decide⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+      144, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := nobodyPays) ⟨⟨rfl, rfl, Or.inl (by decide)⟩, by decide⟩ (fun h => Bool.noConfusion h.2.2))
+      (not_moreSpecific_of (t := witness) ⟨rfl, rfl, rfl⟩ (fun h => absurd h.2 (by decide)))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
+
 /-! ## Were they two offences
 
 Čl. 54 st. 1: 'Ako je počinitelj jednom radnjom ili s više radnji počinio više krivičnih djela za koja mu se istovremeno sudi, sud će najprije
