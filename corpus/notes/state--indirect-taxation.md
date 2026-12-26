@@ -62,17 +62,7 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
   with a numbered one inside: point 5) is `čl. 207 tač. 5`; so are points 1) and 2) of čl. 259 st. 1 tač. d (`čl. 259 st. 1 tač. 1`). The free zones law čl. 182 points to is not in `corpus/`.
 - **Terms and references that do not fit in čl. 182–279**, kept as printed: čl. 247 st. 2 tač. b cites 'alineja 2)' of čl. 259 st. 1 tač. d, which has numbered points; čl. 227 st. 4 tač. b says 'iako je znalo ili je moglo znati'
   ('although') where čl. 226, 229 and 234 make knowledge a condition, and is read as one; čl. 230 st. 1 excepts čl. 226 and 228 but not 227 or 229.
-- **Leads of čl. 182–279, not searched**:
-  - čl. 246 st. 4 (the debtor is not notified after three years; ten under st. 5) and čl. 260 (collection time-barred after ten years) with the Zakon o postupku indirektnog oporezivanja čl. 36 (five years) and 39 (ten);
-  - čl. 262 st. 4 (three years to ask for repayment) with čl. 36 tač. c of that law (five years);
-  - čl. 257 st. 2 tač. c (interest may be waived when the debt is paid within five days) and čl. 267 (interest on repayment) with the interest rules of that law;
-  - čl. 219 st. 3 and 220 st. 2 (the authority may refuse a form of security) with čl. 221 st. 3 (it must);
-  - čl. 244 st. 2: the time limits 'of st. 1' do not apply in unforeseen circumstances, though st. 1 lists special circumstances as a ground for the 14 days.
-- **Leads, not searched** (seen at ingest, when the act was not read in full):
-  - subsidiary law: čl. 9 st. 1 applies the administrative procedure law; the Zakon o postupku indirektnog oporezivanja čl. 1 st. 2 applies itself subsidiarily to customs duties, and cites the earlier customs law (57/04, 12/05);
-  - čl. 11 (an appeal does not stay execution) and čl. 9 st. 5 (the authority may extend its own time limit) with the state administrative procedure law;
-  - čl. 4 tač. a ('lice' in three points) with 28/22 čl. 2 tač. g (five points);
-  - čl. 4 tač. d and čl. 276 st. 2 cite čl. 32 st. 3 for a regulation that st. 2 provides for.
+- **Searched** in MH-2237, within itself and against 28/22, the administrative procedure law and the indirect tax laws (not against the decisions 13/19 and 24/18): `documentation/leads/mh-2237-customs-policy-law.md`.
 
 ## Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235)
 

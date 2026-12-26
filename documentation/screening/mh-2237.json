@@ -1,0 +1,274 @@
+{
+ "issue": "MH-2237",
+ "kind": "sweep",
+ "title": "State customs policy law (58/15) within itself and against the customs misdemeanours, administrative procedure and indirect tax laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini",
+   "fingerprint": "ce4a0f1cf907a0b0a4d74f310b44e04d5fe90dedda1d1589b499eb2e4f879490",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+   "fingerprint": "6fa3bf332f133394bc298a0a8bd88848d3d313c875cdbd02ef979dd1c0d212e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine",
+   "fingerprint": "497e0f5ed3c0b31e8ca1cd93b9023e11ffcac250be9a4f409ef6a5f000a06c70",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+   "fingerprint": "cfa5ed79a8e6011c73e584c5ab9e30d3bb37aa66376a9de2248b09cfd34a9777",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "b97e9ee6544fb200053e5e0739edbfeb75d32493e3e88256f72a473fca12ce76",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini",
+   "fingerprint": "52f3d7ab6e1be1e4dfdf1abcc658cfa844dc84a1b1e9b32082f1361cd91e5914",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravi-za-indirektno-oporezivanje",
+   "fingerprint": "bddca221474a46be3b898fb7d0319401ac8b1c9955ef69b4e431a7c22b634ded",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0ede23b57d039b3bb3cd7e6f8838a061adb7f61aaf90148bc098bd076bb44fc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "057925db565a5b29e1d6a858c18ae5b4b7a0ed88c0d0da3b19ad033149040a0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "58/15 čl. 1–279",
+     "28/22, ZPIO and the enforced collection law, all articles",
+     "ZUP čl. 2, 3, 15–18, 60, 90, 127, 208–238, 250–257",
+     "VAT law čl. 12, 13, 17, 18, 21, 26, 30",
+     "excise law čl. 23, 30",
+     "UIO law čl. 7, 21, 22, 29",
+     "system law čl. 1"
+    ],
+    "note": "58/15 read whole within itself and against the listed provisions of the other laws. Every dropped pair, with what settles it, is in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini",
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini",
+     "state/zakon-o-upravi-za-indirektno-oporezivanje",
+     "state/zakon-o-upravnom-postupku",
+     "state/zakon-o-porezu-na-dodatu-vrijednost"
+    ],
+    "findings": [
+     "BIH-3420",
+     "BIH-3421",
+     "BIH-3422"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "58/15 čl. 69, 128 st. 2, 129 st. 1, 157 st. 2, 169 st. 2, 190 st. 2, 196 st. 3, 242 st. 4"
+    ],
+    "note": "The category-shaped provisions the triage names, read: lists of alternatives or grounds, none giving two outcomes to one category.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "58/15 čl. 21, 60, 158, 175, 207, 209, 213, 243–247, 251, 252, 262, 264, 265, 275"
+    ],
+    "note": "scripts/bulk/triage.py finds seven groups, none eligible: each threshold stands once for its own subject, so no two rules sort one measure. Read by hand too.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "58/15 čl. 161, 252"
+    ],
+    "note": "Computed values (3% a month up to the full duty; a period shortened by the days used): no tool takes them. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/15 čl. 1–279"
+    ],
+    "note": "Every condition read. Čl. 196 st. 3 and 236 st. 2 looked empty and are not (leads file).",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/15 čl. 1–279"
+    ],
+    "note": "Every duty read with what starts it; none asks for an act its addressee cannot do.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/15 čl. 1–279"
+    ],
+    "note": "The tool lists 45 definitions, three circles and one term defined twice. Circles: 'međunarodni sporazum', 'carinski dug' and 'carinski nadzor' each repeat their own word inside a definition that has other content, harmless. The pair is čl. 3's heading and its st. 2, one definition. 'Lice' in 28/22 čl. 2 tač. g is another act's definition, not compared.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/15 čl. 1–279"
+    ],
+    "note": "The domains the act names (customs-approved treatments čl. 4 tač. z, procedures čl. 4 tač. aa, ways the debt arises and ends) read against the chapters: each has its rules. Matters left to the implementing decision are not gaps.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/15 čl. 273–279"
+    ],
+    "note": "One version. The staged days of application (čl. 279) leave no two rules of this act for one day. Čl. 207 applied from 25. 4. 2018 beside the earlier customs law 57/04, which is not in corpus/, so that overlap was not searched.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "58/15 čl. 1–279"
+    ],
+    "note": "No shares of one whole, numbers of members or other quantities that several duties must meet together.",
+    "evidence": [
+     "documentation/leads/mh-2237-customs-policy-law.md"
+    ],
+    "acts": [
+     "state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini"
+    ]
+   }
+  ]
+ }
+}

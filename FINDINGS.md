@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1142** (cross-checked: **1142**) · Candidates: **1308** · Rejected: **688**
+Certified: **1142** (cross-checked: **1142**) · Candidates: **1311** · Rejected: **688**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -33817,6 +33817,17 @@ Rests on a human determination: 'takvo obilježje predstavlja stvarni i određuj
 - **Federation of BiH**, Zakon o penzijskom i invalidskom osiguranju, čl. 48 st. 1 (Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm)
   > Invalidnost kod osiguranika u obaveznom osiguranju postoji kada se utvrdi da je, zbog trajnih promjena u zdravstvenom stanju koje se ne mogu otkloniti liječenjem ili medicinskom rehabilitacijom, nastala promijenjena radna sposobnost
 
+### BIH-3420 · Declarant asks to amend a customs declaration after the goods are released: the customs authority must refuse (Zakon o carinskoj politici BiH čl. 77 st. 2 tač. c) vs it may amend at the declarant's request (čl. 92 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the customs authority. Witness: a declarant whose goods were released yesterday finds a wrong weight in the accepted declaration and asks the authority to correct it. Čl. 77 st. 2 tač. c: the authority will not approve an amendment asked for after it released the goods to the declarant. Čl. 92 st. 1: after the release it may amend the declaration, also at the declarant's request. Both name the same request (the declarant's, to amend or add to the declaration) at the same time (after release), so neither is narrower and lex specialis does not decide; both stand in one act, so lex posterior does not; no clause orders them ('ne dovodeći u pitanje', 'osim'). Amending of its own motion is allowed by čl. 92 alone and is not in the collision. Doubt: the two may be read as two different powers, čl. 77 the declarant's amendment approved by the authority before release, čl. 92 (title 'Naknadna provjera carinske deklaracije') a correction the authority itself makes in a later check; then čl. 77 st. 2 tač. c only closes the first way. The text of čl. 92 st. 1 does not tie the amendment at request to a check already begun. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).
+
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 77 st. 2 tač. c (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Carinski organ neće odobriti izmjenu ili dopunu carinske deklaracije ako je zahtjev za izmjenu, odnosno dopunu podnesen nakon što carinski organ: … pusti robu deklarantu.
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 92 st. 1 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Carinski organ može, po službenoj dužnosti ili na zahtjev deklaranta, izmijeniti ili dopuniti carinsku deklaraciju nakon što je roba puštena deklarantu.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -39929,6 +39940,32 @@ Who is affected: travellers and travel organisers. Situation: a traveller gives 
   > Ako putnik odustane od ugovora nakon početka putovanja, a razlog za to nisu okolnosti iz prethodnog stava ovog člana, organizator ima pravo na puni iznos ugovorene cene putovanja.
 - **Federation of BiH**, Zakon o obligacionim odnosima, čl. 877 st. 4 (Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11) [source](http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf)
   > Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator.
+
+### BIH-3421 · Security for a customs debt that does not ensure payment: the customs authority may refuse it (Zakon o carinskoj politici BiH čl. 219 st. 3) vs it must refuse it (čl. 221 st. 3)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the customs authority. Witness: a debtor offers another form of security allowed by the implementing decision (čl. 221 st. 1), and the authority finds that it neither ensures safe collection in time nor payment in the same way as a deposit or a guarantee. Čl. 219 st. 3: it may refuse the proposed form, so it may also accept it. Čl. 221 st. 3: it will refuse it. The conditions are worded differently but both hold in the witness; neither includes the other, and one act gives no lex posterior. Čl. 220 st. 2 repeats 'može odbiti' for a form that does not let the procedure work properly. Doubt: čl. 221 is titled 'Drugi oblici osiguranja' and may be the special rule for forms other than those of čl. 217, leaving čl. 219 (titled 'Jemac') for guarantors; then it prevails for the witness. Also 'može odbiti' may only give a power, which the duty of čl. 221 then binds, and not leave to accept. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).
+
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 219 st. 3 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Carinski organ može odbiti jemca ili predloženi oblik osiguranja ako ocijeni da ne osigurava sigurnu naplatu carinskog duga u propisanom roku.
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 221 st. 3 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Carinski organ odbit će osiguranje koje predloži dužnik ako ocijeni da se takvim oblikom ne osigurava plaćanje carinskog duga na isti način.
+
+### BIH-3422 · Cost of destroying goods ceded to the state whose importer cannot be reached: no cost may fall on the state (Zakon o carinskoj politici BiH čl. 201 st. 5) vs the customs authority bears it (čl. 270 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the customs authority, a body of the state. Witness: an importer cedes foreign food to the state (čl. 200 tač. c); it then proves unfit for health reasons and must be destroyed (čl. 270 st. 1), and the importer has been wound up and cannot be reached. Čl. 201 st. 5: destroying or ceding goods may cause no cost to the state. Čl. 270 st. 2: the customs authority bears the cost of the destruction. Goods seized or confiscated are not in the collision, since čl. 201 speaks of goods the holder destroys or cedes. Doubt: čl. 270 st. 2 can be read as the special rule for goods that are already the state's and whose owner is missing, with čl. 201 st. 5 only about the acts of destroying and ceding done by the holder as a customs-approved treatment; čl. 201 st. 5 may also mean only that the holder is charged first. The text states no exception in either article, and the later cost does follow from ceding the goods. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).
+
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 201 st. 5 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Uništenjem ili ustupanjem robe ne mogu nastati troškovi na teret države.
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 269 st. 1 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Strana roba koju carinski organ zaplijeni ili je ustupljena u korist države, u skladu s odredbama ovog zakona, kao i roba oduzeta u prekršajnom postupku, a koju sud ustupi carinskom organu na raspolaganje, izložit će se prodaji.
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 270 st. 1 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Roba iz člana 269. ovog zakona koja se ne može prodati, odnosno upotrijebiti iz zdravstvenih, veterinarskih, fitosanitarnih, sigurnosnih ili drugih razloga propisanih posebnim propisima, uništava se pod carinskim nadzorom.
+- **BiH (state)**, Zakon o carinskoj politici u Bosni i Hercegovini, čl. 270 st. 2 (Službeni glasnik BiH 58/15) [source](https://www.sluzbenilist.ba/page/akt/tXsn4zVFCEA=)
+  > Troškove uništenja snosi vlasnik ili uvoznik robe, a ako su oni nepoznati ili nedostupni, troškove uništenja snosi carinski organ.
 
 ## Rejected candidates
 
