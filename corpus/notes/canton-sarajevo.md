@@ -163,3 +163,15 @@ Act: `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sa
 - **Readings noted in the norms**: čl. 12 st. (1) 'i organa starateljstva i civilnim registrom' (which bodies, and the case of the last word); čl. 18 'održavanju manifestacija' (a task of its own, or an object of 'aktivnosti
   na'); čl. 24 h) (representing whom is not said); čl. 24 d) 'hortikultumog'.
 - **A ministry and the body within it** have the same field in čl. 13 (forestry; tourism): the law does not say how the tasks divide. Čl. 13 st. (2) does not say what kind of body the Direkcija za turizam is; čl. 10 st. (2) does for the roads.
+
+## Zakon o arhivskoj djelatnosti (MH-2115)
+
+Act: `canton-sarajevo/zakon-o-arhivskoj-djelatnosti` (50/16, as published; 275 norms)
+
+- **Addressees** follow the FBiH law 45/02 (`corpus/notes/fbih.md`, MH-2105), with `Historical Archive Sarajevo (Historijski arhiv Sarajevo; Arhiv)` where the text prints 'Arhiv' for the canton's own archive, `competent archive (nadležni arhiv)` and
+  `archives (arhivi)` where it prints those words. The law does not say whether 'nadležni arhiv' is always the canton's Arhiv: local, specialised and private archives exist too (čl. 39).
+- **Value keys** of čl. 27: `period_years_min` (the material opens after that time) and `period_years_from_birth_min`; `period_years_max` in čl. 54 is the longest time a privatised enterprise may keep the material.
+- **Fines** (čl. 50 to 52): one norm per item with the range of st. 1; st. 2 and 3 are one norm each on 'an offence of st. 1'.
+- **References that do not fit**, each in the norm's `conditions`: čl. 27 st. 6 cites st. 1, which sets no period; čl. 41 st. 2 cites čl. 44 for the parent tasks of čl. 45; čl. 50 st. 1 g) cites čl. 15 st. 2 g) for duties of čl. 20 st. 1 d).
+- **30 days in čl. 19 st. 2**: the period of the consent or of the destruction and sale; the text allows both.
+- Leads for the candidate search: `documentation/leads/mh-2115-archive-laws-ks-sbk.md`.

@@ -237,6 +237,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Public order law (MH-1672) | `notes/canton-sarajevo.md` |
 | Constitution and law on the Government (MH-2054) | `notes/canton-sarajevo.md` |
 | Law on the ministries and other administrative bodies (MH-2042) | `notes/canton-sarajevo.md` |
+| Zakon o arhivskoj djelatnosti (MH-2115) | `notes/canton-sarajevo.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |
 | Zakon o unutarnjim poslovima (MH-773) | `notes/canton-srednjobosanski.md` |
@@ -248,6 +249,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o nabavci, držanju i nošenju oružja i municije (MH-1676) | `notes/canton-srednjobosanski.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1726) | `notes/canton-srednjobosanski.md` |
 | Ustav Srednjobosanskog kantona (MH-2074) | `notes/canton-srednjobosanski.md` |
+| Zakon o arhivskoj građi (MH-2115) | `notes/canton-srednjobosanski.md` |
 | Preschool, adult education and recognition laws (MH-767) | `notes/canton-srednjobosanski--education.md` |
 | Zakon o osnovnoj školi (MH-765) | `notes/canton-srednjobosanski--education.md` |
 | Zakon o srednjoj školi (MH-766) | `notes/canton-srednjobosanski--education.md` |

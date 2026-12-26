@@ -239,3 +239,13 @@ Act: `canton-srednjobosanski/ustav-srednjobosanskog-kantona`
   - čl. 57 bars the prosecution of ministers with no approval that could lift it; čl. 36 (deputies) follows FBiH čl. V.7 st. 8.
   - čl. 51 st. 1 (two thirds to confirm the Government) agrees with FBiH čl. V.8 st. 4 or departs from st. 3 by the last census, whose figures are not in the corpus; čl. 52 st. 6 meets silence in FBiH čl. V.8a.
   - čl. 67 and 88 repeat FBiH čl. V.11 and VI.7: their pairs with the state law are recorded on the federal text (BIH-2364, 2366, 2370).
+
+## Zakon o arhivskoj građi (MH-2115)
+
+Act: `canton-srednjobosanski/zakon-o-arhivskoj-gradji` (10/01, as published; amendments not searched; 132 norms)
+
+- The text runs close to the later FBiH law 45/02; addressees and actions use the same words (`corpus/notes/fbih.md`, MH-2105), with `holder (imalac)` alone, as this law has no 'stvaralac', and `Cantonal Archive (Kantonalni arhiv)`.
+- Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
+- **Čl. 9** is extracted as printed: private material is its maker's property if made 'u obavljanju javnih ovlaštenja'; the sense asks for the opposite (`meta.json`). A search must not build on it without that doubt.
+- **Čl. 42 t. 3** cites 'član 12 tačka 2'; the duty is in čl. 10 t. 2. The norm's `refs` keep čl. 12.
+- Leads for the candidate search: `documentation/leads/mh-2115-archive-laws-ks-sbk.md`.
