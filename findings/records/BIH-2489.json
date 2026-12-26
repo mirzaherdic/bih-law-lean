@@ -3,7 +3,7 @@
   "title": "Severance pay of an employee of an institution of BiH whose employment ends in the revision, with exactly five years of insurance service: coefficient 1,33 'do 5 godina' vs 2,00 'od 5 do 10 godina' (state Zakon o državnoj službi čl. 65 st. 2 tač. a, b); the same at exactly ten years (2,00 vs 2,66)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1525. The same table as BIH-1308 (certified, ŽZH). Addressee: the body that appoints, which decides on the severance pay with the end of the employment (čl. 66 st. 1). Search: schedule state-zds-65, collisions at 5 and at 10 years, no gap. Witness: an employee with exactly five completed years of insurance service whose employment ends within the meaning of čl. 64: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Dates: the consolidation's text; the table is not among the provisions later amended. Doubts: (1) 'do 5' may be read as below five where the next row begins with the same number; against it, 'preko 20 godina' leaves exactly 20 years a row only if 'do 20' includes 20; (2) the provision is transitional (the employees of 2002) and probably spent, which decides whether it still governs a case. The text is an unofficial consolidation to 93/17 with 18/24 applied by the project.",
   "found_in": "MH-1525",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Proved in Lean (MH-1858): BihLaw.Findings.Bih2489.not_genuine_since. The table is in force but can no longer meet a case at five or ten years. Čl. 65 pays only a worker whose employment ends 'u smislu člana 64.', and čl. 64 st. 1 covers the workers the law found in the institutions when it came into force (2 August 2002; čl. 65 st. 1 also fixes the salary of the month before). The table counts the whole insurance service ('ukupan radni staž osiguranja'), so a worker employed since then has at least as much service as has passed: whoever left from 2 September 2007 on had over five years (not_genuine_five_since), from 2 September 2012 on over ten (not_genuine_since), and a case left today falls under row d alone. The proof supposes insurance through the whole employment; a collision for an employment that ended since 23 March 2024 would need more than eleven years without it, as in unpaid leave (collision_needs_gap). In the first years the collision was genuine, 'do' read with its end included (genuine_before, genuine_before_at_ten); only disputes left from then, if any, could still raise it. Whether the revision was completed was not found out; it does not matter for the result. Handled as BIH-0711.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2489",
+    "theorem": "BihLaw.Findings.Bih2489.not_genuine_since"
+  }
 }
