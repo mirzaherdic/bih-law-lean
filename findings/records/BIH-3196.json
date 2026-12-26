@@ -3,7 +3,7 @@
   "title": "Fine for a legal person that obstructs the Indirect Taxation Authority: 2 % of the previous year's turnover, up to 500.000 KM (Zakon o postupku indirektnog oporezivanja čl. 121 st. 4) vs at most 200.000 KM for a legal person (state Zakon o prekršajima čl. 19 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
     }
   ],
-  "explanation": "Who: whoever fines a company for resisting or obstructing the Authority. Witness: the company's turnover in the previous year was 15.000.000 KM; the fine is 300.000 KM, fixed by the formula. No fine of a legal person may be prescribed above 200.000 KM. The two agree up to a turnover of 10.000.000 KM. Čl. 19 st. 6 does not help: turnover is neither the tax due nor the value of the goods, and its ceiling is the same. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubt: čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md. Proved in MH-2201, with the clause of čl. 2 st. 2 at full strength. The result is the same if čl. 19 st. 6 holds the ceiling for every tax fine (conflict_if_st6_for_all_tax_fines); the other reading of the addressee is proved as a control (no_conflict_legislator).",
+  "explanation": "Who: whoever fines a company for resisting or obstructing the Authority. Witness: the company's turnover in the previous year was 15.000.000 KM; the fine is 300.000 KM, fixed by the formula. No fine of a legal person may be prescribed above 200.000 KM. The two agree up to a turnover of 10.000.000 KM. Čl. 19 st. 6 does not help: turnover is neither the tax due nor the value of the goods, and its ceiling is the same. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubt: čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md. Proved in MH-2201, with the clause of čl. 2 st. 2 at full strength. The result is the same if čl. 19 st. 6 holds the ceiling for every tax fine (conflict_if_st6_for_all_tax_fines); the other reading of the addressee is proved as a control (no_conflict_legislator). Cross-checked in MH-2401 (Bih3196CrossCheck, written blind; witness: a turnover of 25.000.000 KM, a fine of 500.000 KM against 200.000 KM). Both prove the conflict with the same conditions: a taxpayer of čl. 18 who obstructs the Authority, čl. 104 st. 2 and 3 as exceptions, the clause of čl. 2 st. 2 at full strength, a fine by turnover under čl. 19 st. 3 and not st. 6, and the same dates. Differences, none of which removes the conflict: (1) the second module compares čl. 121 with the scale of čl. 19 st. 3 and 5 as one rule, the first with st. 3 and st. 5 as its exception; čl. 121 is narrower either way; (2) the second writes čl. 103 st. 3 (the gravest rule) as an exception of čl. 121; the first leaves it out; for the witness no rule of the procedure law or the VAT law with a greater fine for obstruction was found.",
   "found_in": "MH-1809",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3196",
-    "theorem": "BihLaw.Findings.Bih3196.conflict"
+    "theorem": "BihLaw.Findings.Bih3196.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3196CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3196CrossCheck.conflict",
+      "issue": "MH-2401"
+    }
   }
 }
