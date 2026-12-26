@@ -20,7 +20,7 @@ Dodatak, Zakon o zaštiti na radu (ZZNR) čl. 1, 66, 69, 70.
 ## 3. Candidates
 
 MH-1787 proved BIH-2377, 2378, 2380 and 2381 against the Constitution and the labour law, and rejected BIH-2379, while this search ran. The state law is therefore named in their
-explanations only; its provisions are not in `norms` until MH-2188 proves that side, so that a certified status never covers a pair nobody proved. The words to quote are below the table.
+explanations only; its provisions are not in their `norms`; MH-2188 proved that side in findings of its own (below), so that a certified status never covers a pair nobody proved. The words to quote are below the table.
 
 | Finding | Provisions | In short |
 |---|---|---|
@@ -40,6 +40,16 @@ Words of the state law for the four extended findings:
 - **čl. 2 st. 2**: 'primjenjuje se na sve javne organe kao i na sva fizička ili pravna lica'. **čl. 3 st. 2**: indirect discrimination (2378).
 - **čl. 6 tač. a**: 'pristup zaposlenju, zanimanju i samozapošljavanju' (2378, 2380, 2381). **tač. k**: 'obavljanja privredne djelatnosti, uključujući pravo o tržišnoj konkurenciji' (2377).
 - **čl. 5 tač. b** (real and determining requirement), **d** (2380: 'određuju maksimalnu starosnu dob najprimjereniju za prekid radnog odnosa i određuju starosnu dob kao uslov za penzionisanje'), **f** (2381: measures for a person with a disability).
+
+**Result (MH-2188).** The four pairs of the rulebooks with ZZD are proved once, as findings of their own, since the cross-check of the first four (MH-2186) was open:
+BIH-3401 (seat, beside BIH-2377), BIH-3402 (insurance in Republika Srpska, 2378), BIH-3403 (age, 2380), BIH-3404 (changed working capacity, 2381). Each rests on čl. 5 not
+excepting the difference; the first two also on 'svaka druga okolnost' reaching the case, the last on the wide reading of the rulebooks. BIH-3165 and BIH-3183 are rejected with a theorem:
+
+- **ZOR čl. 1 gives way to ZZD.** It names any other law (not a 'posebni zakon') and treaties, and ZZD speaks of employment itself. So a collision of a ZOR provision with ZZD is settled. The
+  reading of BIH-1320 (a cantonal labour law is no 'drugi zakon') rests on grounds that do not reach a state law. Laws without such a clause are not settled so
+  (BIH-2707, 2817, 3048, 3085): there the pair stands or falls with čl. 5 of ZZD, an open term, as for the rulebooks.
+- **ZOR čl. 63 orders no refusal**, and čl. 19 st. 2 lets the employer give a father more. For the twin BIH-3168 (state labour law čl. 38, MH-2190) the first question is the same: does
+  that law forbid the employer to grant it?
 
 ## 4. Compared and dropped
 

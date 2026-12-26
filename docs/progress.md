@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2188 · State law on discrimination against the FBiH rulebooks on authorised organisations: BIH-3401 to 3404 proved once (second counterpart of BIH-2377, 2378, 2380, 2381); BIH-3165 and 3183 (Zakon o radu čl. 59, 63) rejected with theorems
 - 2026-12-26 · MH-2174 · BIH-3145 to 3151 proved once (RS rulebook on evidence for naturalisation 86/14 vs the RS law on citizenship 59/14); BIH-3147 retitled ('unjustly taken'); two cross-checks filed.
 - 2026-12-26 · MH-2166 · BIH-3135 to 3141 (RS and FBiH citizenship laws vs the state citizenship law: withdrawal, gazette, Brčko, who decides, entry into force) proved once; title of BIH-3138 made exact
 - 2026-12-26 · MH-2187 · Labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko searched against the state law on discrimination; 7 candidates (BIH-3394 to 3400): women underground and half-time work of fathers in both cantons, night work of mothers, leave of fathers and employment ending at pension conditions in Brčko
