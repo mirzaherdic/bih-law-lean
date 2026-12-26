@@ -32,10 +32,23 @@
       "article": "čl. 63 st. 4",
       "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
       "quote": "Ako će se isporuka kod primatelja u beznačajnom dijelu koristiti (do 5 %) za oporezive svrhe, smatra se da je isporuka u cijelosti obavljena u neoporezive svrhe."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 63 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Lica koja nisu obveznici poreza na dodanu vrijednost, nemaju pravo na odbitak ulaznog poreza. Isto se odnosi i na lica koja obavljaju isporuke dobara i usluga oslobođenih poreza na dodatu vrijednost."
     }
   ],
-  "explanation": "Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxable turnover buys a computer system for 1.000.000 KM plus 170.000 KM of VAT, used for all its business. The law lets it deduct 4 % (6.800 KM); the rulebook treats the purchase as wholly for untaxed purposes and denies it. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the law has the Authority fix the deductible share where the amount is negligible (čl. 33 st. 6), but only on the basis of the taxpayer's statement and for lack of data; (2) čl. 36 st. 5 of the law ignores corrections under five per cent, another matter. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxed turnover has its whole business audited for 100.000 KM plus 17.000 KM of VAT, and 4 % of the service serves the taxed business. The law lets it deduct 4 % (680 KM); the rulebook treats the purchase as made wholly for untaxed purposes, for which there is no deduction. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 33 st. 6 lets the Authority determine the share where data are missing or the amount is negligible, in one taxpayer's case and on that taxpayer's statement; it does not take the right away, and the witness is not such a case; (2) čl. 35 lets the Authority prescribe how the deductible part is calculated for kinds of goods that often have a double use, but čl. 63 st. 4 names no kind of goods and calculates no part, and the witness is a service; (3) čl. 33 st. 4 tač. 1 could be read as barring equipment, so the witness is no equipment; (4) čl. 36 st. 5 (corrections under five per cent) concerns corrections only. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
   "explanation_bs": "Zakon daje srazmjeran odbitak i za mali udio oporezive upotrebe, a pravilnik ga za udio do 5% ukida.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3225",
+    "theorem": "BihLaw.Findings.Bih3225.conflict"
+  }
 }

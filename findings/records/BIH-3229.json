@@ -32,10 +32,23 @@
       "article": "čl. 63 st. 9",
       "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
       "quote": "Smještaj u smislu člana 32. stav 6. tačka 2. Zakona, odnosi se samo na smještaj za poslovne zabave."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Porezni obveznici koji obavljaju oporezive isporuke dobara i usluga imaju pravo na odbitak ulaznog poreza ako su ispunjeni sljedeći uvjeti:"
     }
   ],
-  "explanation": "Who: every firm that sends staff on business trips. Witness: a firm pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the whole question is how 'za poslovne zabave i smještaj' is read: as two kinds of expense (entertainment, and accommodation) or as one (entertainment and the accommodation that goes with it). On the second reading the rulebook only explains the law and there is no conflict; tač. 4 of the same paragraph names representation separately, which speaks for the first. The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
-  "explanation_bs": "Zakon ne dopušta odbitak na izdatke za poslovne zabave i smještaj, a pravilnik zabranu smještaja svodi na smještaj za poslovne zabave.",
+  "explanation": "Who: every firm that sends staff on business trips. Witness: a firm with only taxed supplies pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). The result rests on one reading of 'za poslovne zabave i smještaj': two kinds of expense, entertainment and accommodation. For it: 'smještaj' stands as a second object with nothing that ties it to the first, representation has its own point (tač. 4), and tač. 1 says expressly where business use is spared. Against it: one point joins the two, and the Authority reads them as entertainment with the accommodation that goes with it; on that reading the rulebook only explains the law and there is no conflict (theorem no_conflict_if_one_expense). The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+  "explanation_bs": "Zakon ne dopušta odbitak na izdatke za poslovne zabave i smještaj, a pravilnik zabranu smještaja svodi na smještaj za poslovne zabave. Zaključak počiva na čitanju po kojem zakon navodi dvije vrste izdataka: zabave i smještaj.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3229",
+    "theorem": "BihLaw.Findings.Bih3229.conflict"
+  }
 }

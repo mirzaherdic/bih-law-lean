@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2213 · BIH-3225, 3229, 3232, 3235 (VAT law against its rulebook) proved once; cross-check filed. BIH-3229 rests on reading 'za poslovne zabave i smještaj' as two kinds of expense
 - 2026-12-26 · MH-2211 · Excise law and rulebook: BIH-3217, 3219, 3221 proved once (candidates, cross-check filed); BIH-3218 (record duty and charge can both be met) and BIH-3220 (čl. 23 st. 4 has cases) rejected with Lean theorems
 - 2026-12-26 · MH-2209 · Cross-check: BIH-2401 (VAT rulebook fine above the law's limit), BIH-2402 (fines laid down by the Indirect Taxation Authority) and BIH-2404 (misdemeanour fine for a ministry of BiH) certified
 - 2026-12-26 · MH-2200 · BIH-3194, 3195 proved once (limitation of indirect tax misdemeanours vs the state Zakon o prekršajima); BIH-3206, 3207 rejected
