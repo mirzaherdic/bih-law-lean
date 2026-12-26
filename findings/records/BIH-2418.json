@@ -3,7 +3,7 @@
   "title": "Institution's small-scale or occasional economic activity without entry in the court register: allowed (RBiH Uredba o ustanovama čl. 11) vs the inspector bans the work at once and seals the premises where an activity is performed without registration (FBiH Zakon o inspekcijama čl. 117 tač. 12)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "found_in": "MH-1489",
   "found_at": "2026-12-25",
@@ -34,8 +34,31 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
       "article": "čl. 121 st. 2",
       "quote": "Inspektor će na licu mjesta zabraniti rad subjektu nadzora i izvršiti pečaćenje poslovnih prostorija i sredstava rada subjekta nadzora ako obavlja djelatnost:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 117",
+      "quote": "Kada inspektor utvrdi da subjekt nadzora ne postupa u skladu sa propisima, dužan je rješenjem naložiti odgovarajuće upravne mjere"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Uredba sa zakonskom snagom o ustanovama",
+      "gazette": "Službeni list Republike Bosne i Hercegovine 6/92, 8/93, 13/94",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf",
+      "article": "čl. 46 st. 3",
+      "quote": "Ustanova i obavezni oblik udruživanja stiču svojstvo pravnog lica upisom akta o osnivanju u sudski registar ustanova."
     }
   ],
-  "explanation": "Who: an institution and the inspector who inspects it. Witness: an institution for people with disabilities runs a small workshop for their training and sells its products now and then; it is entered in the court register, the workshop's activity is not. The decree allows the activity without that entry. The inspection law orders the inspector to ban the work at once and seal the premises when an activity is performed without registration (čl. 117 tač. 12), on the spot when it is performed 'bez rješenja o upisu u sudski registar nadležnog suda' (čl. 121 st. 2, first indent). Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) 'bez registracije' may mean only a registration that some law requires; čl. 11 then takes the case out and both hold. (2) The words may ask whether the supervised person is registered, not each activity; the institution is. (3) Čl. 121 st. 3 excuses the inspector where the ban would harm the public interest, life or health, but only for the measure of st. 2. The first two readings each settle it. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.",
-  "explanation_bs": "Ustanova za osobe s invaliditetom ima malu radionicu za njihovo osposobljavanje, koja nije upisana u sudski registar. Uredba o ustanovama (čl. 11) dopušta takvu djelatnost bez upisa ako je u manjem obimu ili povremena. Zakon o inspekcijama (čl. 117 tač. 12) nalaže inspektoru da odmah zabrani rad i zapečati prostorije kad se djelatnost obavlja bez registracije. Sukoba nema ako se 'bez registracije' odnosi samo na upis koji neki zakon traži ili na subjekta, a ne na svaku djelatnost."
+  "explanation": "Rejected in MH-1823 (see rejected_reason). Earlier note: Who: an institution and the inspector who inspects it. Witness: an institution for people with disabilities runs a small workshop for their training and sells its products now and then; it is entered in the court register, the workshop's activity is not. The decree allows the activity without that entry. The inspection law orders the inspector to ban the work at once and seal the premises when an activity is performed without registration (čl. 117 tač. 12), on the spot when it is performed 'bez rješenja o upisu u sudski registar nadležnog suda' (čl. 121 st. 2, first indent). Priority: both are federal laws in rank (the decree has the force of law and stays in force under the FBiH Constitution čl. IX.5 st. 1 until the competent body decides otherwise). The inspection law is later (2014 against 1992) but the more general one: it covers every supervised person, the decree only institutions. Later general against earlier special: no conflict rule settles it surely. Doubts to decide: (1) 'bez registracije' may mean only a registration that some law requires; čl. 11 then takes the case out and both hold. (2) The words may ask whether the supervised person is registered, not each activity; the institution is. (3) Čl. 121 st. 3 excuses the inspector where the ban would harm the public interest, life or health, but only for the measure of st. 2. The first two readings each settle it. The decree was read in an unofficial consolidation; its amendment 13/94 was not read.",
+  "explanation_bs": "Ustanova za osobe s invaliditetom ima malu radionicu za njihovo osposobljavanje, koja nije upisana u sudski registar. Uredba o ustanovama (čl. 11) dopušta takvu djelatnost bez upisa ako je u manjem obimu ili povremena. Zakon o inspekcijama (čl. 117 tač. 12) nalaže inspektoru da odmah zabrani rad i zapečati prostorije kad se djelatnost obavlja bez registracije. Sukoba nema ako se 'bez registracije' odnosi samo na upis koji neki zakon traži ili na subjekta, a ne na svaku djelatnost.",
+  "rejected_reason": "The ban does not reach the activity the decree allows, proved in Lean (MH-1823): BihLaw.Findings.Bih2418.not_genuine. Čl. 117 of the inspection law orders its measures 'Kada inspektor utvrdi da subjekt nadzora ne postupa u skladu sa propisima'. 'Bez registracije' in tač. 12 is therefore the lack of a registration that some regulation requires; the inspection law requires none itself, and čl. 11 of the decree is the regulation that lets the institution do without the entry (workshop_allowed). Čl. 121 st. 2, first indent, asks for the supervised person's decision on entry in the court register, and the institution has one, since it becomes a legal person by its entry (decree čl. 46 st. 3). The ban keeps its content: it applies on a larger scale (ban_on_larger_scale) and where a permit another regulation requires is missing (ban_without_approval), which čl. 11 does not waive. Only if tač. 12 reached every activity not entered, against the opening words of čl. 117, would the pair be genuine (genuine_if_every_unentered_activity). If a later law on registration were read to require the entry of this activity too, čl. 11 would have given way to it, and the permission would be gone.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2418",
+    "theorem": "BihLaw.Findings.Bih2418.not_genuine"
+  }
 }

@@ -23,6 +23,10 @@ federal or cantonal law on the same point is such a decision: both are settled.
 ZoI is later but general, UU earlier but special, so čl. IX.5 and the rules of priority do not surely settle them. The first question for BIH-2417 is ZoI čl. 178 st. 3, which ends all federal laws "u dijelu koji regulira
 jedinstveni postupak i procesne radnje inspekcijskog nadzora". For BIH-2418 it is what "bez registracije" means. Not counted as a second conflict for BIH-2418: registration law čl. 4–6 and 13.
 
+**Decided in MH-1823: both rejected**, each with a theorem. BIH-2417: one decision can set the period and ban the activity until the conditions are met; the ban of UU čl. 44 st. 2 is the permanent one (st. 3), and
+UU čl. 52 st. 1 tač. 3 knows a ban with a period in it. BIH-2418: the measures of ZoI čl. 117 are for a person who "ne postupa u skladu sa propisima", and UU čl. 11 waives the entry. ZoI čl. 178 st. 3 is read as
+not ending UU čl. 44, which lays down measures and not procedure.
+
 ## 3. Compared and dropped: within UU
 
 | Provisions | Why no conflict |
