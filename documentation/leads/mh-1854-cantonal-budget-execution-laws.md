@@ -22,6 +22,9 @@ the cantonal clause does not decide: the laws belong to two legal orders, and th
 | BIH-2497 | SBK čl. 21 st. 3 / SBK police pay law čl. 25 st. 1: the same | the same, and SBK čl. 57 |
 | BIH-2498 | SBK čl. 21 st. 8 / SBK law on police officers čl. 100 st. 2: overtime of 8 or 20 hours a week | the special law or čl. 57 may settle it |
 
+Decided in MH-1864: BIH-2491, 2493 and 2494 proved, each with its main doubt as a control; BIH-2492 rejected (two duties with a longest term; the shorter one meets both). The constitution of SBK provides for no
+deputy prime minister (čl. 49 st. 1, čl. 50 st. 3), so 'shodno' weighs more in BIH-2491 than in BIH-1588.
+
 ## Read and dropped
 
 | Provision | Against | Why nothing collides |
@@ -57,7 +60,7 @@ ZDK: čl. 18 numbers its last three paragraphs (1), (2), (3) again. None changes
 ## Not read
 
 The state law on the financing of political parties (ZDK čl. 22 st. 5), the pay laws of the organs of authority of both cantons (named in ZDK čl. 18 st. 3 and SBK čl. 21 st. 2), the rulebooks on own revenue and on financial
-reporting, the decisions of both Governments on the regres for 2026 and the constitution of SBK: none is in `corpus/`.
+reporting and the decisions of both Governments on the regres for 2026: none is in `corpus/`. The constitution of SBK was added later (MH-2074) and read in MH-1864.
 
 ## Single-provision techniques
 
