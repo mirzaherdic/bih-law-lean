@@ -3,7 +3,7 @@
   "title": "Participant who carries a firearm at a peaceful assembly in Bosansko-podrinjski kanton: fine of 100 to 300 KM (Zakon o javnom okupljanju čl. 19 st. 1, čl. 33 b) vs 1.000 to 3.000 KM (weapons law čl. 35 st. 1, čl. 74 st. 1 j)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Who: the court that fines a participant with a firearm at a peaceful assembly in Goražde. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 11/15; weapons: 10/17, last amended 16/23. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Record: documentation/leads/mh-2036-public-gatherings.md.",
   "found_in": "MH-2036",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3355",
+    "theorem": "BihLaw.Findings.Bih3355.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2368): BihLaw.Findings.Bih3355.not_genuine. One rule stated twice by two laws of one Assembly, so the two ranges collide for a participant with a firearm (collide). But the conditions cross, so lex specialis does not order them, and the later weapons law prevails (settled, by lex posterior): the law on gatherings bans 'oružje' of every kind, while the weapons law bans at gatherings only firearms, air and cold weapons (čl. 35 st. 1); its own definitions keep gas weapons apart, so a gas pistol falls under the law on gatherings alone, and a pistol in a school under the weapons law alone (conditions_cross). The fine is 1.000 to 3.000 KM. The reading not taken: with the class 'oružje' divided and only the kinds the weapons law names compared, the rule on gatherings is the special and earlier one and the conflict is genuine (genuine_if_kinds_divided); a class is compared whole (docs/method/conflicts.md, 'Two fine ranges for one act'). If the two are separate misdemeanours, nothing collides (no_collision_if_two)."
 }

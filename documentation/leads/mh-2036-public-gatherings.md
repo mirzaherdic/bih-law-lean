@@ -30,6 +30,8 @@ the state law against discrimination čl. 1–6; FBiH Zakon o obligacionim odnos
 | BIH-3354 | KS čl. 19 st. 8, čl. 38 vs weapons law čl. 38, 77 | 100–300 or 1.000–2.000 KM |
 | BIH-3355 | BPK čl. 19, 33 vs weapons law čl. 35, 74 | 100–300 or 1.000–3.000 KM |
 
+MH-2368: BIH-3351 proved once; BIH-3353, 3354 and 3355 rejected (the conditions cross, the later weapons law prevails).
+
 Certified in MH-2367: BIH-3337 (on the open term of čl. 11 st. 2 of the Convention), 3344 and 3345 proved once; BIH-3349 and 3350 rejected (čl. 2 is headed 'Pojam i vrste': st. 2 divides what st. 1 defines).
 
 The doubts are in each `explanation`. The weapons pairs rest on the rules of order (special and earlier, general and later) pointing in different directions.

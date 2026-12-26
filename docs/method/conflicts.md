@@ -198,6 +198,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   sides (BIH-1679 settled); a list that names one thing with its parts, or a class, is compared whole. Prove what the other division gives.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
+- **A weapon at a gathering, gathering law and later weapons law of one canton** (MH-2368): one rule stated twice. Compare the rules that fine (who is fined), not the bans they refer to. 'Oružje' is a class, compared whole:
+  where the weapons law bans only some kinds at gatherings ('vatrenog, vazdušnog i hladnog'), a gas pistol falls under the gathering law alone, the conditions cross and the later weapons law prevails (BIH-3353 to 3355, rejected).
+  Where it bans every weapon, the gathering law is strictly narrower and earlier, and the finding stays (BIH-3351). Prove the other division as a control. An earlier law's 'samo ovim zakonom mogu se propisati …' speaks to
+  lawmakers and is no clause of priority: an inference, so prove the other reading too.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
 - **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
   entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of
