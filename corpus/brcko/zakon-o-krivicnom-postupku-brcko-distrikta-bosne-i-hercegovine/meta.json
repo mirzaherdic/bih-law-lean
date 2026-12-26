@@ -1,0 +1,202 @@
+{
+  "title": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B34-13%20Zakon%20o%20krivic--nom%20postupku%2C%20prec--is--c-eni%20tekst.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/02B27-14%20Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20KRIVIC--NOM%20POSTUPKU%20BRC--KO%20DISTRIKTA%20BIH.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/03B03-19%20Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20krivicnom%20postupku%20B.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/04B16-20%20Zakon%20o%20dopuni%20Zakona%20o%20krivic--nom%20postupku%20Brc--ko%20distrikta%20BiH.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BDBiH_precisceni_tekst_33_13_bos.pdf"
+  ],
+  "fetched_at": "2026-12-26T10:08:54Z",
+  "consolidated": false,
+  "articles": 446,
+  "notes": [
+    "Base: the official consolidated text the Legislative Commission of the Assembly established on 9. 10. 2013 (No. 01.3.-05-1123/13; 10/03 with 48/04, 6/05, 14/07, 19/07, 21/07, 2/08, 17/09 and 9/13), from the Assembly's register of laws, with 27/14, 3/19 and 16/20 applied here. The Assembly's file name says 34/13; the amending laws and the prosecutor's copy cite 33/13, used here.",
+    "The Assembly's files of the base and of the three amending laws were compared word by word with the copies at the Prosecutor's Office of BiH: no difference but the letterhead. The days of publication are not on the files.",
+    "27/14 čl. 1 replaces st. 1 of čl. 34 ('Stav 1 mijenja se'), which applied the rules on the disqualification of judges to prosecutors and others, by a text on who decides on the disqualification of prosecutors, which was the subject of st. 2. Applied as written; it looks like a mistaken paragraph number.",
+    "čl. 340 to 374 were deleted by 9/13; the consolidated text prints for each the sentence that says so, recorded in `repealed`.",
+    "Kept as printed: čl. 126b, whose paragraphs start at (3); čl. 72 st. 3, which repeats a sentence. Lines the amending laws' files break inside a sentence are joined.",
+    "Amendment check: the Assembly's register of laws lists 27/14, 3/19 and 16/20 and no later amendment (read 2026-12-25). The gazette's own site was not reachable.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 27/14 čl. 1: replace_paragraph čl. 34; 27/14 čl. 1: replace čl. 34; 27/14 čl. 1: replace čl. 34; 27/14 čl. 2: replace čl. 68; 27/14 čl. 3: replace_paragraph čl. 71; 27/14 čl. 4: replace čl. 119; 27/14 čl. 5: replace čl. 121; 27/14 čl. 5: insert_paragraph čl. 121; 27/14 čl. 6: replace_paragraph čl. 138; 27/14 čl. 7: replace_article čl. 232; 27/14 čl. 8: replace čl. 305; 27/14 čl. 8: insert_paragraph čl. 305; 27/14 čl. 8: insert_paragraph čl. 305; 27/14 čl. 8: insert_paragraph čl. 305; 27/14 čl. 9: replace_article čl. 306; 27/14 čl. 10: replace_article čl. 310; 27/14 čl. 11: replace_article čl. 315; 27/14 čl. 12: replace_article čl. 316; 27/14 čl. 14: renumber_article čl. 317a; 27/14 čl. 13: insert_article čl. 317a; 27/14 čl. 15: insert_paragraph čl. 324a; 27/14 čl. 16: replace čl. 334; 3/19 čl. 1: replace_article čl. 84; 3/19 čl. 1: set_title čl. 84; 3/19 čl. 2: replace_article čl. 117; 3/19 čl. 2: set_title čl. 117; 3/19 čl. 3: replace_paragraph čl. 118; 3/19 čl. 4: replace_article čl. 225; 3/19 čl. 4: set_title čl. 225; 3/19 čl. 5: replace_article čl. 226; 3/19 čl. 5: set_title čl. 226; 16/20 čl. 1: insert_article čl. 205a."
+  ],
+  "repealed": {
+    "čl. 340": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 340 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 341": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 341 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 342": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 342 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 343": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 343 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 344": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 344 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 345": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 345 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 346": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 346 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 347": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 347 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 348": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 348 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 349": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 349 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 350": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 350 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 351": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 351 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 352": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 352 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 353": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 353 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 354": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 354 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 355": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 355 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 356": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 356 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 357": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 357 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 358": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 358 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 359": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 359 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 360": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 360 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 361": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 361 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 362": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 362 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 363": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 363 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 364": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 364 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 365": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 365 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 366": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 366 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 367": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 367 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 368": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 368 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 369": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 369 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 370": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 370 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 371": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 371 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 372": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 372 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 373": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 373 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    },
+    "čl. 374": {
+      "by": "9/13 (Zakon o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta BiH)",
+      "footnote": "Član 374 brisan Zakonom o izmjenama i dopunama Zakona o krivičnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH, broj 9/13).",
+      "kind": "act"
+    }
+  }
+}

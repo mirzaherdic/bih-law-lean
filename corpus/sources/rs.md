@@ -198,6 +198,18 @@ Notes for later sessions:
 - **Same folder, not needed so far**: the state guarantee rulebook 7/14 (a scan) and the dual citizenship treaties with Croatia, Sweden and Yugoslavia.
 - **Do not use**: `muls/media/Aktuelnosti/Documents/zakon o drzavljanstvu RS 1.pdf` on vladars.net is the repealed law of 1999 (35/99).
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku RS**, 53/12, 91/17, 66/18, 15/21. **Ingested** from the National Assembly's files of the adopted laws
+  (`narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/`; full URLs in `meta.json`), 53/12 in Cyrillic, the amending
+  laws in Latin. The Word file of 53/12 has no paragraph numbers in its text; they come from the Prosecutor's Office of BiH's copy of the gazette
+  pages (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_RS_53_12.pdf`). The same office has 15/21 with a text layer and 91/17, 66/18 as scans.
+- **Zakon o izvršenju krivičnih i prekršajnih sankcija RS**, 63/18, 55/23, 29/26. **Ingested** from the Assembly's files. OHR's English
+  translation of 63/18 (`ohr.int/ohr-dept/legal/laws-of-bih/pdf/New2021/RS_63-18.pdf`) served to check the numbering. The copy at
+  advokat-prnjavorac.com is a web page, not the law.
+- **Amendments**: no others in the act lists 2012–2026 (inconclusive issues in `meta.json`). 98/13 and 44/16 amend the earlier law on execution of sanctions.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Misdemeanour law (MH-98)
 
 `corpus/rs/zakon-o-prekrsajima-republike-srpske`, built by `scripts/corpus/rs_misdemeanours.py`. Read on 2026-12-26.

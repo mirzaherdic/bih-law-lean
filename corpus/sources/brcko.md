@@ -187,6 +187,14 @@ The search went by file names; some name no subject ('Zaključak'). Files are no
 
 The folder holds no later act and no consolidated text. The District's gazette has no free act lists to check it against.
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku Brčko distrikta BiH**, 33/13 (official consolidated text), 27/14, 3/19, 16/20. **Ingested** from the Assembly's
+  register of laws (its file name says 34/13), compared with the Prosecutor's Office of BiH's copies (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BDBiH_precisceni_tekst_33_13_bos.pdf` and others).
+- **Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu BiH**, 31/11. **Ingested** from the Assembly's register; no second copy found.
+- **Amendments**: the register lists no others (read 2026-12-25). The gazette itself (bdcentral.net) was not reachable.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Civil procedure and enforcement laws (MH-85)
 
 Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
