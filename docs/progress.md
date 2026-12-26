@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2320 · Law on obligations as applied in RS (1090 articles, 2479 norms; 17/93, 3/96, 74/04; 39/03 not found) and in Brčko (the SFRJ law, 1032 articles, 2367 norms), `scripts/corpus/rs_brcko_obligations.py`; candidate search MH-2350
 - 2026-12-26 · MH-105 · Data protection bylaws, Tier 1 dependencies only: every delegation in the state law 12/25 checked, two decisions qualify and are ingested: 84/26 (states with adequate protection; čl. 47 st. 3) and 70/25 (processing that needs an impact assessment; čl. 37 st. 4), 3 entries each. No FBiH, RS or Brčko bylaw qualifies (corpus/sources/state.md). Norms: MH-107
 - 2026-12-26 · MH-2311 · Constitutions of Unsko-sanski kanton (1/04 consolidated + 11/04; 101 articles, 265 norms) and Tuzlanski kanton (7/97 + Amendments I to LXXXII; 97 articles, 276 norms) ingested and read whole; no legal finding yet. Candidate search: MH-2338. Linter: a misprinted 'Ustava Fedracije' no longer reads as the act's own constitution.
 - 2026-12-26 · MH-99 · Misdemeanour bylaws, Tier 1 dependencies only: every delegation in the state, FBiH, RS and Brčko misdemeanour laws and the live findings on them checked; no bylaw is indispensable, nothing ingested. No FBiH bylaw under čl. 105 st. 8 (community work for an unpaid fine) was found in the act lists 2014–2026 (corpus/sources/fbih--criminal-law-and-registers.md).

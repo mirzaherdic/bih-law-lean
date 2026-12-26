@@ -227,4 +227,6 @@ Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only rs`.
 
 - **Amending acts** (dates from the gazette's free act lists, `https://online.slglasnik.org/sr/propisi/<n>-<year>`): 17/93 (22. 9. 1993), 3/96 (27. 2. 1996), 39/03 (3. 6. 2003), 74/04 (18. 8. 2004). 37/01 (3. 8. 2001), which some lists add,
   is the Zakon o zaštiti od klevete. **Not found**: the text of 39/03 (evidently čl. 437 and 438) and the gazette pages of 17/93 and 3/96.
-@@SCAN@@
+- **Search for later amendments** (2026-12-26): the act lists of every issue of 1992-2008, 2013, 2014 and 2020-2022 were read by title with `gazette_toc.py`; where it finds no act on an early page, the page's text was searched for 'облигац'. No other
+  amendment. Issues 30/99 and 38/00 have no list. For the other years (2009-2012, 2015-2019, from 2023) the check is the National Assembly's register of adopted laws (`https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=obligacionim`), which has 74/04 alone.
+  `gazette_toc.py` reports many early issues as UNCHECKED although the page has the list (17/93 and 3/96 among them): search the cached pages.
