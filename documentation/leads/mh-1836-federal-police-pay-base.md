@@ -94,4 +94,4 @@ sends to the canton's law on the execution of the budget, which is the place to 
 | Consent and agreement for 2026 (8/26) | in the act list only; no page of the register found in the Internet Archive |
 | Federal police collective agreement (13/25) and its annex (19/26) | in the act lists only |
 
-Certify: MH-1841. Other cantons: MH-1842 (done; BIH-2470 to 2475). Budget laws: MH-1843.
+Certify: MH-1841 (done: BIH-2454 proved once, on the open term of BIH-2412). Other cantons: MH-1842 (done; BIH-2470 to 2475). Budget laws: MH-1843.
