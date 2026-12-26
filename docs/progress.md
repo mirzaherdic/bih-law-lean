@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1934 · Loss of a post after a conviction vs the FBiH Krivični zakon, school workers and heads (KS, USK, ZDK): BIH-2657 to 2661 proved once; a measure a body must take counts as a legal consequence (čl. 117 st. 3), and USK preschool law čl. 71 st. 5 does not replace čl. 70 st. 1 tač. e
 - 2026-12-26 · MH-1946 · Cross-check: BIH-2183, 2200, 2213, 2214, 2215 certified. The blind police modules had missed the security obstacle (state 59/1/b) as a condition of its own; completed after the comparison, the conflict stands.
 - 2026-12-26 · MH-1944 · Cross-check of five findings on the FBiH law on children and juveniles in criminal proceedings: BIH-2154 (dead rule), 2155 (definition defect), 2156, 2157 and 2158 certified.
 - 2026-12-26 · MH-1945 · Cross-check: BIH-2159 certified (conditionally on an open term, FBiH juvenile law čl. 42 st. 3 vs 169 st. 4); BIH-2161 proved twice but stays a candidate (čl. 156 vs 155: open readings)

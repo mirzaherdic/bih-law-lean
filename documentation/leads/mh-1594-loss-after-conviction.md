@@ -49,6 +49,9 @@ osuđen/osuđivan, presuda, 'kazna za kri-/kaznen-', 'prestane ispunjavati') ove
 BIH-2664 to 2673 and the police board part of BIH-2663 were not on the list of MH-1306. Certify issues: MH-1933 (2654–2656), MH-1934 (2657–2661), MH-1935 (2662–2666), MH-1936 (2667–2673). Questions for them: is a measure that a body must take a
 consequence 'po sili zakona' (KZ čl. 117 st. 3)? Is 'donosi odluku' a duty (BIH-2654, 2656)? Does 'prestane ispunjavati' cover a conviction during the mandate?
 
+Decided in MH-1934 (BIH-2657 to 2661, each proved once): a measure a body 'je obavezan' to take because of the conviction is read as a legal consequence; the grounds, the reading not
+taken and a shape other findings can use are in `BihLaw/Findings/Bih2657.lean` (not to be opened in the cross-check of BIH-2657 to 2661).
+
 Decided in MH-1935 (BIH-2662 to 2666, each proved once): a disciplinary penalty whose only ground is the judgment counts as a legal consequence (BIH-2664, open to argument); 'prestane ispunjavati' covers a
 conviction during the mandate (BIH-2663); an obstacle worded only for entering employment (ŽZH čl. 74) is tested on somebody taken on although already convicted (BIH-2666). Reasons: the modules `Bih2662.lean` to
 `Bih2666.lean` (not to be opened in their cross-check).
