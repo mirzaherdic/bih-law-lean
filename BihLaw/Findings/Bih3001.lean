@@ -132,6 +132,18 @@ theorem no_collision_if_law_suffices (s : Revenue) (h : s.allowedByFederalLaw = 
     ¬ Collide councilSecuresFinancing noRevenueOutsideTheLaw s :=
   fun ⟨_, ⟨⟨_, hn⟩, _⟩, _⟩ => Bool.noConfusion (h.symm.trans hn)
 
+/-- A source that no law allows either, with everything else as in the witness (added in the cross-check, MH-2374). -/
+def unnamedByAnyLaw : Revenue := { unnamedCharge with allowedByFederalLaw := false }
+
+/-- On that source the conflict stands on the narrow reading of 'druge' too, so it does not depend on how 'druge' is read (MH-2374). -/
+theorem conflict_on_narrow_reading : GenuineConflictAt councilSecuresFinancing noRevenueOutsideTheLaw unnamedByAnyLaw := by
+  refine ⟨⟨Norm.applies_of_no_exceptions rfl rfl, ⟨⟨rfl, rfl⟩, ?_⟩, ⟨{ introduces := true }, rfl, fun h => Bool.noConfusion h⟩⟩,
+    unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
+  intro e he
+  cases he with
+  | head => exact fun h => Bool.noConfusion h
+  | tail _ h => cases h
+
 /-- Čl. VI.4 b) read as naming the body only: the council may introduce what the canton's Constitution lets a municipality introduce. -/
 def bodyOnly : Norm Revenue Step :=
   { councilSecuresFinancing with

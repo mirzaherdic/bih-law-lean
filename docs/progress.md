@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2374 · Cross-check: BIH-3001 and BIH-3005 certified (2 of 2); BIH-3001 now also proved on the narrow reading of 'druge'
 - 2026-12-26 · MH-2370 · FBiH law on obligations: BIH-3362 (insignificant defect too costly to remove: rescission or not) and BIH-3363 (material from both parties: who bears the risk) proved once; BIH-3361 (lessor who denied defects) and BIH-3364 (fixed price, late contractor) rejected with proofs
 - 2026-12-26 · MH-2371 · Human rights treaties and the FBiH criminal and misdemeanour procedure: BIH-3367, 3368, 3369, 3370 proved once (3367 and 3369 on an open term, 3370 on the literal reading of ZKP čl. 410 st. 3); cross-check of 3367, 3368, 3369: MH-2489; that of 3370 waits for MH-2456
 - 2026-12-26 · MH-2456 · FBiH (37/01 to 14/13) and Brčko (12/06) laws on persons with mental disorders ingested and compared with detention in non-contentious procedure: BIH-3685 and 3686 fall (the special laws set 15 and 7 days); 3 candidates (BIH-3825 to 3827), parked outside Tier 1
