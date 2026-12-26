@@ -3,7 +3,7 @@
   "title": "FBiH Krivični zakon: light bodily injury of one's own child, up to three years (čl. 173 st. 2) vs one to five years as domestic violence (čl. 222 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "ako je krivično djelo iz st. (1) i (2) ovog člana učinjeno prema djetetu, učinitelj će se kazniti kaznom zatvora od jedne do pet godina."
     }
   ],
-  "explanation": "A father hits his son of ten and cuts his lip. Čl. 222 st. 3 allows four years (one to five), čl. 173 st. 2 no more than three (from 30 days, čl. 43 st. 1). Both from 58/25 (čl. 30, 53). For an adult family member the maxima agree (čl. 222 st. 1, three years). Formalized in MH-1615 (BihLaw.Findings.Bih2225.conflict). Neither article is special: čl. 222 st. 3 also covers violence without injury, čl. 173 st. 2 also an adult relative and a stranger's child. The conditions cross with each alternative of čl. 173 st. 2 taken alone (conflict_family_alternative, conflict_child_alternative); only a rule for the light injury of a child of the family by violence, which the article does not state, would be narrower (settled_if_joined). One blow that injures is read as violence that endangers bodily integrity (čl. 222 st. 1, čl. 2 st. 40); no article asks for repetition. Main objection, concurrence (čl. 54): the act has no test for when one act is several offences. Read as one, because both ranges already weigh the harm to the child's body and its tie to the offender, which two offences would count twice; if a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+  "explanation": "A father hits his son of ten and cuts his lip. Čl. 222 st. 3 allows four years (one to five), čl. 173 st. 2 no more than three (from 30 days, čl. 43 st. 1). Both from 58/25 (čl. 30, 53). For an adult family member the maxima agree (čl. 222 st. 1, three years). Formalized in MH-1615 (BihLaw.Findings.Bih2225.conflict). Neither article is special: čl. 222 st. 3 also covers violence without injury, čl. 173 st. 2 also an adult relative and a stranger's child. The conditions cross with each alternative of čl. 173 st. 2 taken alone (conflict_family_alternative, conflict_child_alternative); only a rule for the light injury of a child of the family by violence, which the article does not state, would be narrower (settled_if_joined). One blow that injures is read as violence that endangers bodily integrity (čl. 222 st. 1, čl. 2 st. 40); no article asks for repetition. Main objection, concurrence (čl. 54): the act has no test for when one act is several offences. Read as one, because both ranges already weigh the harm to the child's body and its tie to the offender, which two offences would count twice; if a court saw two, each range would bound its own sentence and nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text). Cross-check (MH-1955, BihLaw.Findings.Bih2225CrossCheck.conflict): both prove the conflict with the same sentence (four years) on the same facts, a parent who lightly injures their own child by a blow, and both prove it for each alternative of čl. 173 st. 2 alone. Differences: (1) the second writes all of čl. 222 st. 3, the grievous injury included, and takes grievous injuries out of čl. 173; the first leaves them out of the situation and takes only the alternative of a child victim. The witness is the same in both. (2) The first proves the control that a rule for the light injury of a child of the family by violence would prevail; the second has none. No difference removes the conflict.",
   "found_in": "MH-1311",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2225",
-    "theorem": "BihLaw.Findings.Bih2225.conflict"
+    "theorem": "BihLaw.Findings.Bih2225.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2225CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2225CrossCheck.conflict",
+      "issue": "MH-1955"
+    }
   }
 }
