@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3693",
+  "title": "Brčko bankruptcy, lease of premises the bankrupt tenant had not yet moved into: each side must say within 15 days of the conclusion of the lease whether it withdraws (Zakon o stečaju čl. 131 st. 5), though the right arises only when bankruptcy is opened (čl. 131 st. 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 131 st. 5",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Svaka strana dužna je da u roku od 15 dana od dana zaključivanja ugovora obavijesti drugu stranu da li namjerava odustati od ugovora, a ako to ne uradi, gubi pravo na odustanak od ugovora."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 131 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora."
+    }
+  ],
+  "explanation": "Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee, a bankruptcy or a right. Neither side can comply, and by the same sentence each has lost the right st. 3 gives it. The period can be kept only when bankruptcy opens within 15 days of the signing. What is meant is probably 15 days from the opening. Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the lease was concluded on 1 February, bankruptcy over the tenant is opened on 1 March, and the tenant had not taken possession",
+    "why_impossible": "the statement is owed within 15 days of the conclusion of the lease, that is by 16 February, while the right to withdraw and the trustee who is to declare on it exist only from the opening of bankruptcy on 1 March"
+  }
+}

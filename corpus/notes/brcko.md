@@ -46,7 +46,7 @@ Acts: `brcko/zakon-o-stecaju`, `brcko/zakon-o-likvidacionom-postupku`
 
 - Conventions: `corpus/conventions/insolvency.md`. The bankruptcy law runs parallel to the Federation's; the leads both share are in `corpus/notes/fbih--insolvency.md`
   (čl. 6 and 58, 156 st. 8, 179 st. 5, 188 st. 11 and 192 st. 3, 204, 246 st. 1, 261 st. 2 tač. c).
-- Leads for the candidate search, only in Brčko's texts, read but not searched or decided:
+- Leads only in Brčko's texts, all decided in MH-2351 (`corpus/notes/fbih--insolvency.md`, last section); čl. 58 and 295 are BIH-3695:
   - **Čl. 295 fines the representative body that does not file within 30 days of insolvency; čl. 58 st. 6 gives 60 days and st. 15 speaks of the same misdemeanour after 60 days.** The consolidated
     text changed neither to match.
   - Čl. 200 st. 1 closes the procedure after the distribution 'u skladu s članom 188' (the final distribution), where the insufficient estate is distributed under čl. 198.

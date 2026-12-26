@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2351 · Bankruptcy and liquidation laws of FBiH and Brčko searched; 13 candidates (BIH-3687 to 3699), three certify batches filed
 - 2026-12-26 · MH-2341 · RS Krivični zakonik (64/17 to 78/26) searched whole: 50 candidates (BIH-3475 to 3501, 3524 to 3546), 43 within the code and 7 against bank, concession, labour dispute and school rules and the ICCPR; three penalty-band schedules; ten certify batches filed
 - 2026-12-26 · MH-2350 · Law on obligations in RS and Brčko: the articles that differ and the special laws of each order searched; 8 candidates (BIH-3613 to 3620: insurance, licence and mandate in bankruptcy, pledge in RS); 17 FBiH records extended to RS and Brčko (BIH-3357 to RS only).
 - 2026-12-26 · MH-2348 · Laws on courts of RS and Brčko, the law on the RS Constitutional Court and the Brčko law on review of legal acts searched; 12 candidates (BIH-3601 to 3612); leads of MH-2318 decided

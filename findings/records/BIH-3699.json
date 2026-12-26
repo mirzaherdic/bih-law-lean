@@ -1,0 +1,63 @@
+{
+  "id": "BIH-3699",
+  "title": "Brčko liquidation: the trustee must give the court certificates that taxes and indirect taxes have been settled within 30 days of appointment (Zakon o likvidacionom postupku čl. 14 st. 1 tač. d, e), also where the legal person still owes tax and the estate has yet to be sold to pay it (čl. 43 st. 6)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 14 st. 1 tač. d",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "uvjerenje Porezne uprave Brčko distrikta Bosne i Hercegovine (u daljnjem tekstu: Porezna uprava) o izmirenim poreznim obavezama, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka, ako isto nije dostavio predlagač"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 14 st. 1 tač. e",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "uvjerenje Uprave za indirektno oporezivanje Bosne i Hercegovine (u daljnjem tekstu: Uprava za indirektno oporezivanje) o izmirenim obavezama po indirektnim porezima, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka, ako isto nije dostavio predlagač"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 24 st. 2 tač. b",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "uvjerenje Porezne uprave o izmirenim poreznim obavezama, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 2 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Likvidacioni postupak služi potpunom namirenju svih povjerilaca pravnog lica unovčenjem njegove imovine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 43 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Likvidacioni upravnik nakon unovčenja imovine, u potpunosti namiruje potraživanja svih povjerilaca ukoliko je likvidaciona masa dovoljna za namirenje svih potraživanja."
+    }
+  ],
+  "explanation": "Who: the liquidation trustee, and before that the applicant. The proposal must come with a certificate of the tax administration \"o izmirenim poreznim obavezama\" and one on indirect taxes (čl. 24 st. 2 b, c), or it is rejected (čl. 25 st. 2); a trustee must supply them within 30 days if the applicant did not (čl. 14 st. 1 d, e). Liquidation exists to pay all creditors from the sale of the property (čl. 2 st. 1), and they are paid after the sale (čl. 43 st. 6), so tax debts at the start are an ordinary case. Situation: a company barred from its activity by a final decision owes 10,000 KM of tax and has a building worth 200,000 KM and no cash. No certificate of settled tax can be issued before the building is sold, and the sale comes after the 30 days. Doubts: (1) the certificate may be read as one on the state of the tax obligations, which can always be issued; the shortened procedure uses the same words where all debts must in fact be paid (čl. 49 st. 2 b, e), which speaks against it; (2) the trustee may ask a member or a third person to pay; (3) čl. 14 st. 1 d counts the age of the certificate from the filing of the proposal, a further oddity that is not relied on. The practice of the tax administrations was not checked. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the legal person owes tax at the start of liquidation and has only property that must first be sold, so the tax is not paid within 30 days of the trustee's appointment",
+    "why_impossible": "a certificate that the tax obligations are settled cannot be issued while they are not, and they are to be paid from the sale of the estate, which comes later"
+  }
+}

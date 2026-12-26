@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3697",
+  "title": "Brčko liquidation: the liquidator's costs and fee are paid after the creditors (Zakon o preduzećima čl. 332 st. 2) vs the costs of the procedure are paid first from the estate (Zakon o likvidacionom postupku čl. 43 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+      "article": "čl. 332 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+      "quote": "Naknada troškova i nadoknada usluga, izvršavaju se, nakon što se namire potraživanja povjerilaca, ali prije raspodjele preostale imovine između dioničara."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 43 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Iz likvidacione mase likvidacioni upravnik je dužan prvo izmiriti troškove likvidacionog postupka."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 4 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Odredbe Zakona o stečaju shodno se primjenjuju i na likvidacioni postupak, ako ovim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 100 st. 1 tač. b",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "nagrade i izdaci vještaka, privremenog upravnika, stečajnog upravnika i članova privremenog odbora i odbora povjerilaca"
+    }
+  ],
+  "explanation": "Who: the liquidator and the creditors of a joint-stock company in Brčko, and through čl. 389 of the company law also of a limited liability company. Witness: the first property is sold for 30,000 KM; the liquidator is owed 5,000 KM in costs and fee, the creditors 28,000 KM. The company law has the creditors paid first and leaves 2,000 KM for the liquidator; the liquidation law has the costs settled first, and these include the trustee's fee and expenses (Zakon o stečaju čl. 100 st. 1 b, applied through čl. 4 st. 1). The order cannot be both. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later and governs liquidation of legal persons before the court; it repealed only the law 1/02 (čl. 60) and says nothing of the company law, so the conflict is unsettled. Doubts: (1) the liquidation law may be held to have replaced the company law's liquidation chapter; (2) čl. 5 tač. d keeps \"likvidacioni postupci utvrđeni drugim zakonima\" as a kind, and the liquidation by the company's own liquidator may be one with its own rules; (3) the liquidation law's \"likvidacioni upravnik\" is not the company law's \"likvidator\" by name; (4) liquidation presupposes that all creditors are paid in full, so the order matters for time and in a shortfall before the turn to bankruptcy. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

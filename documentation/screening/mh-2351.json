@@ -1,0 +1,220 @@
+{
+ "issue": "MH-2351",
+ "kind": "sweep",
+ "title": "Bankruptcy and liquidation laws of FBiH and Brčko: find candidates within each law, between them and against the company and registration laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-stecaju",
+   "fingerprint": "a30e2b5aeb1a862bc2e43181637a4b3cc13a12d4b3208e85134b4525d8f5e90f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-likvidacionom-postupku",
+   "fingerprint": "00a3ba77db0814697281b6b4387e33ecaa6068d02afd3d0061fd7e9cf4160669",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-stecaju",
+   "fingerprint": "ac47da6af8c8427119b06addf6a4c485fbb1175e1e4a8ebcadc28766b2d64863",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-likvidacionom-postupku",
+   "fingerprint": "532bf8bf68b0330a0a5f24956411c5fcc9435263d6b3372b90fefefe19a0a1b4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "FBiH's bankruptcy law and both liquidation laws read whole; Brčko's bankruptcy law read by every difference from the FBiH text, which it otherwise repeats. Compared within each law, liquidation with bankruptcy, and with the liquidation and bankruptcy articles of the company and registration laws; other laws only by keyword. Dropped pairs with reasons are in the notes.",
+    "findings": [
+     "BIH-3687",
+     "BIH-3688",
+     "BIH-3691",
+     "BIH-3692",
+     "BIH-3695",
+     "BIH-3696",
+     "BIH-3697",
+     "BIH-3698"
+    ],
+    "whole_act": true,
+    "related": [
+     "BIH-3392",
+     "BIH-3393"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "No tool search. The outcomes turn on open terms and on the stage of the procedure (reason for bankruptcy, success of pre-bankruptcy), not on listed categories that several rules sort. The one lead of triage.py (Brčko liquidation law čl. 20 st. 2) is a single rule. Read by hand.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "The material is deadlines and ages of documents. A schedule for Brčko čl. 58 st. 6 and 295 was tried: run.py reads no endpoint from 'u roku od … dana'. The eligible groups of triage.py (Brčko liquidation law čl. 14, 24, 49) are ages of different certificates, never of one. Compared by hand; BIH-3695 was found so, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "Conditions read against the definitions and the rules they cite.",
+    "findings": [
+     "BIH-3690",
+     "BIH-3694"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "Every time limit read with the event that starts it, every document asked for with who can issue it and when. Čl. 124 st. 2 dropped: st. 3 gives the outcome.",
+    "findings": [
+     "BIH-3689",
+     "BIH-3693",
+     "BIH-3699"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "72 definitions, all in čl. 2 of the two bankruptcy laws. The circles are uses of 'stečajni postupak' and 'stečajni dužnik' in each other's descriptions and leave both meanings fixed by the opening of the procedure. 'Stečajna masa kao subjekt postupka' is defined twice (points 20 and 21), each marked with its own procedure in brackets: two cases, not two meanings for one.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-stecaju corpus/fbih/zakon-o-likvidacionom-postupku corpus/brcko/zakon-o-stecaju corpus/brcko/zakon-o-likvidacionom-postupku"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "Read by hand: procedures followed to their outcomes (no quorum, no advance paid, insufficient estate, no applicant, property nobody takes). Where a liquidation law is silent the bankruptcy law applies (Brčko čl. 4).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "One current version of each act. Procedures opened before each law follow the law then in force (FBiH and Brčko čl. 296; Brčko liquidation law čl. 59). The norms of every candidate are in force together today; 11/20 did not touch the articles of the Brčko company law that are cited.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH Zakon o stečaju čl. 1–299 (all)",
+     "FBiH Zakon o likvidacionom postupku (all)",
+     "Brčko Zakon o stečaju čl. 1–299 (all)",
+     "Brčko Zakon o likvidacionom postupku čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "corpus/notes/fbih--insolvency.md"
+    ],
+    "note": "No provisions that divide one whole among several shares; triage.py names no such lead. The percentages are single conditions (čl. 42) or majorities.",
+    "whole_act": true
+   }
+  ]
+ }
+}

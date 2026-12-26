@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3691",
+  "title": "Brčko bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 106 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Skupština povjerilaca sazvana da sasluša izvještaj stečajnog upravnika (izvještajno ročište) ne može se održati prije ročišta za ispitivanje potraživanja, niti 15 dana od ročišta za ispitivanje potraživanja."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 106 st. 5",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Izvještajno i ispitno ročište mogu se održati istovremeno."
+    }
+  ],
+  "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the Basic Court of Brčko). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

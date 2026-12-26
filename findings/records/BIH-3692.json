@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3692",
+  "title": "Brčko bankruptcy: when pre-bankruptcy is stopped because its reason no longer exists, the court opens bankruptcy at the same time (Zakon o stečaju čl. 42 st. 1, 3, čl. 103 st. 4) vs bankruptcy may be opened only if a reason for it exists (čl. 6 st. 1, čl. 102 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 42 st. 1 tač. a",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "ako utvrdi da više ne postoji razlog za otvaranje predstečajnog postupka"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 42 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "U slučajevima iz stava 1 ovog člana, sud će po službenoj dužnosti postupiti u skladu s članom 103 stavom 4 ovog zakona."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 103 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako je otvoren predstečajni postupak koji je završen bez uspjeha, rješenje o otvaranju stečajnog postupka bez provođenja prethodnog postupka sud donosi istovremeno s rješenjem o obustavi predstečajnog postupka, osim ako se predstečajni postupak obustavlja zato što je dužnik ispunio sve obaveze prema povjeriocima."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 6 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Stečajni postupak može se otvoriti ako sud utvrdi postojanje stečajnog razloga."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 102 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
+    }
+  ],
+  "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 3 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 3 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

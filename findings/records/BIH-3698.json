@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3698",
+  "title": "Brčko liquidation: a claim for damages against the liquidator is barred one year after the company is deleted (Zakon o preduzećima čl. 328 st. 4) vs it is barred in the periods of the Zakon o obligacionim odnosima (Zakon o likvidacionom postupku čl. 19 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+      "article": "čl. 328 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+      "quote": "Zastarjelost potraživanja po osnovu naknade štete protiv likvidatora, nastupa u roku od jedne (1) godine od dana brisanja društva iz Registra."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 19 st. 5",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Potraživanje povjerioca prema likvidacionom upravniku zastarijeva u rokovima propisanim Zakonom o obligacionim odnosima."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o likvidacionom postupku",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+      "article": "čl. 19 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+      "quote": "Nakon što je pravno lice brisano iz registra, ne mogu se pobijati radnje likvidacionog upravnika, ali povjerioci mogu od njega tražiti da im nadoknadi štetu koju im je svojim radnjama prouzrokovao u likvidacionom postupku."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+      "article": "čl. 376 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Potraživanje naknade prouzrokovane štete zastareva za tri godine od kad je oštećenik doznao za štetu i za lice koje je štetu učinilo."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+      "article": "čl. 376 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "U svakom slučaju ovo potraživanje zastareva za pet godina od kad je šteta nastala."
+    }
+  ],
+  "explanation": "Who: a creditor harmed by the liquidator of a joint-stock or (čl. 389) limited liability company in Brčko, and the court. Witness: the company is deleted on 1 March 2024; the creditor learns of the damage and of the liquidator's act on 1 May 2024 and sues on 1 June 2025, when the liquidator pleads limitation. Under the company law the claim is barred since 1 March 2025. The liquidation law refers to the general periods; for damages these run from knowledge and are longer than one year (Zakon o obligacionim odnosima of Brčko čl. 376 st. 1, 2: three years from knowledge, five from the damage). The court must both dismiss and hear the claim. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later, treats the same liability in the same words (čl. 19 st. 1 to 4 against čl. 328 st. 1 and 2) and does not repeal it expressly. Doubts: (1) the later law regulates the same matter anew and may be held to have replaced čl. 328; (2) čl. 5 tač. d and the different name of the liquidator, as in the finding on čl. 332. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

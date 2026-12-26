@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3688",
+  "title": "FBiH bankruptcy: when pre-bankruptcy is stopped because its reason no longer exists, the court opens bankruptcy at the same time (Zakon o stečaju čl. 42 st. 1, 4, čl. 103 st. 4) vs bankruptcy may be opened only if a reason for it exists (čl. 6 st. 1, čl. 102 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 42 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "ako utvrdi da više ne postoji razlog za otvaranje predstečajnog postupka"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 42 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "U slučajevima iz stava (1) ovog člana, sud će po službenoj dužnosti postupiti u skladu sa članom 103. stav (4) ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 103 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Ako je otvoren predstečajni postupak koji je završen bez uspjeha, rješenje o otvaranju stečajnog postupka bez provođenja prethodnog postupka sud donosi istovremeno sa rješenjem o obustavi predstečajnog postupka, osim ako se predstečajni postupak obustavlja zato što je dužnik ispunio sve obaveze prema povjeriocima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Stečajni postupak može se otvoriti ako sud utvrdi postojanje stečajnog razloga."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 102 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
+    }
+  ],
+  "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 4 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 4 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

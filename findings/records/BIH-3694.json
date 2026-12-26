@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3694",
+  "title": "Brčko international bankruptcy: jurisdiction over a debtor with an organisational part in Brčko where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 261 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona, nadležan je za provođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Brčko distriktu BiH."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 260 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Osnovni sud je isključivo nadležan za provođenje stečajnog postupka protiv stečajnog dužnika čiji je poslovno djelovanje na području Brčko distrikta BiH."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 260 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio."
+    }
+  ],
+  "explanation": "Who: a debtor with cross-border business and its creditors. Čl. 260 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in Brčko; st. 2 says the business activity is where its organisational part is registered. Čl. 261 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 260 st. 1 and the debtor has an organisational part in Brčko. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. The difference matters: čl. 260 st. 4 takes in all the property at home and abroad, čl. 261 st. 5 only the property in Brčko. Probably \"organizacioni dio\" stands in čl. 260 for the centre of business activity (čl. 2 tač. 27 and 29 use \"središte poslovnog djelovanja\"). Doubts: (1) an organisational part that is not registered is a case left to čl. 261 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 260 st. 5 treats a foreign debtor with a part here separately. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona",
+    "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in Brčko; by čl. 260 st. 2 its business activity is then in Brčko, so the court is competent under čl. 260 st. 1"
+  }
+}

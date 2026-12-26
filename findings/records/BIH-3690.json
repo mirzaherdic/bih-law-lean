@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3690",
+  "title": "FBiH international bankruptcy: jurisdiction over a debtor with an organisational part in the Federation where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 261 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona, nadležan je za provođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Federaciji."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 260 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Sud u Federaciji isključivo je nadležan za provođenje stečajnog postupka protiv stečajnog dužnika čiji je poslovno djelovanje na području Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+      "article": "čl. 260 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+      "quote": "Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio."
+    }
+  ],
+  "explanation": "Who: a debtor with cross-border business and its creditors. Čl. 260 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in the Federation; st. 2 says the business activity is where its organisational part is registered. Čl. 261 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 260 st. 1 and the debtor has an organisational part in the Federation. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. The difference matters: čl. 260 st. 4 takes in all the property at home and abroad, čl. 261 st. 5 only the property in the Federation. Probably \"organizacioni dio\" stands in čl. 260 for the centre of business activity (čl. 2 tač. 27 and 29 use \"središte poslovnog djelovanja\"). Doubts: (1) an organisational part that is not registered is a case left to čl. 261 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 260 st. 5 treats a foreign debtor with a part here separately. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona",
+    "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in the Federation; by čl. 260 st. 2 its business activity is then in the Federation, so the court is competent under čl. 260 st. 1"
+  }
+}

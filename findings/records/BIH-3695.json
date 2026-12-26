@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3695",
+  "title": "Brčko: the representative body has 60 days from insolvency to file for bankruptcy (Zakon o stečaju čl. 58 st. 6, 15) vs it is fined 10,000 to 20,000 KM if it has not filed within 30 days (čl. 295)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 58 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Prijedlog za otvaranje stečajnog postupka mora se podnijeti u roku od 60 dana od dana nastupanja platežne nesposobnosti."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 58 st. 15",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako stečajni dužnik, odnosno organ ovlašten za zastupanje stečajnog dužnika ne podnese prijedlog za otvaranje stečajnog postupka u roku od 60 dana od dana nastupanja platežne nesposobnosti, kaznit će se novčanom kaznom za prekršaj. Prijavu za pokretanje prekršajnog postupka ovlaštenom organu podnosi stečajni upravnik."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 295",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Novčanom kaznom od 10.000 KM do 20.000 KM kaznit će se za prekršaj organ ovlašten za zastupanje stečajnog dužnika ako ne podnese prijedlog za otvaranje stečajnog postupka u roku od 30 dana od dana nastupanja platežne nesposobnosti u skladu s članom 58 stavovima 2, 6, 15, 16 i 17 ovog zakona."
+    }
+  ],
+  "explanation": "Who: directors of companies in Brčko. Witness: a company becomes insolvent on 1 March and its director files on 15 April, the 45th day. Čl. 58 st. 6 is met, and st. 15 makes it a misdemeanour only not to file within 60 days. Čl. 295 fines the director for not filing within 30 days, \"u skladu s\" the same paragraphs 6 and 15. The same filing is in time and a misdemeanour. Priority: one law and one consolidated text; čl. 295 is no special case, since both rules cover every filing by the representative body, and neither names an exception. The FBiH law has 60 days in both places, which suggests an oversight here. Doubts: (1) filing within 30 days satisfies both, so the conflict rests on reading the 60 days as time the law leaves to the director and not only as an outer limit; st. 15, which defines the misdemeanour by 60 days, supports that; (2) čl. 58 st. 5 asks for filing \"bez odgađanja\", so a filing on day 45 may be late for another reason; the fine of čl. 295 does not turn on that; (3) a court would probably apply the rule milder to the accused. Text: the consolidated text 18/25 was read; the amending acts were not checked for čl. 295 one by one. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

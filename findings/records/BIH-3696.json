@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3696",
+  "title": "Brčko: a member's loan given in place of capital is not repaid in bankruptcy (Zakon o preduzećima čl. 366 st. 1) vs the claim for its repayment is a lower-ranked claim, paid pro rata once the others are satisfied (Zakon o stečaju čl. 93 st. 1 tač. e, st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+      "article": "čl. 366 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+      "quote": "Član koji je dao zajam društvu u vrijeme kada bi članovi kao dobri privrednici morali izvršiti dodatnu uplatu kapitala umjesto zajma, nema pravo na povrat zajma u postupku stečaja ili prinudnog poravnanja. Takav zajam će se smatrati dijelom kapitala društva u stečaju ili u prinudnom poravnanju."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 93 st. 1 tač. e",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "potraživanja koja se odnose na povrat zajma kojim se nadoknadio kapital nekog člana društva, odnosno na povrat zajma koji je dalo treće lice, a za koje je član društva dao obezbjeđenje ili potraživanja koja su s tim izjednačena, u smislu zakona kojim se uređuju privredna društva"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 93 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Nakon potpunog namirenja povjerilaca višeg i opšteg isplatnog reda, na poseban poziv suda, srazmjerno se namiruju povjerioci nižeg isplatnog reda."
+    }
+  ],
+  "explanation": "Who: a member of a limited liability company who lent it money when a prudent owner would have paid in capital, and the other lower-ranked creditors. Witness: the member lent 50,000 KM; in bankruptcy all higher claims are paid and 80,000 KM is left. Under the company law the member has no right to repayment and the loan counts as capital; under the bankruptcy law the claim ranks among those of čl. 93 and is paid pro rata from the 80,000 KM. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the bankruptcy law (16/19) is later and general in persons but special in subject, and has no clause that keeps or repeals čl. 366, so the later general law against the earlier special one is unsettled. Doubts: (1) čl. 93 st. 1 e takes these claims \"u smislu zakona kojim se uređuju privredna društva\", and a court may read this as sending the whole question to the company law; read so, tač. e would have no claim left to rank for a member's loan; (2) the later law may be held to have replaced the older bar; (3) when nothing is left for lower ranks the two rules give one result. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "found_in": "MH-2351",
+  "found_at": "2026-12-26"
+}

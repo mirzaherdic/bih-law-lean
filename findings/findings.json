@@ -188318,5 +188318,595 @@
     "explanation": "Who: a creditor that holds a movable in pledge. Witness: the pledgor has said nothing about a sub-pledge; the creditor hands the machine to its own bank as a pledge, within its claim. The Zakon o obligacionim odnosima čl. 976 st. 1 denies the right without the pledgor's leave, and under čl. 978 the pledgor may have the thing taken from a creditor who acts with it against the contract and the law. The Zakon o stvarnim pravima čl. 153 st. 1 gives the right without asking for leave; under st. 4 even an objection leads only to stricter liability. The act is forbidden and allowed in the same case. Priority: čl. 976 is earlier and narrower (a pledge that rests on the contract of pledge, čl. 966); čl. 153 is later (2008) and covers a pledged movable whatever the pledge rests on. The law on obligations is not among those that end (čl. 355), and čl. 344 st. 1 yields to a special law. Doubts: (1) the difference in width is small, and a court may treat the two as rules of equal scope; then the later law settles the pair; (2) čl. 344 st. 1 may be read to keep čl. 976 as the special law, which settles it the other way. The rule on use of the thing (čl. 976 st. 1 / 159 st. 2) is not in the finding: both ask for the pledgor's leave. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3687",
+    "title": "FBiH bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 106 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Skupština povjerilaca sazvana da sasluša izvještaj stečajnog upravnika (izvještajno ročište) ne može se održati prije ročišta za ispitivanje potraživanja, niti 15 dana od ročišta za ispitivanje potraživanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 106 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Izvještajno i ispitno ročište mogu se održati istovremeno."
+      }
+    ],
+    "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the FBiH courts). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3688",
+    "title": "FBiH bankruptcy: when pre-bankruptcy is stopped because its reason no longer exists, the court opens bankruptcy at the same time (Zakon o stečaju čl. 42 st. 1, 4, čl. 103 st. 4) vs bankruptcy may be opened only if a reason for it exists (čl. 6 st. 1, čl. 102 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 42 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "ako utvrdi da više ne postoji razlog za otvaranje predstečajnog postupka"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 42 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "U slučajevima iz stava (1) ovog člana, sud će po službenoj dužnosti postupiti u skladu sa članom 103. stav (4) ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 103 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Ako je otvoren predstečajni postupak koji je završen bez uspjeha, rješenje o otvaranju stečajnog postupka bez provođenja prethodnog postupka sud donosi istovremeno sa rješenjem o obustavi predstečajnog postupka, osim ako se predstečajni postupak obustavlja zato što je dužnik ispunio sve obaveze prema povjeriocima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Stečajni postupak može se otvoriti ako sud utvrdi postojanje stečajnog razloga."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 102 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
+      }
+    ],
+    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 4 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 4 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3689",
+    "title": "FBiH bankruptcy, lease of premises the bankrupt tenant had not yet moved into: each side must say within 15 days of the conclusion of the lease whether it withdraws (Zakon o stečaju čl. 131 st. 5), though the right arises only when bankruptcy is opened (čl. 131 st. 3)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 131 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Svaka strana dužna je da u roku od 15 dana od dana zaključivanja ugovora obavijesti drugu stranu da li namjerava odustati od ugovora, a ako to ne uradi, gubi pravo na odustanak od ugovora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 131 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nekretnine, stečajni upravnik i druga strana mogu da odustanu od ugovora."
+      }
+    ],
+    "explanation": "Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee, a bankruptcy or a right. Neither side can comply, and by the same sentence each has lost the right st. 3 gives it. The period can be kept only when bankruptcy opens within 15 days of the signing. What is meant is probably 15 days from the opening. Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the lease was concluded on 1 February, bankruptcy over the tenant is opened on 1 March, and the tenant had not taken possession",
+      "why_impossible": "the statement is owed within 15 days of the conclusion of the lease, that is by 16 February, while the right to withdraw and the trustee who is to declare on it exist only from the opening of bankruptcy on 1 March"
+    }
+  },
+  {
+    "id": "BIH-3690",
+    "title": "FBiH international bankruptcy: jurisdiction over a debtor with an organisational part in the Federation where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 261 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona, nadležan je za provođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Federaciji."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 260 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Sud u Federaciji isključivo je nadležan za provođenje stečajnog postupka protiv stečajnog dužnika čiji je poslovno djelovanje na području Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+        "article": "čl. 260 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+        "quote": "Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio."
+      }
+    ],
+    "explanation": "Who: a debtor with cross-border business and its creditors. Čl. 260 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in the Federation; st. 2 says the business activity is where its organisational part is registered. Čl. 261 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 260 st. 1 and the debtor has an organisational part in the Federation. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. The difference matters: čl. 260 st. 4 takes in all the property at home and abroad, čl. 261 st. 5 only the property in the Federation. Probably \"organizacioni dio\" stands in čl. 260 for the centre of business activity (čl. 2 tač. 27 and 29 use \"središte poslovnog djelovanja\"). Doubts: (1) an organisational part that is not registered is a case left to čl. 261 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 260 st. 5 treats a foreign debtor with a part here separately. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona",
+      "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in the Federation; by čl. 260 st. 2 its business activity is then in the Federation, so the court is competent under čl. 260 st. 1"
+    }
+  },
+  {
+    "id": "BIH-3691",
+    "title": "Brčko bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 106 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Skupština povjerilaca sazvana da sasluša izvještaj stečajnog upravnika (izvještajno ročište) ne može se održati prije ročišta za ispitivanje potraživanja, niti 15 dana od ročišta za ispitivanje potraživanja."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 106 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Izvještajno i ispitno ročište mogu se održati istovremeno."
+      }
+    ],
+    "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the Basic Court of Brčko). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3692",
+    "title": "Brčko bankruptcy: when pre-bankruptcy is stopped because its reason no longer exists, the court opens bankruptcy at the same time (Zakon o stečaju čl. 42 st. 1, 3, čl. 103 st. 4) vs bankruptcy may be opened only if a reason for it exists (čl. 6 st. 1, čl. 102 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 42 st. 1 tač. a",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "ako utvrdi da više ne postoji razlog za otvaranje predstečajnog postupka"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 42 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "U slučajevima iz stava 1 ovog člana, sud će po službenoj dužnosti postupiti u skladu s članom 103 stavom 4 ovog zakona."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 103 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako je otvoren predstečajni postupak koji je završen bez uspjeha, rješenje o otvaranju stečajnog postupka bez provođenja prethodnog postupka sud donosi istovremeno s rješenjem o obustavi predstečajnog postupka, osim ako se predstečajni postupak obustavlja zato što je dužnik ispunio sve obaveze prema povjeriocima."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 6 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Stečajni postupak može se otvoriti ako sud utvrdi postojanje stečajnog razloga."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 102 st. 6",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
+      }
+    ],
+    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 3 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 3 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3693",
+    "title": "Brčko bankruptcy, lease of premises the bankrupt tenant had not yet moved into: each side must say within 15 days of the conclusion of the lease whether it withdraws (Zakon o stečaju čl. 131 st. 5), though the right arises only when bankruptcy is opened (čl. 131 st. 3)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 131 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Svaka strana dužna je da u roku od 15 dana od dana zaključivanja ugovora obavijesti drugu stranu da li namjerava odustati od ugovora, a ako to ne uradi, gubi pravo na odustanak od ugovora."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 131 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora."
+      }
+    ],
+    "explanation": "Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee, a bankruptcy or a right. Neither side can comply, and by the same sentence each has lost the right st. 3 gives it. The period can be kept only when bankruptcy opens within 15 days of the signing. What is meant is probably 15 days from the opening. Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the lease was concluded on 1 February, bankruptcy over the tenant is opened on 1 March, and the tenant had not taken possession",
+      "why_impossible": "the statement is owed within 15 days of the conclusion of the lease, that is by 16 February, while the right to withdraw and the trustee who is to declare on it exist only from the opening of bankruptcy on 1 March"
+    }
+  },
+  {
+    "id": "BIH-3694",
+    "title": "Brčko international bankruptcy: jurisdiction over a debtor with an organisational part in Brčko where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 261 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona, nadležan je za provođenje stečajnog postupka protiv stečajnog dužnika ako on ima organizacioni dio bez svojstva pravnog lica u Brčko distriktu BiH."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 260 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Osnovni sud je isključivo nadležan za provođenje stečajnog postupka protiv stečajnog dužnika čiji je poslovno djelovanje na području Brčko distrikta BiH."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 260 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio."
+      }
+    ],
+    "explanation": "Who: a debtor with cross-border business and its creditors. Čl. 260 st. 1 gives exclusive jurisdiction over a debtor whose business activity is in Brčko; st. 2 says the business activity is where its organisational part is registered. Čl. 261 st. 1 gives a second, narrower jurisdiction where the court is not competent under čl. 260 st. 1 and the debtor has an organisational part in Brčko. A registered organisational part there puts the activity there, so the first condition fails whenever the second holds. The difference matters: čl. 260 st. 4 takes in all the property at home and abroad, čl. 261 st. 5 only the property in Brčko. Probably \"organizacioni dio\" stands in čl. 260 for the centre of business activity (čl. 2 tač. 27 and 29 use \"središte poslovnog djelovanja\"). Doubts: (1) an organisational part that is not registered is a case left to čl. 261 st. 1, if such a part counts as one; (2) for a debtor with several parts a court may look for one main place of activity, and then the rule has cases; (3) čl. 260 st. 5 treats a foreign debtor with a part here separately. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona",
+      "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in Brčko; by čl. 260 st. 2 its business activity is then in Brčko, so the court is competent under čl. 260 st. 1"
+    }
+  },
+  {
+    "id": "BIH-3695",
+    "title": "Brčko: the representative body has 60 days from insolvency to file for bankruptcy (Zakon o stečaju čl. 58 st. 6, 15) vs it is fined 10,000 to 20,000 KM if it has not filed within 30 days (čl. 295)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 58 st. 6",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Prijedlog za otvaranje stečajnog postupka mora se podnijeti u roku od 60 dana od dana nastupanja platežne nesposobnosti."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 58 st. 15",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako stečajni dužnik, odnosno organ ovlašten za zastupanje stečajnog dužnika ne podnese prijedlog za otvaranje stečajnog postupka u roku od 60 dana od dana nastupanja platežne nesposobnosti, kaznit će se novčanom kaznom za prekršaj. Prijavu za pokretanje prekršajnog postupka ovlaštenom organu podnosi stečajni upravnik."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 295",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Novčanom kaznom od 10.000 KM do 20.000 KM kaznit će se za prekršaj organ ovlašten za zastupanje stečajnog dužnika ako ne podnese prijedlog za otvaranje stečajnog postupka u roku od 30 dana od dana nastupanja platežne nesposobnosti u skladu s članom 58 stavovima 2, 6, 15, 16 i 17 ovog zakona."
+      }
+    ],
+    "explanation": "Who: directors of companies in Brčko. Witness: a company becomes insolvent on 1 March and its director files on 15 April, the 45th day. Čl. 58 st. 6 is met, and st. 15 makes it a misdemeanour only not to file within 60 days. Čl. 295 fines the director for not filing within 30 days, \"u skladu s\" the same paragraphs 6 and 15. The same filing is in time and a misdemeanour. Priority: one law and one consolidated text; čl. 295 is no special case, since both rules cover every filing by the representative body, and neither names an exception. The FBiH law has 60 days in both places, which suggests an oversight here. Doubts: (1) filing within 30 days satisfies both, so the conflict rests on reading the 60 days as time the law leaves to the director and not only as an outer limit; st. 15, which defines the misdemeanour by 60 days, supports that; (2) čl. 58 st. 5 asks for filing \"bez odgađanja\", so a filing on day 45 may be late for another reason; the fine of čl. 295 does not turn on that; (3) a court would probably apply the rule milder to the accused. Text: the consolidated text 18/25 was read; the amending acts were not checked for čl. 295 one by one. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3696",
+    "title": "Brčko: a member's loan given in place of capital is not repaid in bankruptcy (Zakon o preduzećima čl. 366 st. 1) vs the claim for its repayment is a lower-ranked claim, paid pro rata once the others are satisfied (Zakon o stečaju čl. 93 st. 1 tač. e, st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "article": "čl. 366 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "quote": "Član koji je dao zajam društvu u vrijeme kada bi članovi kao dobri privrednici morali izvršiti dodatnu uplatu kapitala umjesto zajma, nema pravo na povrat zajma u postupku stečaja ili prinudnog poravnanja. Takav zajam će se smatrati dijelom kapitala društva u stečaju ili u prinudnom poravnanju."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 93 st. 1 tač. e",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "potraživanja koja se odnose na povrat zajma kojim se nadoknadio kapital nekog člana društva, odnosno na povrat zajma koji je dalo treće lice, a za koje je član društva dao obezbjeđenje ili potraživanja koja su s tim izjednačena, u smislu zakona kojim se uređuju privredna društva"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 93 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Nakon potpunog namirenja povjerilaca višeg i opšteg isplatnog reda, na poseban poziv suda, srazmjerno se namiruju povjerioci nižeg isplatnog reda."
+      }
+    ],
+    "explanation": "Who: a member of a limited liability company who lent it money when a prudent owner would have paid in capital, and the other lower-ranked creditors. Witness: the member lent 50,000 KM; in bankruptcy all higher claims are paid and 80,000 KM is left. Under the company law the member has no right to repayment and the loan counts as capital; under the bankruptcy law the claim ranks among those of čl. 93 and is paid pro rata from the 80,000 KM. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the bankruptcy law (16/19) is later and general in persons but special in subject, and has no clause that keeps or repeals čl. 366, so the later general law against the earlier special one is unsettled. Doubts: (1) čl. 93 st. 1 e takes these claims \"u smislu zakona kojim se uređuju privredna društva\", and a court may read this as sending the whole question to the company law; read so, tač. e would have no claim left to rank for a member's loan; (2) the later law may be held to have replaced the older bar; (3) when nothing is left for lower ranks the two rules give one result. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3697",
+    "title": "Brčko liquidation: the liquidator's costs and fee are paid after the creditors (Zakon o preduzećima čl. 332 st. 2) vs the costs of the procedure are paid first from the estate (Zakon o likvidacionom postupku čl. 43 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "article": "čl. 332 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "quote": "Naknada troškova i nadoknada usluga, izvršavaju se, nakon što se namire potraživanja povjerilaca, ali prije raspodjele preostale imovine između dioničara."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 43 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Iz likvidacione mase likvidacioni upravnik je dužan prvo izmiriti troškove likvidacionog postupka."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 4 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Odredbe Zakona o stečaju shodno se primjenjuju i na likvidacioni postupak, ako ovim zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 100 st. 1 tač. b",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "nagrade i izdaci vještaka, privremenog upravnika, stečajnog upravnika i članova privremenog odbora i odbora povjerilaca"
+      }
+    ],
+    "explanation": "Who: the liquidator and the creditors of a joint-stock company in Brčko, and through čl. 389 of the company law also of a limited liability company. Witness: the first property is sold for 30,000 KM; the liquidator is owed 5,000 KM in costs and fee, the creditors 28,000 KM. The company law has the creditors paid first and leaves 2,000 KM for the liquidator; the liquidation law has the costs settled first, and these include the trustee's fee and expenses (Zakon o stečaju čl. 100 st. 1 b, applied through čl. 4 st. 1). The order cannot be both. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later and governs liquidation of legal persons before the court; it repealed only the law 1/02 (čl. 60) and says nothing of the company law, so the conflict is unsettled. Doubts: (1) the liquidation law may be held to have replaced the company law's liquidation chapter; (2) čl. 5 tač. d keeps \"likvidacioni postupci utvrđeni drugim zakonima\" as a kind, and the liquidation by the company's own liquidator may be one with its own rules; (3) the liquidation law's \"likvidacioni upravnik\" is not the company law's \"likvidator\" by name; (4) liquidation presupposes that all creditors are paid in full, so the order matters for time and in a shortfall before the turn to bankruptcy. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3698",
+    "title": "Brčko liquidation: a claim for damages against the liquidator is barred one year after the company is deleted (Zakon o preduzećima čl. 328 st. 4) vs it is barred in the periods of the Zakon o obligacionim odnosima (Zakon o likvidacionom postupku čl. 19 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o preduzećima Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 49/11, 11/20",
+        "article": "čl. 328 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf",
+        "quote": "Zastarjelost potraživanja po osnovu naknade štete protiv likvidatora, nastupa u roku od jedne (1) godine od dana brisanja društva iz Registra."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 19 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Potraživanje povjerioca prema likvidacionom upravniku zastarijeva u rokovima propisanim Zakonom o obligacionim odnosima."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 19 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Nakon što je pravno lice brisano iz registra, ne mogu se pobijati radnje likvidacionog upravnika, ali povjerioci mogu od njega tražiti da im nadoknadi štetu koju im je svojim radnjama prouzrokovao u likvidacionom postupku."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+        "article": "čl. 376 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Potraživanje naknade prouzrokovane štete zastareva za tri godine od kad je oštećenik doznao za štetu i za lice koje je štetu učinilo."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+        "article": "čl. 376 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "U svakom slučaju ovo potraživanje zastareva za pet godina od kad je šteta nastala."
+      }
+    ],
+    "explanation": "Who: a creditor harmed by the liquidator of a joint-stock or (čl. 389) limited liability company in Brčko, and the court. Witness: the company is deleted on 1 March 2024; the creditor learns of the damage and of the liquidator's act on 1 May 2024 and sues on 1 June 2025, when the liquidator pleads limitation. Under the company law the claim is barred since 1 March 2025. The liquidation law refers to the general periods; for damages these run from knowledge and are longer than one year (Zakon o obligacionim odnosima of Brčko čl. 376 st. 1, 2: three years from knowledge, five from the damage). The court must both dismiss and hear the claim. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later, treats the same liability in the same words (čl. 19 st. 1 to 4 against čl. 328 st. 1 and 2) and does not repeal it expressly. Doubts: (1) the later law regulates the same matter anew and may be held to have replaced čl. 328; (2) čl. 5 tač. d and the different name of the liquidator, as in the finding on čl. 332. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3699",
+    "title": "Brčko liquidation: the trustee must give the court certificates that taxes and indirect taxes have been settled within 30 days of appointment (Zakon o likvidacionom postupku čl. 14 st. 1 tač. d, e), also where the legal person still owes tax and the estate has yet to be sold to pay it (čl. 43 st. 6)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 14 st. 1 tač. d",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "uvjerenje Porezne uprave Brčko distrikta Bosne i Hercegovine (u daljnjem tekstu: Porezna uprava) o izmirenim poreznim obavezama, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka, ako isto nije dostavio predlagač"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 14 st. 1 tač. e",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "uvjerenje Uprave za indirektno oporezivanje Bosne i Hercegovine (u daljnjem tekstu: Uprava za indirektno oporezivanje) o izmirenim obavezama po indirektnim porezima, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka, ako isto nije dostavio predlagač"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 24 st. 2 tač. b",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "uvjerenje Porezne uprave o izmirenim poreznim obavezama, ne starije od 15 dana od dana podnošenja prijedloga za pokretanje likvidacionog postupka"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 2 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Likvidacioni postupak služi potpunom namirenju svih povjerilaca pravnog lica unovčenjem njegove imovine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o likvidacionom postupku",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 16/19",
+        "article": "čl. 43 st. 6",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20likvidacionom%20postupku/001%2016-19%20Zakon%20o%20likvidacionom%20postupku%20B.pdf",
+        "quote": "Likvidacioni upravnik nakon unovčenja imovine, u potpunosti namiruje potraživanja svih povjerilaca ukoliko je likvidaciona masa dovoljna za namirenje svih potraživanja."
+      }
+    ],
+    "explanation": "Who: the liquidation trustee, and before that the applicant. The proposal must come with a certificate of the tax administration \"o izmirenim poreznim obavezama\" and one on indirect taxes (čl. 24 st. 2 b, c), or it is rejected (čl. 25 st. 2); a trustee must supply them within 30 days if the applicant did not (čl. 14 st. 1 d, e). Liquidation exists to pay all creditors from the sale of the property (čl. 2 st. 1), and they are paid after the sale (čl. 43 st. 6), so tax debts at the start are an ordinary case. Situation: a company barred from its activity by a final decision owes 10,000 KM of tax and has a building worth 200,000 KM and no cash. No certificate of settled tax can be issued before the building is sold, and the sale comes after the 30 days. Doubts: (1) the certificate may be read as one on the state of the tax obligations, which can always be issued; the shortened procedure uses the same words where all debts must in fact be paid (čl. 49 st. 2 b, e), which speaks against it; (2) the trustee may ask a member or a third person to pay; (3) čl. 14 st. 1 d counts the age of the certificate from the filing of the proposal, a further oddity that is not relied on. The practice of the tax administrations was not checked. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "found_in": "MH-2351",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the legal person owes tax at the start of liquidation and has only property that must first be sold, so the tax is not paid within 30 days of the trustee's appointment",
+      "why_impossible": "a certificate that the tax obligations are settled cannot be issued while they are not, and they are to be paid from the sale of the estate, which comes later"
+    }
   }
 ]
