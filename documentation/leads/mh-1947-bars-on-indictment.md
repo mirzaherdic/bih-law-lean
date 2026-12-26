@@ -71,7 +71,7 @@ the power of čl. 59 st. 2 is read as depending on the proceedings, as its openi
 **Unsupported**, for the reason given in MH-1592: each pair joins acts of two legal orders, and a schedule takes one. BIH-3312 joins two acts of one order, and a
 schedule takes one act. Compared by hand.
 
-## Located by the word search, not compared (MH-2336)
+## Located by the word search, not compared (done in MH-2336: `mh-2336-bars-on-indictment.md`)
 
 Bars of the same kind that the issue does not list. The question above answers their common point; each article still has to be read whole.
 

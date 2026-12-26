@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3451",
+  "title": "Owner of a weapon in Srednjobosanski kanton charged with an offence punishable by up to five years: weapon, ammunition and papers are taken away until the proceedings end (Zakon o nabavci, držanju i nošenju oružja i municije čl. 46 st. 3) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o nabavci, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Srednjobosanskog kantona 12/14, 9/15, 10/22",
+      "article": "čl. 46 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_12_2014.pdf",
+      "quote": "oružje, municiju i isprave o oružju privremeno će se oduzeti fizičkom licu u slučaju pokretanja krivičnoga ili prekršajnoga postupka, do njihova okončanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Who: the competent police station. Witness: the indictment of a person who lawfully holds a hunting weapon is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. No weapon was used, no misdemeanour proceedings run and the police have no other ground. Čl. 46 st. 3 orders the weapon, the ammunition and the papers taken away when criminal proceedings start, whatever the offence, until they end. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading: the taking is a limitation of rights the owner already has and follows from the state of the proceedings alone, like the suspensions of BIH-2146; KZ čl. 118 st. 1 tač. c counts the taking of permits among the consequences of a conviction. So the doubt about bars on acquiring a right (BIH-3299 to 3311) does not reach it. ZKP čl. 2 st. 2 points the same way. Doubts: (1) the taking may be seen as a measure of public safety outside čl. 19; then nothing collides and the finding must be rejected; (2) st. 3 is worded as an exception to st. 1, under which a weapon is taken once the owner stops meeting the conditions of čl. 11 st. 2 tač. b, c, d, e, f; tač. d is again that no criminal proceedings run (traffic offences left out), so st. 1 does not give another ground in the witness; tač. f (circumstances that point to misuse) would, and is not given; (3) the ZKP lets objects be seized as evidence, which is its own rule; the weapon here has nothing to do with the offence. St. 3 leaves out no offence, not even traffic offences. Detention and a court's ban on duties are left to the ZKP's own rules. For offences punishable by more than five years the laws agree once the indictment is confirmed. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
+  "found_in": "MH-2336",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,98 @@
+# Other bars because of started criminal proceedings, against the FBiH ZKP čl. 19 (MH-2336)
+
+Remainder of `mh-1947-bars-on-indictment.md` (its section "Located by the word search, not compared"). Every listed article was read whole.
+The common question (is a bar a 'ograničenje određenih prava' in the sense of čl. 19?) is answered there: yes. The certify batch that takes it up first (MH-2333)
+was not finished when this search was made. **If it answers no**, the bars fall together: all candidates below except BIH-3451 (taking of weapons an owner already
+has) and BIH-3460 (removal of a notary in office).
+
+## Candidates
+
+| Id | Order | Provision | Who |
+|---|---|---|---|
+| BIH-3424 | USK | Zakon o državnoj službi čl. 35 st. 1 tač. g, čl. 76 st. 1 tač. g | civil servant, employee |
+| BIH-3425 | USK | Zakon o osnovnom odgoju čl. 110 st. 1 tač. g, Zakon o predškolskom odgoju čl. 42 st. 1 tač. g | school and preschool staff |
+| BIH-3426 | USK | Zakon o predškolskom odgoju čl. 13 st. 6, čl. 23 st. 2 | founder of a preschool institution or playroom |
+| BIH-3427 | USK | Zakon o policijskim službenicima čl. 46 tač. f, čl. 75 st. 2 tač. c +, čl. 125 st. 4 tač. g | entry, promotion, police board |
+| BIH-3428 | USK | Zakon o unutrašnjim poslovima čl. 30 st. 1 tač. g | independent board |
+| BIH-3429 | USK | Zakon o oružju i municiji čl. 9 st. 2 tač. d | weapon approval |
+| BIH-3430 | ZDK | Zakon o policijskim službenicima čl. 46 tač. g, čl. 75 st. 2 tač. c | entry, promotion |
+| BIH-3431 | ZDK | Zakon o unutrašnjim poslovima čl. 26 tač. g, čl. 33 tač. f, čl. 56 st. 1 tač. g + | commissioner, independent board, complaints office |
+| BIH-3432 | ZDK | Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 8 st. 2 tač. c | weapon approval; an investigation is enough |
+| BIH-3433 | KS | Zakon o unutrašnjim poslovima čl. 27 tač. g, čl. 64 st. 4 tač. g | independent board, complaints board |
+| BIH-3434 | KS | Zakon o policijskim službenicima čl. 121 st. 4 tač. g | police board |
+| BIH-3435 | K10 | Zakon o državnim službenicima i namještenicima čl. 35 st. 1 tač. h, čl. 89 st. 1 tač. h | civil servant, employee; scope of the bar open |
+| BIH-3436 | K10 | Zakon o unutarnjim poslovima čl. 29 tač. h, čl. 59 tač. g | independent board, complaints office |
+| BIH-3437 | K10 | Zakon o policijskim službenicima čl. 86 st. 2 tač. f | promotion |
+| BIH-3438 | K10 | Zakon o oružju i streljivu čl. 9 st. 2 tač. d | weapon approval |
+| BIH-3439 | Posavina | Zakon o državnim službenicima i namještenicima čl. 28 tač. g, čl. 64 tač. g | civil servant, employee |
+| BIH-3440 | Posavina | Zakon o unutarnjim poslovima čl. 28 tač. h, čl. 57 tač. g | independent board, complaints office; confirmed indictment |
+| BIH-3441 | Posavina | Zakon o policijskim službenicima čl. 57 tač. f, čl. 84 st. 1 tač. e | entry, promotion |
+| BIH-3442 | Posavina | Zakon o oružju i streljivu čl. 11 st. 2 tač. c, d | weapon approval, listed offences |
+| BIH-3443 | BPK | Закон о основном одгоју čl. 89 tač. a, Закон о средњем образовању čl. 136 tač. b | head of a school |
+| BIH-3444 | BPK | Zakon o unutrašnjim poslovima čl. 26 tač. g, čl. 35 tač. f | independent board, commissioner |
+| BIH-3445 | BPK | Zakon o policijskim službenicima čl. 86 st. 2 tač. c | promotion; weakest wording ('ili') |
+| BIH-3446 | BPK | Закон о набављању, држању и ношењу оружја čl. 10 st. 4 tač. d | weapon approval; confirmed indictment |
+| BIH-3447 | HNK | Zakon o policijskim službenicima čl. 46 tač. f, čl. 47, čl. 75 st. 2 tač. 3 | entry, promotion |
+| BIH-3448 | HNK | Zakon o oružju i municiji čl. 10 st. 2 tač. c | weapon approval |
+| BIH-3449 | SBK | Zakon o policijskim službenicima čl. 46 tač. f, čl. 75 st. 2 tač. c | entry, promotion |
+| BIH-3450 | SBK | Zakon o nabavci, držanju i nošenju oružja čl. 11 st. 2 tač. d | weapon approval |
+| BIH-3451 | SBK | the same law čl. 46 st. 3 | owner of a weapon: taken away until the proceedings end |
+| BIH-3452 | TK | Закон о државној служби čl. 38 st. 1 tač. g | civil servant |
+| BIH-3453 | TK | Закон о основном одгоју čl. 75a st. 1 tač. e, Закон о средњем образовању čl. 94a st. 1 tač. e | school staff, listed offences |
+| BIH-3454 | TK | Zakon o unutarnjim poslovima čl. 25 st. 1 tač. f, čl. 33 tač. f | independent board, director |
+| BIH-3455 | TK | Zakon o policijskim službenicima čl. 52 tač. f, čl. 53 st. 1 tač. b, čl. 81 st. 2 tač. 3 | entry, promotion |
+| BIH-3456 | TK | Zakon o oružju i municiji čl. 10 st. 2 tač. d | weapon approval |
+| BIH-3457 | ŽZH | Zakon o državnim službenicima čl. 28 tač. g | civil servant; confirmed indictment |
+| BIH-3458 | ŽZH | Zakon o odgoju i obrazovanju u osnovnoj školi čl. 74 st. 2 tač. f, u srednjoj školi čl. 83 st. 2 tač. f | school staff; confirmed indictment |
+| BIH-3459 | ŽZH | Zakon o policijskim službenicima čl. 75 st. 2 tač. 3 | promotion |
+| BIH-3460 | FBiH | Zakon o notarima čl. 124 st. 2 | notary in office, intentional offence (`law_vs_law`) |
+
+\+ Not in the list of MH-1947; found when the word search was repeated over all cantonal and federal acts.
+
+Readings the certifying session has to take, said in each finding:
+
+- **'Ili' between two conditions.** Weapons laws of USK, K10, HNK, TK ('nije osuđivan … ili da se … ne vodi'): both are asked for, because the next article of each law
+  asks for proof that no proceedings run (USK čl. 10 st. 6, K10 čl. 10 st. 5, HNK čl. 11 st. 4, TK čl. 11 st. 6). Promotion in BPK (alone in BIH-3445), ZDK and USK: only
+  the lead-in 'sve sljedeće kriterije' supports it.
+- **'Vodi računa da … ispunjava sve sljedeće kriterije'** (promotion in USK, HNK, SBK, TK, ŽZH): binding, not a mere factor.
+- **K10 civil service**: whether 'kazna od najmanje dvije godine' and the list of offences also limit the proceedings; compare BIH-2215.
+- **Notaries**: in force before the ZKP, applied only after it (below).
+
+## Federal laws
+
+The ZKP was published in 35/03 (28. 7. 2003) and is in force since 1. 8. 2003. A later federal law that ties a bar to the proceedings is later and more special: settled.
+
+| Law | Published | Provision | Result |
+|---|---|---|---|
+| Zakon o notarima | 45/02 of 20. 9. 2002, in force 28. 9. 2002, applied after 18 months (čl. 135) | čl. 124 st. 2 | **earlier** special law: not settled, BIH-3460. Counted from its first day of application (March 2004) it would be later; doubt in the finding |
+| Zakon o policijskim službenicima | 27/05 | čl. 46, 75 | later and special |
+| Zakon o tržištu vrijednosnih papira | 85/08 | čl. 107 | later and special; also 'može' |
+| Zakon o zaštiti od požara i vatrogastvu | 64/09 | čl. 105 | later and special |
+| Zakon o deviznom poslovanju | 47/10 | čl. 39 | later and special |
+| Zakon o ličnom imenu | 7/12 | čl. 14, 16 | later and special |
+| Zakon o zaštiti prirode | 66/13 (čl. 158a inserted by 10/25) | čl. 158a | later and special |
+| Zakon o unutrašnjim poslovima | 81/14 | čl. 49, 54 | later and special |
+| Zakon o državljanstvu | 34/16 | čl. 8, 20 | later and special |
+| Zakon o hraniteljstvu | 19/17 | čl. 18 | later and special |
+| Zakon o bankama | 27/17 | čl. 51 | later and special |
+| Zakon o Agenciji za bankarstvo | 75/17 | čl. 18, 28 | later and special; čl. 28 'mogu' |
+| Zakon o računovodstvu i reviziji | 15/21 | čl. 58, 62, 120 | later and special |
+| Zakon o zaštiti civilnih žrtava rata | 60/23 | čl. 13 | later and special |
+| Zakon o advokaturi | 1/25 | čl. 47 | later and special; also asks that the attorney obstructs the disciplinary procedure |
+| Zakon o jedinstvenim načelima … licima sa invaliditetom | 13/25 | čl. 22 | later and special |
+
+## Dropped cantonal provisions
+
+| Provision | Reason |
+|---|---|
+| SBK Zakon o zaštiti od požara i vatrogastvu čl. 105 st. 2 tač. c | repeats čl. 105 of the federal law 64/09, which itself governs the professional units of cantons and municipalities (st. 1) and is later and more special than the ZKP: federal law orders the same bar |
+| HNK Zakon o policijskim službenicima čl. 127 st. 3 tač. 4, 5 | extraordinary award of ranks: only if the Government chooses to adopt a bylaw ('može donijeti'), a transitional rule; the ordinary promotion is in BIH-3447 |
+| ŽZH čl. 74 st. 2 tač. h, čl. 83 st. 2 tač. h (filed indictment, offences against children) | no candidate of its own; said in BIH-3458 |
+
+Also located by the repeated word search and not candidates: provisions on proof of a bar set elsewhere (K10 and FBiH decrees on admission to the public sector čl. 6),
+taking of weapons on the circumstances of the case (KS čl. 53, BPK čl. 52), and the federal Zakon o pravima branilaca čl. 37 st. 2 (half of the benefit during
+detention, which the ZKP leaves to its own rules).
+
+## Finite cases and thresholds
+
+**Unsupported**, for the reason given in MH-1592 and MH-1947: each pair joins two acts, nearly all of two legal orders, and a schedule takes one act. Compared by hand.
